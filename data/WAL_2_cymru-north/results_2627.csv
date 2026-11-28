@@ -1,111 +1,107 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-2,2026-08-08,,Caersws FC,Gresford,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Denbigh,Bangor 1876,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Guilsfield,Mold Alexandra,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Holyhead,Brickfield,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Llanuwchllyn,Buckley,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Newtown,Penrhyncoch,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Porthmadog,Rhyl,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-14,,Ruthin,Denbigh,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Bangor 1876,Llanuwchllyn,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Buckley,Porthmadog,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Mold Alexandra,Holyhead,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Newtown,Guilsfield,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Rhyl,Caersws FC,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,,Gresford,Brickfield,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,,Bala,Gresford,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,,Denbigh,Porthmadog,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,,Holyhead,Bangor 1876,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,,Mold Alexandra,Buckley,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-22,,Brickfield,Penrhyncoch,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-22,,Guilsfield,Ruthin,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,Bangor 1876,Brickfield,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,Buckley,Guilsfield,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,Newtown,Llanuwchllyn,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,Penrhyncoch,Denbigh,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,Porthmadog,Caersws FC,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,Rhyl,Bala,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,Ruthin,Mold Alexandra,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Bala,Newtown,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Brickfield,Ruthin,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Caersws FC,Buckley,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Denbigh,Rhyl,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Guilsfield,Penrhyncoch,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Holyhead,Porthmadog,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Llanuwchllyn,Gresford,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,,Mold Alexandra,Bangor 1876,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,,Ruthin,Caersws FC,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,,Bangor 1876,Rhyl,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,,Brickfield,Guilsfield,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,,Buckley,Penrhyncoch,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,,Llanuwchllyn,Holyhead,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,,Newtown,Denbigh,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,,Porthmadog,Bala,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-06,,Gresford,Mold Alexandra,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-11,,Denbigh,Bala,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,,Caersws FC,Brickfield,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,,Guilsfield,Gresford,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,,Holyhead,Newtown,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,,Mold Alexandra,Llanuwchllyn,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,,Penrhyncoch,Bangor 1876,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,,Porthmadog,Ruthin,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,,Rhyl,Buckley,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-15,,Penrhyncoch,Bala,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-25,,Bangor 1876,Buckley,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-25,,Ruthin,Penrhyncoch,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-26,,Bala,Mold Alexandra,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-26,,Brickfield,Denbigh,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-26,,Gresford,Rhyl,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-26,,Holyhead,Guilsfield,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-26,,Llanuwchllyn,Caersws FC,2,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-26,,Newtown,Porthmadog,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-02,,Denbigh,Holyhead,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-03,,Buckley,Ruthin,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-03,,Caersws FC,Bala,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-03,,Guilsfield,Llanuwchllyn,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-03,,Mold Alexandra,Newtown,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-03,,Penrhyncoch,Gresford,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-03,,Porthmadog,Bangor 1876,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-03,,Rhyl,Brickfield,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-09,,Bala,Buckley,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-09,,Ruthin,Rhyl,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,Brickfield,Mold Alexandra,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,Gresford,Porthmadog,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,Guilsfield,Denbigh,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,Holyhead,Caersws FC,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,Llanuwchllyn,Penrhyncoch,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,Newtown,Bangor 1876,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,,Buckley,Holyhead,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,,Caersws FC,Guilsfield,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,,Llanuwchllyn,Bala,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,,Porthmadog,Brickfield,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,,Rhyl,Newtown,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Brickfield,Bala,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Caersws FC,Bangor 1876,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Gresford,Ruthin,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Guilsfield,Porthmadog,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Holyhead,Penrhyncoch,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Llanuwchllyn,Denbigh,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Mold Alexandra,Rhyl,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,,Newtown,Buckley,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-06,,Bala,Guilsfield,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-06,,Bangor 1876,Gresford,9,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-06,,Denbigh,Mold Alexandra,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-06,,Penrhyncoch,Caersws FC,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-06,,Ruthin,Newtown,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-07,,Buckley,Brickfield,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-07,,Porthmadog,Llanuwchllyn,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-07,,Rhyl,Holyhead,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-13,,Denbigh,Gresford,7,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-11-14,,Llanuwchllyn,Rhyl,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Brickfield,Newtown,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Caersws FC,Denbigh,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Gresford,Buckley,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Guilsfield,Bangor 1876,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Holyhead,Bala,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Llanuwchllyn,Ruthin,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Mold Alexandra,Porthmadog,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,,Penrhyncoch,Rhyl,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-27,,Bala,Caersws FC,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-27,,Bangor 1876,Mold Alexandra,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-27,,Denbigh,Brickfield,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,14:30,Bangor 1876,Llanuwchllyn,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,14:30,Buckley,Porthmadog,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,14:30,Mold Alexandra,Holyhead,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,14:30,Newtown,Guilsfield,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,14:30,Rhyl,Caersws FC,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-16,14:30,Gresford,Brickfield,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-21,19:00,Mold Alexandra,Buckley,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-21,19:30,Holyhead,Bangor 1876,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-21,19:45,Bala,Gresford,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-21,19:45,Denbigh,Porthmadog,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-22,14:30,Brickfield,Penrhyncoch,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-22,14:30,Guilsfield,Ruthin,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,19:45,Bangor 1876,Brickfield,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,19:45,Buckley,Guilsfield,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,19:45,Newtown,Llanuwchllyn,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,19:45,Penrhyncoch,Denbigh,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,19:45,Porthmadog,Caersws FC,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,19:45,Rhyl,Bala,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,20:00,Ruthin,Mold Alexandra,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Bala,Newtown,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Brickfield,Ruthin,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Caersws FC,Buckley,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Denbigh,Rhyl,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Guilsfield,Penrhyncoch,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Holyhead,Porthmadog,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Llanuwchllyn,Gresford,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,14:30,Mold Alexandra,Bangor 1876,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-04,19:45,Ruthin,Caersws FC,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,14:30,Bangor 1876,Rhyl,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,14:30,Brickfield,Guilsfield,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,14:30,Buckley,Penrhyncoch,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,14:30,Llanuwchllyn,Holyhead,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,14:30,Newtown,Denbigh,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,14:30,Porthmadog,Bala,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-06,14:30,Gresford,Mold Alexandra,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-11,19:45,Denbigh,Bala,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,14:30,Caersws FC,Brickfield,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,14:30,Guilsfield,Gresford,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,14:30,Holyhead,Newtown,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,14:30,Mold Alexandra,Llanuwchllyn,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,14:30,Penrhyncoch,Bangor 1876,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,14:30,Porthmadog,Ruthin,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,14:30,Rhyl,Buckley,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-15,19:45,Penrhyncoch,Bala,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-25,19:30,Bangor 1876,Buckley,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-25,19:45,Ruthin,Penrhyncoch,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-26,14:30,Bala,Mold Alexandra,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-26,14:30,Brickfield,Denbigh,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-26,14:30,Gresford,Rhyl,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-26,14:30,Holyhead,Guilsfield,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-26,14:30,Llanuwchllyn,Caersws FC,2,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-26,14:30,Newtown,Porthmadog,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-02,19:45,Denbigh,Holyhead,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-03,14:30,Buckley,Ruthin,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-03,14:30,Caersws FC,Bala,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-03,14:30,Guilsfield,Llanuwchllyn,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-03,14:30,Mold Alexandra,Newtown,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-03,14:30,Penrhyncoch,Gresford,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-03,14:30,Porthmadog,Bangor 1876,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-03,14:30,Rhyl,Brickfield,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-09,19:45,Bala,Buckley,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-09,19:45,Ruthin,Rhyl,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,14:30,Brickfield,Mold Alexandra,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,14:30,Gresford,Porthmadog,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,14:30,Guilsfield,Denbigh,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,14:30,Holyhead,Caersws FC,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,14:30,Llanuwchllyn,Penrhyncoch,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,14:30,Newtown,Bangor 1876,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,14:30,Buckley,Holyhead,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,14:30,Caersws FC,Guilsfield,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,14:30,Llanuwchllyn,Bala,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,14:30,Porthmadog,Brickfield,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,14:30,Rhyl,Newtown,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,15:00,Brickfield,Bala,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,15:00,Caersws FC,Bangor 1876,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,15:00,Gresford,Ruthin,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,15:00,Guilsfield,Porthmadog,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,15:00,Holyhead,Penrhyncoch,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,15:00,Llanuwchllyn,Denbigh,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,15:00,Mold Alexandra,Rhyl,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,20:45,Newtown,Buckley,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-06,20:30,Bangor 1876,Gresford,9,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-06,20:45,Bala,Guilsfield,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-06,20:45,Denbigh,Mold Alexandra,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-06,20:45,Penrhyncoch,Caersws FC,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-06,20:45,Ruthin,Newtown,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-07,15:00,Buckley,Brickfield,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-07,15:00,Rhyl,Holyhead,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-07,15:30,Porthmadog,Llanuwchllyn,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-13,20:30,Denbigh,Gresford,7,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-11-14,15:00,Llanuwchllyn,Rhyl,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Brickfield,Newtown,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Caersws FC,Denbigh,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Gresford,Buckley,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Guilsfield,Bangor 1876,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Holyhead,Bala,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Llanuwchllyn,Ruthin,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Mold Alexandra,Porthmadog,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,15:00,Penrhyncoch,Rhyl,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-27,20:30,Bangor 1876,Mold Alexandra,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-27,20:45,Bala,Caersws FC,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-27,20:45,Denbigh,Brickfield,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,15:00,Buckley,Llanuwchllyn,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,15:00,Newtown,Holyhead,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,15:00,Rhyl,Gresford,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,15:00,Ruthin,Guilsfield,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway

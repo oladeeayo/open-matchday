@@ -1,0 +1,117 @@
+gw,date,time,home,away
+12,2026-11-28,19:00,Lusitania FC,Vizela
+12,2026-11-28,19:00,Sporting CP B,Amarante
+12,2026-11-29,12:00,Penafiel,Benfica B
+12,2026-11-29,15:00,Felgueiras,FC Porto B
+12,2026-11-30,19:00,Academica,Torreense
+11,2026-12-02,19:00,Benfica B,AFS
+11,2026-12-02,21:15,Leiria,Sporting CP B
+13,2026-12-04,19:00,Leixoes,Feirense
+13,2026-12-05,12:00,FC Porto B,Academica
+13,2026-12-05,12:00,Tondela,Penafiel
+13,2026-12-06,12:00,Portimonense,Felgueiras
+13,2026-12-06,15:00,Vizela,SC Farense
+13,2026-12-06,19:00,Benfica B,Lusitania FC
+13,2026-12-06,19:00,Torreense,Sporting CP B
+13,2026-12-07,19:00,Leiria,Chaves
+13,2026-12-08,15:00,Amarante,AFS
+14,2026-12-12,12:00,Feirense,Leiria
+14,2026-12-12,15:00,Penafiel,Leixoes
+14,2026-12-12,19:00,Lusitania FC,Tondela
+14,2026-12-13,12:00,SC Farense,Amarante
+14,2026-12-13,12:00,Sporting CP B,Academica
+14,2026-12-13,15:00,AFS,Portimonense
+14,2026-12-14,19:00,Benfica B,Vizela
+14,2026-12-14,19:45,Felgueiras,Torreense
+14,2026-12-14,21:45,Chaves,FC Porto B
+15,2026-12-19,12:00,Academica,AFS
+15,2026-12-19,15:00,Amarante,Chaves
+15,2026-12-20,12:00,Vizela,Penafiel
+15,2026-12-20,15:00,Leixoes,SC Farense
+15,2026-12-20,19:00,Torreense,Feirense
+15,2026-12-22,19:00,FC Porto B,Sporting CP B
+15,2026-12-22,19:00,Leiria,Felgueiras
+15,2026-12-23,19:00,Portimonense,Lusitania FC
+15,2026-12-23,21:15,Tondela,Benfica B
+16,2026-12-27,12:00,Chaves,Torreense
+16,2026-12-27,15:00,AFS,FC Porto B
+16,2026-12-27,19:00,Felgueiras,Academica
+16,2026-12-27,21:30,SC Farense,Portimonense
+16,2026-12-29,19:00,Penafiel,Amarante
+16,2026-12-30,19:00,Benfica B,Sporting CP B
+16,2026-12-30,19:00,Feirense,Tondela
+16,2026-12-30,21:15,Lusitania FC,Leiria
+11,2027-01-03,16:30,FC Porto B,Torreense
+16,2027-01-04,19:00,Vizela,Leixoes
+17,2027-01-08,21:15,Academica,SC Farense
+17,2027-01-09,12:00,FC Porto B,Benfica B
+17,2027-01-09,12:00,Torreense,AFS
+17,2027-01-10,12:00,Portimonense,Chaves
+17,2027-01-10,12:00,Tondela,Vizela
+17,2027-01-10,15:00,Amarante,Feirense
+17,2027-01-10,16:30,Leixoes,Lusitania FC
+17,2027-01-10,19:00,Sporting CP B,Felgueiras
+17,2027-01-11,19:00,Leiria,Penafiel
+18,2027-01-15,19:00,Torreense,SC Farense
+18,2027-01-16,12:00,Amarante,Tondela
+18,2027-01-16,15:00,Leixoes,Benfica B
+18,2027-01-17,12:00,Portimonense,Penafiel
+18,2027-01-17,15:00,Leiria,Vizela
+18,2027-01-17,16:30,Felgueiras,Feirense
+18,2027-01-17,19:00,Sporting CP B,AFS
+18,2027-01-18,19:00,Academica,Chaves
+18,2027-01-18,19:00,FC Porto B,Lusitania FC
+19,2027-01-24,17:00,AFS,Felgueiras
+19,2027-01-24,17:00,Benfica B,Leiria
+19,2027-01-24,17:00,Chaves,Sporting CP B
+19,2027-01-24,17:00,Feirense,Academica
+19,2027-01-24,17:00,Lusitania FC,Amarante
+19,2027-01-24,17:00,Penafiel,Torreense
+19,2027-01-24,17:00,SC Farense,FC Porto B
+19,2027-01-24,17:00,Tondela,Leixoes
+19,2027-01-24,17:00,Vizela,Portimonense
+20,2027-01-31,17:00,AFS,Chaves
+20,2027-01-31,17:00,Academica,Tondela
+20,2027-01-31,17:00,Amarante,Vizela
+20,2027-01-31,17:00,FC Porto B,Feirense
+20,2027-01-31,17:00,Felgueiras,SC Farense
+20,2027-01-31,17:00,Leiria,Leixoes
+20,2027-01-31,17:00,Portimonense,Benfica B
+20,2027-01-31,17:00,Sporting CP B,Penafiel
+20,2027-01-31,17:00,Torreense,Lusitania FC
+21,2027-02-07,17:00,Benfica B,Amarante
+21,2027-02-07,17:00,Chaves,Felgueiras
+21,2027-02-07,17:00,Feirense,AFS
+21,2027-02-07,17:00,Leixoes,Portimonense
+21,2027-02-07,17:00,Lusitania FC,Academica
+21,2027-02-07,17:00,Penafiel,FC Porto B
+21,2027-02-07,17:00,SC Farense,Sporting CP B
+21,2027-02-07,17:00,Tondela,Leiria
+21,2027-02-07,17:00,Vizela,Torreense
+22,2027-02-14,17:00,AFS,Lusitania FC
+22,2027-02-14,17:00,Academica,Penafiel
+22,2027-02-14,17:00,Amarante,Leixoes
+22,2027-02-14,17:00,Chaves,SC Farense
+22,2027-02-14,17:00,FC Porto B,Tondela
+22,2027-02-14,17:00,Felgueiras,Vizela
+22,2027-02-14,17:00,Portimonense,Leiria
+22,2027-02-14,17:00,Sporting CP B,Feirense
+22,2027-02-14,17:00,Torreense,Benfica B
+23,2027-02-21,17:00,Benfica B,Academica
+23,2027-02-21,17:00,Feirense,Chaves
+23,2027-02-21,17:00,Leiria,Amarante
+23,2027-02-21,17:00,Leixoes,Torreense
+23,2027-02-21,17:00,Lusitania FC,Sporting CP B
+23,2027-02-21,17:00,Penafiel,Felgueiras
+23,2027-02-21,17:00,SC Farense,AFS
+23,2027-02-21,17:00,Tondela,Portimonense
+23,2027-02-21,17:00,Vizela,FC Porto B
+24,2027-02-28,17:00,AFS,Penafiel
+24,2027-02-28,17:00,Academica,Leiria
+24,2027-02-28,17:00,Chaves,Lusitania FC
+24,2027-02-28,17:00,FC Porto B,Leixoes
+24,2027-02-28,17:00,Feirense,SC Farense
+24,2027-02-28,17:00,Felgueiras,Benfica B
+24,2027-02-28,17:00,Portimonense,Amarante
+24,2027-02-28,17:00,Sporting CP B,Vizela
+24,2027-02-28,17:00,Torreense,Tondela

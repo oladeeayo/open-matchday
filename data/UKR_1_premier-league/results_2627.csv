@@ -1,100 +1,102 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-07-31,,FK Zorya Luhansk,Kolos Kovalivka,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-01,,FC Kharkiv,Veres-Rivne,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-01,,Kryvbas,Karpaty Lviv,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-02,,Ch. Odesa,Polissya Zhytomyr,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-02,,Epitsentr,Obolon,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-03,,Bukovyna,LNZ Cherkasy,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-03,,Shakhtar Donetsk,Kudrivka,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Bukovyna,Obolon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Livyi Bereg,Kudrivka,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-09,,Epitsentr,Shakhtar Donetsk,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-09,,FK Zorya Luhansk,Kryvbas,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-09,,Veres-Rivne,Dyn. Kyiv,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-10,,Karpaty Lviv,LNZ Cherkasy,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-10,,Polissya Zhytomyr,FC Kharkiv,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-14,,Epitsentr,Veres-Rivne,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Karpaty Lviv,Bukovyna,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Kryvbas,Livyi Bereg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Kudrivka,Obolon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,,Dyn. Kyiv,Kolos Kovalivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,,FC Kharkiv,Shakhtar Donetsk,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,,LNZ Cherkasy,Ch. Odesa,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-17,,Polissya Zhytomyr,FK Zorya Luhansk,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-28,,Kolos Kovalivka,Obolon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-29,,Kudrivka,Epitsentr,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-29,,Livyi Bereg,Karpaty Lviv,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-29,,Shakhtar Donetsk,Polissya Zhytomyr,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-30,,Ch. Odesa,Kryvbas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-30,,LNZ Cherkasy,Veres-Rivne,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-31,,Bukovyna,Dyn. Kyiv,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-31,,FK Zorya Luhansk,FC Kharkiv,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-04,,Ch. Odesa,Livyi Bereg,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-04,,Polissya Zhytomyr,Kudrivka,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-05,,FC Kharkiv,Obolon,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-05,,Karpaty Lviv,Shakhtar Donetsk,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-05,,Kryvbas,Kolos Kovalivka,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-06,,Dyn. Kyiv,LNZ Cherkasy,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-06,,Epitsentr,Bukovyna,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-06,,Veres-Rivne,FK Zorya Luhansk,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-11,,Kolos Kovalivka,Karpaty Lviv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-12,,LNZ Cherkasy,Obolon,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-13,,Bukovyna,FK Zorya Luhansk,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-13,,Polissya Zhytomyr,Livyi Bereg,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-14,,Dyn. Kyiv,Epitsentr,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-14,,Shakhtar Donetsk,Ch. Odesa,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-18,,Ch. Odesa,Obolon,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-18,,Polissya Zhytomyr,Kryvbas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-19,,Epitsentr,Livyi Bereg,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-19,,FC Kharkiv,Bukovyna,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-19,,FK Zorya Luhansk,Dyn. Kyiv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-20,,Karpaty Lviv,Veres-Rivne,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-20,,Kudrivka,Kolos Kovalivka,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-20,,Shakhtar Donetsk,LNZ Cherkasy,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-03,,Veres-Rivne,Kudrivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-09,,Veres-Rivne,Shakhtar Donetsk,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-10,,Ch. Odesa,FC Kharkiv,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-10,,Kolos Kovalivka,Epitsentr,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-11,,Bukovyna,Polissya Zhytomyr,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-11,,Dyn. Kyiv,Karpaty Lviv,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-11,,LNZ Cherkasy,Kudrivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-12,,Livyi Bereg,FK Zorya Luhansk,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-16,,Obolon,Veres-Rivne,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-17,,FK Zorya Luhansk,Ch. Odesa,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-17,,Kudrivka,Bukovyna,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-17,,Shakhtar Donetsk,Kolos Kovalivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-18,,Karpaty Lviv,Epitsentr,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-18,,Kryvbas,LNZ Cherkasy,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-18,,Polissya Zhytomyr,Dyn. Kyiv,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-19,,FC Kharkiv,Livyi Bereg,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-23,,Dyn. Kyiv,Kudrivka,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-23,,Polissya Zhytomyr,Obolon,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-23,,Veres-Rivne,Kolos Kovalivka,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,,Epitsentr,FC Kharkiv,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,,Livyi Bereg,LNZ Cherkasy,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,,Shakhtar Donetsk,FK Zorya Luhansk,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-25,,Bukovyna,Kryvbas,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-25,,Ch. Odesa,Karpaty Lviv,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-30,,Shakhtar Donetsk,Obolon,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-31,,Veres-Rivne,Ch. Odesa,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-11-02,,FK Zorya Luhansk,Epitsentr,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-11-02,,Karpaty Lviv,Kudrivka,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-11-02,,Kryvbas,Dyn. Kyiv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-06,,Obolon,Livyi Bereg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-06,,Polissya Zhytomyr,Veres-Rivne,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-07,,Epitsentr,Kryvbas,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-07,,Kudrivka,Ch. Odesa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-08,,Bukovyna,Kolos Kovalivka,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-08,,FK Zorya Luhansk,LNZ Cherkasy,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-08,,Shakhtar Donetsk,Dyn. Kyiv,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-11-14,,Livyi Bereg,Bukovyna,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-20,,Shakhtar Donetsk,Livyi Bereg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-21,,Karpaty Lviv,FK Zorya Luhansk,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-21,,Kolos Kovalivka,FC Kharkiv,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-21,,Kryvbas,Kudrivka,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-22,,Dyn. Kyiv,Obolon,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-22,,Veres-Rivne,Bukovyna,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-23,,Ch. Odesa,Epitsentr,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-23,,LNZ Cherkasy,Polissya Zhytomyr,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-11-25,,Kryvbas,FC Kharkiv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-27,,Livyi Bereg,Kolos Kovalivka,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-07-31,16:00,FK Zorya Luhansk,Kolos Kovalivka,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-01,11:00,Kryvbas,Karpaty Lviv,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-01,13:30,FC Kharkiv,Veres-Rivne,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-02,11:00,Ch. Odesa,Polissya Zhytomyr,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-02,13:30,Epitsentr,Obolon,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-03,13:30,Bukovyna,LNZ Cherkasy,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-03,16:00,Shakhtar Donetsk,Kudrivka,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-08,13:30,Livyi Bereg,Kudrivka,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-08,16:00,Bukovyna,Obolon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-09,11:00,FK Zorya Luhansk,Kryvbas,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-09,13:30,Epitsentr,Shakhtar Donetsk,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-09,16:00,Veres-Rivne,Dyn. Kyiv,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-10,13:30,Polissya Zhytomyr,FC Kharkiv,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-10,16:00,Karpaty Lviv,LNZ Cherkasy,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-14,16:00,Epitsentr,Veres-Rivne,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,11:00,Kryvbas,Livyi Bereg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,13:30,Kudrivka,Obolon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,16:00,Karpaty Lviv,Bukovyna,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-16,11:00,LNZ Cherkasy,Ch. Odesa,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-16,13:30,FC Kharkiv,Shakhtar Donetsk,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-16,16:00,Dyn. Kyiv,Kolos Kovalivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-17,16:00,Polissya Zhytomyr,FK Zorya Luhansk,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-28,13:30,Kolos Kovalivka,Obolon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-29,11:00,Kudrivka,Epitsentr,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-29,13:30,Livyi Bereg,Karpaty Lviv,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-29,16:00,Shakhtar Donetsk,Polissya Zhytomyr,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-30,11:00,Ch. Odesa,Kryvbas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-30,13:30,LNZ Cherkasy,Veres-Rivne,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-31,11:00,FK Zorya Luhansk,FC Kharkiv,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-31,16:00,Bukovyna,Dyn. Kyiv,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-04,11:00,Ch. Odesa,Livyi Bereg,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-04,16:00,Polissya Zhytomyr,Kudrivka,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-05,11:00,FC Kharkiv,Obolon,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-05,11:00,Kryvbas,Kolos Kovalivka,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-05,16:00,Karpaty Lviv,Shakhtar Donetsk,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-06,11:00,Dyn. Kyiv,LNZ Cherkasy,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-06,13:30,Veres-Rivne,FK Zorya Luhansk,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-06,16:00,Epitsentr,Bukovyna,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-11,11:00,Kolos Kovalivka,Karpaty Lviv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-12,11:00,LNZ Cherkasy,Obolon,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-13,13:30,Polissya Zhytomyr,Livyi Bereg,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-13,16:00,Bukovyna,FK Zorya Luhansk,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-14,13:30,Dyn. Kyiv,Epitsentr,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-14,16:00,Shakhtar Donetsk,Ch. Odesa,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-18,11:00,Ch. Odesa,Obolon,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-18,13:30,Polissya Zhytomyr,Kryvbas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-19,11:00,FC Kharkiv,Bukovyna,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-19,13:30,FK Zorya Luhansk,Dyn. Kyiv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-19,16:00,Epitsentr,Livyi Bereg,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-20,11:00,Kudrivka,Kolos Kovalivka,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-20,13:30,Karpaty Lviv,Veres-Rivne,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-20,16:00,Shakhtar Donetsk,LNZ Cherkasy,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-03,11:00,Veres-Rivne,Kudrivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-09,13:30,Veres-Rivne,Shakhtar Donetsk,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-10,11:00,Ch. Odesa,FC Kharkiv,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-10,11:00,Kolos Kovalivka,Epitsentr,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-11,11:00,Dyn. Kyiv,Karpaty Lviv,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-11,11:00,LNZ Cherkasy,Kudrivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-11,16:00,Bukovyna,Polissya Zhytomyr,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-12,11:00,Livyi Bereg,FK Zorya Luhansk,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-16,11:00,Obolon,Veres-Rivne,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-17,11:00,FK Zorya Luhansk,Ch. Odesa,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-17,13:30,Kudrivka,Bukovyna,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-17,16:00,Shakhtar Donetsk,Kolos Kovalivka,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-18,11:00,Kryvbas,LNZ Cherkasy,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-18,11:00,Polissya Zhytomyr,Dyn. Kyiv,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-18,16:00,Karpaty Lviv,Epitsentr,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-19,11:00,FC Kharkiv,Livyi Bereg,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-23,11:00,Dyn. Kyiv,Kudrivka,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-23,11:00,Polissya Zhytomyr,Obolon,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-23,11:00,Veres-Rivne,Kolos Kovalivka,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-24,11:00,Epitsentr,FC Kharkiv,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-24,11:00,Livyi Bereg,LNZ Cherkasy,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-24,16:00,Shakhtar Donetsk,FK Zorya Luhansk,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-25,12:00,Bukovyna,Kryvbas,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-25,12:00,Ch. Odesa,Karpaty Lviv,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-30,17:00,Shakhtar Donetsk,Obolon,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-31,12:00,Veres-Rivne,Ch. Odesa,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-02,12:00,FK Zorya Luhansk,Epitsentr,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-02,12:00,Kryvbas,Dyn. Kyiv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-02,17:00,Karpaty Lviv,Kudrivka,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-06,12:00,Obolon,Livyi Bereg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-06,12:00,Polissya Zhytomyr,Veres-Rivne,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-07,12:00,Epitsentr,Kryvbas,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-07,12:00,Kudrivka,Ch. Odesa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-08,12:00,Bukovyna,Kolos Kovalivka,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-08,12:00,FK Zorya Luhansk,LNZ Cherkasy,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-08,17:00,Shakhtar Donetsk,Dyn. Kyiv,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-14,11:00,Livyi Bereg,Bukovyna,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-20,17:00,Shakhtar Donetsk,Livyi Bereg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-21,12:00,Kolos Kovalivka,FC Kharkiv,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-21,12:00,Kryvbas,Kudrivka,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-21,17:00,Karpaty Lviv,FK Zorya Luhansk,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-22,12:00,Dyn. Kyiv,Obolon,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-22,12:00,Veres-Rivne,Bukovyna,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-23,12:00,Ch. Odesa,Epitsentr,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-23,12:00,LNZ Cherkasy,Polissya Zhytomyr,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-25,12:00,Kryvbas,FC Kharkiv,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-27,12:00,Livyi Bereg,Kolos Kovalivka,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-28,12:00,Dyn. Kyiv,Ch. Odesa,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-28,12:00,Obolon,FK Zorya Luhansk,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -1,0 +1,11 @@
+gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,update_utc
+13,2026-12-05,12:00,Tondela,Penafiel,POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,2026-12-05T11:00:00Z,0,,,,,,2026-11-28T16:57:59Z
+13,2026-12-05,12:00,FC Porto B,Academica,POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,2026-12-05T11:00:00Z,0,,,,,,2026-11-28T16:57:59Z
+13,2026-12-04,19:00,Leixoes,Feirense,POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,2026-12-04T18:00:00Z,1,1.67,3.5,4.8,1.93,2.0,2026-11-28T16:57:59Z
+11,2026-12-02,21:15,Leiria,Sporting CP B,POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,2026-12-02T20:15:00Z,0,,,,,,2026-11-28T16:57:59Z
+11,2026-12-02,19:00,Benfica B,AFS,POR_20261202T1800_benfica_vs_afs,tQc4S6lg,2026-12-02T18:00:00Z,0,,,,,,2026-11-28T16:57:59Z
+12,2026-11-30,19:00,Academica,Torreense,POR_20261130T1800_academica_vs_torreense,IZ4XIgHd,2026-11-30T18:00:00Z,3,2.55,3.1,2.55,1.73,1.95,2026-11-28T16:57:59Z
+12,2026-11-29,15:00,Felgueiras,FC Porto B,POR_20261129T1400_fc-felgueiras_vs_fc-porto,UFZAFuS1,2026-11-29T14:00:00Z,3,1.8,3.25,4.0,1.91,2.1,2026-11-28T16:57:59Z
+12,2026-11-29,12:00,Penafiel,Benfica B,POR_20261129T1100_penafiel_vs_benfica,Umu4yNlL,2026-11-29T11:00:00Z,3,1.9,3.25,3.5,1.67,1.75,2026-11-28T16:57:59Z
+12,2026-11-28,19:00,Sporting CP B,Amarante,POR_20261128T1800_sporting-cp_vs_amarante-fc,QJQZV0Cr,2026-11-28T18:00:00Z,3,1.95,3.3,3.6,1.91,2.1,2026-11-28T16:57:59Z
+12,2026-11-28,19:00,Lusitania FC,Vizela,POR_20261128T1800_lusitania-fc_vs_vizela,MNydwqK8,2026-11-28T18:00:00Z,3,2.1,3.2,3.0,1.88,2.0,2026-11-28T16:57:59Z

@@ -82,6 +82,26 @@ after changing the registry (do not hand-edit).
 | `JPN_1_j1-league` | J1 League | Japan | ESPN | ❌ | current round |
 | `AUS_1_a-league` | A-Leagues | Australia | ESPN | ❌ | current round |
 | `CHN_1_super-league` | Chinese Super League | China | ESPN | ❌ | current round |
+| `SAU_1_pro-league` | Saudi Pro League | Saudi Arabia | ESPN | ❌ | current round |
+| `USA_2_usl-championship` | USL Championship | United States | ESPN | ❌ | current round |
+| `COL_1_primera-a` | Categoría Primera A | Colombia | ESPN | ❌ | current round |
+| `CHI_1_primera-division` | Primera División | Chile | ESPN | ❌ | current round |
+| `RSA_1_premiership` | South African Premiership | South Africa | ESPN | ❌ | current round |
+| `IND_1_super-league` | Indian Super League | India | ESPN | ❌ | current round |
+| `IRE_1_premier-division` | League of Ireland Premier Division | Ireland | Soccerway | ❌ | schedule page |
+| `ISL_1_besta-deild-karla` | Besta deild karla | Iceland | Soccerway | ❌ | schedule page |
+| `HUN_1_nb-i` | Nemzeti Bajnokság I | Hungary | Soccerway | ❌ | schedule page |
+| `BUL_1_efbet-liga` | efbet Liga | Bulgaria | Soccerway | ❌ | schedule page |
+| `MKD_1_1-mfl` | 1. MFL | North Macedonia | Soccerway | ❌ | schedule page |
+| `GRE_2_super-league-2` | Super League 2 | Greece | Soccerway | ❌ | schedule page |
+| `TUR_2_1-lig` | 1. Lig | Turkey | Soccerway | ❌ | schedule page |
+| `POR_2_liga-portugal-2` | Liga Portugal 2 | Portugal | Soccerway | ❌ | schedule page |
+| `BEL_2_challenger-pro-league` | Challenger Pro League | Belgium | Soccerway | ❌ | schedule page |
+| `EGY_1_premier-league` | Egyptian Premier League | Egypt | Soccerway | ❌ | schedule page |
+| `MAR_1_botola-pro` | Botola Pro | Morocco | Soccerway | ❌ | schedule page |
+| `KOR_1_k-league-1` | K League 1 | South Korea | Soccerway | ❌ | schedule page |
+| `THA_1_thai-league-1` | Thai League 1 | Thailand | Soccerway | ❌ | schedule page |
+| `IDN_1_liga-1` | Liga 1 | Indonesia | Soccerway | ❌ | schedule page |
 
 ## Goal-minute availability
 

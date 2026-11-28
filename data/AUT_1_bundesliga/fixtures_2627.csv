@@ -1,54 +1,53 @@
 gw,date,time,home,away
-14,2026-11-28,,A. Lustenau,SK Rapid
-14,2026-11-28,,Austria Vienna,Wolfsberger AC
-14,2026-11-29,,Ried,Hartberg
-14,2026-11-29,,Salzburg,LASK
-14,2026-11-29,,Sturm Graz,Tirol
-15,2026-12-04,,Altach,Salzburg
-15,2026-12-05,,Hartberg,Grazer AK
-15,2026-12-05,,SK Rapid,LASK
-15,2026-12-06,,Ried,Tirol
-15,2026-12-06,,Sturm Graz,Austria Vienna
-15,2026-12-06,,Wolfsberger AC,A. Lustenau
-16,2026-12-11,,A. Lustenau,Hartberg
-16,2026-12-12,,SK Rapid,Ried
-16,2026-12-12,,Tirol,Altach
-16,2026-12-13,,Grazer AK,Sturm Graz
-16,2026-12-13,,LASK,Austria Vienna
-16,2026-12-13,,Salzburg,Wolfsberger AC
-17,2027-01-23,,A. Lustenau,Salzburg
-17,2027-01-23,,Austria Vienna,Grazer AK
-17,2027-01-23,,Hartberg,SK Rapid
-17,2027-01-23,,Ried,Altach
-17,2027-01-23,,Sturm Graz,Wolfsberger AC
-17,2027-01-23,,Tirol,LASK
-18,2027-01-30,,Altach,A. Lustenau
-18,2027-01-30,,Grazer AK,Tirol
-18,2027-01-30,,LASK,Sturm Graz
-18,2027-01-30,,SK Rapid,Austria Vienna
-18,2027-01-30,,Salzburg,Ried
-18,2027-01-30,,Wolfsberger AC,Hartberg
-19,2027-02-06,,A. Lustenau,Sturm Graz
-19,2027-02-06,,Austria Vienna,Altach
-19,2027-02-06,,Grazer AK,Ried
-19,2027-02-06,,Hartberg,Salzburg
-19,2027-02-06,,LASK,Wolfsberger AC
-19,2027-02-06,,Tirol,SK Rapid
-20,2027-02-13,,Altach,LASK
-20,2027-02-13,,Austria Vienna,Hartberg
-20,2027-02-13,,Ried,A. Lustenau
-20,2027-02-13,,Salzburg,Tirol
-20,2027-02-13,,Sturm Graz,SK Rapid
-20,2027-02-13,,Wolfsberger AC,Grazer AK
-21,2027-02-20,,A. Lustenau,Austria Vienna
-21,2027-02-20,,Grazer AK,LASK
-21,2027-02-20,,Hartberg,Tirol
-21,2027-02-20,,Ried,Sturm Graz
-21,2027-02-20,,SK Rapid,Salzburg
-21,2027-02-20,,Wolfsberger AC,Altach
-22,2027-02-27,,Altach,SK Rapid
-22,2027-02-27,,Austria Vienna,Ried
-22,2027-02-27,,LASK,A. Lustenau
-22,2027-02-27,,Salzburg,Grazer AK
-22,2027-02-27,,Sturm Graz,Hartberg
-22,2027-02-27,,Tirol,Wolfsberger AC
+14,2026-11-28,19:30,A. Lustenau,SK Rapid
+14,2026-11-29,14:30,Ried,Hartberg
+14,2026-11-29,14:30,Sturm Graz,Tirol
+14,2026-11-29,17:00,Salzburg,LASK
+15,2026-12-04,19:30,Altach,Salzburg
+15,2026-12-05,17:00,Hartberg,Grazer AK
+15,2026-12-05,19:30,SK Rapid,LASK
+15,2026-12-06,14:30,Ried,Tirol
+15,2026-12-06,14:30,Wolfsberger AC,A. Lustenau
+15,2026-12-06,17:00,Sturm Graz,Austria Vienna
+16,2026-12-11,19:30,A. Lustenau,Hartberg
+16,2026-12-12,17:00,Tirol,Altach
+16,2026-12-12,19:30,SK Rapid,Ried
+16,2026-12-13,14:30,Grazer AK,Sturm Graz
+16,2026-12-13,14:30,Salzburg,Wolfsberger AC
+16,2026-12-13,17:00,LASK,Austria Vienna
+17,2027-01-23,17:00,A. Lustenau,Salzburg
+17,2027-01-23,17:00,Austria Vienna,Grazer AK
+17,2027-01-23,17:00,Hartberg,SK Rapid
+17,2027-01-23,17:00,Ried,Altach
+17,2027-01-23,17:00,Sturm Graz,Wolfsberger AC
+17,2027-01-23,17:00,Tirol,LASK
+18,2027-01-30,17:00,Altach,A. Lustenau
+18,2027-01-30,17:00,Grazer AK,Tirol
+18,2027-01-30,17:00,LASK,Sturm Graz
+18,2027-01-30,17:00,SK Rapid,Austria Vienna
+18,2027-01-30,17:00,Salzburg,Ried
+18,2027-01-30,17:00,Wolfsberger AC,Hartberg
+19,2027-02-06,17:00,A. Lustenau,Sturm Graz
+19,2027-02-06,17:00,Austria Vienna,Altach
+19,2027-02-06,17:00,Grazer AK,Ried
+19,2027-02-06,17:00,Hartberg,Salzburg
+19,2027-02-06,17:00,LASK,Wolfsberger AC
+19,2027-02-06,17:00,Tirol,SK Rapid
+20,2027-02-13,17:00,Altach,LASK
+20,2027-02-13,17:00,Austria Vienna,Hartberg
+20,2027-02-13,17:00,Ried,A. Lustenau
+20,2027-02-13,17:00,Salzburg,Tirol
+20,2027-02-13,17:00,Sturm Graz,SK Rapid
+20,2027-02-13,17:00,Wolfsberger AC,Grazer AK
+21,2027-02-20,17:00,A. Lustenau,Austria Vienna
+21,2027-02-20,17:00,Grazer AK,LASK
+21,2027-02-20,17:00,Hartberg,Tirol
+21,2027-02-20,17:00,Ried,Sturm Graz
+21,2027-02-20,17:00,SK Rapid,Salzburg
+21,2027-02-20,17:00,Wolfsberger AC,Altach
+22,2027-02-27,17:00,Altach,SK Rapid
+22,2027-02-27,17:00,Austria Vienna,Ried
+22,2027-02-27,17:00,LASK,A. Lustenau
+22,2027-02-27,17:00,Salzburg,Grazer AK
+22,2027-02-27,17:00,Sturm Graz,Hartberg
+22,2027-02-27,17:00,Tirol,Wolfsberger AC

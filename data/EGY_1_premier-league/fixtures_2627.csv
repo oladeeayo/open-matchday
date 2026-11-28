@@ -1,0 +1,101 @@
+gw,date,time,home,away
+10,2026-12-08,16:00,El Gaish,Wadi Degla
+10,2026-12-08,16:00,National Bank Egypt,El Gouna
+10,2026-12-08,19:00,Al Ittihad,Enppi
+10,2026-12-08,19:00,Ceramica Cleopatra,Arab Contractors
+10,2026-12-09,16:00,Petrojet,Pyramids
+10,2026-12-09,19:00,Modern Sport,Al Qanah
+10,2026-12-09,19:00,Zamalek,Al Masry
+10,2026-12-10,16:00,Asyut Petroleum,ZED
+10,2026-12-10,19:00,Abu Qir Semad,Smouha
+10,2026-12-10,19:00,Ghazl El Mahallah,Al Ahly
+11,2026-12-14,16:00,Smouha,Zamalek
+11,2026-12-14,16:00,ZED,Petrojet
+11,2026-12-14,19:00,Al Ahly,Asyut Petroleum
+11,2026-12-14,19:00,Pyramids,National Bank Egypt
+11,2026-12-15,16:00,El Gouna,Abu Qir Semad
+11,2026-12-15,19:00,Al Qanah,Al Ittihad
+11,2026-12-15,19:00,Wadi Degla,Ceramica Cleopatra
+11,2026-12-16,16:00,Arab Contractors,Modern Sport
+11,2026-12-16,19:00,Al Masry,Ghazl El Mahallah
+11,2026-12-16,19:00,Enppi,El Gaish
+12,2026-12-22,16:00,Abu Qir Semad,Wadi Degla
+12,2026-12-22,16:00,Asyut Petroleum,Enppi
+12,2026-12-22,16:00,National Bank Egypt,Al Qanah
+12,2026-12-22,19:00,Ghazl El Mahallah,Arab Contractors
+12,2026-12-23,16:00,Al Masry,El Gouna
+12,2026-12-23,19:00,Smouha,Pyramids
+12,2026-12-23,19:00,Zamalek,El Gaish
+12,2026-12-24,16:00,Al Ittihad,ZED
+12,2026-12-24,19:00,Ceramica Cleopatra,Al Ahly
+12,2026-12-24,19:00,Petrojet,Modern Sport
+13,2026-12-27,16:00,Arab Contractors,Abu Qir Semad
+13,2026-12-27,16:00,El Gouna,Ghazl El Mahallah
+13,2026-12-27,19:00,Enppi,National Bank Egypt
+13,2026-12-27,19:00,Modern Sport,Al Masry
+13,2026-12-28,16:00,ZED,Smouha
+13,2026-12-28,19:00,Pyramids,Zamalek
+13,2026-12-29,16:00,Al Qanah,Petrojet
+13,2026-12-29,16:00,Wadi Degla,Asyut Petroleum
+13,2026-12-29,19:00,Al Ahly,Al Ittihad
+13,2026-12-29,19:00,El Gaish,Ceramica Cleopatra
+14,2027-01-04,16:00,Pyramids,Arab Contractors
+14,2027-01-04,19:00,Smouha,Modern Sport
+14,2027-01-04,19:00,Zamalek,Wadi Degla
+14,2027-01-05,16:00,El Gouna,Al Ahly
+14,2027-01-05,19:00,Ghazl El Mahallah,ZED
+14,2027-01-05,19:00,Petrojet,Enppi
+14,2027-01-06,16:00,Abu Qir Semad,Al Qanah
+14,2027-01-06,16:00,Asyut Petroleum,El Gaish
+14,2027-01-06,19:00,Al Masry,Ceramica Cleopatra
+14,2027-01-06,19:00,National Bank Egypt,Al Ittihad
+15,2027-01-26,16:00,Ceramica Cleopatra,Asyut Petroleum
+15,2027-01-26,16:00,Modern Sport,Abu Qir Semad
+15,2027-01-26,19:00,Al Ittihad,Smouha
+15,2027-01-26,19:00,Wadi Degla,Ghazl El Mahallah
+15,2027-01-27,16:00,El Gaish,El Gouna
+15,2027-01-27,16:00,Enppi,Al Masry
+15,2027-01-27,19:00,Al Qanah,Pyramids
+15,2027-01-27,19:00,ZED,Zamalek
+15,2027-01-28,16:00,Arab Contractors,National Bank Egypt
+15,2027-01-28,19:00,Al Ahly,Petrojet
+16,2027-01-30,16:00,Smouha,Wadi Degla
+16,2027-01-30,19:00,Abu Qir Semad,Ceramica Cleopatra
+16,2027-01-31,16:00,El Gouna,Enppi
+16,2027-01-31,16:00,Zamalek,Modern Sport
+16,2027-01-31,19:00,Al Masry,ZED
+16,2027-01-31,19:00,Pyramids,Al Ittihad
+16,2027-02-01,16:00,Asyut Petroleum,Al Qanah
+16,2027-02-01,16:00,Petrojet,Arab Contractors
+16,2027-02-01,19:00,Ghazl El Mahallah,El Gaish
+16,2027-02-01,19:00,National Bank Egypt,Al Ahly
+17,2027-02-04,16:00,Enppi,Smouha
+17,2027-02-04,19:00,Modern Sport,Pyramids
+17,2027-02-05,16:00,Al Ittihad,Petrojet
+17,2027-02-05,16:00,Wadi Degla,El Gouna
+17,2027-02-05,19:00,Ceramica Cleopatra,Zamalek
+17,2027-02-05,19:00,ZED,National Bank Egypt
+17,2027-02-06,16:00,Al Qanah,Ghazl El Mahallah
+17,2027-02-06,16:00,Arab Contractors,Asyut Petroleum
+17,2027-02-06,19:00,Al Ahly,Al Masry
+17,2027-02-06,19:00,El Gaish,Abu Qir Semad
+18,2027-02-10,20:30,El Gouna,ZED
+18,2027-02-10,20:30,National Bank Egypt,Modern Sport
+18,2027-02-10,20:30,Pyramids,Asyut Petroleum
+18,2027-02-11,20:30,Abu Qir Semad,Petrojet
+18,2027-02-11,20:30,Ghazl El Mahallah,Ceramica Cleopatra
+18,2027-02-11,20:30,Smouha,Al Qanah
+18,2027-02-11,20:30,Zamalek,Enppi
+18,2027-02-12,20:30,Al Ahly,El Gaish
+18,2027-02-12,20:30,Al Ittihad,Arab Contractors
+18,2027-02-12,20:30,Al Masry,Wadi Degla
+19,2027-02-18,20:30,Al Qanah,Zamalek
+19,2027-02-18,20:30,Asyut Petroleum,Ghazl El Mahallah
+19,2027-02-18,20:30,ZED,Pyramids
+19,2027-02-19,20:30,Ceramica Cleopatra,El Gouna
+19,2027-02-19,20:30,Petrojet,National Bank Egypt
+19,2027-02-19,20:30,Wadi Degla,Al Ahly
+19,2027-02-20,20:30,Arab Contractors,Smouha
+19,2027-02-20,20:30,El Gaish,Al Masry
+19,2027-02-20,20:30,Enppi,Abu Qir Semad
+19,2027-02-20,20:30,Modern Sport,Al Ittihad

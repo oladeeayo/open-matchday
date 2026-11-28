@@ -1,104 +1,105 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-4,2026-08-09,,Petrolul,Otelul,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-09,,Univ. Craiova,FC Arges,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-10,,FC Botosani,Corvinul,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-10,,Sepsi Sf. Gheorghe,FCSB,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-14,,FC Arges,Farul Constanta,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-14,,FC Voluntari,Petrolul,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-15,,Csikszereda M. Ciuc,Sepsi Sf. Gheorghe,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-15,,FC Rapid Bucuresti,Dinamo Bucuresti,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-16,,Corvinul,CFR Cluj,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-16,,Otelul,Univ. Craiova,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-17,,FCSB,FC Botosani,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-17,,U. Cluj,UTA Arad,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-21,,Petrolul,FC Rapid Bucuresti,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-22,,Dinamo Bucuresti,U. Cluj,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-22,,UTA Arad,Corvinul,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-23,,CFR Cluj,FCSB,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-23,,Sepsi Sf. Gheorghe,Farul Constanta,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-23,,Univ. Craiova,FC Voluntari,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-24,,FC Botosani,Csikszereda M. Ciuc,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-24,,Otelul,FC Arges,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-28,,FC Voluntari,Otelul,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-28,,U. Cluj,Petrolul,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-29,,Corvinul,Dinamo Bucuresti,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-29,,Csikszereda M. Ciuc,CFR Cluj,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-29,,FC Arges,Sepsi Sf. Gheorghe,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-30,,FCSB,UTA Arad,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-30,,Farul Constanta,FC Botosani,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-08-31,,FC Rapid Bucuresti,Univ. Craiova,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-04,,CFR Cluj,Farul Constanta,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-05,,Dinamo Bucuresti,FCSB,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-05,,FC Botosani,Sepsi Sf. Gheorghe,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-05,,UTA Arad,Csikszereda M. Ciuc,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-06,,Otelul,FC Rapid Bucuresti,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-06,,Petrolul,Corvinul,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-07,,FC Voluntari,FC Arges,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-07,,Univ. Craiova,U. Cluj,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-11,,Csikszereda M. Ciuc,Dinamo Bucuresti,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-11,,Farul Constanta,UTA Arad,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,,FC Rapid Bucuresti,FC Voluntari,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,,Sepsi Sf. Gheorghe,CFR Cluj,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-13,,Corvinul,Univ. Craiova,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-13,,FC Arges,FC Botosani,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-14,,FCSB,Petrolul,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-14,,U. Cluj,Otelul,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-18,,FC Rapid Bucuresti,FC Arges,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-18,,UTA Arad,Sepsi Sf. Gheorghe,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-19,,CFR Cluj,FC Botosani,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-19,,Univ. Craiova,FCSB,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-20,,Dinamo Bucuresti,Farul Constanta,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-20,,FC Voluntari,U. Cluj,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-21,,Otelul,Corvinul,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-09-21,,Petrolul,Csikszereda M. Ciuc,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-08,,CFR Cluj,U. Cluj,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-09,,Corvinul,FC Voluntari,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-09,,Sepsi Sf. Gheorghe,Dinamo Bucuresti,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,FC Botosani,UTA Arad,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-10,,FCSB,Otelul,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-11,,Csikszereda M. Ciuc,Univ. Craiova,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-11,,Farul Constanta,Petrolul,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-12,,FC Arges,CFR Cluj,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-12,,U. Cluj,FC Rapid Bucuresti,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-16,,Dinamo Bucuresti,FC Botosani,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-16,,Otelul,Csikszereda M. Ciuc,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-17,,FC Rapid Bucuresti,Corvinul,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-17,,Petrolul,Sepsi Sf. Gheorghe,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-18,,UTA Arad,CFR Cluj,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-18,,Univ. Craiova,Farul Constanta,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-19,,FC Voluntari,FCSB,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-19,,U. Cluj,FC Arges,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-23,,Corvinul,U. Cluj,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-23,,FC Botosani,Petrolul,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,Csikszereda M. Ciuc,FC Voluntari,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,FC Arges,UTA Arad,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,,FCSB,FC Rapid Bucuresti,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-25,,CFR Cluj,Dinamo Bucuresti,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-25,,Farul Constanta,Otelul,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-26,,Sepsi Sf. Gheorghe,Univ. Craiova,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-10-30,,FC Rapid Bucuresti,Csikszereda M. Ciuc,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-10-31,,Corvinul,FC Arges,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-10-31,,Petrolul,CFR Cluj,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-01,,Dinamo Bucuresti,UTA Arad,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-01,,Otelul,Sepsi Sf. Gheorghe,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-01,,Univ. Craiova,FC Botosani,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-02,,FC Voluntari,Farul Constanta,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-02,,U. Cluj,FCSB,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-06,,FC Arges,Dinamo Bucuresti,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-06,,UTA Arad,Petrolul,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-07,,Csikszereda M. Ciuc,U. Cluj,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-07,,FCSB,Corvinul,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-07,,Farul Constanta,FC Rapid Bucuresti,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-08,,CFR Cluj,Univ. Craiova,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-08,,Sepsi Sf. Gheorghe,FC Voluntari,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-09,,FC Botosani,Otelul,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-20,,FC Botosani,FC Voluntari,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-20,,Farul Constanta,U. Cluj,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-21,,CFR Cluj,Otelul,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-21,,Csikszereda M. Ciuc,Corvinul,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-21,,Dinamo Bucuresti,Petrolul,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-22,,FC Arges,FCSB,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-22,,UTA Arad,Univ. Craiova,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-23,,Sepsi Sf. Gheorghe,FC Rapid Bucuresti,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-11-27,,Petrolul,FC Arges,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-11-27,,U. Cluj,Sepsi Sf. Gheorghe,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-09,16:30,Petrolul,Otelul,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-09,19:30,Univ. Craiova,FC Arges,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-10,16:30,FC Botosani,Corvinul,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-10,19:30,Sepsi Sf. Gheorghe,FCSB,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-14,16:30,FC Voluntari,Petrolul,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-14,19:30,FC Arges,Farul Constanta,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-15,16:30,Csikszereda M. Ciuc,Sepsi Sf. Gheorghe,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-15,19:30,FC Rapid Bucuresti,Dinamo Bucuresti,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-16,16:30,Otelul,Univ. Craiova,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-16,19:30,Corvinul,CFR Cluj,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-17,16:30,U. Cluj,UTA Arad,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-17,19:30,FCSB,FC Botosani,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-21,18:30,Petrolul,FC Rapid Bucuresti,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-22,16:30,UTA Arad,Corvinul,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-22,19:30,Dinamo Bucuresti,U. Cluj,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-23,14:00,Sepsi Sf. Gheorghe,Farul Constanta,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-23,16:30,Univ. Craiova,FC Voluntari,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-23,19:30,CFR Cluj,FCSB,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-24,16:30,FC Botosani,Csikszereda M. Ciuc,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-24,19:30,Otelul,FC Arges,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-28,16:00,FC Voluntari,Otelul,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-28,19:00,U. Cluj,Petrolul,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-29,14:00,Csikszereda M. Ciuc,CFR Cluj,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-29,16:30,FC Arges,Sepsi Sf. Gheorghe,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-29,19:30,Corvinul,Dinamo Bucuresti,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-30,14:00,Farul Constanta,FC Botosani,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-30,19:00,FCSB,UTA Arad,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-08-31,18:30,FC Rapid Bucuresti,Univ. Craiova,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-04,18:30,CFR Cluj,Farul Constanta,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-05,13:00,FC Botosani,Sepsi Sf. Gheorghe,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-05,15:30,UTA Arad,Csikszereda M. Ciuc,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-05,18:30,Dinamo Bucuresti,FCSB,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-06,13:00,Petrolul,Corvinul,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-06,18:30,Otelul,FC Rapid Bucuresti,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-07,15:30,FC Voluntari,FC Arges,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-07,18:30,Univ. Craiova,U. Cluj,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-11,16:00,Farul Constanta,UTA Arad,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-11,19:00,Csikszereda M. Ciuc,Dinamo Bucuresti,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-12,16:30,Sepsi Sf. Gheorghe,CFR Cluj,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-12,19:30,FC Rapid Bucuresti,FC Voluntari,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-13,13:00,FC Arges,FC Botosani,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-13,18:30,Corvinul,Univ. Craiova,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-14,16:00,U. Cluj,Otelul,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-14,19:00,FCSB,Petrolul,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-18,16:00,UTA Arad,Sepsi Sf. Gheorghe,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-18,19:00,FC Rapid Bucuresti,FC Arges,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-19,15:30,CFR Cluj,FC Botosani,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-19,18:30,Univ. Craiova,FCSB,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-20,12:00,FC Voluntari,U. Cluj,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-20,18:30,Dinamo Bucuresti,Farul Constanta,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-21,16:00,Otelul,Corvinul,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-09-21,19:00,Petrolul,Csikszereda M. Ciuc,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-08,18:30,CFR Cluj,U. Cluj,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-09,16:00,Corvinul,FC Voluntari,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-09,19:00,Sepsi Sf. Gheorghe,Dinamo Bucuresti,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,15:15,FC Botosani,UTA Arad,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-10,19:30,FCSB,Otelul,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-11,16:00,Csikszereda M. Ciuc,Univ. Craiova,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-11,19:00,Farul Constanta,Petrolul,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-12,16:00,FC Arges,CFR Cluj,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-12,19:00,U. Cluj,FC Rapid Bucuresti,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-16,16:00,Otelul,Csikszereda M. Ciuc,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-16,19:00,Dinamo Bucuresti,FC Botosani,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-17,15:15,Petrolul,Sepsi Sf. Gheorghe,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-17,19:30,FC Rapid Bucuresti,Corvinul,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-18,16:15,UTA Arad,CFR Cluj,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-18,19:00,Univ. Craiova,Farul Constanta,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-19,16:00,U. Cluj,FC Arges,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-19,19:00,FC Voluntari,FCSB,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-23,16:00,FC Botosani,Petrolul,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-23,19:00,Corvinul,U. Cluj,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-24,13:30,Csikszereda M. Ciuc,FC Voluntari,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-24,16:00,FC Arges,UTA Arad,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-24,19:00,FCSB,FC Rapid Bucuresti,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-25,15:00,Farul Constanta,Otelul,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-25,18:00,CFR Cluj,Dinamo Bucuresti,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-26,19:00,Sepsi Sf. Gheorghe,Univ. Craiova,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-10-30,19:30,FC Rapid Bucuresti,Csikszereda M. Ciuc,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-10-31,15:00,Corvinul,FC Arges,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-10-31,18:00,Petrolul,CFR Cluj,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-01,14:00,Otelul,Sepsi Sf. Gheorghe,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-01,16:30,Univ. Craiova,FC Botosani,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-01,19:30,Dinamo Bucuresti,UTA Arad,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-02,16:30,FC Voluntari,Farul Constanta,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-02,19:30,U. Cluj,FCSB,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-06,16:30,UTA Arad,Petrolul,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-06,19:30,FC Arges,Dinamo Bucuresti,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-07,14:00,Csikszereda M. Ciuc,U. Cluj,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-07,16:30,Farul Constanta,FC Rapid Bucuresti,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-07,19:30,FCSB,Corvinul,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-08,15:00,Sepsi Sf. Gheorghe,FC Voluntari,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-08,18:00,CFR Cluj,Univ. Craiova,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-09,19:00,FC Botosani,Otelul,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-20,16:30,FC Botosani,FC Voluntari,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-20,19:30,Farul Constanta,U. Cluj,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-21,14:00,Csikszereda M. Ciuc,Corvinul,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-21,16:30,CFR Cluj,Otelul,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-21,19:30,Dinamo Bucuresti,Petrolul,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-22,16:30,UTA Arad,Univ. Craiova,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-22,19:30,FC Arges,FCSB,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-23,19:00,Sepsi Sf. Gheorghe,FC Rapid Bucuresti,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-27,16:30,U. Cluj,Sepsi Sf. Gheorghe,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-27,19:30,Petrolul,FC Arges,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-28,13:30,FC Voluntari,CFR Cluj,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway

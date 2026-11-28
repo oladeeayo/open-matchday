@@ -1,0 +1,113 @@
+gw,date,time,home,away
+15,2026-11-28,19:15,Kisvarda,Nyiregyhaza
+15,2026-11-29,14:15,Ferencvaros,Zalaegerszegi
+15,2026-11-29,16:30,Paks,Puskas Academy
+5,2026-12-03,17:45,Ferencvaros,Honved
+16,2026-12-05,14:30,Debrecen,Kisvarda
+16,2026-12-05,17:00,Ujpest,Paks
+16,2026-12-05,19:15,Nyiregyhaza,MTK Budapest
+16,2026-12-06,14:15,Zalaegerszegi,Gyor
+16,2026-12-06,16:30,Puskas Academy,Vasas
+16,2026-12-06,19:00,Honved,Ferencvaros
+17,2026-12-12,14:30,Paks,Nyiregyhaza
+17,2026-12-12,17:00,Gyor,Kisvarda
+17,2026-12-12,19:30,Vasas,Ujpest
+17,2026-12-13,13:15,Zalaegerszegi,Honved
+17,2026-12-13,15:45,MTK Budapest,Debrecen
+17,2026-12-14,19:30,Ferencvaros,Puskas Academy
+18,2026-12-19,13:30,Nyiregyhaza,Vasas
+18,2026-12-19,16:00,Debrecen,Paks
+18,2026-12-19,18:30,Ujpest,Ferencvaros
+18,2026-12-20,13:00,Honved,Gyor
+18,2026-12-20,15:15,Kisvarda,MTK Budapest
+18,2026-12-20,17:30,Puskas Academy,Zalaegerszegi
+19,2027-01-30,17:00,Ferencvaros,Nyiregyhaza
+19,2027-01-30,17:00,Gyor,MTK Budapest
+19,2027-01-30,17:00,Honved,Puskas Academy
+19,2027-01-30,17:00,Paks,Kisvarda
+19,2027-01-30,17:00,Vasas,Debrecen
+19,2027-01-30,17:00,Zalaegerszegi,Ujpest
+20,2027-02-06,17:00,Debrecen,Ferencvaros
+20,2027-02-06,17:00,Kisvarda,Vasas
+20,2027-02-06,17:00,MTK Budapest,Paks
+20,2027-02-06,17:00,Nyiregyhaza,Zalaegerszegi
+20,2027-02-06,17:00,Puskas Academy,Gyor
+20,2027-02-06,17:00,Ujpest,Honved
+21,2027-02-13,17:00,Ferencvaros,Kisvarda
+21,2027-02-13,17:00,Gyor,Paks
+21,2027-02-13,17:00,Honved,Nyiregyhaza
+21,2027-02-13,17:00,Puskas Academy,Ujpest
+21,2027-02-13,17:00,Vasas,MTK Budapest
+21,2027-02-13,17:00,Zalaegerszegi,Debrecen
+22,2027-02-20,17:00,Debrecen,Honved
+22,2027-02-20,17:00,Kisvarda,Zalaegerszegi
+22,2027-02-20,17:00,MTK Budapest,Ferencvaros
+22,2027-02-20,17:00,Nyiregyhaza,Puskas Academy
+22,2027-02-20,17:00,Paks,Vasas
+22,2027-02-20,17:00,Ujpest,Gyor
+23,2027-02-27,17:00,Debrecen,Puskas Academy
+23,2027-02-27,17:00,Kisvarda,Honved
+23,2027-02-27,17:00,MTK Budapest,Zalaegerszegi
+23,2027-02-27,17:00,Nyiregyhaza,Ujpest
+23,2027-02-27,17:00,Paks,Ferencvaros
+23,2027-02-27,17:00,Vasas,Gyor
+24,2027-03-06,17:00,Ferencvaros,Vasas
+24,2027-03-06,17:00,Gyor,Nyiregyhaza
+24,2027-03-06,17:00,Honved,MTK Budapest
+24,2027-03-06,17:00,Puskas Academy,Kisvarda
+24,2027-03-06,17:00,Ujpest,Debrecen
+24,2027-03-06,17:00,Zalaegerszegi,Paks
+25,2027-03-13,17:00,Debrecen,Nyiregyhaza
+25,2027-03-13,17:00,Gyor,Ferencvaros
+25,2027-03-13,17:00,Kisvarda,Ujpest
+25,2027-03-13,17:00,MTK Budapest,Puskas Academy
+25,2027-03-13,17:00,Paks,Honved
+25,2027-03-13,17:00,Vasas,Zalaegerszegi
+26,2027-03-20,17:00,Debrecen,Gyor
+26,2027-03-20,17:00,Honved,Vasas
+26,2027-03-20,17:00,Nyiregyhaza,Kisvarda
+26,2027-03-20,17:00,Puskas Academy,Paks
+26,2027-03-20,17:00,Ujpest,MTK Budapest
+26,2027-03-20,17:00,Zalaegerszegi,Ferencvaros
+27,2027-04-03,16:00,Ferencvaros,Honved
+27,2027-04-03,16:00,Gyor,Zalaegerszegi
+27,2027-04-03,16:00,Kisvarda,Debrecen
+27,2027-04-03,16:00,MTK Budapest,Nyiregyhaza
+27,2027-04-03,16:00,Paks,Ujpest
+27,2027-04-03,16:00,Vasas,Puskas Academy
+28,2027-04-10,16:00,Debrecen,MTK Budapest
+28,2027-04-10,16:00,Honved,Zalaegerszegi
+28,2027-04-10,16:00,Kisvarda,Gyor
+28,2027-04-10,16:00,Nyiregyhaza,Paks
+28,2027-04-10,16:00,Puskas Academy,Ferencvaros
+28,2027-04-10,16:00,Ujpest,Vasas
+29,2027-04-17,16:00,Ferencvaros,Ujpest
+29,2027-04-17,16:00,Gyor,Honved
+29,2027-04-17,16:00,MTK Budapest,Kisvarda
+29,2027-04-17,16:00,Paks,Debrecen
+29,2027-04-17,16:00,Vasas,Nyiregyhaza
+29,2027-04-17,16:00,Zalaegerszegi,Puskas Academy
+30,2027-04-24,16:00,Debrecen,Vasas
+30,2027-04-24,16:00,Kisvarda,Paks
+30,2027-04-24,16:00,MTK Budapest,Gyor
+30,2027-04-24,16:00,Nyiregyhaza,Ferencvaros
+30,2027-04-24,16:00,Puskas Academy,Honved
+30,2027-04-24,16:00,Ujpest,Zalaegerszegi
+31,2027-05-01,16:00,Ferencvaros,Debrecen
+31,2027-05-01,16:00,Gyor,Puskas Academy
+31,2027-05-01,16:00,Honved,Ujpest
+31,2027-05-01,16:00,Paks,MTK Budapest
+31,2027-05-01,16:00,Vasas,Kisvarda
+31,2027-05-01,16:00,Zalaegerszegi,Nyiregyhaza
+32,2027-05-15,16:00,Debrecen,Zalaegerszegi
+32,2027-05-15,16:00,Kisvarda,Ferencvaros
+32,2027-05-15,16:00,MTK Budapest,Vasas
+32,2027-05-15,16:00,Nyiregyhaza,Honved
+32,2027-05-15,16:00,Paks,Gyor
+32,2027-05-15,16:00,Ujpest,Puskas Academy
+33,2027-05-22,16:00,Ferencvaros,MTK Budapest
+33,2027-05-22,16:00,Gyor,Ujpest
+33,2027-05-22,16:00,Honved,Debrecen
+33,2027-05-22,16:00,Puskas Academy,Nyiregyhaza
+33,2027-05-22,16:00,Vasas,Paks
+33,2027-05-22,16:00,Zalaegerszegi,Kisvarda

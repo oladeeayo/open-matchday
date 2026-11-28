@@ -1,80 +1,80 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-07-31,,LASK,Grazer AK,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-01,,Salzburg,Hartberg,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-01,,Tirol,Sturm Graz,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-02,,A. Lustenau,Ried,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-02,,SK Rapid,Altach,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-02,,Wolfsberger AC,Austria Vienna,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-07,,Altach,Tirol,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Grazer AK,A. Lustenau,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-08,,Hartberg,Sturm Graz,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-09,,Austria Vienna,LASK,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-09,,Ried,SK Rapid,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-09,,Wolfsberger AC,Salzburg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-14,,LASK,Ried,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,A. Lustenau,Wolfsberger AC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,,Sturm Graz,Altach,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,,Hartberg,Austria Vienna,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,,SK Rapid,Grazer AK,8,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,,Tirol,Salzburg,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,,Ried,Grazer AK,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-22,,Altach,Hartberg,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-22,,Sturm Graz,A. Lustenau,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-28,,A. Lustenau,Tirol,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-29,,Grazer AK,Wolfsberger AC,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-29,,LASK,Altach,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-30,,Hartberg,Ried,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-30,,SK Rapid,Sturm Graz,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-30,,Salzburg,Austria Vienna,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-01,,Wolfsberger AC,LASK,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-02,,Austria Vienna,Tirol,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-02,,Salzburg,SK Rapid,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-11,,Ried,Salzburg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-12,,Altach,Grazer AK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-12,,Wolfsberger AC,SK Rapid,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-13,,Austria Vienna,A. Lustenau,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-13,,Sturm Graz,LASK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-13,,Tirol,Hartberg,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-18,,SK Rapid,Tirol,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-19,,A. Lustenau,Altach,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-19,,Grazer AK,Austria Vienna,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-20,,Hartberg,LASK,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-20,,Ried,Wolfsberger AC,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-20,,Salzburg,Sturm Graz,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-10,,Austria Vienna,Sturm Graz,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-10,,Grazer AK,Salzburg,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-10,,Tirol,Ried,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-11,,Altach,Wolfsberger AC,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-11,,Hartberg,A. Lustenau,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-11,,LASK,SK Rapid,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-16,,SK Rapid,Hartberg,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-17,,A. Lustenau,LASK,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-17,,Ried,Austria Vienna,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-18,,Salzburg,Altach,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-18,,Sturm Graz,Grazer AK,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-18,,Wolfsberger AC,Tirol,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-23,,Altach,Austria Vienna,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,,Hartberg,Wolfsberger AC,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,,SK Rapid,A. Lustenau,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,,Tirol,Grazer AK,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-25,,LASK,Salzburg,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-25,,Sturm Graz,Ried,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-30,,Grazer AK,Hartberg,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-31,,Altach,Ried,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-31,,LASK,Tirol,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-11-01,,Austria Vienna,SK Rapid,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-11-01,,Salzburg,A. Lustenau,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-11-01,,Wolfsberger AC,Sturm Graz,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-06,,SK Rapid,Wolfsberger AC,6,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-07,,A. Lustenau,Grazer AK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-07,,Ried,LASK,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-08,,Hartberg,Altach,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-08,,Sturm Graz,Salzburg,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-08,,Tirol,Austria Vienna,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-21,,Grazer AK,SK Rapid,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-21,,LASK,Hartberg,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-21,,Tirol,A. Lustenau,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-22,,Altach,Sturm Graz,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-22,,Austria Vienna,Salzburg,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-22,,Wolfsberger AC,Ried,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-27,,Grazer AK,Altach,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-07-31,18:30,LASK,Grazer AK,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-01,16:00,Tirol,Sturm Graz,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-01,18:30,Salzburg,Hartberg,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-02,16:00,A. Lustenau,Ried,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-02,16:00,Wolfsberger AC,Austria Vienna,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-02,18:00,SK Rapid,Altach,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-07,18:30,Altach,Tirol,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-08,16:00,Grazer AK,A. Lustenau,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-08,18:30,Hartberg,Sturm Graz,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-09,16:00,Ried,SK Rapid,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-09,16:00,Wolfsberger AC,Salzburg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-09,18:00,Austria Vienna,LASK,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-14,18:30,LASK,Ried,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,16:00,A. Lustenau,Wolfsberger AC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-15,18:30,Sturm Graz,Altach,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-16,16:00,Hartberg,Austria Vienna,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-16,16:00,Tirol,Salzburg,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-16,18:00,SK Rapid,Grazer AK,8,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-21,18:30,Ried,Grazer AK,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-22,16:00,Altach,Hartberg,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-22,18:30,Sturm Graz,A. Lustenau,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-28,18:30,A. Lustenau,Tirol,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-29,16:00,Grazer AK,Wolfsberger AC,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-29,18:30,LASK,Altach,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-30,16:00,Hartberg,Ried,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-30,16:00,SK Rapid,Sturm Graz,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-30,18:00,Salzburg,Austria Vienna,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-01,18:30,Wolfsberger AC,LASK,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-02,17:30,Austria Vienna,Tirol,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-02,19:30,Salzburg,SK Rapid,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-11,18:30,Ried,Salzburg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-12,16:00,Altach,Grazer AK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-12,18:30,Wolfsberger AC,SK Rapid,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-13,13:30,Austria Vienna,A. Lustenau,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-13,13:30,Tirol,Hartberg,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-09-13,16:00,Sturm Graz,LASK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-18,18:30,SK Rapid,Tirol,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-19,16:00,A. Lustenau,Altach,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-19,18:30,Grazer AK,Austria Vienna,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-20,13:30,Hartberg,LASK,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-20,13:30,Ried,Wolfsberger AC,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-20,16:00,Salzburg,Sturm Graz,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-10,16:00,Grazer AK,Salzburg,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-10,16:00,Tirol,Ried,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-10,18:30,Austria Vienna,Sturm Graz,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-11,13:30,Altach,Wolfsberger AC,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-11,13:30,Hartberg,A. Lustenau,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-10-11,16:00,LASK,SK Rapid,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-16,18:30,SK Rapid,Hartberg,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-17,16:00,A. Lustenau,LASK,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-17,18:30,Ried,Austria Vienna,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-18,13:30,Salzburg,Altach,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-18,13:30,Wolfsberger AC,Tirol,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-18,16:00,Sturm Graz,Grazer AK,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-23,18:30,Altach,Austria Vienna,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-24,16:00,Hartberg,Wolfsberger AC,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-24,16:00,Tirol,Grazer AK,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-24,18:30,SK Rapid,A. Lustenau,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-25,14:30,Sturm Graz,Ried,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-25,17:00,LASK,Salzburg,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-30,19:30,Grazer AK,Hartberg,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-31,17:00,Altach,Ried,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-31,19:30,LASK,Tirol,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-01,14:30,Salzburg,A. Lustenau,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-01,14:30,Wolfsberger AC,Sturm Graz,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-01,17:00,Austria Vienna,SK Rapid,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-06,19:30,SK Rapid,Wolfsberger AC,6,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-07,17:00,A. Lustenau,Grazer AK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-07,19:30,Ried,LASK,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-08,14:30,Hartberg,Altach,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-08,14:30,Tirol,Austria Vienna,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-08,17:00,Sturm Graz,Salzburg,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-21,17:00,LASK,Hartberg,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-21,17:00,Tirol,A. Lustenau,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-21,19:30,Grazer AK,SK Rapid,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-22,14:30,Altach,Sturm Graz,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-22,14:30,Wolfsberger AC,Ried,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-22,17:00,Austria Vienna,Salzburg,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-27,19:30,Grazer AK,Altach,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway

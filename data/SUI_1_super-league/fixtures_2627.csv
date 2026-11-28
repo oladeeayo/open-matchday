@@ -1,49 +1,49 @@
 gw,date,time,home,away
-15,2026-11-28,,Grasshoppers,Basel
-15,2026-11-28,,Servette,Lausanne
-15,2026-11-28,,Vaduz,Zurich
-15,2026-11-29,,Luzern,Lugano
-15,2026-11-29,,Sion,Young Boys
-15,2026-11-29,,Thun,St. Gallen
-16,2026-12-05,,Thun,Luzern
-16,2026-12-05,,Vaduz,Young Boys
-16,2026-12-05,,Zurich,Lugano
-16,2026-12-06,,Basel,Servette
-16,2026-12-06,,Lausanne,Sion
-16,2026-12-06,,St. Gallen,Grasshoppers
-17,2026-12-12,,St. Gallen,Vaduz
-17,2026-12-12,,Young Boys,Lausanne
-17,2026-12-12,,Zurich,Grasshoppers
-17,2026-12-13,,Lugano,Thun
-17,2026-12-13,,Luzern,Servette
-17,2026-12-13,,Sion,Basel
-18,2026-12-19,,Basel,Zurich
-18,2026-12-19,,Grasshoppers,Luzern
-18,2026-12-19,,Lausanne,St. Gallen
-18,2026-12-20,,Servette,Young Boys
-18,2026-12-20,,Thun,Sion
-18,2026-12-20,,Vaduz,Lugano
-19,2027-01-16,,Basel,Vaduz
-19,2027-01-16,,Servette,Thun
-19,2027-01-16,,Young Boys,Lugano
-19,2027-01-17,,Luzern,St. Gallen
-19,2027-01-17,,Sion,Grasshoppers
-19,2027-01-17,,Zurich,Lausanne
-20,2027-01-23,,Grasshoppers,Servette
-20,2027-01-23,,Thun,Zurich
-20,2027-01-23,,Vaduz,Luzern
-20,2027-01-24,,Lausanne,Basel
-20,2027-01-24,,Lugano,Sion
-20,2027-01-24,,St. Gallen,Young Boys
-21,2027-01-30,,Basel,Young Boys
-21,2027-01-30,,Grasshoppers,Thun
-21,2027-01-30,,Lugano,Lausanne
-21,2027-01-31,,Luzern,Zurich
-21,2027-01-31,,Sion,St. Gallen
-21,2027-01-31,,Vaduz,Servette
-22,2027-02-06,,Lausanne,Luzern
-22,2027-02-06,,St. Gallen,Basel
-22,2027-02-06,,Thun,Vaduz
-22,2027-02-07,,Servette,Lugano
-22,2027-02-07,,Young Boys,Grasshoppers
-22,2027-02-07,,Zurich,Sion
+15,2026-11-28,18:00,Grasshoppers,Basel
+15,2026-11-28,18:00,Vaduz,Zurich
+15,2026-11-28,20:30,Servette,Lausanne
+15,2026-11-29,14:00,Luzern,Lugano
+15,2026-11-29,16:30,Sion,Young Boys
+15,2026-11-29,16:30,Thun,St. Gallen
+16,2026-12-05,18:00,Thun,Luzern
+16,2026-12-05,18:00,Vaduz,Young Boys
+16,2026-12-05,20:30,Zurich,Lugano
+16,2026-12-06,14:00,Basel,Servette
+16,2026-12-06,16:30,Lausanne,Sion
+16,2026-12-06,16:30,St. Gallen,Grasshoppers
+17,2026-12-12,18:00,St. Gallen,Vaduz
+17,2026-12-12,18:00,Zurich,Grasshoppers
+17,2026-12-12,20:30,Young Boys,Lausanne
+17,2026-12-13,14:00,Luzern,Servette
+17,2026-12-13,16:30,Lugano,Thun
+17,2026-12-13,16:30,Sion,Basel
+18,2026-12-19,18:00,Grasshoppers,Luzern
+18,2026-12-19,18:00,Lausanne,St. Gallen
+18,2026-12-19,20:30,Basel,Zurich
+18,2026-12-20,14:00,Vaduz,Lugano
+18,2026-12-20,16:30,Servette,Young Boys
+18,2026-12-20,16:30,Thun,Sion
+19,2027-01-16,18:00,Basel,Vaduz
+19,2027-01-16,18:00,Servette,Thun
+19,2027-01-16,20:30,Young Boys,Lugano
+19,2027-01-17,14:00,Zurich,Lausanne
+19,2027-01-17,16:30,Luzern,St. Gallen
+19,2027-01-17,16:30,Sion,Grasshoppers
+20,2027-01-23,18:00,Thun,Zurich
+20,2027-01-23,18:00,Vaduz,Luzern
+20,2027-01-23,20:30,Grasshoppers,Servette
+20,2027-01-24,14:00,Lausanne,Basel
+20,2027-01-24,16:30,Lugano,Sion
+20,2027-01-24,16:30,St. Gallen,Young Boys
+21,2027-01-30,18:00,Grasshoppers,Thun
+21,2027-01-30,18:00,Lugano,Lausanne
+21,2027-01-30,20:30,Basel,Young Boys
+21,2027-01-31,14:00,Sion,St. Gallen
+21,2027-01-31,16:30,Luzern,Zurich
+21,2027-01-31,16:30,Vaduz,Servette
+22,2027-02-06,18:00,Lausanne,Luzern
+22,2027-02-06,18:00,Thun,Vaduz
+22,2027-02-06,20:30,St. Gallen,Basel
+22,2027-02-07,14:00,Zurich,Sion
+22,2027-02-07,16:30,Servette,Lugano
+22,2027-02-07,16:30,Young Boys,Grasshoppers

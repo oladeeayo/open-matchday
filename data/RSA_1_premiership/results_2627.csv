@@ -1,0 +1,78 @@
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
+1,2026-08-01,14:00,Golden Arrows,Chippa United,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-08-01,14:00,Orlando Pirates,Milford FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-08-01,14:00,Stellenbosch,AmaZulu,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-08-01,16:30,Sekhukhune United FC,Durban City,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-08-01,19:00,Kruger United,Kaizer Chiefs,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-08-02,14:00,Richards Bay FC,Polokwane City FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-08-02,16:30,Siwelele,TS Galaxy FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-11,18:30,Chippa United,Richards Bay FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-11,18:30,Marumo Gallants,Kruger United,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-11,18:30,Polokwane City FC,Stellenbosch,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-11,18:30,TS Galaxy FC,Mamelodi Sundowns,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-12,18:30,AmaZulu,Orlando Pirates,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-12,18:30,Durban City,Golden Arrows,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-12,18:30,Kaizer Chiefs,Sekhukhune United FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-12,18:30,Milford FC,Siwelele,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-14,18:30,Stellenbosch,Marumo Gallants,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-15,14:00,AmaZulu,Siwelele,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-15,14:00,Kaizer Chiefs,Mamelodi Sundowns,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-15,16:30,Sekhukhune United FC,Polokwane City FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-15,19:00,Durban City,Richards Bay FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-15,19:00,Milford FC,Kruger United,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-16,14:00,Chippa United,Orlando Pirates,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-08-16,16:30,TS Galaxy FC,Golden Arrows,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+3,2026-08-19,18:30,Mamelodi Sundowns,Marumo Gallants,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-25,18:30,Kruger United,Durban City,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-25,18:30,Marumo Gallants,TS Galaxy FC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-25,18:30,Orlando Pirates,Sekhukhune United FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-25,18:30,Siwelele,Chippa United,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-26,18:30,Golden Arrows,Stellenbosch,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-26,18:30,Mamelodi Sundowns,AmaZulu,5,2,H,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-26,18:30,Polokwane City FC,Milford FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-08-26,18:30,Richards Bay FC,Kaizer Chiefs,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-01,18:30,Durban City,Stellenbosch,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-01,18:30,Kruger United,Orlando Pirates,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-02,18:30,Mamelodi Sundowns,Milford FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-04,18:30,Marumo Gallants,Polokwane City FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-04,18:30,Richards Bay FC,AmaZulu,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-05,14:00,Chippa United,Milford FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-05,16:30,Sekhukhune United FC,TS Galaxy FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-06,14:00,Golden Arrows,Mamelodi Sundowns,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-09-06,16:30,Kaizer Chiefs,Siwelele,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-09,18:30,Mamelodi Sundowns,Siwelele,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-11,18:30,Stellenbosch,Sekhukhune United FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-12,14:00,AmaZulu,Marumo Gallants,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-12,14:00,Polokwane City FC,Kaizer Chiefs,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-12,16:30,Chippa United,Mamelodi Sundowns,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-13,14:00,Milford FC,Richards Bay FC,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-13,14:00,Siwelele,Golden Arrows,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-09-13,16:30,TS Galaxy FC,Kruger United,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-17,18:30,Orlando Pirates,Durban City,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-19,14:00,Richards Bay FC,Sekhukhune United FC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-19,16:30,Polokwane City FC,AmaZulu,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-19,19:00,Kruger United,Stellenbosch,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-20,14:00,Golden Arrows,Kaizer Chiefs,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-20,14:00,Marumo Gallants,Orlando Pirates,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-20,14:00,Milford FC,Durban City,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-09-20,16:30,TS Galaxy FC,Chippa United,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-13,18:30,Durban City,AmaZulu,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-13,18:30,Kaizer Chiefs,Stellenbosch,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-13,18:30,Orlando Pirates,TS Galaxy FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-13,18:30,Richards Bay FC,Mamelodi Sundowns,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-17,14:30,Chippa United,Kruger United,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-17,14:30,Golden Arrows,Milford FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-17,17:00,Sekhukhune United FC,Marumo Gallants,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-10-18,14:30,Siwelele,Polokwane City FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-30,18:30,Marumo Gallants,Siwelele,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-31,14:30,Milford FC,Sekhukhune United FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-31,14:30,Orlando Pirates,Kaizer Chiefs,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-31,17:00,AmaZulu,Golden Arrows,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-31,17:00,Polokwane City FC,TS Galaxy FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-31,17:00,Stellenbosch,Chippa United,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-31,19:15,Kruger United,Richards Bay FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-10-31,19:15,Mamelodi Sundowns,Durban City,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
+11,2026-11-24,18:30,Durban City,Polokwane City FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
+11,2026-11-24,18:30,Orlando Pirates,Golden Arrows,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+11,2026-11-27,18:30,Stellenbosch,TS Galaxy FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
+11,2026-11-28,14:30,Chippa United,Kaizer Chiefs,1,0,H,,,,,,,,,,,,,,,,,,,,,espn

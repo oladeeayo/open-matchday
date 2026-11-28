@@ -1,0 +1,109 @@
+gw,date,time,home,away
+10,2026-11-29,12:00,Sukhothai,Bangkok Utd
+10,2026-11-29,12:30,Ayutthaya Utd,Rayong FC
+10,2026-11-29,13:00,Port FC,Prachuap
+11,2026-12-04,13:00,Rayong FC,Sukhothai
+11,2026-12-05,12:00,Chonburi,Rasisalai Utd
+11,2026-12-05,12:30,Sisaket United,Lamphun Warrior
+11,2026-12-05,13:00,Bangkok Utd,Pattani
+11,2026-12-06,12:00,Chiangrai Utd,Ayutthaya Utd
+11,2026-12-06,12:30,Ratchaburi,Uthai Thani
+11,2026-12-06,13:00,Buriram,Port FC
+11,2026-12-07,13:00,Prachuap,Pathum United
+12,2026-12-12,12:00,Lamphun Warrior,Prachuap
+12,2026-12-12,12:30,Sukhothai,Chiangrai Utd
+12,2026-12-12,13:00,Port FC,Ratchaburi
+12,2026-12-12,13:30,Ayutthaya Utd,Buriram
+12,2026-12-13,12:00,Bangkok Utd,Chonburi
+12,2026-12-13,12:00,Pattani,Rayong FC
+12,2026-12-13,12:30,Uthai Thani,Pathum United
+12,2026-12-13,13:00,Rasisalai Utd,Sisaket United
+13,2026-12-19,12:00,Rayong FC,Bangkok Utd
+13,2026-12-19,12:30,Chiangrai Utd,Rasisalai Utd
+13,2026-12-19,13:00,Sisaket United,Sukhothai
+13,2026-12-19,13:30,Prachuap,Uthai Thani
+13,2026-12-20,12:00,Buriram,Lamphun Warrior
+13,2026-12-20,12:00,Chonburi,Ayutthaya Utd
+13,2026-12-20,12:30,Ratchaburi,Pattani
+14,2026-12-22,12:00,Rayong FC,Sisaket United
+14,2026-12-22,13:00,Bangkok Utd,Chiangrai Utd
+14,2026-12-23,12:00,Rasisalai Utd,Prachuap
+14,2026-12-23,12:30,Sukhothai,Pathum United
+14,2026-12-23,13:00,Uthai Thani,Buriram
+14,2026-12-24,12:00,Pattani,Chonburi
+14,2026-12-24,13:00,Lamphun Warrior,Ratchaburi
+15,2026-12-26,12:00,Buriram,Bangkok Utd
+15,2026-12-26,12:30,Prachuap,Ayutthaya Utd
+15,2026-12-26,13:00,Port FC,Uthai Thani
+15,2026-12-26,13:30,Chiangrai Utd,Rayong FC
+15,2026-12-27,12:00,Chonburi,Sukhothai
+15,2026-12-27,12:00,Ratchaburi,Rasisalai Utd
+15,2026-12-27,12:30,Sisaket United,Pattani
+15,2026-12-27,13:00,Pathum United,Lamphun Warrior
+9,2026-12-30,12:00,Buriram,Pathum United
+7,2026-12-30,12:00,Chiangrai Utd,Port FC
+7,2027-01-03,12:00,Buriram,Prachuap
+10,2027-01-03,13:00,Pathum United,Ratchaburi
+9,2027-01-10,12:00,Sisaket United,Port FC
+13,2027-01-17,12:00,Pathum United,Port FC
+14,2027-01-23,12:00,Ayutthaya Utd,Port FC
+16,2027-01-31,12:00,Bangkok Utd,Ratchaburi
+16,2027-01-31,12:30,Lamphun Warrior,Port FC
+16,2027-01-31,13:00,Chiangrai Utd,Buriram
+16,2027-02-06,12:00,Ayutthaya Utd,Sisaket United
+16,2027-02-06,12:30,Rasisalai Utd,Pathum United
+16,2027-02-06,13:00,Sukhothai,Prachuap
+16,2027-02-07,12:00,Pattani,Uthai Thani
+16,2027-02-07,13:00,Rayong FC,Chonburi
+17,2027-02-12,13:00,Prachuap,Pattani
+17,2027-02-13,12:00,Ratchaburi,Rayong FC
+17,2027-02-13,12:30,Uthai Thani,Ayutthaya Utd
+17,2027-02-13,13:00,Buriram,Chonburi
+17,2027-02-13,13:30,Port FC,Sukhothai
+17,2027-02-14,12:00,Lamphun Warrior,Rasisalai Utd
+17,2027-02-14,12:30,Sisaket United,Chiangrai Utd
+17,2027-02-14,13:00,Pathum United,Bangkok Utd
+18,2027-02-19,13:00,Chonburi,Sisaket United
+18,2027-02-20,12:00,Chiangrai Utd,Prachuap
+18,2027-02-20,12:30,Bangkok Utd,Lamphun Warrior
+18,2027-02-20,13:00,Rayong FC,Buriram
+18,2027-02-20,13:30,Rasisalai Utd,Uthai Thani
+18,2027-02-21,12:00,Sukhothai,Ratchaburi
+18,2027-02-21,12:30,Ayutthaya Utd,Pathum United
+18,2027-02-21,13:00,Pattani,Port FC
+19,2027-02-27,12:00,Lamphun Warrior,Ayutthaya Utd
+19,2027-02-27,12:30,Rasisalai Utd,Sukhothai
+19,2027-02-27,13:00,Ratchaburi,Chiangrai Utd
+19,2027-02-27,13:30,Pathum United,Sisaket United
+19,2027-02-28,12:00,Buriram,Pattani
+19,2027-02-28,12:00,Uthai Thani,Rayong FC
+19,2027-02-28,12:30,Prachuap,Chonburi
+19,2027-02-28,13:00,Port FC,Bangkok Utd
+20,2027-03-06,12:00,Bangkok Utd,Prachuap
+20,2027-03-06,12:30,Chiangrai Utd,Pathum United
+20,2027-03-06,13:00,Chonburi,Ratchaburi
+20,2027-03-06,13:30,Sisaket United,Buriram
+20,2027-03-07,12:00,Rayong FC,Port FC
+20,2027-03-07,12:00,Sukhothai,Uthai Thani
+20,2027-03-07,12:30,Ayutthaya Utd,Rasisalai Utd
+20,2027-03-07,13:00,Pattani,Lamphun Warrior
+21,2027-03-12,13:00,Rasisalai Utd,Pattani
+21,2027-03-13,12:00,Ratchaburi,Sisaket United
+21,2027-03-13,12:30,Port FC,Chiangrai Utd
+21,2027-03-13,13:00,Lamphun Warrior,Rayong FC
+21,2027-03-13,13:30,Prachuap,Buriram
+21,2027-03-14,12:00,Uthai Thani,Bangkok Utd
+21,2027-03-14,12:30,Pathum United,Chonburi
+21,2027-03-14,13:00,Ayutthaya Utd,Sukhothai
+22,2027-03-19,13:00,Sisaket United,Prachuap
+22,2027-03-20,12:00,Bangkok Utd,Rasisalai Utd
+22,2027-03-20,12:30,Sukhothai,Lamphun Warrior
+22,2027-03-20,13:00,Chonburi,Port FC
+22,2027-03-21,12:00,Chiangrai Utd,Uthai Thani
+22,2027-03-21,12:00,Pattani,Ayutthaya Utd
+22,2027-03-21,12:30,Rayong FC,Pathum United
+22,2027-03-21,13:00,Buriram,Ratchaburi
+23,2027-04-03,12:00,Lamphun Warrior,Chiangrai Utd
+23,2027-04-03,12:30,Ayutthaya Utd,Bangkok Utd
+23,2027-04-03,13:00,Pathum United,Buriram
+23,2027-04-03,13:30,Uthai Thani,Chonburi

@@ -1,99 +1,97 @@
 gw,date,time,home,away
-18,2026-11-28,,Barry,Caernarfon
-18,2026-11-28,,Holywell,Llandudno
-19,2026-12-04,,Connahs Q.,Holywell
-19,2026-12-04,,Trefelin,Cardiff Metropolitan
-19,2026-12-05,,Airbus,Briton Ferry
-19,2026-12-05,,Ammanford,Flint
-19,2026-12-05,,Barry,Colwyn Bay
-19,2026-12-05,,Caernarfon,Haverfordwest
-19,2026-12-05,,Llandudno,Cambrian United
-19,2026-12-05,,TNS,Penybont
-20,2026-12-18,,Airbus,Llandudno
-20,2026-12-18,,Ammanford,Barry
-20,2026-12-18,,Briton Ferry,Caernarfon
-20,2026-12-18,,Cardiff Metropolitan,Connahs Q.
-20,2026-12-18,,Colwyn Bay,TNS
-20,2026-12-18,,Flint,Trefelin
-20,2026-12-18,,Penybont,Holywell
-20,2026-12-19,,Cambrian United,Haverfordwest
-21,2026-12-26,,Barry,Penybont
-21,2026-12-26,,Caernarfon,Airbus
-21,2026-12-26,,Cambrian United,Cardiff Metropolitan
-21,2026-12-26,,Connahs Q.,TNS
-21,2026-12-26,,Haverfordwest,Ammanford
-21,2026-12-26,,Holywell,Flint
-21,2026-12-26,,Llandudno,Colwyn Bay
-21,2026-12-26,,Trefelin,Briton Ferry
-22,2026-12-31,,Ammanford,Trefelin
-22,2026-12-31,,Cardiff Metropolitan,Barry
-22,2027-01-01,,Airbus,Connahs Q.
-22,2027-01-01,,Briton Ferry,Haverfordwest
-22,2027-01-01,,Colwyn Bay,Caernarfon
-22,2027-01-01,,Flint,Llandudno
-22,2027-01-01,,Penybont,Cambrian United
-22,2027-01-01,,TNS,Holywell
-23,2027-01-22,,Barry,Flint
-23,2027-01-22,,Cambrian United,Colwyn Bay
-23,2027-01-22,,Connahs Q.,Briton Ferry
-23,2027-01-22,,Haverfordwest,TNS
-23,2027-01-22,,Holywell,Ammanford
-23,2027-01-22,,Llandudno,Penybont
-23,2027-01-22,,Trefelin,Airbus
-23,2027-01-23,,Caernarfon,Cardiff Metropolitan
-24,2027-02-05,,Airbus,Barry
-24,2027-02-05,,Ammanford,Llandudno
-24,2027-02-05,,Briton Ferry,Cambrian United
-24,2027-02-05,,Caernarfon,Trefelin
-24,2027-02-05,,Colwyn Bay,Holywell
-24,2027-02-05,,Flint,Haverfordwest
-24,2027-02-05,,Penybont,Connahs Q.
-24,2027-02-05,,TNS,Cardiff Metropolitan
-25,2027-02-12,,Airbus,Penybont
-25,2027-02-12,,Ammanford,TNS
-25,2027-02-12,,Barry,Holywell
-25,2027-02-12,,Cambrian United,Caernarfon
-25,2027-02-12,,Cardiff Metropolitan,Flint
-25,2027-02-12,,Connahs Q.,Colwyn Bay
-25,2027-02-12,,Llandudno,Briton Ferry
-25,2027-02-12,,Trefelin,Haverfordwest
-26,2027-02-19,,Briton Ferry,Cardiff Metropolitan
-26,2027-02-19,,Caernarfon,Ammanford
-26,2027-02-19,,Colwyn Bay,Flint
-26,2027-02-19,,Connahs Q.,Barry
-26,2027-02-19,,Haverfordwest,Llandudno
-26,2027-02-19,,Holywell,Cambrian United
-26,2027-02-19,,Penybont,Trefelin
-26,2027-02-19,,TNS,Airbus
-27,2027-02-26,,Airbus,Haverfordwest
-27,2027-02-26,,Barry,Briton Ferry
-27,2027-02-26,,Cambrian United,TNS
-27,2027-02-26,,Cardiff Metropolitan,Colwyn Bay
-27,2027-02-26,,Flint,Caernarfon
-27,2027-02-26,,Llandudno,Connahs Q.
-27,2027-02-26,,Penybont,Ammanford
-27,2027-02-26,,Trefelin,Holywell
-28,2027-03-12,,Ammanford,Cambrian United
-28,2027-03-12,,Briton Ferry,TNS
-28,2027-03-12,,Caernarfon,Llandudno
-28,2027-03-12,,Colwyn Bay,Penybont
-28,2027-03-12,,Flint,Airbus
-28,2027-03-12,,Haverfordwest,Barry
-28,2027-03-12,,Holywell,Cardiff Metropolitan
-28,2027-03-12,,Trefelin,Connahs Q.
-29,2027-03-19,,Airbus,Cambrian United
-29,2027-03-19,,Barry,TNS
-29,2027-03-19,,Briton Ferry,Flint
-29,2027-03-19,,Caernarfon,Holywell
-29,2027-03-19,,Connahs Q.,Ammanford
-29,2027-03-19,,Haverfordwest,Colwyn Bay
-29,2027-03-19,,Llandudno,Trefelin
-29,2027-03-19,,Penybont,Cardiff Metropolitan
-30,2027-03-26,,Ammanford,Airbus
-30,2027-03-26,,Cambrian United,Connahs Q.
-30,2027-03-26,,Cardiff Metropolitan,Llandudno
-30,2027-03-26,,Colwyn Bay,Briton Ferry
-30,2027-03-26,,Flint,Penybont
-30,2027-03-26,,Holywell,Haverfordwest
-30,2027-03-26,,TNS,Caernarfon
-30,2027-03-26,,Trefelin,Barry
+19,2026-12-04,20:45,Connahs Q.,Holywell
+19,2026-12-04,20:45,Trefelin,Cardiff Metropolitan
+19,2026-12-05,13:30,Llandudno,Cambrian United
+19,2026-12-05,18:15,Airbus,Briton Ferry
+19,2026-12-05,18:15,Ammanford,Flint
+19,2026-12-05,18:15,Barry,Colwyn Bay
+19,2026-12-05,18:15,Caernarfon,Haverfordwest
+19,2026-12-05,18:15,TNS,Penybont
+20,2026-12-18,20:45,Airbus,Llandudno
+20,2026-12-18,20:45,Ammanford,Barry
+20,2026-12-18,20:45,Briton Ferry,Caernarfon
+20,2026-12-18,20:45,Cardiff Metropolitan,Connahs Q.
+20,2026-12-18,20:45,Colwyn Bay,TNS
+20,2026-12-18,20:45,Flint,Trefelin
+20,2026-12-18,20:45,Penybont,Holywell
+20,2026-12-19,13:45,Cambrian United,Haverfordwest
+21,2026-12-26,13:00,Barry,Penybont
+21,2026-12-26,13:45,Trefelin,Briton Ferry
+21,2026-12-26,15:30,Caernarfon,Airbus
+21,2026-12-26,15:30,Cambrian United,Cardiff Metropolitan
+21,2026-12-26,15:30,Connahs Q.,TNS
+21,2026-12-26,15:30,Haverfordwest,Ammanford
+21,2026-12-26,15:30,Holywell,Flint
+21,2026-12-26,15:30,Llandudno,Colwyn Bay
+22,2026-12-31,13:30,Cardiff Metropolitan,Barry
+22,2026-12-31,15:30,Ammanford,Trefelin
+22,2027-01-01,15:30,Airbus,Connahs Q.
+22,2027-01-01,15:30,Briton Ferry,Haverfordwest
+22,2027-01-01,15:30,Flint,Llandudno
+22,2027-01-01,15:30,Penybont,Cambrian United
+22,2027-01-01,15:30,TNS,Holywell
+22,2027-01-01,18:15,Colwyn Bay,Caernarfon
+23,2027-01-22,20:45,Barry,Flint
+23,2027-01-22,20:45,Cambrian United,Colwyn Bay
+23,2027-01-22,20:45,Connahs Q.,Briton Ferry
+23,2027-01-22,20:45,Haverfordwest,TNS
+23,2027-01-22,20:45,Holywell,Ammanford
+23,2027-01-22,20:45,Llandudno,Penybont
+23,2027-01-22,20:45,Trefelin,Airbus
+23,2027-01-23,18:15,Caernarfon,Cardiff Metropolitan
+24,2027-02-05,20:45,Airbus,Barry
+24,2027-02-05,20:45,Ammanford,Llandudno
+24,2027-02-05,20:45,Briton Ferry,Cambrian United
+24,2027-02-05,20:45,Caernarfon,Trefelin
+24,2027-02-05,20:45,Colwyn Bay,Holywell
+24,2027-02-05,20:45,Flint,Haverfordwest
+24,2027-02-05,20:45,Penybont,Connahs Q.
+24,2027-02-05,20:45,TNS,Cardiff Metropolitan
+25,2027-02-12,20:45,Airbus,Penybont
+25,2027-02-12,20:45,Ammanford,TNS
+25,2027-02-12,20:45,Barry,Holywell
+25,2027-02-12,20:45,Cambrian United,Caernarfon
+25,2027-02-12,20:45,Cardiff Metropolitan,Flint
+25,2027-02-12,20:45,Connahs Q.,Colwyn Bay
+25,2027-02-12,20:45,Llandudno,Briton Ferry
+25,2027-02-12,20:45,Trefelin,Haverfordwest
+26,2027-02-19,20:45,Briton Ferry,Cardiff Metropolitan
+26,2027-02-19,20:45,Caernarfon,Ammanford
+26,2027-02-19,20:45,Colwyn Bay,Flint
+26,2027-02-19,20:45,Connahs Q.,Barry
+26,2027-02-19,20:45,Haverfordwest,Llandudno
+26,2027-02-19,20:45,Holywell,Cambrian United
+26,2027-02-19,20:45,Penybont,Trefelin
+26,2027-02-19,20:45,TNS,Airbus
+27,2027-02-26,20:45,Airbus,Haverfordwest
+27,2027-02-26,20:45,Barry,Briton Ferry
+27,2027-02-26,20:45,Cambrian United,TNS
+27,2027-02-26,20:45,Cardiff Metropolitan,Colwyn Bay
+27,2027-02-26,20:45,Flint,Caernarfon
+27,2027-02-26,20:45,Llandudno,Connahs Q.
+27,2027-02-26,20:45,Penybont,Ammanford
+27,2027-02-26,20:45,Trefelin,Holywell
+28,2027-03-12,20:45,Ammanford,Cambrian United
+28,2027-03-12,20:45,Briton Ferry,TNS
+28,2027-03-12,20:45,Caernarfon,Llandudno
+28,2027-03-12,20:45,Colwyn Bay,Penybont
+28,2027-03-12,20:45,Flint,Airbus
+28,2027-03-12,20:45,Haverfordwest,Barry
+28,2027-03-12,20:45,Holywell,Cardiff Metropolitan
+28,2027-03-12,20:45,Trefelin,Connahs Q.
+29,2027-03-19,20:45,Airbus,Cambrian United
+29,2027-03-19,20:45,Barry,TNS
+29,2027-03-19,20:45,Briton Ferry,Flint
+29,2027-03-19,20:45,Caernarfon,Holywell
+29,2027-03-19,20:45,Connahs Q.,Ammanford
+29,2027-03-19,20:45,Haverfordwest,Colwyn Bay
+29,2027-03-19,20:45,Llandudno,Trefelin
+29,2027-03-19,20:45,Penybont,Cardiff Metropolitan
+30,2027-03-26,20:45,Ammanford,Airbus
+30,2027-03-26,20:45,Cambrian United,Connahs Q.
+30,2027-03-26,20:45,Cardiff Metropolitan,Llandudno
+30,2027-03-26,20:45,Colwyn Bay,Briton Ferry
+30,2027-03-26,20:45,Flint,Penybont
+30,2027-03-26,20:45,Holywell,Haverfordwest
+30,2027-03-26,20:45,TNS,Caernarfon
+30,2027-03-26,20:45,Trefelin,Barry
