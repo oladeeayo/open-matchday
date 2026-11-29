@@ -1,16 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-9,2026-09-12,15:00,Buxton,Chester,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Harborough,AFC Telford,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Hebburn Town,Hednesford,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Hereford,South Shields,6,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,King’s Lynn,Chorley,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Marine,Darlington,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Morecambe,Brackley Town,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Radcliffe,Oxford City,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Scarborough,Merthyr Town,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Spalding United,Bedford,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Spennymoor,Macclesfield,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-12,15:00,Worksop,Southport,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-09-26,15:00,AFC Telford,King’s Lynn,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-09-26,15:00,Bedford,Hereford,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-09-26,15:00,Brackley Town,Scarborough,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -115,3 +103,15 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-11-24,20:45,Merthyr Town,Bedford,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-11-24,20:45,Scarborough,Spalding United,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-11-24,20:45,South Shields,Worksop,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,AFC Telford,South Shields,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Buxton,Spennymoor,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Chorley,Harborough,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Darlington,Brackley Town,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Hebburn Town,Bedford,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,King’s Lynn,Macclesfield,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Marine,Hednesford,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Merthyr Town,Worksop,1,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Morecambe,Spalding United,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Oxford City,Southport,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Radcliffe,Chester,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-11-28,16:00,Scarborough,Hereford,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
