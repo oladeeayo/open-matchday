@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-11-30T07:14:26Z",
+  "generated_utc": "2026-11-30T09:13:37Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -252,7 +252,7 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 14,
+      "results": 94,
       "fixtures": 1,
       "errors": [],
       "latest": "2026-11-01"
@@ -1426,6 +1426,66 @@
       "fixtures": 103,
       "errors": [],
       "latest": "2026-11-29"
+    },
+    {
+      "league": "División Profesional",
+      "folder": "data/BOL_1_division-profesional",
+      "dropped_fd": 0,
+      "dropped_dup_fixtures": 0,
+      "dropped_reversed_dupes": 0,
+      "dropped_stale_postponed": 0,
+      "dropped_cross_source_dupes": 0,
+      "dropped_overshoot": 0,
+      "corners": 0,
+      "results": 241,
+      "fixtures": 20,
+      "errors": [],
+      "latest": "2026-11-29"
+    },
+    {
+      "league": "Premier League 2",
+      "folder": "data/ENG_U21_premier-league-2",
+      "dropped_fd": 0,
+      "dropped_dup_fixtures": 0,
+      "dropped_reversed_dupes": 0,
+      "dropped_stale_postponed": 0,
+      "dropped_cross_source_dupes": 0,
+      "dropped_overshoot": 0,
+      "corners": 0,
+      "results": 103,
+      "fixtures": 111,
+      "errors": [],
+      "latest": "2026-11-29"
+    },
+    {
+      "league": "Professional Development League",
+      "folder": "data/ENG_U21_professional-development-league",
+      "dropped_fd": 0,
+      "dropped_dup_fixtures": 0,
+      "dropped_reversed_dupes": 0,
+      "dropped_stale_postponed": 0,
+      "dropped_cross_source_dupes": 0,
+      "dropped_overshoot": 0,
+      "corners": 0,
+      "results": 79,
+      "fixtures": 108,
+      "errors": [],
+      "latest": "2026-11-27"
+    },
+    {
+      "league": "USL League Two",
+      "folder": "data/USA_3_usl-league-two",
+      "dropped_fd": 0,
+      "dropped_dup_fixtures": 0,
+      "dropped_reversed_dupes": 0,
+      "dropped_stale_postponed": 0,
+      "dropped_cross_source_dupes": 0,
+      "dropped_overshoot": 0,
+      "corners": 0,
+      "results": 141,
+      "fixtures": 0,
+      "errors": [],
+      "latest": "2026-08-01"
     }
   ]
 }

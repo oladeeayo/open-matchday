@@ -1,27 +1,27 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-1,2026-12-03,21:00,Real Zaragoza,Burgos,ESP_20261203T2000_zaragoza_vs_burgos-cf,0.7389,2.15,Betano,+0.5887,yes
+1,2026-12-03,21:00,Real Zaragoza,Burgos,ESP_20261203T2000_zaragoza_vs_burgos-cf,0.7389,2.15,Ladbrokes,+0.5887,yes
 1,2026-12-03,21:00,Real Jaen CF,Valencia,ESP_20261203T2000_jaen_vs_valencia,0.7389,1.65,bet365,+0.2193,yes
 1,2026-12-03,21:00,Coria,Málaga,ESP_20261203T2000_cd-coria_vs_malaga,0.6725,1.85,bet365,+0.2441,yes
 1,2026-12-03,21:00,Amorebieta,Osasuna,ESP_20261203T2000_amorebieta_vs_osasuna,0.6624,1.57,bet365,+0.0400,yes
-1,2026-12-03,19:00,Real Ávila,Getafe,ESP_20261203T1800_real-avila_vs_getafe,0.6433,1.57,bet365,+0.0100,yes
-1,2026-12-02,21:00,Sestao,Villarreal,ESP_20261202T2000_sestao_vs_villarreal,0.7754,,,,yes
-1,2026-12-02,21:00,Rayo Majadahonda,Mallorca,ESP_20261202T2000_rayo-majadahonda_vs_mallorca,0.7020,,,,yes
-1,2026-12-02,21:00,Arosa,Celta Vigo,ESP_20261202T2000_arosa-sc_vs_celta-vigo,0.6624,,,,yes
-1,2026-12-02,20:00,Zamora CF,Real Valladolid,ESP_20261202T1900_zamora_vs_valladolid,0.5910,1.90,bet365,+0.1230,no
-1,2026-12-02,20:00,CD Sabadell,Sporting Gijón,ESP_20261202T1900_sabadell_vs_gijon,0.7020,2.15,bet365,+0.5093,yes
-1,2026-12-02,20:00,Mirandés,Leganés,ESP_20261202T1900_mirandes_vs_leganes,0.5910,1.85,bet365,+0.0934,no
-1,2026-12-02,20:00,Eldense,Tenerife,ESP_20261202T1900_eldense_vs_tenerife,0.7560,2.30,bet365,+0.7388,yes
-1,2026-12-02,20:00,Cultural Leonesa,Castellón,ESP_20261202T1900_leonesa_vs_castellon,0.6725,1.85,bet365,+0.2441,yes
-1,2026-12-02,20:00,Almería,Granada,ESP_20261202T1900_almeria_vs_granada-cf,0.6725,1.85,bet365,+0.2441,yes
-1,2026-12-02,19:00,Sant Andreu,Eibar,ESP_20261202T1800_sant-andreu_vs_eibar,0.6725,1.73,bet365,+0.1634,yes
+1,2026-12-03,19:00,Real Ávila,Getafe,ESP_20261203T1800_real-avila_vs_getafe,0.6433,1.60,bet365,+0.0293,yes
+1,2026-12-02,21:00,Sestao,Villarreal,ESP_20261202T2000_sestao_vs_villarreal,0.7754,1.33,Ladbrokes,+0.0313,yes
+1,2026-12-02,21:00,Rayo Majadahonda,Mallorca,ESP_20261202T2000_rayo-majadahonda_vs_mallorca,0.7020,1.95,7BetUK,+0.3689,yes
+1,2026-12-02,21:00,Arosa,Celta Vigo,ESP_20261202T2000_arosa-sc_vs_celta-vigo,0.6624,1.29,7BetUK,-0.1454,yes
+1,2026-12-02,20:00,Zamora CF,Real Valladolid,ESP_20261202T1900_zamora_vs_valladolid,0.5910,1.91,William Hill,+0.1289,no
+1,2026-12-02,20:00,CD Sabadell,Sporting Gijón,ESP_20261202T1900_sabadell_vs_gijon,0.7020,2.15,Unibetuk,+0.5093,yes
+1,2026-12-02,20:00,Mirandés,Leganés,ESP_20261202T1900_mirandes_vs_leganes,0.5910,1.95,William Hill,+0.1525,no
+1,2026-12-02,20:00,Eldense,Tenerife,ESP_20261202T1900_eldense_vs_tenerife,0.7560,2.30,7BetUK,+0.7388,yes
+1,2026-12-02,20:00,Cultural Leonesa,Castellón,ESP_20261202T1900_leonesa_vs_castellon,0.6725,2.00,William Hill,+0.3450,yes
+1,2026-12-02,20:00,Almería,Granada,ESP_20261202T1900_almeria_vs_granada-cf,0.6725,1.91,William Hill,+0.2844,yes
+1,2026-12-02,19:00,Sant Andreu,Eibar,ESP_20261202T1800_sant-andreu_vs_eibar,0.6725,1.73,Coral,+0.1634,yes
 1,2026-12-02,19:00,Portugalete,Dep. A Coruna,ESP_20261202T1800_portugalete_vs_dep-a-coruna,0.5237,1.65,bet365,-0.1359,no
 1,2026-12-02,18:30,Ceuta,Cádiz,ESP_20261202T1730_ad-ceuta_vs_cadiz,0.7020,1.80,bet365,+0.2636,yes
 1,2026-12-01,21:00,Gimnástica Torrelavega,Alavés,ESP_20261201T2000_gimnastic-de-torrelavega_vs_alaves,0.7584,1.65,bet365,+0.2514,yes
 1,2026-12-01,21:00,Numancia,Athletic Club,ESP_20261201T2000_numancia_vs_ath-bilbao,0.7948,1.62,bet365,+0.2876,yes
 1,2026-12-01,21:00,FC Cartagena,Elche,ESP_20261201T2000_fc-cartagena-sad_vs_elche,0.7020,1.65,bet365,+0.1583,yes
-1,2026-12-01,21:00,CE Europa,Rayo Vallecano,ESP_20261201T2000_ce-europa_vs_rayo-vallecano,0.7209,1.70,bet365,+0.2256,yes
-1,2026-12-01,21:00,CD Extremadura,Real Betis,ESP_20261201T2000_cd-extremadura_vs_betis,0.7209,1.53,bet365,+0.1030,yes
-1,2026-12-01,20:00,Ponferradina,FC Andorra,ESP_20261201T1900_ponferradina_vs_fc-andorra,0.6725,1.90,bet365,+0.2777,yes
+1,2026-12-01,21:00,CE Europa,Rayo Vallecano,ESP_20261201T2000_ce-europa_vs_rayo-vallecano,0.7209,1.73,Midnite,+0.2472,yes
+1,2026-12-01,21:00,CD Extremadura,Real Betis,ESP_20261201T2000_cd-extremadura_vs_betis,0.7209,1.57,William Hill,+0.1319,yes
+1,2026-12-01,20:00,Ponferradina,FC Andorra,ESP_20261201T1900_ponferradina_vs_fc-andorra,0.6725,1.90,Betfair,+0.2777,yes
 1,2026-12-01,20:00,Albacete,Las Palmas,ESP_20261201T1900_albacete_vs_las-palmas,0.7020,1.90,bet365,+0.3338,yes
-1,2026-12-01,19:30,Huesca,Girona,ESP_20261201T1830_huesca_vs_girona,0.6333,1.85,bet365,+0.1717,yes
+1,2026-12-01,19:30,Huesca,Girona,ESP_20261201T1830_huesca_vs_girona,0.6333,1.90,bet365,+0.2033,yes
 1,2026-12-01,19:00,Antequera CF,Levante,ESP_20261201T1800_antequera_vs_levante,0.6103,1.57,bet365,-0.0418,yes

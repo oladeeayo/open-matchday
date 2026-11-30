@@ -1,14 +1,14 @@
-gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,update_utc
-9,2026-12-05,16:00,Walsall,Crawley Town,ENG_20261205T1500_walsall_vs_crawley-town,pO1UrhQp,2026-12-05T15:00:00Z,1,1.7,3.8,4.1,1.57,1.6,2026-11-30T07:14:46Z
-18,2026-12-05,16:00,Tranmere Rovers,Salford City,ENG_20261205T1500_tranmere_vs_salford,Wn47bnek,2026-12-05T15:00:00Z,1,3.7,3.5,1.85,1.62,1.73,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,York City,Shrewsbury Town,ENG_20261201T1945_york-city_vs_shrewsbury,vD7FdQP1,2026-12-01T19:45:00Z,3,1.8,3.6,4.2,1.75,1.8,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Oldham Athletic,Bristol Rovers,ENG_20261201T1945_oldham_vs_bristol-rovers,zHIy48XR,2026-12-01T19:45:00Z,3,2.25,3.3,2.9,1.7,1.85,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Northampton Town,Fleetwood Town,ENG_20261201T1945_northampton_vs_fleetwood-town,SjFT5U2F,2026-12-01T19:45:00Z,3,2.45,3.25,2.8,1.83,2.1,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Newport County,Walsall,ENG_20261201T1945_newport_vs_walsall,ELO119CM,2026-12-01T19:45:00Z,3,2.3,3.4,2.9,1.62,1.75,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Grimsby Town,Colchester United,ENG_20261201T1945_grimsby_vs_colchester,fP1M7jY2,2026-12-01T19:45:00Z,3,1.65,3.9,4.33,1.62,1.6,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Gillingham,Swindon Town,ENG_20261201T1945_gillingham_vs_swindon,hxPU10pp,2026-12-01T19:45:00Z,3,1.91,3.5,3.75,1.62,1.7,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Crawley Town,Port Vale,ENG_20261201T1945_crawley-town_vs_port-vale,MgYb7MMM,2026-12-01T19:45:00Z,3,3.5,3.5,2.0,1.73,1.85,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Chesterfield,Exeter City,ENG_20261201T1945_chesterfield_vs_exeter,ltzi9rhA,2026-12-01T19:45:00Z,3,1.5,4.0,5.5,1.83,1.7,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Cheltenham Town,Rochdale,ENG_20261201T1945_cheltenham_vs_rochdale,rqXrB4Nc,2026-12-01T19:45:00Z,3,2.2,3.4,3.1,1.62,1.75,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Barnet,Rotherham United,ENG_20261201T1945_barnet_vs_rotherham,Gxucm1Vj,2026-12-01T19:45:00Z,3,1.57,4.0,5.25,1.67,1.62,2026-11-30T07:14:46Z
-18,2026-12-01,20:45,Accrington Stanley,Crewe Alexandra,ENG_20261201T1945_accrington_vs_crewe,pjIP59oI,2026-12-01T19:45:00Z,3,2.0,3.4,3.5,1.73,1.85,2026-11-30T07:14:46Z
+gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
+9,2026-12-05,16:00,Walsall,Crawley Town,ENG_20261205T1500_walsall_vs_crawley-town,pO1UrhQp,2026-12-05T15:00:00Z,12,1.71,4.33,4.75,1.58,1.6,bet365,2026-11-30T09:13:59Z
+18,2026-12-05,16:00,Tranmere Rovers,Salford City,ENG_20261205T1500_tranmere_vs_salford,Wn47bnek,2026-12-05T15:00:00Z,9,3.7,3.65,2.05,1.64,1.73,Midnite,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,York City,Shrewsbury Town,ENG_20261201T1945_york-city_vs_shrewsbury,vD7FdQP1,2026-12-01T19:45:00Z,20,1.91,3.8,4.2,1.75,1.8,Betfair,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Oldham Athletic,Bristol Rovers,ENG_20261201T1945_oldham_vs_bristol-rovers,zHIy48XR,2026-12-01T19:45:00Z,20,2.3,3.5,3.1,1.7,1.87,Betfair,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Northampton Town,Fleetwood Town,ENG_20261201T1945_northampton_vs_fleetwood-town,SjFT5U2F,2026-12-01T19:45:00Z,20,2.5,3.3,2.92,1.83,2.1,Unibetuk,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Newport County,Walsall,ENG_20261201T1945_newport_vs_walsall,ELO119CM,2026-12-01T19:45:00Z,20,2.37,3.6,2.9,1.62,1.73,Parimatch.uk,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Grimsby Town,Colchester United,ENG_20261201T1945_grimsby_vs_colchester,fP1M7jY2,2026-12-01T19:45:00Z,20,1.7,4.2,4.8,1.62,1.62,Unibetuk,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Gillingham,Swindon Town,ENG_20261201T1945_gillingham_vs_swindon,hxPU10pp,2026-12-01T19:45:00Z,20,1.95,3.7,3.75,1.62,1.73,SpreadEX,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Crawley Town,Port Vale,ENG_20261201T1945_crawley-town_vs_port-vale,MgYb7MMM,2026-12-01T19:45:00Z,20,3.6,3.5,2.05,1.73,1.87,Betfair,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Chesterfield,Exeter City,ENG_20261201T1945_chesterfield_vs_exeter,ltzi9rhA,2026-12-01T19:45:00Z,20,1.57,4.25,5.5,1.88,1.8,Betfair,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Cheltenham Town,Rochdale,ENG_20261201T1945_cheltenham_vs_rochdale,rqXrB4Nc,2026-12-01T19:45:00Z,20,2.2,3.6,3.25,1.62,1.75,bet365,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Barnet,Rotherham United,ENG_20261201T1945_barnet_vs_rotherham,Gxucm1Vj,2026-12-01T19:45:00Z,20,1.6,4.25,5.3,1.69,1.62,10bet,2026-11-30T09:13:59Z
+18,2026-12-01,20:45,Accrington Stanley,Crewe Alexandra,ENG_20261201T1945_accrington_vs_crewe,pjIP59oI,2026-12-01T19:45:00Z,20,2.05,3.6,3.5,1.73,1.88,Unibetuk,2026-11-30T09:13:59Z

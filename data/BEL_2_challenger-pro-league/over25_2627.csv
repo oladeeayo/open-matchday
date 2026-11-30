@@ -1,7 +1,7 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-13,2026-12-06,19:15,Anderlecht U23,Dender,BEL_20261206T1815_anderlecht_vs_dender,0.4270,,,,no
-13,2026-12-06,16:00,Eupen,Seraing,BEL_20261206T1500_eupen_vs_rfc-seraing,0.6513,,,,yes
-13,2026-12-05,16:00,K. Lierse S.K.,Hasselt,BEL_20261205T1500_lierse-sk_vs_hasselt,0.5878,,,,no
-13,2026-12-05,16:00,Genk U23,Francs Borains,BEL_20261205T1500_genk_vs_francs-borains,0.4942,,,,no
-13,2026-12-04,20:00,RFC Liege,Sporting Lokeren,BEL_20261204T1900_rfc-liege_vs_sporting-lokeren,0.7283,,,,yes
-13,2026-12-04,20:00,Gent U23,Virton,BEL_20261204T1900_gent_vs_virton,0.5200,,,,no
+13,2026-12-06,19:15,Anderlecht U23,Dender,BEL_20261206T1815_anderlecht_vs_dender,0.4270,1.54,Unibetuk,-0.3424,no
+13,2026-12-06,16:00,Eupen,Seraing,BEL_20261206T1500_eupen_vs_rfc-seraing,0.6513,1.58,Unibetuk,+0.0291,yes
+13,2026-12-05,16:00,K. Lierse S.K.,Hasselt,BEL_20261205T1500_lierse-sk_vs_hasselt,0.5878,1.54,Unibetuk,-0.0948,no
+13,2026-12-05,16:00,Genk U23,Francs Borains,BEL_20261205T1500_genk_vs_francs-borains,0.4942,1.54,Unibetuk,-0.2390,no
+13,2026-12-04,20:00,RFC Liege,Sporting Lokeren,BEL_20261204T1900_rfc-liege_vs_sporting-lokeren,0.7283,1.50,Unibetuk,+0.0924,yes
+13,2026-12-04,20:00,Gent U23,Virton,BEL_20261204T1900_gent_vs_virton,0.5200,1.58,Unibetuk,-0.1784,no

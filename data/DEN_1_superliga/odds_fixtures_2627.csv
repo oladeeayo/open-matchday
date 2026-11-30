@@ -1,8 +1,8 @@
-gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,update_utc
-17,2026-12-07,19:00,Viborg,Sonderjyske,DEN_20261207T1800_viborg_vs_sonderjyske,OrQTaDY1,2026-12-07T18:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-06,18:00,Horsens,FC Copenhagen,DEN_20261206T1700_horsens_vs_fc-copenhagen,SCK0ECme,2026-12-06T17:00:00Z,2,5.5,4.0,1.5,1.8,1.75,2026-11-30T07:14:46Z
-17,2026-12-06,16:00,Brondby,Odense,DEN_20261206T1500_brondby_vs_odense,jVRL1Z3k,2026-12-06T15:00:00Z,1,1.65,4.0,4.33,1.62,1.57,2026-11-30T07:14:46Z
-17,2026-12-06,14:00,Nordsjaelland,Lyngby,DEN_20261206T1300_nordsjaelland_vs_lyngby,KnHhGYIr,2026-12-06T13:00:00Z,1,1.4,4.75,5.5,1.57,1.38,2026-11-30T07:14:46Z
-17,2026-12-06,14:00,Midtjylland,Silkeborg,DEN_20261206T1300_midtjylland_vs_silkeborg,Knyj7etS,2026-12-06T13:00:00Z,2,1.33,5.25,6.5,1.6,1.36,2026-11-30T07:14:46Z
-17,2026-12-05,17:00,Aarhus,Randers FC,DEN_20261205T1600_aarhus_vs_randers-fc,GjSENGQ8,2026-12-05T16:00:00Z,2,1.5,4.33,5.0,1.62,1.55,2026-11-30T07:14:46Z
-16,2026-11-30,19:00,Odense,Nordsjaelland,DEN_20261130T1800_odense_vs_nordsjaelland,29k2dvS9,2026-11-30T18:00:00Z,3,3.5,3.9,1.8,1.45,1.48,2026-11-30T07:14:46Z
+gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
+17,2026-12-07,19:00,Viborg,Sonderjyske,DEN_20261207T1800_viborg_vs_sonderjyske,OrQTaDY1,2026-12-07T18:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-06,18:00,Horsens,FC Copenhagen,DEN_20261206T1700_horsens_vs_fc-copenhagen,SCK0ECme,2026-12-06T17:00:00Z,12,6.0,4.4,1.52,1.85,1.75,Talksportbet,2026-11-30T09:13:59Z
+17,2026-12-06,16:00,Brondby,Odense,DEN_20261206T1500_brondby_vs_odense,jVRL1Z3k,2026-12-06T15:00:00Z,10,1.65,4.0,5.0,1.67,1.65,Unibetuk,2026-11-30T09:13:59Z
+17,2026-12-06,14:00,Nordsjaelland,Lyngby,DEN_20261206T1300_nordsjaelland_vs_lyngby,KnHhGYIr,2026-12-06T13:00:00Z,10,1.44,5.0,6.25,1.55,1.42,Unibetuk,2026-11-30T09:13:59Z
+17,2026-12-06,14:00,Midtjylland,Silkeborg,DEN_20261206T1300_midtjylland_vs_silkeborg,Knyj7etS,2026-12-06T13:00:00Z,14,1.34,5.5,7.4,1.65,1.4,Unibetuk,2026-11-30T09:13:59Z
+17,2026-12-05,17:00,Aarhus,Randers FC,DEN_20261205T1600_aarhus_vs_randers-fc,GjSENGQ8,2026-12-05T16:00:00Z,14,1.55,4.33,5.3,1.67,1.6,Unibetuk,2026-11-30T09:13:59Z
+16,2026-11-30,19:00,Odense,Nordsjaelland,DEN_20261130T1800_odense_vs_nordsjaelland,29k2dvS9,2026-11-30T18:00:00Z,19,3.75,4.2,1.85,1.5,1.48,Unibetuk,2026-11-30T09:13:59Z

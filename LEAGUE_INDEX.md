@@ -102,6 +102,10 @@ after changing the registry (do not hand-edit).
 | `KOR_1_k-league-1` | K League 1 | South Korea | Soccerway | ❌ | schedule page |
 | `THA_1_thai-league-1` | Thai League 1 | Thailand | Soccerway | ❌ | schedule page |
 | `IDN_1_liga-1` | Liga 1 | Indonesia | Soccerway | ❌ | schedule page |
+| `BOL_1_division-profesional` | División Profesional | Bolivia | ESPN + Soccerway | ❌ | current round |
+| `ENG_U21_premier-league-2` | Premier League 2 | England | Soccerway | ❌ | schedule page |
+| `ENG_U21_professional-development-league` | Professional Development League | England | Soccerway | ❌ | schedule page |
+| `USA_3_usl-league-two` | USL League Two | United States | Soccerway | ❌ | schedule page |
 
 ## Goal-minute availability
 

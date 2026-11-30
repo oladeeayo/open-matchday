@@ -1,10 +1,10 @@
-gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,update_utc
-14,2026-12-07,14:00,Pyrgos,Athens Kallithea,GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,2026-12-07T13:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-14,2026-12-07,14:00,Chrisoupolis,Kalamaria,GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,2026-12-07T13:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-14,2026-12-06,14:00,Zakynthos,Olympiacos Piraeus B,GRE_20261206T1300_zakynthos_vs_olympiacos-piraeus,tbuts5qn,2026-12-06T13:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-14,2026-12-06,13:45,AEL Larissa,Panionios,GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,2026-12-06T12:45:00Z,0,,,,,,2026-11-30T07:14:46Z
-14,2026-12-06,11:30,Niki Volos,Marko,GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,2026-12-06T10:30:00Z,0,,,,,,2026-11-30T07:14:46Z
-14,2026-12-05,14:00,PAOK B,Panserraikos,GRE_20261205T1300_paok_vs_panserraikos,UsK6uh8s,2026-12-05T13:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-14,2026-12-05,14:00,Panthrakikos,Karditsa,GRE_20261205T1300_panthrakikos_vs_karditsa,GIOUZmxJ,2026-12-05T13:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-14,2026-12-05,13:45,Ellas Syrou,Asteras Tripolis B,GRE_20261205T1245_ellas-syrou_vs_asteras-tripolis,buwsPWN0,2026-12-05T12:45:00Z,0,,,,,,2026-11-30T07:14:46Z
-13,2026-11-30,14:00,Athens Kallithea,Zakynthos,GRE_20261130T1300_athens-kallithea_vs_zakynthos,Ghg3WEVQ,2026-11-30T13:00:00Z,1,1.02,19.0,29.0,,1.2,2026-11-30T07:14:46Z
+gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
+14,2026-12-07,14:00,Pyrgos,Athens Kallithea,GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,2026-12-07T13:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+14,2026-12-07,14:00,Chrisoupolis,Kalamaria,GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,2026-12-07T13:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+14,2026-12-06,14:00,Zakynthos,Olympiacos Piraeus B,GRE_20261206T1300_zakynthos_vs_olympiacos-piraeus,tbuts5qn,2026-12-06T13:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+14,2026-12-06,13:45,AEL Larissa,Panionios,GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,2026-12-06T12:45:00Z,0,,,,,,,2026-11-30T09:13:59Z
+14,2026-12-06,11:30,Niki Volos,Marko,GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,2026-12-06T10:30:00Z,0,,,,,,,2026-11-30T09:13:59Z
+14,2026-12-05,14:00,PAOK B,Panserraikos,GRE_20261205T1300_paok_vs_panserraikos,UsK6uh8s,2026-12-05T13:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+14,2026-12-05,14:00,Panthrakikos,Karditsa,GRE_20261205T1300_panthrakikos_vs_karditsa,GIOUZmxJ,2026-12-05T13:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+14,2026-12-05,13:45,Ellas Syrou,Asteras Tripolis B,GRE_20261205T1245_ellas-syrou_vs_asteras-tripolis,buwsPWN0,2026-12-05T12:45:00Z,0,,,,,,,2026-11-30T09:13:59Z
+13,2026-11-30,14:00,Athens Kallithea,Zakynthos,GRE_20261130T1300_athens-kallithea_vs_zakynthos,Ghg3WEVQ,2026-11-30T13:00:00Z,7,1.04,15.0,41.0,3.0,1.25,Ladbrokes,2026-11-30T09:13:59Z

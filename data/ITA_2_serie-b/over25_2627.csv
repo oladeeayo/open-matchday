@@ -1,12 +1,12 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-13,2026-12-06,19:30,Virtus Entella,Empoli,ITA_20261206T1830_entella_vs_empoli,0.5105,,,,no
-13,2026-12-06,17:15,Hellas Verona,Palermo,ITA_20261206T1615_verona_vs_palermo,0.6707,,,,yes
-13,2026-12-06,15:00,Cremonese,Catanzaro,ITA_20261206T1400_cremonese_vs_catanzaro,0.4138,,,,no
-13,2026-12-06,15:00,US Avellino,Sudtirol,ITA_20261206T1400_avellino_vs_sudtirol,0.6278,,,,yes
-13,2026-12-05,19:30,Juve Stabia,Benevento,ITA_20261205T1830_juve-stabia_vs_benevento,0.3903,,,,no
-13,2026-12-05,17:15,Padova,Vicenza,ITA_20261205T1615_padova_vs_vicenza,0.5514,,,,no
-13,2026-12-05,15:00,Modena,Arezzo,ITA_20261205T1400_modena_vs_arezzo,0.5241,,,,no
-13,2026-12-05,15:00,Mantova,Ascoli,ITA_20261205T1400_mantova_vs_ascoli,0.4811,,,,no
-13,2026-12-05,15:00,Cesena,Carrarese,ITA_20261205T1400_cesena_vs_carrarese,0.4256,,,,no
-13,2026-12-04,20:30,Pisa,Sampdoria,ITA_20261204T1930_pisa_vs_sampdoria,0.5853,1.78,Betway,+0.0418,no
+13,2026-12-06,19:30,Virtus Entella,Empoli,ITA_20261206T1830_entella_vs_empoli,0.5105,2.00,Midnite,+0.0210,no
+13,2026-12-06,17:15,Hellas Verona,Palermo,ITA_20261206T1615_verona_vs_palermo,0.6707,1.67,Midnite,+0.1200,yes
+13,2026-12-06,15:00,Cremonese,Catanzaro,ITA_20261206T1400_cremonese_vs_catanzaro,0.4138,1.84,Unibetuk,-0.2386,no
+13,2026-12-06,15:00,US Avellino,Sudtirol,ITA_20261206T1400_avellino_vs_sudtirol,0.6278,2.20,10bet,+0.3812,yes
+13,2026-12-05,19:30,Juve Stabia,Benevento,ITA_20261205T1830_juve-stabia_vs_benevento,0.3903,1.88,Unibetuk,-0.2663,no
+13,2026-12-05,17:15,Padova,Vicenza,ITA_20261205T1615_padova_vs_vicenza,0.5514,1.95,Unibetuk,+0.0753,no
+13,2026-12-05,15:00,Modena,Arezzo,ITA_20261205T1400_modena_vs_arezzo,0.5241,1.67,Midnite,-0.1247,no
+13,2026-12-05,15:00,Mantova,Ascoli,ITA_20261205T1400_mantova_vs_ascoli,0.4811,1.75,Paddy Power,-0.1580,no
+13,2026-12-05,15:00,Cesena,Carrarese,ITA_20261205T1400_cesena_vs_carrarese,0.4256,1.95,10bet,-0.1701,no
+13,2026-12-04,20:30,Pisa,Sampdoria,ITA_20261204T1930_pisa_vs_sampdoria,0.5853,1.85,Betfair,+0.0828,no
 13,2026-11-30,20:30,Catanzaro,US Avellino,ITA_20261130T1930_catanzaro_vs_avellino,0.5099,1.85,bet365,-0.0566,no

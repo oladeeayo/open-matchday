@@ -1,9 +1,9 @@
-gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,update_utc
-17,2026-12-05,15:00,Ynyshir Albions,Afan Lido,WAL_20261205T1400_ynyshir-albions_vs_afan-lido,82Y6HXxe,2026-12-05T14:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-05,15:00,Treowen,Llanelli,WAL_20261205T1400_treowen_vs_llanelli,zkzaJg8r,2026-12-05T14:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-05,15:00,Pontardawe,Trethomas Bluebirds,WAL_20261205T1400_pontardawe_vs_trethomas-bluebirds,46qTOFpL,2026-12-05T14:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-05,15:00,Llantwit Major,Aberystwyth,WAL_20261205T1400_llantwit-major_vs_aberystwyth,dttLQyG8,2026-12-05T14:00:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-04,20:45,Caerphilly,Pure Swansea,WAL_20261204T1945_caerphilly_vs_pure-swansea,vTcbQ74S,2026-12-04T19:45:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-04,20:45,Caerau Ely,Carmarthen Town,WAL_20261204T1945_caerau-ely_vs_carmarthen-town,6FajSTZF,2026-12-04T19:45:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-04,20:30,Pontypridd,Baglan Dragons,WAL_20261204T1930_pontypridd-united_vs_baglan-dragons,2J6yJPd2,2026-12-04T19:30:00Z,0,,,,,,2026-11-30T07:14:46Z
-17,2026-12-04,20:30,Newport City,Cardiff Draconians,WAL_20261204T1930_newport-city_vs_cardiff-draconians,ABlUKoSk,2026-12-04T19:30:00Z,0,,,,,,2026-11-30T07:14:46Z
+gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
+17,2026-12-05,15:00,Ynyshir Albions,Afan Lido,WAL_20261205T1400_ynyshir-albions_vs_afan-lido,82Y6HXxe,2026-12-05T14:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-05,15:00,Treowen,Llanelli,WAL_20261205T1400_treowen_vs_llanelli,zkzaJg8r,2026-12-05T14:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-05,15:00,Pontardawe,Trethomas Bluebirds,WAL_20261205T1400_pontardawe_vs_trethomas-bluebirds,46qTOFpL,2026-12-05T14:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-05,15:00,Llantwit Major,Aberystwyth,WAL_20261205T1400_llantwit-major_vs_aberystwyth,dttLQyG8,2026-12-05T14:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-04,20:45,Caerphilly,Pure Swansea,WAL_20261204T1945_caerphilly_vs_pure-swansea,vTcbQ74S,2026-12-04T19:45:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-04,20:45,Caerau Ely,Carmarthen Town,WAL_20261204T1945_caerau-ely_vs_carmarthen-town,6FajSTZF,2026-12-04T19:45:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-04,20:30,Pontypridd,Baglan Dragons,WAL_20261204T1930_pontypridd-united_vs_baglan-dragons,2J6yJPd2,2026-12-04T19:30:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-04,20:30,Newport City,Cardiff Draconians,WAL_20261204T1930_newport-city_vs_cardiff-draconians,ABlUKoSk,2026-12-04T19:30:00Z,0,,,,,,,2026-11-30T09:13:59Z

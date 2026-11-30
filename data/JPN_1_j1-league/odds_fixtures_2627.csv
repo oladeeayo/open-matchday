@@ -1,11 +1,11 @@
-gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,update_utc
-33,2026-12-06,08:00,Machida Zelvia,Fagiano Okayama,JPN_20261206T0700_machida-zelvia_vs_okayama,l6B1MEeR,2026-12-06T07:00:00Z,1,1.8,3.5,4.0,1.75,1.8,2026-11-30T07:14:46Z
-33,2026-12-06,08:00,Kashiwa Reysol,Avispa Fukuoka,JPN_20261206T0700_kashiwa-reysol_vs_avispa-fukuoka,44680XY7,2026-12-06T07:00:00Z,1,1.5,4.2,5.25,1.8,1.67,2026-11-30T07:14:46Z
-33,2026-12-06,07:00,Gamba Osaka,Yokohama F. Marinos,JPN_20261206T0600_gamba-osaka_vs_yokohama-f-marinos,Kl2XGhJl,2026-12-06T06:00:00Z,1,2.15,3.5,2.9,1.5,1.57,2026-11-30T07:14:46Z
-33,2026-12-06,06:00,Sanfrecce Hiroshima,Vissel Kobe,JPN_20261206T0500_sanfrecce-hiroshima_vs_vissel-kobe,0S3mDAID,2026-12-06T05:00:00Z,1,1.85,3.8,3.4,1.57,1.57,2026-11-30T07:14:46Z
-33,2026-12-05,07:00,V-Varen Nagasaki,Shimizu S-Pulse,JPN_20261205T0600_v-varen-nagasaki_vs_shimizu-s-pulse,8hwXKMyK,2026-12-05T06:00:00Z,1,2.7,3.1,2.5,1.8,1.95,2026-11-30T07:14:46Z
-33,2026-12-05,07:00,Cerezo Osaka,Mito Hollyhock,JPN_20261205T0600_cerezo-osaka_vs_mito,SE5uFWm1,2026-12-05T06:00:00Z,1,1.78,3.8,3.75,1.67,1.67,2026-11-30T07:14:46Z
-33,2026-12-05,06:00,Tokyo Verdy 1969,Kyoto Sanga,JPN_20261205T0500_verdy_vs_kyoto,GhDgOzRE,2026-12-05T05:00:00Z,1,2.63,3.1,2.5,1.91,2.15,2026-11-30T07:14:46Z
-33,2026-12-05,06:00,Urawa Red Diamonds,Nagoya Grampus,JPN_20261205T0500_urawa-reds_vs_nagoya-grampus,OQ4h4FZr,2026-12-05T05:00:00Z,1,2.15,3.6,2.88,1.53,1.6,2026-11-30T07:14:46Z
-33,2026-12-05,05:00,JEF United Ichihara-Chiba,Kashima Antlers,JPN_20261205T0400_chiba_vs_kashima-antlers,dv302g4e,2026-12-05T04:00:00Z,1,4.75,3.8,1.6,1.75,1.7,2026-11-30T07:14:46Z
-33,2026-12-04,10:30,FC Tokyo,Kawasaki Frontale,JPN_20261204T0930_fc-tokyo_vs_kawasaki-frontale,hrEM9yCL,2026-12-04T09:30:00Z,1,1.62,4.2,4.2,1.5,1.45,2026-11-30T07:14:46Z
+gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
+33,2026-12-06,08:00,Machida Zelvia,Fagiano Okayama,JPN_20261206T0700_machida-zelvia_vs_okayama,l6B1MEeR,2026-12-06T07:00:00Z,9,1.81,3.5,4.4,1.8,1.95,10bet,2026-11-30T09:13:59Z
+33,2026-12-06,08:00,Kashiwa Reysol,Avispa Fukuoka,JPN_20261206T0700_kashiwa-reysol_vs_avispa-fukuoka,44680XY7,2026-12-06T07:00:00Z,9,1.53,4.2,6.25,1.83,1.73,BetUK,2026-11-30T09:13:59Z
+33,2026-12-06,07:00,Gamba Osaka,Yokohama F. Marinos,JPN_20261206T0600_gamba-osaka_vs_yokohama-f-marinos,Kl2XGhJl,2026-12-06T06:00:00Z,9,2.2,3.5,3.1,1.53,1.65,10bet,2026-11-30T09:13:59Z
+33,2026-12-06,06:00,Sanfrecce Hiroshima,Vissel Kobe,JPN_20261206T0500_sanfrecce-hiroshima_vs_vissel-kobe,0S3mDAID,2026-12-06T05:00:00Z,9,1.88,3.8,3.8,1.6,1.62,10bet,2026-11-30T09:13:59Z
+33,2026-12-05,07:00,V-Varen Nagasaki,Shimizu S-Pulse,JPN_20261205T0600_v-varen-nagasaki_vs_shimizu-s-pulse,8hwXKMyK,2026-12-05T06:00:00Z,9,2.75,3.2,2.56,1.8,2.1,10bet,2026-11-30T09:13:59Z
+33,2026-12-05,07:00,Cerezo Osaka,Mito Hollyhock,JPN_20261205T0600_cerezo-osaka_vs_mito,SE5uFWm1,2026-12-05T06:00:00Z,9,1.81,3.9,3.9,1.67,1.73,Betfred,2026-11-30T09:13:59Z
+33,2026-12-05,06:00,Tokyo Verdy 1969,Kyoto Sanga,JPN_20261205T0500_verdy_vs_kyoto,GhDgOzRE,2026-12-05T05:00:00Z,9,2.7,3.1,2.68,1.91,2.2,Betfred,2026-11-30T09:13:59Z
+33,2026-12-05,06:00,Urawa Red Diamonds,Nagoya Grampus,JPN_20261205T0500_urawa-reds_vs_nagoya-grampus,OQ4h4FZr,2026-12-05T05:00:00Z,9,2.2,3.6,3.0,1.55,1.65,10bet,2026-11-30T09:13:59Z
+33,2026-12-05,05:00,JEF United Ichihara-Chiba,Kashima Antlers,JPN_20261205T0400_chiba_vs_kashima-antlers,dv302g4e,2026-12-05T04:00:00Z,12,5.33,4.0,1.63,1.8,1.8,10bet,2026-11-30T09:13:59Z
+33,2026-12-04,10:30,FC Tokyo,Kawasaki Frontale,JPN_20261204T0930_fc-tokyo_vs_kawasaki-frontale,hrEM9yCL,2026-12-04T09:30:00Z,12,1.67,4.25,4.55,1.57,1.52,Unibetuk,2026-11-30T09:13:59Z
