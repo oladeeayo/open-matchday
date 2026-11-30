@@ -1,10 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-5,2026-08-22,13:45,Korona Kielce,Motor Lublin,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-22,16:30,Piast Gliwice,Legia,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-22,19:15,Slask Wroclaw,Widzew Lodz,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,13:45,Radomiak Radom,Zaglebie,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,16:30,GKS Katowice,Wisla Plock,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,19:15,Pogon Szczecin,Wisla,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-28,17:00,Wisla Plock,Korona Kielce,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-28,19:30,Legia,Slask Wroclaw,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-29,11:15,Radomiak Radom,Cracovia,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,3 +99,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 16,2026-11-28,14:45,Widzew Lodz,Zaglebie,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-28,17:30,Slask Wroclaw,GKS Katowice,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-28,20:15,Wisla,Motor Lublin,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-29,14:45,Lech Poznan,Pogon Szczecin,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-29,17:30,Legia,Wieczysta Krakow,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-29,20:15,Jagiellonia,Radomiak Radom,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

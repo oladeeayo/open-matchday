@@ -1,6 +1,10 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-14,2026-11-29,20:00,N.E.C. Nijmegen,FC Twente,NED_20261129T1900_nijmegen_vs_twente,0.7387,1.36,bet365,+0.0047,yes
-14,2026-11-29,16:45,PEC Zwolle,AZ,NED_20261129T1545_zwolle_vs_az-alkmaar,0.6732,1.44,bet365,-0.0306,yes
-14,2026-11-29,14:30,Fortuna Sittard,sc Heerenveen,NED_20261129T1330_sittard_vs_heerenveen,0.6697,1.57,bet365,+0.0514,yes
-14,2026-11-29,14:30,Feyenoord,Ajax,NED_20261129T1330_feyenoord_vs_ajax,0.7286,1.40,bet365,+0.0200,yes
-14,2026-11-29,12:15,ADO Den Haag,FC Utrecht,NED_20261129T1115_den-haag_vs_utrecht,0.7788,1.53,bet365,+0.1916,yes
+15,2026-12-06,16:45,ADO Den Haag,Excelsior Rotterdam,NED_20261206T1545_den-haag_vs_excelsior,0.7592,1.62,bet365,+0.2299,yes
+15,2026-12-06,14:30,Ajax,FC Utrecht,NED_20261206T1330_ajax_vs_utrecht,0.7754,1.36,bet365,+0.0546,yes
+15,2026-12-06,12:15,sc Heerenveen,SC Cambuur,NED_20261206T1115_heerenveen_vs_cambuur,0.6304,1.36,bet365,-0.1426,yes
+15,2026-12-05,21:00,Fortuna Sittard,PEC Zwolle,NED_20261205T2000_sittard_vs_zwolle,0.5569,1.67,bet365,-0.0700,no
+15,2026-12-05,20:00,AZ,PSV,NED_20261205T1900_az-alkmaar_vs_psv,0.7723,1.30,Betway,+0.0039,yes
+15,2026-12-05,18:45,Sparta Rotterdam,N.E.C. Nijmegen,NED_20261205T1745_sparta-rotterdam_vs_nijmegen,0.7198,1.44,bet365,+0.0365,yes
+15,2026-12-05,16:30,Willem II,Feyenoord,NED_20261205T1530_willem-ii_vs_feyenoord,0.8257,1.33,bet365,+0.0982,yes
+15,2026-12-04,20:00,Telstar,FC Groningen,NED_20261204T1900_telstar_vs_groningen,0.8574,1.50,bet365,+0.2862,yes
+15,2026-12-06,14:30,Go Ahead Eagles,FC Twente,NED_20261206T1330_g-a-eagles_vs_twente,0.6577,1.36,bet365,-0.1055,yes

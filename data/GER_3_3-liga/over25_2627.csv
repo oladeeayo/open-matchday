@@ -1,4 +1,9 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-15,2026-11-29,19:30,FC Ingolstadt 04,Jahn Regensburg,GER_20261129T1830_ingolstadt_vs_regensburg,0.7582,1.53,bet365,+0.1600,yes
-15,2026-11-29,16:30,SV Wehen Wiesbaden,SV Meppen,GER_20261129T1530_wehen_vs_meppen,0.4897,1.57,bet365,-0.2312,no
-15,2026-11-29,13:30,Viktoria Köln,Fortuna Köln,GER_20261129T1230_fc-viktoria-koln_vs_fortuna-koln,0.7101,1.60,bet365,+0.1362,yes
+16,2026-12-06,19:30,Alemannia Aachen,TSV Havelse,GER_20261206T1830_alemannia-aachen_vs_tsv-havelse,0.5981,1.25,Betano,-0.2524,no
+16,2026-12-06,16:30,TSG 1899 Hoffenheim II,1. FC Saarbrücken,GER_20261206T1530_hoffenheim_vs_saarbrucken,0.7367,1.29,Betano,-0.0497,yes
+16,2026-12-05,16:30,Fortuna Düsseldorf,SV Wehen Wiesbaden,GER_20261205T1530_dusseldorf_vs_wehen,0.5259,1.53,Betano,-0.1953,no
+16,2026-12-05,14:00,Würzburger Kickers,Viktoria Köln,GER_20261205T1300_wurzburger-kickers_vs_fc-viktoria-koln,0.5754,1.40,Betano,-0.1944,no
+16,2026-12-05,14:00,SC Verl,FC Ingolstadt 04,GER_20261205T1300_verl_vs_ingolstadt,0.6098,1.30,Betano,-0.2073,yes
+16,2026-12-05,14:00,Fortuna Köln,Hansa Rostock,GER_20261205T1300_fortuna-koln_vs_hansa-rostock,0.3690,1.62,Betano,-0.4023,no
+16,2026-12-04,19:00,MSV Duisburg,SV Waldhof Mannheim,GER_20261204T1800_duisburg_vs_mannheim,0.6882,1.40,Betano,-0.0365,yes
+16,2026-12-06,13:30,Jahn Regensburg,Preußen Münster,GER_20261206T1230_regensburg_vs_preussen-munster,0.6010,1.45,Betano,-0.1285,yes

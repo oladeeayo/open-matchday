@@ -1,6 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-32,2026-11-29,08:00,Machida Zelvia,Tokyo Verdy 1969,JPN_20261129T0700_machida-zelvia_vs_verdy,0.3074,2.25,Betano,-0.3084,no
-32,2026-11-29,07:00,Nagoya Grampus,Avispa Fukuoka,JPN_20261129T0600_nagoya-grampus_vs_avispa-fukuoka,0.4853,2.25,bet365,+0.0919,no
-32,2026-11-29,07:00,Kawasaki Frontale,Gamba Osaka,JPN_20261129T0600_kawasaki-frontale_vs_gamba-osaka,0.6139,1.60,Betway,-0.0178,yes
-32,2026-11-29,06:00,Yokohama F. Marinos,FC Tokyo,JPN_20261129T0500_yokohama-f-marinos_vs_fc-tokyo,0.5505,1.67,bet365,-0.0807,no
-32,2026-11-29,06:00,Mito Hollyhock,V-Varen Nagasaki,JPN_20261129T0500_mito_vs_v-varen-nagasaki,0.3582,2.10,bet365,-0.2479,no
+33,2026-12-06,08:00,Machida Zelvia,Fagiano Okayama,JPN_20261206T0700_machida-zelvia_vs_okayama,0.4347,1.80,Betway,-0.2176,no
+33,2026-12-06,08:00,Kashiwa Reysol,Avispa Fukuoka,JPN_20261206T0700_kashiwa-reysol_vs_avispa-fukuoka,0.5154,1.67,Betway,-0.1393,no
+33,2026-12-06,07:00,Gamba Osaka,Yokohama F. Marinos,JPN_20261206T0600_gamba-osaka_vs_yokohama-f-marinos,0.5291,1.57,Betway,-0.1694,no
+33,2026-12-06,06:00,Sanfrecce Hiroshima,Vissel Kobe,JPN_20261206T0500_sanfrecce-hiroshima_vs_vissel-kobe,0.5244,1.57,Betway,-0.1766,no
+33,2026-12-05,07:00,V-Varen Nagasaki,Shimizu S-Pulse,JPN_20261205T0600_v-varen-nagasaki_vs_shimizu-s-pulse,0.4072,1.95,Betway,-0.2061,no
+33,2026-12-05,07:00,Cerezo Osaka,Mito Hollyhock,JPN_20261205T0600_cerezo-osaka_vs_mito,0.5419,1.67,Betway,-0.0950,no
+33,2026-12-05,06:00,Tokyo Verdy 1969,Kyoto Sanga,JPN_20261205T0500_verdy_vs_kyoto,0.3757,2.15,Betway,-0.1922,no
+33,2026-12-05,06:00,Urawa Red Diamonds,Nagoya Grampus,JPN_20261205T0500_urawa-reds_vs_nagoya-grampus,0.6258,1.60,Betway,+0.0014,yes
+33,2026-12-05,05:00,JEF United Ichihara-Chiba,Kashima Antlers,JPN_20261205T0400_chiba_vs_kashima-antlers,0.5744,1.70,Betway,-0.0236,no
+33,2026-12-04,10:30,FC Tokyo,Kawasaki Frontale,JPN_20261204T0930_fc-tokyo_vs_kawasaki-frontale,0.5156,1.45,Betway,-0.2524,no

@@ -1,14 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-17,2026-08-14,18:00,Elfsborg,Vasteras SK,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-15,14:00,Mjallby,Sirius,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-16,13:00,Brommapojkarna,Orgryte,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-16,13:00,Degerfors,Goteborg,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-16,13:00,Djurgarden,AIK,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-16,15:30,GAIS,Malmo FF,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-16,15:30,Kalmar,Hammarby,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-17,18:00,Hacken,Halmstad,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-08-21,18:00,Sirius,Hacken,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-08-22,14:00,Orgryte,Halmstad,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-08-23,13:00,Goteborg,Elfsborg,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-08-23,13:00,Vasteras SK,Kalmar,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-08-23,15:30,Brommapojkarna,Degerfors,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -96,7 +86,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 28,2026-11-08,16:30,AIK,Hacken,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 28,2026-11-08,16:30,Brommapojkarna,Mjallby,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 28,2026-11-08,16:30,Kalmar,Sirius,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-11-21,13:00,Ostersund,Varberg,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-11-21,13:00,Ostersund,Varberg,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 29,2026-11-21,15:00,AIK,Degerfors,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 29,2026-11-21,15:00,Mjallby,Malmo FF,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 29,2026-11-21,17:30,GAIS,Vasteras SK,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,4 +95,12 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 29,2026-11-22,16:30,Brommapojkarna,Halmstad,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 29,2026-11-23,19:00,Hammarby,Goteborg,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 29,2026-11-23,19:00,Orgryte,Kalmar,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-28,13:00,Varberg,Ostersund,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-11-28,13:00,Varberg,Ostersund,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Degerfors,Orgryte,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Djurgarden,Hacken,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Elfsborg,GAIS,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Goteborg,Sirius,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Halmstad,Mjallby,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Kalmar,AIK,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Malmo FF,Brommapojkarna,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-11-29,15:00,Vasteras SK,Hammarby,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -1,9 +1,3 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,update_utc
-30,2026-11-29,15:00,Vasteras SK,Hammarby,SWE_20261129T1400_vasteras-sk_vs_hammarby,rBMskRt0,2026-11-29T14:00:00Z,3,9.0,6.25,1.22,1.91,1.44,2026-11-29T06:34:28Z
-30,2026-11-29,15:00,Malmo FF,Brommapojkarna,SWE_20261129T1400_malmo-ff_vs_brommapojkarna,jJEFohz8,2026-11-29T14:00:00Z,3,1.51,4.33,5.25,1.57,1.5,2026-11-29T06:34:28Z
-30,2026-11-29,15:00,Kalmar,AIK,SWE_20261129T1400_kalmar_vs_aik,vwGjm5BC,2026-11-29T14:00:00Z,3,2.0,3.6,3.4,1.53,1.6,2026-11-29T06:34:28Z
-30,2026-11-29,15:00,Halmstad,Mjallby,SWE_20261129T1400_halmstad_vs_mjallby,CjEboqtP,2026-11-29T14:00:00Z,3,1.53,4.2,5.25,1.88,1.8,2026-11-29T06:34:28Z
-30,2026-11-29,15:00,Goteborg,Sirius,SWE_20261129T1400_ifk-goteborg_vs_sirius,fiL6mE5e,2026-11-29T14:00:00Z,3,4.0,3.75,1.73,1.62,1.62,2026-11-29T06:34:28Z
-30,2026-11-29,15:00,Elfsborg,GAIS,SWE_20261129T1400_elfsborg_vs_gais,Gd619eSE,2026-11-29T14:00:00Z,3,1.79,3.8,3.9,1.53,1.53,2026-11-29T06:34:28Z
-30,2026-11-29,15:00,Djurgarden,Hacken,SWE_20261129T1400_djurgarden_vs_hacken,MwNbkzyq,2026-11-29T14:00:00Z,3,2.15,3.6,3.0,1.5,1.6,2026-11-29T06:34:28Z
-30,2026-11-29,15:00,Degerfors,Orgryte,SWE_20261129T1400_degerfors_vs_orgryte,zoJZjmCm,2026-11-29T14:00:00Z,3,1.83,3.6,3.7,1.62,1.7,2026-11-29T06:34:28Z
+13,2026-12-06,14:00,Orgryte,Varberg,SWE_20261206T1300_orgryte_vs_varberg,l4jlRBJi,2026-12-06T13:00:00Z,0,,,,,,2026-11-30T07:14:46Z
+13,2026-12-03,19:00,Varberg,Orgryte,SWE_20261203T1800_varberg_vs_orgryte,dA3238Rp,2026-12-03T18:00:00Z,2,2.25,3.5,2.75,1.57,1.67,2026-11-30T07:14:46Z

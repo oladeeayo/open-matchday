@@ -1,7 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-12,2026-11-29,17:30,Arsenal,Man City,ENG_20261129T1630_arsenal_vs_manchester-city,0.4828,1.67,bet365,-0.1937,no
-12,2026-11-29,15:05,Sunderland,Spurs,ENG_20261129T1405_sunderland_vs_tottenham,0.1774,2.10,bet365,-0.6274,no
-12,2026-11-29,15:05,Fulham,Bournemouth,ENG_20261129T1405_fulham_vs_bournemouth,0.6372,1.80,bet365,+0.1469,yes
-12,2026-11-29,15:05,Crystal Palace,Hull,ENG_20261129T1405_crystal-palace_vs_hull-city,0.5521,1.80,bet365,-0.0063,no
-12,2026-11-29,15:05,Brighton,Newcastle,ENG_20261129T1405_brighton_vs_newcastle-utd,0.6008,1.53,bet365,-0.0807,yes
-12,2026-11-29,13:00,Everton,Liverpool,ENG_20261129T1200_everton_vs_liverpool,0.4933,1.62,bet365,-0.2008,no
+13,2026-12-03,21:00,Spurs,Fulham,ENG_20261203T2000_tottenham_vs_fulham,0.2935,1.73,bet365,-0.4922,no
+13,2026-12-02,21:15,Newcastle,Man Utd,ENG_20261202T2015_newcastle-utd_vs_manchester-united,0.4997,1.50,bet365,-0.2505,no
+13,2026-12-02,21:15,Brentford,Arsenal,ENG_20261202T2015_brentford_vs_arsenal,0.3840,1.75,Betano,-0.3280,no
+13,2026-12-02,21:15,Bournemouth,Brighton,ENG_20261202T2015_bournemouth_vs_brighton,0.4675,1.73,bet365,-0.1912,no
+13,2026-12-02,21:15,Aston Villa,Everton,ENG_20261202T2015_aston-villa_vs_everton,0.3395,1.73,bet365,-0.4127,no
+13,2026-12-02,20:30,Man City,Leeds,ENG_20261202T1930_manchester-city_vs_leeds,0.5019,1.57,bet365,-0.2121,no
+13,2026-12-02,20:30,Liverpool,Sunderland,ENG_20261202T1930_liverpool_vs_sunderland,0.5122,1.57,bet365,-0.1959,no
+13,2026-12-02,20:30,Hull,Nott'm Forest,ENG_20261202T1930_hull-city_vs_nottingham,0.4723,1.91,bet365,-0.0979,no
+13,2026-12-02,20:30,Chelsea,Crystal Palace,ENG_20261202T1930_chelsea_vs_crystal-palace,0.7038,1.50,bet365,+0.0558,yes
+13,2026-12-01,21:00,Coventry,Ipswich,ENG_20261201T2000_coventry_vs_ipswich,0.7058,1.73,bet365,+0.2211,yes

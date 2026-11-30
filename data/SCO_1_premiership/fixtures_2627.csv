@@ -1,5 +1,4 @@
 gw,date,time,home,away
-15,2026-11-29,16:00,Heart of Midlothian,Celtic
 16,2026-12-02,20:45,Dundee,Celtic
 16,2026-12-02,20:45,Falkirk,Motherwell
 16,2026-12-02,20:45,Heart of Midlothian,Aberdeen
@@ -50,23 +49,23 @@ gw,date,time,home,away
 18,2027-01-13,20:45,Celtic,Hibernian
 18,2027-01-13,21:00,St. Johnstone,Rangers
 24,2027-01-23,16:00,Dundee,Aberdeen
-24,2027-01-23,16:00,Falkirk,Heart of Midlothian
 24,2027-01-23,16:00,Hibernian,Kilmarnock
 24,2027-01-23,16:00,Motherwell,Dundee United
 24,2027-01-23,16:00,Rangers,St. Johnstone
+24,2027-01-23,18:45,Falkirk,Heart of Midlothian
 24,2027-01-24,16:00,St. Mirren,Celtic
-25,2027-01-30,16:00,Aberdeen,Rangers
+25,2027-01-29,21:00,Aberdeen,Rangers
 25,2027-01-30,16:00,Dundee,Hibernian
-25,2027-01-30,16:00,Heart of Midlothian,St. Mirren
 25,2027-01-30,16:00,Kilmarnock,Motherwell
 25,2027-01-30,16:00,St. Johnstone,Dundee United
+25,2027-01-30,18:45,Heart of Midlothian,St. Mirren
 25,2027-01-31,16:00,Celtic,Falkirk
 26,2027-02-03,20:45,Aberdeen,Falkirk
 26,2027-02-03,20:45,Dundee United,Hibernian
 26,2027-02-03,20:45,Heart of Midlothian,Dundee
-26,2027-02-03,20:45,Motherwell,Celtic
 26,2027-02-03,20:45,Rangers,Kilmarnock
 26,2027-02-03,20:45,St. Mirren,St. Johnstone
+26,2027-02-03,21:00,Motherwell,Celtic
 27,2027-02-13,16:00,Celtic,Heart of Midlothian
 27,2027-02-13,16:00,Dundee,St. Johnstone
 27,2027-02-13,16:00,Falkirk,Rangers

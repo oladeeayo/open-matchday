@@ -1,4 +1,9 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-10,2026-11-29,13:00,Port FC,Prachuap,THA_20261129T1200_port-fc_vs_prachuap,0.5093,1.67,Betway,-0.1495,no
-10,2026-11-29,12:30,Ayutthaya Utd,Rayong FC,THA_20261129T1130_ayutthaya-united_vs_rayong-fc,0.6626,1.67,Betway,+0.1066,yes
-10,2026-11-29,12:00,Sukhothai,Bangkok Utd,THA_20261129T1100_sukhothai_vs_bangkok-utd,0.4876,1.60,Betway,-0.2199,no
+11,2026-12-07,13:00,Prachuap,Pathum United,THA_20261207T1200_prachuap_vs_pathum-united,0.3284,,,,no
+11,2026-12-06,13:00,Buriram,Port FC,THA_20261206T1200_buriram-united-f-c_vs_port-fc,0.6167,,,,yes
+11,2026-12-06,12:30,Ratchaburi,Uthai Thani,THA_20261206T1130_ratchaburi_vs_uthai-thani,0.5399,,,,no
+11,2026-12-06,12:00,Chiangrai Utd,Ayutthaya Utd,THA_20261206T1100_chiangrai-utd_vs_ayutthaya-united,0.4659,,,,no
+11,2026-12-05,13:00,Bangkok Utd,Pattani,THA_20261205T1200_bangkok-utd_vs_pattani,0.6545,,,,yes
+11,2026-12-05,12:30,Sisaket United,Lamphun Warrior,THA_20261205T1130_sisaket-united_vs_lamphun-warrior,0.6132,,,,yes
+11,2026-12-05,12:00,Chonburi,Rasisalai Utd,THA_20261205T1100_chonburi_vs_rasisalai-united,0.6282,,,,yes
+11,2026-12-04,13:00,Rayong FC,Sukhothai,THA_20261204T1200_rayong-fc_vs_sukhothai,0.4606,,,,no

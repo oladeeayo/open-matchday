@@ -1,6 +1,4 @@
 gw,date,time,home,away
-12,2026-11-29,19:00,Gil Vicente FC,Estoril Praia
-12,2026-11-29,21:30,FC Porto,Sporting CP
 12,2026-11-30,21:15,Casa Pia AC,SC Braga
 12,2026-11-30,21:15,SL Benfica,FC Famalicão
 13,2026-12-04,21:15,Sporting CP,Marítimo M.
@@ -21,43 +19,43 @@ gw,date,time,home,away
 14,2026-12-13,19:00,Vitória SC,FC Alverca
 14,2026-12-13,21:30,FC Porto,Estrela Amadora
 14,2026-12-14,21:15,SL Benfica,SC Braga
-15,2026-12-20,01:00,CD Nacional,Moreirense FC
-15,2026-12-20,01:00,Estrela Amadora,Marítimo M.
-15,2026-12-20,01:00,FC Alverca,Gil Vicente FC
-15,2026-12-20,01:00,FC Arouca,Casa Pia AC
-15,2026-12-20,01:00,FC Famalicão,FC Porto
-15,2026-12-20,01:00,Rio Ave FC,SL Benfica
-15,2026-12-20,01:00,SC Braga,Académico
-15,2026-12-20,01:00,Santa Clara,Vitória SC
-15,2026-12-20,01:00,Sporting CP,Estoril Praia
-16,2026-12-27,01:00,Casa Pia AC,FC Famalicão
-16,2026-12-27,01:00,Estoril Praia,FC Alverca
-16,2026-12-27,01:00,FC Porto,CD Nacional
-16,2026-12-27,01:00,Gil Vicente FC,FC Arouca
-16,2026-12-27,01:00,Marítimo M.,SC Braga
-16,2026-12-27,01:00,Moreirense FC,Académico
-16,2026-12-27,01:00,SL Benfica,Sporting CP
-16,2026-12-27,01:00,Santa Clara,Estrela Amadora
-16,2026-12-27,01:00,Vitória SC,Rio Ave FC
+15,2026-12-19,19:00,FC Alverca,Gil Vicente FC
+15,2026-12-19,21:30,FC Arouca,Casa Pia AC
+15,2026-12-20,16:30,CD Nacional,Moreirense FC
+15,2026-12-20,19:00,Estrela Amadora,Marítimo M.
+15,2026-12-20,21:30,Santa Clara,Vitória SC
+15,2026-12-21,19:45,Rio Ave FC,SL Benfica
+15,2026-12-21,21:45,FC Famalicão,FC Porto
+15,2026-12-22,19:45,SC Braga,Académico
+15,2026-12-22,21:45,Sporting CP,Estoril Praia
+16,2026-12-27,16:30,Santa Clara,Estrela Amadora
+16,2026-12-28,19:00,Marítimo M.,SC Braga
+16,2026-12-28,19:45,Gil Vicente FC,FC Arouca
+16,2026-12-28,21:45,FC Porto,CD Nacional
+16,2026-12-29,19:45,Casa Pia AC,FC Famalicão
+16,2026-12-29,21:45,SL Benfica,Sporting CP
+16,2026-12-30,21:15,Estoril Praia,FC Alverca
+17,2027-01-02,21:30,Sporting CP,Santa Clara
+16,2027-01-03,16:30,Moreirense FC,Académico
+16,2027-01-03,21:30,Vitória SC,Rio Ave FC
 11,2027-01-04,21:15,Estoril Praia,Marítimo M.
-17,2027-01-10,01:00,Académico,Casa Pia AC
-17,2027-01-10,01:00,CD Nacional,Gil Vicente FC
-17,2027-01-10,01:00,Estrela Amadora,Estoril Praia
-17,2027-01-10,01:00,FC Alverca,Marítimo M.
-17,2027-01-10,01:00,FC Arouca,SL Benfica
-17,2027-01-10,01:00,FC Famalicão,Vitória SC
-17,2027-01-10,01:00,Rio Ave FC,Moreirense FC
-17,2027-01-10,01:00,SC Braga,FC Porto
-17,2027-01-10,01:00,Sporting CP,Santa Clara
-18,2027-01-17,01:00,Académico,SL Benfica
-18,2027-01-17,01:00,CD Nacional,Santa Clara
-18,2027-01-17,01:00,Casa Pia AC,Marítimo M.
-18,2027-01-17,01:00,FC Alverca,FC Porto
-18,2027-01-17,01:00,FC Arouca,Vitória SC
-18,2027-01-17,01:00,FC Famalicão,Estoril Praia
-18,2027-01-17,01:00,Rio Ave FC,Gil Vicente FC
-18,2027-01-17,01:00,SC Braga,Moreirense FC
-18,2027-01-17,01:00,Sporting CP,Estrela Amadora
+17,2027-01-10,16:30,CD Nacional,Gil Vicente FC
+17,2027-01-10,16:30,FC Alverca,Marítimo M.
+17,2027-01-10,19:00,Académico,Casa Pia AC
+17,2027-01-10,19:00,FC Arouca,SL Benfica
+17,2027-01-10,19:00,Rio Ave FC,Moreirense FC
+17,2027-01-10,21:30,SC Braga,FC Porto
+17,2027-01-11,19:45,FC Famalicão,Vitória SC
+17,2027-01-11,21:15,Estrela Amadora,Estoril Praia
+18,2027-01-15,21:15,FC Alverca,FC Porto
+18,2027-01-16,16:30,CD Nacional,Santa Clara
+18,2027-01-16,19:00,SC Braga,Moreirense FC
+18,2027-01-16,21:30,Sporting CP,Estrela Amadora
+18,2027-01-17,16:30,Casa Pia AC,Marítimo M.
+18,2027-01-17,19:00,Académico,SL Benfica
+18,2027-01-17,21:30,Rio Ave FC,Gil Vicente FC
+18,2027-01-18,19:45,FC Famalicão,Estoril Praia
+18,2027-01-18,21:45,FC Arouca,Vitória SC
 19,2027-01-24,01:00,Estoril Praia,CD Nacional
 19,2027-01-24,01:00,Estrela Amadora,FC Alverca
 19,2027-01-24,01:00,FC Porto,Rio Ave FC

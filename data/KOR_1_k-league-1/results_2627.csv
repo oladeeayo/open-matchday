@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-20,2026-07-25,11:30,Gimcheon Sangmu,Daejeon,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-20,2026-07-25,11:30,Pohang,Jeonbuk,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 20,2026-07-26,11:30,Anyang,Gangwon,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 20,2026-07-26,11:30,Gwangju FC,Jeju SK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 20,2026-07-26,11:30,Incheon,Bucheon FC 1995,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,3 +103,5 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 37,2026-11-28,06:00,Seoul,Daejeon,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 37,2026-11-28,08:30,Bucheon FC 1995,Gimcheon Sangmu,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 37,2026-11-28,08:30,Pohang,Gwangju FC,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+37,2026-11-29,06:00,Ulsan HD,Jeonbuk,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+37,2026-11-29,08:30,Incheon,Gangwon,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
