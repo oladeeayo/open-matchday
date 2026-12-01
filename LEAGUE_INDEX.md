@@ -106,6 +106,8 @@ after changing the registry (do not hand-edit).
 | `ENG_U21_premier-league-2` | Premier League 2 | England | Soccerway | ❌ | schedule page |
 | `ENG_U21_professional-development-league` | Professional Development League | England | Soccerway | ❌ | schedule page |
 | `USA_3_usl-league-two` | USL League Two | United States | Soccerway | ❌ | schedule page |
+| `ISR_1_premier-league` | Israeli Premier League | Israel | Soccerway | ❌ | schedule page |
+| `HKG_1_premier-league` | Hong Kong Premier League | Hong Kong | Soccerway | ❌ | schedule page |
 
 ## Goal-minute availability
 

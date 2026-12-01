@@ -1,11 +1,9 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-17,2026-12-05,17:00,Tikves,Sileks,MKD_20261205T1600_tikves_vs_sileks,KMkUx7qh,2026-12-05T16:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-17,2026-12-05,17:00,Shkendija Haracine,Vardar,MKD_20261205T1600_shkendija-haracine_vs_vardar,jm94MoaB,2026-12-05T16:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-17,2026-12-05,17:00,FK Skopje,Bregalnica Stip,MKD_20261205T1600_fk-skopje_vs_bregalnica-stip,rN5dO7Ub,2026-12-05T16:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-17,2026-12-05,17:00,Bashkimi,Shkendija,MKD_20261205T1600_bashkimi_vs_shkendija-tetovo,dpCCKPTN,2026-12-05T16:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-17,2026-12-05,17:00,Arsimi,Struga,MKD_20261205T1600_arsimi_vs_struga,hGcrF3io,2026-12-05T16:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-16,2026-12-02,13:00,Vardar,Bashkimi,MKD_20261202T1200_vardar_vs_bashkimi,KpSv6QEU,2026-12-02T12:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-16,2026-12-02,12:00,Struga,Tikves,MKD_20261202T1100_struga_vs_tikves,0GVO98F5,2026-12-02T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-16,2026-12-02,12:00,Shkendija,Arsimi,MKD_20261202T1100_shkendija-tetovo_vs_arsimi,YTTW7npI,2026-12-02T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-16,2026-12-01,13:00,Bregalnica Stip,Sileks,MKD_20261201T1200_bregalnica-stip_vs_sileks,hjSGBUpg,2026-12-01T12:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-16,2026-12-01,12:00,FK Skopje,Shkendija Haracine,MKD_20261201T1100_fk-skopje_vs_shkendija-haracine,A97lQTan,2026-12-01T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
+17,2026-12-07,13:00,Tikves,Sileks,MKD_20261207T1200_tikves_vs_sileks,KMkUx7qh,2026-12-07T12:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-07,12:00,Shkendija Haracine,Vardar,MKD_20261207T1100_shkendija-haracine_vs_vardar,jm94MoaB,2026-12-07T11:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-06,13:00,Bashkimi,Shkendija,MKD_20261206T1200_bashkimi_vs_shkendija-tetovo,dpCCKPTN,2026-12-06T12:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-06,12:00,Arsimi,Struga,MKD_20261206T1100_arsimi_vs_struga,hGcrF3io,2026-12-06T11:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-05,13:00,FK Skopje,Bregalnica Stip,MKD_20261205T1200_fk-skopje_vs_bregalnica-stip,rN5dO7Ub,2026-12-05T12:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
+16,2026-12-02,13:00,Vardar,Bashkimi,MKD_20261202T1200_vardar_vs_bashkimi,KpSv6QEU,2026-12-02T12:00:00Z,9,1.07,10.0,26.0,2.55,1.25,10bet,2026-12-01T19:26:47Z
+16,2026-12-02,12:00,Struga,Tikves,MKD_20261202T1100_struga_vs_tikves,0GVO98F5,2026-12-02T11:00:00Z,10,1.73,3.6,4.35,1.75,1.8,10bet,2026-12-01T19:26:47Z
+16,2026-12-02,12:00,Shkendija,Arsimi,MKD_20261202T1100_shkendija-tetovo_vs_arsimi,YTTW7npI,2026-12-02T11:00:00Z,14,1.08,9.5,23.0,2.55,1.35,Ladbrokes,2026-12-01T19:26:47Z

@@ -1,13 +1,13 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
 19,2026-12-06,13:00,Burnley,Preston North End,ENG_20261206T1200_burnley_vs_preston,0.5392,1.67,bet365,-0.0995,no
-19,2026-12-05,16:00,Wolverhampton Wanderers,Southampton,ENG_20261205T1500_wolves_vs_southampton,0.4553,1.73,Midnite,-0.2124,no
+19,2026-12-05,16:00,Wolverhampton Wanderers,Southampton,ENG_20261205T1500_wolves_vs_southampton,0.4553,1.73,Paddy Power,-0.2124,no
 19,2026-12-05,16:00,Stoke City,Queens Park Rangers,ENG_20261205T1500_stoke-city_vs_qpr,0.4069,2.10,bet365,-0.1456,no
-19,2026-12-05,16:00,Portsmouth,West Bromwich Albion,ENG_20261205T1500_portsmouth_vs_west-brom,0.5827,2.10,bet365,+0.2238,no
+19,2026-12-05,16:00,Portsmouth,West Bromwich Albion,ENG_20261205T1500_portsmouth_vs_west-brom,0.5827,2.10,10bet,+0.2238,no
 19,2026-12-05,16:00,Norwich City,Wrexham,ENG_20261205T1500_norwich_vs_wrexham,0.4836,1.80,bet365,-0.1295,no
-19,2026-12-05,16:00,Charlton Athletic,Birmingham City,ENG_20261205T1500_charlton_vs_birmingham,0.2626,1.91,bet365,-0.4984,no
+19,2026-12-05,16:00,Charlton Athletic,Birmingham City,ENG_20261205T1500_charlton_vs_birmingham,0.2626,1.91,William Hill,-0.4984,no
 19,2026-12-05,16:00,Cardiff City,Lincoln City,ENG_20261205T1500_cardiff_vs_lincoln-city,0.6263,1.50,bet365,-0.0605,yes
-19,2026-12-05,13:30,Watford,Millwall,ENG_20261205T1230_watford_vs_millwall,0.4566,1.80,bet365,-0.1781,no
-19,2026-12-05,13:30,Middlesbrough,Derby County,ENG_20261205T1230_middlesbrough_vs_derby,0.6479,1.44,bet365,-0.0670,yes
-19,2026-12-05,13:30,Bristol City,Swansea City,ENG_20261205T1230_bristol-city_vs_swansea,0.4627,1.91,William Hill,-0.1162,no
-19,2026-12-05,13:30,Bolton Wanderers,Blackburn Rovers,ENG_20261205T1230_bolton_vs_blackburn,0.6034,1.67,Midnite,+0.0077,yes
-19,2026-12-04,21:00,Sheffield United,West Ham United,ENG_20261204T2000_sheffield-utd_vs_west-ham,0.5638,1.80,bet365,+0.0148,no
+19,2026-12-05,13:30,Watford,Millwall,ENG_20261205T1230_watford_vs_millwall,0.4566,1.80,BetUK,-0.1781,no
+19,2026-12-05,13:30,Middlesbrough,Derby County,ENG_20261205T1230_middlesbrough_vs_derby,0.6479,1.45,BetUK,-0.0605,yes
+19,2026-12-05,13:30,Bristol City,Swansea City,ENG_20261205T1230_bristol-city_vs_swansea,0.4627,1.91,bet365,-0.1162,no
+19,2026-12-05,13:30,Bolton Wanderers,Blackburn Rovers,ENG_20261205T1230_bolton_vs_blackburn,0.6034,1.67,bet365,+0.0077,yes
+19,2026-12-04,21:00,Sheffield United,West Ham United,ENG_20261204T2000_sheffield-utd_vs_west-ham,0.5638,1.91,bet365,+0.0769,no

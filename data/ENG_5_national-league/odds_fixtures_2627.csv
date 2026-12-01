@@ -1,9 +1,17 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-05,16:00,Yeovil Town,Hartlepool United,ENG_20261205T1500_yeovil_vs_hartlepool,dzZmeEFj,2026-12-05T15:00:00Z,5,1.95,3.67,3.25,1.57,1.65,bet365,2026-11-30T09:13:59Z
-16,2026-12-05,16:00,Worthing,Boston United,ENG_20261205T1500_worthing-fc_vs_boston-united,04mI0zhT,2026-12-05T15:00:00Z,5,1.83,4.0,3.5,1.5,1.48,bet365,2026-11-30T09:13:59Z
-16,2026-12-05,16:00,Tamworth,Altrincham,ENG_20261205T1500_tamworth_vs_altrincham,hvpA2dNG,2026-12-05T15:00:00Z,9,2.4,3.6,2.62,1.5,1.57,William Hill,2026-11-30T09:13:59Z
-16,2026-12-05,16:00,Southend United,Harrogate Town,ENG_20261205T1500_southend_vs_harrogate,Y9mf6vOi,2026-12-05T15:00:00Z,5,2.2,3.9,3.0,1.46,1.5,7BetUK,2026-11-30T09:13:59Z
-16,2026-12-05,16:00,Solihull Moors,Eastleigh,ENG_20261205T1500_solihull-moors_vs_eastleigh,63e8ryWp,2026-12-05T15:00:00Z,9,1.85,3.8,3.75,1.57,1.6,7BetUK,2026-11-30T09:13:59Z
-16,2026-12-05,16:00,Aldershot Town,Forest Green Rovers,ENG_20261205T1500_aldershot_vs_forest-green,C6Z3npXI,2026-12-05T15:00:00Z,9,3.6,4.0,1.85,1.5,1.5,bet365,2026-11-30T09:13:59Z
-16,2026-12-05,13:30,Gateshead,AFC Hornchurch,ENG_20261205T1230_gateshead_vs_hornchurch,SjVS25Ha,2026-12-05T12:30:00Z,8,3.4,3.5,2.05,1.7,1.8,bet365,2026-11-30T09:13:59Z
-16,2026-12-04,20:45,Wealdstone,Woking,ENG_20261204T1945_wealdstone_vs_woking,4tWel626,2026-12-04T19:45:00Z,13,2.5,3.6,2.8,1.53,1.62,William Hill,2026-11-30T09:13:59Z
+17,2026-12-08,20:45,Southend United,Boston United,ENG_20261208T1945_southend_vs_boston-united,EoQURCjS,2026-12-08T19:45:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-08,20:45,Solihull Moors,Worthing,ENG_20261208T1945_solihull-moors_vs_worthing-fc,6LMMTYLF,2026-12-08T19:45:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-08,20:45,Kidderminster Harriers,Carlisle United,ENG_20261208T1945_kidderminster_vs_carlisle,t0MT7iad,2026-12-08T19:45:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-08,20:45,Hartlepool United,Forest Green Rovers,ENG_20261208T1945_hartlepool_vs_forest-green,YZIL9DUq,2026-12-08T19:45:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-08,20:45,Harrogate Town,Woking,ENG_20261208T1945_harrogate_vs_woking,2iSkFZ6M,2026-12-08T19:45:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-08,20:45,Eastleigh,AFC Hornchurch,ENG_20261208T1945_eastleigh_vs_hornchurch,UwUsHexA,2026-12-08T19:45:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-08,20:45,Aldershot Town,Altrincham,ENG_20261208T1945_aldershot_vs_altrincham,OtRZIH7c,2026-12-08T19:45:00Z,0,,,,,,,2026-12-01T19:26:47Z
+17,2026-12-08,20:00,Boreham Wood,Sutton United,ENG_20261208T1900_boreham-wood_vs_sutton,IsF8KUr2,2026-12-08T19:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
+16,2026-12-05,16:00,Yeovil Town,Hartlepool United,ENG_20261205T1500_yeovil_vs_hartlepool,dzZmeEFj,2026-12-05T15:00:00Z,14,1.95,3.75,3.3,1.57,1.65,bet365,2026-12-01T19:26:47Z
+16,2026-12-05,16:00,Worthing,Boston United,ENG_20261205T1500_worthing-fc_vs_boston-united,04mI0zhT,2026-12-05T15:00:00Z,14,1.83,4.0,3.6,1.44,1.44,bet365,2026-12-01T19:26:47Z
+16,2026-12-05,16:00,Tamworth,Altrincham,ENG_20261205T1500_tamworth_vs_altrincham,hvpA2dNG,2026-12-05T15:00:00Z,11,2.4,3.6,2.62,1.5,1.57,William Hill,2026-12-01T19:26:47Z
+16,2026-12-05,16:00,Southend United,Harrogate Town,ENG_20261205T1500_southend_vs_harrogate,Y9mf6vOi,2026-12-05T15:00:00Z,14,2.2,3.75,2.9,1.5,1.53,bet365,2026-12-01T19:26:47Z
+16,2026-12-05,16:00,Solihull Moors,Eastleigh,ENG_20261205T1500_solihull-moors_vs_eastleigh,63e8ryWp,2026-12-05T15:00:00Z,14,1.83,4.0,4.33,1.6,1.57,BetVictor,2026-12-01T19:26:47Z
+16,2026-12-05,16:00,Aldershot Town,Forest Green Rovers,ENG_20261205T1500_aldershot_vs_forest-green,C6Z3npXI,2026-12-05T15:00:00Z,14,3.75,4.0,1.8,1.44,1.45,Unibetuk,2026-12-01T19:26:47Z
+16,2026-12-05,13:30,Gateshead,AFC Hornchurch,ENG_20261205T1230_gateshead_vs_hornchurch,SjVS25Ha,2026-12-05T12:30:00Z,14,3.4,3.5,2.1,1.65,1.75,Talksportbet,2026-12-01T19:26:47Z
+16,2026-12-04,20:45,Wealdstone,Woking,ENG_20261204T1945_wealdstone_vs_woking,4tWel626,2026-12-04T19:45:00Z,14,2.45,3.6,2.8,1.62,1.67,bet365,2026-12-01T19:26:47Z

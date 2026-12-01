@@ -1,12 +1,10 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-15,2026-12-07,12:00,Veres-Rivne,Livyi Bereg,UKR_20261207T1100_veres-rivne_vs_livyi-bereg,lpbMF57C,2026-12-07T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-15,2026-12-07,12:00,FK Zorya Luhansk,Kudrivka,UKR_20261207T1100_zorya_vs_kudrivka,McdUDqxP,2026-12-07T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-15,2026-12-06,14:30,Bukovyna,Ch. Odesa,UKR_20261206T1330_bukovyna_vs_ch-odesa,KnunWQig,2026-12-06T13:30:00Z,0,,,,,,,2026-11-30T09:13:59Z
-15,2026-12-06,12:00,Dyn. Kyiv,FC Kharkiv,UKR_20261206T1100_dynamo-kyiv_vs_fc-kharkiv,CMyvYnNt,2026-12-06T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-15,2026-12-05,12:00,Polissya Zhytomyr,Epitsentr,UKR_20261205T1100_polissya-zhytomyr_vs_epitsentr,nsuAQMLU,2026-12-05T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-15,2026-12-05,12:00,LNZ Cherkasy,Kolos Kovalivka,UKR_20261205T1100_lnz-cherkasy_vs_kolos-kovalivka,rmeEHRx0,2026-12-05T11:00:00Z,0,,,,,,,2026-11-30T09:13:59Z
-15,2026-12-05,12:00,Karpaty Lviv,Obolon,UKR_20261205T1100_karpaty-lviv_vs_obolon,h0wfU4M5,2026-12-05T11:00:00Z,2,1.37,4.35,8.0,2.15,1.84,Unibetuk,2026-11-30T09:13:59Z
-15,2026-12-04,17:00,Shakhtar Donetsk,Kryvbas,UKR_20261204T1600_shakhtar_vs_kryvbas,vHy2SriI,2026-12-04T16:00:00Z,1,1.15,7.0,12.0,2.15,1.4,Betway,2026-11-30T09:13:59Z
-1,2026-12-02,12:00,Dyn. Kyiv,Livyi Bereg,UKR_20261202T1100_dynamo-kyiv_vs_livyi-bereg,UBZymncS,2026-12-02T11:00:00Z,4,1.42,4.5,7.0,2.0,1.73,Midnite,2026-11-30T09:13:59Z
-14,2026-11-30,17:00,Shakhtar Donetsk,Bukovyna,UKR_20261130T1600_shakhtar_vs_bukovyna,CpEl16hJ,2026-11-30T16:00:00Z,14,1.36,5.25,8.0,2.0,1.67,Unibetuk,2026-11-30T09:13:59Z
-14,2026-11-30,12:00,Kudrivka,FC Kharkiv,UKR_20261130T1100_kudrivka_vs_fc-kharkiv,Sd8eCW0K,2026-11-30T11:00:00Z,14,10.0,5.6,1.29,2.15,1.62,SpreadEX,2026-11-30T09:13:59Z
+15,2026-12-07,12:00,Veres-Rivne,Livyi Bereg,UKR_20261207T1100_veres-rivne_vs_livyi-bereg,lpbMF57C,2026-12-07T11:00:00Z,2,3.1,3.25,2.15,1.8,2.05,Unibetuk,2026-12-01T19:26:47Z
+15,2026-12-07,12:00,FK Zorya Luhansk,Kudrivka,UKR_20261207T1100_zorya_vs_kudrivka,McdUDqxP,2026-12-07T11:00:00Z,2,1.52,4.0,5.5,1.67,1.62,Unibetuk,2026-12-01T19:26:47Z
+15,2026-12-06,14:30,Bukovyna,Ch. Odesa,UKR_20261206T1330_bukovyna_vs_ch-odesa,KnunWQig,2026-12-06T13:30:00Z,5,1.67,3.6,4.6,2.0,2.0,Skybet,2026-12-01T19:26:47Z
+15,2026-12-06,12:00,Dyn. Kyiv,FC Kharkiv,UKR_20261206T1100_dynamo-kyiv_vs_fc-kharkiv,CMyvYnNt,2026-12-06T11:00:00Z,5,2.0,3.25,3.75,1.8,2.0,Skybet,2026-12-01T19:26:47Z
+15,2026-12-05,12:00,Polissya Zhytomyr,Epitsentr,UKR_20261205T1100_polissya-zhytomyr_vs_epitsentr,nsuAQMLU,2026-12-05T11:00:00Z,6,1.4,4.5,7.0,1.95,1.67,Unibetuk,2026-12-01T19:26:47Z
+15,2026-12-05,12:00,LNZ Cherkasy,Kolos Kovalivka,UKR_20261205T1100_lnz-cherkasy_vs_kolos-kovalivka,rmeEHRx0,2026-12-05T11:00:00Z,6,1.83,3.2,4.5,2.2,2.5,Skybet,2026-12-01T19:26:47Z
+15,2026-12-05,12:00,Karpaty Lviv,Obolon,UKR_20261205T1100_karpaty-lviv_vs_obolon,h0wfU4M5,2026-12-05T11:00:00Z,6,1.36,4.33,9.0,2.25,1.85,Paddy Power,2026-12-01T19:26:47Z
+15,2026-12-04,17:00,Shakhtar Donetsk,Kryvbas,UKR_20261204T1600_shakhtar_vs_kryvbas,vHy2SriI,2026-12-04T16:00:00Z,7,1.25,5.75,10.5,1.85,1.45,Unibetuk,2026-12-01T19:26:47Z
+1,2026-12-02,12:00,Dyn. Kyiv,Livyi Bereg,UKR_20261202T1100_dynamo-kyiv_vs_livyi-bereg,UBZymncS,2026-12-02T11:00:00Z,12,1.4,4.6,8.0,2.1,1.75,Unibetuk,2026-12-01T19:26:47Z

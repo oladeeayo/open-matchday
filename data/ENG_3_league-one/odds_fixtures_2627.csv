@@ -1,14 +1,14 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-15,2026-12-05,16:00,Peterborough United,Oxford United,ENG_20261205T1500_peterborough_vs_oxford-utd,d4A5d8Nt,2026-12-05T15:00:00Z,10,2.7,3.7,2.4,1.5,1.58,Unibetuk,2026-11-30T09:13:59Z
-18,2026-12-01,21:00,Reading,Doncaster Rovers,ENG_20261201T2000_reading_vs_doncaster,6DIclQmA,2026-12-01T20:00:00Z,20,1.61,4.4,5.1,1.62,1.55,10bet,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Plymouth Argyle,Bromley,ENG_20261201T1945_plymouth_vs_bromley,bmFkjnJc,2026-12-01T19:45:00Z,20,1.44,5.0,7.0,1.73,1.55,10bet,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Oxford United,Sheffield Wednesday,ENG_20261201T1945_oxford-utd_vs_sheffield-wed,6gS3SrRj,2026-12-01T19:45:00Z,20,2.2,3.6,3.2,1.53,1.65,bet365,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Notts County,AFC Wimbledon,ENG_20261201T1945_notts-county_vs_afc-wimbledon,xvxYX43T,2026-12-01T19:45:00Z,20,1.67,4.0,5.0,1.87,1.87,Betfair,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Mansfield Town,Stockport County,ENG_20261201T1945_mansfield_vs_stockport-county,UDYPZQYG,2026-12-01T19:45:00Z,20,4.25,4.0,1.75,1.67,1.67,bet365,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Huddersfield Town,Stevenage,ENG_20261201T1945_huddersfield_vs_stevenage,lzX9w9Zi,2026-12-01T19:45:00Z,20,1.5,4.4,6.5,1.95,1.8,10bet,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Cambridge United,Leicester City,ENG_20261201T1945_cambridge-utd_vs_leicester,dSUOF5so,2026-12-01T19:45:00Z,20,3.5,3.8,2.02,1.57,1.67,bet365,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Burton Albion,Wigan Athletic,ENG_20261201T1945_burton_vs_wigan,0dqgLRJN,2026-12-01T19:45:00Z,20,3.0,3.5,2.3,1.67,1.87,Betfair,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Bradford City,MK Dons,ENG_20261201T1945_bradford-city_vs_milton-keynes-dons,hWuoNmkB,2026-12-01T19:45:00Z,20,2.1,3.6,3.3,1.73,1.87,Betfair,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Blackpool,Luton Town,ENG_20261201T1945_blackpool_vs_luton,p6xwP9Kb,2026-12-01T19:45:00Z,20,4.65,4.2,1.75,1.57,1.55,10bet,2026-11-30T09:13:59Z
-18,2026-12-01,20:45,Barnsley,Wycombe Wanderers,ENG_20261201T1945_barnsley_vs_wycombe,ChvVQVkn,2026-12-01T19:45:00Z,20,2.65,3.8,2.45,1.48,1.54,Unibetuk,2026-11-30T09:13:59Z
-18,2026-12-01,20:00,Leyton Orient,Peterborough United,ENG_20261201T1900_leyton-orient_vs_peterborough,d0zIym44,2026-12-01T19:00:00Z,20,2.15,3.8,3.1,1.52,1.58,Unibetuk,2026-11-30T09:13:59Z
+15,2026-12-05,16:00,Peterborough United,Oxford United,ENG_20261205T1500_peterborough_vs_oxford-utd,d4A5d8Nt,2026-12-05T15:00:00Z,16,2.75,3.75,2.45,1.5,1.58,Unibetuk,2026-12-01T19:26:47Z
+18,2026-12-01,21:00,Reading,Doncaster Rovers,ENG_20261201T2000_reading_vs_doncaster,6DIclQmA,2026-12-01T20:00:00Z,20,1.44,5.0,7.2,1.67,1.48,bet365,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Plymouth Argyle,Bromley,ENG_20261201T1945_plymouth_vs_bromley,bmFkjnJc,2026-12-01T19:45:00Z,20,1.42,5.6,7.5,1.75,1.53,bet365,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Oxford United,Sheffield Wednesday,ENG_20261201T1945_oxford-utd_vs_sheffield-wed,6gS3SrRj,2026-12-01T19:45:00Z,20,2.29,3.8,3.1,1.57,1.65,bet365,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Notts County,AFC Wimbledon,ENG_20261201T1945_notts-county_vs_afc-wimbledon,xvxYX43T,2026-12-01T19:45:00Z,20,1.8,3.8,4.8,1.91,1.95,Coral,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Mansfield Town,Stockport County,ENG_20261201T1945_mansfield_vs_stockport-county,UDYPZQYG,2026-12-01T19:45:00Z,20,4.1,4.25,1.83,1.55,1.57,bet365,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Huddersfield Town,Stevenage,ENG_20261201T1945_huddersfield_vs_stevenage,lzX9w9Zi,2026-12-01T19:45:00Z,20,1.45,4.75,7.75,2.05,1.8,10bet,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Cambridge United,Leicester City,ENG_20261201T1945_cambridge-utd_vs_leicester,dSUOF5so,2026-12-01T19:45:00Z,20,4.33,4.0,1.83,1.75,1.8,bet365,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Burton Albion,Wigan Athletic,ENG_20261201T1945_burton_vs_wigan,0dqgLRJN,2026-12-01T19:45:00Z,20,3.25,3.5,2.33,1.67,1.87,Betfair,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Bradford City,MK Dons,ENG_20261201T1945_bradford-city_vs_milton-keynes-dons,hWuoNmkB,2026-12-01T19:45:00Z,20,2.3,3.65,3.2,1.67,1.8,bet365,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Blackpool,Luton Town,ENG_20261201T1945_blackpool_vs_luton,p6xwP9Kb,2026-12-01T19:45:00Z,20,5.2,4.5,1.62,1.6,1.53,bet365,2026-12-01T19:26:47Z
+18,2026-12-01,20:45,Barnsley,Wycombe Wanderers,ENG_20261201T1945_barnsley_vs_wycombe,ChvVQVkn,2026-12-01T19:45:00Z,20,2.85,4.0,2.3,1.45,1.48,Unibetuk,2026-12-01T19:26:47Z
+18,2026-12-01,20:00,Leyton Orient,Peterborough United,ENG_20261201T1900_leyton-orient_vs_peterborough,d0zIym44,2026-12-01T19:00:00Z,20,2.4,3.8,2.95,1.53,1.58,BetUK,2026-12-01T19:26:47Z

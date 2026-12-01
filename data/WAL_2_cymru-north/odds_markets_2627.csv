@@ -1,253 +1,62 @@
 match_id,event_id,bookmaker,market,scope,line,selection,selection_index,odds,odds_open
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,first_half,,home,0,1.73,1.76
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,first_half,,away,1,5.33,5.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,first_half,,draw,2,2.6,2.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,full_time,,home,0,1.36,1.38
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,full_time,,away,1,5.67,5.33
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,full_time,,draw,2,4.75,4.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,draw_no_bet,full_time,,home,0,1.15,1.15
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,draw_no_bet,full_time,,away,1,4.25,4.33
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,first_half,1.5,over,0,1.82,1.91
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,first_half,1.5,under,1,1.67,1.6
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.25,over,0,1.73,1.73
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.5,over,1,1.92,2.05
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.75,over,2,2.14,2.14
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.25,under,3,1.91,1.91
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.5,under,4,1.73,1.64
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.75,under,5,1.58,1.58
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,asian_handicap,full_time,1.5,away,0,1.7,1.67
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,asian_handicap,full_time,-1.5,home,1,1.95,2.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,double_chance,full_time,,12,0,1.14,1.14
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,double_chance,full_time,,1X,1,1.13,1.13
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,double_chance,full_time,,X2,2,2.45,2.45
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,1/1,0,1.82,1.85
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,x/1,1,4.0,4.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,2/1,2,19.0,19.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,1/x,3,17.0,17.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,x/x,4,7.5,7.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,2/x,5,17.0,17.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,1/2,6,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,x/2,7,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,2/2,8,9.0,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,0,8.5,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,1,16.0,17.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,2,41.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,3,36.0,36.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,4,46.0,46.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,5,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,6,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,7,15.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,8,14.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,9,26.0,26.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,10,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,11,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,12,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,13,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,14,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,15,21.0,20.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,16,9.5,8.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,17,8.5,8.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,18,21.0,19.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,19,7.5,7.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,20,7.0,7.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,21,13.0,14.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,22,16.0,16.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,23,41.0,36.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,24,9.0,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,odd_or_even,full_time,,odd,0,1.86,1.86
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,odd_or_even,full_time,,even,1,1.85,1.85
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,both_teams_to_score,full_time,,yes,0,1.54,1.6
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,both_teams_to_score,full_time,,no,1,2.22,2.1
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,first_half,,home,0,1.67,1.8
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,first_half,,away,1,6.0,5.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,first_half,,draw,2,2.8,2.7
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,full_time,,home,0,1.29,1.33
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,full_time,,away,1,7.0,6.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,full_time,,draw,2,5.0,5.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,0.5,over,0,1.17,1.2
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,1.5,over,1,2.0,2.1
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,2.5,over,2,4.0,4.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,3.5,over,3,8.5,9.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,4.5,over,4,17.0,21.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,0.5,under,5,4.5,4.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,1.5,under,6,1.73,1.67
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,2.5,under,7,1.2,1.17
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,3.5,under,8,1.05,1.04
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,4.5,under,9,1.01,1.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,0.5,over,0,1.0,1.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,1.5,over,1,1.07,1.08
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,2.5,over,2,1.33,1.36
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,3.5,over,3,1.91,2.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,4.5,over,4,3.2,3.3
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,5.5,over,5,5.5,6.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,0.5,under,6,17.0,17.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,1.5,under,7,7.0,6.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,2.5,under,8,3.0,2.88
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,3.5,under,9,1.8,1.73
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,4.5,under,10,1.3,1.29
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,5.5,under,11,1.11,1.08
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,double_chance,full_time,,12,0,1.11,1.13
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,double_chance,full_time,,1X,1,1.06,1.08
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,double_chance,full_time,,X2,2,3.2,2.88
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,1/1,0,1.83,1.91
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,x/1,1,4.5,4.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,2/1,2,15.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,1/x,3,15.0,14.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,x/x,4,9.0,8.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,2/x,5,15.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,1/2,6,51.0,41.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,x/2,7,14.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,2/2,8,12.0,10.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,0,9.0,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,1,15.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,2,41.0,36.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,3,36.0,34.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,4,51.0,46.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,5,81.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,6,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,7,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,8,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,9,21.0,23.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,10,67.0,67.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,11,81.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,12,81.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,13,101.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,14,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,15,21.0,21.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,16,21.0,26.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,17,23.0,23.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,18,51.0,67.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,19,61.0,67.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,20,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,21,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,22,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,23,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,24,46.0,46.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,25,81.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,26,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,27,76.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,28,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,29,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,30,81.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,31,81.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,32,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,33,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,34,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,35,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,36,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,37,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,38,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,39,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,40,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,41,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,42,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,43,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,44,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,45,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,46,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,47,9.5,9.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,48,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,49,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,50,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,51,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,52,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,53,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,54,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,55,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,56,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,57,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,58,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,59,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,60,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,61,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,62,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,63,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,64,9.5,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,65,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,66,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,67,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,68,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,69,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,70,23.0,21.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,71,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,72,7.5,7.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,73,7.5,7.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,74,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,75,17.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,76,46.0,36.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,77,9.0,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,both_teams_to_score,full_time,,yes,0,1.57,1.57
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,both_teams_to_score,full_time,,no,1,2.25,2.25
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,first_half,,home,0,1.73,1.78
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,first_half,,away,1,5.75,5.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,first_half,,draw,2,2.75,2.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,full_time,,home,0,1.38,1.33
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,full_time,,away,1,5.5,6.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,full_time,,draw,2,5.25,5.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,draw_no_bet,full_time,,home,0,1.14,1.11
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,draw_no_bet,full_time,,away,1,5.0,5.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,0.5,over,0,1.18,1.22
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,1.5,over,1,1.91,2.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,first_half,,home,0,1.67,1.78
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,first_half,,away,1,6.0,5.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,first_half,,draw,2,2.8,2.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,full_time,,home,0,1.33,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,full_time,,away,1,6.0,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,home_draw_away,full_time,,draw,2,5.5,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,draw_no_bet,full_time,,home,0,1.13,1.11
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,draw_no_bet,full_time,,away,1,5.5,5.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,0.5,over,0,1.2,1.22
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,1.5,over,1,1.88,2.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,2.5,over,2,3.8,4.2
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,3.5,over,3,8.0,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,0.5,under,4,4.0,3.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,0.5,under,4,3.8,3.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,1.5,under,5,1.75,1.62
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,2.5,under,6,1.18,1.15
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,3.5,under,7,1.04,1.03
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,1.5,over,0,1.09,1.11
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,2.5,over,1,1.33,1.43
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,2.5,under,6,1.2,1.15
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,first_half,3.5,under,7,1.05,1.03
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,1.5,over,0,1.1,1.11
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,2.5,over,1,1.36,1.43
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,3.5,over,2,1.91,2.05
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,4.5,over,3,2.9,3.3
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,4.5,over,3,3.0,3.3
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,5.5,over,4,5.0,5.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,1.5,under,5,6.0,5.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,2.5,under,6,3.0,2.63
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,2.5,under,6,2.9,2.63
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,3.5,under,7,1.8,1.67
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,4.5,under,8,1.35,1.25
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,5.5,under,9,1.13,1.1
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,both_teams_to_score,full_time,,yes,0,1.55,1.67
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,both_teams_to_score,full_time,,no,1,2.25,2.05
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,first_half,,home,0,1.75,1.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,first_half,,away,1,5.75,5.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,first_half,,draw,2,2.7,2.63
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,full_time,,home,0,1.36,1.36
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,full_time,,away,1,6.0,5.6
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,full_time,,draw,2,5.0,4.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,draw_no_bet,full_time,,home,0,1.1,1.08
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,draw_no_bet,full_time,,away,1,5.25,5.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,double_chance,full_time,,12,0,1.13,1.14
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,double_chance,full_time,,1X,1,1.1,1.1
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,double_chance,full_time,,X2,2,2.9,2.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,1/1,0,2.0,1.95
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,x/1,1,4.5,4.4
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,2/1,2,15.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,1/x,3,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,x/x,4,8.0,7.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,2/x,5,15.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,1/2,6,34.0,34.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,x/2,7,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,2/2,8,11.0,11.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,odd_or_even,full_time,,odd,0,1.83,1.8
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,odd_or_even,full_time,,even,1,1.83,1.8
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,both_teams_to_score,full_time,,yes,0,1.5,1.53
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,both_teams_to_score,full_time,,no,1,2.2,2.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,4.5,under,8,1.33,1.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,over_under,full_time,5.5,under,9,1.14,1.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,both_teams_to_score,full_time,,yes,0,1.65,1.67
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betway,both_teams_to_score,full_time,,no,1,2.1,2.05
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,home_draw_away,full_time,,home,0,1.33,1.34
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,home_draw_away,full_time,,away,1,6.5,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,home_draw_away,full_time,,draw,2,4.75,4.6
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,draw_no_bet,full_time,,home,0,1.13,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,draw_no_bet,full_time,,away,1,5.0,4.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,over_under,full_time,3.5,over,0,1.95,1.93
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,over_under,full_time,3.5,under,1,1.73,1.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,double_chance,full_time,,12,0,1.1,1.12
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,double_chance,full_time,,1X,1,1.06,1.06
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,double_chance,full_time,,X2,2,2.7,2.65
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,both_teams_to_score,full_time,,yes,0,1.6,1.58
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,both_teams_to_score,full_time,,no,1,2.15,2.2
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,first_half,,home,0,1.73,1.8
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,first_half,,away,1,6.0,5.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,first_half,,draw,2,2.88,2.75
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,full_time,,home,0,1.3,1.33
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,full_time,,away,1,6.0,5.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,full_time,,draw,2,4.6,4.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,full_time,,away,1,5.75,5.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,home_draw_away,full_time,,draw,2,4.8,4.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,0.5,over,0,1.17,1.2
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,1.5,over,1,2.0,2.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,1.5,over,1,1.91,2.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,2.5,over,2,4.0,4.33
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,3.5,over,3,10.0,11.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,4.5,over,4,26.0,26.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,0.5,under,5,4.5,4.33
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,1.5,under,6,1.73,1.73
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,1.5,under,6,1.8,1.73
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,2.5,under,7,1.22,1.2
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,3.5,under,8,1.04,1.03
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,first_half,4.5,under,9,1.01,1.01
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,0.5,over,0,1.01,1.01
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,1.5,over,1,1.08,1.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,1.5,over,1,1.07,1.1
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,2.5,over,2,1.33,1.4
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,3.5,over,3,1.91,2.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,4.5,over,4,3.1,3.4
@@ -257,21 +66,21 @@ WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_tim
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,2.5,under,8,3.1,2.75
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,3.5,under,9,1.83,1.73
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,4.5,under,10,1.36,1.3
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,5.5,under,11,1.13,1.11
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,double_chance,full_time,,12,0,1.14,1.14
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,double_chance,full_time,,1X,1,1.07,1.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,over_under,full_time,5.5,under,11,1.14,1.11
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,double_chance,full_time,,12,0,1.13,1.14
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,double_chance,full_time,,1X,1,1.08,1.1
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,double_chance,full_time,,X2,2,3.25,2.88
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,1/1,0,1.91,2.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,x/1,1,4.5,4.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,2/1,2,17.0,17.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,1/x,3,17.0,17.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,x/x,4,9.0,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,2/1,2,19.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,1/x,3,19.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,x/x,4,9.5,8.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,2/x,5,19.0,17.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,1/2,6,51.0,41.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,x/2,7,17.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,x/2,7,15.0,15.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,half_full_time,full_time,,2/2,8,12.0,11.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,0,10.0,10.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,1,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,0,9.5,10.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,1,19.0,17.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,2,41.0,41.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,3,41.0,34.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,4,41.0,41.0
@@ -281,13 +90,13 @@ WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,8,15.0,15.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,9,26.0,26.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,10,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,11,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,11,101.0,81.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,12,81.0,81.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,13,101.0,81.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,14,201.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,15,23.0,23.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,16,23.0,29.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,17,26.0,26.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,17,23.0,26.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,18,41.0,51.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,19,51.0,51.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,20,201.0,201.0
@@ -297,10 +106,10 @@ WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,24,41.0,41.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,25,81.0,81.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,26,201.0,201.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,27,67.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,27,81.0,81.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,28,126.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,29,201.0,201.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,30,81.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,30,67.0,101.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,31,81.0,101.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,32,126.0,126.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,33,201.0,201.0
@@ -318,7 +127,7 @@ WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,45,201.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,46,126.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,47,11.0,11.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,48,201.0,201.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,48,126.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,49,201.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,50,201.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,51,201.0,201.0
@@ -340,124 +149,606 @@ WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,67,201.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,68,201.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,69,201.0,201.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,70,26.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,70,23.0,23.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,71,201.0,201.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,72,8.5,8.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,73,8.5,8.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,74,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,73,9.0,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,74,17.0,15.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,75,21.0,19.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,76,41.0,41.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,77,10.0,10.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,both_teams_to_score,full_time,,yes,0,1.57,1.57
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,both_teams_to_score,full_time,,no,1,2.3,2.25
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,first_half,,home,0,1.77,1.77
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,first_half,,away,1,5.25,5.25
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,first_half,,draw,2,2.75,2.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,full_time,,home,0,1.33,1.33
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,full_time,,away,1,6.0,6.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,full_time,,draw,2,4.8,4.8
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,draw_no_bet,full_time,,home,0,1.13,1.13
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,draw_no_bet,full_time,,away,1,4.75,4.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,correct_score,full_time,,,77,9.5,10.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,both_teams_to_score,full_time,,yes,0,1.62,1.57
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Skybet,both_teams_to_score,full_time,,no,1,2.25,2.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,first_half,,home,0,1.73,1.77
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,first_half,,away,1,5.5,5.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,first_half,,draw,2,2.8,2.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,full_time,,home,0,1.3,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,full_time,,away,1,6.2,6.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,home_draw_away,full_time,,draw,2,5.1,4.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,draw_no_bet,full_time,,home,0,1.11,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,draw_no_bet,full_time,,away,1,5.0,4.75
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,over_under,first_half,1.5,over,0,1.85,1.85
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,over_under,first_half,1.5,under,1,1.73,1.73
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,over_under,full_time,3.5,over,0,1.9,1.9
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,over_under,full_time,3.5,under,1,1.73,1.73
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,first_half,0.5,away,0,1.93,1.93
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,first_half,-0.5,home,1,1.73,1.73
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,full_time,1.5,away,0,1.77,1.77
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,full_time,-1.5,home,1,1.87,1.87
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,over_under,full_time,3.5,over,0,1.85,1.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,over_under,full_time,3.5,under,1,1.75,1.73
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,first_half,0.5,away,0,1.95,1.93
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,first_half,-0.5,home,1,1.7,1.73
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,first_half,0.75,away,2,1.7,1.7
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,first_half,-0.75,home,3,1.95,1.95
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,full_time,1.5,away,0,1.83,1.77
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,asian_handicap,full_time,-1.5,home,1,1.8,1.87
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,european_handicap,full_time,1.0,away,0,2.95,2.95
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,european_handicap,full_time,-1.0,home,1,1.91,1.91
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,european_handicap,full_time,-1.0,,2,3.85,3.85
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,double_chance,full_time,,12,0,1.08,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,european_handicap,full_time,2.0,away,2,1.85,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,european_handicap,full_time,-2.0,home,3,3.0,3.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,european_handicap,full_time,-1.0,,4,3.85,3.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,european_handicap,full_time,-2.0,,5,4.0,4.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,double_chance,full_time,,12,0,1.07,1.08
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,double_chance,full_time,,1X,1,1.05,1.05
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,double_chance,full_time,,X2,2,2.95,2.95
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,1/1,0,1.91,1.91
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,double_chance,full_time,,X2,2,3.1,2.95
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,1/1,0,1.87,1.91
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,x/1,1,4.5,4.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,2/1,2,17.0,17.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,1/x,3,17.0,17.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,x/x,4,8.5,8.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,2/x,5,17.0,17.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,1/2,6,41.0,41.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,x/2,7,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,x/2,7,15.0,13.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,half_full_time,full_time,,2/2,8,10.0,10.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,0,19.0,19.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,1,56.0,56.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,2,91.0,91.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,3,67.0,67.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,4,71.0,71.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,5,29.0,29.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,4,76.0,71.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,5,26.0,29.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,6,46.0,46.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,7,4.2,4.2
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,8,76.0,76.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,7,4.33,4.2
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,8,71.0,76.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,9,3.85,3.85
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,10,5.75,5.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,10,6.0,5.75
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,11,6.5,6.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,12,5.0,5.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,13,9.0,9.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,14,29.0,29.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,15,19.0,19.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,16,21.0,21.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,17,11.0,11.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,first_half,,,17,10.0,11.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,0,8.0,8.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,1,15.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,2,34.0,34.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,3,31.0,31.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,2,41.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,3,34.0,31.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,4,41.0,41.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,5,71.0,71.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,6,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,7,12.0,12.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,8,23.0,23.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,9,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,10,91.0,91.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,11,81.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,12,91.0,91.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,13,21.0,21.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,14,23.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,5,76.0,71.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,6,126.0,126.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,7,12.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,8,12.0,12.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,9,21.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,10,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,11,91.0,91.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,12,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,13,101.0,91.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,14,23.0,21.0
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,15,23.0,23.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,16,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,17,51.0,51.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,18,41.0,41.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,19,81.0,81.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,20,76.0,76.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,21,101.0,101.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,22,91.0,91.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,23,9.5,9.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,24,9.0,9.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,25,19.0,19.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,26,7.5,7.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,27,7.0,7.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,28,13.0,13.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,29,15.0,15.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,30,34.0,34.0
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,31,8.5,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,16,23.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,17,46.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,18,46.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,19,41.0,41.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,20,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,21,71.0,76.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,22,91.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,23,91.0,91.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,24,126.0,126.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,25,9.5,9.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,26,9.5,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,27,21.0,19.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,28,7.5,7.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,29,7.0,7.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,30,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,31,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,32,34.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,correct_score,full_time,,,33,8.5,8.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,odd_or_even,full_time,,odd,0,1.83,1.83
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,10bet,odd_or_even,full_time,,even,1,1.87,1.87
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,home_draw_away,full_time,,home,0,1.34,1.34
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,home_draw_away,full_time,,away,1,6.5,6.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,home_draw_away,full_time,,draw,2,4.6,4.6
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,draw_no_bet,full_time,,home,0,1.13,1.13
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,draw_no_bet,full_time,,away,1,4.75,4.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,over_under,full_time,3.5,over,0,1.93,1.93
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,over_under,full_time,3.5,under,1,1.75,1.75
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,double_chance,full_time,,12,0,1.12,1.12
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,double_chance,full_time,,1X,1,1.06,1.06
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,double_chance,full_time,,X2,2,2.65,2.65
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,both_teams_to_score,full_time,,yes,0,1.58,1.58
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Unibetuk,both_teams_to_score,full_time,,no,1,2.2,2.2
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,home_draw_away,full_time,,home,0,1.3,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,first_half,,home,0,1.73,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,first_half,,away,1,6.0,5.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,first_half,,draw,2,2.8,2.7
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,full_time,,home,0,1.25,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,full_time,,away,1,6.0,6.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,home_draw_away,full_time,,draw,2,5.0,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,0.5,over,0,1.17,1.2
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,1.5,over,1,2.0,2.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,2.5,over,2,4.0,4.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,3.5,over,3,8.5,9.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,4.5,over,4,15.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,0.5,under,5,4.5,4.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,1.5,under,6,1.73,1.67
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,2.5,under,7,1.2,1.17
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,3.5,under,8,1.05,1.04
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,first_half,4.5,under,9,1.01,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,0.5,over,0,1.0,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,1.5,over,1,1.07,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,2.5,over,2,1.33,1.36
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,3.5,over,3,1.91,2.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,4.5,over,4,3.2,3.3
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,5.5,over,5,5.5,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,0.5,under,6,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,1.5,under,7,7.0,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,2.5,under,8,3.0,2.88
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,3.5,under,9,1.8,1.73
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,4.5,under,10,1.3,1.29
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,over_under,full_time,5.5,under,11,1.11,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,double_chance,full_time,,12,0,1.1,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,double_chance,full_time,,1X,1,1.07,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,double_chance,full_time,,X2,2,3.2,2.88
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,1/1,0,1.83,1.91
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,x/1,1,4.5,4.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,2/1,2,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,1/x,3,15.0,14.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,x/x,4,9.0,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,2/x,5,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,1/2,6,56.0,41.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,x/2,7,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,half_full_time,full_time,,2/2,8,11.0,10.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,0,8.5,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,1,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,2,51.0,36.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,3,36.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,4,46.0,46.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,5,67.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,6,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,7,12.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,8,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,9,21.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,10,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,11,67.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,12,67.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,13,67.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,14,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,15,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,16,21.0,26.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,17,21.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,18,46.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,19,56.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,20,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,21,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,22,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,23,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,24,46.0,46.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,25,67.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,26,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,27,67.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,28,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,29,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,30,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,31,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,32,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,33,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,34,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,35,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,36,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,37,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,38,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,39,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,40,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,41,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,42,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,43,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,44,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,45,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,46,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,47,10.0,9.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,48,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,49,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,50,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,51,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,52,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,53,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,54,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,55,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,56,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,57,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,58,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,59,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,60,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,61,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,62,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,63,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,64,9.5,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,65,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,66,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,67,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,68,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,69,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,70,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,71,67.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,72,7.5,7.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,73,8.0,7.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,74,15.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,75,17.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,76,36.0,36.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,correct_score,full_time,,,77,8.5,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,both_teams_to_score,full_time,,yes,0,1.6,1.57
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Paddy Power,both_teams_to_score,full_time,,no,1,2.2,2.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,first_half,,home,0,1.71,1.76
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,first_half,,away,1,5.5,5.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,first_half,,draw,2,2.6,2.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,full_time,,home,0,1.35,1.38
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,full_time,,away,1,6.33,5.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,home_draw_away,full_time,,draw,2,4.5,4.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,draw_no_bet,full_time,,home,0,1.13,1.15
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,draw_no_bet,full_time,,away,1,4.75,4.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,first_half,1.5,over,0,1.89,1.91
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,first_half,1.5,under,1,1.69,1.6
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,2.5,over,0,1.36,1.36
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.25,over,1,1.73,1.73
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.5,over,2,1.93,2.05
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.75,over,3,2.14,2.14
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,4.5,over,4,3.1,3.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,2.5,under,5,2.71,2.71
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.25,under,6,1.91,1.91
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.5,under,7,1.71,1.64
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,3.75,under,8,1.58,1.58
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,over_under,full_time,4.5,under,9,1.29,1.29
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,asian_handicap,full_time,1.5,away,0,1.73,1.67
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,asian_handicap,full_time,-1.5,home,1,1.91,2.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,double_chance,full_time,,12,0,1.15,1.14
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,double_chance,full_time,,1X,1,1.1,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,double_chance,full_time,,X2,2,2.55,2.45
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,1/1,0,1.8,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,x/1,1,4.2,4.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,2/1,2,20.0,19.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,1/x,3,19.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,x/x,4,8.0,7.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,2/x,5,19.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,1/2,6,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,x/2,7,15.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,half_full_time,full_time,,2/2,8,10.0,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,0,8.5,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,1,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,2,46.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,3,41.0,36.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,4,51.0,46.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,5,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,6,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,7,14.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,8,14.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,9,26.0,26.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,10,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,11,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,12,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,13,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,14,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,15,21.0,20.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,16,9.0,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,17,8.5,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,18,21.0,19.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,19,7.5,7.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,20,7.5,7.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,21,13.0,14.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,22,18.0,16.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,23,41.0,36.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,correct_score,full_time,,,24,9.0,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.86
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,odd_or_even,full_time,,even,1,1.82,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,both_teams_to_score,full_time,,yes,0,1.57,1.6
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,7BetUK,both_teams_to_score,full_time,,no,1,2.17,2.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,first_half,,home,0,1.7,1.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,first_half,,away,1,6.0,5.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,first_half,,draw,2,2.7,2.63
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,full_time,,home,0,1.3,1.36
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,full_time,,away,1,6.5,5.6
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,home_draw_away,full_time,,draw,2,5.25,4.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,draw_no_bet,full_time,,home,0,1.08,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,draw_no_bet,full_time,,away,1,5.5,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,0.5,over,0,1.18,1.17
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,1.5,over,1,1.91,1.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,2.5,over,2,3.75,3.6
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,3.5,over,3,7.5,7.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,4.5,over,4,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,0.5,under,5,4.0,3.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,1.5,under,6,1.73,1.67
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,2.5,under,7,1.2,1.18
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,3.5,under,8,1.03,1.02
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,first_half,4.5,under,9,1.0,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,0.5,over,0,1.0,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,1.5,over,1,1.08,1.07
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,2.5,over,2,1.36,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,3.5,over,3,1.91,1.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,4.5,over,4,3.0,2.88
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,5.5,over,5,5.25,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,6.5,over,6,9.0,8.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,7.5,over,7,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,0.5,under,8,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,1.5,under,9,5.5,5.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,2.5,under,10,2.7,2.7
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,3.5,under,11,1.73,1.67
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,4.5,under,12,1.3,1.29
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,5.5,under,13,1.1,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,6.5,under,14,1.01,1.01
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,over_under,full_time,7.5,under,15,1.0,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,1.0,home,0,1.06,1.06
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,1.0,away,1,3.1,3.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,-1.0,home,2,1.83,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,-1.0,away,3,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,2.0,away,4,1.83,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,-2.0,home,5,2.9,2.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,3.0,away,6,1.3,1.3
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,-3.0,home,7,5.25,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,1.0,,8,8.5,8.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,-1.0,,9,3.7,3.6
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,-2.0,,10,3.9,3.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,european_handicap,full_time,-3.0,,11,5.0,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,double_chance,full_time,,12,0,1.13,1.14
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,double_chance,full_time,,1X,1,1.08,1.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,double_chance,full_time,,X2,2,3.1,2.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,1/1,0,1.91,1.95
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,x/1,1,4.4,4.4
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,2/1,2,15.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,1/x,3,15.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,x/x,4,8.5,7.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,2/x,5,15.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,1/2,6,34.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,x/2,7,15.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,half_full_time,full_time,,2/2,8,13.0,11.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,odd_or_even,full_time,,odd,0,1.83,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,odd_or_even,full_time,,even,1,1.83,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,both_teams_to_score,full_time,,yes,0,1.53,1.53
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,SpreadEX,both_teams_to_score,full_time,,no,1,2.1,2.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,home_draw_away,full_time,,home,0,1.29,1.33
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,home_draw_away,full_time,,away,1,6.5,6.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,home_draw_away,full_time,,draw,2,4.6,4.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,1.5,over,0,1.1,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,home_draw_away,full_time,,draw,2,5.0,4.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,1.5,over,0,1.08,1.13
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,2.5,over,1,1.33,1.44
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,3.5,over,2,1.91,2.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,3.5,over,2,1.83,2.1
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,4.5,over,3,3.0,3.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,1.5,under,4,5.5,4.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,1.5,under,4,6.0,4.5
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,2.5,under,5,2.88,2.5
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,3.5,under,6,1.73,1.62
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,3.5,under,6,1.8,1.62
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,over_under,full_time,4.5,under,7,1.3,1.25
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,double_chance,full_time,,12,0,1.14,1.14
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,double_chance,full_time,,12,0,1.13,1.14
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,double_chance,full_time,,1X,1,1.08,1.09
-WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,double_chance,full_time,,X2,2,2.88,2.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,double_chance,full_time,,X2,2,3.0,2.75
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,both_teams_to_score,full_time,,yes,0,1.57,1.67
 WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfred,both_teams_to_score,full_time,,no,1,2.2,2.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,home_draw_away,first_half,,home,0,1.73,1.73
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,home_draw_away,first_half,,away,1,6.0,6.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,home_draw_away,first_half,,draw,2,2.8,2.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,home_draw_away,full_time,,home,0,1.29,1.3
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,home_draw_away,full_time,,away,1,6.5,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,home_draw_away,full_time,,draw,2,5.0,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,0.5,over,0,1.17,1.17
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,1.5,over,1,1.91,1.91
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,2.5,over,2,4.0,4.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,3.5,over,3,9.0,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,4.5,over,4,19.0,19.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,5.5,over,5,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,0.5,under,6,4.5,4.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,1.5,under,7,1.8,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,2.5,under,8,1.2,1.2
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,3.5,under,9,1.03,1.03
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,4.5,under,10,1.0,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,first_half,5.5,under,11,1.0,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,0.5,over,0,1.0,1.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,1.5,over,1,1.07,1.07
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,2.5,over,2,1.33,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,3.5,over,3,1.91,1.91
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,4.5,over,4,3.2,3.2
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,5.5,over,5,5.5,5.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,0.5,under,6,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,1.5,under,7,7.0,7.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,2.5,under,8,3.0,3.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,3.5,under,9,1.8,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,4.5,under,10,1.3,1.3
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,over_under,full_time,5.5,under,11,1.11,1.11
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,double_chance,full_time,,12,0,1.13,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,double_chance,full_time,,1X,1,1.08,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,double_chance,full_time,,X2,2,3.25,3.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,1/1,0,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,x/1,1,4.5,4.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,2/1,2,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,1/x,3,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,x/x,4,9.0,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,2/x,5,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,1/2,6,56.0,56.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,x/2,7,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,half_full_time,full_time,,2/2,8,11.0,11.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,0,8.5,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,1,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,2,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,3,36.0,36.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,4,46.0,46.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,5,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,6,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,7,12.0,12.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,8,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,9,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,10,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,11,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,12,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,13,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,14,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,15,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,16,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,17,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,18,46.0,46.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,19,56.0,56.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,20,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,21,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,22,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,23,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,24,46.0,46.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,25,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,26,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,27,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,28,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,29,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,30,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,31,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,32,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,33,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,34,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,35,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,36,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,37,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,38,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,39,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,40,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,41,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,42,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,43,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,44,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,45,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,46,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,47,10.0,10.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,48,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,49,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,50,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,51,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,52,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,53,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,54,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,55,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,56,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,57,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,58,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,59,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,60,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,61,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,62,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,63,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,64,9.5,9.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,65,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,66,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,67,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,68,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,69,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,70,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,71,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,72,7.5,7.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,73,8.0,8.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,74,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,75,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,76,36.0,36.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,correct_score,full_time,,,77,8.5,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,both_teams_to_score,full_time,,yes,0,1.6,1.6
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Betfair,both_teams_to_score,full_time,,no,1,2.2,2.2
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,home_draw_away,full_time,,home,0,1.29,1.29
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,home_draw_away,full_time,,away,1,7.0,7.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,home_draw_away,full_time,,draw,2,5.0,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,draw_no_bet,full_time,,home,0,1.11,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,draw_no_bet,full_time,,away,1,6.0,5.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,1.5,over,0,1.1,1.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,2.5,over,1,1.36,1.36
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,3.5,over,2,1.91,1.91
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,4.5,over,3,3.25,3.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,5.5,over,4,5.5,5.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,1.5,under,5,6.5,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,2.5,under,6,3.0,3.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,3.5,under,7,1.8,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,4.5,under,8,1.33,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,over_under,full_time,5.5,under,9,1.13,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,0.5,home,0,1.08,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,0.5,away,1,3.1,3.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,-0.5,home,2,1.29,1.29
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,-0.5,away,3,6.0,6.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,1.5,away,4,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,-1.5,home,5,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,2.5,away,6,1.33,1.33
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,-2.5,home,7,2.9,2.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,3.5,away,8,1.13,1.13
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,asian_handicap,full_time,-3.5,home,9,5.0,5.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,european_handicap,full_time,1.0,away,0,3.1,3.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,european_handicap,full_time,-1.0,home,1,1.8,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,european_handicap,full_time,2.0,away,2,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,european_handicap,full_time,-2.0,home,3,2.9,2.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,european_handicap,full_time,-1.0,,4,3.75,3.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,european_handicap,full_time,-2.0,,5,3.9,4.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,double_chance,full_time,,12,0,1.14,1.14
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,double_chance,full_time,,1X,1,1.1,1.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,double_chance,full_time,,X2,2,3.1,3.1
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,0,8.5,8.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,1,15.0,15.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,2,34.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,3,34.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,4,34.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,5,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,6,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,7,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,8,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,9,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,10,51.0,51.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,11,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,12,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,13,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,14,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,15,23.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,16,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,17,21.0,21.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,18,41.0,41.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,19,41.0,41.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,20,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,21,34.0,34.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,22,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,23,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,24,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,25,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,26,67.0,67.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,27,81.0,81.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,28,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,29,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,30,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,31,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,32,10.0,10.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,33,101.0,101.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,34,10.0,10.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,35,23.0,23.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,36,8.0,8.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,37,7.5,7.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,38,13.0,13.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,39,17.0,17.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,40,41.0,41.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,correct_score,full_time,,,41,9.0,9.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,odd_or_even,full_time,,odd,0,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,odd_or_even,full_time,,even,1,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,both_teams_to_score,full_time,,yes,0,1.57,1.57
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,Midnite,both_teams_to_score,full_time,,no,1,2.25,2.25
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,home_draw_away,first_half,,home,0,1.65,1.65
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,home_draw_away,first_half,,away,1,6.0,6.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,home_draw_away,first_half,,draw,2,2.8,2.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,home_draw_away,full_time,,home,0,1.3,1.3
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,home_draw_away,full_time,,away,1,6.5,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,home_draw_away,full_time,,draw,2,5.2,5.2
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,over_under,first_half,1.5,over,0,1.8,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,over_under,first_half,1.5,under,1,1.75,1.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,over_under,full_time,3.5,over,0,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,over_under,full_time,3.5,under,1,1.85,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,asian_handicap,full_time,1.5,away,0,1.85,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,asian_handicap,full_time,-1.5,home,1,1.75,1.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,european_handicap,full_time,2.0,away,0,1.85,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,european_handicap,full_time,-2.0,home,1,2.8,2.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,european_handicap,full_time,-2.0,,2,4.15,4.15
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,double_chance,full_time,,12,0,1.08,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,double_chance,full_time,,1X,1,1.04,1.04
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,double_chance,full_time,,X2,2,2.9,2.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,both_teams_to_score,full_time,,yes,0,1.55,1.55
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetUK,both_teams_to_score,full_time,,no,1,2.18,2.18
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,home_draw_away,first_half,,home,0,1.65,1.65
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,home_draw_away,first_half,,away,1,6.0,6.0
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,home_draw_away,first_half,,draw,2,2.8,2.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,home_draw_away,full_time,,home,0,1.29,1.29
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,home_draw_away,full_time,,away,1,6.5,6.5
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,home_draw_away,full_time,,draw,2,5.4,5.4
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,over_under,first_half,1.5,over,0,1.8,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,over_under,first_half,1.5,under,1,1.75,1.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,over_under,full_time,3.5,over,0,1.8,1.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,over_under,full_time,3.5,under,1,1.83,1.83
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,asian_handicap,full_time,1.5,away,0,1.85,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,asian_handicap,full_time,-1.5,home,1,1.75,1.75
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,european_handicap,full_time,2.0,away,0,1.85,1.85
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,european_handicap,full_time,-2.0,home,1,2.8,2.8
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,european_handicap,full_time,-2.0,,2,4.15,4.15
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,double_chance,full_time,,12,0,1.08,1.08
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,double_chance,full_time,,1X,1,1.04,1.04
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,double_chance,full_time,,X2,2,2.9,2.9
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,both_teams_to_score,full_time,,yes,0,1.55,1.55
+WAL_20261201T1930_bangor-1876_vs_ruthin-town,ERcCfjt4,BetMGM.uk,both_teams_to_score,full_time,,no,1,2.18,2.18
