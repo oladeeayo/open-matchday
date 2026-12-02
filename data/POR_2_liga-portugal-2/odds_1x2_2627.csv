@@ -1,73 +1,108 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,William Hill,2.62,3.0,2.5,2.5,3.0,2.5
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,BetVictor,2.6,3.13,2.55,2.6,3.2,2.5
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Betfair,2.63,3.1,2.5,2.63,3.1,2.5
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Paddy Power,2.63,3.1,2.5,2.63,3.1,2.5
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,7BetUK,2.5,3.1,2.5,2.55,3.0,2.55
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Skybet,2.5,2.9,2.4,2.5,2.9,2.4
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Skybet,1.73,3.25,3.75,1.73,3.25,3.75
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Parimatch.uk,1.75,3.5,4.1,1.75,3.5,4.2
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,William Hill,1.8,3.3,4.0,1.8,3.3,4.0
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Betfair,1.75,3.5,4.0,1.75,3.5,4.0
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,BetVictor,1.75,3.5,4.1,1.75,3.5,4.2
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Betfred,1.73,3.3,4.0,1.73,3.4,4.0
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Talksportbet,1.75,3.5,4.1,1.75,3.5,4.2
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,7BetUK,1.78,3.25,4.0,1.78,3.25,4.0
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Paddy Power,1.75,3.5,4.0,1.75,3.5,4.0
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Unibetuk,1.78,3.5,4.0,1.78,3.5,4.0
+POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,Betano.co.uk,1.75,3.5,4.1,1.75,3.5,4.2
+POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,Ladbrokes,1.83,3.4,3.6,1.83,3.4,3.6
+POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,Coral,1.83,3.4,3.6,1.83,3.4,3.6
+POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,7BetUK,1.78,3.4,3.8,1.78,3.4,3.8
+POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,Betfred,1.83,3.4,3.6,1.83,3.4,3.6
+POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,BetVictor,1.8,3.5,3.9,1.8,3.5,3.9
+POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,10bet,1.88,3.55,3.6,1.88,3.55,3.6
+POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,Parimatch.uk,1.8,3.5,3.9,1.8,3.5,3.9
+POR_20261206T1800_torreense_vs_sporting-cp,fgRtnD2t,7BetUK,2.14,3.25,2.9,2.0,3.2,3.25
+POR_20261206T1800_torreense_vs_sporting-cp,fgRtnD2t,Ladbrokes,2.15,3.2,3.0,2.15,3.2,3.0
+POR_20261206T1800_torreense_vs_sporting-cp,fgRtnD2t,Coral,2.15,3.2,3.0,2.15,3.2,3.0
+POR_20261206T1800_torreense_vs_sporting-cp,fgRtnD2t,Betfred,2.1,3.2,3.0,2.0,3.2,3.25
+POR_20261206T1800_torreense_vs_sporting-cp,fgRtnD2t,Betway,2.15,3.4,2.9,2.15,3.4,2.9
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,William Hill,2.45,3.1,2.62,2.45,3.1,2.62
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Betano.co.uk,2.45,3.25,2.63,2.45,3.25,2.63
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Unibetuk,2.4,3.4,2.75,2.4,3.4,2.75
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Ladbrokes,2.4,3.2,2.6,2.37,3.2,2.6
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Talksportbet,2.45,3.25,2.63,2.45,3.25,2.63
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Betfred,2.38,3.2,2.6,2.3,3.25,2.63
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Betway,2.4,3.3,2.6,2.4,3.3,2.5
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Coral,2.4,3.2,2.6,2.37,3.2,2.6
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,10bet,2.46,3.3,2.62,2.42,3.3,2.68
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Skybet,2.3,3.1,2.5,2.3,3.1,2.5
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Parimatch.uk,2.45,3.25,2.63,2.45,3.25,2.63
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,7BetUK,2.4,3.14,2.6,2.5,3.2,2.45
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Paddy Power,2.4,3.25,2.63,2.4,3.25,2.63
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,Betfair,2.4,3.25,2.63,2.4,3.25,2.63
+POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,BetVictor,2.45,3.25,2.63,2.45,3.25,2.63
 POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Parimatch.uk,2.6,3.13,2.55,2.6,3.2,2.5
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,10bet,2.66,3.2,2.5,2.66,3.2,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Skybet,2.5,2.9,2.4,2.5,2.9,2.4
 POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Coral,2.5,3.1,2.5,2.5,3.1,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,10bet,2.66,3.2,2.5,2.66,3.2,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Betway,2.63,3.1,2.4,2.63,3.1,2.4
 POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Betfred,2.6,3.0,2.5,2.5,3.1,2.5
 POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,bet365,2.5,3.1,2.5,2.5,3.1,2.5
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Ladbrokes,2.5,3.1,2.5,2.5,3.1,2.5
 POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Talksportbet,2.6,3.13,2.55,2.6,3.2,2.5
-POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Betano.co.uk,2.6,3.13,2.55,2.6,3.2,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Ladbrokes,2.5,3.1,2.5,2.5,3.1,2.5
 POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Unibetuk,2.65,3.1,2.6,2.55,3.25,2.55
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,William Hill,2.62,3.0,2.5,2.5,3.0,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Betano.co.uk,2.6,3.13,2.55,2.6,3.2,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,BetVictor,2.6,3.13,2.55,2.6,3.2,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Betfair,2.63,3.1,2.5,2.63,3.1,2.5
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,7BetUK,2.6,3.1,2.43,2.55,3.0,2.55
+POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,Paddy Power,2.63,3.1,2.5,2.63,3.1,2.5
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,William Hill,1.95,3.0,3.5,2.1,3.0,3.3
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,bet365,1.9,3.2,3.5,1.9,3.2,3.5
-POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Coral,1.95,3.1,3.5,1.95,3.1,3.5
-POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,7BetUK,2.0,3.25,3.2,1.9,3.1,3.67
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,7BetUK,1.91,3.1,3.67,1.9,3.1,3.67
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Ladbrokes,1.95,3.1,3.5,1.95,3.1,3.5
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Unibetuk,2.0,3.25,3.6,2.1,3.1,3.4
-POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,William Hill,1.95,3.0,3.5,2.1,3.0,3.3
-POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Paddy Power,1.91,3.2,3.75,1.91,3.2,3.75
-POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Betfred,1.95,3.1,3.5,2.05,3.0,3.3
-POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Betano.co.uk,1.95,3.2,3.75,2.1,3.13,3.3
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Coral,1.95,3.1,3.5,1.95,3.1,3.5
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Talksportbet,1.95,3.2,3.75,2.1,3.13,3.3
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,BetVictor,1.95,3.2,3.75,2.1,3.13,3.3
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Betfair,1.91,3.2,3.75,1.91,3.2,3.75
-POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Skybet,1.85,3.0,3.5,1.85,3.0,3.5
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Parimatch.uk,1.95,3.2,3.75,2.1,3.13,3.3
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Skybet,1.85,3.0,3.5,1.85,3.0,3.5
 POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,10bet,1.98,3.25,3.6,1.98,3.25,3.6
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Paddy Power,1.91,3.2,3.75,1.91,3.2,3.75
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Betfred,1.95,3.1,3.5,2.05,3.0,3.3
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Betway,1.91,3.25,3.6,1.91,3.25,3.6
+POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,Betano.co.uk,1.95,3.2,3.75,2.1,3.13,3.3
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,10bet,1.78,3.4,4.2,1.88,3.3,3.9
 POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Parimatch.uk,1.8,3.3,4.2,1.8,3.3,4.2
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Skybet,1.75,3.2,3.75,1.8,3.1,3.6
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,10bet,1.78,3.35,4.33,1.88,3.3,3.9
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,7BetUK,1.69,3.4,4.25,1.78,3.25,4.0
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Paddy Power,1.75,3.4,4.0,1.83,3.3,3.8
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Betway,1.75,3.5,4.2,1.73,3.5,4.0
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Coral,1.83,3.3,3.7,1.8,3.25,3.8
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Betfred,1.73,3.3,4.0,1.8,3.25,4.0
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,bet365,1.8,3.3,3.9,1.8,3.3,3.9
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Ladbrokes,1.83,3.3,3.7,1.8,3.25,3.8
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Talksportbet,1.8,3.3,4.2,1.8,3.3,4.2
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Unibetuk,1.88,3.4,4.0,1.8,3.4,4.0
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Betano.co.uk,1.8,3.3,4.2,1.8,3.3,4.2
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,William Hill,1.8,3.25,4.0,1.83,3.2,4.0
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Midnite,1.8,3.4,4.0,1.8,3.3,4.2
 POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,BetVictor,1.8,3.3,4.2,1.8,3.3,4.2
 POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Betfair,1.75,3.4,4.1,1.83,3.3,3.9
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,William Hill,1.8,3.25,4.0,1.83,3.2,4.0
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Betano.co.uk,1.8,3.3,4.2,1.8,3.3,4.2
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Unibetuk,1.88,3.4,3.9,1.8,3.4,4.0
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Talksportbet,1.8,3.3,4.2,1.8,3.3,4.2
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Ladbrokes,1.85,3.25,3.7,1.8,3.25,3.8
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Betfred,1.8,3.25,4.0,1.8,3.25,4.0
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,bet365,1.8,3.3,3.9,1.8,3.3,3.9
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Coral,1.85,3.25,3.7,1.8,3.25,3.8
-POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Betway,1.73,3.5,4.0,1.73,3.5,4.0
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Ladbrokes,2.87,3.2,2.2,2.87,3.2,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Unibetuk,3.0,3.4,2.25,2.9,3.25,2.3
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Coral,2.87,3.2,2.2,2.87,3.2,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,William Hill,2.9,3.1,2.2,2.9,3.1,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,7BetUK,2.9,3.33,2.1,2.9,3.33,2.1
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betway,2.8,3.4,2.2,2.8,3.4,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betfred,2.88,3.25,2.15,2.88,3.1,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Talksportbet,3.0,3.25,2.2,3.0,3.25,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betano.co.uk,3.0,3.25,2.2,3.0,3.25,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,BetVictor,3.0,3.25,2.2,3.0,3.25,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Paddy Power,2.9,3.3,2.15,2.9,3.3,2.15
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betfair,2.9,3.3,2.15,2.9,3.3,2.15
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Skybet,2.8,3.1,2.1,2.8,3.1,2.1
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Parimatch.uk,3.0,3.25,2.2,3.0,3.25,2.2
-POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,10bet,2.94,3.35,2.22,3.0,3.25,2.24
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Skybet,1.62,3.5,4.5,1.55,3.4,4.5
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,10bet,1.67,3.6,4.7,1.67,3.55,4.75
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Parimatch.uk,1.65,3.5,5.0,1.6,3.6,5.25
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,7BetUK,1.58,3.6,4.75,1.56,3.6,5.0
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Paddy Power,1.62,3.6,4.75,1.57,3.7,5.0
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Midnite,1.67,3.5,4.8,1.67,3.5,4.8
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Betfair,1.62,3.6,4.75,1.57,3.7,5.0
-POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,BetVictor,1.65,3.5,5.0,1.6,3.6,5.25
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Paddy Power,1.75,3.4,4.0,1.83,3.3,3.8
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,7BetUK,1.69,3.4,4.25,1.78,3.25,4.0
+POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,Skybet,1.75,3.3,3.9,1.8,3.1,3.6
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,7BetUK,2.63,3.2,2.33,2.9,3.33,2.1
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Unibetuk,2.75,3.4,2.45,2.9,3.25,2.3
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Ladbrokes,2.75,3.2,2.25,2.87,3.2,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,William Hill,2.7,3.1,2.4,2.9,3.1,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,bet365,2.6,3.1,2.38,2.9,3.2,2.15
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Midnite,2.75,3.25,2.3,2.9,3.3,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Coral,2.75,3.2,2.25,2.87,3.2,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Paddy Power,2.7,3.25,2.3,2.9,3.3,2.15
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Skybet,2.63,3.2,2.3,2.8,3.1,2.1
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Parimatch.uk,2.75,3.25,2.38,3.0,3.25,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,10bet,2.82,3.3,2.32,3.0,3.25,2.24
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betfair,2.7,3.25,2.3,2.9,3.3,2.15
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,BetVictor,2.75,3.25,2.38,3.0,3.25,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Talksportbet,2.75,3.25,2.38,3.0,3.25,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betano.co.uk,2.75,3.25,2.38,3.0,3.25,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betway,2.7,3.3,2.4,2.8,3.4,2.2
+POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,Betfred,2.63,3.2,2.3,2.88,3.1,2.2
 POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,William Hill,1.65,3.4,4.75,1.62,3.5,5.0
 POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Unibetuk,1.7,3.6,4.75,1.6,3.75,5.0
 POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Betano.co.uk,1.65,3.5,5.0,1.6,3.6,5.25
@@ -77,41 +112,11 @@ POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Betfred,1.62,3.5,4.6,1.53,3.75,5.
 POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,bet365,1.65,3.4,4.5,1.67,3.4,4.5
 POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Betway,1.65,3.75,4.75,1.67,3.6,4.33
 POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Coral,1.67,3.4,4.4,1.65,3.4,4.5
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Unibetuk,2.1,3.5,3.1,2.25,3.5,2.85
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Betano.co.uk,2.1,3.4,3.1,2.3,3.25,2.8
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,William Hill,2.1,3.2,3.0,2.3,3.25,2.7
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Ladbrokes,2.05,3.3,3.0,2.3,3.25,2.7
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Talksportbet,2.1,3.4,3.1,2.3,3.25,2.8
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,SpreadEX,2.05,3.5,3.0,2.05,3.5,3.0
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Betfred,2.05,3.3,3.0,2.25,3.3,2.63
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,bet365,2.1,3.4,3.1,2.1,3.4,3.1
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Betway,2.05,3.6,3.0,2.25,3.4,2.7
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Coral,2.05,3.3,3.0,2.3,3.25,2.7
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,10bet,2.08,3.45,3.15,2.28,3.4,2.82
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Parimatch.uk,2.1,3.4,3.1,2.3,3.25,2.8
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Skybet,2.05,3.4,2.9,2.05,3.4,2.9
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,7BetUK,2.0,3.5,3.0,2.25,3.33,2.67
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Paddy Power,2.05,3.5,3.0,2.05,3.5,3.0
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Midnite,2.1,3.4,3.0,2.1,3.5,3.0
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,BetVictor,2.1,3.4,3.1,2.3,3.25,2.8
-POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,Betfair,2.05,3.6,3.0,2.05,3.5,3.0
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,William Hill,1.67,3.75,4.0,1.7,3.6,4.0
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Midnite,1.67,3.8,4.2,1.67,3.9,4.2
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,bet365,1.67,3.75,4.33,1.67,3.75,4.33
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Unibetuk,1.7,3.9,4.35,1.67,4.0,4.35
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Coral,1.7,3.75,3.8,1.61,3.9,4.0
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Ladbrokes,1.7,3.75,3.8,1.61,3.9,4.0
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,7BetUK,1.64,3.8,4.0,1.55,4.0,4.5
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,BetMGM.uk,1.64,3.85,4.2,1.64,3.85,4.2
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Paddy Power,1.67,3.8,4.0,1.67,3.8,4.0
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,10bet,1.69,3.85,4.2,1.62,4.0,4.5
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Parimatch.uk,1.7,3.8,4.2,1.7,3.75,4.2
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Skybet,1.67,3.8,3.9,1.67,3.8,3.9
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,BetVictor,1.7,3.8,4.2,1.7,3.75,4.2
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Talksportbet,1.7,3.8,4.2,1.7,3.75,4.2
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Betfair,1.67,3.9,4.0,1.67,3.9,4.0
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,SpreadEX,1.7,4.0,4.2,1.67,3.9,4.0
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Betano.co.uk,1.7,3.8,4.2,1.67,3.8,4.33
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Betway,1.7,4.0,4.0,1.6,4.2,4.33
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,Betfred,1.67,3.75,4.0,1.83,3.5,3.5
-POR_20261202T1800_benfica_vs_afs,tQc4S6lg,BetUK,1.65,3.75,4.2,1.65,3.75,4.2
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,10bet,1.67,3.6,4.7,1.67,3.55,4.75
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Skybet,1.57,3.6,4.8,1.55,3.4,4.5
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Parimatch.uk,1.65,3.5,5.0,1.6,3.6,5.25
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Paddy Power,1.57,3.75,5.0,1.57,3.7,5.0
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,7BetUK,1.58,3.6,4.75,1.56,3.6,5.0
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Midnite,1.67,3.5,4.8,1.67,3.5,4.8
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,Betfair,1.57,3.8,5.0,1.57,3.7,5.0
+POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,BetVictor,1.65,3.5,5.0,1.6,3.6,5.25

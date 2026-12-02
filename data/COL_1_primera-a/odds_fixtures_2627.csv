@@ -1,5 +1,7 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-41,2026-12-03,02:30,Atlético Nacional,Independiente Santa Fe,COL_20261203T0130_atl-nacional_vs_santa-fe,jTSM3aDD,2026-12-03T01:30:00Z,20,1.55,4.33,6.0,1.88,1.73,10bet,2026-12-01T19:26:47Z
-41,2026-12-02,00:20,Once Caldas,Independiente Medellín,COL_20261202T2320_once-caldas_vs_ind-medellin,r3PE5Lr1,2026-12-02T23:20:00Z,20,2.05,3.4,3.7,1.87,2.1,Unibetuk,2026-12-01T19:26:47Z
-41,2026-12-02,02:30,América de Cali,Millonarios,COL_20261202T0130_america-de-cali_vs_millonarios,E56vMtTs,2026-12-02T01:30:00Z,20,2.4,3.2,3.3,1.95,2.38,Betfair,2026-12-01T19:26:47Z
-41,2026-12-01,00:20,Atlético Bucaramanga,Deportivo Cali,COL_20261201T2320_bucaramanga_vs_dep-cali,IZK8R25K,2026-12-01T23:20:00Z,20,2.25,3.25,3.3,1.91,2.2,Unibetuk,2026-12-01T19:26:47Z
+41,2026-12-06,21:00,Once Caldas,Independiente Santa Fe,COL_20261206T2100_once-caldas_vs_santa-fe,YwiHusoI,2026-12-06T21:00:00Z,0,,,,,,,2026-12-02T20:56:54Z
+41,2026-12-06,21:00,Independiente Medellín,Atlético Nacional,COL_20261206T2100_ind-medellin_vs_atl-nacional,Qo9OwLFU,2026-12-06T21:00:00Z,0,,,,,,,2026-12-02T20:56:54Z
+41,2026-12-05,21:00,Deportivo Cali,América de Cali,COL_20261205T2100_dep-cali_vs_america-de-cali,lOntd2Vb,2026-12-05T21:00:00Z,11,2.32,3.0,3.3,2.15,2.63,Betfair,2026-12-02T20:56:54Z
+41,2026-12-05,21:00,Atlético Bucaramanga,Millonarios,COL_20261205T2100_bucaramanga_vs_millonarios,tbqYcO0n,2026-12-05T21:00:00Z,10,2.63,3.1,2.75,1.88,2.25,Betfair,2026-12-02T20:56:54Z
+41,2026-12-03,02:30,Atlético Nacional,Independiente Santa Fe,COL_20261203T0130_atl-nacional_vs_santa-fe,jTSM3aDD,2026-12-03T01:30:00Z,20,1.53,4.25,6.25,1.88,1.75,bet365,2026-12-02T20:56:54Z
+41,2026-12-02,00:20,Once Caldas,Independiente Medellín,COL_20261202T2320_once-caldas_vs_ind-medellin,r3PE5Lr1,2026-12-02T23:20:00Z,20,2.22,3.3,3.3,1.88,2.1,bet365,2026-12-02T20:56:54Z

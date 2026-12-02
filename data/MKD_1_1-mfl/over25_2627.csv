@@ -1,4 +1,6 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-16,2026-12-02,13:00,Vardar,Bashkimi,MKD_20261202T1200_vardar_vs_bashkimi,0.5383,1.25,10bet,-0.3271,no
-16,2026-12-02,12:00,Struga,Tikves,MKD_20261202T1100_struga_vs_tikves,0.3340,1.80,10bet,-0.3988,no
-16,2026-12-02,12:00,Shkendija,Arsimi,MKD_20261202T1100_shkendija-tetovo_vs_arsimi,0.6833,1.35,Ladbrokes,-0.0776,yes
+17,2026-12-07,13:00,Tikves,Sileks,MKD_20261207T1200_tikves_vs_sileks,0.4196,,,,no
+17,2026-12-07,12:00,Shkendija Haracine,Vardar,MKD_20261207T1100_shkendija-haracine_vs_vardar,0.2228,,,,no
+17,2026-12-06,13:00,Bashkimi,Shkendija,MKD_20261206T1200_bashkimi_vs_shkendija-tetovo,0.6272,,,,yes
+17,2026-12-06,12:00,Arsimi,Struga,MKD_20261206T1100_arsimi_vs_struga,0.4333,,,,no
+17,2026-12-05,13:00,FK Skopje,Bregalnica Stip,MKD_20261205T1200_fk-skopje_vs_bregalnica-stip,0.5305,,,,no

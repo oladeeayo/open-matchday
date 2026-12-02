@@ -1,12 +1,10 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-13,2026-12-08,15:00,Amarante,AFS,POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,2026-12-08T14:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
-13,2026-12-07,19:00,Leiria,Chaves,POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,2026-12-07T18:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
-13,2026-12-06,19:00,Torreense,Sporting CP B,POR_20261206T1800_torreense_vs_sporting-cp,fgRtnD2t,2026-12-06T18:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
-13,2026-12-06,19:00,Benfica B,Lusitania FC,POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,2026-12-06T18:00:00Z,0,,,,,,,2026-12-01T19:26:47Z
-13,2026-12-06,15:00,Vizela,SC Farense,POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,2026-12-06T14:00:00Z,15,2.66,3.2,2.6,1.83,2.1,Betfair,2026-12-01T19:26:47Z
-13,2026-12-06,12:00,Portimonense,Felgueiras,POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,2026-12-06T11:00:00Z,15,2.0,3.25,3.75,2.0,2.2,Paddy Power,2026-12-01T19:26:47Z
-13,2026-12-05,12:00,Tondela,Penafiel,POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,2026-12-05T11:00:00Z,16,1.88,3.5,4.33,2.0,2.1,Skybet,2026-12-01T19:26:47Z
-13,2026-12-05,12:00,FC Porto B,Academica,POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,2026-12-05T11:00:00Z,15,3.0,3.4,2.25,1.75,1.93,10bet,2026-12-01T19:26:47Z
-13,2026-12-04,19:00,Leixoes,Feirense,POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,2026-12-04T18:00:00Z,17,1.7,3.75,5.0,2.0,2.1,Paddy Power,2026-12-01T19:26:47Z
-11,2026-12-02,21:15,Leiria,Sporting CP B,POR_20261202T2015_leiria_vs_sporting-cp,EwdCQpJ5,2026-12-02T20:15:00Z,18,2.1,3.6,3.15,1.73,1.9,bet365,2026-12-01T19:26:47Z
-11,2026-12-02,19:00,Benfica B,AFS,POR_20261202T1800_benfica_vs_afs,tQc4S6lg,2026-12-02T18:00:00Z,20,1.7,4.0,4.35,1.62,1.65,bet365,2026-12-01T19:26:47Z
+13,2026-12-08,15:00,Amarante,AFS,POR_20261208T1400_amarante-fc_vs_afs,YqUsUvse,2026-12-08T14:00:00Z,11,1.8,3.5,4.1,1.8,1.91,Skybet,2026-12-02T20:56:54Z
+13,2026-12-07,19:00,Leiria,Chaves,POR_20261207T1800_leiria_vs_chaves,WzKyjM3E,2026-12-07T18:00:00Z,7,1.88,3.55,3.9,1.73,1.8,Ladbrokes,2026-12-02T20:56:54Z
+13,2026-12-06,19:00,Torreense,Sporting CP B,POR_20261206T1800_torreense_vs_sporting-cp,fgRtnD2t,2026-12-06T18:00:00Z,5,2.15,3.4,3.0,1.78,1.95,Ladbrokes,2026-12-02T20:56:54Z
+13,2026-12-06,19:00,Benfica B,Lusitania FC,POR_20261206T1800_benfica_vs_lusitania-fc,vsXkSIB7,2026-12-06T18:00:00Z,15,2.46,3.4,2.75,1.67,1.91,William Hill,2026-12-02T20:56:54Z
+13,2026-12-06,15:00,Vizela,SC Farense,POR_20261206T1400_vizela_vs_sc-farense,S6PlpiXh,2026-12-06T14:00:00Z,16,2.66,3.2,2.6,1.83,2.1,Skybet,2026-12-02T20:56:54Z
+13,2026-12-06,12:00,Portimonense,Felgueiras,POR_20261206T1100_portimonense_vs_fc-felgueiras,rcCNtIQ0,2026-12-06T11:00:00Z,16,2.0,3.25,3.75,2.0,2.2,Betfair,2026-12-02T20:56:54Z
+13,2026-12-05,12:00,Tondela,Penafiel,POR_20261205T1100_tondela_vs_penafiel,UDAVvdeD,2026-12-05T11:00:00Z,17,1.88,3.5,4.25,2.0,2.1,10bet,2026-12-02T20:56:54Z
+13,2026-12-05,12:00,FC Porto B,Academica,POR_20261205T1100_fc-porto_vs_academica,AqEFrvdl,2026-12-05T11:00:00Z,17,2.82,3.4,2.45,1.75,1.95,bet365,2026-12-02T20:56:54Z
+13,2026-12-04,19:00,Leixoes,Feirense,POR_20261204T1800_leixoes_vs_feirense,v1Nql0YQ,2026-12-04T18:00:00Z,17,1.7,3.8,5.0,2.1,2.1,Paddy Power,2026-12-02T20:56:54Z
