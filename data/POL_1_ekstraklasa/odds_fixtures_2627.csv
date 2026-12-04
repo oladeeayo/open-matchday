@@ -1,10 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-17,2026-12-07,19:00,Wisla Plock,Slask Wroclaw,POL_20261207T1800_wisla-plock_vs_slask-wroclaw,MFLIoFpT,2026-12-07T18:00:00Z,18,1.9,3.8,3.9,1.57,1.62,10bet,2026-12-02T20:56:54Z
-17,2026-12-06,17:30,Piast Gliwice,Jagiellonia,POL_20261206T1630_piast-gliwice_vs_jagiellonia,r5K2kco4,2026-12-06T16:30:00Z,19,2.75,3.65,2.4,1.5,1.55,10bet,2026-12-02T20:56:54Z
-17,2026-12-06,14:45,Pogon Szczecin,Gornik Zabrze,POL_20261206T1345_pogon-szczecin_vs_gornik-zabrze,roU8TFOp,2026-12-06T13:45:00Z,19,3.5,3.4,2.08,1.75,1.85,bet365,2026-12-02T20:56:54Z
-17,2026-12-06,12:15,Radomiak Radom,Rakow,POL_20261206T1115_radomiak-radom_vs_rakow-czestochowa,C2wwZy1N,2026-12-06T11:15:00Z,19,3.3,3.75,2.05,1.53,1.57,bet365,2026-12-02T20:56:54Z
-17,2026-12-05,20:15,GKS Katowice,Legia,POL_20261205T1915_gks-katowice_vs_legia,zuHfiJGi,2026-12-05T19:15:00Z,20,2.7,3.6,2.5,1.53,1.62,Unibetuk,2026-12-02T20:56:54Z
-17,2026-12-05,17:30,Motor Lublin,Lech Poznan,POL_20261205T1630_motor-lublin_vs_lech-poznan,p8wFvtXo,2026-12-05T16:30:00Z,20,2.8,3.8,2.3,1.4,1.48,Unibetuk,2026-12-02T20:56:54Z
-17,2026-12-05,14:45,Cracovia,Widzew Lodz,POL_20261205T1345_cracovia_vs_widzew-lodz,QouVzbWA,2026-12-05T13:45:00Z,20,2.2,3.4,3.25,1.7,1.85,bet365,2026-12-02T20:56:54Z
-17,2026-12-04,20:30,Zaglebie,Wisla,POL_20261204T1930_zaglebie_vs_wisla,l2NAmyGG,2026-12-04T19:30:00Z,20,3.25,3.4,2.2,1.75,1.9,bet365,2026-12-02T20:56:54Z
-17,2026-12-04,18:00,Wieczysta Krakow,Korona Kielce,POL_20261204T1700_ks-wieczysta-krakow_vs_korona-kielce,hYtNxK1b,2026-12-04T17:00:00Z,20,2.5,3.6,2.63,1.5,1.6,bet365,2026-12-02T20:56:54Z
+18,2026-12-11,20:30,Legia,Pogon Szczecin,POL_20261211T1930_legia_vs_pogon-szczecin,WrrNs6qe,2026-12-11T19:30:00Z,0,,,,,,,2026-12-04T00:32:31Z
+18,2026-12-11,18:00,Wisla Plock,Rakow,POL_20261211T1700_wisla-plock_vs_rakow-czestochowa,YVMfd5bl,2026-12-11T17:00:00Z,0,,,,,,,2026-12-04T00:32:31Z
+17,2026-12-07,19:00,Wisla Plock,Slask Wroclaw,POL_20261207T1800_wisla-plock_vs_slask-wroclaw,MFLIoFpT,2026-12-07T18:00:00Z,19,1.9,3.8,3.85,1.57,1.62,10bet,2026-12-04T00:32:31Z
+17,2026-12-06,17:30,Piast Gliwice,Jagiellonia,POL_20261206T1630_piast-gliwice_vs_jagiellonia,r5K2kco4,2026-12-06T16:30:00Z,20,2.7,3.6,2.45,1.45,1.58,Unibetuk,2026-12-04T00:32:31Z
+17,2026-12-06,14:45,Pogon Szczecin,Gornik Zabrze,POL_20261206T1345_pogon-szczecin_vs_gornik-zabrze,roU8TFOp,2026-12-06T13:45:00Z,20,3.35,3.4,2.2,1.73,1.91,William Hill,2026-12-04T00:32:31Z
+17,2026-12-06,12:15,Radomiak Radom,Rakow,POL_20261206T1115_radomiak-radom_vs_rakow-czestochowa,C2wwZy1N,2026-12-06T11:15:00Z,20,3.4,3.8,2.05,1.53,1.58,Unibetuk,2026-12-04T00:32:31Z
+17,2026-12-05,20:15,GKS Katowice,Legia,POL_20261205T1915_gks-katowice_vs_legia,zuHfiJGi,2026-12-05T19:15:00Z,20,2.66,3.5,2.5,1.53,1.65,10bet,2026-12-04T00:32:31Z
+17,2026-12-05,17:30,Motor Lublin,Lech Poznan,POL_20261205T1630_motor-lublin_vs_lech-poznan,p8wFvtXo,2026-12-05T16:30:00Z,20,2.8,3.8,2.3,1.4,1.48,bet365,2026-12-04T00:32:31Z
+17,2026-12-05,14:45,Cracovia,Widzew Lodz,POL_20261205T1345_cracovia_vs_widzew-lodz,QouVzbWA,2026-12-05T13:45:00Z,20,2.3,3.4,3.0,1.7,1.85,bet365,2026-12-04T00:32:31Z
+17,2026-12-04,20:30,Zaglebie,Wisla,POL_20261204T1930_zaglebie_vs_wisla,l2NAmyGG,2026-12-04T19:30:00Z,20,3.35,3.4,2.2,1.78,2.0,SpreadEX,2026-12-04T00:32:31Z
+17,2026-12-04,18:00,Wieczysta Krakow,Korona Kielce,POL_20261204T1700_ks-wieczysta-krakow_vs_korona-kielce,hYtNxK1b,2026-12-04T17:00:00Z,20,2.5,3.6,2.63,1.5,1.6,bet365,2026-12-04T00:32:31Z

@@ -1,5 +1,10 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-28,2026-12-04,01:00,Aurora,Independiente Petrolero,BOL_20261204T0000_aurora_vs_independiente,0.6030,1.50,bet365,-0.0955,yes
-28,2026-12-03,20:00,SA Bulo Bulo,GV San Jose,BOL_20261203T1900_san-antonio-bulo-bulo_vs_gv-san-jose,0.5300,1.50,bet365,-0.2050,no
-28,2026-12-03,01:30,Oriente Petrolero,Bolívar,BOL_20261203T0030_oriente-petrolero_vs_bolivar,0.4463,1.57,bet365,-0.2992,no
-28,2026-12-02,23:30,The Strongest,Nacional Potosí,BOL_20261202T2230_the-strongest_vs_nacional-potosi,0.6374,1.37,Unibetuk,-0.1267,yes
+29,2026-12-07,00:00,Nacional Potosi,SA Bulo Bulo,BOL_20261207T2300_nacional-potosi_vs_san-antonio-bulo-bulo,0.6578,,,,yes
+29,2026-12-07,00:00,Independiente Petrolero,The Strongest,BOL_20261207T2300_independiente_vs_the-strongest,0.5227,,,,no
+29,2026-12-07,00:00,Blooming,Real Potosí,BOL_20261207T2300_blooming_vs_real-potosi,0.2654,,,,no
+29,2026-12-06,21:00,Guabira,Academia del Balompie,BOL_20261206T2000_guabira_vs_academia-del-balompie,0.8079,,,,yes
+29,2026-12-06,21:00,Bolívar,Aurora,BOL_20261206T2000_bolivar_vs_aurora,0.5270,,,,no
+29,2026-12-06,21:00,Always Ready,GV San José,BOL_20261206T2000_always-ready_vs_gv-san-jose,0.6839,,,,yes
+29,2026-12-05,20:30,Universitario de Vinto,Oriente Petrolero,BOL_20261205T1930_club-universitario-de-vinto_vs_oriente-petrolero,0.6185,,,,yes
+29,2026-12-05,20:30,Real Oruro,Real Tomayapo,BOL_20261205T1930_real-oruro_vs_tomayapo,0.5832,,,,no
+29,2026-12-04,01:00,Aurora,Independiente Petrolero,BOL_20261204T0000_aurora_vs_independiente,0.6024,1.48,bet365,-0.1085,yes

@@ -1,4 +1,8 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-12,2026-12-03,18:00,Omonia,Pafos,CYP_20261203T1700_omonia_vs_pafos,0.3618,1.83,SpreadEX,-0.3380,no
-12,2026-12-03,18:00,Krasava,Nea Salamis,CYP_20261203T1700_krasava_vs_nea-salamis,0.6352,1.84,Unibetuk,+0.1688,yes
-12,2026-12-03,17:00,Aris,Omonia 29th May,CYP_20261203T1600_aris-limassol_vs_omonia-29th-may,0.6629,1.45,Unibetuk,-0.0388,yes
+13,2026-12-08,18:00,Nea Salamis,Karmiotissa,CYP_20261208T1700_nea-salamis_vs_karmiotissa,0.5809,1.67,Paddy Power,-0.0298,no
+13,2026-12-07,19:00,Omonia 29th May,Omonia,CYP_20261207T1800_omonia-29th-may_vs_omonia,0.4423,1.42,Unibetuk,-0.3720,no
+13,2026-12-07,19:00,Anorthosis,AEK Larnaca,CYP_20261207T1800_anorthosis_vs_aek-larnaca,0.5663,2.10,Paddy Power,+0.1893,no
+13,2026-12-07,18:00,Omonia Aradippou,Aris,CYP_20261207T1700_omonia-aradippou_vs_aris-limassol,0.4908,1.67,Unibetuk,-0.1803,no
+13,2026-12-06,18:00,AEL Limassol,Apollon,CYP_20261206T1700_ael-limassol_vs_apollon-limassol,0.5259,1.73,Unibetuk,-0.0902,no
+13,2026-12-06,15:00,Pafos,Krasava,CYP_20261206T1400_pafos_vs_krasava,0.4025,1.57,Betfair,-0.3680,no
+13,2026-12-05,17:00,APOEL,Ol. Nicosia,CYP_20261205T1600_apoel_vs_ol-nicosia,0.5118,1.62,Skybet,-0.1708,no

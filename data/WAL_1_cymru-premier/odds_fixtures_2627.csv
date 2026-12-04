@@ -1,9 +1,10 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-19,2026-12-05,18:15,TNS,Penybont,WAL_20261205T1715_tns_vs_penybont,OUrIssRh,2026-12-05T17:15:00Z,7,1.3,5.25,8.5,1.9,1.54,Unibetuk,2026-12-02T20:56:54Z
-19,2026-12-05,18:15,Caernarfon,Haverfordwest,WAL_20261205T1715_caernarfon_vs_haverfordwest,Ey7hRLtC,2026-12-05T17:15:00Z,7,1.37,4.8,7.0,1.75,1.5,Midnite,2026-12-02T20:56:54Z
-19,2026-12-05,18:15,Barry,Colwyn Bay,WAL_20261205T1715_barry-town_vs_colwyn-bay,6B3pTsCa,2026-12-05T17:15:00Z,7,3.0,3.5,2.15,1.7,1.87,Betfair,2026-12-02T20:56:54Z
-19,2026-12-05,18:15,Ammanford,Flint,WAL_20261205T1715_ammanford-town_vs_flint-town,Yc5xV3sm,2026-12-05T17:15:00Z,7,5.0,4.2,1.57,1.65,1.58,Unibetuk,2026-12-02T20:56:54Z
-19,2026-12-05,18:15,Airbus,Briton Ferry,WAL_20261205T1715_airbus-uk-broughton-fc_vs_briton-ferry,rHO5mCcE,2026-12-05T17:15:00Z,7,2.0,3.8,3.25,1.5,1.53,Skybet,2026-12-02T20:56:54Z
-19,2026-12-05,13:30,Llandudno,Cambrian United,WAL_20261205T1230_llandudno-fc_vs_cambrian-united,xEpAq3dt,2026-12-05T12:30:00Z,7,2.0,3.8,3.1,1.53,1.53,Betfair,2026-12-02T20:56:54Z
-19,2026-12-04,20:45,Trefelin,Cardiff Metropolitan,WAL_20261204T1945_trefelin_vs_cardiff-metropolitan-university,WfnQuLe5,2026-12-04T19:45:00Z,10,6.25,4.33,1.52,1.8,1.67,7BetUK,2026-12-02T20:56:54Z
-19,2026-12-04,20:45,Connahs Q.,Holywell,WAL_20261204T1945_connahs-q_vs_holywell-town-fc,M1A0PaBO,2026-12-04T19:45:00Z,10,1.06,13.0,23.0,2.5,1.22,Midnite,2026-12-02T20:56:54Z
+18,2026-12-09,20:45,Holywell,Llandudno,WAL_20261209T1945_holywell-town-fc_vs_llandudno-fc,GAWJP857,2026-12-09T19:45:00Z,19,5.5,4.5,1.57,1.58,1.5,7BetUK,2026-12-04T00:32:31Z
+19,2026-12-05,18:15,TNS,Penybont,WAL_20261205T1715_tns_vs_penybont,OUrIssRh,2026-12-05T17:15:00Z,12,1.3,5.25,9.2,2.0,1.62,10bet,2026-12-04T00:32:31Z
+19,2026-12-05,18:15,Caernarfon,Haverfordwest,WAL_20261205T1715_caernarfon_vs_haverfordwest,Ey7hRLtC,2026-12-05T17:15:00Z,12,1.4,4.75,7.0,1.88,1.62,Unibetuk,2026-12-04T00:32:31Z
+19,2026-12-05,18:15,Barry,Colwyn Bay,WAL_20261205T1715_barry-town_vs_colwyn-bay,6B3pTsCa,2026-12-05T17:15:00Z,12,3.6,3.7,1.95,1.62,1.7,Unibetuk,2026-12-04T00:32:31Z
+19,2026-12-05,18:15,Ammanford,Flint,WAL_20261205T1715_ammanford-town_vs_flint-town,Yc5xV3sm,2026-12-05T17:15:00Z,12,6.0,4.4,1.5,1.75,1.6,William Hill,2026-12-04T00:32:31Z
+19,2026-12-05,18:15,Airbus,Briton Ferry,WAL_20261205T1715_airbus-uk-broughton-fc_vs_briton-ferry,rHO5mCcE,2026-12-05T17:15:00Z,12,1.77,4.2,3.7,1.53,1.53,SpreadEX,2026-12-04T00:32:31Z
+19,2026-12-05,13:30,Llandudno,Cambrian United,WAL_20261205T1230_llandudno-fc_vs_cambrian-united,xEpAq3dt,2026-12-05T12:30:00Z,12,2.1,3.6,3.1,1.52,1.6,Betfair,2026-12-04T00:32:31Z
+19,2026-12-04,20:45,Trefelin,Cardiff Metropolitan,WAL_20261204T1945_trefelin_vs_cardiff-metropolitan-university,WfnQuLe5,2026-12-04T19:45:00Z,19,5.8,4.2,1.53,1.8,1.67,Unibetuk,2026-12-04T00:32:31Z
+19,2026-12-04,20:45,Connahs Q.,Holywell,WAL_20261204T1945_connahs-q_vs_holywell-town-fc,M1A0PaBO,2026-12-04T19:45:00Z,19,1.07,13.0,31.0,2.8,1.25,Paddy Power,2026-12-04T00:32:31Z
