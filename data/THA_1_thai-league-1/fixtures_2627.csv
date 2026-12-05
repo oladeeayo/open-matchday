@@ -1,5 +1,4 @@
 gw,date,time,home,away
-11,2026-12-04,13:00,Rayong FC,Sukhothai
 11,2026-12-05,12:00,Chonburi,Rasisalai Utd
 11,2026-12-05,12:30,Sisaket United,Lamphun Warrior
 11,2026-12-05,13:00,Bangkok Utd,Pattani
@@ -39,8 +38,8 @@ gw,date,time,home,away
 15,2026-12-27,13:00,Pathum United,Lamphun Warrior
 9,2026-12-30,12:00,Buriram,Pathum United
 7,2026-12-30,12:00,Chiangrai Utd,Port FC
-7,2027-01-03,12:00,Buriram,Prachuap
 10,2027-01-03,13:00,Pathum United,Ratchaburi
+7,2027-01-06,12:00,Buriram,Prachuap
 9,2027-01-10,12:00,Sisaket United,Port FC
 13,2027-01-17,12:00,Pathum United,Port FC
 14,2027-01-23,12:00,Ayutthaya Utd,Port FC
@@ -104,3 +103,7 @@ gw,date,time,home,away
 23,2027-04-03,12:30,Ayutthaya Utd,Bangkok Utd
 23,2027-04-03,13:00,Pathum United,Buriram
 23,2027-04-03,13:30,Uthai Thani,Chonburi
+23,2027-04-04,12:00,Port FC,Sisaket United
+23,2027-04-04,12:00,Sukhothai,Pattani
+23,2027-04-04,12:30,Rasisalai Utd,Rayong FC
+23,2027-04-04,13:00,Prachuap,Ratchaburi

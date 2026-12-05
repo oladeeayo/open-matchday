@@ -1,6 +1,8 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-07,18:00,Rijeka,Lok. Zagreb,CRO_20261207T1700_rijeka_vs_lok-zagreb,IcqNcEqd,2026-12-07T17:00:00Z,16,1.4,4.6,7.0,1.91,1.67,bet365,2026-12-04T00:32:31Z
-16,2026-12-06,18:00,Din. Zagreb,Osijek,CRO_20261206T1700_din-zagreb_vs_osijek,ppoFazFq,2026-12-06T17:00:00Z,20,1.22,7.0,12.0,1.92,1.44,bet365,2026-12-04T00:32:31Z
-16,2026-12-06,15:00,Varazdin,Gorica,CRO_20261206T1400_varazdin_vs_hnk-gorica,E1fq5diM,2026-12-06T14:00:00Z,20,1.75,3.75,4.75,1.83,1.87,Betfair,2026-12-04T00:32:31Z
-16,2026-12-05,18:00,Slaven Belupo,Hajduk Split,CRO_20261205T1700_slaven-belupo_vs_hajduk-split,OfW8LHy3,2026-12-05T17:00:00Z,20,4.5,4.2,1.7,1.7,1.67,7BetUK,2026-12-04T00:32:31Z
-16,2026-12-05,15:00,Rudes,Istra 1961,CRO_20261205T1400_rudes_vs_istra-1961,6yiy7IM9,2026-12-05T14:00:00Z,20,2.9,3.6,2.25,1.62,1.75,Betfair,2026-12-04T00:32:31Z
+17,2026-12-12,18:00,Slaven Belupo,Rudes,CRO_20261212T1700_slaven-belupo_vs_rudes,WKZGJe6F,2026-12-12T17:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+17,2026-12-12,15:00,Gorica,Istra 1961,CRO_20261212T1400_hnk-gorica_vs_istra-1961,fZ4kL8sK,2026-12-12T14:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+16,2026-12-07,18:00,Rijeka,Lok. Zagreb,CRO_20261207T1700_rijeka_vs_lok-zagreb,IcqNcEqd,2026-12-07T17:00:00Z,19,1.4,4.75,7.0,1.91,1.67,Skybet,2026-12-05T06:56:44Z
+16,2026-12-06,18:00,Din. Zagreb,Osijek,CRO_20261206T1700_din-zagreb_vs_osijek,ppoFazFq,2026-12-06T17:00:00Z,20,1.15,8.0,17.0,2.1,1.36,bet365,2026-12-05T06:56:44Z
+16,2026-12-06,15:00,Varazdin,Gorica,CRO_20261206T1400_varazdin_vs_hnk-gorica,E1fq5diM,2026-12-06T14:00:00Z,20,1.7,3.8,5.0,1.83,1.87,Betfair,2026-12-05T06:56:44Z
+16,2026-12-05,18:00,Slaven Belupo,Hajduk Split,CRO_20261205T1700_slaven-belupo_vs_hajduk-split,OfW8LHy3,2026-12-05T17:00:00Z,20,4.2,4.0,1.78,1.73,1.73,SpreadEX,2026-12-05T06:56:44Z
+16,2026-12-05,15:00,Rudes,Istra 1961,CRO_20261205T1400_rudes_vs_istra-1961,6yiy7IM9,2026-12-05T14:00:00Z,20,3.0,3.6,2.35,1.62,1.75,bet365,2026-12-05T06:56:44Z

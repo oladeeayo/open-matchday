@@ -1,6 +1,9 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-17,2026-12-07,13:00,Tikves,Sileks,MKD_20261207T1200_tikves_vs_sileks,KMkUx7qh,2026-12-07T12:00:00Z,0,,,,,,,2026-12-04T00:32:31Z
-17,2026-12-07,12:00,Shkendija Haracine,Vardar,MKD_20261207T1100_shkendija-haracine_vs_vardar,jm94MoaB,2026-12-07T11:00:00Z,0,,,,,,,2026-12-04T00:32:31Z
-17,2026-12-06,13:00,Bashkimi,Shkendija,MKD_20261206T1200_bashkimi_vs_shkendija-tetovo,dpCCKPTN,2026-12-06T12:00:00Z,0,,,,,,,2026-12-04T00:32:31Z
-17,2026-12-06,12:00,Arsimi,Struga,MKD_20261206T1100_arsimi_vs_struga,hGcrF3io,2026-12-06T11:00:00Z,0,,,,,,,2026-12-04T00:32:31Z
-17,2026-12-05,13:00,FK Skopje,Bregalnica Stip,MKD_20261205T1200_fk-skopje_vs_bregalnica-stip,rN5dO7Ub,2026-12-05T12:00:00Z,0,,,,,,,2026-12-04T00:32:31Z
+18,2026-12-12,13:00,Struga,Bashkimi,MKD_20261212T1200_struga_vs_bashkimi,YR4iX2DT,2026-12-12T12:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+18,2026-12-12,12:00,Vardar,FK Skopje,MKD_20261212T1100_vardar_vs_fk-skopje,bXU6Zhfc,2026-12-12T11:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+18,2026-12-12,12:00,Shkendija,Shkendija Haracine,MKD_20261212T1100_shkendija-tetovo_vs_shkendija-haracine,4AeNRtyi,2026-12-12T11:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+17,2026-12-07,13:00,Tikves,Sileks,MKD_20261207T1200_tikves_vs_sileks,KMkUx7qh,2026-12-07T12:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+17,2026-12-07,12:00,Shkendija Haracine,Vardar,MKD_20261207T1100_shkendija-haracine_vs_vardar,jm94MoaB,2026-12-07T11:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+17,2026-12-06,13:00,Bashkimi,Shkendija,MKD_20261206T1200_bashkimi_vs_shkendija-tetovo,dpCCKPTN,2026-12-06T12:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+17,2026-12-06,12:00,Arsimi,Struga,MKD_20261206T1100_arsimi_vs_struga,hGcrF3io,2026-12-06T11:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
+17,2026-12-05,13:00,FK Skopje,Bregalnica Stip,MKD_20261205T1200_fk-skopje_vs_bregalnica-stip,rN5dO7Ub,2026-12-05T12:00:00Z,16,2.95,3.2,2.3,1.78,2.0,William Hill,2026-12-05T06:56:44Z

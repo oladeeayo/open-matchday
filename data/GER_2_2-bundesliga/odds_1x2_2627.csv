@@ -1,161 +1,139 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Ladbrokes,1.7,3.8,3.75,1.75,3.8,3.5
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,7BetUK,1.73,3.8,4.0,1.75,4.0,3.75
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,BetUK,1.75,4.0,3.75,1.73,4.1,3.75
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,10bet,1.71,4.1,4.2,1.77,4.0,3.9
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,William Hill,1.73,3.9,3.8,1.73,3.9,3.8
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Unibetuk,1.78,4.0,3.9,1.75,4.0,3.75
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,Betway,2.0,3.8,2.9,2.0,3.8,2.9
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,Midnite,2.05,3.8,3.0,2.05,3.75,3.0
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,BetMGM.uk,1.98,3.9,3.0,1.98,3.85,3.0
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,BetUK,1.98,3.9,3.05,2.0,3.9,3.0
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,Betfred,2.05,3.75,2.88,2.05,3.6,3.0
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,7BetUK,2.0,3.75,3.1,2.0,3.75,3.1
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,Unibetuk,2.0,3.9,3.1,2.0,3.9,3.1
+GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,10bet,2.08,3.9,3.0,2.08,3.85,3.05
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,10bet,2.1,3.5,3.2,2.12,3.5,3.2
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,Unibetuk,2.0,3.5,3.4,2.0,3.5,3.4
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,Ladbrokes,1.95,3.4,3.2,1.95,3.4,3.2
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,7BetUK,2.05,3.4,3.25,2.05,3.4,3.25
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,BetMGM.uk,1.95,3.5,3.25,1.98,3.5,3.25
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,BetUK,1.98,3.55,3.3,1.98,3.55,3.25
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,Midnite,2.05,3.5,3.2,2.05,3.4,3.25
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,Betfred,2.05,3.4,3.2,2.05,3.4,3.2
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,Betway,2.0,3.5,3.1,2.0,3.5,3.2
+GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,Coral,1.95,3.4,3.2,1.95,3.4,3.2
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,bet365,1.73,4.0,3.9,1.75,4.0,3.7
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betfred,1.73,4.0,3.75,1.73,4.0,3.6
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,BetMGM.uk,1.75,3.95,3.7,1.73,4.0,3.7
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,BetUK,1.77,4.0,3.75,1.73,4.1,3.75
 GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Coral,1.7,3.8,3.75,1.75,3.8,3.5
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,BetMGM.uk,1.73,3.95,3.7,1.73,4.0,3.7
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,bet365,1.7,4.0,4.0,1.75,4.0,3.7
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Midnite,1.7,4.0,4.0,1.73,4.0,3.9
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betfred,1.7,4.0,3.75,1.73,4.0,3.6
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Paddy Power,1.73,4.0,3.8,1.75,4.0,3.6
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Parimatch.uk,1.7,4.1,3.9,1.75,4.1,3.6
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betway,1.75,4.2,3.8,1.8,4.0,3.5
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,William Hill,1.73,3.9,3.8,1.73,3.9,3.8
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betano.co.uk,1.73,4.0,3.9,1.75,4.1,3.6
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Talksportbet,1.73,4.0,3.9,1.75,4.1,3.6
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Ladbrokes,1.7,3.8,3.75,1.75,3.8,3.5
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Unibetuk,1.78,4.0,3.9,1.75,4.0,3.75
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,SpreadEX,1.73,4.0,3.8,1.7,3.8,3.75
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,BetVictor,1.73,4.0,3.8,1.75,4.1,3.6
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Midnite,1.73,4.0,3.9,1.73,4.0,3.9
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betfair,1.75,4.1,4.0,1.75,4.2,3.7
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,10bet,1.76,4.1,3.9,1.77,4.0,3.9
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Parimatch.uk,1.73,4.0,3.9,1.75,4.1,3.6
 GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Skybet,1.7,3.8,3.6,1.73,3.75,3.3
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,BetVictor,1.7,4.1,3.9,1.75,4.1,3.6
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betfair,1.75,4.2,4.0,1.75,4.2,3.7
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Talksportbet,1.7,4.1,3.9,1.75,4.1,3.6
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betano.co.uk,1.7,4.1,3.9,1.75,4.1,3.6
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,SpreadEX,1.7,3.8,3.75,1.7,3.8,3.75
-GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Betway,1.75,4.0,3.8,1.8,4.0,3.5
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Ladbrokes,2.05,3.4,2.9,2.0,3.5,3.0
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Talksportbet,2.05,3.7,3.0,2.0,3.75,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betano.co.uk,2.05,3.7,3.0,2.0,3.75,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Unibetuk,2.15,3.6,3.1,2.05,3.75,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,SpreadEX,2.05,3.5,2.9,2.05,3.4,3.0
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,William Hill,2.1,3.4,3.1,2.1,3.4,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betway,2.1,3.75,3.0,2.1,3.5,3.0
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Coral,2.05,3.4,2.9,2.0,3.5,3.0
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,BetMGM.uk,2.1,3.5,2.95,2.0,3.7,3.05
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,bet365,2.1,3.6,3.0,2.0,3.7,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betfred,2.05,3.6,3.0,2.0,3.6,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,BetUK,2.12,3.55,2.95,2.02,3.75,3.05
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,7BetUK,2.08,3.6,3.0,2.17,3.4,3.0
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Paddy Power,2.05,3.6,3.0,2.1,3.5,2.9
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,7BetUK,1.76,4.0,3.67,1.75,4.0,3.75
+GER_20261206T1230_wolfsburg_vs_magdeburg,I7EhVuZo,Paddy Power,1.73,4.0,3.8,1.75,4.0,3.6
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Ladbrokes,2.05,3.4,3.0,2.0,3.5,3.0
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Midnite,2.1,3.6,3.0,2.05,3.6,3.1
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betfair,2.1,3.7,3.1,2.15,3.6,3.0
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,BetVictor,2.05,3.7,3.0,2.0,3.75,3.1
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,SpreadEX,2.05,3.6,3.0,2.05,3.4,3.0
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,10bet,2.15,3.65,3.0,2.06,3.7,3.15
 GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Parimatch.uk,2.05,3.7,3.0,2.0,3.75,3.1
 GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Skybet,2.05,3.4,2.9,2.05,3.25,2.8
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,10bet,2.1,3.65,3.15,2.06,3.7,3.15
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Midnite,2.1,3.6,3.0,2.05,3.6,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,BetVictor,2.05,3.7,3.0,2.0,3.75,3.1
-GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betfair,2.1,3.7,3.1,2.15,3.6,3.0
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,BetVictor,2.38,3.5,2.63,2.15,3.6,2.88
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Paddy Power,2.05,3.6,3.0,2.1,3.5,2.9
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,7BetUK,2.13,3.5,3.0,2.17,3.4,3.0
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,bet365,2.1,3.6,3.0,2.0,3.7,3.1
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betfred,2.05,3.6,3.0,2.0,3.6,3.1
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,BetMGM.uk,2.12,3.55,2.95,2.0,3.7,3.05
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,BetUK,2.15,3.6,3.0,2.02,3.75,3.05
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Coral,2.05,3.4,3.0,2.0,3.5,3.0
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betway,2.1,3.75,3.0,2.1,3.5,3.0
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Betano.co.uk,2.05,3.7,3.0,2.0,3.75,3.1
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Unibetuk,2.15,3.6,3.1,2.05,3.75,3.1
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,William Hill,2.1,3.4,3.1,2.1,3.4,3.1
+GER_20261206T1230_st-pauli_vs_heidenheim,jZRaTJ3b,Talksportbet,2.05,3.7,3.0,2.0,3.75,3.1
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,William Hill,2.4,3.3,2.62,2.2,3.4,2.8
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Coral,2.3,3.4,2.6,2.1,3.5,2.8
 GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Midnite,2.38,3.5,2.63,2.15,3.6,2.9
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,BetMGM.uk,2.35,3.5,2.65,2.15,3.6,2.85
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,bet365,2.38,3.4,2.7,2.15,3.6,2.9
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,BetUK,2.38,3.55,2.65,2.15,3.6,2.85
 GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Ladbrokes,2.3,3.4,2.6,2.1,3.5,2.8
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betfair,2.38,3.5,2.75,2.15,3.7,2.9
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,SpreadEX,2.38,3.3,2.55,2.38,3.4,2.5
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,10bet,2.42,3.55,2.68,2.2,3.55,3.0
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,7BetUK,2.38,3.4,2.67,2.17,3.4,3.0
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Unibetuk,2.4,3.6,2.75,2.2,3.6,2.9
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,10bet,2.42,3.5,2.7,2.2,3.55,3.0
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betano.co.uk,2.38,3.5,2.63,2.15,3.6,2.88
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Talksportbet,2.38,3.5,2.63,2.15,3.6,2.88
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,SpreadEX,2.4,3.4,2.63,2.38,3.4,2.5
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betfred,2.38,3.4,2.63,2.1,3.6,2.88
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betway,2.4,3.5,2.63,2.15,3.75,2.8
 GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Parimatch.uk,2.38,3.5,2.63,2.15,3.6,2.88
 GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Skybet,2.3,3.3,2.63,2.05,3.3,2.7
 GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Paddy Power,2.3,3.4,2.7,2.1,3.6,2.8
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,7BetUK,2.38,3.4,2.67,2.17,3.4,3.0
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,bet365,2.38,3.4,2.7,2.15,3.6,2.9
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betfred,2.38,3.4,2.63,2.1,3.6,2.88
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,BetMGM.uk,2.3,3.5,2.65,2.15,3.6,2.85
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,BetUK,2.35,3.5,2.65,2.15,3.6,2.85
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Coral,2.3,3.4,2.6,2.1,3.5,2.8
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betway,2.4,3.5,2.63,2.15,3.75,2.8
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betano.co.uk,2.38,3.5,2.63,2.15,3.6,2.88
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Unibetuk,2.4,3.6,2.75,2.2,3.6,2.9
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,William Hill,2.4,3.3,2.62,2.2,3.4,2.8
-GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Talksportbet,2.38,3.5,2.63,2.15,3.6,2.88
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Ladbrokes,2.05,3.3,3.0,2.0,3.5,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,7BetUK,2.05,3.5,3.14,2.0,3.75,3.1
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Midnite,2.05,3.5,3.2,2.05,3.6,3.1
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,BetVictor,2.38,3.5,2.63,2.15,3.6,2.88
+GER_20261206T1230_darmstadt_vs_braunschweig,WCTFPy3N,Betfair,2.38,3.5,2.75,2.15,3.7,2.9
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Coral,2.05,3.4,3.0,2.0,3.5,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Unibetuk,2.1,3.6,3.25,2.05,3.6,3.25
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,10bet,2.1,3.55,3.2,2.06,3.6,3.25
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,William Hill,2.1,3.5,3.1,2.05,3.6,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,7BetUK,2.08,3.4,3.25,2.0,3.75,3.1
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Ladbrokes,2.05,3.4,3.0,2.0,3.5,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Midnite,2.05,3.6,3.1,2.05,3.6,3.1
 GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,BetMGM.uk,2.08,3.5,3.1,2.0,3.6,3.05
 GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,bet365,2.05,3.5,3.2,2.05,3.6,3.1
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,BetUK,2.1,3.5,3.1,2.02,3.6,3.05
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Coral,2.05,3.3,3.0,2.0,3.5,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Unibetuk,2.1,3.6,3.25,2.05,3.6,3.25
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,William Hill,2.05,3.4,3.1,2.05,3.6,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,10bet,2.12,3.6,3.15,2.06,3.6,3.25
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,BetVictor,2.0,3.6,3.2,2.05,3.7,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Betfair,2.05,3.6,3.25,2.05,3.75,3.1
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Talksportbet,2.0,3.6,3.2,2.05,3.7,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,SpreadEX,2.0,3.5,3.3,2.0,3.5,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Betano.co.uk,2.0,3.6,3.2,2.05,3.7,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Betway,2.0,3.6,3.3,2.0,3.8,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,BetUK,2.1,3.55,3.1,2.02,3.6,3.05
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Parimatch.uk,2.05,3.6,3.1,2.05,3.7,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Skybet,2.0,3.3,3.0,1.95,3.4,2.88
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Betway,2.05,3.6,3.25,2.0,3.8,3.0
 GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Betfred,2.05,3.5,3.1,2.05,3.6,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Paddy Power,2.0,3.5,3.1,2.0,3.6,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Parimatch.uk,2.0,3.6,3.2,2.05,3.7,3.0
-GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Skybet,2.0,3.4,3.1,1.95,3.4,2.88
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Coral,2.45,3.4,2.37,2.6,3.5,2.25
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,BetMGM.uk,2.6,3.55,2.38,2.55,3.55,2.3
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,bet365,2.6,3.5,2.45,2.7,3.6,2.3
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Midnite,2.63,3.5,2.4,2.7,3.5,2.3
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,BetUK,2.6,3.55,2.4,2.6,3.6,2.3
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Ladbrokes,2.45,3.4,2.37,2.6,3.5,2.25
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,7BetUK,2.6,3.4,2.43,2.63,3.5,2.36
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,10bet,2.65,3.5,2.45,2.68,3.6,2.38
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,William Hill,2.62,3.4,2.4,2.45,3.4,2.6
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Unibetuk,2.65,3.6,2.45,2.65,3.6,2.35
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betfred,2.6,3.4,2.38,2.63,3.5,2.3
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Paddy Power,2.5,3.5,2.4,2.63,3.6,2.25
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Skybet,2.5,3.3,2.38,2.5,3.3,2.2
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Parimatch.uk,2.6,3.5,2.38,2.7,3.6,2.25
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betfair,2.63,3.6,2.5,2.7,3.7,2.3
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,BetVictor,2.6,3.5,2.38,2.7,3.6,2.25
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Talksportbet,2.6,3.5,2.38,2.7,3.6,2.25
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betano.co.uk,2.6,3.5,2.38,2.7,3.6,2.25
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,SpreadEX,2.63,3.5,2.4,2.4,3.3,2.45
-GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betway,2.63,3.6,2.4,2.5,3.75,2.3
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,William Hill,1.85,3.5,3.6,1.75,3.7,4.0
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betano.co.uk,1.87,3.6,3.6,1.75,3.8,3.9
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Unibetuk,1.93,3.6,3.75,1.75,3.9,4.0
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Ladbrokes,1.8,3.5,3.6,1.75,3.7,3.7
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Talksportbet,1.87,3.6,3.6,1.75,3.8,3.9
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,SpreadEX,1.87,3.6,3.6,1.73,3.6,3.8
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,BetMGM.uk,1.9,3.55,3.55,1.73,3.8,3.8
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,bet365,1.85,3.6,3.6,1.75,3.8,3.9
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betfred,1.83,3.6,3.6,1.8,3.75,3.75
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,BetUK,1.92,3.6,3.6,1.73,3.85,3.85
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betway,1.88,3.75,3.6,1.78,3.8,3.75
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Coral,1.8,3.5,3.6,1.75,3.7,3.7
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Skybet,1.8,3.5,3.5,1.7,3.5,3.6
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,10bet,1.89,3.65,3.75,1.75,3.85,4.2
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Parimatch.uk,1.87,3.6,3.6,1.75,3.8,3.9
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Paddy Power,1.85,3.6,3.7,1.73,3.8,3.8
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,7BetUK,1.88,3.6,3.6,1.76,3.8,3.8
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Midnite,1.85,3.6,3.75,1.75,3.8,4.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Talksportbet,2.05,3.6,3.13,2.05,3.7,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,SpreadEX,2.1,3.6,3.1,2.0,3.5,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Betano.co.uk,2.05,3.6,3.13,2.05,3.7,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,BetVictor,2.05,3.6,3.13,2.05,3.7,3.0
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Betfair,2.1,3.5,3.2,2.05,3.75,3.1
+GER_20261205T1200_nurnberg_vs_bochum,SYBXsJIi,Paddy Power,2.05,3.5,3.1,2.0,3.6,3.0
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Midnite,2.7,3.6,2.3,2.7,3.5,2.3
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Ladbrokes,2.62,3.4,2.25,2.6,3.5,2.25
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,7BetUK,2.75,3.4,2.36,2.63,3.5,2.36
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,William Hill,2.7,3.4,2.3,2.45,3.4,2.6
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,10bet,2.84,3.55,2.3,2.68,3.6,2.38
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Unibetuk,2.75,3.6,2.38,2.65,3.6,2.35
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Coral,2.62,3.4,2.25,2.6,3.5,2.25
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,bet365,2.7,3.5,2.35,2.7,3.6,2.3
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,BetMGM.uk,2.65,3.55,2.3,2.55,3.55,2.3
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,BetUK,2.7,3.55,2.35,2.6,3.6,2.3
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betano.co.uk,2.63,3.6,2.3,2.7,3.6,2.25
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Talksportbet,2.63,3.6,2.3,2.7,3.6,2.25
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,SpreadEX,2.75,3.5,2.4,2.4,3.3,2.45
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betfred,2.63,3.5,2.3,2.63,3.5,2.3
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betway,2.7,3.6,2.38,2.5,3.75,2.3
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Parimatch.uk,2.63,3.6,2.3,2.7,3.6,2.25
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Skybet,2.6,3.3,2.3,2.5,3.3,2.2
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Paddy Power,2.63,3.5,2.3,2.63,3.6,2.25
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,Betfair,2.7,3.5,2.4,2.7,3.7,2.3
+GER_20261205T1200_karlsruher_vs_holstein-kiel,0nAutcm4,BetVictor,2.63,3.6,2.3,2.7,3.6,2.25
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Midnite,1.91,3.6,3.6,1.75,3.8,4.0
 GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,BetVictor,1.87,3.6,3.6,1.75,3.8,3.9
-GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betfair,1.87,3.75,3.8,1.75,3.9,4.0
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,William Hill,2.5,3.4,2.5,2.5,3.4,2.45
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,10bet,2.54,3.55,2.54,2.78,3.55,2.32
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Unibetuk,2.55,3.6,2.55,2.65,3.6,2.35
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Ladbrokes,2.45,3.4,2.4,2.62,3.5,2.2
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,7BetUK,2.5,3.5,2.55,2.67,3.5,2.33
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,bet365,2.5,3.7,2.5,2.75,3.6,2.25
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,BetMGM.uk,2.45,3.55,2.5,2.55,3.55,2.3
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,BetUK,2.5,3.55,2.5,2.55,3.6,2.3
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Midnite,2.5,3.4,2.6,2.7,3.5,2.3
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Coral,2.45,3.4,2.4,2.62,3.5,2.2
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Betano.co.uk,2.45,3.5,2.5,2.7,3.6,2.25
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,BetVictor,2.45,3.5,2.5,2.7,3.6,2.25
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Betfair,2.55,3.4,2.55,2.63,3.6,2.4
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Paddy Power,2.5,3.4,2.5,2.63,3.5,2.3
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Parimatch.uk,2.45,3.5,2.5,2.7,3.6,2.25
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Skybet,2.45,3.25,2.45,2.5,3.25,2.25
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Betway,2.5,3.4,2.5,2.5,3.6,2.3
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Betfred,2.5,3.4,2.5,2.63,3.5,2.3
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,Talksportbet,2.45,3.5,2.5,2.7,3.6,2.25
-GER_20261204T1730_energie-cottbus_vs_vfl-osnabruck,GxHexFnT,SpreadEX,2.6,3.4,2.6,2.63,3.3,2.25
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,BetMGM.uk,1.83,3.65,3.75,1.85,3.6,3.4
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,BetUK,1.83,3.7,3.8,1.88,3.6,3.45
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Ladbrokes,1.8,3.5,3.6,1.91,3.5,3.3
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,7BetUK,1.82,3.75,3.8,1.9,3.5,3.6
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Unibetuk,1.84,3.75,3.9,1.9,3.6,3.6
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,William Hill,1.75,3.7,3.9,1.85,3.6,3.6
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,10bet,1.83,3.75,3.9,1.92,3.65,3.6
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Coral,1.8,3.5,3.6,1.91,3.5,3.3
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Midnite,1.8,3.75,3.8,1.91,3.6,3.6
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,bet365,1.83,3.7,3.9,1.91,3.6,3.5
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Skybet,1.75,3.6,3.6,1.85,3.3,3.1
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Betway,1.78,3.8,4.0,1.95,3.6,3.3
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Betfred,1.8,3.6,3.75,1.91,3.6,3.4
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Talksportbet,1.8,3.6,3.9,1.93,3.6,3.4
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,SpreadEX,1.8,3.8,4.0,1.8,3.6,3.5
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Betano.co.uk,1.8,3.6,3.9,1.93,3.6,3.4
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Betfair,1.8,3.8,3.9,1.95,3.7,3.5
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,BetVictor,1.8,3.6,3.9,1.93,3.6,3.4
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Paddy Power,1.8,3.75,3.8,1.91,3.6,3.3
-GER_20261204T1730_arminia-bielefeld_vs_dresden,8CDmvyIG,Parimatch.uk,1.8,3.6,3.9,1.93,3.6,3.4
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betfair,1.87,3.7,3.75,1.75,3.9,4.0
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Parimatch.uk,1.87,3.6,3.6,1.75,3.8,3.9
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Skybet,1.8,3.5,3.5,1.7,3.5,3.6
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,10bet,1.9,3.65,3.7,1.75,3.85,4.2
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,7BetUK,1.89,3.67,3.6,1.76,3.8,3.8
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Paddy Power,1.85,3.6,3.7,1.73,3.8,3.8
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,BetMGM.uk,1.92,3.55,3.45,1.73,3.8,3.8
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,bet365,1.85,3.6,3.6,1.75,3.8,3.9
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betfred,1.9,3.5,3.6,1.8,3.75,3.75
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,BetUK,1.95,3.6,3.5,1.73,3.85,3.85
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betway,1.91,3.8,3.6,1.78,3.8,3.75
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Coral,1.85,3.5,3.4,1.75,3.7,3.7
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,William Hill,1.91,3.5,3.6,1.75,3.7,4.0
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Betano.co.uk,1.87,3.6,3.6,1.75,3.8,3.9
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Unibetuk,1.95,3.6,3.6,1.75,3.9,4.0
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Ladbrokes,1.85,3.5,3.4,1.75,3.7,3.7
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,Talksportbet,1.87,3.6,3.6,1.75,3.8,3.9
+GER_20261205T1200_kaiserslautern_vs_greuther-furth,2eKoKFQp,SpreadEX,1.91,3.7,3.75,1.73,3.6,3.8
