@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-08-03,13:30,Bukovyna,LNZ Cherkasy,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-03,16:00,Shakhtar Donetsk,Kudrivka,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-08,13:30,Livyi Bereg,Kudrivka,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-08,16:00,Bukovyna,Obolon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-09,11:00,FK Zorya Luhansk,Kryvbas,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -102,3 +100,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-11-30,17:00,Shakhtar Donetsk,Bukovyna,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-12-02,12:00,Dyn. Kyiv,Livyi Bereg,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-04,17:00,Shakhtar Donetsk,Kryvbas,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-05,12:00,Karpaty Lviv,Obolon,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-05,12:00,LNZ Cherkasy,Kolos Kovalivka,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-05,12:00,Polissya Zhytomyr,Epitsentr,6,0,H,,,,,,,,,,,,,,,,,,,,,soccerway

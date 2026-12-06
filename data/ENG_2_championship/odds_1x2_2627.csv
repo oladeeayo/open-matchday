@@ -1,351 +1,443 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,BetUK,2.88,3.45,2.3,2.88,3.45,2.3
-ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,7BetUK,2.86,3.4,2.3,2.86,3.4,2.3
-ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,BetMGM.uk,2.85,3.45,2.3,2.85,3.4,2.3
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Ladbrokes,1.67,3.9,4.8,1.67,3.9,4.8
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Midnite,1.7,4.2,4.2,1.7,4.2,4.2
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,7BetUK,1.65,4.2,4.25,1.76,3.8,4.0
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Betfair,1.67,4.1,4.4,1.67,4.1,4.4
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,10bet,1.71,4.1,4.1,1.71,4.1,4.1
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Skybet,1.67,4.0,4.33,1.67,4.0,4.33
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Unibetuk,1.7,4.0,4.35,1.7,4.0,4.35
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Paddy Power,1.67,4.0,4.4,1.67,4.0,4.4
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Betway,1.67,4.0,4.0,1.67,4.0,4.0
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Parimatch.uk,3.75,3.6,1.83,3.75,3.6,1.83
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Skybet,3.75,3.75,1.85,3.75,3.75,1.85
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Midnite,3.75,3.6,1.91,3.8,3.5,1.91
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,BetVictor,3.75,3.6,1.83,3.75,3.6,1.83
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Betfair,3.8,3.75,1.87,3.8,3.75,1.87
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,bet365,3.7,3.6,1.9,3.7,3.6,1.9
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Betfred,3.6,3.5,1.9,3.6,3.4,1.9
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Paddy Power,3.8,3.75,1.87,3.8,3.75,1.87
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Talksportbet,3.75,3.6,1.83,3.75,3.6,1.83
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,Betano.co.uk,3.75,3.6,1.83,3.75,3.6,1.83
+ENG_20261213T1400_lincoln-city_vs_norwich,AefhDmkL,10bet,3.7,3.65,1.9,3.8,3.55,1.9
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Skybet,1.5,4.33,5.75,1.5,4.33,5.75
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Parimatch.uk,1.5,4.2,5.75,1.5,4.2,5.75
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Betway,1.48,4.33,5.5,1.5,4.33,5.0
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,BetMGM.uk,1.48,4.4,5.6,1.52,4.3,5.4
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,BetUK,1.5,4.4,5.75,1.52,4.3,5.5
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,bet365,1.5,4.1,5.75,1.5,4.1,5.75
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Betfred,1.5,4.0,5.5,1.5,4.2,5.5
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Talksportbet,1.5,4.2,5.75,1.5,4.2,5.75
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Unibetuk,1.5,4.35,5.75,1.5,4.35,5.75
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Betano.co.uk,1.5,4.2,5.75,1.5,4.2,5.75
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,William Hill,1.55,4.0,5.5,1.55,4.0,5.5
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Midnite,1.5,4.2,6.0,1.5,4.33,6.0
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Betfair,1.5,4.4,6.0,1.5,4.4,6.0
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,BetVictor,1.5,4.2,5.75,1.5,4.2,5.75
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,7BetUK,1.48,4.2,6.0,1.53,4.2,5.33
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,Paddy Power,1.5,4.4,6.0,1.5,4.4,6.0
+ENG_20261212T1500_wolves_vs_millwall,l6yBIrR0,10bet,1.49,4.3,6.2,1.49,4.33,6.0
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,BetMGM.uk,1.4,4.9,6.5,1.5,4.3,5.6
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,BetUK,1.4,4.9,6.5,1.48,4.4,6.0
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,7BetUK,1.4,4.5,7.0,1.48,4.5,5.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Unibetuk,1.4,4.75,6.5,1.4,4.75,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,William Hill,1.44,4.4,6.0,1.44,4.4,6.0
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,10bet,1.41,4.65,6.8,1.41,4.6,7.0
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Midnite,1.4,4.75,6.5,1.44,4.6,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,bet365,1.4,4.5,6.5,1.4,4.5,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Betfred,1.4,4.5,6.0,1.4,4.6,6.0
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Paddy Power,1.4,5.0,6.5,1.4,5.0,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Skybet,1.4,4.8,6.5,1.4,4.8,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Parimatch.uk,1.4,4.6,6.5,1.4,4.6,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,BetVictor,1.4,4.6,6.5,1.4,4.6,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Betfair,1.4,5.0,6.5,1.4,5.0,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Talksportbet,1.4,4.6,6.5,1.4,4.6,6.5
+ENG_20261212T1500_west-ham_vs_bristol-city,Ghw3K4dl,Betano.co.uk,1.4,4.6,6.5,1.4,4.6,6.5
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,10bet,1.97,3.7,3.45,2.06,3.5,3.3
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Midnite,1.95,3.75,3.5,2.0,3.6,3.4
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,BetUK,1.88,3.8,3.6,2.0,3.6,3.4
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,bet365,1.85,3.7,3.7,2.15,3.5,3.0
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,BetMGM.uk,1.88,3.75,3.6,1.98,3.6,3.4
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,7BetUK,1.87,3.75,3.6,2.05,3.5,3.25
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Unibetuk,1.9,3.75,3.6,2.15,3.6,3.1
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,William Hill,2.0,3.5,3.4,2.2,3.5,3.0
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Betano.co.uk,1.93,3.6,3.4,2.15,3.5,2.9
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Talksportbet,1.93,3.6,3.4,2.15,3.5,2.9
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Betfred,1.95,3.5,3.4,2.0,3.5,3.25
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Skybet,2.0,3.6,3.4,2.15,3.6,3.0
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Parimatch.uk,1.93,3.6,3.4,2.15,3.5,2.9
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Paddy Power,2.0,3.7,3.4,2.15,3.7,3.1
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,Betfair,2.0,3.7,3.4,2.15,3.7,3.1
+ENG_20261212T1500_sheffield-utd_vs_burnley,vDqPRn4E,BetVictor,1.93,3.6,3.4,2.15,3.5,2.9
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Betano.co.uk,3.0,3.3,2.2,3.0,3.3,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Midnite,3.0,3.4,2.25,3.0,3.3,2.3
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Betfair,3.1,3.5,2.2,3.1,3.5,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,7BetUK,3.0,3.5,2.17,2.86,3.2,2.4
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Paddy Power,3.1,3.5,2.2,3.1,3.5,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,BetVictor,3.0,3.3,2.2,3.0,3.3,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,10bet,3.0,3.4,2.26,3.0,3.4,2.26
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Skybet,3.1,3.4,2.2,3.1,3.4,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Parimatch.uk,3.0,3.3,2.2,3.0,3.3,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Betway,2.9,3.4,2.2,2.8,3.3,2.3
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,BetMGM.uk,3.05,3.4,2.18,2.8,3.3,2.4
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,BetUK,3.05,3.45,2.2,2.85,3.3,2.4
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,bet365,3.0,3.3,2.2,3.0,3.3,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Betfred,3.0,3.3,2.2,2.88,3.25,2.25
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Talksportbet,3.0,3.3,2.2,3.0,3.3,2.2
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,William Hill,2.9,3.25,2.3,2.9,3.25,2.3
+ENG_20261212T1500_portsmouth_vs_birmingham,6RuO7RCr,Unibetuk,3.1,3.4,2.2,3.1,3.4,2.2
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,10bet,3.25,3.5,2.12,3.35,3.45,2.08
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Midnite,3.25,3.5,2.1,3.3,3.4,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,bet365,3.3,3.4,2.1,3.3,3.4,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,BetUK,3.25,3.45,2.1,3.2,3.4,2.18
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,BetMGM.uk,3.2,3.45,2.1,3.15,3.35,2.15
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,7BetUK,3.25,3.5,2.05,3.14,3.33,2.17
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Unibetuk,3.25,3.4,2.1,3.25,3.4,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,William Hill,3.2,3.3,2.15,3.2,3.3,2.15
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Betfair,3.3,3.5,2.1,3.3,3.5,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,BetVictor,3.2,3.3,2.1,3.2,3.3,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Talksportbet,3.2,3.3,2.1,3.2,3.3,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Betano.co.uk,3.2,3.3,2.1,3.2,3.3,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Betfred,3.1,3.4,2.1,3.2,3.4,2.05
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Paddy Power,3.3,3.5,2.1,3.3,3.5,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Skybet,3.25,3.5,2.1,3.25,3.5,2.1
+ENG_20261212T1500_charlton_vs_swansea,OvblNKie,Parimatch.uk,3.2,3.3,2.1,3.2,3.3,2.1
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Midnite,3.0,3.9,2.1,2.88,3.9,2.15
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,BetVictor,2.9,3.9,2.05,2.9,3.9,2.05
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Talksportbet,2.9,3.9,2.05,2.9,3.9,2.05
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,William Hill,2.8,3.6,2.2,2.8,3.6,2.2
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Betano.co.uk,2.9,3.9,2.05,2.9,3.9,2.05
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Unibetuk,3.1,3.9,2.05,3.1,3.9,2.05
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Betway,2.8,3.8,2.05,2.7,3.8,2.2
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,bet365,3.0,3.8,2.0,3.0,3.8,2.0
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,BetMGM.uk,3.05,3.95,2.02,2.6,3.8,2.3
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Betfred,2.88,3.75,2.05,2.8,3.75,2.1
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,BetUK,3.05,3.95,2.02,2.65,3.85,2.3
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,7BetUK,3.0,4.0,2.0,2.67,3.6,2.33
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Paddy Power,3.0,4.0,2.05,3.0,4.0,2.05
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,10bet,3.0,3.9,2.08,3.0,3.9,2.08
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Skybet,3.0,3.9,2.05,3.0,3.9,2.05
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Parimatch.uk,2.9,3.9,2.05,2.9,3.9,2.05
+ENG_20261212T1500_cardiff_vs_southampton,GEftPtNr,Betfair,3.0,4.0,2.05,3.0,4.0,2.05
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,10bet,2.08,3.45,3.35,2.0,3.35,3.65
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,William Hill,2.15,3.3,3.2,2.15,3.3,3.2
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Unibetuk,2.1,3.4,3.4,2.1,3.4,3.4
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,7BetUK,2.08,3.33,3.33,2.0,3.4,3.5
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,BetMGM.uk,2.08,3.4,3.3,1.95,3.45,3.6
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,BetUK,2.1,3.4,3.35,1.95,3.5,3.65
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Midnite,2.1,3.4,3.3,2.0,3.4,3.6
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,bet365,2.15,3.3,3.25,2.15,3.3,3.25
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Paddy Power,2.1,3.4,3.3,2.1,3.4,3.3
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Betfred,2.05,3.3,3.25,1.95,3.3,3.5
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Betway,2.05,3.4,3.2,1.95,3.4,3.4
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Betano.co.uk,2.1,3.3,3.2,2.1,3.3,3.2
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Talksportbet,2.1,3.3,3.2,2.1,3.3,3.2
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Betfair,2.1,3.4,3.3,2.1,3.4,3.3
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,BetVictor,2.1,3.3,3.2,2.1,3.3,3.2
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Skybet,2.1,3.4,3.3,2.1,3.4,3.3
+ENG_20261212T1500_blackburn_vs_derby,2VjpF9K8,Parimatch.uk,2.1,3.3,3.2,2.1,3.3,3.2
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Unibetuk,2.6,3.25,2.65,2.6,3.25,2.65
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Betano.co.uk,2.55,3.2,2.6,2.55,3.2,2.6
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,William Hill,2.62,3.2,2.62,2.62,3.2,2.62
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Talksportbet,2.55,3.2,2.6,2.55,3.2,2.6
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,BetMGM.uk,2.55,3.25,2.6,2.55,3.3,2.6
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,BetUK,2.6,3.3,2.65,2.6,3.3,2.65
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,bet365,2.55,3.25,2.63,2.55,3.25,2.63
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Betfred,2.6,3.1,2.6,2.5,3.2,2.6
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Betway,2.5,3.3,2.5,2.5,3.3,2.5
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,10bet,2.65,3.2,2.65,2.54,3.25,2.7
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Skybet,2.6,3.3,2.6,2.6,3.3,2.6
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Parimatch.uk,2.55,3.2,2.6,2.55,3.2,2.6
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,7BetUK,2.57,3.25,2.6,2.55,3.2,2.67
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Paddy Power,2.6,3.3,2.63,2.6,3.3,2.63
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Midnite,2.6,3.2,2.7,2.6,3.2,2.7
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,Betfair,2.6,3.3,2.63,2.6,3.3,2.63
+ENG_20261212T1230_stoke-city_vs_west-brom,nwmXPQYQ,BetVictor,2.55,3.2,2.6,2.55,3.2,2.6
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Unibetuk,1.54,4.25,5.5,1.54,4.25,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,10bet,1.54,4.2,5.4,1.53,4.1,5.75
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,William Hill,1.62,3.9,5.0,1.6,3.9,5.0
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,7BetUK,1.53,4.0,5.67,1.65,4.0,4.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Midnite,1.53,4.2,5.5,1.53,4.2,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,BetMGM.uk,1.52,4.3,5.25,1.62,3.95,4.8
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,BetUK,1.53,4.33,5.4,1.62,4.0,4.9
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,bet365,1.53,4.0,5.5,1.53,4.0,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Parimatch.uk,1.53,4.0,5.5,1.53,4.0,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Betway,1.57,4.0,4.75,1.6,4.0,4.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Betfred,1.5,4.0,5.5,1.53,4.0,5.0
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Talksportbet,1.53,4.0,5.5,1.53,4.0,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Betano.co.uk,1.53,4.0,5.5,1.53,4.0,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Betfair,1.5,4.33,5.5,1.5,4.33,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,BetVictor,1.53,4.0,5.5,1.53,4.0,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Paddy Power,1.5,4.33,5.5,1.5,4.33,5.5
+ENG_20261212T1230_qpr_vs_watford,nJdw4qC7,Skybet,1.53,4.2,5.5,1.53,4.2,5.5
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,BetUK,5.4,4.6,1.5,6.25,4.8,1.42
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,BetMGM.uk,5.25,4.5,1.48,6.0,4.6,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,7BetUK,5.5,4.5,1.48,6.0,4.5,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Unibetuk,5.5,4.5,1.5,5.5,4.5,1.5
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,William Hill,6.0,4.4,1.44,6.0,4.4,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,10bet,6.25,4.45,1.46,5.8,4.7,1.46
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Midnite,6.0,4.6,1.44,6.25,4.6,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,bet365,5.25,4.2,1.5,5.25,4.2,1.5
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Skybet,5.75,4.6,1.44,5.75,4.6,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Parimatch.uk,5.5,4.33,1.5,5.75,4.5,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Betway,5.25,4.5,1.48,5.75,4.5,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Betfred,6.0,4.33,1.44,6.0,4.5,1.4
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Talksportbet,5.5,4.33,1.5,5.75,4.5,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Betano.co.uk,5.5,4.33,1.5,5.75,4.5,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Betfair,6.0,4.75,1.44,6.0,4.75,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,BetVictor,5.5,4.33,1.5,5.75,4.5,1.44
+ENG_20261212T1230_preston_vs_middlesbrough,vggV55se,Paddy Power,6.0,4.75,1.44,6.0,4.75,1.44
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,7BetUK,2.9,3.5,2.22,2.86,3.4,2.3
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Midnite,2.9,3.5,2.3,2.9,3.5,2.25
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,BetUK,2.95,3.55,2.25,2.88,3.45,2.3
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,BetMGM.uk,2.9,3.5,2.2,2.85,3.4,2.3
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,bet365,2.9,3.4,2.2,2.9,3.4,2.2
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Unibetuk,3.0,3.5,2.25,3.0,3.5,2.25
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,William Hill,2.88,3.4,2.3,2.88,3.4,2.3
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,10bet,2.94,3.5,2.25,2.96,3.45,2.26
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Betano.co.uk,2.88,3.5,2.2,2.88,3.5,2.2
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Talksportbet,2.88,3.5,2.2,2.88,3.5,2.2
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Betfred,2.88,3.4,2.2,2.88,3.4,2.2
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Betway,2.75,3.5,2.25,2.8,3.5,2.25
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Skybet,2.88,3.5,2.25,2.88,3.5,2.25
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Parimatch.uk,2.88,3.5,2.2,2.88,3.5,2.2
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Paddy Power,2.9,3.6,2.25,2.9,3.6,2.25
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,Betfair,2.9,3.6,2.25,2.9,3.6,2.25
+ENG_20261211T2000_bolton_vs_wrexham,Kr9AU2aL,BetVictor,2.88,3.5,2.2,2.88,3.5,2.2
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,bet365,1.7,3.9,4.2,1.7,3.9,4.2
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,BetMGM.uk,1.64,4.1,4.33,1.83,3.7,3.8
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,BetUK,1.67,4.2,4.4,1.75,3.95,4.1
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Betfred,1.62,4.0,4.33,1.67,4.0,4.0
 ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Coral,1.7,3.9,4.8,1.7,3.9,4.8
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,BetMGM.uk,1.68,4.1,4.2,1.83,3.7,3.8
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,BetUK,1.68,4.1,4.3,1.75,3.95,4.1
-ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Betfred,1.67,4.0,4.0,1.67,4.0,4.0
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,BetUK,2.9,3.35,2.35,2.9,3.25,2.4
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Betway,1.62,4.33,4.5,1.67,4.0,4.0
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,William Hill,1.65,4.0,4.5,1.7,3.8,4.33
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Unibetuk,1.67,4.25,4.5,1.7,4.0,4.35
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Betano.co.uk,1.62,4.1,4.4,1.67,4.0,4.2
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Ladbrokes,1.67,3.9,4.8,1.67,3.9,4.8
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Talksportbet,1.62,4.1,4.4,1.67,4.0,4.2
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,SpreadEX,1.62,4.2,4.6,1.62,4.2,4.6
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Betfair,1.62,4.2,4.6,1.67,4.1,4.4
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Midnite,1.62,4.2,4.5,1.7,4.2,4.2
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,BetVictor,1.62,4.1,4.4,1.67,4.0,4.2
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,10bet,1.64,4.2,4.55,1.71,4.1,4.1
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Skybet,1.62,4.2,4.5,1.67,4.0,4.33
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Parimatch.uk,1.62,4.1,4.4,1.67,4.0,4.2
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,7BetUK,1.62,4.0,4.75,1.76,3.8,4.0
+ENG_20261209T2000_southampton_vs_burnley,zPbbi6S1,Paddy Power,1.62,4.2,4.5,1.67,4.0,4.4
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Unibetuk,2.75,3.4,2.5,2.9,3.25,2.35
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,William Hill,3.0,3.1,2.3,2.62,3.25,2.5
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Betano.co.uk,2.8,3.2,2.38,2.7,3.25,2.45
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Talksportbet,2.8,3.2,2.38,2.7,3.25,2.45
 ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Ladbrokes,2.9,3.4,2.37,2.9,3.4,2.37
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,7BetUK,3.0,3.25,2.29,2.86,3.14,2.43
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Unibetuk,3.0,3.4,2.38,2.9,3.25,2.35
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,10bet,2.96,3.3,2.32,2.98,3.25,2.32
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,SpreadEX,3.1,3.1,2.4,3.0,3.25,2.3
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,bet365,2.55,3.3,2.5,2.55,3.3,2.5
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,BetMGM.uk,2.7,3.35,2.45,2.88,3.2,2.38
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,BetUK,2.7,3.4,2.45,2.9,3.25,2.4
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Betfred,2.8,3.1,2.38,2.8,3.25,2.3
 ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Coral,2.9,3.4,2.37,2.9,3.4,2.37
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Midnite,2.9,3.3,2.38,3.0,3.3,2.3
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,BetMGM.uk,2.9,3.3,2.3,2.88,3.2,2.38
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Betway,2.8,3.4,2.3,2.8,3.3,2.3
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Betfred,2.88,3.2,2.3,2.8,3.25,2.3
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Paddy Power,3.0,3.25,2.38,2.9,3.4,2.3
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Betfair,3.0,3.25,2.38,2.9,3.4,2.3
-ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Skybet,3.0,3.2,2.38,2.9,3.3,2.3
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,10bet,2.7,3.3,2.54,2.7,3.3,2.54
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Skybet,2.7,3.25,2.5,2.7,3.25,2.5
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Unibetuk,2.75,3.25,2.55,2.7,3.25,2.55
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,7BetUK,2.63,3.33,2.5,2.71,3.1,2.57
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Paddy Power,2.7,3.3,2.5,2.7,3.3,2.5
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,BetUK,2.7,3.3,2.55,2.7,3.15,2.6
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,BetMGM.uk,2.7,3.25,2.5,2.7,3.1,2.55
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Betfred,2.63,3.2,2.5,2.63,3.2,2.5
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Midnite,2.7,3.25,2.6,2.7,3.25,2.6
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Betfair,2.7,3.3,2.55,2.7,3.3,2.55
-ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Betway,2.63,3.3,2.4,2.63,3.3,2.4
-ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,BetMGM.uk,2.75,3.35,2.38,2.8,3.35,2.38
-ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,7BetUK,2.75,3.33,2.4,2.8,3.25,2.4
-ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,BetUK,2.8,3.4,2.4,2.8,3.4,2.4
-ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,BetUK,2.2,3.8,2.8,2.25,3.7,2.8
-ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,BetMGM.uk,2.2,3.8,2.75,2.25,3.65,2.75
-ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,7BetUK,2.2,3.67,2.83,2.29,3.5,2.8
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,7BetUK,1.48,4.2,6.0,1.48,4.5,5.5
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Midnite,1.5,4.33,6.25,1.44,4.33,7.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,BetMGM.uk,1.48,4.33,5.75,1.47,4.33,6.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,BetUK,1.48,4.4,6.0,1.48,4.4,6.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Unibetuk,1.5,4.35,6.0,1.48,4.35,6.5
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Betway,3.0,3.1,2.38,2.8,3.3,2.3
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,10bet,2.92,3.25,2.38,2.98,3.25,2.32
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Skybet,3.0,3.1,2.38,2.9,3.3,2.3
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Parimatch.uk,2.8,3.2,2.38,2.7,3.25,2.45
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,7BetUK,3.1,3.1,2.3,2.86,3.14,2.43
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Paddy Power,3.0,3.1,2.4,2.9,3.4,2.3
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Midnite,2.9,3.25,2.4,3.0,3.3,2.3
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,Betfair,3.0,3.1,2.4,2.9,3.4,2.3
+ENG_20261209T1945_preston_vs_portsmouth,2B0jgSck,BetVictor,2.8,3.2,2.38,2.7,3.25,2.45
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Unibetuk,3.1,3.25,2.3,2.7,3.25,2.55
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,BetUK,3.05,3.3,2.3,2.7,3.15,2.6
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,BetMGM.uk,3.0,3.25,2.25,2.7,3.1,2.55
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,bet365,3.1,3.25,2.3,3.0,3.25,2.3
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Midnite,3.0,3.25,2.3,2.7,3.25,2.6
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,7BetUK,3.0,3.25,2.29,2.71,3.1,2.57
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,William Hill,3.0,3.1,2.3,3.0,3.1,2.3
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,10bet,3.0,3.25,2.32,2.7,3.3,2.54
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Paddy Power,3.0,3.3,2.3,2.7,3.3,2.5
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Betfred,3.0,3.1,2.3,2.63,3.2,2.5
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Betway,2.9,3.3,2.3,2.63,3.3,2.4
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Betano.co.uk,3.0,3.2,2.25,2.8,3.2,2.38
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,SpreadEX,3.0,3.3,2.3,3.0,3.3,2.3
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Talksportbet,3.0,3.2,2.25,2.8,3.2,2.38
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Betfair,3.0,3.3,2.3,2.7,3.3,2.55
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,BetVictor,3.0,3.2,2.25,2.8,3.2,2.38
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Parimatch.uk,3.0,3.2,2.25,2.8,3.2,2.38
+ENG_20261209T1945_lincoln-city_vs_stoke-city,buZIBzEG,Skybet,3.0,3.25,2.3,2.7,3.25,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,William Hill,2.62,3.25,2.62,2.75,3.2,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Betano.co.uk,2.6,3.25,2.5,2.63,3.25,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Unibetuk,2.65,3.4,2.6,2.75,3.4,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,SpreadEX,2.63,3.3,2.63,2.63,3.3,2.63
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Talksportbet,2.6,3.25,2.5,2.63,3.25,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,BetMGM.uk,2.6,3.35,2.55,2.8,3.35,2.38
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,BetUK,2.6,3.35,2.55,2.8,3.4,2.4
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Betfred,2.5,3.2,2.6,2.75,3.25,2.38
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,bet365,2.63,3.25,2.63,2.63,3.25,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Betway,2.5,3.4,2.5,2.63,3.3,2.4
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Parimatch.uk,2.6,3.25,2.5,2.63,3.25,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,10bet,2.62,3.25,2.62,2.88,3.35,2.35
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Skybet,2.6,3.3,2.6,2.7,3.3,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,7BetUK,2.57,3.25,2.6,2.8,3.25,2.4
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Paddy Power,2.63,3.3,2.63,2.7,3.3,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Midnite,2.6,3.3,2.63,2.8,3.4,2.4
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,Betfair,2.63,3.3,2.63,2.7,3.3,2.5
+ENG_20261209T1945_derby_vs_bristol-city,jFVADdq4,BetVictor,2.6,3.25,2.5,2.63,3.25,2.5
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Paddy Power,2.3,3.7,2.8,2.3,3.75,2.7
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,BetMGM.uk,2.25,3.7,2.75,2.25,3.65,2.75
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,BetUK,2.25,3.7,2.8,2.25,3.7,2.8
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Betfred,2.2,3.6,2.75,2.1,3.6,2.88
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,bet365,2.38,3.6,2.7,2.3,3.6,2.7
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Betway,2.25,3.6,2.8,2.1,3.75,3.0
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Unibetuk,2.3,3.75,2.85,2.3,3.75,2.75
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Betano.co.uk,2.2,3.7,2.75,2.3,3.7,2.6
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,William Hill,2.25,3.5,2.9,2.38,3.5,2.7
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,SpreadEX,2.3,3.6,2.8,2.3,3.6,2.8
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Talksportbet,2.2,3.7,2.75,2.3,3.7,2.6
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Midnite,2.25,3.75,2.8,2.1,3.8,3.0
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Betfair,2.3,3.75,2.88,2.3,3.75,2.7
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,BetVictor,2.2,3.7,2.75,2.3,3.7,2.6
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,10bet,2.34,3.8,2.86,2.34,3.9,2.82
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Skybet,2.3,3.6,2.8,2.3,3.75,2.7
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,Parimatch.uk,2.2,3.7,2.75,2.3,3.7,2.6
+ENG_20261208T2000_west-ham_vs_middlesbrough,I1X2FIEi,7BetUK,2.22,3.67,2.8,2.29,3.5,2.8
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,BetUK,1.5,4.33,5.6,1.48,4.4,6.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,bet365,1.5,4.33,6.0,1.48,4.2,6.0
 ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Ladbrokes,1.44,4.4,7.0,1.44,4.4,7.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Betfred,1.44,4.2,6.0,1.44,4.2,6.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Betway,1.48,4.33,5.75,1.45,4.33,6.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Betfair,1.47,4.4,6.0,1.47,4.4,6.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Skybet,1.5,4.33,6.0,1.5,4.33,6.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Paddy Power,1.44,4.4,6.0,1.44,4.4,6.0
-ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,10bet,1.46,4.55,7.4,1.46,4.5,7.6
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Skybet,1.7,3.6,4.75,1.7,3.6,4.75
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,10bet,1.72,3.8,5.1,1.68,3.95,5.25
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Coral,1.73,3.75,4.8,1.73,3.75,4.8
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Betway,1.7,3.75,4.5,1.67,3.6,4.5
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Betfair,1.7,3.75,4.75,1.7,3.75,4.75
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Midnite,1.67,3.75,5.0,1.7,3.75,4.75
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,BetUK,1.7,3.7,4.7,1.7,3.7,4.7
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,BetMGM.uk,1.7,3.65,4.6,1.68,3.7,4.6
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Betfred,1.67,3.6,4.6,1.67,3.6,4.6
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,7BetUK,1.69,3.6,4.75,1.71,3.5,4.75
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Ladbrokes,1.73,3.7,4.8,1.73,3.7,4.8
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,7BetUK,1.5,4.33,5.5,1.48,4.5,5.5
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Unibetuk,1.52,4.35,5.75,1.48,4.35,6.5
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,William Hill,1.5,4.0,5.8,1.5,4.0,5.8
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Midnite,1.5,4.33,6.0,1.44,4.33,7.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,BetMGM.uk,1.5,4.3,5.5,1.47,4.33,6.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,BetVictor,1.5,4.1,5.5,1.5,4.1,5.5
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Betfair,1.5,4.5,6.0,1.47,4.4,6.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Talksportbet,1.5,4.1,5.5,1.5,4.1,5.75
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,SpreadEX,1.5,4.33,5.75,1.5,4.33,5.75
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Skybet,1.5,4.33,5.75,1.5,4.33,6.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Parimatch.uk,1.5,4.1,5.5,1.5,4.1,5.5
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Paddy Power,1.5,4.4,6.0,1.44,4.4,6.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Betfred,1.5,4.2,5.5,1.44,4.2,6.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Betway,1.5,4.33,5.25,1.45,4.33,6.0
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,Betano.co.uk,1.5,4.1,5.5,1.5,4.1,5.5
+ENG_20261208T2000_birmingham_vs_watford,bF5XGAYb,10bet,1.51,4.55,6.4,1.46,4.5,7.6
 ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Paddy Power,1.7,3.75,4.75,1.7,3.75,4.75
-ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Unibetuk,1.73,3.75,4.75,1.73,3.75,4.75
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Betway,1.85,3.8,3.6,1.8,3.8,3.6
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Unibetuk,1.84,3.75,4.0,1.84,3.75,4.0
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,10bet,1.84,3.95,4.1,1.84,3.95,4.1
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Skybet,1.83,3.8,3.8,1.83,3.8,3.8
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,7BetUK,1.82,3.75,3.8,1.82,3.8,3.75
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,BetMGM.uk,1.7,3.6,4.6,1.68,3.7,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,BetUK,1.73,3.65,4.7,1.7,3.7,4.7
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Betfred,1.7,3.5,4.6,1.67,3.6,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,bet365,1.73,3.6,4.75,1.7,3.5,4.5
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Betway,1.73,3.6,4.5,1.67,3.6,4.5
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Coral,1.73,3.75,4.8,1.73,3.75,4.8
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Betano.co.uk,1.7,3.5,4.6,1.7,3.5,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Unibetuk,1.73,3.6,4.75,1.73,3.75,4.75
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,William Hill,1.73,3.5,4.6,1.73,3.5,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Ladbrokes,1.73,3.7,4.8,1.73,3.7,4.8
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Talksportbet,1.7,3.5,4.6,1.7,3.5,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Midnite,1.73,3.6,4.75,1.7,3.75,4.75
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Betfair,1.73,3.8,5.0,1.7,3.75,4.75
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,BetVictor,1.7,3.5,4.6,1.7,3.5,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,SpreadEX,1.73,3.7,4.6,1.73,3.7,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Skybet,1.7,3.75,4.75,1.7,3.6,4.75
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,Parimatch.uk,1.7,3.5,4.6,1.7,3.5,4.6
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,7BetUK,1.71,3.67,4.5,1.71,3.5,4.75
+ENG_20261208T1945_wrexham_vs_charlton,Eo62WOU8,10bet,1.72,3.7,5.3,1.68,3.95,5.25
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Unibetuk,1.67,4.25,4.5,1.84,3.75,4.0
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,William Hill,1.67,4.0,4.5,1.67,4.0,4.5
 ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Ladbrokes,1.83,3.7,4.0,1.83,3.7,4.0
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Midnite,1.83,3.8,3.8,1.83,3.9,3.75
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,BetUK,1.83,3.8,3.9,1.8,4.0,3.75
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Betfred,1.8,3.6,3.75,1.8,3.75,3.6
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,BetMGM.uk,1.8,3.75,3.85,1.8,3.95,3.7
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Paddy Power,1.85,3.8,3.8,1.85,3.8,3.8
-ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Betfair,1.85,3.8,3.9,1.85,3.8,3.9
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Betway,1.67,4.0,4.33,1.62,3.8,4.5
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,7BetUK,1.64,4.2,4.33,1.82,3.8,3.75
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Midnite,1.62,4.2,4.5,1.83,3.9,3.75
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,BetUK,1.64,4.2,4.4,1.8,4.0,3.75
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,BetMGM.uk,1.64,4.2,4.33,1.8,3.95,3.7
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,bet365,1.67,4.0,4.75,1.75,3.8,4.0
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Parimatch.uk,1.65,4.0,4.33,1.65,4.0,4.33
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Betway,1.65,4.2,4.33,1.8,3.8,3.6
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Betfred,1.62,4.0,4.33,1.8,3.75,3.6
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Talksportbet,1.65,4.0,4.33,1.65,4.0,4.33
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Betano.co.uk,1.65,4.0,4.33,1.65,4.0,4.33
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,SpreadEX,1.65,4.2,4.5,1.65,4.2,4.5
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,BetVictor,1.65,4.0,4.33,1.65,4.0,4.33
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Betfair,1.7,4.1,4.75,1.85,3.8,3.9
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Paddy Power,1.67,4.0,4.5,1.85,3.8,3.8
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,Skybet,1.67,3.9,4.5,1.83,3.8,3.8
+ENG_20261208T1945_west-brom_vs_cardiff,nuEG8Lx2,10bet,1.67,4.33,4.8,1.84,3.95,4.1
 ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Coral,1.7,3.8,4.8,1.7,3.8,4.8
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,BetMGM.uk,1.67,3.85,4.6,1.64,4.0,4.5
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,BetUK,1.68,3.9,4.6,1.67,4.1,4.5
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Midnite,1.67,3.9,4.75,1.67,3.9,4.75
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Betfred,1.67,3.75,4.5,1.62,4.0,4.5
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,7BetUK,1.65,4.0,4.5,1.68,3.8,4.5
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Paddy Power,1.67,4.0,4.5,1.67,4.0,4.5
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Betfair,1.67,4.0,4.6,1.67,4.0,4.6
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,10bet,1.68,4.0,5.2,1.69,4.1,4.9
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Skybet,1.67,3.9,4.6,1.67,3.9,4.6
-ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Unibetuk,1.7,3.9,4.75,1.7,3.9,4.75
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,BetUK,3.2,3.6,2.08,3.2,3.55,2.1
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,BetMGM.uk,3.2,3.55,2.08,3.2,3.55,2.08
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Midnite,3.2,3.6,2.1,3.3,3.5,2.1
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,7BetUK,3.2,3.5,2.08,3.25,3.5,2.05
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Paddy Power,3.25,3.6,2.1,3.25,3.6,2.1
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Betfred,3.1,3.5,2.05,3.2,3.4,2.05
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Betfair,3.25,3.6,2.1,3.25,3.6,2.1
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Betway,3.1,3.6,2.05,3.1,3.5,2.05
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Unibetuk,3.25,3.6,2.1,3.25,3.6,2.1
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,10bet,3.25,3.75,2.14,3.45,3.65,2.12
-ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Skybet,3.2,3.5,2.1,3.2,3.5,2.1
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Unibetuk,2.25,3.5,3.1,2.25,3.5,3.1
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Skybet,2.2,3.5,3.0,2.2,3.5,3.0
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,7BetUK,2.17,3.4,3.1,2.22,3.5,2.9
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Paddy Power,2.2,3.5,3.0,2.2,3.5,3.0
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Midnite,2.2,3.4,3.1,2.2,3.4,3.1
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Betfair,2.2,3.5,3.0,2.2,3.5,3.0
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,BetMGM.uk,2.18,3.45,3.0,2.2,3.55,2.88
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,BetUK,2.2,3.5,3.05,2.25,3.55,2.9
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Betfred,2.15,3.3,3.0,2.15,3.3,3.0
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Betway,2.2,3.4,3.0,2.2,3.5,2.9
-ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,10bet,2.24,3.5,3.25,2.24,3.5,3.25
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,10bet,3.3,3.65,2.15,3.3,3.65,2.15
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Betway,3.0,3.5,2.15,3.0,3.5,2.1
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Coral,3.2,3.6,2.15,3.2,3.4,2.25
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Midnite,3.2,3.6,2.1,3.2,3.5,2.1
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Betfair,3.2,3.6,2.1,3.2,3.6,2.1
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,BetMGM.uk,3.15,3.5,2.1,3.15,3.6,2.05
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,BetUK,3.2,3.5,2.12,3.2,3.65,2.08
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Betfred,3.0,3.5,2.1,3.0,3.3,2.15
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,7BetUK,3.14,3.5,2.1,3.2,3.5,2.08
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,10bet,1.73,4.1,4.55,1.69,4.1,4.9
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Skybet,1.73,4.0,4.2,1.67,3.9,4.6
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Parimatch.uk,1.7,3.8,4.2,1.7,3.8,4.2
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,7BetUK,1.71,4.0,4.0,1.68,3.8,4.5
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Paddy Power,1.73,4.0,4.2,1.67,4.0,4.5
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Midnite,1.7,4.0,4.33,1.67,3.9,4.75
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,BetVictor,1.7,3.8,4.2,1.7,3.8,4.2
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Betfair,1.75,4.2,4.33,1.67,4.0,4.6
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Unibetuk,1.75,4.0,4.25,1.7,3.9,4.75
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Betano.co.uk,1.7,3.8,4.2,1.7,3.8,4.2
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,William Hill,1.7,3.8,4.5,1.7,3.8,4.5
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,SpreadEX,1.73,4.0,4.0,1.73,4.0,4.0
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Talksportbet,1.7,3.8,4.2,1.7,3.8,4.2
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,BetMGM.uk,1.73,3.95,4.1,1.64,4.0,4.5
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,BetUK,1.73,4.0,4.1,1.67,4.1,4.5
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Betfred,1.67,3.75,4.2,1.62,4.0,4.5
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,bet365,1.73,4.0,4.2,1.62,3.9,4.75
+ENG_20261208T1945_swansea_vs_bolton,ERF8As8k,Betway,1.75,4.0,3.8,1.62,3.8,4.5
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,BetMGM.uk,3.05,3.5,2.15,3.2,3.55,2.08
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,BetUK,3.05,3.5,2.18,3.2,3.55,2.1
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Midnite,3.2,3.4,2.15,3.3,3.5,2.1
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Unibetuk,3.1,3.5,2.2,3.25,3.6,2.1
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,7BetUK,3.14,3.33,2.17,3.25,3.5,2.05
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,William Hill,3.1,3.3,2.2,3.1,3.3,2.2
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,bet365,3.2,3.25,2.25,3.4,3.5,1.95
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Betfred,3.1,3.3,2.1,3.2,3.4,2.05
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Betway,3.1,3.4,2.15,3.1,3.5,2.05
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Betano.co.uk,3.0,3.4,2.15,3.0,3.4,2.15
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Talksportbet,3.0,3.4,2.15,3.0,3.4,2.15
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,SpreadEX,3.1,3.4,2.2,3.1,3.4,2.2
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Betfair,3.25,3.5,2.2,3.25,3.6,2.1
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,BetVictor,3.0,3.4,2.15,3.0,3.4,2.15
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,10bet,3.25,3.5,2.24,3.45,3.65,2.12
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Skybet,3.1,3.4,2.15,3.2,3.5,2.1
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Parimatch.uk,3.0,3.4,2.15,3.0,3.4,2.15
+ENG_20261208T1945_qpr_vs_wolves,lShJ76eo,Paddy Power,3.2,3.4,2.15,3.25,3.6,2.1
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Unibetuk,2.4,3.4,2.85,2.25,3.5,3.1
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Betano.co.uk,2.38,3.3,2.75,2.38,3.3,2.75
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,William Hill,2.45,3.2,2.8,2.38,3.25,2.9
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Talksportbet,2.38,3.3,2.75,2.38,3.3,2.75
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,SpreadEX,2.45,3.3,2.8,2.45,3.3,2.8
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Betfred,2.38,3.25,2.75,2.15,3.3,3.0
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,BetMGM.uk,2.35,3.35,2.8,2.2,3.55,2.88
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,BetUK,2.38,3.4,2.8,2.25,3.55,2.9
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,bet365,2.5,3.25,2.8,2.25,3.4,2.88
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Betway,2.4,3.3,2.8,2.2,3.5,2.9
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,10bet,2.4,3.5,2.96,2.24,3.5,3.25
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Skybet,2.4,3.4,2.8,2.2,3.5,3.0
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Parimatch.uk,2.38,3.3,2.75,2.38,3.3,2.75
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,7BetUK,2.4,3.33,2.75,2.22,3.5,2.9
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Paddy Power,2.4,3.4,2.8,2.2,3.5,3.0
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Midnite,2.38,3.4,2.8,2.2,3.4,3.1
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,Betfair,2.45,3.5,2.88,2.2,3.5,3.0
+ENG_20261208T1945_millwall_vs_sheffield-utd,vg7mDSXN,BetVictor,2.38,3.3,2.75,2.38,3.3,2.75
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,William Hill,3.1,3.5,2.1,3.1,3.4,2.15
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Unibetuk,3.25,3.75,2.05,3.25,3.5,2.15
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Betano.co.uk,3.13,3.5,2.05,3.1,3.4,2.1
 ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Ladbrokes,3.2,3.6,2.15,3.1,3.4,2.2
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Talksportbet,3.13,3.5,2.05,3.1,3.4,2.1
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,SpreadEX,3.25,3.7,2.05,3.25,3.7,2.05
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,BetUK,3.25,3.7,2.02,3.2,3.65,2.08
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,BetMGM.uk,3.2,3.7,2.02,3.15,3.6,2.05
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Betfred,3.1,3.5,2.05,3.0,3.3,2.15
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,bet365,3.25,3.5,2.1,3.4,3.6,1.95
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Coral,3.2,3.6,2.15,3.2,3.4,2.25
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Betway,3.1,3.6,2.05,3.0,3.5,2.1
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Skybet,3.2,3.6,2.1,3.2,3.5,2.1
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,10bet,3.25,3.75,2.14,3.3,3.65,2.15
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Parimatch.uk,3.13,3.5,2.05,3.1,3.4,2.1
 ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Paddy Power,3.2,3.6,2.1,3.2,3.6,2.1
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Unibetuk,3.25,3.5,2.15,3.25,3.5,2.15
-ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Skybet,3.2,3.5,2.1,3.2,3.5,2.1
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,SpreadEX,1.67,4.0,4.6,1.62,4.0,4.75
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,BetVictor,1.65,3.9,4.4,1.67,3.9,4.33
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Ladbrokes,1.7,4.2,4.33,1.73,3.9,4.4
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Talksportbet,1.65,3.9,4.4,1.7,3.8,4.2
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betfair,1.7,4.0,4.6,1.62,4.1,4.75
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,William Hill,1.67,3.9,4.5,1.67,3.8,4.6
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betano.co.uk,1.65,3.9,4.4,1.67,3.9,4.33
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Unibetuk,1.67,4.0,4.5,1.7,3.9,4.5
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betway,1.65,4.2,4.5,1.6,4.0,4.5
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Coral,1.7,4.2,4.4,1.73,3.9,4.5
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,BetMGM.uk,1.67,4.0,4.4,1.67,3.9,4.33
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,7BetUK,3.25,3.67,2.0,3.2,3.5,2.08
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Betfair,3.3,3.75,2.1,3.2,3.6,2.1
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,Midnite,3.2,3.6,2.1,3.2,3.5,2.1
+ENG_20261208T1945_blackburn_vs_norwich,6u9uFl3B,BetVictor,3.13,3.5,2.05,3.1,3.4,2.1
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,10bet,1.73,4.1,4.55,1.71,3.95,4.33
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Parimatch.uk,1.67,3.8,4.33,1.67,3.9,4.33
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Skybet,1.73,4.0,4.33,1.62,4.0,4.6
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,7BetUK,1.71,3.8,4.5,1.6,4.0,5.0
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Paddy Power,1.73,3.8,4.33,1.62,4.0,4.75
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,BetVictor,1.67,3.8,4.33,1.67,3.9,4.33
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Midnite,1.7,4.0,4.33,1.73,3.9,4.33
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betfair,1.75,4.0,4.5,1.62,4.1,4.75
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,William Hill,1.73,3.8,4.4,1.67,3.8,4.6
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betano.co.uk,1.67,3.8,4.33,1.67,3.9,4.33
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Talksportbet,1.67,3.8,4.33,1.7,3.8,4.2
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Ladbrokes,1.7,4.0,4.4,1.73,3.9,4.4
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,SpreadEX,1.73,3.9,4.5,1.62,4.0,4.75
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Unibetuk,1.7,4.0,4.5,1.7,3.9,4.5
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betfred,1.67,3.75,4.2,1.67,4.0,4.0
 ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,bet365,1.7,3.9,4.5,1.7,3.8,4.33
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betfred,1.62,4.0,4.33,1.67,4.0,4.0
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,BetUK,1.67,4.0,4.5,1.68,3.95,4.5
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,7BetUK,1.65,4.0,4.5,1.6,4.0,5.0
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Paddy Power,1.67,4.0,4.5,1.62,4.0,4.75
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,10bet,1.69,4.1,4.9,1.71,3.95,4.33
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Parimatch.uk,1.65,3.9,4.4,1.67,3.9,4.33
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Skybet,1.67,3.9,4.5,1.62,4.0,4.6
-ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Midnite,1.67,4.0,4.5,1.73,3.9,4.33
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,BetMGM.uk,1.73,3.9,4.2,1.77,3.85,3.95
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,BetUK,1.75,3.95,4.3,1.77,3.85,4.0
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Midnite,1.73,3.9,4.33,1.7,3.9,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,bet365,1.67,4.1,4.5,1.91,3.6,3.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Coral,1.7,4.0,4.5,1.75,3.9,4.4
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,10bet,1.73,4.1,4.6,1.71,3.95,4.35
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,William Hill,1.7,3.9,4.33,1.73,3.75,4.4
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Unibetuk,1.75,4.0,4.25,1.7,3.9,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,7BetUK,1.7,4.0,4.33,1.8,3.67,4.0
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Ladbrokes,1.7,4.0,4.4,1.73,3.9,4.4
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Parimatch.uk,1.65,3.8,4.5,1.67,3.75,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Skybet,1.67,4.0,4.4,1.73,3.8,4.33
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Paddy Power,1.7,3.8,4.5,1.73,3.8,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,BetVictor,1.65,3.8,4.5,1.67,3.75,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Betfair,1.73,4.0,4.6,1.73,3.9,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Betano.co.uk,1.65,3.8,4.5,1.67,3.75,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Talksportbet,1.65,3.8,4.5,1.67,3.75,4.5
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,SpreadEX,1.67,4.0,4.5,1.7,3.8,4.4
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Betfred,1.7,3.75,4.2,1.67,3.75,4.33
-ENG_20261205T1500_wolves_vs_southampton,jk2PIW3n,Betway,1.67,4.0,4.33,1.67,3.8,4.33
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,bet365,2.63,3.2,2.7,2.45,3.3,2.7
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,7BetUK,2.71,3.0,2.71,2.43,3.33,2.71
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Paddy Power,2.63,3.0,2.8,2.4,3.2,2.9
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,10bet,2.72,3.05,2.9,2.52,3.2,2.8
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Parimatch.uk,2.55,3.13,2.63,2.4,3.2,2.75
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Skybet,2.63,3.1,2.8,2.4,3.2,2.9
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Midnite,2.63,3.0,2.8,2.5,3.2,2.8
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,BetVictor,2.55,3.13,2.63,2.4,3.2,2.75
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Ladbrokes,2.6,3.1,2.8,2.5,3.2,2.87
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Talksportbet,2.55,3.13,2.63,2.4,3.2,2.75
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,SpreadEX,2.75,2.9,2.8,2.5,3.1,2.8
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Betfair,2.7,3.1,2.88,2.4,3.2,2.9
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,William Hill,2.6,3.0,2.8,2.45,3.1,2.8
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Betano.co.uk,2.55,3.13,2.63,2.4,3.2,2.75
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Unibetuk,2.7,3.1,2.75,2.5,3.1,2.85
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Betway,2.7,2.9,2.8,2.4,3.1,2.8
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Coral,2.6,3.1,2.8,2.5,3.25,2.87
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,BetMGM.uk,2.65,3.1,2.7,2.4,3.4,2.7
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,BetUK,2.7,3.1,2.75,2.45,3.4,2.7
-ENG_20261205T1500_stoke-city_vs_qpr,rV980klI,Betfred,2.6,2.88,2.75,2.4,3.1,2.75
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,William Hill,3.4,3.1,2.15,3.5,3.2,2.1
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Coral,3.3,3.3,2.2,3.5,3.3,2.1
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Midnite,3.3,3.3,2.15,3.2,3.3,2.2
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,BetMGM.uk,3.25,3.25,2.2,2.65,3.15,2.6
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,BetUK,3.25,3.3,2.2,2.7,3.15,2.6
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,bet365,3.5,3.3,2.1,3.1,3.3,2.2
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,7BetUK,3.25,3.25,2.2,2.67,3.1,2.63
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Ladbrokes,3.3,3.3,2.2,3.5,3.3,2.1
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Unibetuk,3.25,3.25,2.2,3.4,3.25,2.15
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,10bet,3.45,3.45,2.18,3.35,3.3,2.12
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Talksportbet,3.3,3.2,2.1,3.4,3.25,2.05
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Betano.co.uk,3.3,3.2,2.1,3.4,3.25,2.05
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,SpreadEX,3.5,3.25,2.1,3.3,3.2,2.15
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Betway,3.4,3.25,2.1,3.4,3.25,2.05
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Betfred,3.2,3.2,2.1,2.88,3.1,2.38
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Paddy Power,3.5,3.25,2.1,3.2,3.25,2.25
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Parimatch.uk,3.3,3.2,2.1,3.4,3.25,2.05
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Skybet,3.4,3.3,2.1,3.1,3.2,2.25
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,BetVictor,3.3,3.2,2.1,3.4,3.25,2.05
-ENG_20261205T1500_portsmouth_vs_west-brom,2i8h4Xlg,Betfair,3.5,3.3,2.15,3.2,3.25,2.25
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Midnite,1.75,3.75,4.33,1.8,3.8,4.0
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Talksportbet,1.7,3.6,4.33,1.75,3.6,4.1
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,BetVictor,1.7,3.6,4.33,1.75,3.6,4.1
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,SpreadEX,1.75,3.8,4.4,1.75,3.75,4.2
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Betfair,1.75,3.9,4.5,1.75,3.8,4.33
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,10bet,1.77,3.9,4.55,1.81,3.7,4.1
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Parimatch.uk,1.7,3.6,4.33,1.75,3.6,4.1
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Skybet,1.75,3.8,4.33,1.75,3.75,4.2
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,7BetUK,1.79,3.67,4.2,2.0,3.4,3.5
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Paddy Power,1.75,3.8,4.33,1.75,3.8,4.33
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,BetMGM.uk,1.77,3.7,4.2,1.77,3.7,4.1
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Betfred,1.73,3.6,4.2,1.73,3.6,4.0
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,BetUK,1.8,3.75,4.2,1.77,3.75,4.2
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,bet365,1.75,3.8,4.33,1.9,3.6,3.6
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Betway,1.78,3.8,4.2,1.75,3.6,4.0
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Coral,1.8,3.8,4.33,1.8,3.75,4.2
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Unibetuk,1.8,3.75,4.25,1.78,3.75,4.25
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Betano.co.uk,1.7,3.6,4.33,1.75,3.6,4.1
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,William Hill,1.75,3.6,4.33,1.75,3.6,4.2
-ENG_20261205T1500_norwich_vs_wrexham,rqPxG3pS,Ladbrokes,1.75,3.75,4.33,1.8,3.75,4.2
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,William Hill,3.8,3.6,1.85,3.8,3.4,1.95
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Coral,3.75,3.6,1.95,3.8,3.5,1.95
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Midnite,3.8,3.6,1.91,3.8,3.4,1.95
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,BetMGM.uk,3.8,3.6,1.88,3.55,3.3,2.02
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,BetUK,3.85,3.65,1.9,3.45,3.25,2.12
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,bet365,4.0,3.6,1.85,4.33,3.6,1.73
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Ladbrokes,3.7,3.6,1.91,3.8,3.5,1.95
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,7BetUK,4.0,3.6,1.85,3.5,3.14,2.1
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Unibetuk,3.9,3.6,1.88,3.75,3.4,1.95
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,10bet,4.1,3.8,1.88,3.95,3.45,1.9
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Betway,3.8,3.8,1.85,3.6,3.5,1.88
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Betfred,3.75,3.5,1.83,3.75,3.3,1.9
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Talksportbet,3.75,3.5,1.85,3.7,3.4,1.91
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,SpreadEX,3.8,3.75,1.87,3.8,3.5,1.91
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Betano.co.uk,3.75,3.5,1.85,3.7,3.4,1.91
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,BetVictor,3.75,3.5,1.85,3.7,3.4,1.91
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Paddy Power,3.8,3.7,1.87,3.8,3.5,1.91
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Betfair,4.0,3.8,1.91,3.8,3.5,1.91
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Parimatch.uk,3.75,3.5,1.85,3.7,3.4,1.91
-ENG_20261205T1500_charlton_vs_birmingham,QBUznjZO,Skybet,3.8,3.8,1.87,3.75,3.5,1.91
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,10bet,1.74,4.33,4.3,1.81,3.85,3.9
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Coral,1.7,4.2,4.33,1.91,3.9,3.7
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Midnite,1.73,4.2,4.0,1.83,3.9,3.75
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,bet365,1.75,4.2,4.0,1.9,3.7,3.5
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,BetMGM.uk,1.75,4.1,3.95,1.77,3.85,3.95
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,BetUK,1.75,4.2,4.0,1.77,3.9,4.0
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,7BetUK,1.75,4.0,4.0,1.8,3.8,3.8
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Ladbrokes,1.7,4.2,4.2,1.91,3.8,3.6
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Unibetuk,1.75,4.25,4.0,1.88,3.75,3.6
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,William Hill,1.73,4.0,4.0,1.85,3.6,3.75
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Betfred,1.7,4.0,3.75,1.8,3.75,3.75
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Betway,1.73,4.33,3.8,1.8,3.8,3.6
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Betano.co.uk,1.7,4.0,4.0,1.8,3.8,3.7
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Talksportbet,1.7,4.0,4.0,1.83,3.8,3.6
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,SpreadEX,1.75,4.2,3.9,1.7,4.33,4.0
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,BetVictor,1.7,4.0,4.0,1.8,3.8,3.7
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Betfair,1.75,4.4,4.1,1.67,4.33,4.2
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Parimatch.uk,1.7,4.0,4.0,1.83,3.8,3.6
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Skybet,1.7,4.5,4.0,1.67,4.33,4.0
-ENG_20261205T1500_cardiff_vs_lincoln-city,AHBVHPFF,Paddy Power,1.73,4.33,4.0,1.67,4.33,4.2
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,William Hill,3.0,3.3,2.25,2.8,3.3,2.38
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Coral,3.0,3.5,2.3,2.87,3.5,2.37
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Midnite,3.0,3.4,2.25,2.8,3.5,2.38
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,BetMGM.uk,3.0,3.4,2.25,2.8,3.2,2.45
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,BetUK,3.0,3.45,2.3,2.85,3.3,2.4
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,bet365,3.1,3.5,2.25,3.1,3.4,2.15
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,7BetUK,3.0,3.33,2.29,2.8,3.25,2.4
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Ladbrokes,2.9,3.5,2.3,2.87,3.4,2.37
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Unibetuk,3.0,3.4,2.3,2.85,3.4,2.35
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,10bet,3.1,3.5,2.32,2.94,3.35,2.32
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Talksportbet,2.9,3.4,2.2,2.75,3.4,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Betano.co.uk,2.9,3.4,2.2,2.75,3.4,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,SpreadEX,3.1,3.4,2.25,2.8,3.4,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Betway,3.0,3.4,2.25,2.75,3.3,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Betfred,2.88,3.3,2.25,2.8,3.3,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Paddy Power,3.0,3.4,2.25,2.8,3.5,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Parimatch.uk,2.9,3.4,2.2,2.75,3.4,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Skybet,3.0,3.5,2.25,2.8,3.4,2.38
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,BetVictor,2.9,3.4,2.2,2.75,3.4,2.3
-ENG_20261205T1230_watford_vs_millwall,zwSFbTIU,Betfair,3.1,3.5,2.3,2.8,3.5,2.3
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Unibetuk,1.2,6.5,13.0,1.22,6.5,10.5
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,William Hill,1.2,6.5,12.0,1.22,6.0,11.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,10bet,1.21,7.0,14.5,1.21,6.6,11.5
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,7BetUK,1.2,6.5,12.0,1.3,5.33,8.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Ladbrokes,1.22,7.0,11.0,1.25,6.5,10.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Midnite,1.22,6.5,11.0,1.22,6.5,11.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,BetUK,1.2,7.0,12.0,1.31,5.4,8.5
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,BetMGM.uk,1.2,6.75,12.0,1.29,5.5,8.5
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,bet365,1.2,6.5,13.0,1.27,5.5,9.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Coral,1.22,7.0,11.0,1.25,6.5,10.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Talksportbet,1.17,6.5,13.0,1.2,6.0,11.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Betano.co.uk,1.17,6.5,13.0,1.2,6.0,11.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,SpreadEX,1.2,7.0,12.0,1.22,6.0,10.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Betway,1.2,7.0,11.0,1.2,6.5,9.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Betfred,1.2,6.0,11.0,1.2,6.0,10.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Paddy Power,1.18,6.5,13.0,1.2,6.5,10.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Parimatch.uk,1.17,6.5,13.0,1.2,6.0,11.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Skybet,1.18,7.0,12.0,1.22,6.5,10.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,BetVictor,1.17,6.5,13.0,1.2,6.0,11.0
-ENG_20261205T1230_middlesbrough_vs_derby,fR4p6gKt,Betfair,1.2,7.0,13.0,1.2,6.5,10.5
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,William Hill,2.5,3.3,2.62,2.45,3.3,2.75
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Coral,2.6,3.5,2.62,2.5,3.5,2.7
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Midnite,2.63,3.3,2.6,2.45,3.3,2.8
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,BetMGM.uk,2.6,3.4,2.55,2.45,3.2,2.8
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,BetUK,2.65,3.4,2.6,2.45,3.2,2.85
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,bet365,2.6,3.4,2.6,2.5,3.3,2.6
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Ladbrokes,2.6,3.5,2.6,2.5,3.4,2.62
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,7BetUK,2.5,3.6,2.55,2.4,3.2,2.86
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Unibetuk,2.65,3.4,2.6,2.5,3.4,2.65
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,10bet,2.68,3.4,2.68,2.52,3.3,2.68
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Talksportbet,2.5,3.4,2.55,2.5,3.25,2.63
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Betano.co.uk,2.5,3.4,2.55,2.5,3.25,2.6
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,SpreadEX,2.55,3.5,2.63,2.38,3.3,2.8
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Betway,2.5,3.5,2.6,2.38,3.3,2.7
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Betfred,2.6,3.25,2.5,2.38,3.2,2.75
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Paddy Power,2.5,3.5,2.6,2.4,3.4,2.8
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Parimatch.uk,2.5,3.4,2.55,2.5,3.25,2.63
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Skybet,2.5,3.6,2.6,2.38,3.4,2.8
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,BetVictor,2.5,3.4,2.55,2.5,3.25,2.6
-ENG_20261205T1230_bristol-city_vs_swansea,x4DNJoo3,Betfair,2.63,3.5,2.63,2.4,3.4,2.8
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,William Hill,2.3,3.4,2.9,2.4,3.3,2.75
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,10bet,2.36,3.6,2.96,2.44,3.45,2.72
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Unibetuk,2.35,3.6,2.85,2.38,3.4,2.8
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,7BetUK,2.3,3.5,2.86,2.43,3.33,2.71
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Ladbrokes,2.3,3.6,2.8,2.4,3.6,2.75
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,BetUK,2.35,3.55,2.85,2.5,3.25,2.8
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,BetMGM.uk,2.3,3.55,2.8,2.45,3.25,2.75
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,bet365,2.3,3.5,2.9,2.55,3.4,2.55
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Midnite,2.3,3.5,2.88,2.4,3.4,2.8
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Coral,2.3,3.6,2.87,2.4,3.6,2.75
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,BetVictor,2.25,3.5,2.8,2.38,3.5,2.63
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Betfair,2.3,3.6,2.9,2.3,3.6,2.88
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Parimatch.uk,2.25,3.5,2.8,2.38,3.5,2.63
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Skybet,2.3,3.7,2.88,2.3,3.5,2.88
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Paddy Power,2.3,3.6,2.88,2.3,3.6,2.88
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Betfred,2.25,3.4,2.8,2.3,3.3,2.75
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Betway,2.3,3.5,2.9,2.3,3.5,2.63
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Betano.co.uk,2.25,3.5,2.8,2.38,3.5,2.63
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,Talksportbet,2.25,3.5,2.8,2.38,3.5,2.63
-ENG_20261205T1230_bolton_vs_blackburn,pYSKkYZa,SpreadEX,2.3,3.5,3.0,2.25,3.5,2.9
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,BetUK,1.73,4.0,4.4,1.68,3.95,4.5
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,BetMGM.uk,1.7,3.95,4.33,1.67,3.9,4.33
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Coral,1.7,4.0,4.4,1.73,3.9,4.5
+ENG_20261206T1200_burnley_vs_preston,hbWSmC4C,Betway,1.7,4.0,4.33,1.6,4.0,4.5

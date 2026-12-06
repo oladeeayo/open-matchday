@@ -1,11 +1,4 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-14,2026-12-06,17:30,Spurs,Arsenal,ENG_20261206T1630_tottenham_vs_arsenal,0.3489,1.91,bet365,-0.3336,no
-14,2026-12-06,15:00,Newcastle,Sunderland,ENG_20261206T1400_newcastle-utd_vs_sunderland,0.5688,1.91,bet365,+0.0864,no
-14,2026-12-06,15:00,Everton,Fulham,ENG_20261206T1400_everton_vs_fulham,0.2933,1.93,Unibetuk,-0.4338,no
-14,2026-12-05,21:00,Brentford,Man City,ENG_20261205T2000_brentford_vs_manchester-city,0.5500,1.58,Unibetuk,-0.1310,no
-14,2026-12-05,18:30,Nott'm Forest,Brighton,ENG_20261205T1730_nottingham_vs_brighton,0.4067,1.93,Unibetuk,-0.2150,no
-14,2026-12-05,16:00,Man Utd,Coventry,ENG_20261205T1500_manchester-united_vs_coventry,0.6180,1.48,Ladbrokes,-0.0854,yes
-14,2026-12-05,16:00,Leeds,Ipswich,ENG_20261205T1500_leeds_vs_ipswich,0.5658,1.73,bet365,-0.0212,no
-14,2026-12-05,16:00,Bournemouth,Hull,ENG_20261205T1500_bournemouth_vs_hull-city,0.3372,1.67,Unibetuk,-0.4368,no
-14,2026-12-05,16:00,Aston Villa,Crystal Palace,ENG_20261205T1500_aston-villa_vs_crystal-palace,0.4892,1.65,Unibetuk,-0.1928,no
-14,2026-12-05,13:30,Chelsea,Liverpool,ENG_20261205T1230_chelsea_vs_liverpool,0.6542,1.58,Unibetuk,+0.0336,yes
+14,2026-12-06,17:30,Spurs,Arsenal,ENG_20261206T1630_tottenham_vs_arsenal,0.3489,1.91,William Hill,-0.3336,no
+14,2026-12-06,15:00,Newcastle,Sunderland,ENG_20261206T1400_newcastle-utd_vs_sunderland,0.5688,1.93,Unibetuk,+0.0978,no
+14,2026-12-06,15:00,Everton,Fulham,ENG_20261206T1400_everton_vs_fulham,0.2933,2.00,SpreadEX,-0.4135,no

@@ -1,10 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-14,2026-12-12,18:00,APOEL,AEK Larnaca,CYP_20261212T1700_apoel_vs_aek-larnaca,WYfCLr1T,2026-12-12T17:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
-14,2026-12-12,15:00,Omonia 29th May,Krasava,CYP_20261212T1400_omonia-29th-may_vs_krasava,rVklRnXi,2026-12-12T14:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
-13,2026-12-08,18:00,Nea Salamis,Karmiotissa,CYP_20261208T1700_nea-salamis_vs_karmiotissa,Uodc7htJ,2026-12-08T17:00:00Z,7,1.6,4.0,5.0,1.73,1.7,William Hill,2026-12-05T06:56:44Z
-13,2026-12-07,19:00,Omonia 29th May,Omonia,CYP_20261207T1800_omonia-29th-may_vs_omonia,QBAGCmIb,2026-12-07T18:00:00Z,8,10.0,6.5,1.23,1.91,1.4,Skybet,2026-12-05T06:56:44Z
-13,2026-12-07,19:00,Anorthosis,AEK Larnaca,CYP_20261207T1800_anorthosis_vs_aek-larnaca,l8fsBzsf,2026-12-07T18:00:00Z,8,4.0,3.6,1.9,1.85,2.0,Skybet,2026-12-05T06:56:44Z
-13,2026-12-07,18:00,Omonia Aradippou,Aris,CYP_20261207T1700_omonia-aradippou_vs_aris-limassol,YyEOARnB,2026-12-07T17:00:00Z,8,4.5,4.0,1.7,1.67,1.67,Unibetuk,2026-12-05T06:56:44Z
-13,2026-12-06,18:00,AEL Limassol,Apollon,CYP_20261206T1700_ael-limassol_vs_apollon-limassol,triZCdCs,2026-12-06T17:00:00Z,12,3.25,3.4,2.15,1.67,1.8,Betfair,2026-12-05T06:56:44Z
-13,2026-12-06,15:00,Pafos,Krasava,CYP_20261206T1400_pafos_vs_krasava,hbC8E9mn,2026-12-06T14:00:00Z,12,1.23,6.0,11.0,2.1,1.55,Ladbrokes,2026-12-05T06:56:44Z
-13,2026-12-05,17:00,APOEL,Ol. Nicosia,CYP_20261205T1600_apoel_vs_ol-nicosia,MLhk9EB6,2026-12-05T16:00:00Z,19,1.44,4.5,7.0,1.88,1.67,William Hill,2026-12-05T06:56:44Z
+14,2026-12-13,18:00,Nea Salamis,Ol. Nicosia,CYP_20261213T1700_nea-salamis_vs_ol-nicosia,O8i4N4WG,2026-12-13T17:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+14,2026-12-13,18:00,Apollon,Aris,CYP_20261213T1700_apollon-limassol_vs_aris-limassol,t2HW85HN,2026-12-13T17:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+14,2026-12-13,15:00,Anorthosis,AEL Limassol,CYP_20261213T1400_anorthosis_vs_ael-limassol,na0sGMOj,2026-12-13T14:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+14,2026-12-12,18:00,APOEL,AEK Larnaca,CYP_20261212T1700_apoel_vs_aek-larnaca,WYfCLr1T,2026-12-12T17:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+14,2026-12-12,15:00,Omonia 29th May,Krasava,CYP_20261212T1400_omonia-29th-may_vs_krasava,rVklRnXi,2026-12-12T14:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+13,2026-12-08,18:00,Nea Salamis,Karmiotissa,CYP_20261208T1700_nea-salamis_vs_karmiotissa,Uodc7htJ,2026-12-08T17:00:00Z,8,1.57,4.0,5.25,1.78,1.73,Betfair,2026-12-06T06:43:13Z
+13,2026-12-07,19:00,Omonia 29th May,Omonia,CYP_20261207T1800_omonia-29th-may_vs_omonia,QBAGCmIb,2026-12-07T18:00:00Z,12,13.0,8.0,1.19,2.25,1.4,Unibetuk,2026-12-06T06:43:13Z
+13,2026-12-07,19:00,Anorthosis,AEK Larnaca,CYP_20261207T1800_anorthosis_vs_aek-larnaca,l8fsBzsf,2026-12-07T18:00:00Z,12,4.0,3.6,1.9,1.85,2.0,Skybet,2026-12-06T06:43:13Z
+13,2026-12-07,18:00,Omonia Aradippou,Aris,CYP_20261207T1700_omonia-aradippou_vs_aris-limassol,YyEOARnB,2026-12-07T17:00:00Z,12,4.6,3.9,1.7,1.67,1.67,Unibetuk,2026-12-06T06:43:13Z
+13,2026-12-06,18:00,AEL Limassol,Apollon,CYP_20261206T1700_ael-limassol_vs_apollon-limassol,triZCdCs,2026-12-06T17:00:00Z,19,3.3,3.4,2.2,1.67,1.83,SpreadEX,2026-12-06T06:43:13Z
+13,2026-12-06,15:00,Pafos,Krasava,CYP_20261206T1400_pafos_vs_krasava,hbC8E9mn,2026-12-06T14:00:00Z,19,1.29,5.6,10.0,2.05,1.58,Unibetuk,2026-12-06T06:43:13Z

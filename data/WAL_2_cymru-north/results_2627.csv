@@ -1,14 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-3,2026-08-15,14:30,Bangor 1876,Llanuwchllyn,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,14:30,Buckley,Porthmadog,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,14:30,Mold Alexandra,Holyhead,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,14:30,Newtown,Guilsfield,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-15,14:30,Rhyl,Caersws FC,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-16,14:30,Gresford,Brickfield,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,19:00,Mold Alexandra,Buckley,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,19:30,Holyhead,Bangor 1876,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,19:45,Bala,Gresford,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-21,19:45,Denbigh,Porthmadog,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-08-22,14:30,Brickfield,Penrhyncoch,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-08-22,14:30,Guilsfield,Ruthin,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-08-28,19:45,Bangor 1876,Brickfield,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -101,8 +91,15 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 16,2026-11-27,20:30,Bangor 1876,Mold Alexandra,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-27,20:45,Bala,Caersws FC,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-27,20:45,Denbigh,Brickfield,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-28,15:00,Buckley,Llanuwchllyn,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-28,15:00,Newtown,Holyhead,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-28,15:00,Rhyl,Gresford,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-28,15:00,Ruthin,Guilsfield,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-12-01,20:30,Bangor 1876,Ruthin,7,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Brickfield,Bangor 1876,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Caersws FC,Porthmadog,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Gresford,Bala,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Guilsfield,Rhyl,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Holyhead,Denbigh,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Llanuwchllyn,Newtown,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Mold Alexandra,Ruthin,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:00,Penrhyncoch,Buckley,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -1,5 +1,6 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-16,2026-12-05,16:00,Stirling,Edinburgh City,SCO_20261205T1500_stirling_vs_edinburgh-city,0.5257,1.60,bet365,-0.1589,no
-16,2026-12-05,16:00,Kelty Hearts,Spartans,SCO_20261205T1500_kelty-hearts_vs_spartans,0.6159,1.70,bet365,+0.0470,yes
-16,2026-12-05,16:00,Forfar Athletic,Clyde,SCO_20261205T1500_forfar-athletic_vs_clyde,0.7063,1.58,Unibetuk,+0.1159,yes
-16,2026-12-05,16:00,Elgin City,Annan,SCO_20261205T1500_elgin-city_vs_annan,0.6499,1.62,bet365,+0.0528,yes
+17,2026-12-12,16:00,Stranraer,Forfar Athletic,SCO_20261212T1500_stranraer_vs_forfar-athletic,0.3977,1.50,bet365,-0.4035,no
+17,2026-12-12,16:00,Spartans,Stirling,SCO_20261212T1500_spartans_vs_stirling,0.8176,1.50,bet365,+0.2264,yes
+17,2026-12-12,16:00,Dumbarton,Kelty Hearts,SCO_20261212T1500_dumbarton_vs_kelty-hearts,0.4691,1.60,bet365,-0.2495,no
+17,2026-12-12,16:00,Clyde,Elgin City,SCO_20261212T1500_clyde_vs_elgin-city,0.7585,1.40,bet365,+0.0619,yes
+17,2026-12-12,16:00,Annan,Edinburgh City,SCO_20261212T1500_annan_vs_edinburgh-city,0.5447,1.70,bet365,-0.0741,no

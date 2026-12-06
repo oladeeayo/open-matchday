@@ -1,106 +1,92 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-09-22,19:45,Braintree,Needham Market,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Chippenham,Yate Town,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Crowborough,Hampton & Richmond,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Dag & Red,Waltham Abbey,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Dorking,Southall FC,5,4,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Farnborough,Uxbridge,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Farnham,Cirencester,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Gainsborough,Leamington,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Maidstone,Cray Wanderers,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Truro,Merthyr Town,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Wimborne,Weston-super-Mare,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Wingate & Finchley,Hemel Hempstead,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-22,19:45,Worksop,AFC Telford,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-23,19:45,Exmouth Town,Thame,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,12:30,Brentwood,Dag & Red,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,AFC Rushden & Diamonds,Braintree,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Barton Town,Chorley,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Bedford,Wingate & Finchley,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Brackley Town,Chelmsford,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Bury,Bromsgrove,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Bury Town,Spalding United,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Buxton,South Shields,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Cambridge City,Alvechurch,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Chesham,Real Bedford,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Cray Wanderers,Chippenham,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Crowborough,Wimborne,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Dorking,Chatham,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Ebbsfleet,Sholing,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Gainsborough,Anstey Nomads,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Guiseley,Bradford PA,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Hanwell Town,Dover,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Harborough,St. Albans,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Kettering,Worcester,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Leatherhead,Hanworth,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Leiston,Coventry United,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Macclesfield,Scarborough,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Marine,Warrington,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Morecambe,Darlington,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Mulbarton Wanderers,Gloucester,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Oxford City,Enfield Town,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Plymouth Parkway,Horsham FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Redditch,Berkhamsted,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Salisbury,Dulwich Hamlet,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Sheppey United,Chertsey,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Spennymoor,Chester,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Stafford,Halesowen,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Tadley,Dartford,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Thame,Eastbourne Boro,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Tonbridge,Torquay,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Trafford,Atherton,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Truro,Cirencester,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Uxbridge,Hungerford,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Weymouth,SE Dons,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-10-03,15:00,Worksop,FC United,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-10-06,19:45,Atherton,Trafford,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-10-06,19:45,Halesowen,Stafford,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-10-06,19:45,Scarborough,Macclesfield,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-10-06,19:45,Spalding United,Bury Town,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-10-06,19:45,Wingate & Finchley,Bedford,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,12:30,Bury,Harrogate,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,AFC Fylde,Atherton,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,AFC Rushden & Diamonds,Morecambe,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Aldershot,Tadley,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Altrincham,FC United,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Barrow,Gloucester,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Bedford,Cray Wanderers,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Boreham Wood,Woking,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Boston Utd,Scunthorpe,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Carlisle,Tamworth,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Chesham,Forest Green,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Chorley,Worcester,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Dover,Dorking,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Eastleigh,Brentwood,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,FC Halifax,South Shields,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Gateshead,Stafford,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Harborough,Spennymoor,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Hartlepool,Marine,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Kidderminster,Solihull Moors,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Leatherhead,Yeovil,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Leiston,Guiseley,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Macclesfield,Anstey Nomads,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Plymouth Parkway,Chertsey,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Salisbury,Eastbourne Boro,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Sholing,SE Dons,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Southend,Berkhamsted,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Spalding United,Alvechurch,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Sutton,Truro,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Torquay,Oxford City,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Uxbridge,Hornchurch,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Wealdstone,Worthing,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-10-17,15:00,Wimborne,Chelmsford,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Alvechurch,Spalding United,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Anstey Nomads,Macclesfield,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Cray Wanderers,Bedford,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,FC United,Altrincham,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Forest Green,Chesham,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Gloucester,Barrow,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Harrogate,Bury,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Stafford,Gateshead,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Tadley,Aldershot,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Worcester,Chorley,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-20,19:45,Yeovil,Leatherhead,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,12:30,Brentwood,Dag & Red,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,AFC Rushden & Diamonds,Braintree,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Barton Town,Chorley,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Bedford,Wingate & Finchley,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Brackley Town,Chelmsford,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Bury,Bromsgrove,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Bury Town,Spalding United,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Buxton,South Shields,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Cambridge City,Alvechurch,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Chesham,Real Bedford,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Cray Wanderers,Chippenham,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Crowborough,Wimborne,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Dorking,Chatham,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Ebbsfleet,Sholing,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Gainsborough,Anstey Nomads,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Guiseley,Bradford PA,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Hanwell Town,Dover,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Harborough,St. Albans,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Kettering,Worcester,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Leatherhead,Hanworth,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Leiston,Coventry United,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Macclesfield,Scarborough,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Marine,Warrington,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Morecambe,Darlington,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Mulbarton Wanderers,Gloucester,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Oxford City,Enfield Town,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Plymouth Parkway,Horsham FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Redditch,Berkhamsted,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Salisbury,Dulwich Hamlet,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Sheppey United,Chertsey,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Spennymoor,Chester,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Stafford,Halesowen,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Tadley,Dartford,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Thame,Eastbourne Boro,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Tonbridge,Torquay,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Trafford,Atherton,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Truro,Cirencester,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Uxbridge,Hungerford,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Weymouth,SE Dons,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-10-03,15:00,Worksop,FC United,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-06,19:45,Atherton,Trafford,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-06,19:45,Halesowen,Stafford,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-06,19:45,Scarborough,Macclesfield,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-06,19:45,Spalding United,Bury Town,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-06,19:45,Wingate & Finchley,Bedford,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,12:30,Bury,Harrogate,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,AFC Fylde,Atherton,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,AFC Rushden & Diamonds,Morecambe,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Aldershot,Tadley,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Altrincham,FC United,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Barrow,Gloucester,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Bedford,Cray Wanderers,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Boreham Wood,Woking,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Boston Utd,Scunthorpe,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Carlisle,Tamworth,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Chesham,Forest Green,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Chorley,Worcester,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Dover,Dorking,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Eastleigh,Brentwood,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,FC Halifax,South Shields,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Gateshead,Stafford,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Harborough,Spennymoor,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Hartlepool,Marine,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Kidderminster,Solihull Moors,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Leatherhead,Yeovil,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Leiston,Guiseley,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Macclesfield,Anstey Nomads,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Plymouth Parkway,Chertsey,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Salisbury,Eastbourne Boro,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Sholing,SE Dons,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Southend,Berkhamsted,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Spalding United,Alvechurch,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Sutton,Truro,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Torquay,Oxford City,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Uxbridge,Hornchurch,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Wealdstone,Worthing,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-17,15:00,Wimborne,Chelmsford,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Alvechurch,Spalding United,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Anstey Nomads,Macclesfield,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Cray Wanderers,Bedford,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,FC United,Altrincham,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Forest Green,Chesham,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Gloucester,Barrow,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Harrogate,Bury,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Stafford,Gateshead,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Tadley,Aldershot,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Worcester,Chorley,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-20,19:45,Yeovil,Leatherhead,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-11-06,20:30,Bristol Rovers,Cambridge Utd,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-11-06,20:45,Oxford City,Leicester,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-11-07,16:00,Accrington,Wycombe,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -143,3 +129,16 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 1,2026-11-09,20:30,Plymouth Parkway,Berkhamsted,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-12-04,20:30,Wimborne,Bradford City,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-12-04,20:45,Wycombe,MK Dons,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Chesterfield,Cheltenham,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Colchester,Mansfield,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Exeter,Stevenage,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Grimsby,Oldham,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Port Vale,Leyton Orient,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Reading,Stockport County,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Rochdale,Newport,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Rotherham,Bristol Rovers,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Shrewsbury,Burton,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,Wigan,Barnsley,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,16:00,York City,Carlisle,6,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,18:15,Dover,Leicester,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-12-05,21:00,Barrow,Kidderminster,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway

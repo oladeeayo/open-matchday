@@ -1,9 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-16,2026-08-02,16:00,Aalesund,Tromso,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-08-02,16:00,KFUM Oslo,Kristiansund,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-08-02,16:00,Molde,Sarpsborg 08,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-08-02,18:15,Brann,Rosenborg,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-08-07,18:00,Sandefjord,KFUM Oslo,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-08-08,13:00,Valerenga,Bodo/Glimt,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-08-08,15:00,Viking,Sarpsborg 08,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-08-08,17:00,Start,Fredrikstad,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -106,3 +101,5 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 28,2026-11-29,19:15,Viking,Valerenga,7,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 28,2026-11-30,19:00,Lillestrom,HamKam,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 29,2026-12-04,19:00,Molde,Viking,3,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+29,2026-12-05,16:00,Aalesund,Bodo/Glimt,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+29,2026-12-05,18:00,Valerenga,Rosenborg,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway

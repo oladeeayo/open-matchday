@@ -1,12 +1,4 @@
 gw,date,time,home,away
-17,2026-12-05,15:00,Brickfield,Bangor 1876
-17,2026-12-05,15:00,Caersws FC,Porthmadog
-17,2026-12-05,15:00,Gresford,Bala
-17,2026-12-05,15:00,Guilsfield,Rhyl
-17,2026-12-05,15:00,Holyhead,Denbigh
-17,2026-12-05,15:00,Llanuwchllyn,Newtown
-17,2026-12-05,15:00,Mold Alexandra,Ruthin
-17,2026-12-05,15:00,Penrhyncoch,Buckley
 18,2026-12-18,20:45,Bangor 1876,Holyhead
 18,2026-12-18,20:45,Buckley,Caersws FC
 18,2026-12-18,20:45,Newtown,Mold Alexandra
@@ -32,6 +24,7 @@ gw,date,time,home,away
 20,2027-01-02,15:00,Mold Alexandra,Brickfield
 20,2027-01-02,15:00,Ruthin,Buckley
 16,2027-01-08,20:45,Porthmadog,Penrhyncoch
+16,2027-01-09,15:00,Buckley,Llanuwchllyn
 21,2027-01-22,20:45,Bala,Holyhead
 21,2027-01-22,20:45,Buckley,Gresford
 21,2027-01-22,20:45,Newtown,Brickfield

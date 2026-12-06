@@ -1,7 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-6,2026-08-30,13:30,Swit Szczecin,Tychy,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-30,18:30,Leczna,Bielsko-Biala,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,17:00,S. Wola,Zawisza,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-05,11:00,Podhale Nowy Targ,Sandecja Nowy S.,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-05,12:00,Kleczew,Leczna,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-05,16:00,Chojniczanka,R. Rzeszow,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,3 +102,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-11-29,12:00,Hutnik Krakow,Sandecja Nowy S.,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-11-29,15:30,R. Rzeszow,Pruszkow,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-12-02,12:00,Legia II,Sandecja Nowy S.,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-05,12:00,Podhale Nowy Targ,Kleczew,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-05,12:30,Ol. Grudziadz,Zielona Gora,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-05,15:30,Zawisza,Bielsko-Biala,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway

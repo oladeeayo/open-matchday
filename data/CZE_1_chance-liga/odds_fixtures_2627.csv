@@ -1,11 +1,10 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-18,2026-12-12,18:00,Hradec Kralove,Brno,CZE_20261212T1700_hradec-kralove_vs_brno,UwQSOpVj,2026-12-12T17:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
-18,2026-12-12,15:00,Mlada Boleslav,FK Pardubice,CZE_20261212T1400_mlada-boleslav_vs_fk-pardubice,nitkWSxH,2026-12-12T14:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
-18,2026-12-12,15:00,Artis Brno,Ostrava,CZE_20261212T1400_artis-brno_vs_ostrava,4tvCtwuC,2026-12-12T14:00:00Z,0,,,,,,,2026-12-05T06:56:44Z
-17,2026-12-06,18:00,Ostrava,Hradec Kralove,CZE_20261206T1700_ostrava_vs_hradec-kralove,bgSzIxI6,2026-12-06T17:00:00Z,19,2.35,3.5,2.78,1.57,1.67,Unibetuk,2026-12-05T06:56:44Z
-17,2026-12-06,15:00,Plzen,Teplice,CZE_20261206T1400_plzen_vs_teplice,MmigNXgn,2026-12-06T14:00:00Z,19,1.4,5.25,8.2,1.95,1.62,bet365,2026-12-05T06:56:44Z
-17,2026-12-06,13:00,Bohemians,Zlin,CZE_20261206T1200_bohemians-1905_vs_zlin,W6QrGGnJ,2026-12-06T12:00:00Z,19,1.67,3.8,4.85,1.95,1.9,bet365,2026-12-05T06:56:44Z
-17,2026-12-05,18:00,Sparta Prague,Mlada Boleslav,CZE_20261205T1700_sparta-prague_vs_mlada-boleslav,Mgr33w3D,2026-12-05T17:00:00Z,19,1.45,4.6,6.5,1.7,1.57,bet365,2026-12-05T06:56:44Z
-17,2026-12-05,15:00,Slovacko,Jablonec,CZE_20261205T1400_slovacko_vs_jablonec,r3LKLKIs,2026-12-05T14:00:00Z,19,3.0,3.4,2.29,1.75,1.9,bet365,2026-12-05T06:56:44Z
-17,2026-12-05,15:00,Sigma Olomouc,Artis Brno,CZE_20261205T1400_sigma-olomouc_vs_artis-brno,IPu4raAa,2026-12-05T14:00:00Z,19,1.65,4.0,5.25,1.75,1.7,bet365,2026-12-05T06:56:44Z
-17,2026-12-05,15:00,Liberec,Brno,CZE_20261205T1400_liberec_vs_brno,UDf1LBOb,2026-12-05T14:00:00Z,19,1.5,4.25,6.5,2.0,1.85,bet365,2026-12-05T06:56:44Z
+18,2026-12-13,18:00,Slavia Prague,Liberec,CZE_20261213T1700_slavia-prague_vs_liberec,AidHHTNN,2026-12-13T17:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+18,2026-12-13,15:00,Jablonec,Bohemians,CZE_20261213T1400_jablonec_vs_bohemians-1905,W0ZYZAwh,2026-12-13T14:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+18,2026-12-13,13:00,Sigma Olomouc,Slovacko,CZE_20261213T1200_sigma-olomouc_vs_slovacko,K4vcU67T,2026-12-13T12:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
+18,2026-12-12,18:00,Hradec Kralove,Brno,CZE_20261212T1700_hradec-kralove_vs_brno,UwQSOpVj,2026-12-12T17:00:00Z,10,1.9,3.6,3.8,1.67,1.75,Unibetuk,2026-12-06T06:43:13Z
+18,2026-12-12,15:00,Mlada Boleslav,FK Pardubice,CZE_20261212T1400_mlada-boleslav_vs_fk-pardubice,nitkWSxH,2026-12-12T14:00:00Z,10,2.15,3.6,3.0,1.53,1.65,Unibetuk,2026-12-06T06:43:13Z
+18,2026-12-12,15:00,Artis Brno,Ostrava,CZE_20261212T1400_artis-brno_vs_ostrava,4tvCtwuC,2026-12-12T14:00:00Z,10,2.5,3.6,2.6,1.5,1.6,BetVictor,2026-12-06T06:43:13Z
+17,2026-12-06,18:00,Ostrava,Hradec Kralove,CZE_20261206T1700_ostrava_vs_hradec-kralove,bgSzIxI6,2026-12-06T17:00:00Z,19,2.38,3.5,2.8,1.57,1.7,bet365,2026-12-06T06:43:13Z
+17,2026-12-06,15:00,Plzen,Teplice,CZE_20261206T1400_plzen_vs_teplice,MmigNXgn,2026-12-06T14:00:00Z,19,1.33,5.5,8.8,1.87,1.56,7BetUK,2026-12-06T06:43:13Z
+17,2026-12-06,13:00,Bohemians,Zlin,CZE_20261206T1200_bohemians-1905_vs_zlin,W6QrGGnJ,2026-12-06T12:00:00Z,19,1.68,3.8,4.85,1.91,1.95,bet365,2026-12-06T06:43:13Z

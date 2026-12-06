@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-5,2026-08-23,13:30,Legnica,Arka Gdynia,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,16:00,Puszcza,Skierniewice,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,18:00,LKS Lodz,Stal Mielec,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-24,18:00,S. Rzeszow,Ruch Chorzow,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-28,17:00,Skierniewice,S. Rzeszow,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-28,17:15,Grodzisk M.,Termalica B-B.,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-28,19:45,Odra Opole,LKS Lodz,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -104,3 +100,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 16,2026-11-30,17:15,Legnica,Polonia Bytom,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-04,18:00,Pogon Siedlce,Legnica,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-04,20:30,Stal Mielec,Arka Gdynia,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:30,Grodzisk M.,Odra Opole,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:30,Lechia Gdansk,Chrobry Glogow,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,15:30,Skierniewice,LKS Lodz,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
