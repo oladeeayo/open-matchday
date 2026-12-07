@@ -1,14 +1,14 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-12,16:00,Macclesfield,Worksop,ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,2026-12-12T15:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
-35,2026-12-12,16:00,Hereford,Harborough,ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,2026-12-12T15:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-12,16:00,Chester,Chorley,ENG_20261212T1500_chester_vs_chorley,6crrEZEN,2026-12-12T15:00:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Worksop,Darlington,ENG_20261208T1945_worksop_vs_darlington-fc,nD7msYrA,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Spennymoor,Morecambe,ENG_20261208T1945_spennymoor_vs_morecambe,Ea9uqfEc,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Spalding United,Radcliffe,ENG_20261208T1945_spalding-united_vs_radcliffe,ngHgLjMj,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,South Shields,Scarborough,ENG_20261208T1945_south-shields_vs_scarborough-athletic,rcSFSYTG,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Macclesfield,Marine,ENG_20261208T1945_macclesfield_vs_marine,x0P7Ufa4,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Hereford,Buxton,ENG_20261208T1945_hereford_vs_buxton,UZLaWGUi,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Hednesford,Merthyr Town,ENG_20261208T1945_hednesford_vs_merthyr-town,Qqt2c9pS,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Harborough,King’s Lynn,ENG_20261208T1945_harborough_vs_king-s-lynn,xtZD8Dxo,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Brackley Town,AFC Telford,ENG_20261208T1945_brackley_vs_telford,YVUzGepB,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
-21,2026-12-08,20:45,Bedford,Oxford City,ENG_20261208T1945_bedford_vs_oxford-city,0IWSHHFb,2026-12-08T19:45:00Z,0,,,,,,,2026-12-06T06:43:13Z
+16,2026-12-12,16:00,Macclesfield,Worksop,ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,2026-12-12T15:00:00Z,0,,,,,,,2026-12-07T07:12:22Z
+35,2026-12-12,16:00,Hereford,Harborough,ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,2026-12-12T15:00:00Z,0,,,,,,,2026-12-07T07:12:22Z
+21,2026-12-12,16:00,Chester,Chorley,ENG_20261212T1500_chester_vs_chorley,6crrEZEN,2026-12-12T15:00:00Z,0,,,,,,,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Worksop,Darlington,ENG_20261208T1945_worksop_vs_darlington-fc,nD7msYrA,2026-12-08T19:45:00Z,14,1.73,4.1,3.9,1.5,1.44,bet365,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Spennymoor,Morecambe,ENG_20261208T1945_spennymoor_vs_morecambe,Ea9uqfEc,2026-12-08T19:45:00Z,14,3.4,3.8,1.91,1.57,1.6,Unibetuk,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Spalding United,Radcliffe,ENG_20261208T1945_spalding-united_vs_radcliffe,ngHgLjMj,2026-12-08T19:45:00Z,14,1.64,4.0,4.4,1.57,1.53,bet365,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,South Shields,Scarborough,ENG_20261208T1945_south-shields_vs_scarborough-athletic,rcSFSYTG,2026-12-08T19:45:00Z,14,1.55,4.33,5.0,1.62,1.53,bet365,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Macclesfield,Marine,ENG_20261208T1945_macclesfield_vs_marine,x0P7Ufa4,2026-12-08T19:45:00Z,14,1.78,4.0,3.75,1.55,1.57,10bet,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Hereford,Buxton,ENG_20261208T1945_hereford_vs_buxton,UZLaWGUi,2026-12-08T19:45:00Z,14,1.7,4.0,4.1,1.57,1.54,Unibetuk,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Hednesford,Merthyr Town,ENG_20261208T1945_hednesford_vs_merthyr-town,Qqt2c9pS,2026-12-08T19:45:00Z,14,1.73,3.9,4.1,1.57,1.53,bet365,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Harborough,King’s Lynn,ENG_20261208T1945_harborough_vs_king-s-lynn,xtZD8Dxo,2026-12-08T19:45:00Z,14,2.25,3.5,2.85,1.58,1.7,bet365,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Brackley Town,AFC Telford,ENG_20261208T1945_brackley_vs_telford,YVUzGepB,2026-12-08T19:45:00Z,14,2.55,3.4,2.5,1.62,1.77,10bet,2026-12-07T07:12:22Z
+21,2026-12-08,20:45,Bedford,Oxford City,ENG_20261208T1945_bedford_vs_oxford-city,0IWSHHFb,2026-12-08T19:45:00Z,14,3.45,3.8,1.91,1.57,1.62,bet365,2026-12-07T07:12:22Z

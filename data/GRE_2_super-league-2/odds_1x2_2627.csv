@@ -1,53 +1,23 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Unibetuk,4.5,3.5,1.7,4.35,3.5,1.7
-GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Ladbrokes,4.4,3.3,1.7,4.4,3.3,1.7
-GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,SpreadEX,4.5,3.3,1.67,4.4,3.4,1.67
-GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Coral,4.4,3.3,1.7,4.4,3.3,1.7
-GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Unibetuk,1.65,3.5,5.0,1.9,3.25,3.75
-GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Coral,1.65,3.4,4.6,1.67,3.5,4.33
-GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,SpreadEX,1.57,3.4,5.0,1.57,3.5,5.0
-GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Ladbrokes,1.65,3.4,4.6,1.67,3.5,4.33
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Ladbrokes,1.33,4.4,8.0,1.25,4.5,10.0
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,SpreadEX,1.29,4.6,8.5,1.25,4.6,9.5
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Betfair,1.25,4.75,9.0,1.17,5.5,13.0
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Paddy Power,1.25,4.75,9.0,1.17,5.5,13.0
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Skybet,1.29,4.33,7.5,1.25,4.5,7.5
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,10bet,1.3,4.2,9.2,1.3,4.2,9.2
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Unibetuk,1.33,4.75,8.5,1.52,3.75,5.75
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Betway,1.29,4.75,8.0,1.18,5.25,13.0
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Coral,1.33,4.4,8.0,1.25,4.5,10.0
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,7BetUK,1.31,4.33,8.0,1.25,4.5,10.0
-GRE_20261206T1300_panserraikos_vs_paok,UsK6uh8s,Betfred,1.29,4.5,8.0,1.29,4.2,9.5
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Unibetuk,2.25,3.0,3.25,2.45,3.0,2.8
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,SpreadEX,2.2,2.9,3.1,2.4,3.0,2.8
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Ladbrokes,2.3,2.8,3.1,2.45,2.87,2.8
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Paddy Power,2.25,2.9,3.1,2.4,2.9,2.8
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Skybet,2.2,2.8,3.0,2.38,2.8,2.7
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,10bet,2.2,2.9,3.1,2.2,2.9,3.1
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Coral,2.3,2.8,3.1,2.45,2.87,2.8
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Betway,2.2,3.0,3.0,2.4,3.0,2.63
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Betfair,2.25,2.9,3.1,2.4,2.9,2.8
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,Betfred,2.15,2.8,3.1,2.38,2.88,2.63
-GRE_20261206T1245_ael-larissa_vs_panionios,baTzoEpK,7BetUK,2.17,2.9,3.2,2.43,2.9,2.75
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Paddy Power,3.5,3.6,1.85,3.3,3.6,1.91
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Betfred,3.3,3.6,1.73,4.2,3.75,1.53
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Betfair,3.5,3.6,1.85,3.3,3.6,1.91
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Betway,3.6,3.4,1.8,4.33,4.2,1.55
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Coral,3.4,3.7,1.8,4.4,3.9,1.57
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Skybet,3.3,3.3,1.8,3.1,3.4,1.85
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,10bet,3.35,3.6,1.85,4.2,3.75,1.64
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Unibetuk,3.6,3.6,1.84,3.1,3.5,2.05
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,SpreadEX,3.4,3.5,1.87,4.33,4.0,1.6
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,7BetUK,3.4,3.5,1.85,3.6,3.6,1.78
-GRE_20261206T1200_zakynthos_vs_olympiacos-piraeus,tbuts5qn,Ladbrokes,3.4,3.7,1.8,4.4,3.9,1.57
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Ladbrokes,2.5,2.8,2.7,2.2,3.1,3.0
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,SpreadEX,2.88,2.8,2.75,2.1,3.1,3.1
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Paddy Power,2.63,2.7,2.8,2.15,3.0,3.2
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,7BetUK,2.57,2.86,2.63,2.33,2.9,2.9
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Skybet,2.5,2.63,2.63,2.1,2.88,3.0
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,10bet,2.6,2.8,2.7,2.38,2.8,2.95
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Unibetuk,2.65,2.85,2.8,2.45,3.0,2.8
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Coral,2.5,2.8,2.7,2.2,3.1,3.0
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Betway,2.7,2.7,2.63,2.15,3.1,2.9
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Betfred,2.5,2.75,2.63,2.1,3.0,3.0
-GRE_20261206T1030_niki-volos_vs_marko,65tkNAhD,Betfair,2.63,2.7,2.8,2.15,3.1,3.1
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Unibetuk,4.25,3.1,1.9,4.35,3.5,1.7
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Skybet,3.75,2.88,1.91,3.9,3.1,1.75
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,10bet,4.1,3.0,1.85,4.2,3.1,1.77
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Paddy Power,4.0,3.0,1.91,4.2,3.25,1.8
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,SpreadEX,3.9,2.9,1.95,4.4,3.4,1.67
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Ladbrokes,4.2,3.1,1.8,4.4,3.3,1.7
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Betfair,4.0,3.0,1.91,4.2,3.25,1.8
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Betway,4.0,3.0,1.88,4.2,3.5,1.67
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Coral,4.2,3.1,1.8,4.4,3.3,1.7
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,Betfred,4.0,2.88,1.8,4.33,3.25,1.62
+GRE_20261207T1300_pyrgos_vs_athens-kallithea,8hLMyA76,7BetUK,4.0,3.0,1.87,4.33,3.25,1.71
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,7BetUK,1.56,3.4,5.5,1.67,3.25,4.75
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,10bet,1.64,3.25,4.8,1.64,3.3,4.8
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Betway,1.67,3.3,4.5,1.62,3.5,4.5
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Coral,1.7,3.3,4.33,1.67,3.5,4.33
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Betfair,1.7,3.4,4.6,1.6,3.5,5.0
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Betfred,1.62,3.2,4.6,1.6,3.3,4.6
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,SpreadEX,1.7,3.25,4.5,1.57,3.5,5.0
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Ladbrokes,1.7,3.3,4.33,1.67,3.5,4.33
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Unibetuk,1.67,3.4,5.0,1.9,3.25,3.75
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Paddy Power,1.7,3.4,4.5,1.6,3.5,5.0
+GRE_20261207T1300_chrisoupolis_vs_apollon-kalamaria,zuNEwWxf,Skybet,1.67,3.2,4.2,1.57,3.3,4.6

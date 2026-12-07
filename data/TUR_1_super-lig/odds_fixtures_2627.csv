@@ -1,14 +1,11 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-15,2026-12-13,17:00,Fenerbahçe,Trabzonspor,TUR_20261213T1600_fenerbahce_vs_trabzonspor,AkqjSM9U,2026-12-13T16:00:00Z,6,2.0,3.9,3.5,1.4,1.45,10bet,2026-12-06T06:43:13Z
-15,2026-12-13,14:00,Çaykur Rizespor,Istanbul Basaksehir,TUR_20261213T1300_rizespor_vs_basaksehir,MovSXQug,2026-12-13T13:00:00Z,6,2.4,3.75,2.6,1.4,1.45,10bet,2026-12-06T06:43:13Z
-15,2026-12-13,14:00,Göztepe,Konyaspor,TUR_20261213T1300_goztepe_vs_konyaspor,UBszW4A5,2026-12-13T13:00:00Z,9,1.85,3.7,3.85,1.67,1.73,Betfred,2026-12-06T06:43:13Z
-15,2026-12-13,11:30,Kocaelispor,Gençlerbirligi,TUR_20261213T1030_kocaelispor_vs_genclerbirligi,v5JanQfn,2026-12-13T10:30:00Z,9,2.22,3.3,3.4,1.73,2.0,10bet,2026-12-06T06:43:13Z
-15,2026-12-12,17:00,Eyüpspor,Galatasaray,TUR_20261212T1600_eyupspor_vs_galatasaray,0x1AFqQO,2026-12-12T16:00:00Z,15,18.0,8.5,1.15,2.0,1.33,Unibetuk,2026-12-06T06:43:13Z
-15,2026-12-12,14:00,Alanyaspor,Samsunspor,TUR_20261212T1300_alanyaspor_vs_samsunspor,lYuKZnBt,2026-12-12T13:00:00Z,15,2.35,3.4,3.05,1.7,1.91,William Hill,2026-12-06T06:43:13Z
-15,2026-12-12,11:30,Erzurumspor,Kasimpasa,TUR_20261212T1030_erzurumspor-fk_vs_kasimpasa,nVM7p4Pb,2026-12-12T10:30:00Z,15,2.56,3.3,2.8,1.8,2.1,10bet,2026-12-06T06:43:13Z
-15,2026-12-11,18:00,Çorum,Amedspor,TUR_20261211T1700_corum-fk_vs_amedspor,xxorUruI,2026-12-11T17:00:00Z,17,2.62,3.65,2.6,1.57,1.67,Parimatch.uk,2026-12-06T06:43:13Z
-14,2026-12-07,18:00,Kasimpasa,Göztepe,TUR_20261207T1700_kasimpasa_vs_goztepe,6yDyEWlK,2026-12-07T17:00:00Z,20,2.6,3.5,2.65,1.62,1.8,10bet,2026-12-06T06:43:13Z
-14,2026-12-06,17:00,Trabzonspor,Çorum,TUR_20261206T1600_trabzonspor_vs_corum-fk,vVKkjTdD,2026-12-06T16:00:00Z,20,1.36,5.5,8.4,1.67,1.44,bet365,2026-12-06T06:43:13Z
-14,2026-12-06,14:00,Gençlerbirligi,Eyüpspor,TUR_20261206T1300_genclerbirligi_vs_eyupspor,GU4N4SB6,2026-12-06T13:00:00Z,20,1.5,4.5,7.7,2.1,1.9,bet365,2026-12-06T06:43:13Z
-14,2026-12-06,14:00,Besiktas,Samsunspor,TUR_20261206T1300_besiktas_vs_samsunspor,CYenLmdm,2026-12-06T13:00:00Z,20,1.28,7.0,11.0,1.9,1.4,Coral,2026-12-06T06:43:13Z
-14,2026-12-06,11:30,Erzurumspor,Kocaelispor,TUR_20261206T1030_erzurumspor-fk_vs_kocaelispor,KbafJRQa,2026-12-06T10:30:00Z,20,2.78,3.1,2.7,2.0,2.45,Betfair,2026-12-06T06:43:13Z
+15,2026-12-14,18:00,Gaziantep,Besiktas,TUR_20261214T1700_gaziantep_vs_besiktas,hCc2H5eC,2026-12-14T17:00:00Z,6,7.25,5.1,1.36,1.57,1.38,10bet,2026-12-07T07:12:22Z
+15,2026-12-13,17:00,Fenerbahçe,Trabzonspor,TUR_20261213T1600_fenerbahce_vs_trabzonspor,AkqjSM9U,2026-12-13T16:00:00Z,17,2.0,4.2,3.9,1.44,1.45,10bet,2026-12-07T07:12:22Z
+15,2026-12-13,14:00,Çaykur Rizespor,Istanbul Basaksehir,TUR_20261213T1300_rizespor_vs_basaksehir,MovSXQug,2026-12-13T13:00:00Z,15,2.2,3.8,2.98,1.44,1.5,Unibetuk,2026-12-07T07:12:22Z
+15,2026-12-13,14:00,Göztepe,Konyaspor,TUR_20261213T1300_goztepe_vs_konyaspor,UBszW4A5,2026-12-13T13:00:00Z,15,1.91,3.7,3.95,1.73,1.8,10bet,2026-12-07T07:12:22Z
+15,2026-12-13,11:30,Kocaelispor,Gençlerbirligi,TUR_20261213T1030_kocaelispor_vs_genclerbirligi,v5JanQfn,2026-12-13T10:30:00Z,15,2.22,3.7,4.4,1.87,2.0,10bet,2026-12-07T07:12:22Z
+15,2026-12-12,17:00,Eyüpspor,Galatasaray,TUR_20261212T1600_eyupspor_vs_galatasaray,0x1AFqQO,2026-12-12T16:00:00Z,17,17.5,9.0,1.17,2.1,1.33,Ladbrokes,2026-12-07T07:12:22Z
+15,2026-12-12,14:00,Alanyaspor,Samsunspor,TUR_20261212T1300_alanyaspor_vs_samsunspor,lYuKZnBt,2026-12-12T13:00:00Z,17,2.4,3.4,2.87,1.73,1.95,10bet,2026-12-07T07:12:22Z
+15,2026-12-12,11:30,Erzurumspor,Kasimpasa,TUR_20261212T1030_erzurumspor-fk_vs_kasimpasa,nVM7p4Pb,2026-12-12T10:30:00Z,17,2.56,3.3,2.87,1.8,2.1,10bet,2026-12-07T07:12:22Z
+15,2026-12-11,18:00,Çorum,Amedspor,TUR_20261211T1700_corum-fk_vs_amedspor,xxorUruI,2026-12-11T17:00:00Z,17,2.6,3.5,2.6,1.62,1.75,Unibetuk,2026-12-07T07:12:22Z
+14,2026-12-07,18:00,Kasimpasa,Göztepe,TUR_20261207T1700_kasimpasa_vs_goztepe,6yDyEWlK,2026-12-07T17:00:00Z,20,2.6,3.5,2.65,1.62,1.8,10bet,2026-12-07T07:12:22Z

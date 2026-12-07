@@ -1,6 +1,8 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-13,2026-12-06,18:30,PAOK,Volos NFC,GRE_20261206T1730_paok_vs_volos,0.5616,1.44,bet365,-0.1912,no
-13,2026-12-06,17:00,OFI Crete,Iraklis,GRE_20261206T1600_ofi-crete_vs_iraklis-fc,0.4450,2.00,bet365,-0.1099,no
-13,2026-12-06,16:30,Panathinaikos,Aris,GRE_20261206T1530_panathinaikos_vs_aris,0.6434,1.80,bet365,+0.1582,yes
-13,2026-12-06,15:00,Asteras Tripoli,Kifisia,GRE_20261206T1400_asteras-tripolis_vs_kifisia,0.4390,2.30,Unibetuk,+0.0098,no
-13,2026-12-06,14:00,Kalamata,Levadiakos,GRE_20261206T1300_kalamata_vs_levadiakos,0.3942,2.20,bet365,-0.1329,no
+14,2026-12-13,18:30,PAOK,Panathinaikos,GRE_20261213T1730_paok_vs_panathinaikos,0.3931,1.85,bet365,-0.2727,no
+14,2026-12-13,18:00,AEK Athens,Volos NFC,GRE_20261213T1700_aek_vs_volos,0.6468,1.36,bet365,-0.1203,yes
+14,2026-12-13,16:00,Atromitos,Olympiacos,GRE_20261213T1500_atromitos_vs_olympiacos-piraeus,0.5149,1.85,bet365,-0.0474,no
+14,2026-12-12,17:30,Levadiakos,Asteras Tripoli,GRE_20261212T1630_levadiakos_vs_asteras-tripolis,0.4102,2.55,Betfair,+0.0460,no
+14,2026-12-12,16:30,Iraklis,Aris,GRE_20261212T1530_iraklis-fc_vs_aris,0.5677,2.00,Skybet,+0.1355,no
+14,2026-12-12,16:00,Kalamata,Panetolikos,GRE_20261212T1500_kalamata_vs_panetolikos,0.6019,1.75,bet365,+0.0534,yes
+14,2026-12-07,18:00,Panetolikos,Atromitos,GRE_20261207T1700_panetolikos_vs_atromitos,0.3445,2.35,bet365,-0.1904,no

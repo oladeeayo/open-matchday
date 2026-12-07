@@ -1,5 +1,9 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-15,2026-12-06,16:45,ADO Den Haag,Excelsior Rotterdam,NED_20261206T1545_den-haag_vs_excelsior,0.7587,1.67,bet365,+0.2670,yes
-15,2026-12-06,14:30,Ajax,FC Utrecht,NED_20261206T1330_ajax_vs_utrecht,0.7755,1.30,Unibetuk,+0.0082,yes
-15,2026-12-06,12:15,sc Heerenveen,SC Cambuur,NED_20261206T1115_heerenveen_vs_cambuur,0.6329,1.37,Unibetuk,-0.1329,yes
-15,2026-12-06,14:30,Go Ahead Eagles,FC Twente,NED_20261206T1330_g-a-eagles_vs_twente,0.6597,1.42,Unibetuk,-0.0633,yes
+16,2026-12-13,20:00,Ajax,SC Cambuur,NED_20261213T1900_ajax_vs_cambuur,0.6788,1.25,Unibetuk,-0.1515,yes
+16,2026-12-13,16:45,AZ,N.E.C. Nijmegen,NED_20261213T1545_az-alkmaar_vs_nijmegen,0.6245,1.37,Unibetuk,-0.1444,yes
+16,2026-12-13,14:30,Willem II,ADO Den Haag,NED_20261213T1330_willem-ii_vs_den-haag,0.5043,1.67,bet365,-0.1579,no
+16,2026-12-13,14:30,FC Groningen,Feyenoord,NED_20261213T1330_groningen_vs_feyenoord,0.8160,1.42,Unibetuk,+0.1587,yes
+16,2026-12-13,12:15,PSV,Telstar,NED_20261213T1115_psv_vs_telstar,0.6101,1.20,10bet,-0.2679,yes
+16,2026-12-12,21:00,PEC Zwolle,Excelsior Rotterdam,NED_20261212T2000_zwolle_vs_excelsior,0.6381,1.70,William Hill,+0.0848,yes
+16,2026-12-12,16:30,FC Utrecht,Fortuna Sittard,NED_20261212T1530_utrecht_vs_sittard,0.7569,1.58,Unibetuk,+0.1959,yes
+16,2026-12-12,18:45,sc Heerenveen,Go Ahead Eagles,NED_20261212T1745_heerenveen_vs_g-a-eagles,0.7067,1.37,Unibetuk,-0.0319,yes

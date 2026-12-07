@@ -1,4 +1,7 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-16,2026-12-06,16:30,St. Gallen,Grasshoppers,SUI_20261206T1530_st-gallen_vs_grasshoppers,0.6648,1.36,Betfair,-0.0959,yes
-16,2026-12-06,16:30,Lausanne,Sion,SUI_20261206T1530_lausanne_vs_sion,0.7793,1.58,Unibetuk,+0.2313,yes
-16,2026-12-06,14:00,Basel,Servette,SUI_20261206T1300_basel_vs_servette,0.5208,1.67,William Hill,-0.1303,no
+17,2026-12-13,16:30,Sion,Basel,SUI_20261213T1530_sion_vs_basel,0.6168,1.45,Unibetuk,-0.1056,yes
+17,2026-12-13,16:30,Lugano,Thun,SUI_20261213T1530_lugano_vs_thun,0.8303,1.33,10bet,+0.1043,yes
+17,2026-12-13,14:00,Luzern,Servette,SUI_20261213T1300_luzern_vs_servette,0.6352,1.45,10bet,-0.0790,yes
+17,2026-12-12,20:30,Young Boys,Lausanne,SUI_20261212T1930_young-boys_vs_lausanne,0.5252,1.33,Midnite,-0.3015,no
+17,2026-12-12,18:00,Zurich,Grasshoppers,SUI_20261212T1700_zurich_vs_grasshoppers,0.6740,1.44,10bet,-0.0294,yes
+17,2026-12-12,18:00,St. Gallen,Vaduz,SUI_20261212T1700_st-gallen_vs_vaduz,0.7383,1.30,Unibetuk,-0.0402,yes
