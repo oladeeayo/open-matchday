@@ -1,9 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-6,2026-09-07,15:00,Erokspor,Kayserispor,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-07,15:00,Istanbulspor AS,Igdir FK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-07,18:00,Manisa FK,Bursaspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-09-07,18:00,Mardin 1969,Bodrumspor,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-11,18:00,Sariyer,Bandirmaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-12,15:00,Boluspor,Pendikspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-12,15:00,Vanspor FK,Keciorengucu,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-12,18:00,Bodrumspor,Batman Petrolspor,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -108,3 +103,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 17,2026-12-06,11:30,Kayserispor,Bodrumspor,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-06,14:00,Muglaspor,Antalyaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-06,17:00,Bursaspor,Boluspor,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-07,15:00,Igdir FK,Sivasspor,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-07,18:00,Erokspor,Pendikspor,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-07,18:00,Karagumruk,Vanspor FK,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -1,1 +1,1109 @@
 match_id,event_id,bookmaker,market,scope,line,selection,selection_index,odds,odds_open
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,home_draw_away,full_time,,home,0,2.5,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,home_draw_away,full_time,,away,1,2.12,2.18
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,home_draw_away,full_time,,draw,2,4.1,4.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,over_under,full_time,4.5,over,0,1.98,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,over_under,full_time,4.5,under,1,1.73,1.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,asian_handicap,full_time,0.5,home,0,1.6,1.57
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,asian_handicap,full_time,-0.5,away,1,2.1,2.15
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,european_handicap,full_time,1.0,home,0,1.6,1.57
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,european_handicap,full_time,-1.0,away,1,3.4,3.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,european_handicap,full_time,1.0,,2,5.0,5.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,double_chance,full_time,,12,0,1.22,1.22
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,double_chance,full_time,,1X,1,1.6,1.57
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,double_chance,full_time,,X2,2,1.45,1.47
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,both_teams_to_score,full_time,,yes,0,1.17,1.18
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,BetUK,both_teams_to_score,full_time,,no,1,4.0,3.95
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,home_draw_away,first_half,,home,0,2.9,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,home_draw_away,first_half,,away,1,2.45,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,home_draw_away,first_half,,draw,2,2.75,2.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,home_draw_away,full_time,,home,0,2.5,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,home_draw_away,full_time,,away,1,2.1,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,home_draw_away,full_time,,draw,2,4.4,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,draw_no_bet,full_time,,home,0,2.0,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,draw_no_bet,full_time,,away,1,1.67,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,0.5,over,0,1.08,1.07
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,1.5,over,1,1.53,1.57
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,2.5,over,2,2.6,2.6
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,3.5,over,3,5.0,4.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,4.5,over,4,9.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,0.5,under,5,5.5,5.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,1.5,under,6,2.25,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,2.5,under,7,1.4,1.36
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,3.5,under,8,1.11,1.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,first_half,4.5,under,9,1.01,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,0.5,over,0,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,1.5,over,1,1.01,1.01
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,2.5,over,2,1.14,1.13
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,3.5,over,3,1.4,1.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,4.5,over,4,1.91,1.9
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,5.5,over,5,2.88,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,6.5,over,6,4.75,4.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,7.5,over,7,7.5,7.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,8.5,over,8,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,9.5,over,9,34.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,0.5,under,10,41.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,1.5,under,11,9.0,8.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,2.5,under,12,4.5,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,3.5,under,13,2.6,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,4.5,under,14,1.73,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,5.5,under,15,1.33,1.29
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,6.5,under,16,1.13,1.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,7.5,under,17,1.03,1.01
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,8.5,under,18,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,over_under,full_time,9.5,under,19,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,1.0,home,0,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,1.0,away,1,1.4,1.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-1.0,home,2,4.4,4.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-1.0,away,3,3.3,3.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,2.0,home,4,1.25,1.22
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,2.0,away,5,1.15,1.14
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-2.0,home,6,7.5,7.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-2.0,away,7,5.8,5.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,3.0,home,8,1.08,1.07
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,3.0,away,9,1.04,1.03
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-3.0,home,10,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-3.0,away,11,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,1.0,,12,4.33,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-1.0,,13,4.75,4.6
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,2.0,,14,5.8,5.6
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-2.0,,15,6.5,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,3.0,,16,8.5,8.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,european_handicap,full_time,-3.0,,17,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,double_chance,full_time,,12,0,1.17,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,double_chance,full_time,,1X,1,1.65,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,double_chance,full_time,,X2,2,1.47,1.47
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,1/1,0,4.4,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,x/1,1,7.5,7.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,2/1,2,15.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,1/x,3,11.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,x/x,4,8.0,7.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,2/x,5,11.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,1/2,6,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,x/2,7,6.5,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,half_full_time,full_time,,2/2,8,3.4,3.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,odd_or_even,full_time,,odd,0,1.83,1.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,odd_or_even,full_time,,even,1,1.83,1.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,both_teams_to_score,full_time,,yes,0,1.17,1.18
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,SpreadEX,both_teams_to_score,full_time,,no,1,4.5,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,home_draw_away,first_half,,home,0,2.67,2.9
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,home_draw_away,first_half,,away,1,2.4,2.29
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,home_draw_away,first_half,,draw,2,2.8,2.71
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,home_draw_away,full_time,,home,0,2.45,2.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,home_draw_away,full_time,,away,1,2.13,1.91
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,home_draw_away,full_time,,draw,2,4.0,4.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,draw_no_bet,full_time,,home,0,1.94,2.13
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,draw_no_bet,full_time,,away,1,1.65,1.54
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,over_under,first_half,1.5,over,0,1.53,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,over_under,first_half,1.5,under,1,2.14,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,over_under,full_time,3.5,over,0,1.57,1.55
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,over_under,full_time,4.5,over,1,1.96,1.95
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,over_under,full_time,3.5,under,2,2.17,2.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,over_under,full_time,4.5,under,3,1.69,1.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,double_chance,full_time,,12,0,1.2,1.18
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,double_chance,full_time,,1X,1,1.57,1.69
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,double_chance,full_time,,X2,2,1.43,1.36
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,1/1,0,3.6,3.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,x/1,1,7.5,7.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,2/1,2,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,1/x,3,14.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,x/x,4,9.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,2/x,5,14.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,1/2,6,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,x/2,7,6.5,6.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,half_full_time,full_time,,2/2,8,3.0,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,0,16.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,1,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,2,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,3,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,4,13.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,5,26.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,6,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,7,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,8,31.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,9,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,10,31.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,11,31.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,12,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,13,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,14,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,15,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,16,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,17,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,18,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,19,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,20,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,21,8.5,8.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,22,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,23,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,correct_score,full_time,,,24,36.0,36.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,odd_or_even,full_time,,odd,0,1.91,1.85
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,7BetUK,odd_or_even,full_time,,even,1,1.8,1.86
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,first_half,,home,0,2.85,2.9
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,first_half,,away,1,2.5,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,first_half,,draw,2,2.85,2.85
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,full_time,,home,0,2.55,2.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,full_time,,away,1,2.15,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,full_time,,draw,2,4.25,4.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,second_half,,home,0,2.65,2.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,second_half,,away,1,2.38,2.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,home_draw_away,second_half,,draw,2,3.4,3.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,draw_no_bet,first_half,,home,0,1.95,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,draw_no_bet,first_half,,away,1,1.75,1.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,draw_no_bet,full_time,,home,0,2.0,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,draw_no_bet,full_time,,away,1,1.7,1.65
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,draw_no_bet,second_half,,home,0,1.95,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,draw_no_bet,second_half,,away,1,1.73,1.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,first_half,0.5,over,0,1.12,1.12
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,first_half,1.5,over,1,1.58,1.58
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,first_half,2.5,over,2,2.65,2.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,first_half,0.5,under,3,5.5,5.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,first_half,1.5,under,4,2.25,2.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,first_half,2.5,under,5,1.42,1.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,full_time,4.5,over,0,1.98,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,full_time,4.5,under,1,1.75,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,second_half,2.5,over,0,2.0,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,over_under,second_half,2.5,under,1,1.67,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,asian_handicap,first_half,0.5,home,0,1.48,1.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,asian_handicap,first_half,0.5,away,1,1.4,1.37
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,asian_handicap,first_half,-0.5,home,2,2.8,2.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,asian_handicap,first_half,-0.5,away,3,2.5,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,asian_handicap,full_time,0.5,home,0,1.62,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,asian_handicap,full_time,-0.5,away,1,2.15,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,double_chance,first_half,,12,0,1.34,1.34
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,double_chance,first_half,,1X,1,1.42,1.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,double_chance,first_half,,X2,2,1.34,1.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,double_chance,full_time,,12,0,1.19,1.19
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,double_chance,full_time,,1X,1,1.58,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,double_chance,full_time,,X2,2,1.42,1.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,1/1,0,4.0,4.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,x/1,1,8.0,8.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,2/1,2,18.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,x/x,4,9.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,1/2,6,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,x/2,7,7.0,7.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,half_full_time,full_time,,2/2,8,3.25,3.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,0,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,1,6.5,7.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,2,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,3,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,4,13.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,5,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,6,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,7,11.0,10.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,first_half,,,8,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,0,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,1,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,2,18.0,18.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,3,14.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,4,16.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,5,34.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,6,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,7,76.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,8,34.0,36.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,9,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,10,29.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,11,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,12,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,13,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,14,56.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,15,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,16,141.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,17,71.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,18,111.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,19,56.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,20,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,21,56.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,22,71.0,71.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,23,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,24,46.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,25,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,26,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,27,13.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,28,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,29,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,30,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,31,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,32,12.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,33,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,correct_score,full_time,,,34,41.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,odd_or_even,full_time,,odd,0,1.88,1.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,both_teams_to_score,first_half,,yes,0,2.15,2.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,both_teams_to_score,first_half,,no,1,1.6,1.58
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,both_teams_to_score,full_time,,yes,0,1.19,1.19
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Unibetuk,both_teams_to_score,full_time,,no,1,4.25,4.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,home_draw_away,first_half,,home,0,2.8,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,home_draw_away,first_half,,away,1,2.4,2.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,home_draw_away,first_half,,draw,2,2.88,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,home_draw_away,full_time,,home,0,2.5,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,home_draw_away,full_time,,away,1,2.1,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,0.5,over,0,1.1,1.11
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,1.5,over,1,1.57,1.57
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,2.5,over,2,2.75,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,3.5,over,3,5.5,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,4.5,over,4,10.5,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,5.5,over,5,34.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,0.5,under,6,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,1.5,under,7,2.25,2.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,2.5,under,8,1.4,1.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,3.5,under,9,1.13,1.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,4.5,under,10,1.03,1.02
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,first_half,5.5,under,11,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,0.5,over,0,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,1.5,over,1,1.01,1.01
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,2.5,over,2,1.11,1.14
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,3.5,over,3,1.4,1.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,4.5,over,4,1.95,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,5.5,over,5,3.0,3.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,0.5,under,6,34.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,1.5,under,7,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,2.5,under,8,5.5,4.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,3.5,under,9,2.75,2.55
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,4.5,under,10,1.75,1.65
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,over_under,full_time,5.5,under,11,1.33,1.29
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,double_chance,full_time,,12,0,1.14,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,double_chance,full_time,,1X,1,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,double_chance,full_time,,X2,2,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,1/1,0,4.0,4.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,x/1,1,7.5,7.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,2/1,2,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,1/x,3,12.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,x/x,4,9.0,8.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,1/2,6,14.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,x/2,7,6.5,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,half_full_time,full_time,,2/2,8,3.3,3.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,0,26.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,1,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,2,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,3,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,4,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,5,81.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,6,81.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,7,76.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,8,76.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,9,6.0,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,10,101.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,11,101.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,12,6.0,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,13,5.5,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,14,5.5,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,15,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,16,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,17,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,18,9.5,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,19,9.5,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,first_half,,,20,31.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,0,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,1,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,2,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,3,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,4,13.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,5,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,6,41.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,7,61.0,61.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,8,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,9,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,10,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,11,23.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,12,17.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,13,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,14,46.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,15,61.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,16,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,17,61.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,18,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,19,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,20,76.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,21,41.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,22,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,23,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,24,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,25,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,26,76.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,27,81.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,28,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,29,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,30,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,31,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,32,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,33,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,34,36.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,35,56.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,36,76.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,37,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,38,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,39,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,40,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,41,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,42,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,43,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,44,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,45,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,46,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,47,26.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,48,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,49,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,50,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,51,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,52,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,53,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,54,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,55,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,56,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,57,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,58,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,59,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,60,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,61,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,62,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,63,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,64,12.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,65,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,66,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,67,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,68,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,69,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,70,23.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,71,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,72,23.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,73,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,74,9.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,75,10.0,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,76,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,correct_score,full_time,,,77,34.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,both_teams_to_score,full_time,,yes,0,1.14,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Paddy Power,both_teams_to_score,full_time,,no,1,4.8,4.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,first_half,,home,0,2.8,2.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,first_half,,away,1,2.55,2.63
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,first_half,,draw,2,2.7,2.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,full_time,,home,0,2.55,2.65
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,full_time,,away,1,2.15,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,second_half,,home,0,2.65,2.85
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,second_half,,away,1,2.3,2.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,home_draw_away,second_half,,draw,2,3.2,3.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,draw_no_bet,full_time,,home,0,2.05,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,draw_no_bet,full_time,,away,1,1.7,1.65
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,first_half,0.5,over,0,1.13,1.13
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,first_half,1.5,over,1,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,first_half,1.75,over,2,1.8,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,first_half,0.5,under,3,5.0,5.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,first_half,1.5,under,4,2.1,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,first_half,1.75,under,5,1.87,1.85
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,3.5,over,0,1.45,1.48
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,4.0,over,1,1.62,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,4.25,over,2,1.8,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,4.5,over,3,2.0,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,5.5,over,4,3.0,3.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,3.5,under,5,2.6,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,4.0,under,6,2.1,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,4.25,under,7,1.87,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,4.5,under,8,1.75,1.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,full_time,5.5,under,9,1.35,1.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,second_half,2.5,over,0,1.9,1.95
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,over_under,second_half,2.5,under,1,1.8,1.77
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,asian_handicap,full_time,0.25,home,0,1.77,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,asian_handicap,full_time,-0.25,away,1,1.9,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,european_handicap,full_time,1.0,away,0,1.48,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,european_handicap,full_time,-1.0,home,1,4.33,4.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,european_handicap,full_time,-1.0,,2,4.75,4.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,double_chance,full_time,,12,0,1.15,1.15
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,double_chance,full_time,,1X,1,1.55,1.6
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,double_chance,full_time,,X2,2,1.48,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,1/1,0,4.0,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,x/1,1,7.0,8.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,2/1,2,17.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,x/x,4,8.5,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,1/2,6,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,x/2,7,6.25,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,half_full_time,full_time,,2/2,8,3.4,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,0,31.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,1,56.0,61.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,2,91.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,3,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,4,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,5,29.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,6,91.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,7,81.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,8,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,9,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,10,81.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,11,81.0,71.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,12,5.0,5.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,13,6.25,6.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,14,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,15,6.0,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,16,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,17,10.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,18,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,19,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,20,10.0,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,first_half,,,21,34.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,0,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,1,12.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,2,15.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,3,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,4,12.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,5,26.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,6,34.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,7,56.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,8,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,9,21.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,10,26.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,11,23.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,12,17.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,13,21.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,14,41.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,15,31.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,16,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,17,56.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,18,101.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,19,81.0,61.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,20,41.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,21,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,22,81.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,23,46.0,61.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,24,56.0,71.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,25,76.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,26,91.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,27,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,28,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,29,34.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,30,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,31,71.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,32,76.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,33,91.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,34,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,35,23.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,36,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,37,21.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,38,23.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,39,11.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,40,9.0,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,41,10.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,42,21.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,full_time,,,43,34.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,0,19.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,1,23.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,2,46.0,61.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,3,23.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,4,15.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,5,21.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,6,61.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,7,46.0,61.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,8,61.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,9,101.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,10,91.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,11,56.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,12,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,13,51.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,14,9.0,7.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,15,126.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,16,126.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,17,91.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,18,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,19,7.5,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,20,5.5,5.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,21,7.0,5.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,22,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,23,8.5,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,24,11.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,25,7.5,8.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,26,10.0,8.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,correct_score,second_half,,,27,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,odd_or_even,first_half,,odd,0,1.91,1.91
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,odd_or_even,first_half,,even,1,1.8,1.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,odd_or_even,full_time,,odd,0,1.85,1.85
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,odd_or_even,full_time,,even,1,1.85,1.85
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,odd_or_even,second_half,,odd,0,1.87,1.87
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,odd_or_even,second_half,,even,1,1.83,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,both_teams_to_score,first_half,,yes,0,2.25,2.25
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,both_teams_to_score,first_half,,no,1,1.53,1.53
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,both_teams_to_score,full_time,,yes,0,1.17,1.18
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,both_teams_to_score,full_time,,no,1,4.2,4.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,both_teams_to_score,second_half,,yes,0,1.73,1.77
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,10bet,both_teams_to_score,second_half,,no,1,2.0,1.95
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,first_half,,home,0,2.7,2.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,first_half,,away,1,2.4,2.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,first_half,,draw,2,3.0,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,full_time,,home,0,2.5,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,full_time,,away,1,2.1,2.15
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,second_half,,home,0,2.7,2.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,second_half,,away,1,2.4,2.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,home_draw_away,second_half,,draw,2,3.1,3.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,draw_no_bet,full_time,,home,0,2.0,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,draw_no_bet,full_time,,away,1,1.73,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,0.5,over,0,1.1,1.11
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,1.5,over,1,1.57,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,2.5,over,2,2.5,2.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,3.5,over,3,5.0,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,4.5,over,4,9.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,0.5,under,5,6.5,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,1.5,under,6,2.3,2.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,2.5,under,7,1.5,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,3.5,under,8,1.14,1.12
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,first_half,4.5,under,9,1.05,1.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,1.5,over,0,1.03,1.04
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,2.5,over,1,1.15,1.15
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,3.5,over,2,1.4,1.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,4.5,over,3,1.95,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,5.5,over,4,2.75,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,1.5,under,5,11.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,2.5,under,6,4.75,4.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,3.5,under,7,2.75,2.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,4.5,under,8,1.8,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,full_time,5.5,under,9,1.4,1.36
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,0.5,over,0,1.05,1.06
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,1.5,over,1,1.3,1.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,2.5,over,2,1.95,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,3.5,over,3,3.4,3.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,4.5,over,4,6.0,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,0.5,under,5,9.0,8.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,1.5,under,6,3.4,3.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,2.5,under,7,1.8,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,3.5,under,8,1.3,1.29
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,over_under,second_half,4.5,under,9,1.11,1.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,asian_handicap,full_time,0.5,home,0,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,asian_handicap,full_time,-0.5,away,1,2.15,2.15
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,1.0,home,0,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,1.0,away,1,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-1.0,home,2,4.2,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-1.0,away,3,3.4,3.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,2.0,home,4,1.29,1.29
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,2.0,away,5,1.2,1.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-2.0,home,6,8.0,8.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-2.0,away,7,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,3.0,home,8,1.11,1.11
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,3.0,away,9,1.07,1.07
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-3.0,home,10,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-3.0,away,11,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,4.0,home,12,1.04,1.03
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,4.0,away,13,1.02,1.02
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-4.0,home,14,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-4.0,away,15,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,5.0,home,16,1.01,1.01
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,5.0,away,17,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-5.0,home,18,91.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-5.0,away,19,67.0,71.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,1.0,,20,4.8,4.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-1.0,,21,5.0,5.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,2.0,,22,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-2.0,,23,7.0,7.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,3.0,,24,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-3.0,,25,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,4.0,,26,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-4.0,,27,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,5.0,,28,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,european_handicap,full_time,-5.0,,29,56.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,double_chance,full_time,,12,0,1.2,1.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,double_chance,full_time,,1X,1,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,double_chance,full_time,,X2,2,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,0,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,1,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,2,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,3,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,4,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,5,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,6,46.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,7,51.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,8,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,9,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,10,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,11,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,12,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,13,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,14,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,15,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,16,91.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,17,51.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,18,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,19,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,20,71.0,71.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,21,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,22,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,23,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,24,46.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,25,91.0,91.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,26,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,27,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,28,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,29,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,30,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,31,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,32,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,33,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,34,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,35,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,36,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,37,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,38,151.0,151.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,39,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,40,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,41,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,42,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,43,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,44,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,45,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,correct_score,full_time,,,46,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,both_teams_to_score,full_time,,yes,0,1.17,1.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,William Hill,both_teams_to_score,full_time,,no,1,4.5,4.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,home_draw_away,first_half,,home,0,2.88,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,home_draw_away,first_half,,away,1,2.5,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,home_draw_away,first_half,,draw,2,3.0,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,home_draw_away,full_time,,home,0,2.4,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,home_draw_away,full_time,,away,1,2.05,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,home_draw_away,full_time,,draw,2,3.9,3.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,0.5,over,0,1.1,1.11
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,1.5,over,1,1.53,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,2.5,over,2,2.75,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,3.5,over,3,6.0,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,4.5,over,4,13.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,5.5,over,5,34.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,0.5,under,6,6.5,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,1.5,under,7,2.38,2.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,2.5,under,8,1.4,1.36
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,3.5,under,9,1.11,1.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,4.5,under,10,1.02,1.01
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,first_half,5.5,under,11,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,0.5,over,0,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,1.5,over,1,1.02,1.02
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,2.5,over,2,1.13,1.14
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,3.5,over,3,1.4,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,4.5,over,4,1.91,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,5.5,over,5,3.0,3.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,0.5,under,6,76.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,1.5,under,7,15.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,2.5,under,8,5.5,5.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,3.5,under,9,2.88,2.63
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,4.5,under,10,1.83,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,over_under,full_time,5.5,under,11,1.36,1.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,double_chance,full_time,,12,0,1.2,1.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,double_chance,full_time,,1X,1,1.67,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,double_chance,full_time,,X2,2,1.5,1.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,1/1,0,4.0,4.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,x/1,1,8.0,7.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,2/1,2,19.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,x/x,4,9.5,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,1/2,6,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,x/2,7,7.0,7.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,half_full_time,full_time,,2/2,8,3.25,3.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,0,29.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,1,41.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,2,41.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,3,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,4,29.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,5,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,6,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,7,67.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,8,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,9,6.5,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,10,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,11,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,12,6.5,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,13,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,14,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,15,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,16,12.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,17,19.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,18,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,19,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,first_half,,,20,34.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,0,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,1,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,2,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,3,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,4,15.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,5,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,6,41.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,7,51.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,8,29.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,9,23.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,10,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,11,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,12,19.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,13,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,14,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,15,51.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,16,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,17,51.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,18,126.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,19,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,20,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,21,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,22,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,23,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,24,41.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,25,51.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,26,67.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,27,81.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,28,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,29,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,30,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,31,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,32,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,33,101.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,34,34.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,35,51.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,36,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,37,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,38,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,39,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,40,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,41,126.0,126.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,42,126.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,43,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,44,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,45,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,46,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,47,29.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,48,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,49,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,50,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,51,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,52,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,53,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,54,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,55,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,56,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,57,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,58,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,59,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,60,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,61,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,62,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,63,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,64,13.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,65,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,66,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,67,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,68,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,69,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,70,29.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,71,201.0,201.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,72,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,73,13.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,74,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,75,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,76,23.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,correct_score,full_time,,,77,34.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,both_teams_to_score,full_time,,yes,0,1.17,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Skybet,both_teams_to_score,full_time,,no,1,5.0,4.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,home_draw_away,first_half,,home,0,2.75,2.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,home_draw_away,first_half,,away,1,2.4,2.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,home_draw_away,first_half,,draw,2,2.9,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,home_draw_away,full_time,,home,0,2.4,2.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,home_draw_away,full_time,,away,1,2.1,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,home_draw_away,full_time,,draw,2,4.5,4.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,draw_no_bet,full_time,,home,0,2.0,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,draw_no_bet,full_time,,away,1,1.73,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,0.5,over,0,1.09,1.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,1.5,over,1,1.53,1.55
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,2.5,over,2,2.63,2.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,3.5,over,3,5.5,5.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,0.5,under,4,5.5,5.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,1.5,under,5,2.25,2.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,2.5,under,6,1.38,1.35
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,first_half,3.5,under,7,1.1,1.11
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,2.5,over,0,1.15,1.15
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,3.5,over,1,1.43,1.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,4.5,over,2,2.0,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,5.5,over,3,2.9,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,6.5,over,4,4.75,4.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,2.5,under,5,4.75,4.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,3.5,under,6,2.6,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,4.5,under,7,1.73,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,5.5,under,8,1.35,1.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,over_under,full_time,6.5,under,9,1.15,1.14
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,both_teams_to_score,full_time,,yes,0,1.2,1.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betway,both_teams_to_score,full_time,,no,1,4.0,4.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,first_half,,home,0,2.63,2.7
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,first_half,,away,1,2.4,2.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,first_half,,draw,2,2.8,2.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,full_time,,home,0,2.45,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,full_time,,away,1,2.1,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,second_half,,home,0,2.5,2.6
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,second_half,,away,1,2.25,2.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,home_draw_away,second_half,,draw,2,3.1,3.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,draw_no_bet,first_half,,home,0,1.95,1.95
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,draw_no_bet,first_half,,away,1,1.73,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,draw_no_bet,full_time,,home,0,2.0,2.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,draw_no_bet,full_time,,away,1,1.73,1.73
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,first_half,0.5,over,0,1.11,1.11
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,first_half,1.5,over,1,1.62,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,first_half,2.5,over,2,3.0,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,first_half,0.5,under,3,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,first_half,1.5,under,4,2.2,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,first_half,2.5,under,5,1.36,1.36
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,2.5,over,0,1.14,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,3.5,over,1,1.44,1.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,4.5,over,2,2.0,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,5.5,over,3,3.25,3.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,6.5,over,4,5.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,2.5,under,5,5.0,4.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,3.5,under,6,2.63,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,4.5,under,7,1.73,1.67
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,5.5,under,8,1.33,1.29
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,full_time,6.5,under,9,1.14,1.11
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,second_half,2.5,over,0,1.95,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,over_under,second_half,2.5,under,1,1.73,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,first_half,0.5,home,0,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,first_half,0.5,away,1,1.4,1.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,first_half,-0.5,home,2,2.63,2.63
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,first_half,-0.5,away,3,2.45,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,first_half,1.5,home,4,1.1,1.08
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,first_half,-1.5,away,5,5.5,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,0.5,home,0,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,0.5,away,1,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,-0.5,home,2,2.45,2.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,-0.5,away,3,2.05,2.05
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,1.5,home,4,1.25,1.22
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,1.5,away,5,1.17,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,-1.5,home,6,4.2,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,-1.5,away,7,3.4,3.6
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,2.5,home,8,1.08,1.08
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,asian_handicap,full_time,-2.5,away,9,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,european_handicap,full_time,1.0,home,0,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,european_handicap,full_time,1.0,away,1,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,european_handicap,full_time,-1.0,home,2,4.33,4.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,european_handicap,full_time,-1.0,away,3,3.5,3.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,european_handicap,full_time,1.0,,4,4.2,4.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,european_handicap,full_time,-1.0,,5,4.5,4.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,double_chance,first_half,,12,0,1.33,1.36
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,double_chance,first_half,,1X,1,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,double_chance,first_half,,X2,2,1.4,1.36
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,double_chance,full_time,,12,0,1.18,1.18
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,double_chance,full_time,,1X,1,1.62,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,double_chance,full_time,,X2,2,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,1/1,0,3.75,3.75
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,x/1,1,7.5,7.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,2/1,2,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,1/x,3,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,x/x,4,9.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,1/2,6,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,x/2,7,6.5,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,half_full_time,full_time,,2/2,8,3.2,3.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,0,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,1,41.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,2,81.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,3,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,4,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,5,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,6,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,7,67.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,8,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,9,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,10,6.0,6.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,11,5.5,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,12,5.5,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,13,5.0,5.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,14,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,15,10.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,16,17.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,17,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,18,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,first_half,,,19,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,0,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,1,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,2,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,3,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,4,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,5,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,6,34.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,7,51.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,8,26.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,9,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,10,23.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,11,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,12,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,13,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,14,34.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,15,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,16,67.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,17,41.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,18,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,19,51.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,20,34.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,21,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,22,67.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,23,41.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,24,51.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,25,51.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,26,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,27,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,28,34.0,41.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,29,41.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,30,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,31,67.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,32,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,33,26.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,34,13.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,35,21.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,36,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,37,10.0,10.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,38,10.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,39,10.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,40,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,correct_score,full_time,,,41,29.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,odd_or_even,full_time,,odd,0,1.8,1.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,odd_or_even,full_time,,even,1,1.91,1.91
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,both_teams_to_score,first_half,,yes,0,2.25,2.38
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,both_teams_to_score,first_half,,no,1,1.57,1.53
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,both_teams_to_score,full_time,,yes,0,1.17,1.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,both_teams_to_score,full_time,,no,1,4.5,4.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,both_teams_to_score,second_half,,yes,0,1.75,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Midnite,both_teams_to_score,second_half,,no,1,1.85,1.83
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,home_draw_away,first_half,,home,0,2.8,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,home_draw_away,first_half,,away,1,2.4,2.4
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,home_draw_away,first_half,,draw,2,2.88,2.88
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,home_draw_away,full_time,,home,0,2.5,2.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,home_draw_away,full_time,,away,1,2.1,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,0.5,over,0,1.07,1.08
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,1.5,over,1,1.57,1.6
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,2.5,over,2,2.88,3.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,3.5,over,3,5.5,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,4.5,over,4,11.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,5.5,over,5,21.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,0.5,under,6,7.0,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,1.5,under,7,2.25,2.2
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,2.5,under,8,1.36,1.33
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,3.5,under,9,1.11,1.08
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,4.5,under,10,1.01,1.01
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,first_half,5.5,under,11,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,0.5,over,0,1.0,1.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,1.5,over,1,1.01,1.01
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,2.5,over,2,1.11,1.14
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,3.5,over,3,1.4,1.45
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,4.5,over,4,1.95,2.1
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,5.5,over,5,3.0,3.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,0.5,under,6,34.0,34.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,1.5,under,7,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,2.5,under,8,5.5,4.8
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,3.5,under,9,2.75,2.55
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,4.5,under,10,1.75,1.65
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,over_under,full_time,5.5,under,11,1.33,1.29
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,double_chance,full_time,,12,0,1.17,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,double_chance,full_time,,1X,1,1.67,1.62
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,double_chance,full_time,,X2,2,1.44,1.44
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,1/1,0,4.0,4.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,x/1,1,7.5,7.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,2/1,2,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,1/x,3,12.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,x/x,4,9.0,8.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,1/2,6,14.0,14.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,x/2,7,6.5,6.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,half_full_time,full_time,,2/2,8,3.3,3.3
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,0,26.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,1,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,2,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,3,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,4,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,5,81.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,6,81.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,7,76.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,8,76.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,9,6.0,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,10,101.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,11,101.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,12,6.0,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,13,5.5,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,14,5.5,5.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,15,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,16,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,17,17.0,17.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,18,9.5,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,19,9.5,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,first_half,,,20,31.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,0,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,1,13.0,13.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,2,15.0,15.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,3,12.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,4,13.0,12.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,5,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,6,41.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,7,61.0,61.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,8,23.0,23.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,9,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,10,26.0,29.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,11,23.0,26.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,12,17.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,13,21.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,14,46.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,15,61.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,16,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,17,61.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,18,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,19,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,20,76.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,21,41.0,46.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,22,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,23,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,24,51.0,56.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,25,67.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,26,76.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,27,81.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,28,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,29,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,30,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,31,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,32,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,33,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,34,36.0,51.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,35,56.0,67.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,36,76.0,76.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,37,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,38,81.0,81.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,39,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,40,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,41,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,42,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,43,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,44,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,45,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,46,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,47,26.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,48,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,49,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,50,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,51,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,52,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,53,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,54,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,55,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,56,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,57,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,58,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,59,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,60,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,61,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,62,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,63,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,64,12.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,65,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,66,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,67,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,68,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,69,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,70,23.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,71,101.0,101.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,72,23.0,21.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,73,11.0,11.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,74,9.0,9.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,75,10.0,9.5
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,76,19.0,19.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,correct_score,full_time,,,77,34.0,31.0
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,both_teams_to_score,full_time,,yes,0,1.14,1.17
+ENG_20261208T1300_wigan_vs_peterborough,0WeHL5pC,Betfair,both_teams_to_score,full_time,,no,1,4.8,4.5

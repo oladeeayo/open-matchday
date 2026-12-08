@@ -1,3 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-14,2026-12-07,20:45,Fiorentina,Cagliari,ITA_20261207T1945_fiorentina_vs_cagliari,0.5735,1.75,Betano.co.uk,+0.0035,no
-14,2026-12-07,18:30,Venezia,Sassuolo,ITA_20261207T1730_venezia_vs_sassuolo,0.4884,1.91,bet365,-0.0671,no
+15,2026-12-14,20:45,Juventus,Monza,ITA_20261214T1945_juventus_vs_monza,0.6674,1.73,bet365,+0.1546,yes
+15,2026-12-14,18:30,Atalanta,Genoa,ITA_20261214T1730_atalanta_vs_genoa,0.6472,1.70,Coral,+0.1003,yes
+15,2026-12-13,20:45,Napoli,Milan,ITA_20261213T1945_napoli_vs_ac-milan,0.3991,1.80,Betano.co.uk,-0.2817,no
+15,2026-12-13,18:00,Parma,Fiorentina,ITA_20261213T1700_parma_vs_fiorentina,0.5821,1.73,Unibetuk,+0.0071,no
+15,2026-12-13,15:00,Internazionale,Torino,ITA_20261213T1400_inter_vs_torino,0.6463,1.40,bet365,-0.0952,yes
+15,2026-12-13,12:30,Lazio,Roma,ITA_20261213T1130_lazio_vs_as-roma,0.6376,1.62,bet365,+0.0329,yes
+15,2026-12-12,20:45,Como,Bologna,ITA_20261212T1945_como_vs_bologna,0.2742,1.80,bet365,-0.5065,no
+15,2026-12-12,18:00,Lecce,Sassuolo,ITA_20261212T1700_lecce_vs_sassuolo,0.6273,1.80,bet365,+0.1292,yes
+15,2026-12-12,15:00,Cagliari,Venezia,ITA_20261212T1400_cagliari_vs_venezia,0.2827,2.00,bet365,-0.4346,no
+15,2026-12-11,20:45,Udinese,Frosinone,ITA_20261211T1945_udinese_vs_frosinone,0.6137,1.52,Unibetuk,-0.0672,yes

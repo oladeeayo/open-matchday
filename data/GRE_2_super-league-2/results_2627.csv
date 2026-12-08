@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-09-07,14:00,Marko,Panserraikos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-07,15:00,Athens Kallithea,Niki Volos,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-07,15:30,Ellas Syrou,Kalamaria,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-09,14:00,PAOK B,Olympiacos Piraeus B,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-09-12,14:00,Marko,Athens Kallithea,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-09-12,16:00,AEL Larissa,Zakynthos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-09-13,14:00,Niki Volos,Olympiacos Piraeus B,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,3 +101,5 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-06,13:00,Zakynthos,Olympiacos Piraeus B,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,13:45,AEL Larissa,Panionios,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,14:00,Panserraikos,PAOK B,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-12-07,14:00,Chrisoupolis,Kalamaria,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-12-07,14:00,Pyrgos,Athens Kallithea,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway

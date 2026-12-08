@@ -1,2 +1,10 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-14,2026-12-07,18:00,Kasimpasa,Göztepe,TUR_20261207T1700_kasimpasa_vs_goztepe,0.6424,1.80,10bet,+0.1564,yes
+15,2026-12-14,18:00,Gaziantep,Besiktas,TUR_20261214T1700_gaziantep_vs_besiktas,0.5634,1.48,Unibetuk,-0.1662,no
+15,2026-12-13,17:00,Fenerbahçe,Trabzonspor,TUR_20261213T1600_fenerbahce_vs_trabzonspor,0.6383,1.50,bet365,-0.0425,yes
+15,2026-12-13,14:00,Çaykur Rizespor,Istanbul Basaksehir,TUR_20261213T1300_rizespor_vs_basaksehir,0.6376,1.48,10bet,-0.0564,yes
+15,2026-12-13,14:00,Göztepe,Konyaspor,TUR_20261213T1300_goztepe_vs_konyaspor,0.3971,1.95,bet365,-0.2256,no
+15,2026-12-13,11:30,Kocaelispor,Gençlerbirligi,TUR_20261213T1030_kocaelispor_vs_genclerbirligi,0.4782,1.95,bet365,-0.0674,no
+15,2026-12-12,17:00,Eyüpspor,Galatasaray,TUR_20261212T1600_eyupspor_vs_galatasaray,0.6221,1.33,bet365,-0.1727,yes
+15,2026-12-12,14:00,Alanyaspor,Samsunspor,TUR_20261212T1300_alanyaspor_vs_samsunspor,0.5398,1.91,Skybet,+0.0310,no
+15,2026-12-12,11:30,Erzurumspor,Kasimpasa,TUR_20261212T1030_erzurumspor-fk_vs_kasimpasa,0.4427,2.05,bet365,-0.0925,no
+15,2026-12-11,18:00,Çorum,Amedspor,TUR_20261211T1700_corum-fk_vs_amedspor,0.6241,1.75,Betway,+0.0921,yes
