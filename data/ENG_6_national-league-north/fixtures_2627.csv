@@ -1,14 +1,4 @@
 gw,date,time,home,away
-21,2026-12-08,20:45,Bedford,Oxford City
-21,2026-12-08,20:45,Brackley Town,AFC Telford
-21,2026-12-08,20:45,Harborough,King’s Lynn
-21,2026-12-08,20:45,Hednesford,Merthyr Town
-21,2026-12-08,20:45,Hereford,Buxton
-21,2026-12-08,20:45,Macclesfield,Marine
-21,2026-12-08,20:45,South Shields,Scarborough
-21,2026-12-08,20:45,Spalding United,Radcliffe
-21,2026-12-08,20:45,Spennymoor,Morecambe
-21,2026-12-08,20:45,Worksop,Darlington
 21,2026-12-12,16:00,Chester,Chorley
 35,2026-12-12,16:00,Hereford,Harborough
 16,2026-12-12,16:00,Macclesfield,Worksop
@@ -25,7 +15,7 @@ gw,date,time,home,away
 22,2026-12-19,16:00,Radcliffe,Macclesfield
 22,2026-12-19,16:00,Scarborough,Hednesford
 23,2026-12-26,13:30,Hebburn Town,South Shields
-23,2026-12-26,16:00,Brackley Town,Oxford City
+23,2026-12-26,14:00,Brackley Town,Oxford City
 23,2026-12-26,16:00,Chester,AFC Telford
 23,2026-12-26,16:00,Chorley,Morecambe
 23,2026-12-26,16:00,Darlington,Scarborough
@@ -72,6 +62,7 @@ gw,date,time,home,away
 26,2027-01-09,16:00,Marine,Scarborough
 26,2027-01-09,16:00,Radcliffe,Southport
 26,2027-01-09,16:00,Worksop,Buxton
+14,2027-01-12,20:45,Southport,Macclesfield
 27,2027-01-16,16:00,AFC Telford,Harborough
 27,2027-01-16,16:00,Bedford,Spalding United
 27,2027-01-16,16:00,Brackley Town,Morecambe

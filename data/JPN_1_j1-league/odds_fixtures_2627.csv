@@ -1,11 +1,13 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-34,2026-12-13,07:00,Urawa Red Diamonds,Kawasaki Frontale,JPN_20261213T0600_urawa-reds_vs_kawasaki-frontale,vyU2F0as,2026-12-13T06:00:00Z,17,2.38,3.6,2.82,1.5,1.58,Unibetuk,2026-12-08T10:31:02Z
-34,2026-12-13,07:00,Nagoya Grampus,Mito Hollyhock,JPN_20261213T0600_nagoya-grampus_vs_mito,QBYQ9dTI,2026-12-13T06:00:00Z,17,1.75,3.75,4.6,1.8,1.9,bet365,2026-12-08T10:31:02Z
-34,2026-12-13,07:00,Avispa Fukuoka,FC Tokyo,JPN_20261213T0600_avispa-fukuoka_vs_fc-tokyo,SYsHTjKi,2026-12-13T06:00:00Z,17,7.1,4.2,1.48,2.15,1.95,Talksportbet,2026-12-08T10:31:02Z
-34,2026-12-13,06:00,Sanfrecce Hiroshima,Kashima Antlers,JPN_20261213T0500_sanfrecce-hiroshima_vs_kashima-antlers,0SkV5mSp,2026-12-13T05:00:00Z,17,2.05,3.6,3.45,1.62,1.7,10bet,2026-12-08T10:31:02Z
-34,2026-12-13,06:00,Fagiano Okayama,Kashiwa Reysol,JPN_20261213T0500_okayama_vs_kashiwa-reysol,4rk0B94N,2026-12-13T05:00:00Z,17,4.2,3.75,1.84,1.8,1.85,bet365,2026-12-08T10:31:02Z
-34,2026-12-13,06:00,Kyoto Sanga,JEF United Ichihara-Chiba,JPN_20261213T0500_kyoto_vs_chiba,GvpxHDzn,2026-12-13T05:00:00Z,17,2.05,3.4,3.6,1.75,1.91,William Hill,2026-12-08T10:31:02Z
-34,2026-12-13,05:00,Yokohama F. Marinos,V-Varen Nagasaki,JPN_20261213T0400_yokohama-f-marinos_vs_v-varen-nagasaki,ClSADvUg,2026-12-13T04:00:00Z,17,1.73,4.0,4.5,1.73,1.7,BetVictor,2026-12-08T10:31:02Z
-34,2026-12-12,08:00,Gamba Osaka,Tokyo Verdy 1969,JPN_20261212T0700_gamba-osaka_vs_verdy,O4mpFi5b,2026-12-12T07:00:00Z,19,1.7,3.8,5.0,2.0,1.95,Parimatch.uk,2026-12-08T10:31:02Z
-34,2026-12-12,06:00,Shimizu S-Pulse,Vissel Kobe,JPN_20261212T0500_shimizu-s-pulse_vs_vissel-kobe,KEVIBIb6,2026-12-12T05:00:00Z,19,3.8,3.4,2.05,1.95,2.1,10bet,2026-12-08T10:31:02Z
-34,2026-12-12,06:00,Cerezo Osaka,Machida Zelvia,JPN_20261212T0500_cerezo-osaka_vs_machida-zelvia,WUjhDVZA,2026-12-12T05:00:00Z,19,3.7,3.5,1.98,1.8,1.9,bet365,2026-12-08T10:31:02Z
+35,2026-12-16,11:00,Kashima Antlers,Machida Zelvia,JPN_20261216T1000_kashima-antlers_vs_machida-zelvia,nRKzsnxI,2026-12-16T10:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
+35,2026-12-16,11:00,Gamba Osaka,Kashiwa Reysol,JPN_20261216T1000_gamba-osaka_vs_kashiwa-reysol,pG3haTin,2026-12-16T10:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
+34,2026-12-13,07:00,Urawa Red Diamonds,Kawasaki Frontale,JPN_20261213T0600_urawa-reds_vs_kawasaki-frontale,vyU2F0as,2026-12-13T06:00:00Z,19,2.35,3.7,2.8,1.5,1.58,Unibetuk,2026-12-09T10:32:17Z
+34,2026-12-13,07:00,Nagoya Grampus,Mito Hollyhock,JPN_20261213T0600_nagoya-grampus_vs_mito,QBYQ9dTI,2026-12-13T06:00:00Z,19,1.75,3.75,4.55,1.8,1.9,bet365,2026-12-09T10:32:17Z
+34,2026-12-13,07:00,Avispa Fukuoka,FC Tokyo,JPN_20261213T0600_avispa-fukuoka_vs_fc-tokyo,SYsHTjKi,2026-12-13T06:00:00Z,19,7.0,4.2,1.48,2.15,1.95,Talksportbet,2026-12-09T10:32:17Z
+34,2026-12-13,06:00,Sanfrecce Hiroshima,Kashima Antlers,JPN_20261213T0500_sanfrecce-hiroshima_vs_kashima-antlers,0SkV5mSp,2026-12-13T05:00:00Z,19,2.05,3.6,3.45,1.62,1.7,10bet,2026-12-09T10:32:17Z
+34,2026-12-13,06:00,Fagiano Okayama,Kashiwa Reysol,JPN_20261213T0500_okayama_vs_kashiwa-reysol,4rk0B94N,2026-12-13T05:00:00Z,19,4.0,3.75,1.84,1.8,1.85,bet365,2026-12-09T10:32:17Z
+34,2026-12-13,06:00,Kyoto Sanga,JEF United Ichihara-Chiba,JPN_20261213T0500_kyoto_vs_chiba,GvpxHDzn,2026-12-13T05:00:00Z,19,2.08,3.4,3.5,1.75,1.91,William Hill,2026-12-09T10:32:17Z
+34,2026-12-13,05:00,Yokohama F. Marinos,V-Varen Nagasaki,JPN_20261213T0400_yokohama-f-marinos_vs_v-varen-nagasaki,ClSADvUg,2026-12-13T04:00:00Z,19,1.73,4.0,4.5,1.73,1.7,Unibetuk,2026-12-09T10:32:17Z
+34,2026-12-12,08:00,Gamba Osaka,Tokyo Verdy 1969,JPN_20261212T0700_gamba-osaka_vs_verdy,O4mpFi5b,2026-12-12T07:00:00Z,20,1.7,3.9,4.8,2.0,2.0,Betfair,2026-12-09T10:32:17Z
+34,2026-12-12,06:00,Shimizu S-Pulse,Vissel Kobe,JPN_20261212T0500_shimizu-s-pulse_vs_vissel-kobe,KEVIBIb6,2026-12-12T05:00:00Z,20,3.5,3.35,2.1,1.95,2.1,Paddy Power,2026-12-09T10:32:17Z
+34,2026-12-12,06:00,Cerezo Osaka,Machida Zelvia,JPN_20261212T0500_cerezo-osaka_vs_machida-zelvia,WUjhDVZA,2026-12-12T05:00:00Z,20,3.75,3.5,1.98,1.8,1.9,bet365,2026-12-09T10:32:17Z
