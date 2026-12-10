@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-09T10:32:03Z",
+  "generated_utc": "2026-12-10T13:53:13Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -26,15 +26,15 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_cross_source_dupes": 0,
-      "dropped_overshoot": 0,
+      "dropped_overshoot": 1,
       "corners": 0,
-      "results": 151,
-      "fixtures": 229,
+      "results": 152,
+      "fixtures": 228,
       "errors": [],
       "warnings": [
         "fotmob corners: fotmob blocked earlier in this run; using cache"
       ],
-      "latest": "2026-12-07"
+      "latest": "2026-12-09"
     },
     {
       "league": "Bundesliga",
@@ -100,11 +100,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 99,
-      "fixtures": 45,
+      "results": 108,
+      "fixtures": 36,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "UEFA Europa League",
@@ -324,13 +324,13 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 236,
-      "fixtures": 316,
+      "results": 240,
+      "fixtures": 312,
       "errors": [],
       "warnings": [
         "fotmob corners: fotmob blocked earlier in this run; using cache"
       ],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "EFL League One",
@@ -378,11 +378,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 251,
-      "fixtures": 301,
+      "results": 255,
+      "fixtures": 297,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "National League North",
@@ -836,11 +836,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 111,
-      "fixtures": 89,
+      "results": 112,
+      "fixtures": 88,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-05"
+      "latest": "2026-12-09"
     },
     {
       "league": "Cymru North",
@@ -917,10 +917,10 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "results": 105,
-      "fixtures": 111,
+      "fixtures": 110,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-07"
+      "latest": "2026-12-09"
     },
     {
       "league": "Cyprus League",
@@ -1012,11 +1012,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 184,
-      "fixtures": 267,
+      "results": 187,
+      "fixtures": 264,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-07"
+      "latest": "2026-12-09"
     },
     {
       "league": "Serie B",
@@ -1028,11 +1028,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 155,
-      "fixtures": 225,
+      "results": 160,
+      "fixtures": 220,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "Ligue 2",
@@ -1268,11 +1268,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 414,
-      "fixtures": 2,
+      "results": 416,
+      "fixtures": 0,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-09"
+      "latest": "2026-12-10"
     },
     {
       "league": "Primera División",
@@ -1300,11 +1300,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 87,
-      "fixtures": 153,
+      "results": 88,
+      "fixtures": 152,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "Indian Super League",
@@ -1316,11 +1316,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 45,
-      "fixtures": 111,
+      "results": 48,
+      "fixtures": 108,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-06"
+      "latest": "2026-12-10"
     },
     {
       "league": "League of Ireland Premier Division",
@@ -1428,11 +1428,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 107,
+      "results": 108,
       "fixtures": 111,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-07"
+      "latest": "2026-12-10"
     },
     {
       "league": "Liga Portugal 2",
@@ -1476,11 +1476,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 94,
-      "fixtures": 96,
+      "results": 96,
+      "fixtures": 94,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-08"
+      "latest": "2026-12-09"
     },
     {
       "league": "Botola Pro",
@@ -1492,11 +1492,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 63,
-      "fixtures": 9,
+      "results": 64,
+      "fixtures": 8,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-06"
+      "latest": "2026-12-09"
     },
     {
       "league": "K League 1",
@@ -1508,11 +1508,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 105,
+      "results": 106,
       "fixtures": 1,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-06"
+      "latest": "2026-12-09"
     },
     {
       "league": "Thai League 1",
@@ -1540,7 +1540,7 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 104,
+      "results": 106,
       "fixtures": 106,
       "errors": [],
       "warnings": [],

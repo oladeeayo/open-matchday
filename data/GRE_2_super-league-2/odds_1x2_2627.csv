@@ -1,8 +1,12 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
 GRE_20261214T1300_karditsa_vs_chrisoupolis,OxyTiMc4,Unibetuk,1.9,3.1,4.0,1.9,3.1,4.0
-GRE_20261213T1300_olympiacos-piraeus_vs_pyrgos,djZzj0SG,Unibetuk,2.1,3.25,3.1,2.1,3.25,3.1
-GRE_20261213T1300_athens-kallithea_vs_paok,IuYKgrTi,Unibetuk,1.4,4.25,7.0,1.4,4.0,7.0
+GRE_20261213T1300_olympiacos-piraeus_vs_pyrgos,djZzj0SG,Unibetuk,2.1,3.4,3.1,2.1,3.25,3.1
+GRE_20261213T1300_athens-kallithea_vs_paok,IuYKgrTi,Unibetuk,1.42,4.25,7.0,1.4,4.0,7.0
 GRE_20261213T1245_panionios_vs_ellas-syrou,nwiewNrB,Unibetuk,1.7,3.4,4.75,1.7,3.4,4.75
 GRE_20261213T1030_apollon-kalamaria_vs_ael-larissa,jZuZVvyo,Unibetuk,6.5,4.0,1.42,6.5,4.0,1.42
-GRE_20261212T1300_panserraikos_vs_niki-volos,f3f3y1DN,Unibetuk,1.9,3.25,3.75,1.9,3.25,3.75
-GRE_20261212T1245_asteras-tripolis_vs_marko,EBwluqEb,Unibetuk,4.35,3.4,1.73,4.35,3.4,1.73
+GRE_20261212T1300_panserraikos_vs_niki-volos,f3f3y1DN,Unibetuk,1.93,3.25,3.75,1.9,3.25,3.75
+GRE_20261212T1300_panserraikos_vs_niki-volos,f3f3y1DN,Coral,1.91,3.2,3.5,1.91,3.2,3.5
+GRE_20261212T1300_panserraikos_vs_niki-volos,f3f3y1DN,Ladbrokes,1.91,3.2,3.5,1.91,3.2,3.5
+GRE_20261212T1245_asteras-tripolis_vs_marko,EBwluqEb,Unibetuk,4.35,3.4,1.75,4.35,3.4,1.73
+GRE_20261212T1245_asteras-tripolis_vs_marko,EBwluqEb,Ladbrokes,4.0,3.4,1.75,4.0,3.4,1.75
+GRE_20261212T1245_asteras-tripolis_vs_marko,EBwluqEb,Coral,4.0,3.4,1.75,4.0,3.4,1.75

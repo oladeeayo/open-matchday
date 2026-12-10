@@ -1,17 +1,15 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-11,2026-12-16,19:00,Enppi,El Gaish,EGY_20261216T1800_enppi_vs_el-gaish,dfBjw0y1,2026-12-16T18:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-16,19:00,Al Masry,Ghazl El Mahallah,EGY_20261216T1800_al-masry_vs_ghazl-el-mahallah,4KEbyv6D,2026-12-16T18:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-16,16:00,Arab Contractors,Modern Sport,EGY_20261216T1500_arab-contractors-al-mokawloon_vs_modern-sport,AwDruM6l,2026-12-16T15:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-15,19:00,Wadi Degla,Ceramica Cleopatra,EGY_20261215T1800_wadi-degla_vs_ceramica-cleopatra,E7RCprqR,2026-12-15T18:00:00Z,6,2.88,2.9,2.7,1.91,2.4,Betfair,2026-12-09T10:32:17Z
-11,2026-12-15,19:00,Al Qanah,Al Ittihad,EGY_20261215T1800_al-qanah_vs_al-ittihad-alexandria,6sO4n4EE,2026-12-15T18:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-15,16:00,El Gouna,Abu Qir Semad,EGY_20261215T1500_el-gouna_vs_abu-qir-semad,6NXAQMie,2026-12-15T15:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-14,19:00,Pyramids,National Bank Egypt,EGY_20261214T1800_pyramids_vs_national-bank-egypt,UsvXX4aL,2026-12-14T18:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-14,19:00,Al Ahly,Asyut Petroleum,EGY_20261214T1800_al-ahly_vs_asyut-petroleum,vyWIO0M7,2026-12-14T18:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-14,16:00,ZED,Petrojet,EGY_20261214T1500_zed-fc_vs_petrojet,0QU2SrNr,2026-12-14T15:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-11,2026-12-14,16:00,Smouha,Zamalek,EGY_20261214T1500_smouha_vs_zamalek,dUuPZQU8,2026-12-14T15:00:00Z,0,,,,,,,2026-12-09T10:32:17Z
-10,2026-12-10,19:00,Ghazl El Mahallah,Al Ahly,EGY_20261210T1800_ghazl-el-mahallah_vs_al-ahly,ddzWDq8k,2026-12-10T18:00:00Z,18,6.25,3.9,1.55,2.38,2.25,Betfair,2026-12-09T10:32:17Z
-10,2026-12-10,19:00,Abu Qir Semad,Smouha,EGY_20261210T1800_abu-qir-semad_vs_smouha,UNmwCNx2,2026-12-10T18:00:00Z,14,4.1,2.9,2.15,2.45,3.1,Betfair,2026-12-09T10:32:17Z
-10,2026-12-10,16:00,Petrojet,Pyramids,EGY_20261210T1500_petrojet_vs_pyramids,htebapgd,2026-12-10T15:00:00Z,18,8.6,4.5,1.4,2.1,1.87,Betfair,2026-12-09T10:32:17Z
-10,2026-12-10,16:00,Asyut Petroleum,ZED,EGY_20261210T1500_asyut-petroleum_vs_zed-fc,0Ql0J5pS,2026-12-10T15:00:00Z,18,4.5,3.25,1.9,2.15,2.45,Betfair,2026-12-09T10:32:17Z
-10,2026-12-09,19:00,Zamalek,Al Masry,EGY_20261209T1800_zamalek_vs_al-masry,pzrpNmo3,2026-12-09T18:00:00Z,18,2.3,3.1,3.4,1.95,2.3,Betfair,2026-12-09T10:32:17Z
-10,2026-12-09,19:00,Modern Sport,Al Qanah,EGY_20261209T1800_modern-sport_vs_al-qanah,h0ohLRFF,2026-12-09T18:00:00Z,18,2.3,3.0,3.5,2.05,2.55,Paddy Power,2026-12-09T10:32:17Z
+11,2026-12-16,19:00,Enppi,El Gaish,EGY_20261216T1800_enppi_vs_el-gaish,dfBjw0y1,2026-12-16T18:00:00Z,6,2.88,2.7,2.88,2.2,3.0,Skybet,2026-12-10T13:53:37Z
+11,2026-12-16,19:00,Al Masry,Ghazl El Mahallah,EGY_20261216T1800_al-masry_vs_ghazl-el-mahallah,4KEbyv6D,2026-12-16T18:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
+11,2026-12-16,16:00,Arab Contractors,Modern Sport,EGY_20261216T1500_arab-contractors-al-mokawloon_vs_modern-sport,AwDruM6l,2026-12-16T15:00:00Z,6,2.7,2.63,3.1,2.25,3.0,Skybet,2026-12-10T13:53:37Z
+11,2026-12-15,19:00,Wadi Degla,Ceramica Cleopatra,EGY_20261215T1800_wadi-degla_vs_ceramica-cleopatra,E7RCprqR,2026-12-15T18:00:00Z,7,2.8,3.1,2.55,2.0,2.38,Skybet,2026-12-10T13:53:37Z
+11,2026-12-15,19:00,Al Qanah,Al Ittihad,EGY_20261215T1800_al-qanah_vs_al-ittihad-alexandria,6sO4n4EE,2026-12-15T18:00:00Z,4,2.9,2.75,2.7,2.1,2.75,Skybet,2026-12-10T13:53:37Z
+11,2026-12-15,16:00,El Gouna,Abu Qir Semad,EGY_20261215T1500_el-gouna_vs_abu-qir-semad,6NXAQMie,2026-12-15T15:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
+11,2026-12-14,19:00,Pyramids,National Bank Egypt,EGY_20261214T1800_pyramids_vs_national-bank-egypt,UsvXX4aL,2026-12-14T18:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
+11,2026-12-14,19:00,Al Ahly,Asyut Petroleum,EGY_20261214T1800_al-ahly_vs_asyut-petroleum,vyWIO0M7,2026-12-14T18:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
+11,2026-12-14,16:00,ZED,Petrojet,EGY_20261214T1500_zed-fc_vs_petrojet,0QU2SrNr,2026-12-14T15:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
+11,2026-12-14,16:00,Smouha,Zamalek,EGY_20261214T1500_smouha_vs_zamalek,dUuPZQU8,2026-12-14T15:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
+10,2026-12-10,19:00,Ghazl El Mahallah,Al Ahly,EGY_20261210T1800_ghazl-el-mahallah_vs_al-ahly,ddzWDq8k,2026-12-10T18:00:00Z,19,9.0,4.33,1.4,2.45,2.15,Betfair,2026-12-10T13:53:37Z
+10,2026-12-10,19:00,Abu Qir Semad,Smouha,EGY_20261210T1800_abu-qir-semad_vs_smouha,UNmwCNx2,2026-12-10T18:00:00Z,15,4.0,2.85,2.2,2.38,3.1,Betfair,2026-12-10T13:53:37Z
+10,2026-12-10,16:00,Petrojet,Pyramids,EGY_20261210T1500_petrojet_vs_pyramids,htebapgd,2026-12-10T15:00:00Z,19,9.0,4.5,1.4,2.1,1.8,Midnite,2026-12-10T13:53:37Z
+10,2026-12-10,16:00,Asyut Petroleum,ZED,EGY_20261210T1500_asyut-petroleum_vs_zed-fc,0Ql0J5pS,2026-12-10T15:00:00Z,19,7.0,3.3,1.62,3.0,3.2,Paddy Power,2026-12-10T13:53:37Z

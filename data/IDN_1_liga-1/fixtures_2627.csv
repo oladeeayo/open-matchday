@@ -1,7 +1,4 @@
 gw,date,time,home,away
-13,2026-12-09,13:00,FC Bhayangkara,Garudayaksa
-13,2026-12-09,13:00,Persebaya,Dewa United
-13,2026-12-10,13:00,Persijap Jepara,Persita
 14,2026-12-12,09:30,Madura United,Isenmulang Kalteng
 14,2026-12-12,13:00,Persija Jakarta,Bali United
 14,2026-12-13,09:30,Java United,PSM Makassar
@@ -18,8 +15,8 @@ gw,date,time,home,away
 15,2026-12-18,09:30,Persik Kediri,Java United
 15,2026-12-18,13:00,Bali United,PSIM Yogyakarta
 15,2026-12-18,13:00,Persita,Persebaya
+15,2026-12-20,09:30,Arema FC,Persib Bandung
 15,2026-12-20,09:30,FC Bhayangkara,Borneo
-15,2026-12-20,13:00,Arema FC,Persib Bandung
 16,2026-12-21,09:30,Isenmulang Kalteng,PSM Makassar
 16,2026-12-22,09:30,Dewa United,Bali United
 16,2026-12-22,09:30,Java United,PSS Sleman
@@ -105,3 +102,6 @@ gw,date,time,home,away
 25,2027-03-19,09:30,Persita,Persik Kediri
 25,2027-03-19,13:00,Dewa United,PSM Makassar
 25,2027-03-19,13:00,Persijap Jepara,PSIM Yogyakarta
+25,2027-03-20,09:30,Persebaya,Bali United
+25,2027-03-20,13:00,Garudayaksa,Persija Jakarta
+25,2027-03-20,13:00,PSS Sleman,Isenmulang Kalteng
