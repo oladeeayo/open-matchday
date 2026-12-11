@@ -1,10 +1,10 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-16,2026-12-14,21:00,RCD Espanyol de Barcelona,Celta,ESP_20261214T2000_espanyol_vs_celta-vigo,0.2403,2.10,Midnite,-0.4954,no
-16,2026-12-13,21:00,Real Madrid,CA Osasuna,ESP_20261213T2000_real-madrid_vs_osasuna,0.7671,1.30,BetMGM.uk,-0.0028,yes
-16,2026-12-13,18:30,Real Sociedad,Getafe CF,ESP_20261213T1730_real-sociedad_vs_getafe,0.3792,1.80,10bet,-0.3174,no
+16,2026-12-14,21:00,RCD Espanyol de Barcelona,Celta,ESP_20261214T2000_espanyol_vs_celta-vigo,0.2403,2.10,10bet,-0.4954,no
+16,2026-12-13,21:00,Real Madrid,CA Osasuna,ESP_20261213T2000_real-madrid_vs_osasuna,0.7671,1.30,bet365,-0.0028,yes
+16,2026-12-13,18:30,Real Sociedad,Getafe CF,ESP_20261213T1730_real-sociedad_vs_getafe,0.3792,1.80,bet365,-0.3174,no
 16,2026-12-13,16:15,RC Deportivo,Athletic Club,ESP_20261213T1515_dep-a-coruna_vs_ath-bilbao,0.5829,1.93,Unibetuk,+0.1250,no
-16,2026-12-13,14:00,Atlético de Madrid,Valencia CF,ESP_20261213T1300_atl-madrid_vs_valencia,0.5578,1.67,Unibetuk,-0.0684,no
-16,2026-12-12,18:30,Málaga CF,FC Barcelona,ESP_20261212T1730_malaga_vs_barcelona,0.8424,1.22,Unibetuk,+0.0277,yes
+16,2026-12-13,14:00,Atlético de Madrid,Valencia CF,ESP_20261213T1300_atl-madrid_vs_valencia,0.5578,1.67,bet365,-0.0684,no
+16,2026-12-12,18:30,Málaga CF,FC Barcelona,ESP_20261212T1730_malaga_vs_barcelona,0.8424,1.22,Ladbrokes,+0.0277,yes
 16,2026-12-12,16:15,Villarreal CF,Rayo Vallecano,ESP_20261212T1515_villarreal_vs_rayo-vallecano,0.5389,1.58,Unibetuk,-0.1486,no
-16,2026-12-12,14:00,Levante UD,Deportivo Alavés,ESP_20261212T1300_levante_vs_alaves,0.6607,1.91,bet365,+0.2620,yes
-16,2026-12-11,21:00,Elche CF,Sevilla FC,ESP_20261211T2000_elche_vs_sevilla,0.7060,1.91,Skybet,+0.3484,yes
+16,2026-12-12,14:00,Levante UD,Deportivo Alavés,ESP_20261212T1300_levante_vs_alaves,0.6607,1.93,Unibetuk,+0.2752,yes
+16,2026-12-11,21:00,Elche CF,Sevilla FC,ESP_20261211T2000_elche_vs_sevilla,0.7060,2.00,SpreadEX,+0.4120,yes

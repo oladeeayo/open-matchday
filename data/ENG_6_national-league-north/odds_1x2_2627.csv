@@ -1,20 +1,29 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,William Hill,1.91,3.5,3.4,1.91,3.4,3.4
-ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,bet365,1.83,3.7,3.3,1.73,3.8,3.6
 ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,Unibetuk,1.84,3.75,3.4,1.73,3.9,3.6
-ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,Betfred,1.83,3.6,3.4,1.7,3.75,3.75
-ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,Betway,1.85,3.8,3.25,1.75,4.0,3.5
-ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,William Hill,1.62,3.9,4.5,1.65,3.6,4.4
-ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,Unibetuk,1.58,4.0,4.5,1.73,3.75,3.75
-ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,bet365,1.57,4.0,4.33,1.73,3.7,3.75
+ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,Betway,1.88,3.8,3.3,1.75,4.0,3.5
+ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,SpreadEX,1.87,3.7,3.3,1.87,3.7,3.3
+ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,bet365,1.83,3.7,3.3,1.73,3.8,3.6
+ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,Betfred,1.83,3.6,3.3,1.7,3.75,3.75
+ENG_20261212T1500_macclesfield_vs_worksop,djaVd1Lr,William Hill,1.91,3.5,3.4,1.91,3.4,3.4
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,SpreadEX,1.62,3.9,4.2,1.57,4.0,4.4
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,BetVictor,1.55,4.0,4.4,1.55,4.0,4.5
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,bet365,1.55,4.1,4.5,1.73,3.7,3.75
 ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,Betfred,1.57,4.0,4.33,1.8,3.6,3.5
 ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,Betway,1.62,4.0,4.2,1.75,3.8,3.6
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,Unibetuk,1.54,4.0,4.5,1.73,3.75,3.75
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,William Hill,1.62,3.9,4.5,1.65,3.6,4.4
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,10bet,1.62,3.95,4.4,1.62,3.95,4.4
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,Parimatch.uk,1.55,4.0,4.4,1.55,4.0,4.5
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,Betano.co.uk,1.55,4.0,4.4,1.55,4.0,4.5
+ENG_20261212T1500_hereford_vs_harborough,hzIsKjZi,Talksportbet,1.55,4.0,4.4,1.55,4.0,4.5
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Betfred,1.62,3.6,4.33,1.62,3.6,4.33
 ENG_20261212T1500_chester_vs_chorley,6crrEZEN,bet365,1.65,3.7,4.2,1.65,3.7,4.2
-ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Unibetuk,1.65,3.75,4.25,1.65,3.75,4.25
-ENG_20261212T1500_chester_vs_chorley,6crrEZEN,William Hill,1.7,3.5,4.33,1.7,3.5,4.33
-ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Betway,1.67,3.8,4.0,1.67,3.8,4.0
-ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Betano.co.uk,1.65,3.6,4.33,1.65,3.6,4.33
-ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Betfred,1.62,3.75,4.33,1.62,3.6,4.33
 ENG_20261212T1500_chester_vs_chorley,6crrEZEN,BetVictor,1.65,3.6,4.33,1.65,3.6,4.33
-ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Talksportbet,1.65,3.6,4.33,1.65,3.6,4.33
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Betway,1.67,3.8,4.2,1.67,3.8,4.0
 ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Parimatch.uk,1.65,3.6,4.33,1.65,3.6,4.33
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,William Hill,1.7,3.5,4.33,1.7,3.5,4.33
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Unibetuk,1.65,3.75,4.25,1.65,3.75,4.25
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Betano.co.uk,1.65,3.6,4.33,1.65,3.6,4.33
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,10bet,1.68,3.7,4.33,1.68,3.75,4.2
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,Talksportbet,1.65,3.6,4.33,1.65,3.6,4.33
+ENG_20261212T1500_chester_vs_chorley,6crrEZEN,SpreadEX,1.67,3.6,4.2,1.67,3.6,4.2

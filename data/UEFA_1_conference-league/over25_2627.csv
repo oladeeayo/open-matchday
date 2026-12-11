@@ -1,17 +1,17 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-5,2026-12-10,21:00,Thun,Gent,UEFA_20261210T2000_thun_vs_gent,0.3606,1.58,Unibetuk,-0.4303,no
-5,2026-12-10,21:00,Mjällby,Pafos,UEFA_20261210T2000_mjallby_vs_pafos,0.5583,1.91,Coral,+0.0664,no
-5,2026-12-10,21:00,Hearts,Borac,UEFA_20261210T2000_hearts_vs_borac-banja-luka,0.5494,1.60,bet365,-0.1210,no
-5,2026-12-10,21:00,Egnatia,Kauno Žalgiris,UEFA_20261210T2000_kf-egnatia_vs_fk-kauno-zalgiris,0.5541,1.80,10bet,-0.0026,no
-5,2026-12-10,21:00,Brighton,Monaco,UEFA_20261210T2000_brighton_vs_monaco,0.6281,1.75,Unibetuk,+0.0991,yes
-5,2026-12-10,21:00,Aarhus,Twente,UEFA_20261210T2000_aarhus_vs_twente,0.4660,1.70,bet365,-0.2078,no
-5,2026-12-10,18:45,Trabzonspor,Jablonec,UEFA_20261210T1745_trabzonspor_vs_jablonec,0.4754,1.54,Unibetuk,-0.2679,no
-5,2026-12-10,18:45,Riga,Atalanta,UEFA_20261210T1745_riga-fc_vs_atalanta,0.5203,1.58,Unibetuk,-0.1780,no
-5,2026-12-10,18:45,KuPS Kuopio,CSKA Sofia,UEFA_20261210T1745_kups_vs_cska-sofia,0.5776,1.73,Unibetuk,-0.0008,no
-5,2026-12-10,18:45,Getafe,Inter Escaldes,UEFA_20261210T1745_getafe_vs_inter-escaldes,0.5661,1.67,10bet,-0.0546,no
-5,2026-12-10,18:45,Freiburg,Panathinaikos,UEFA_20261210T1745_freiburg_vs_panathinaikos,0.7029,1.73,Betfair,+0.2160,yes
-5,2026-12-10,18:45,Copenhagen,Lugano,UEFA_20261210T1745_fc-copenhagen_vs_lugano,0.6152,1.75,Unibetuk,+0.0766,yes
-5,2026-12-10,18:45,Brann,Braga,UEFA_20261210T1745_brann_vs_braga,0.4898,1.50,Unibetuk,-0.2654,no
-5,2026-12-10,21:00,Hajduk Split,Nordsjælland,UEFA_20261210T2000_hajduk-split_vs_nordsjaelland,0.4383,1.80,Unibetuk,-0.2111,no
-5,2026-12-10,21:00,Sint-Truidense,Ajax,UEFA_20261210T2000_st-truiden_vs_ajax,0.5873,1.58,Unibetuk,-0.0721,no
-5,2026-12-10,16:30,Kairat Almaty,U. Craiova,UEFA_20261210T1530_kairat-almaty_vs_univ-craiova,0.6203,2.15,Unibetuk,+0.3336,yes
+6,2026-12-17,21:00,Twente,Kairat Almaty,UEFA_20261217T2000_twente_vs_kairat-almaty,0.4420,,,,no
+6,2026-12-17,21:00,Panathinaikos,Brighton,UEFA_20261217T2000_panathinaikos_vs_brighton,0.3452,1.87,10bet,-0.3545,no
+6,2026-12-17,21:00,Pafos,Hearts,UEFA_20261217T2000_pafos_vs_hearts,0.4625,1.62,Midnite,-0.2507,no
+6,2026-12-17,21:00,Midtjylland,Hajduk Split,UEFA_20261217T2000_midtjylland_vs_hajduk-split,0.4668,1.60,10bet,-0.2531,no
+6,2026-12-17,21:00,Kauno Žalgiris,Freiburg,UEFA_20261217T2000_fk-kauno-zalgiris_vs_freiburg,0.5134,1.58,Unibetuk,-0.1888,no
+6,2026-12-17,21:00,Inter Escaldes,Aarhus,UEFA_20261217T2000_inter-escaldes_vs_aarhus,0.5555,1.58,Unibetuk,-0.1223,no
+6,2026-12-17,21:00,Gent,Brann,UEFA_20261217T2000_gent_vs_brann,0.4692,1.80,Unibetuk,-0.1555,no
+6,2026-12-17,21:00,CSKA Sofia,Thun,UEFA_20261217T2000_cska-sofia_vs_thun,0.4962,1.80,7BetUK,-0.1068,no
+6,2026-12-17,21:00,Crvena Zvezda,Trabzonspor,UEFA_20261217T2000_crvena-zvezda_vs_trabzonspor,0.6430,1.70,10bet,+0.0931,yes
+6,2026-12-17,21:00,Braga,Egnatia,UEFA_20261217T2000_braga_vs_kf-egnatia,0.5038,1.50,Unibetuk,-0.2443,no
+6,2026-12-17,21:00,Borac,Riga,UEFA_20261217T2000_borac-banja-luka_vs_riga-fc,0.5210,,,,no
+6,2026-12-17,21:00,Atalanta,Mjällby,UEFA_20261217T2000_atalanta_vs_mjallby,0.4420,1.48,Unibetuk,-0.3458,no
+6,2026-12-17,21:00,Ajax,Getafe,UEFA_20261217T2000_ajax_vs_getafe,0.4490,1.67,Talksportbet,-0.2502,no
+6,2026-12-17,21:00,Nordsjælland,KuPS Kuopio,UEFA_20261217T2000_nordsjaelland_vs_kups,0.6211,1.48,Ladbrokes,-0.0808,yes
+6,2026-12-17,21:00,Lugano,Sint-Truidense,UEFA_20261217T2000_lugano_vs_st-truiden,0.4848,1.78,Unibetuk,-0.1370,no
+6,2026-12-17,21:00,U. Craiova,Copenhagen,UEFA_20261217T2000_univ-craiova_vs_fc-copenhagen,0.4883,1.85,10bet,-0.0966,no

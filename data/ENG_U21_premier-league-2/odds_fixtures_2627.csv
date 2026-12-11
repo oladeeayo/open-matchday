@@ -1,14 +1,20 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-14,20:00,West Brom U21,Brighton U21,ENG_20261214T1900_west-brom_vs_brighton,xde1MxPs,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Reading U21,West Ham U21,ENG_20261214T1900_reading_vs_west-ham,bmHTCPio,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Leeds U21,Brentford U21,ENG_20261214T1900_leeds_vs_brentford,SnucVX7C,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Derby U21,Fulham U21,ENG_20261214T1900_derby_vs_fulham,fZtkXgw0,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Crystal Palace U21,Burnley U21,ENG_20261214T1900_crystal-palace_vs_burnley,n9wsZF8m,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Chelsea U21,Wolves U21,ENG_20261214T1900_chelsea_vs_wolves,GtRkFLHE,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Bournemouth U21,Sunderland U21,ENG_20261214T1900_bournemouth_vs_sunderland,GQnBvxoQ,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Blackburn U21,Norwich U21,ENG_20261214T1900_blackburn_vs_norwich,OWaPGYhJ,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-16,2026-12-14,20:00,Birmingham U21,Manchester City U21,ENG_20261214T1900_birmingham_vs_manchester-city,IZdHIfO6,2026-12-14T19:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-15,2026-12-13,13:00,Arsenal U21,Newcastle Utd U21,ENG_20261213T1200_arsenal_vs_newcastle-utd,A9g9KGgf,2026-12-13T12:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-15,2026-12-12,16:00,Aston Villa U21,Manchester Utd U21,ENG_20261212T1500_aston-villa_vs_manchester-united,0GHq4e9D,2026-12-12T15:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-15,2026-12-12,13:00,Southampton U21,Stoke City U21,ENG_20261212T1200_southampton_vs_stoke-city,S2Jy6Hv1,2026-12-12T12:00:00Z,0,,,,,,,2026-12-10T13:53:37Z
-15,2026-12-11,20:00,Middlesbrough U21,Leicester U21,ENG_20261211T1900_middlesbrough_vs_leicester,lfPcDanR,2026-12-11T19:00:00Z,9,1.95,4.5,3.0,1.36,1.3,10bet,2026-12-10T13:53:37Z
+16,2026-12-18,20:00,West Ham U21,Leeds U21,ENG_20261218T1900_west-ham_vs_leeds,CUDwVODT,2026-12-18T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-18,20:00,Stoke City U21,Blackburn U21,ENG_20261218T1900_stoke-city_vs_blackburn,6XAVWpqH,2026-12-18T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-18,20:00,Southampton U21,Manchester Utd U21,ENG_20261218T1900_southampton_vs_manchester-united,b77NY6E4,2026-12-18T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-18,20:00,Burnley U21,Middlesbrough U21,ENG_20261218T1900_burnley_vs_middlesbrough,Qg9FzTqh,2026-12-18T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-18,20:00,Arsenal U21,Manchester City U21,ENG_20261218T1900_arsenal_vs_manchester-city,p0s1VhP9,2026-12-18T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-18,14:00,Norwich U21,Ipswich U21,ENG_20261218T1300_norwich_vs_ipswich,xzvgXEfc,2026-12-18T13:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,West Brom U21,Brighton U21,ENG_20261214T1900_west-brom_vs_brighton,xde1MxPs,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Reading U21,West Ham U21,ENG_20261214T1900_reading_vs_west-ham,bmHTCPio,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Leeds U21,Brentford U21,ENG_20261214T1900_leeds_vs_brentford,SnucVX7C,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Derby U21,Fulham U21,ENG_20261214T1900_derby_vs_fulham,fZtkXgw0,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Crystal Palace U21,Burnley U21,ENG_20261214T1900_crystal-palace_vs_burnley,n9wsZF8m,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Chelsea U21,Wolves U21,ENG_20261214T1900_chelsea_vs_wolves,GtRkFLHE,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Bournemouth U21,Sunderland U21,ENG_20261214T1900_bournemouth_vs_sunderland,GQnBvxoQ,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Blackburn U21,Norwich U21,ENG_20261214T1900_blackburn_vs_norwich,OWaPGYhJ,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+16,2026-12-14,20:00,Birmingham U21,Manchester City U21,ENG_20261214T1900_birmingham_vs_manchester-city,IZdHIfO6,2026-12-14T19:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+15,2026-12-13,13:00,Arsenal U21,Newcastle Utd U21,ENG_20261213T1200_arsenal_vs_newcastle-utd,A9g9KGgf,2026-12-13T12:00:00Z,0,,,,,,,2026-12-11T14:23:28Z
+15,2026-12-12,16:00,Aston Villa U21,Manchester Utd U21,ENG_20261212T1500_aston-villa_vs_manchester-united,0GHq4e9D,2026-12-12T15:00:00Z,9,3.9,5.25,1.65,1.38,1.25,10bet,2026-12-11T14:23:28Z
+15,2026-12-12,13:00,Southampton U21,Stoke City U21,ENG_20261212T1200_southampton_vs_stoke-city,S2Jy6Hv1,2026-12-12T12:00:00Z,11,1.25,6.0,8.6,1.54,1.29,10bet,2026-12-11T14:23:28Z
+15,2026-12-11,20:00,Middlesbrough U21,Leicester U21,ENG_20261211T1900_middlesbrough_vs_leicester,lfPcDanR,2026-12-11T19:00:00Z,16,1.58,5.25,4.33,1.3,1.22,Betway,2026-12-11T14:23:28Z

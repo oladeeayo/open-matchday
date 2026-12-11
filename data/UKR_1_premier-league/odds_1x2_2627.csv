@@ -1,51 +1,73 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Paddy Power,1.44,4.0,5.0,1.44,4.0,5.5
-UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Betfair,1.47,4.0,5.0,1.44,4.0,5.5
-UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,7BetUK,1.5,3.8,5.33,1.48,3.8,5.5
-UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Betway,1.5,4.0,4.75,1.5,4.0,4.75
-UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Skybet,1.44,3.75,4.8,1.44,3.8,5.0
-UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Unibetuk,1.54,4.0,5.25,1.5,4.0,5.5
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Paddy Power,2.8,2.8,2.38,2.8,2.88,2.3
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,7BetUK,2.83,2.86,2.4,2.9,2.9,2.33
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Betfred,2.88,2.88,2.38,3.0,2.8,2.3
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Betfair,2.88,2.88,2.4,2.88,3.0,2.38
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Betway,2.75,3.0,2.4,3.0,2.9,2.25
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Unibetuk,2.9,3.0,2.4,3.1,2.9,2.35
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,William Hill,2.9,2.9,2.45,2.9,2.9,2.45
-UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Skybet,2.7,2.75,2.38,2.75,2.8,2.3
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Paddy Power,5.5,4.0,1.4,6.5,4.2,1.33
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Betfair,6.0,4.1,1.44,7.0,4.2,1.36
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Betfred,6.0,4.0,1.4,6.5,4.2,1.36
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,7BetUK,6.0,3.8,1.44,7.0,4.2,1.35
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Midnite,6.0,4.2,1.44,6.0,4.2,1.44
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Betway,5.75,4.2,1.45,7.0,4.2,1.38
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Unibetuk,6.0,4.25,1.48,7.5,4.35,1.37
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,William Hill,6.0,4.0,1.5,6.0,4.0,1.44
-UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Skybet,5.25,3.75,1.44,6.0,3.9,1.36
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Paddy Power,1.17,5.5,10.0,1.18,5.0,10.0
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Betfair,1.18,5.5,11.0,1.2,5.0,11.0
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,7BetUK,1.2,5.33,10.0,1.2,5.33,10.0
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Skybet,1.2,5.0,8.5,1.2,4.8,8.5
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Unibetuk,1.25,5.5,10.5,1.2,5.5,13.0
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Betway,1.2,5.75,11.0,1.17,6.0,13.0
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Betfred,1.18,5.5,11.0,1.17,5.5,13.0
-UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Midnite,1.2,5.75,11.0,1.2,5.75,11.0
-UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Unibetuk,2.6,3.1,2.7,2.55,3.1,2.7
-UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Midnite,2.5,3.1,2.6,2.5,3.1,2.6
-UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Skybet,2.45,2.9,2.5,2.45,2.88,2.5
-UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Betway,2.5,3.1,2.6,2.5,3.1,2.5
-UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Paddy Power,2.5,3.0,2.5,2.45,2.9,2.6
-UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Betfair,2.55,3.0,2.6,2.5,3.0,2.63
-UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Betfred,2.5,3.0,2.6,2.6,2.88,2.63
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Betfred,1.7,3.4,4.2,1.73,3.2,4.2
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Ladbrokes,1.7,3.5,4.0,1.73,3.4,4.2
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Betfair,1.73,3.6,4.2,1.75,3.3,4.2
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Midnite,1.73,3.5,4.2,1.8,3.3,4.2
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Coral,1.7,3.5,4.0,1.73,3.4,4.2
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Unibetuk,1.37,4.75,7.0,1.5,4.0,5.5
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,7BetUK,1.32,4.75,6.67,1.48,3.8,5.5
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,William Hill,1.4,4.5,6.5,1.44,4.33,6.0
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Betfred,1.36,4.5,6.0,1.44,4.2,5.5
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,SpreadEX,1.33,4.6,6.5,1.36,4.4,6.0
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Betfair,1.33,4.75,6.5,1.44,4.0,5.5
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Betway,1.36,4.75,6.5,1.5,4.0,4.75
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Skybet,1.33,4.33,5.75,1.44,3.8,5.0
+UKR_20261214T1600_karpaty-lviv_vs_kryvbas,rRw6S38F,Paddy Power,1.3,4.5,6.5,1.44,4.0,5.5
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Skybet,2.9,2.8,2.25,2.75,2.8,2.3
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,William Hill,3.1,2.9,2.3,2.9,2.9,2.45
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Unibetuk,3.1,3.0,2.35,3.1,2.9,2.35
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Paddy Power,3.0,2.8,2.25,2.8,2.88,2.3
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,7BetUK,3.1,2.83,2.25,2.9,2.9,2.33
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,SpreadEX,3.0,2.88,2.25,3.0,2.88,2.25
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Betfred,3.0,2.88,2.25,3.0,2.8,2.3
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Midnite,3.0,3.0,2.3,3.0,2.9,2.38
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Betfair,3.1,2.9,2.3,2.88,3.0,2.38
+UKR_20261214T1100_obolon_vs_epitsentr,4M1HUYXo,Betway,3.0,3.0,2.3,3.0,2.9,2.25
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Unibetuk,6.5,4.0,1.48,7.5,4.35,1.37
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Coral,5.75,3.8,1.48,6.0,3.75,1.48
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Skybet,5.25,3.6,1.44,6.0,3.9,1.36
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,William Hill,6.5,3.75,1.5,6.0,4.0,1.44
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,10bet,6.75,3.75,1.45,6.75,3.75,1.45
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,7BetUK,6.0,3.75,1.45,7.0,4.2,1.35
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Paddy Power,6.0,3.8,1.44,6.5,4.2,1.33
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Midnite,6.5,3.8,1.44,6.0,4.2,1.44
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Betfair,6.0,3.9,1.44,7.0,4.2,1.36
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Ladbrokes,5.75,3.8,1.48,6.0,3.75,1.48
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Betfred,6.0,3.75,1.44,6.5,4.2,1.36
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,SpreadEX,6.0,3.9,1.47,6.0,3.9,1.47
+UKR_20261213T1100_veres-rivne_vs_fc-kharkiv,4fNWQjXA,Betway,6.0,3.8,1.48,7.0,4.2,1.38
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Betfair,1.14,6.5,11.0,1.2,5.0,11.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,7BetUK,1.17,5.75,11.0,1.2,5.33,10.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Paddy Power,1.13,6.5,10.0,1.18,5.0,10.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Betfred,1.17,6.0,10.0,1.17,5.5,13.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Midnite,1.18,6.25,11.0,1.2,5.75,11.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Ladbrokes,1.2,6.5,8.5,1.2,6.5,8.5
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Coral,1.2,6.5,8.5,1.2,6.5,8.5
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Betway,1.18,7.0,10.0,1.17,6.0,13.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,SpreadEX,1.17,6.5,12.0,1.17,6.5,12.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Unibetuk,1.19,6.5,12.0,1.2,5.5,13.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,William Hill,1.2,6.0,12.0,1.22,5.0,12.0
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,Skybet,1.14,6.0,8.5,1.2,4.8,8.5
+UKR_20261213T1100_polissya-zhytomyr_vs_ch-odesa,Cn5PSC2b,10bet,1.18,6.2,11.0,1.18,5.6,14.0
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Unibetuk,2.9,3.4,2.25,2.55,3.1,2.7
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,10bet,2.9,3.3,2.2,2.88,3.4,2.2
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Coral,2.8,3.3,2.2,2.8,3.4,2.15
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Ladbrokes,2.8,3.3,2.2,2.8,3.4,2.15
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Midnite,2.88,3.3,2.25,2.5,3.1,2.6
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,William Hill,2.9,3.3,2.25,2.9,3.0,2.3
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Betway,2.8,3.4,2.2,2.5,3.1,2.5
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Skybet,2.75,3.1,2.15,2.45,2.88,2.5
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Paddy Power,2.8,3.2,2.15,2.45,2.9,2.6
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Betfair,2.88,3.3,2.2,2.5,3.0,2.63
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,Betfred,2.8,3.25,2.2,2.6,2.88,2.63
+UKR_20261213T1100_kolos-kovalivka_vs_zorya,zsp48rHq,SpreadEX,2.9,3.3,2.25,2.9,3.3,2.25
 UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Betway,1.7,3.75,4.2,1.8,3.3,4.0
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Coral,1.7,3.5,4.0,1.73,3.4,4.2
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,BetMGM.uk,1.68,3.6,4.1,1.68,3.6,4.0
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Betfred,1.67,3.5,4.2,1.73,3.2,4.2
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,BetUK,1.7,3.6,4.15,1.7,3.6,4.1
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Ladbrokes,1.7,3.5,4.0,1.73,3.4,4.2
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,SpreadEX,1.73,3.75,4.5,1.73,3.75,4.5
 UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,William Hill,1.75,3.4,4.2,1.75,3.3,4.5
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Skybet,1.7,3.3,3.8,1.73,3.1,3.9
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,10bet,1.7,3.45,4.4,1.7,3.5,4.4
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Unibetuk,1.75,3.6,4.35,1.8,3.25,4.25
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,7BetUK,1.65,3.6,4.25,2.0,3.0,3.5
-UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Paddy Power,1.67,3.5,4.0,1.73,3.2,4.0
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Unibetuk,1.73,3.75,4.25,1.8,3.25,4.25
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Midnite,1.7,3.6,4.33,1.8,3.3,4.2
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Betfair,1.67,3.6,4.2,1.75,3.3,4.2
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Paddy Power,1.65,3.5,4.0,1.73,3.2,4.0
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,7BetUK,1.7,3.4,4.2,2.0,3.0,3.5
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,Skybet,1.67,3.4,3.9,1.73,3.1,3.9
+UKR_20261212T1100_lnz-cherkasy_vs_bukovyna,ADubUPw3,10bet,1.7,3.55,4.33,1.7,3.5,4.4
