@@ -1,0 +1,73 @@
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
+1,2026-09-27,13:00,Amfiali,Ialisos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Afantou,Ionikos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Diagoras,Apollon Smyrnis,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,PAE Egaleo,Apollon Kalythion,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Proodeftiki,Doxa Vyronas,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Rouf FC,Ethnikos Piraeus,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,13:00,Doxa Vyronas,Apollon Kalythion,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Afantou,Rouf FC,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Apollon Smyrnis,Proodeftiki,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Ethnikos Piraeus,Amfiali,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Ialisos,PAE Egaleo,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Ionikos,Diagoras,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,13:00,Doxa Vyronas,Ialisos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,Apollon Kalythion,Apollon Smyrnis,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,Diagoras,Afantou,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,PAE Egaleo,Ethnikos Piraeus,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,Proodeftiki,Ionikos,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,Rouf FC,Amfiali,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-17,10:30,Ionikos,Apollon Kalythion,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,13:00,Apollon Smyrnis,Ialisos,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Afantou,Proodeftiki,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Amfiali,PAE Egaleo,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Diagoras,Rouf FC,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Ethnikos Piraeus,Doxa Vyronas,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-24,14:00,Apollon Kalythion,Afantou,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Apollon Smyrnis,Ethnikos Piraeus,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Doxa Vyronas,Amfiali,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Ialisos,Ionikos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Proodeftiki,Diagoras,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Rouf FC,PAE Egaleo,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Afantou,Ialisos,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Amfiali,Apollon Smyrnis,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Diagoras,Apollon Kalythion,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Ethnikos Piraeus,Ionikos,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,PAE Egaleo,Doxa Vyronas,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Proodeftiki,Rouf FC,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-07,13:00,Apollon Kalythion,Proodeftiki,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Apollon Smyrnis,PAE Egaleo,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Ethnikos Piraeus,Afantou,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Ialisos,Diagoras,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Rouf FC,Doxa Vyronas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,17:00,Ionikos,Amfiali,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Amfiali,Afantou,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Apollon Kalythion,Rouf FC,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Diagoras,Ethnikos Piraeus,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Doxa Vyronas,Apollon Smyrnis,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,PAE Egaleo,Ionikos,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Proodeftiki,Ialisos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Afantou,PAE Egaleo,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Amfiali,Diagoras,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Ethnikos Piraeus,Proodeftiki,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Ialisos,Apollon Kalythion,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Ionikos,Doxa Vyronas,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Rouf FC,Apollon Smyrnis,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,12:15,PAE Egaleo,Diagoras,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,12:30,Doxa Vyronas,Afantou,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,Apollon Kalythion,Ethnikos Piraeus,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,Apollon Smyrnis,Ionikos,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,Ialisos,Rouf FC,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,Proodeftiki,Amfiali,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,13:00,Diagoras,Doxa Vyronas,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,Afantou,Apollon Smyrnis,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,Amfiali,Apollon Kalythion,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,Ethnikos Piraeus,Ialisos,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,PAE Egaleo,Proodeftiki,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-03,14:00,Ionikos,Rouf FC,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Apollon Kalythion,PAE Egaleo,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Apollon Smyrnis,Diagoras,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Doxa Vyronas,Proodeftiki,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Ethnikos Piraeus,Rouf FC,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Ialisos,Amfiali,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Ionikos,Afantou,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -1,0 +1,113 @@
+gw,date,time,home,away
+11,2026-12-12,16:00,Estrela Calheta,Guarda FC
+11,2026-12-13,12:00,Castro Daire,Machico
+11,2026-12-13,16:00,Beira Mar,Florgrade
+11,2026-12-13,16:00,Ovarense,Sanjoanense
+11,2026-12-13,16:00,Salgueiros,FC Alpendorada
+11,2026-12-13,16:00,Sousense,Camacha
+11,2026-12-13,16:00,Uniao Lamas,Cinfaes
+12,2026-12-20,16:00,Camacha,Estrela Calheta
+12,2026-12-20,16:00,Cinfaes,Castro Daire
+12,2026-12-20,16:00,Florgrade,Salgueiros
+12,2026-12-20,16:00,Guarda FC,Beira Mar
+25,2026-12-20,16:00,Ovarense,Machico
+12,2026-12-20,16:00,Sanjoanense,Sousense
+12,2026-12-20,16:00,Uniao Lamas,FC Alpendorada
+13,2027-01-10,16:00,Beira Mar,Camacha
+13,2027-01-10,16:00,Castro Daire,Uniao Lamas
+13,2027-01-10,16:00,Estrela Calheta,Sanjoanense
+13,2027-01-10,16:00,FC Alpendorada,Florgrade
+13,2027-01-10,16:00,Ovarense,Cinfaes
+13,2027-01-10,16:00,Salgueiros,Guarda FC
+13,2027-01-10,16:00,Sousense,Machico
+14,2027-01-17,16:00,Beira Mar,Sanjoanense
+14,2027-01-17,16:00,Estrela Calheta,Machico
+14,2027-01-17,16:00,FC Alpendorada,Guarda FC
+14,2027-01-17,16:00,Florgrade,Uniao Lamas
+14,2027-01-17,16:00,Ovarense,Castro Daire
+14,2027-01-17,16:00,Salgueiros,Camacha
+14,2027-01-17,16:00,Sousense,Cinfaes
+15,2027-01-23,16:00,Camacha,FC Alpendorada
+15,2027-01-23,17:00,Uniao Lamas,Ovarense
+15,2027-01-24,16:00,Castro Daire,Sousense
+15,2027-01-24,16:00,Cinfaes,Estrela Calheta
+15,2027-01-24,16:00,Guarda FC,Florgrade
+15,2027-01-24,16:00,Machico,Beira Mar
+15,2027-01-24,16:00,Sanjoanense,Salgueiros
+16,2027-01-30,16:00,Beira Mar,Cinfaes
+16,2027-01-30,16:00,Estrela Calheta,Castro Daire
+16,2027-01-30,16:00,FC Alpendorada,Sanjoanense
+16,2027-01-30,16:00,Florgrade,Camacha
+16,2027-01-30,16:00,Guarda FC,Uniao Lamas
+3,2027-01-30,16:00,Machico,Salgueiros
+16,2027-01-30,16:00,Sousense,Ovarense
+17,2027-02-06,16:00,Camacha,Guarda FC
+17,2027-02-06,16:00,Ovarense,Estrela Calheta
+17,2027-02-07,16:00,Castro Daire,Beira Mar
+17,2027-02-07,16:00,Cinfaes,Salgueiros
+17,2027-02-07,16:00,Machico,FC Alpendorada
+17,2027-02-07,16:00,Sanjoanense,Florgrade
+17,2027-02-07,16:00,Uniao Lamas,Sousense
+18,2027-02-14,16:00,Beira Mar,Ovarense
+18,2027-02-14,16:00,Camacha,Uniao Lamas
+18,2027-02-14,16:00,Estrela Calheta,Sousense
+18,2027-02-14,16:00,FC Alpendorada,Cinfaes
+18,2027-02-14,16:00,Florgrade,Machico
+18,2027-02-14,16:00,Guarda FC,Sanjoanense
+18,2027-02-14,16:00,Salgueiros,Castro Daire
+19,2027-02-20,16:00,Machico,Guarda FC
+19,2027-02-21,16:00,Castro Daire,FC Alpendorada
+19,2027-02-21,16:00,Cinfaes,Florgrade
+19,2027-02-21,16:00,Ovarense,Salgueiros
+19,2027-02-21,16:00,Sanjoanense,Camacha
+19,2027-02-21,16:00,Sousense,Beira Mar
+19,2027-02-21,16:00,Uniao Lamas,Estrela Calheta
+20,2027-02-28,16:00,Beira Mar,Estrela Calheta
+20,2027-02-28,16:00,Camacha,Machico
+20,2027-02-28,16:00,FC Alpendorada,Ovarense
+20,2027-02-28,16:00,Florgrade,Castro Daire
+20,2027-02-28,16:00,Guarda FC,Cinfaes
+20,2027-02-28,16:00,Salgueiros,Sousense
+20,2027-02-28,16:00,Sanjoanense,Uniao Lamas
+21,2027-03-07,16:00,Castro Daire,Guarda FC
+21,2027-03-07,16:00,Cinfaes,Camacha
+21,2027-03-07,16:00,Estrela Calheta,Salgueiros
+21,2027-03-07,16:00,Machico,Sanjoanense
+21,2027-03-07,16:00,Ovarense,Florgrade
+21,2027-03-07,16:00,Sousense,FC Alpendorada
+21,2027-03-07,16:00,Uniao Lamas,Beira Mar
+22,2027-03-14,16:00,Camacha,Castro Daire
+22,2027-03-14,16:00,FC Alpendorada,Estrela Calheta
+22,2027-03-14,16:00,Florgrade,Sousense
+22,2027-03-14,16:00,Guarda FC,Ovarense
+22,2027-03-14,16:00,Machico,Uniao Lamas
+22,2027-03-14,16:00,Salgueiros,Beira Mar
+22,2027-03-14,16:00,Sanjoanense,Cinfaes
+10,2027-03-20,16:00,Machico,Cinfaes
+23,2027-03-21,16:00,Beira Mar,FC Alpendorada
+23,2027-03-21,16:00,Castro Daire,Sanjoanense
+23,2027-03-21,16:00,Estrela Calheta,Florgrade
+23,2027-03-21,16:00,Ovarense,Camacha
+23,2027-03-21,16:00,Sousense,Guarda FC
+23,2027-03-21,16:00,Uniao Lamas,Salgueiros
+24,2027-04-04,15:00,Camacha,Sousense
+24,2027-04-04,15:00,Machico,Castro Daire
+24,2027-04-04,16:00,Cinfaes,Uniao Lamas
+24,2027-04-04,16:00,FC Alpendorada,Salgueiros
+24,2027-04-04,16:00,Florgrade,Beira Mar
+24,2027-04-04,16:00,Guarda FC,Estrela Calheta
+24,2027-04-04,16:00,Sanjoanense,Ovarense
+25,2027-04-11,15:00,Estrela Calheta,Camacha
+25,2027-04-11,16:00,Beira Mar,Guarda FC
+25,2027-04-11,16:00,Castro Daire,Cinfaes
+25,2027-04-11,16:00,FC Alpendorada,Uniao Lamas
+12,2027-04-11,16:00,Machico,Ovarense
+25,2027-04-11,16:00,Salgueiros,Florgrade
+25,2027-04-11,16:00,Sousense,Sanjoanense
+26,2027-04-17,16:00,Camacha,Beira Mar
+26,2027-04-17,16:00,Cinfaes,Ovarense
+26,2027-04-17,16:00,Florgrade,FC Alpendorada
+26,2027-04-17,16:00,Guarda FC,Salgueiros
+26,2027-04-17,16:00,Machico,Sousense
+26,2027-04-17,16:00,Sanjoanense,Estrela Calheta
+26,2027-04-17,16:00,Uniao Lamas,Castro Daire

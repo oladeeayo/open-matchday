@@ -26,6 +26,8 @@ after changing the registry (do not hand-edit).
 | `SCO_CUP_league-cup` | Scottish League Cup | Scotland | Soccerway | ❌ | schedule page |
 | `AUT_CUP_ofb-cup` | OFB Cup | Austria | Soccerway | ❌ | schedule page |
 | `SUI_CUP_swiss-cup` | Swiss Cup | Switzerland | Soccerway | ❌ | schedule page |
+| `FRA_CUP_coupe-de-france` | Coupe de France | France | Soccerway | ❌ | schedule page |
+| `ENG_CUP_fa-trophy` | FA Trophy | England | Soccerway | ❌ | schedule page |
 | `ENG_2_championship` | EFL Championship | England | fixturedownload + ESPN + fd.co.uk | ❌ | full season |
 | `ENG_3_league-one` | EFL League One | England | fixturedownload + ESPN + fd.co.uk | ❌ | full season |
 | `ENG_4_league-two` | EFL League Two | England | fixturedownload + ESPN + fd.co.uk | ❌ | full season |
@@ -108,6 +110,34 @@ after changing the registry (do not hand-edit).
 | `USA_3_usl-league-two` | USL League Two | United States | Soccerway | ❌ | schedule page |
 | `ISR_1_premier-league` | Israeli Premier League | Israel | Soccerway | ❌ | schedule page |
 | `HKG_1_premier-league` | Hong Kong Premier League | Hong Kong | Soccerway | ❌ | schedule page |
+| `FRA_3_ligue-3` | Ligue 3 (National 1) | France | Soccerway | ❌ | schedule page |
+| `ESP_3_primera-federacion-group-1` | Primera Federación Group 1 | Spain | Soccerway | ❌ | schedule page |
+| `ESP_3_primera-federacion-group-2` | Primera Federación Group 2 | Spain | Soccerway | ❌ | schedule page |
+| `ESP_4_segunda-federacion-group-1` | Segunda Federación Group 1 | Spain | Soccerway | ❌ | schedule page |
+| `ESP_4_segunda-federacion-group-2` | Segunda Federación Group 2 | Spain | Soccerway | ❌ | schedule page |
+| `ESP_4_segunda-federacion-group-3` | Segunda Federación Group 3 | Spain | Soccerway | ❌ | schedule page |
+| `ESP_4_segunda-federacion-group-4` | Segunda Federación Group 4 | Spain | Soccerway | ❌ | schedule page |
+| `ESP_4_segunda-federacion-group-5` | Segunda Federación Group 5 | Spain | Soccerway | ❌ | schedule page |
+| `ITA_3_serie-c-group-a` | Serie C Group A | Italy | Soccerway | ❌ | schedule page |
+| `ITA_3_serie-c-group-b` | Serie C Group B | Italy | Soccerway | ❌ | schedule page |
+| `ENG_7_southern-league-premier-south` | Southern League Premier South | England | Soccerway | ❌ | schedule page |
+| `ENG_7_southern-league-premier-central` | Southern League Premier Central | England | Soccerway | ❌ | schedule page |
+| `ENG_7_isthmian-league-premier` | Isthmian League Premier Division | England | Soccerway | ❌ | schedule page |
+| `POR_3_campeonato-de-portugal-group-a` | Campeonato de Portugal Group A | Portugal | Soccerway | ❌ | schedule page |
+| `POR_3_campeonato-de-portugal-group-b` | Campeonato de Portugal Group B | Portugal | Soccerway | ❌ | schedule page |
+| `POR_3_campeonato-de-portugal-group-c` | Campeonato de Portugal Group C | Portugal | Soccerway | ❌ | schedule page |
+| `POR_3_campeonato-de-portugal-group-d` | Campeonato de Portugal Group D | Portugal | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-1` | Gamma Ethniki Group 1 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-2` | Gamma Ethniki Group 2 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-3` | Gamma Ethniki Group 3 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-4` | Gamma Ethniki Group 4 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-5` | Gamma Ethniki Group 5 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-6` | Gamma Ethniki Group 6 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-7` | Gamma Ethniki Group 7 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-8` | Gamma Ethniki Group 8 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-9` | Gamma Ethniki Group 9 | Greece | Soccerway | ❌ | schedule page |
+| `GRE_3_gamma-ethniki-group-10` | Gamma Ethniki Group 10 | Greece | Soccerway | ❌ | schedule page |
+| `UEFA_CUP_nations-league` | UEFA Nations League | UEFA | Soccerway | ❌ | schedule page |
 
 ## Goal-minute availability
 

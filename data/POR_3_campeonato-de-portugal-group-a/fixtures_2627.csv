@@ -1,0 +1,113 @@
+gw,date,time,home,away
+11,2026-12-13,16:00,Braga B,Celoricense
+11,2026-12-13,16:00,CDC Montalegre,AD Limianos
+11,2026-12-13,16:00,GD Braganca,Rebordosa
+11,2026-12-13,16:00,Maia Lidador,Vinhais
+11,2026-12-13,16:00,Ponte da Barca,Brito
+11,2026-12-13,16:00,Tirsense,Chaves B
+11,2026-12-13,17:00,Maria de Fonte,Vila Mea
+12,2026-12-19,16:00,Vila Mea,Tirsense
+12,2026-12-20,16:00,AD Limianos,Maria de Fonte
+12,2026-12-20,16:00,Brito,Braga B
+12,2026-12-20,16:00,Celoricense,Maia Lidador
+12,2026-12-20,16:00,Ponte da Barca,Chaves B
+12,2026-12-20,16:00,Rebordosa,CDC Montalegre
+12,2026-12-20,16:00,Vinhais,GD Braganca
+13,2027-01-10,16:00,Braga B,Ponte da Barca
+13,2027-01-10,16:00,CDC Montalegre,Vinhais
+13,2027-01-10,16:00,Chaves B,Vila Mea
+13,2027-01-10,16:00,GD Braganca,Celoricense
+13,2027-01-10,16:00,Maia Lidador,Brito
+13,2027-01-10,16:00,Maria de Fonte,Rebordosa
+13,2027-01-10,16:00,Tirsense,AD Limianos
+14,2027-01-17,16:00,CDC Montalegre,Celoricense
+14,2027-01-17,16:00,Chaves B,AD Limianos
+14,2027-01-17,16:00,GD Braganca,Brito
+14,2027-01-17,16:00,Maia Lidador,Braga B
+14,2027-01-17,16:00,Maria de Fonte,Vinhais
+14,2027-01-17,16:00,Tirsense,Rebordosa
+14,2027-01-17,16:00,Vila Mea,Ponte da Barca
+15,2027-01-24,16:00,AD Limianos,Vila Mea
+15,2027-01-24,16:00,Braga B,GD Braganca
+15,2027-01-24,16:00,Brito,CDC Montalegre
+15,2027-01-24,16:00,Celoricense,Maria de Fonte
+15,2027-01-24,16:00,Ponte da Barca,Maia Lidador
+15,2027-01-24,16:00,Rebordosa,Chaves B
+15,2027-01-24,16:00,Vinhais,Tirsense
+16,2027-01-30,16:00,AD Limianos,Ponte da Barca
+16,2027-01-30,16:00,CDC Montalegre,Braga B
+16,2027-01-30,16:00,Chaves B,Vinhais
+16,2027-01-30,16:00,GD Braganca,Maia Lidador
+16,2027-01-30,16:00,Maria de Fonte,Brito
+16,2027-01-30,16:00,Tirsense,Celoricense
+16,2027-01-30,16:00,Vila Mea,Rebordosa
+17,2027-02-07,16:00,Braga B,Maria de Fonte
+17,2027-02-07,16:00,Brito,Tirsense
+17,2027-02-07,16:00,Celoricense,Chaves B
+17,2027-02-07,16:00,Maia Lidador,CDC Montalegre
+17,2027-02-07,16:00,Ponte da Barca,GD Braganca
+17,2027-02-07,16:00,Rebordosa,AD Limianos
+17,2027-02-07,16:00,Vinhais,Vila Mea
+18,2027-02-14,16:00,AD Limianos,Vinhais
+18,2027-02-14,16:00,CDC Montalegre,GD Braganca
+18,2027-02-14,16:00,Chaves B,Brito
+18,2027-02-14,16:00,Maria de Fonte,Maia Lidador
+18,2027-02-14,16:00,Rebordosa,Ponte da Barca
+18,2027-02-14,16:00,Tirsense,Braga B
+18,2027-02-14,16:00,Vila Mea,Celoricense
+19,2027-02-21,16:00,Braga B,Chaves B
+19,2027-02-21,16:00,Brito,Vila Mea
+19,2027-02-21,16:00,Celoricense,AD Limianos
+19,2027-02-21,16:00,GD Braganca,Maria de Fonte
+19,2027-02-21,16:00,Maia Lidador,Tirsense
+19,2027-02-21,16:00,Ponte da Barca,CDC Montalegre
+19,2027-02-21,16:00,Vinhais,Rebordosa
+20,2027-02-28,16:00,AD Limianos,Brito
+20,2027-02-28,16:00,Chaves B,Maia Lidador
+20,2027-02-28,16:00,Maria de Fonte,CDC Montalegre
+20,2027-02-28,16:00,Rebordosa,Celoricense
+20,2027-02-28,16:00,Tirsense,GD Braganca
+20,2027-02-28,16:00,Vila Mea,Braga B
+20,2027-02-28,16:00,Vinhais,Ponte da Barca
+21,2027-03-07,16:00,Braga B,AD Limianos
+21,2027-03-07,16:00,Brito,Rebordosa
+21,2027-03-07,16:00,CDC Montalegre,Tirsense
+21,2027-03-07,16:00,Celoricense,Vinhais
+21,2027-03-07,16:00,GD Braganca,Chaves B
+21,2027-03-07,16:00,Maia Lidador,Vila Mea
+21,2027-03-07,16:00,Ponte da Barca,Maria de Fonte
+22,2027-03-14,16:00,AD Limianos,Maia Lidador
+22,2027-03-14,16:00,Celoricense,Ponte da Barca
+22,2027-03-14,16:00,Chaves B,CDC Montalegre
+22,2027-03-14,16:00,Rebordosa,Braga B
+22,2027-03-14,16:00,Tirsense,Maria de Fonte
+22,2027-03-14,16:00,Vila Mea,GD Braganca
+22,2027-03-14,16:00,Vinhais,Brito
+23,2027-03-21,16:00,Braga B,Vinhais
+23,2027-03-21,16:00,Brito,Celoricense
+23,2027-03-21,16:00,CDC Montalegre,Vila Mea
+23,2027-03-21,16:00,GD Braganca,AD Limianos
+23,2027-03-21,16:00,Maia Lidador,Rebordosa
+23,2027-03-21,16:00,Maria de Fonte,Chaves B
+23,2027-03-21,16:00,Ponte da Barca,Tirsense
+24,2027-04-04,16:00,AD Limianos,CDC Montalegre
+24,2027-04-04,16:00,Brito,Ponte da Barca
+24,2027-04-04,16:00,Celoricense,Braga B
+24,2027-04-04,16:00,Chaves B,Tirsense
+24,2027-04-04,16:00,Rebordosa,GD Braganca
+24,2027-04-04,16:00,Vila Mea,Maria de Fonte
+24,2027-04-04,16:00,Vinhais,Maia Lidador
+25,2027-04-11,16:00,Braga B,Brito
+25,2027-04-11,16:00,CDC Montalegre,Rebordosa
+25,2027-04-11,16:00,Chaves B,Ponte da Barca
+25,2027-04-11,16:00,GD Braganca,Vinhais
+25,2027-04-11,16:00,Maia Lidador,Celoricense
+25,2027-04-11,16:00,Maria de Fonte,AD Limianos
+25,2027-04-11,16:00,Tirsense,Vila Mea
+26,2027-04-17,16:00,AD Limianos,Tirsense
+26,2027-04-17,16:00,Brito,Maia Lidador
+26,2027-04-17,16:00,Celoricense,GD Braganca
+26,2027-04-17,16:00,Ponte da Barca,Braga B
+26,2027-04-17,16:00,Rebordosa,Maria de Fonte
+26,2027-04-17,16:00,Vila Mea,Chaves B
+26,2027-04-17,16:00,Vinhais,CDC Montalegre

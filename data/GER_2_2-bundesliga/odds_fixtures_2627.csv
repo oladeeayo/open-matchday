@@ -1,11 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-18,18:30,1. FC Nürnberg,VfL Osnabrück,GER_20261218T1730_nurnberg_vs_vfl-osnabruck,OMbLcME6,2026-12-18T17:30:00Z,0,,,,,,,2026-12-11T14:23:28Z
-16,2026-12-18,18:30,Energie Cottbus,Holstein Kiel,GER_20261218T1730_energie-cottbus_vs_holstein-kiel,fPuoEsam,2026-12-18T17:30:00Z,0,,,,,,,2026-12-11T14:23:28Z
-15,2026-12-13,13:30,VfL Osnabrück,FC St. Pauli,GER_20261213T1230_vfl-osnabruck_vs_st-pauli,ShIXn50l,2026-12-13T12:30:00Z,20,3.6,3.6,2.05,1.65,1.8,bet365,2026-12-11T14:23:28Z
-15,2026-12-13,13:30,SpVgg Greuther Fürth,VfL Wolfsburg,GER_20261213T1230_greuther-furth_vs_wolfsburg,Mgj05DGF,2026-12-13T12:30:00Z,20,3.5,4.0,1.9,1.5,1.5,bet365,2026-12-11T14:23:28Z
-15,2026-12-13,13:30,VfL Bochum,1. FC Heidenheim 1846,GER_20261213T1230_bochum_vs_heidenheim,I5kDfd2c,2026-12-13T12:30:00Z,20,2.2,3.8,3.0,1.48,1.54,Unibetuk,2026-12-11T14:23:28Z
-15,2026-12-12,20:30,Dynamo Dresden,Energie Cottbus,GER_20261212T1930_dresden_vs_energie-cottbus,QVhLhzX9,2026-12-12T19:30:00Z,20,1.8,4.1,4.0,1.45,1.48,Unibetuk,2026-12-11T14:23:28Z
-15,2026-12-12,13:00,Holstein Kiel,Hannover 96,GER_20261212T1200_holstein-kiel_vs_hannover,bqiTjE1M,2026-12-12T12:00:00Z,20,2.5,3.6,2.7,1.6,1.7,bet365,2026-12-11T14:23:28Z
-15,2026-12-12,13:00,Eintracht Braunschweig,Karlsruher SC,GER_20261212T1200_braunschweig_vs_karlsruher,ETnh7Zo3,2026-12-12T12:00:00Z,20,2.05,3.8,3.4,1.55,1.6,Unibetuk,2026-12-11T14:23:28Z
-15,2026-12-11,18:30,1. FC Magdeburg,1. FC Nürnberg,GER_20261211T1730_magdeburg_vs_nurnberg,MZa6qWgd,2026-12-11T17:30:00Z,20,1.75,4.2,4.2,1.45,1.48,Unibetuk,2026-12-11T14:23:28Z
-15,2026-12-11,18:30,DSC Arminia Bielefeld,1. FC Kaiserslautern,GER_20261211T1730_arminia-bielefeld_vs_kaiserslautern,URsaohPq,2026-12-11T17:30:00Z,20,1.93,3.6,4.0,1.78,1.93,Unibetuk,2026-12-11T14:23:28Z
+16,2026-12-19,20:30,VfL Bochum,1. FC Magdeburg,GER_20261219T1930_bochum_vs_magdeburg,dzcTe0qJ,2026-12-19T19:30:00Z,0,,,,,,,2026-12-12T11:37:32Z
+16,2026-12-19,13:00,VfL Wolfsburg,DSC Arminia Bielefeld,GER_20261219T1200_wolfsburg_vs_arminia-bielefeld,06GuoqV0,2026-12-19T12:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
+16,2026-12-19,13:00,Karlsruher SC,Dynamo Dresden,GER_20261219T1200_karlsruher_vs_dresden,OtkFJ3yQ,2026-12-19T12:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
+16,2026-12-18,18:30,1. FC Nürnberg,VfL Osnabrück,GER_20261218T1730_nurnberg_vs_vfl-osnabruck,OMbLcME6,2026-12-18T17:30:00Z,7,1.71,3.95,4.4,1.57,1.57,10bet,2026-12-12T11:37:32Z
+16,2026-12-18,18:30,Energie Cottbus,Holstein Kiel,GER_20261218T1730_energie-cottbus_vs_holstein-kiel,fPuoEsam,2026-12-18T17:30:00Z,7,2.92,3.9,2.15,1.45,1.5,Unibetuk,2026-12-12T11:37:32Z
+15,2026-12-13,13:30,VfL Osnabrück,FC St. Pauli,GER_20261213T1230_vfl-osnabruck_vs_st-pauli,ShIXn50l,2026-12-13T12:30:00Z,20,3.6,3.6,2.05,1.67,1.85,bet365,2026-12-12T11:37:32Z
+15,2026-12-13,13:30,SpVgg Greuther Fürth,VfL Wolfsburg,GER_20261213T1230_greuther-furth_vs_wolfsburg,Mgj05DGF,2026-12-13T12:30:00Z,20,3.5,4.0,1.9,1.5,1.5,bet365,2026-12-12T11:37:32Z
+15,2026-12-13,13:30,VfL Bochum,1. FC Heidenheim 1846,GER_20261213T1230_bochum_vs_heidenheim,I5kDfd2c,2026-12-13T12:30:00Z,20,2.2,3.8,3.0,1.45,1.54,Unibetuk,2026-12-12T11:37:32Z
+15,2026-12-12,20:30,Dynamo Dresden,Energie Cottbus,GER_20261212T1930_dresden_vs_energie-cottbus,QVhLhzX9,2026-12-12T19:30:00Z,20,1.78,4.2,4.3,1.45,1.48,Unibetuk,2026-12-12T11:37:32Z
+15,2026-12-12,13:00,Holstein Kiel,Hannover 96,GER_20261212T1200_holstein-kiel_vs_hannover,bqiTjE1M,2026-12-12T12:00:00Z,20,2.45,3.75,3.1,1.55,1.67,Betfair,2026-12-12T11:37:32Z
+15,2026-12-12,13:00,Eintracht Braunschweig,Karlsruher SC,GER_20261212T1200_braunschweig_vs_karlsruher,ETnh7Zo3,2026-12-12T12:00:00Z,20,2.0,3.8,3.5,1.53,1.58,Unibetuk,2026-12-12T11:37:32Z

@@ -1,0 +1,117 @@
+gw,date,time,home,away
+15,2026-12-12,16:30,Atl. Astorga,Coruxo FC
+15,2026-12-13,11:30,Eibar B,Sestao
+15,2026-12-13,12:00,Amorebieta,Oviedo B
+15,2026-12-13,17:00,Arosa SC,Torrelavega
+15,2026-12-13,17:00,Bergantinos,Marino de Luanco
+15,2026-12-13,17:00,Compostela,Rayo Cantabria
+15,2026-12-13,17:00,Ourense CF,Alaves B
+15,2026-12-13,18:30,Portugalete,Llanera
+16,2026-12-19,12:00,Alaves B,Amorebieta
+16,2026-12-19,15:45,Llanera,Eibar B
+16,2026-12-19,16:00,Oviedo B,Ourense CF
+16,2026-12-19,16:30,Atl. Astorga,Torrelavega
+16,2026-12-19,17:00,Coruxo FC,Basconia
+16,2026-12-19,17:00,Gernika,Compostela
+16,2026-12-19,18:00,Sestao,Portugalete
+16,2026-12-20,12:00,Rayo Cantabria,Bergantinos
+16,2026-12-20,17:00,Marino de Luanco,Arosa SC
+17,2027-01-10,17:00,Alaves B,Marino de Luanco
+17,2027-01-10,17:00,Amorebieta,Compostela
+17,2027-01-10,17:00,Arosa SC,Coruxo FC
+17,2027-01-10,17:00,Bergantinos,Atl. Astorga
+17,2027-01-10,17:00,Eibar B,Gernika
+17,2027-01-10,17:00,Ourense CF,Rayo Cantabria
+17,2027-01-10,17:00,Portugalete,Oviedo B
+17,2027-01-10,17:00,Sestao,Llanera
+17,2027-01-10,17:00,Torrelavega,Basconia
+18,2027-01-17,17:00,Basconia,Rayo Cantabria
+18,2027-01-17,17:00,Bergantinos,Eibar B
+18,2027-01-17,17:00,Compostela,Arosa SC
+18,2027-01-17,17:00,Coruxo FC,Portugalete
+18,2027-01-17,17:00,Gernika,Alaves B
+18,2027-01-17,17:00,Marino de Luanco,Llanera
+18,2027-01-17,17:00,Ourense CF,Atl. Astorga
+18,2027-01-17,17:00,Oviedo B,Sestao
+18,2027-01-17,17:00,Torrelavega,Amorebieta
+19,2027-01-24,17:00,Alaves B,Torrelavega
+19,2027-01-24,17:00,Arosa SC,Sestao
+19,2027-01-24,17:00,Atl. Astorga,Basconia
+19,2027-01-24,17:00,Coruxo FC,Ourense CF
+19,2027-01-24,17:00,Eibar B,Amorebieta
+19,2027-01-24,17:00,Llanera,Gernika
+19,2027-01-24,17:00,Oviedo B,Compostela
+19,2027-01-24,17:00,Portugalete,Bergantinos
+19,2027-01-24,17:00,Rayo Cantabria,Marino de Luanco
+20,2027-01-31,17:00,Amorebieta,Rayo Cantabria
+20,2027-01-31,17:00,Basconia,Ourense CF
+20,2027-01-31,17:00,Bergantinos,Arosa SC
+20,2027-01-31,17:00,Compostela,Portugalete
+20,2027-01-31,17:00,Eibar B,Alaves B
+20,2027-01-31,17:00,Llanera,Coruxo FC
+20,2027-01-31,17:00,Marino de Luanco,Atl. Astorga
+20,2027-01-31,17:00,Sestao,Gernika
+20,2027-01-31,17:00,Torrelavega,Oviedo B
+21,2027-02-06,17:00,Alaves B,Basconia
+21,2027-02-06,17:00,Atl. Astorga,Sestao
+21,2027-02-06,17:00,Coruxo FC,Amorebieta
+21,2027-02-06,17:00,Gernika,Arosa SC
+21,2027-02-06,17:00,Marino de Luanco,Eibar B
+21,2027-02-06,17:00,Ourense CF,Compostela
+21,2027-02-06,17:00,Oviedo B,Bergantinos
+21,2027-02-06,17:00,Portugalete,Torrelavega
+21,2027-02-06,17:00,Rayo Cantabria,Llanera
+22,2027-02-14,17:00,Amorebieta,Atl. Astorga
+22,2027-02-14,17:00,Arosa SC,Portugalete
+22,2027-02-14,17:00,Basconia,Marino de Luanco
+22,2027-02-14,17:00,Bergantinos,Compostela
+22,2027-02-14,17:00,Gernika,Ourense CF
+22,2027-02-14,17:00,Llanera,Oviedo B
+22,2027-02-14,17:00,Rayo Cantabria,Alaves B
+22,2027-02-14,17:00,Sestao,Coruxo FC
+22,2027-02-14,17:00,Torrelavega,Eibar B
+23,2027-02-21,17:00,Alaves B,Sestao
+23,2027-02-21,17:00,Atl. Astorga,Rayo Cantabria
+23,2027-02-21,17:00,Compostela,Torrelavega
+23,2027-02-21,17:00,Coruxo FC,Bergantinos
+23,2027-02-21,17:00,Eibar B,Arosa SC
+23,2027-02-21,17:00,Marino de Luanco,Gernika
+23,2027-02-21,17:00,Ourense CF,Llanera
+23,2027-02-21,17:00,Oviedo B,Amorebieta
+23,2027-02-21,17:00,Portugalete,Basconia
+24,2027-02-28,17:00,Amorebieta,Alaves B
+24,2027-02-28,17:00,Arosa SC,Ourense CF
+24,2027-02-28,17:00,Basconia,Eibar B
+24,2027-02-28,17:00,Bergantinos,Gernika
+24,2027-02-28,17:00,Compostela,Coruxo FC
+24,2027-02-28,17:00,Llanera,Portugalete
+24,2027-02-28,17:00,Rayo Cantabria,Oviedo B
+24,2027-02-28,17:00,Sestao,Marino de Luanco
+24,2027-02-28,17:00,Torrelavega,Atl. Astorga
+25,2027-03-07,17:00,Amorebieta,Basconia
+25,2027-03-07,17:00,Atl. Astorga,Compostela
+25,2027-03-07,17:00,Eibar B,Rayo Cantabria
+25,2027-03-07,17:00,Gernika,Coruxo FC
+25,2027-03-07,17:00,Llanera,Arosa SC
+25,2027-03-07,17:00,Marino de Luanco,Torrelavega
+25,2027-03-07,17:00,Ourense CF,Bergantinos
+25,2027-03-07,17:00,Oviedo B,Alaves B
+25,2027-03-07,17:00,Portugalete,Sestao
+26,2027-03-14,17:00,Alaves B,Atl. Astorga
+26,2027-03-14,17:00,Arosa SC,Rayo Cantabria
+26,2027-03-14,17:00,Basconia,Oviedo B
+26,2027-03-14,17:00,Compostela,Amorebieta
+26,2027-03-14,17:00,Coruxo FC,Marino de Luanco
+26,2027-03-14,17:00,Eibar B,Llanera
+26,2027-03-14,17:00,Portugalete,Gernika
+26,2027-03-14,17:00,Sestao,Bergantinos
+26,2027-03-14,17:00,Torrelavega,Ourense CF
+27,2027-03-21,17:00,Atl. Astorga,Oviedo B
+27,2027-03-21,17:00,Bergantinos,Alaves B
+27,2027-03-21,17:00,Coruxo FC,Arosa SC
+27,2027-03-21,17:00,Gernika,Basconia
+27,2027-03-21,17:00,Llanera,Torrelavega
+27,2027-03-21,17:00,Marino de Luanco,Portugalete
+27,2027-03-21,17:00,Ourense CF,Amorebieta
+27,2027-03-21,17:00,Rayo Cantabria,Compostela
+27,2027-03-21,17:00,Sestao,Eibar B

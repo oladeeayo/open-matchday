@@ -1,0 +1,61 @@
+gw,date,time,home,away
+13,2026-12-12,12:00,Plataria,Levante
+13,2026-12-13,12:00,Preveza,Pallixouriakos
+13,2026-12-13,14:00,Agios Matthaios,Tilikratis L.
+13,2026-12-13,14:00,Lefkimmi,Atromitos Patras
+13,2026-12-13,14:00,Panachaiki,Panagriniakos
+13,2026-12-13,14:00,Panegialios FC,Aris Filiaton
+14,2026-12-19,14:00,Levante,Preveza
+14,2026-12-20,14:00,Agios Matthaios,Lefkimmi
+14,2026-12-20,14:00,Aris Filiaton,Panagriniakos
+14,2026-12-20,14:00,Atromitos Patras,Plataria
+14,2026-12-20,14:00,Pallixouriakos,Panachaiki
+14,2026-12-20,14:00,Tilikratis L.,Panegialios FC
+15,2027-01-10,14:00,Aris Filiaton,Pallixouriakos
+15,2027-01-10,14:00,Lefkimmi,Plataria
+15,2027-01-10,14:00,Panachaiki,Levante
+15,2027-01-10,14:00,Panagriniakos,Tilikratis L.
+15,2027-01-10,14:00,Panegialios FC,Agios Matthaios
+15,2027-01-10,14:00,Preveza,Atromitos Patras
+16,2027-01-17,14:00,Agios Matthaios,Panagriniakos
+16,2027-01-17,14:00,Atromitos Patras,Panachaiki
+16,2027-01-17,14:00,Levante,Aris Filiaton
+16,2027-01-17,14:00,Panegialios FC,Lefkimmi
+16,2027-01-17,14:00,Plataria,Preveza
+16,2027-01-17,14:00,Tilikratis L.,Pallixouriakos
+17,2027-01-24,14:00,Aris Filiaton,Atromitos Patras
+17,2027-01-24,14:00,Lefkimmi,Preveza
+17,2027-01-24,14:00,Levante,Tilikratis L.
+17,2027-01-24,14:00,Pallixouriakos,Agios Matthaios
+17,2027-01-24,14:00,Panachaiki,Plataria
+17,2027-01-24,14:00,Panagriniakos,Panegialios FC
+18,2027-01-31,14:00,Agios Matthaios,Levante
+18,2027-01-31,14:00,Atromitos Patras,Tilikratis L.
+18,2027-01-31,14:00,Panagriniakos,Lefkimmi
+18,2027-01-31,14:00,Panegialios FC,Pallixouriakos
+18,2027-01-31,14:00,Plataria,Aris Filiaton
+18,2027-01-31,14:00,Preveza,Panachaiki
+19,2027-02-07,14:00,Aris Filiaton,Preveza
+19,2027-02-07,14:00,Atromitos Patras,Agios Matthaios
+19,2027-02-07,14:00,Lefkimmi,Panachaiki
+19,2027-02-07,14:00,Levante,Panegialios FC
+19,2027-02-07,14:00,Pallixouriakos,Panagriniakos
+19,2027-02-07,14:00,Tilikratis L.,Plataria
+20,2027-02-14,14:00,Pallixouriakos,Lefkimmi
+20,2027-02-14,14:00,Panachaiki,Aris Filiaton
+20,2027-02-14,14:00,Panagriniakos,Levante
+20,2027-02-14,14:00,Panegialios FC,Atromitos Patras
+20,2027-02-14,14:00,Plataria,Agios Matthaios
+20,2027-02-14,14:00,Preveza,Tilikratis L.
+21,2027-02-21,14:00,Agios Matthaios,Preveza
+21,2027-02-21,14:00,Atromitos Patras,Panagriniakos
+21,2027-02-21,14:00,Lefkimmi,Aris Filiaton
+21,2027-02-21,14:00,Levante,Pallixouriakos
+21,2027-02-21,14:00,Plataria,Panegialios FC
+21,2027-02-21,14:00,Tilikratis L.,Panachaiki
+22,2027-02-28,14:00,Aris Filiaton,Tilikratis L.
+22,2027-02-28,14:00,Lefkimmi,Levante
+22,2027-02-28,14:00,Pallixouriakos,Atromitos Patras
+22,2027-02-28,14:00,Panachaiki,Agios Matthaios
+22,2027-02-28,14:00,Panagriniakos,Plataria
+22,2027-02-28,14:00,Preveza,Panegialios FC

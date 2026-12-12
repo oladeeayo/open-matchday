@@ -1,11 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-15,2026-12-14,21:00,Hull,Spurs,ENG_20261214T2000_hull-city_vs_tottenham,0.2871,1.91,Skybet,-0.4516,no
+15,2026-12-14,21:00,Hull,Spurs,ENG_20261214T2000_hull-city_vs_tottenham,0.2871,1.93,Unibetuk,-0.4459,no
 15,2026-12-13,20:00,Crystal Palace,Man Utd,ENG_20261213T1900_crystal-palace_vs_manchester-united,0.6240,1.58,Unibetuk,-0.0140,yes
-15,2026-12-13,17:30,Coventry,Aston Villa,ENG_20261213T1630_coventry_vs_aston-villa,0.6664,1.67,7BetUK,+0.1128,yes
+15,2026-12-13,17:30,Coventry,Aston Villa,ENG_20261213T1630_coventry_vs_aston-villa,0.6664,1.65,Unibetuk,+0.0995,yes
 15,2026-12-13,15:00,Sunderland,Nott'm Forest,ENG_20261213T1400_sunderland_vs_nottingham,0.2807,2.40,Unibetuk,-0.3264,no
-15,2026-12-13,15:00,Brighton,Everton,ENG_20261213T1400_brighton_vs_everton,0.4914,1.73,Unibetuk,-0.1498,no
-15,2026-12-13,15:00,Arsenal,Bournemouth,ENG_20261213T1400_arsenal_vs_bournemouth,0.5922,1.80,10bet,+0.0660,no
-15,2026-12-12,18:30,Man City,Chelsea,ENG_20261212T1730_manchester-city_vs_chelsea,0.6045,1.45,Unibetuk,-0.1234,yes
-15,2026-12-12,16:00,Liverpool,Leeds,ENG_20261212T1500_liverpool_vs_leeds,0.3734,1.73,Betway,-0.3540,no
-15,2026-12-12,16:00,Ipswich,Newcastle,ENG_20261212T1500_ipswich_vs_newcastle-utd,0.5376,1.73,bet365,-0.0700,no
-15,2026-12-12,16:00,Fulham,Brentford,ENG_20261212T1500_fulham_vs_brentford,0.5779,1.75,Betfair,+0.0113,no
+15,2026-12-13,15:00,Brighton,Everton,ENG_20261213T1400_brighton_vs_everton,0.4914,1.73,Betfair,-0.1498,no
+15,2026-12-13,15:00,Arsenal,Bournemouth,ENG_20261213T1400_arsenal_vs_bournemouth,0.5922,1.80,bet365,+0.0660,no
+15,2026-12-12,18:30,Man City,Chelsea,ENG_20261212T1730_manchester-city_vs_chelsea,0.6045,1.52,Unibetuk,-0.0811,yes
+15,2026-12-12,16:00,Liverpool,Leeds,ENG_20261212T1500_liverpool_vs_leeds,0.3734,1.73,Paddy Power,-0.3540,no
+15,2026-12-12,16:00,Ipswich,Newcastle,ENG_20261212T1500_ipswich_vs_newcastle-utd,0.5376,1.67,bet365,-0.1023,no
+15,2026-12-12,16:00,Fulham,Brentford,ENG_20261212T1500_fulham_vs_brentford,0.5779,1.80,Unibetuk,+0.0402,no

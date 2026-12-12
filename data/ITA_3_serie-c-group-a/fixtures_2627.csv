@@ -1,0 +1,121 @@
+gw,date,time,home,away
+18,2026-12-12,14:30,Lumezzane,Treviso
+18,2026-12-12,17:30,AlbinoLeffe,Lecco
+18,2026-12-12,17:30,Ospitaletto,Giana Erminio
+18,2026-12-12,17:30,Renate,Pro Vercelli
+18,2026-12-13,12:30,Carpi,Trento
+18,2026-12-13,12:30,Juventus U23,Folgore Caratese
+18,2026-12-13,14:30,Arzignano,Dolomiti Bellunesi
+18,2026-12-13,14:30,Cittadella,Alcione Milano
+18,2026-12-13,14:30,Novara,Brescia
+18,2026-12-13,14:30,Pergolettese,Desenzano
+19,2026-12-19,14:30,Alcione Milano,Juventus U23
+19,2026-12-19,14:30,Trento,Novara
+19,2026-12-20,12:30,Desenzano,Cittadella
+19,2026-12-20,12:30,Dolomiti Bellunesi,Pergolettese
+19,2026-12-20,14:30,Brescia,Lumezzane
+19,2026-12-20,14:30,Folgore Caratese,Ospitaletto
+19,2026-12-20,14:30,Giana Erminio,Arzignano
+19,2026-12-20,14:30,Pro Vercelli,AlbinoLeffe
+19,2026-12-20,17:30,Lecco,Renate
+19,2026-12-20,17:30,Treviso,Carpi
+20,2027-01-02,14:30,Novara,Juventus U23
+20,2027-01-03,12:30,Lumezzane,Ospitaletto
+20,2027-01-03,14:30,AlbinoLeffe,Giana Erminio
+20,2027-01-03,14:30,Arzignano,Lecco
+20,2027-01-03,14:30,Dolomiti Bellunesi,Folgore Caratese
+20,2027-01-03,17:30,Carpi,Brescia
+20,2027-01-03,17:30,Desenzano,Pro Vercelli
+20,2027-01-03,17:30,Pergolettese,Cittadella
+20,2027-01-03,17:30,Renate,Alcione Milano
+20,2027-01-03,17:30,Treviso,Trento
+21,2027-01-10,15:00,Alcione Milano,Dolomiti Bellunesi
+21,2027-01-10,15:00,Brescia,Pergolettese
+21,2027-01-10,15:00,Cittadella,Renate
+21,2027-01-10,15:00,Folgore Caratese,Novara
+21,2027-01-10,15:00,Giana Erminio,Lumezzane
+21,2027-01-10,15:00,Juventus U23,Carpi
+21,2027-01-10,15:00,Lecco,Treviso
+21,2027-01-10,15:00,Ospitaletto,AlbinoLeffe
+21,2027-01-10,15:00,Pro Vercelli,Arzignano
+21,2027-01-10,15:00,Trento,Desenzano
+22,2027-01-17,15:00,Arzignano,Ospitaletto
+22,2027-01-17,15:00,Carpi,AlbinoLeffe
+22,2027-01-17,15:00,Desenzano,Brescia
+22,2027-01-17,15:00,Dolomiti Bellunesi,Giana Erminio
+22,2027-01-17,15:00,Folgore Caratese,Pro Vercelli
+22,2027-01-17,15:00,Lecco,Trento
+22,2027-01-17,15:00,Lumezzane,Cittadella
+22,2027-01-17,15:00,Novara,Renate
+22,2027-01-17,15:00,Pergolettese,Juventus U23
+22,2027-01-17,15:00,Treviso,Alcione Milano
+23,2027-01-24,15:00,AlbinoLeffe,Dolomiti Bellunesi
+23,2027-01-24,15:00,Alcione Milano,Folgore Caratese
+23,2027-01-24,15:00,Brescia,Trento
+23,2027-01-24,15:00,Cittadella,Carpi
+23,2027-01-24,15:00,Desenzano,Arzignano
+23,2027-01-24,15:00,Giana Erminio,Lecco
+23,2027-01-24,15:00,Juventus U23,Ospitaletto
+23,2027-01-24,15:00,Pergolettese,Novara
+23,2027-01-24,15:00,Pro Vercelli,Treviso
+23,2027-01-24,15:00,Renate,Lumezzane
+24,2027-01-31,15:00,Alcione Milano,Pro Vercelli
+24,2027-01-31,15:00,Arzignano,AlbinoLeffe
+24,2027-01-31,15:00,Dolomiti Bellunesi,Renate
+24,2027-01-31,15:00,Folgore Caratese,Pergolettese
+24,2027-01-31,15:00,Juventus U23,Cittadella
+24,2027-01-31,15:00,Lecco,Desenzano
+24,2027-01-31,15:00,Novara,Lumezzane
+24,2027-01-31,15:00,Ospitaletto,Carpi
+24,2027-01-31,15:00,Trento,Giana Erminio
+24,2027-01-31,15:00,Treviso,Brescia
+25,2027-02-07,15:00,AlbinoLeffe,Juventus U23
+25,2027-02-07,15:00,Brescia,Alcione Milano
+25,2027-02-07,15:00,Carpi,Novara
+25,2027-02-07,15:00,Cittadella,Ospitaletto
+25,2027-02-07,15:00,Desenzano,Treviso
+25,2027-02-07,15:00,Giana Erminio,Folgore Caratese
+25,2027-02-07,15:00,Lumezzane,Dolomiti Bellunesi
+25,2027-02-07,15:00,Pergolettese,Lecco
+25,2027-02-07,15:00,Pro Vercelli,Trento
+25,2027-02-07,15:00,Renate,Arzignano
+26,2027-02-10,20:45,Alcione Milano,AlbinoLeffe
+26,2027-02-10,20:45,Arzignano,Carpi
+26,2027-02-10,20:45,Dolomiti Bellunesi,Brescia
+26,2027-02-10,20:45,Folgore Caratese,Lumezzane
+26,2027-02-10,20:45,Juventus U23,Desenzano
+26,2027-02-10,20:45,Lecco,Cittadella
+26,2027-02-10,20:45,Ospitaletto,Novara
+26,2027-02-10,20:45,Pro Vercelli,Giana Erminio
+26,2027-02-10,20:45,Trento,Pergolettese
+26,2027-02-10,20:45,Treviso,Renate
+27,2027-02-14,15:00,AlbinoLeffe,Cittadella
+27,2027-02-14,15:00,Brescia,Lecco
+27,2027-02-14,15:00,Carpi,Pro Vercelli
+27,2027-02-14,15:00,Desenzano,Folgore Caratese
+27,2027-02-14,15:00,Giana Erminio,Treviso
+27,2027-02-14,15:00,Lumezzane,Juventus U23
+27,2027-02-14,15:00,Novara,Dolomiti Bellunesi
+27,2027-02-14,15:00,Pergolettese,Arzignano
+27,2027-02-14,15:00,Renate,Ospitaletto
+27,2027-02-14,15:00,Trento,Alcione Milano
+28,2027-02-21,15:00,AlbinoLeffe,Lumezzane
+28,2027-02-21,15:00,Alcione Milano,Lecco
+28,2027-02-21,15:00,Carpi,Pergolettese
+28,2027-02-21,15:00,Cittadella,Novara
+28,2027-02-21,15:00,Dolomiti Bellunesi,Desenzano
+28,2027-02-21,15:00,Folgore Caratese,Trento
+28,2027-02-21,15:00,Giana Erminio,Renate
+28,2027-02-21,15:00,Juventus U23,Arzignano
+28,2027-02-21,15:00,Ospitaletto,Treviso
+28,2027-02-21,15:00,Pro Vercelli,Brescia
+29,2027-02-28,15:00,Arzignano,Cittadella
+29,2027-02-28,15:00,Brescia,Giana Erminio
+29,2027-02-28,15:00,Desenzano,Alcione Milano
+29,2027-02-28,15:00,Lecco,Pro Vercelli
+29,2027-02-28,15:00,Lumezzane,Carpi
+29,2027-02-28,15:00,Novara,AlbinoLeffe
+29,2027-02-28,15:00,Pergolettese,Ospitaletto
+29,2027-02-28,15:00,Renate,Juventus U23
+29,2027-02-28,15:00,Trento,Dolomiti Bellunesi
+29,2027-02-28,15:00,Treviso,Folgore Caratese

@@ -1,0 +1,114 @@
+gw,date,time,home,away
+11,2026-12-12,16:00,Real SC,Portel
+11,2026-12-13,13:00,Lajense,Imortal
+11,2026-12-13,16:00,1º Dezembro,GD Alcochetense
+11,2026-12-13,16:00,Amora,Santa Clara B
+11,2026-12-13,16:00,Juv. Evora,Serpa
+11,2026-12-13,16:00,Lagoa,Sintrense
+11,2026-12-13,16:00,Vitoria Setubal,Aljustrelense
+12,2026-12-20,16:00,Aljustrelense,Real SC
+12,2026-12-20,16:00,GD Alcochetense,Lagoa
+12,2026-12-20,16:00,Imortal,Vitoria Setubal
+12,2026-12-20,16:00,Juv. Evora,Sintrense
+12,2026-12-20,16:00,Portel,1º Dezembro
+12,2026-12-20,16:00,Serpa,Amora
+12,2026-12-20,17:00,Santa Clara B,Lajense
+13,2027-01-10,16:00,1º Dezembro,Aljustrelense
+13,2027-01-10,16:00,Amora,Juv. Evora
+13,2027-01-10,16:00,Lagoa,Portel
+13,2027-01-10,16:00,Real SC,Imortal
+13,2027-01-10,16:00,Sintrense,GD Alcochetense
+13,2027-01-10,16:00,Vitoria Setubal,Santa Clara B
+13,2027-01-10,17:00,Lajense,Serpa
+14,2027-01-17,16:00,1º Dezembro,Imortal
+14,2027-01-17,16:00,GD Alcochetense,Juv. Evora
+14,2027-01-17,16:00,Lagoa,Aljustrelense
+14,2027-01-17,16:00,Real SC,Santa Clara B
+14,2027-01-17,16:00,Sintrense,Portel
+14,2027-01-17,16:00,Vitoria Setubal,Serpa
+14,2027-01-17,17:00,Lajense,Amora
+15,2027-01-24,16:00,Aljustrelense,Sintrense
+15,2027-01-24,16:00,Amora,Vitoria Setubal
+15,2027-01-24,16:00,Juv. Evora,Lajense
+2,2027-01-24,16:00,Lagoa,Imortal
+15,2027-01-24,16:00,Portel,GD Alcochetense
+15,2027-01-24,16:00,Serpa,Real SC
+15,2027-01-24,17:00,Santa Clara B,1º Dezembro
+16,2027-01-30,12:00,Lagoa,Santa Clara B
+16,2027-01-30,16:00,1º Dezembro,Serpa
+16,2027-01-30,16:00,GD Alcochetense,Aljustrelense
+16,2027-01-30,16:00,Portel,Juv. Evora
+16,2027-01-30,16:00,Real SC,Amora
+16,2027-01-30,16:00,Sintrense,Imortal
+16,2027-01-30,16:00,Vitoria Setubal,Lajense
+17,2027-02-07,16:00,Aljustrelense,Portel
+17,2027-02-07,16:00,Amora,1º Dezembro
+17,2027-02-07,16:00,Imortal,GD Alcochetense
+17,2027-02-07,16:00,Juv. Evora,Vitoria Setubal
+17,2027-02-07,16:00,Serpa,Lagoa
+17,2027-02-07,16:30,Lajense,Real SC
+17,2027-02-07,17:00,Santa Clara B,Sintrense
+18,2027-02-14,16:00,1º Dezembro,Lajense
+18,2027-02-14,16:00,Aljustrelense,Juv. Evora
+18,2027-02-14,16:00,GD Alcochetense,Santa Clara B
+18,2027-02-14,16:00,Lagoa,Amora
+18,2027-02-14,16:00,Portel,Imortal
+18,2027-02-14,16:00,Real SC,Vitoria Setubal
+18,2027-02-14,16:00,Sintrense,Serpa
+19,2027-02-21,16:00,Amora,Sintrense
+19,2027-02-21,16:00,Imortal,Aljustrelense
+19,2027-02-21,16:00,Juv. Evora,Real SC
+19,2027-02-21,16:00,Serpa,GD Alcochetense
+19,2027-02-21,16:00,Vitoria Setubal,1º Dezembro
+19,2027-02-21,17:00,Lajense,Lagoa
+19,2027-02-21,17:00,Santa Clara B,Portel
+9,2027-02-24,20:00,Juv. Evora,Santa Clara B
+20,2027-02-28,16:00,1º Dezembro,Real SC
+20,2027-02-28,16:00,Aljustrelense,Santa Clara B
+20,2027-02-28,16:00,GD Alcochetense,Amora
+20,2027-02-28,16:00,Imortal,Juv. Evora
+20,2027-02-28,16:00,Lagoa,Vitoria Setubal
+20,2027-02-28,16:00,Portel,Serpa
+20,2027-02-28,16:00,Sintrense,Lajense
+21,2027-03-07,16:00,Amora,Portel
+21,2027-03-07,16:00,Juv. Evora,1º Dezembro
+21,2027-03-07,16:00,Real SC,Lagoa
+21,2027-03-07,16:00,Serpa,Aljustrelense
+21,2027-03-07,16:00,Vitoria Setubal,Sintrense
+21,2027-03-07,17:00,Lajense,GD Alcochetense
+21,2027-03-07,17:00,Santa Clara B,Imortal
+22,2027-03-14,16:00,Aljustrelense,Amora
+22,2027-03-14,16:00,GD Alcochetense,Vitoria Setubal
+22,2027-03-14,16:00,Imortal,Serpa
+22,2027-03-14,16:00,Lagoa,1º Dezembro
+22,2027-03-14,16:00,Portel,Lajense
+22,2027-03-14,16:00,Sintrense,Real SC
+22,2027-03-14,17:00,Santa Clara B,Juv. Evora
+23,2027-03-21,16:00,1º Dezembro,Sintrense
+23,2027-03-21,16:00,Amora,Imortal
+23,2027-03-21,16:00,Juv. Evora,Lagoa
+23,2027-03-21,16:00,Real SC,GD Alcochetense
+23,2027-03-21,16:00,Serpa,Santa Clara B
+23,2027-03-21,16:00,Vitoria Setubal,Portel
+23,2027-03-21,17:00,Lajense,Aljustrelense
+24,2027-04-04,16:00,Aljustrelense,Vitoria Setubal
+24,2027-04-04,16:00,GD Alcochetense,1º Dezembro
+24,2027-04-04,16:00,Imortal,Lajense
+24,2027-04-04,16:00,Portel,Real SC
+24,2027-04-04,16:00,Santa Clara B,Amora
+24,2027-04-04,16:00,Serpa,Juv. Evora
+24,2027-04-04,16:00,Sintrense,Lagoa
+25,2027-04-11,16:00,1º Dezembro,Portel
+25,2027-04-11,16:00,Amora,Serpa
+25,2027-04-11,16:00,Lagoa,GD Alcochetense
+25,2027-04-11,16:00,Lajense,Santa Clara B
+25,2027-04-11,16:00,Real SC,Aljustrelense
+25,2027-04-11,16:00,Sintrense,Juv. Evora
+25,2027-04-11,16:00,Vitoria Setubal,Imortal
+26,2027-04-17,16:00,Aljustrelense,1º Dezembro
+26,2027-04-17,16:00,GD Alcochetense,Sintrense
+26,2027-04-17,16:00,Imortal,Real SC
+26,2027-04-17,16:00,Juv. Evora,Amora
+26,2027-04-17,16:00,Portel,Lagoa
+26,2027-04-17,16:00,Santa Clara B,Vitoria Setubal
+26,2027-04-17,16:00,Serpa,Lajense

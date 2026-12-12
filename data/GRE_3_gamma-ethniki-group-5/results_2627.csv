@@ -1,0 +1,61 @@
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
+1,2026-09-26,14:00,Diagoras Agias,Nea Artaki,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Anagennisi Schimatariou,AO Karystou,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Fokikos FC,Thiva F.C.,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Kifissos,Asteras Stavrou,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-09-27,14:00,Lamia,Katsantonis Agrafon,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,10:30,Asteras Stavrou,Diagoras Agias,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,AO Karystou,Nea Artaki,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Katsantonis Agrafon,Anagennisi Schimatariou,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Tamynaikos Aliveriou,Fokikos FC,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-10-04,14:00,Thiva F.C.,Kifissos,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-10,13:00,Diagoras Agias,Thiva F.C.,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,AO Karystou,Asteras Stavrou,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,Fokikos FC,Kifissos,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,Lamia,Tamynaikos Aliveriou,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-10-11,14:00,Nea Artaki,Katsantonis Agrafon,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,11:00,Kifissos,Diagoras Agias,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Katsantonis Agrafon,Asteras Stavrou,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Lamia,Fokikos FC,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Tamynaikos Aliveriou,Anagennisi Schimatariou,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-10-18,14:00,Thiva F.C.,AO Karystou,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,11:00,Fokikos FC,Diagoras Agias,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,AO Karystou,Kifissos,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Anagennisi Schimatariou,Lamia,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Katsantonis Agrafon,Thiva F.C.,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-25,14:00,Nea Artaki,Tamynaikos Aliveriou,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-31,12:00,Diagoras Agias,AO Karystou,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Anagennisi Schimatariou,Fokikos FC,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Kifissos,Katsantonis Agrafon,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Lamia,Nea Artaki,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-11-01,14:00,Tamynaikos Aliveriou,Asteras Stavrou,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,10:00,Katsantonis Agrafon,Diagoras Agias,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Asteras Stavrou,Lamia,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Fokikos FC,AO Karystou,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Nea Artaki,Anagennisi Schimatariou,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-08,14:00,Thiva F.C.,Tamynaikos Aliveriou,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,11:00,AO Karystou,Katsantonis Agrafon,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Anagennisi Schimatariou,Asteras Stavrou,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Kifissos,Tamynaikos Aliveriou,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Lamia,Thiva F.C.,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-15,14:00,Nea Artaki,Fokikos FC,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-21,14:00,Thiva F.C.,Anagennisi Schimatariou,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,11:30,Tamynaikos Aliveriou,Diagoras Agias,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Asteras Stavrou,Nea Artaki,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Fokikos FC,Katsantonis Agrafon,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-22,14:00,Kifissos,Lamia,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,11:00,Diagoras Agias,Lamia,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,AO Karystou,Tamynaikos Aliveriou,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,Anagennisi Schimatariou,Kifissos,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,Asteras Stavrou,Fokikos FC,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-28,14:00,Nea Artaki,Thiva F.C.,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,11:00,Diagoras Agias,Anagennisi Schimatariou,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,Kifissos,Nea Artaki,1,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,Lamia,AO Karystou,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,Tamynaikos Aliveriou,Katsantonis Agrafon,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-02,14:00,Thiva F.C.,Asteras Stavrou,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,11:00,Nea Artaki,Diagoras Agias,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,AO Karystou,Anagennisi Schimatariou,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Asteras Stavrou,Kifissos,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Katsantonis Agrafon,Lamia,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-06,14:00,Thiva F.C.,Fokikos FC,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway

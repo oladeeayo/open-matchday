@@ -1,0 +1,71 @@
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
+1,2026-08-16,11:00,Braga B,Maia Lidador,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,17:00,AD Limianos,Chaves B,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,17:00,Brito,GD Braganca,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,17:00,Celoricense,CDC Montalegre,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,17:00,Ponte da Barca,Vila Mea,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,17:00,Rebordosa,Tirsense,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,17:00,Vinhais,Maria de Fonte,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:00,CDC Montalegre,Brito,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:00,Chaves B,Rebordosa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:00,GD Braganca,Braga B,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:00,Maia Lidador,Ponte da Barca,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:00,Maria de Fonte,Celoricense,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:00,Tirsense,Vinhais,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:00,Vila Mea,AD Limianos,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-05,16:00,Braga B,CDC Montalegre,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-06,17:00,Brito,Maria de Fonte,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-06,17:00,Celoricense,Tirsense,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-06,17:00,Maia Lidador,GD Braganca,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-06,17:00,Ponte da Barca,AD Limianos,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-06,17:00,Rebordosa,Vila Mea,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-09-06,17:00,Vinhais,Chaves B,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-13,15:00,CDC Montalegre,Maia Lidador,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-13,15:00,GD Braganca,Ponte da Barca,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-13,15:00,Tirsense,Brito,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-13,15:00,Vila Mea,Vinhais,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-13,16:00,Maria de Fonte,Braga B,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-13,17:30,Chaves B,Celoricense,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-27,17:00,AD Limianos,Rebordosa,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-11,15:00,Braga B,Tirsense,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-11,15:00,Brito,Chaves B,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-11,15:00,Celoricense,Vila Mea,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-11,15:00,GD Braganca,CDC Montalegre,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-11,15:00,Maia Lidador,Maria de Fonte,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-11,15:00,Ponte da Barca,Rebordosa,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-10-11,15:00,Vinhais,AD Limianos,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-25,16:00,AD Limianos,Celoricense,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-25,16:00,CDC Montalegre,Ponte da Barca,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-25,16:00,Chaves B,Braga B,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-25,16:00,Rebordosa,Vinhais,8,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-25,16:00,Tirsense,Maia Lidador,3,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-25,16:00,Vila Mea,Brito,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-25,17:00,Maria de Fonte,GD Braganca,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-01,16:00,Braga B,Vila Mea,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-01,16:00,Brito,AD Limianos,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-01,16:00,CDC Montalegre,Maria de Fonte,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-01,16:00,Celoricense,Rebordosa,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-01,16:00,GD Braganca,Tirsense,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-01,16:00,Maia Lidador,Chaves B,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-01,16:00,Ponte da Barca,Vinhais,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:00,AD Limianos,Braga B,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:00,Chaves B,GD Braganca,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:00,Maria de Fonte,Ponte da Barca,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:00,Rebordosa,Brito,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:00,Tirsense,CDC Montalegre,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:00,Vila Mea,Maia Lidador,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:00,Vinhais,Celoricense,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-28,16:00,Braga B,Rebordosa,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-28,16:00,CDC Montalegre,Chaves B,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-28,16:00,GD Braganca,Vila Mea,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-28,16:00,Maia Lidador,AD Limianos,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-29,16:00,Brito,Vinhais,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-29,16:00,Ponte da Barca,Celoricense,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-29,17:00,Maria de Fonte,Tirsense,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-06,16:00,AD Limianos,GD Braganca,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-06,16:00,Celoricense,Brito,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-06,16:00,Chaves B,Maria de Fonte,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-06,16:00,Rebordosa,Maia Lidador,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-06,16:00,Tirsense,Ponte da Barca,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-06,16:00,Vila Mea,CDC Montalegre,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-06,16:00,Vinhais,Braga B,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway

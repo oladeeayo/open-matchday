@@ -1,0 +1,113 @@
+gw,date,time,home,away
+11,2026-12-13,16:00,Fatima,Alverca B
+11,2026-12-13,16:00,Fazendense,Uniao Da Serra
+11,2026-12-13,16:00,Malveira,Mortagua
+11,2026-12-13,16:00,Nazarenos,Naval 1893
+11,2026-12-13,16:00,Oliveira Hospital,O Elvas CAD
+11,2026-12-13,16:00,Os Marialvas,Nogueirense
+11,2026-12-13,16:00,Sertanense,SB Castelo Branco
+12,2026-12-20,16:00,Alverca B,Nazarenos
+12,2026-12-20,16:00,Mortagua,Os Marialvas
+12,2026-12-20,16:00,Naval 1893,Sertanense
+12,2026-12-20,16:00,Nogueirense,Fatima
+12,2026-12-20,16:00,Oliveira Hospital,Uniao Da Serra
+12,2026-12-20,16:00,SB Castelo Branco,Fazendense
+12,2026-12-21,20:45,O Elvas CAD,Malveira
+13,2027-01-10,16:00,Fatima,Mortagua
+13,2027-01-10,16:00,Fazendense,Naval 1893
+13,2027-01-10,16:00,Malveira,Oliveira Hospital
+13,2027-01-10,16:00,Nazarenos,Nogueirense
+13,2027-01-10,16:00,Os Marialvas,O Elvas CAD
+13,2027-01-10,16:00,Sertanense,Alverca B
+13,2027-01-10,16:00,Uniao Da Serra,SB Castelo Branco
+14,2027-01-17,16:00,Fatima,O Elvas CAD
+14,2027-01-17,16:00,Fazendense,Alverca B
+14,2027-01-17,16:00,Nazarenos,Mortagua
+14,2027-01-17,16:00,Os Marialvas,Malveira
+14,2027-01-17,16:00,SB Castelo Branco,Oliveira Hospital
+14,2027-01-17,16:00,Sertanense,Nogueirense
+14,2027-01-17,16:00,Uniao Da Serra,Naval 1893
+15,2027-01-24,16:00,Alverca B,Uniao Da Serra
+15,2027-01-24,16:00,Malveira,Fatima
+15,2027-01-24,16:00,Mortagua,Sertanense
+15,2027-01-24,16:00,Naval 1893,SB Castelo Branco
+15,2027-01-24,16:00,Nogueirense,Fazendense
+15,2027-01-24,16:00,O Elvas CAD,Nazarenos
+15,2027-01-24,16:00,Oliveira Hospital,Os Marialvas
+16,2027-01-30,16:00,Fatima,Os Marialvas
+16,2027-01-30,16:00,Fazendense,Mortagua
+16,2027-01-30,16:00,Naval 1893,Oliveira Hospital
+16,2027-01-30,16:00,Nazarenos,Malveira
+16,2027-01-30,16:00,SB Castelo Branco,Alverca B
+16,2027-01-30,16:00,Sertanense,O Elvas CAD
+16,2027-01-30,16:00,Uniao Da Serra,Nogueirense
+17,2027-02-07,16:00,Alverca B,Naval 1893
+17,2027-02-07,16:00,Malveira,Sertanense
+17,2027-02-07,16:00,Mortagua,Uniao Da Serra
+17,2027-02-07,16:00,Nogueirense,SB Castelo Branco
+17,2027-02-07,16:00,O Elvas CAD,Fazendense
+17,2027-02-07,16:00,Oliveira Hospital,Fatima
+17,2027-02-07,16:00,Os Marialvas,Nazarenos
+18,2027-02-14,16:00,Alverca B,Oliveira Hospital
+18,2027-02-14,16:00,Fazendense,Malveira
+18,2027-02-14,16:00,Naval 1893,Nogueirense
+18,2027-02-14,16:00,Nazarenos,Fatima
+18,2027-02-14,16:00,SB Castelo Branco,Mortagua
+18,2027-02-14,16:00,Sertanense,Os Marialvas
+18,2027-02-14,16:00,Uniao Da Serra,O Elvas CAD
+19,2027-02-21,16:00,Fatima,Sertanense
+19,2027-02-21,16:00,Malveira,Uniao Da Serra
+19,2027-02-21,16:00,Mortagua,Naval 1893
+19,2027-02-21,16:00,Nogueirense,Alverca B
+19,2027-02-21,16:00,O Elvas CAD,SB Castelo Branco
+19,2027-02-21,16:00,Oliveira Hospital,Nazarenos
+19,2027-02-21,16:00,Os Marialvas,Fazendense
+20,2027-02-28,16:00,Alverca B,Mortagua
+20,2027-02-28,16:00,Fazendense,Fatima
+20,2027-02-28,16:00,Naval 1893,O Elvas CAD
+20,2027-02-28,16:00,Nogueirense,Oliveira Hospital
+20,2027-02-28,16:00,SB Castelo Branco,Malveira
+20,2027-02-28,16:00,Sertanense,Nazarenos
+20,2027-02-28,16:00,Uniao Da Serra,Os Marialvas
+21,2027-03-07,16:00,Fatima,Uniao Da Serra
+21,2027-03-07,16:00,Malveira,Naval 1893
+21,2027-03-07,16:00,Mortagua,Nogueirense
+21,2027-03-07,16:00,Nazarenos,Fazendense
+21,2027-03-07,16:00,O Elvas CAD,Alverca B
+21,2027-03-07,16:00,Oliveira Hospital,Sertanense
+21,2027-03-07,16:00,Os Marialvas,SB Castelo Branco
+22,2027-03-14,16:00,Alverca B,Malveira
+22,2027-03-14,16:00,Fazendense,Sertanense
+22,2027-03-14,16:00,Mortagua,Oliveira Hospital
+22,2027-03-14,16:00,Naval 1893,Os Marialvas
+22,2027-03-14,16:00,Nogueirense,O Elvas CAD
+22,2027-03-14,16:00,SB Castelo Branco,Fatima
+22,2027-03-14,16:00,Uniao Da Serra,Nazarenos
+23,2027-03-21,16:00,Fatima,Naval 1893
+23,2027-03-21,16:00,Malveira,Nogueirense
+23,2027-03-21,16:00,Nazarenos,SB Castelo Branco
+23,2027-03-21,16:00,O Elvas CAD,Mortagua
+23,2027-03-21,16:00,Oliveira Hospital,Fazendense
+23,2027-03-21,16:00,Os Marialvas,Alverca B
+23,2027-03-21,16:00,Sertanense,Uniao Da Serra
+24,2027-04-04,16:00,Alverca B,Fatima
+24,2027-04-04,16:00,Mortagua,Malveira
+24,2027-04-04,16:00,Naval 1893,Nazarenos
+24,2027-04-04,16:00,Nogueirense,Os Marialvas
+24,2027-04-04,16:00,O Elvas CAD,Oliveira Hospital
+24,2027-04-04,16:00,SB Castelo Branco,Sertanense
+24,2027-04-04,16:00,Uniao Da Serra,Fazendense
+25,2027-04-11,16:00,Fatima,Nogueirense
+25,2027-04-11,16:00,Fazendense,SB Castelo Branco
+25,2027-04-11,16:00,Malveira,O Elvas CAD
+25,2027-04-11,16:00,Nazarenos,Alverca B
+25,2027-04-11,16:00,Os Marialvas,Mortagua
+25,2027-04-11,16:00,Sertanense,Naval 1893
+25,2027-04-11,16:00,Uniao Da Serra,Oliveira Hospital
+26,2027-04-17,16:00,Alverca B,Sertanense
+26,2027-04-17,16:00,Mortagua,Fatima
+26,2027-04-17,16:00,Naval 1893,Fazendense
+26,2027-04-17,16:00,Nogueirense,Nazarenos
+26,2027-04-17,16:00,O Elvas CAD,Os Marialvas
+26,2027-04-17,16:00,Oliveira Hospital,Malveira
+26,2027-04-17,16:00,SB Castelo Branco,Uniao Da Serra

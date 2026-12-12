@@ -1,0 +1,121 @@
+gw,date,time,home,away
+18,2026-12-12,14:30,Atalanta U23,Pianese
+18,2026-12-12,14:30,Forli,Perugia
+18,2026-12-12,14:30,Pineto,Torres
+18,2026-12-12,17:30,Ostiamare,Campobasso
+18,2026-12-13,14:30,Gubbio,Sambenedettese
+18,2026-12-13,17:30,Ravenna,Grosseto
+18,2026-12-13,17:30,Reggiana,Pescara
+18,2026-12-13,17:30,Spezia,Guidonia
+18,2026-12-13,17:30,Vis Pesaro,Vado
+18,2026-12-14,20:45,Latina,Livorno
+19,2026-12-18,20:30,Grosseto,Forli
+19,2026-12-18,20:30,Sambenedettese,Ostiamare
+19,2026-12-19,14:30,Pianese,Spezia
+19,2026-12-19,14:30,Torres,Vis Pesaro
+19,2026-12-19,17:30,Campobasso,Reggiana
+19,2026-12-19,17:30,Livorno,Gubbio
+19,2026-12-19,17:30,Pescara,Latina
+19,2026-12-19,17:30,Vado,Pineto
+19,2026-12-20,14:30,Perugia,Atalanta U23
+19,2026-12-20,17:30,Guidonia,Ravenna
+20,2027-01-02,14:30,Forli,Sambenedettese
+20,2027-01-02,14:30,Pianese,Campobasso
+20,2027-01-02,14:30,Spezia,Grosseto
+20,2027-01-02,14:30,Torres,Livorno
+20,2027-01-02,17:30,Pineto,Latina
+20,2027-01-03,14:30,Atalanta U23,Vado
+20,2027-01-03,14:30,Gubbio,Guidonia
+20,2027-01-03,17:30,Ravenna,Reggiana
+20,2027-01-04,20:30,Ostiamare,Perugia
+20,2027-01-04,20:30,Vis Pesaro,Pescara
+21,2027-01-10,15:00,Campobasso,Spezia
+21,2027-01-10,15:00,Grosseto,Ostiamare
+21,2027-01-10,15:00,Guidonia,Atalanta U23
+21,2027-01-10,15:00,Latina,Ravenna
+21,2027-01-10,15:00,Livorno,Pineto
+21,2027-01-10,15:00,Perugia,Vis Pesaro
+21,2027-01-10,15:00,Pescara,Forli
+21,2027-01-10,15:00,Reggiana,Gubbio
+21,2027-01-10,15:00,Sambenedettese,Torres
+21,2027-01-10,15:00,Vado,Pianese
+22,2027-01-17,15:00,Atalanta U23,Livorno
+22,2027-01-17,15:00,Forli,Latina
+22,2027-01-17,15:00,Gubbio,Campobasso
+22,2027-01-17,15:00,Ostiamare,Vis Pesaro
+22,2027-01-17,15:00,Pianese,Guidonia
+22,2027-01-17,15:00,Pineto,Perugia
+22,2027-01-17,15:00,Ravenna,Pescara
+22,2027-01-17,15:00,Spezia,Sambenedettese
+22,2027-01-17,15:00,Torres,Grosseto
+22,2027-01-17,15:00,Vado,Reggiana
+23,2027-01-24,15:00,Campobasso,Vado
+23,2027-01-24,15:00,Grosseto,Pianese
+23,2027-01-24,15:00,Latina,Gubbio
+23,2027-01-24,15:00,Livorno,Spezia
+23,2027-01-24,15:00,Ostiamare,Torres
+23,2027-01-24,15:00,Perugia,Ravenna
+23,2027-01-24,15:00,Pescara,Atalanta U23
+23,2027-01-24,15:00,Reggiana,Guidonia
+23,2027-01-24,15:00,Sambenedettese,Pineto
+23,2027-01-24,15:00,Vis Pesaro,Forli
+24,2027-01-31,15:00,Atalanta U23,Sambenedettese
+24,2027-01-31,15:00,Campobasso,Grosseto
+24,2027-01-31,15:00,Forli,Pineto
+24,2027-01-31,15:00,Gubbio,Pescara
+24,2027-01-31,15:00,Guidonia,Latina
+24,2027-01-31,15:00,Pianese,Torres
+24,2027-01-31,15:00,Ravenna,Ostiamare
+24,2027-01-31,15:00,Reggiana,Vis Pesaro
+24,2027-01-31,15:00,Spezia,Perugia
+24,2027-01-31,15:00,Vado,Livorno
+25,2027-02-07,15:00,Latina,Reggiana
+25,2027-02-07,15:00,Livorno,Guidonia
+25,2027-02-07,15:00,Ostiamare,Gubbio
+25,2027-02-07,15:00,Perugia,Grosseto
+25,2027-02-07,15:00,Pescara,Vado
+25,2027-02-07,15:00,Pineto,Campobasso
+25,2027-02-07,15:00,Ravenna,Atalanta U23
+25,2027-02-07,15:00,Sambenedettese,Pianese
+25,2027-02-07,15:00,Torres,Forli
+25,2027-02-07,15:00,Vis Pesaro,Spezia
+26,2027-02-10,20:45,Atalanta U23,Latina
+26,2027-02-10,20:45,Campobasso,Sambenedettese
+26,2027-02-10,20:45,Forli,Ostiamare
+26,2027-02-10,20:45,Grosseto,Pineto
+26,2027-02-10,20:45,Gubbio,Ravenna
+26,2027-02-10,20:45,Guidonia,Vis Pesaro
+26,2027-02-10,20:45,Pianese,Livorno
+26,2027-02-10,20:45,Reggiana,Perugia
+26,2027-02-10,20:45,Spezia,Pescara
+26,2027-02-10,20:45,Vado,Torres
+27,2027-02-14,15:00,Forli,Vado
+27,2027-02-14,15:00,Ostiamare,Latina
+27,2027-02-14,15:00,Perugia,Gubbio
+27,2027-02-14,15:00,Pescara,Livorno
+27,2027-02-14,15:00,Pineto,Guidonia
+27,2027-02-14,15:00,Ravenna,Pianese
+27,2027-02-14,15:00,Sambenedettese,Grosseto
+27,2027-02-14,15:00,Spezia,Reggiana
+27,2027-02-14,15:00,Torres,Campobasso
+27,2027-02-14,15:00,Vis Pesaro,Atalanta U23
+28,2027-02-21,15:00,Atalanta U23,Torres
+28,2027-02-21,15:00,Campobasso,Ravenna
+28,2027-02-21,15:00,Grosseto,Vis Pesaro
+28,2027-02-21,15:00,Gubbio,Spezia
+28,2027-02-21,15:00,Guidonia,Pescara
+28,2027-02-21,15:00,Latina,Sambenedettese
+28,2027-02-21,15:00,Livorno,Forli
+28,2027-02-21,15:00,Pianese,Ostiamare
+28,2027-02-21,15:00,Reggiana,Pineto
+28,2027-02-21,15:00,Vado,Perugia
+29,2027-02-28,15:00,Atalanta U23,Gubbio
+29,2027-02-28,15:00,Forli,Guidonia
+29,2027-02-28,15:00,Grosseto,Livorno
+29,2027-02-28,15:00,Ostiamare,Pescara
+29,2027-02-28,15:00,Perugia,Campobasso
+29,2027-02-28,15:00,Pineto,Pianese
+29,2027-02-28,15:00,Sambenedettese,Vado
+29,2027-02-28,15:00,Spezia,Ravenna
+29,2027-02-28,15:00,Torres,Reggiana
+29,2027-02-28,15:00,Vis Pesaro,Latina

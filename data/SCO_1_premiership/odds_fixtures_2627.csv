@@ -1,5 +1,9 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-18,2026-12-13,16:00,Heart of Midlothian,Motherwell,SCO_20261213T1500_hearts_vs_motherwell,OfQxxg7N,2026-12-13T15:00:00Z,20,1.55,4.5,5.6,1.63,1.54,Unibetuk,2026-12-11T14:23:28Z
-18,2026-12-12,16:00,Kilmarnock,Dundee,SCO_20261212T1500_kilmarnock_vs_dundee-fc,fwH8WWUp,2026-12-12T15:00:00Z,20,1.95,3.8,3.75,1.57,1.67,bet365,2026-12-11T14:23:28Z
-18,2026-12-12,16:00,Falkirk,Aberdeen,SCO_20261212T1500_falkirk_vs_aberdeen,jsSUwFxB,2026-12-12T15:00:00Z,20,2.4,3.6,2.9,1.62,1.8,bet365,2026-12-11T14:23:28Z
-18,2026-12-12,16:00,Dundee United,St. Mirren,SCO_20261212T1500_dundee-utd_vs_st-mirren,bZ9Nuy8b,2026-12-12T15:00:00Z,20,1.65,4.4,4.75,1.5,1.45,Unibetuk,2026-12-11T14:23:28Z
+19,2026-12-19,16:00,St. Mirren,Falkirk,SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,2026-12-19T15:00:00Z,7,2.75,3.65,2.4,1.57,1.67,bet365,2026-12-12T11:37:32Z
+19,2026-12-19,16:00,Motherwell,Dundee,SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,2026-12-19T15:00:00Z,7,1.67,4.0,4.6,1.62,1.57,10bet,2026-12-12T11:37:32Z
+19,2026-12-19,16:00,Hibernian,St. Johnstone,SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,2026-12-19T15:00:00Z,10,1.75,3.9,4.35,1.62,1.67,SpreadEX,2026-12-12T11:37:32Z
+19,2026-12-19,16:00,Dundee United,Kilmarnock,SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,2026-12-19T15:00:00Z,7,1.73,4.4,4.3,1.44,1.4,10bet,2026-12-12T11:37:32Z
+18,2026-12-13,16:00,Heart of Midlothian,Motherwell,SCO_20261213T1500_hearts_vs_motherwell,OfQxxg7N,2026-12-13T15:00:00Z,20,1.55,4.5,5.5,1.62,1.54,Unibetuk,2026-12-12T11:37:32Z
+18,2026-12-12,16:00,Kilmarnock,Dundee,SCO_20261212T1500_kilmarnock_vs_dundee-fc,fwH8WWUp,2026-12-12T15:00:00Z,20,1.91,3.8,4.0,1.62,1.67,bet365,2026-12-12T11:37:32Z
+18,2026-12-12,16:00,Falkirk,Aberdeen,SCO_20261212T1500_falkirk_vs_aberdeen,jsSUwFxB,2026-12-12T15:00:00Z,20,2.5,3.5,2.88,1.65,1.87,Betfair,2026-12-12T11:37:32Z
+18,2026-12-12,16:00,Dundee United,St. Mirren,SCO_20261212T1500_dundee-utd_vs_st-mirren,bZ9Nuy8b,2026-12-12T15:00:00Z,20,1.73,4.5,4.6,1.5,1.5,bet365,2026-12-12T11:37:32Z
