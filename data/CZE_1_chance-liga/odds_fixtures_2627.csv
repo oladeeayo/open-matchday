@@ -1,8 +1,6 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-18,2026-12-14,19:00,Teplice,Sparta Prague,CZE_20261214T1800_teplice_vs_sparta-prague,v7nmC7oo,2026-12-14T18:00:00Z,20,4.33,3.9,1.7,1.64,1.65,bet365,2026-12-12T11:37:32Z
-18,2026-12-13,18:00,Slavia Prague,Liberec,CZE_20261213T1700_slavia-prague_vs_liberec,AidHHTNN,2026-12-13T17:00:00Z,20,1.55,4.33,5.67,1.85,1.75,Betfair,2026-12-12T11:37:32Z
-18,2026-12-13,15:00,Jablonec,Bohemians,CZE_20261213T1400_jablonec_vs_bohemians-1905,W0ZYZAwh,2026-12-13T14:00:00Z,20,2.05,3.7,4.0,1.75,1.9,bet365,2026-12-12T11:37:32Z
-18,2026-12-13,13:00,Sigma Olomouc,Slovacko,CZE_20261213T1200_sigma-olomouc_vs_slovacko,K4vcU67T,2026-12-13T12:00:00Z,20,1.62,4.2,5.25,1.7,1.65,Unibetuk,2026-12-12T11:37:32Z
-18,2026-12-12,18:00,Hradec Kralove,Zbrojovka Brno,CZE_20261212T1700_hradec-kralove_vs_zbrojovka-brno,UwQSOpVj,2026-12-12T17:00:00Z,20,1.91,3.5,4.2,1.8,1.9,bet365,2026-12-12T11:37:32Z
-18,2026-12-12,15:00,Mlada Boleslav,FK Pardubice,CZE_20261212T1400_mlada-boleslav_vs_fk-pardubice,nitkWSxH,2026-12-12T14:00:00Z,20,2.25,3.7,3.0,1.57,1.65,bet365,2026-12-12T11:37:32Z
-18,2026-12-12,15:00,Artis Brno,Ostrava,CZE_20261212T1400_artis-brno_vs_ostrava,4tvCtwuC,2026-12-12T14:00:00Z,20,2.43,3.4,2.9,1.7,1.85,bet365,2026-12-12T11:37:32Z
+18,2026-12-14,19:00,Teplice,Sparta Prague,CZE_20261214T1800_teplice_vs_sparta-prague,v7nmC7oo,2026-12-14T18:00:00Z,20,4.33,3.9,1.7,1.64,1.65,bet365,2026-12-12T14:20:11Z
+18,2026-12-13,18:00,Slavia Prague,Liberec,CZE_20261213T1700_slavia-prague_vs_liberec,AidHHTNN,2026-12-13T17:00:00Z,20,1.55,4.33,5.67,1.85,1.75,Betfair,2026-12-12T14:20:11Z
+18,2026-12-13,15:00,Jablonec,Bohemians,CZE_20261213T1400_jablonec_vs_bohemians-1905,W0ZYZAwh,2026-12-13T14:00:00Z,20,2.05,3.7,4.2,1.75,1.87,Betfair,2026-12-12T14:20:11Z
+18,2026-12-13,13:00,Sigma Olomouc,Slovacko,CZE_20261213T1200_sigma-olomouc_vs_slovacko,K4vcU67T,2026-12-13T12:00:00Z,20,1.62,4.2,5.25,1.7,1.65,Unibetuk,2026-12-12T14:20:11Z
+18,2026-12-12,18:00,Hradec Kralove,Zbrojovka Brno,CZE_20261212T1700_hradec-kralove_vs_zbrojovka-brno,UwQSOpVj,2026-12-12T17:00:00Z,20,1.92,3.5,4.2,1.85,2.0,bet365,2026-12-12T14:20:11Z

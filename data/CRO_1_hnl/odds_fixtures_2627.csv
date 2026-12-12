@@ -1,10 +1,8 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-18,2026-12-19,18:00,Rijeka,Slaven Belupo,CRO_20261219T1700_rijeka_vs_slaven-belupo,KImVXoRP,2026-12-19T17:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
-18,2026-12-19,15:00,Varazdin,Lok. Zagreb,CRO_20261219T1400_varazdin_vs_lok-zagreb,6ecyC446,2026-12-19T14:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
-18,2026-12-19,12:30,Rudes,Gorica,CRO_20261219T1130_rudes_vs_hnk-gorica,QHeLFn5s,2026-12-19T11:30:00Z,0,,,,,,,2026-12-12T11:37:32Z
-18,2026-12-18,18:00,Istra 1961,Osijek,CRO_20261218T1700_istra-1961_vs_osijek,YsaTDQZg,2026-12-18T17:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
-17,2026-12-14,18:00,Lok. Zagreb,Din. Zagreb,CRO_20261214T1700_lok-zagreb_vs_din-zagreb,AXadaRK0,2026-12-14T17:00:00Z,20,10.5,6.0,1.27,1.91,1.42,10bet,2026-12-12T11:37:32Z
-17,2026-12-13,18:00,Osijek,Varazdin,CRO_20261213T1700_osijek_vs_varazdin,2uI3c5kD,2026-12-13T17:00:00Z,20,2.3,3.3,3.0,1.7,1.87,Betfair,2026-12-12T11:37:32Z
-17,2026-12-13,15:00,Hajduk Split,Rijeka,CRO_20261213T1400_hajduk-split_vs_rijeka,27dl1mjl,2026-12-13T14:00:00Z,20,1.95,3.4,4.0,1.73,1.9,Betfair,2026-12-12T11:37:32Z
-17,2026-12-12,15:00,Gorica,Istra 1961,CRO_20261212T1400_hnk-gorica_vs_istra-1961,fZ4kL8sK,2026-12-12T14:00:00Z,20,2.75,3.4,2.42,1.7,1.85,bet365,2026-12-12T11:37:32Z
-17,2026-12-12,12:30,Slaven Belupo,Rudes,CRO_20261212T1130_slaven-belupo_vs_rudes,WKZGJe6F,2026-12-12T11:30:00Z,20,1.8,3.6,4.33,1.78,1.85,Betway,2026-12-12T11:37:32Z
+18,2026-12-19,18:00,Rijeka,Slaven Belupo,CRO_20261219T1700_rijeka_vs_slaven-belupo,KImVXoRP,2026-12-19T17:00:00Z,0,,,,,,,2026-12-12T14:20:11Z
+18,2026-12-19,15:00,Varazdin,Lok. Zagreb,CRO_20261219T1400_varazdin_vs_lok-zagreb,6ecyC446,2026-12-19T14:00:00Z,0,,,,,,,2026-12-12T14:20:11Z
+18,2026-12-19,12:30,Rudes,Gorica,CRO_20261219T1130_rudes_vs_hnk-gorica,QHeLFn5s,2026-12-19T11:30:00Z,1,2.4,3.2,2.6,1.62,1.73,Betfred,2026-12-12T14:20:11Z
+18,2026-12-18,18:00,Istra 1961,Osijek,CRO_20261218T1700_istra-1961_vs_osijek,YsaTDQZg,2026-12-18T17:00:00Z,0,,,,,,,2026-12-12T14:20:11Z
+17,2026-12-14,18:00,Lok. Zagreb,Din. Zagreb,CRO_20261214T1700_lok-zagreb_vs_din-zagreb,AXadaRK0,2026-12-14T17:00:00Z,20,10.5,6.0,1.27,1.91,1.42,10bet,2026-12-12T14:20:11Z
+17,2026-12-13,18:00,Osijek,Varazdin,CRO_20261213T1700_osijek_vs_varazdin,2uI3c5kD,2026-12-13T17:00:00Z,20,2.3,3.3,3.0,1.7,1.87,Betfair,2026-12-12T14:20:11Z
+17,2026-12-13,15:00,Hajduk Split,Rijeka,CRO_20261213T1400_hajduk-split_vs_rijeka,27dl1mjl,2026-12-13T14:00:00Z,20,1.95,3.4,4.0,1.78,2.0,SpreadEX,2026-12-12T14:20:11Z

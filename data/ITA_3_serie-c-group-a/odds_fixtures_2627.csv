@@ -1,13 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-19,2026-12-19,14:30,Trento,Novara,ITA_20261219T1330_trento_vs_novara,GrpGSc9C,2026-12-19T13:30:00Z,0,,,,,,,2026-12-12T11:37:32Z
-19,2026-12-19,14:30,Alcione Milano,Juventus U23,ITA_20261219T1330_alcione-milano_vs_juventus,pY4KJ2Qs,2026-12-19T13:30:00Z,0,,,,,,,2026-12-12T11:37:32Z
-18,2026-12-13,14:30,Pergolettese,Desenzano,ITA_20261213T1330_pergolettese_vs_desenzano-calvina,SpW1E7l2,2026-12-13T13:30:00Z,15,2.25,3.1,3.8,2.0,2.3,Talksportbet,2026-12-12T11:37:32Z
-18,2026-12-13,14:30,Novara,Brescia,ITA_20261213T1330_novara_vs_union-brescia,OlsOLkdS,2026-12-13T13:30:00Z,15,5.0,3.5,1.75,2.0,2.15,Betfair,2026-12-12T11:37:32Z
-18,2026-12-13,14:30,Cittadella,Alcione Milano,ITA_20261213T1330_cittadella_vs_alcione-milano,xEhM1U4d,2026-12-13T13:30:00Z,15,1.58,4.0,5.6,1.8,1.73,10bet,2026-12-12T11:37:32Z
-18,2026-12-13,14:30,Arzignano,Dolomiti Bellunesi,ITA_20261213T1330_arzignano_vs_dolomiti-bellunesi,YH3r9CCM,2026-12-13T13:30:00Z,15,1.67,3.7,5.75,1.95,1.95,Unibetuk,2026-12-12T11:37:32Z
-18,2026-12-13,12:30,Juventus U23,Folgore Caratese,ITA_20261213T1130_juventus_vs_folgore-caratese,4Kp8PXd3,2026-12-13T11:30:00Z,17,1.88,3.5,4.1,1.8,2.0,Paddy Power,2026-12-12T11:37:32Z
-18,2026-12-13,12:30,Carpi,Trento,ITA_20261213T1130_carpi_vs_trento,UmkE3jzp,2026-12-13T11:30:00Z,15,3.7,3.4,2.3,1.85,2.0,Ladbrokes,2026-12-12T11:37:32Z
-18,2026-12-12,17:30,Renate,Pro Vercelli,ITA_20261212T1630_renate_vs_pro-vercelli,fiOmxBt9,2026-12-12T16:30:00Z,17,1.73,3.7,4.5,1.73,1.85,Betfair,2026-12-12T11:37:32Z
-18,2026-12-12,17:30,Ospitaletto,Giana Erminio,ITA_20261212T1630_ospitaletto_vs_giana-erminio,fXXgGTJk,2026-12-12T16:30:00Z,17,1.6,3.9,5.4,1.8,1.77,10bet,2026-12-12T11:37:32Z
-18,2026-12-12,17:30,AlbinoLeffe,Lecco,ITA_20261212T1630_albinoleffe_vs_lecco,SK0zBYsA,2026-12-12T16:30:00Z,17,2.5,3.25,2.9,1.75,2.05,10bet,2026-12-12T11:37:32Z
-18,2026-12-12,14:30,Lumezzane,Treviso,ITA_20261212T1330_lumezzane_vs_treviso,xYrGNBRF,2026-12-12T13:30:00Z,17,3.1,3.3,2.2,1.78,2.0,Paddy Power,2026-12-12T11:37:32Z
+19,2026-12-19,14:30,Trento,Novara,ITA_20261219T1330_trento_vs_novara,GrpGSc9C,2026-12-19T13:30:00Z,0,,,,,,,2026-12-12T14:20:11Z
+19,2026-12-19,14:30,Alcione Milano,Juventus U23,ITA_20261219T1330_alcione-milano_vs_juventus,pY4KJ2Qs,2026-12-19T13:30:00Z,0,,,,,,,2026-12-12T14:20:11Z
+18,2026-12-13,14:30,Pergolettese,Desenzano,ITA_20261213T1330_pergolettese_vs_desenzano-calvina,SpW1E7l2,2026-12-13T13:30:00Z,17,2.25,3.1,3.8,2.0,2.3,William Hill,2026-12-12T14:20:11Z
+18,2026-12-13,14:30,Novara,Brescia,ITA_20261213T1330_novara_vs_union-brescia,OlsOLkdS,2026-12-13T13:30:00Z,16,5.0,3.5,1.75,2.0,2.15,Betfair,2026-12-12T14:20:11Z
+18,2026-12-13,14:30,Cittadella,Alcione Milano,ITA_20261213T1330_cittadella_vs_alcione-milano,xEhM1U4d,2026-12-13T13:30:00Z,17,1.58,4.0,5.6,1.8,1.73,10bet,2026-12-12T14:20:11Z
+18,2026-12-13,14:30,Arzignano,Dolomiti Bellunesi,ITA_20261213T1330_arzignano_vs_dolomiti-bellunesi,YH3r9CCM,2026-12-13T13:30:00Z,17,1.67,3.7,5.75,1.95,1.95,Unibetuk,2026-12-12T14:20:11Z
+18,2026-12-13,12:30,Juventus U23,Folgore Caratese,ITA_20261213T1130_juventus_vs_folgore-caratese,4Kp8PXd3,2026-12-13T11:30:00Z,17,1.88,3.5,4.1,1.8,2.0,Paddy Power,2026-12-12T14:20:11Z
+18,2026-12-13,12:30,Carpi,Trento,ITA_20261213T1130_carpi_vs_trento,UmkE3jzp,2026-12-13T11:30:00Z,17,3.7,3.4,2.3,1.85,2.0,Ladbrokes,2026-12-12T14:20:11Z
+18,2026-12-12,17:30,Renate,Pro Vercelli,ITA_20261212T1630_renate_vs_pro-vercelli,fiOmxBt9,2026-12-12T16:30:00Z,17,1.7,3.75,4.5,1.73,1.85,Betfair,2026-12-12T14:20:11Z
+18,2026-12-12,17:30,Ospitaletto,Giana Erminio,ITA_20261212T1630_ospitaletto_vs_giana-erminio,fXXgGTJk,2026-12-12T16:30:00Z,17,1.6,3.9,5.4,1.84,1.8,10bet,2026-12-12T14:20:11Z
+18,2026-12-12,17:30,AlbinoLeffe,Lecco,ITA_20261212T1630_albinoleffe_vs_lecco,SK0zBYsA,2026-12-12T16:30:00Z,17,2.5,3.25,2.9,1.75,2.05,10bet,2026-12-12T14:20:11Z

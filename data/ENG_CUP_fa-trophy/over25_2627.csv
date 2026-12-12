@@ -1,15 +1,15 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
 1,2026-12-12,16:00,Worthing,Forest Green,ENG_20261212T1500_worthing-fc_vs_forest-green,0.6511,1.50,Paddy Power,-0.0234,yes
-1,2026-12-12,16:00,Weymouth,Uxbridge,ENG_20261212T1500_weymouth_vs_uxbridge,0.4808,1.50,7BetUK,-0.2787,no
-1,2026-12-12,16:00,Weston-super-Mare,Ebbsfleet,ENG_20261212T1500_weston-super-mare_vs_ebbsfleet,0.5325,1.73,William Hill,-0.0788,no
+1,2026-12-12,16:00,Weymouth,Uxbridge,ENG_20261212T1500_weymouth_vs_uxbridge,0.4808,1.50,Midnite,-0.2787,no
+1,2026-12-12,16:00,Weston-super-Mare,Ebbsfleet,ENG_20261212T1500_weston-super-mare_vs_ebbsfleet,0.5325,1.77,10bet,-0.0575,no
 1,2026-12-12,16:00,Truro,Walton & Hersham,ENG_20261212T1500_truro_vs_walton-hersham,0.6511,1.40,Paddy Power,-0.0885,yes
-1,2026-12-12,16:00,Tonbridge,Yeovil,ENG_20261212T1500_tonbridge_vs_yeovil,0.6511,1.70,William Hill,+0.1069,yes
-1,2026-12-12,16:00,Spalding United,King’s Lynn,ENG_20261212T1500_spalding-united_vs_king-s-lynn,0.6511,1.67,William Hill,+0.0873,yes
+1,2026-12-12,16:00,Tonbridge,Yeovil,ENG_20261212T1500_tonbridge_vs_yeovil,0.6511,1.70,10bet,+0.1069,yes
+1,2026-12-12,16:00,Spalding United,King’s Lynn,ENG_20261212T1500_spalding-united_vs_king-s-lynn,0.6511,1.70,William Hill,+0.1069,yes
 1,2026-12-12,16:00,Southend,Dartford,ENG_20261212T1500_southend_vs_dartford,0.6370,1.40,Midnite,-0.1082,yes
 1,2026-12-12,16:00,Slough,Billericay,ENG_20261212T1500_slough-town_vs_billericay,0.6511,1.40,Skybet,-0.0885,yes
-1,2026-12-12,16:00,Scunthorpe,Hebburn Town,ENG_20261212T1500_scunthorpe_vs_hebburn-town,0.6511,1.58,Unibetuk,+0.0287,yes
-1,2026-12-12,16:00,Scarborough,Kettering,ENG_20261212T1500_scarborough-athletic_vs_kettering,0.6941,1.65,Unibetuk,+0.1453,yes
-1,2026-12-12,16:00,Oxford City,Eastbourne Boro,ENG_20261212T1500_oxford-city_vs_eastbourne-borough,0.6650,1.62,William Hill,+0.0773,yes
+1,2026-12-12,16:00,Scunthorpe,Hebburn Town,ENG_20261212T1500_scunthorpe_vs_hebburn-town,0.6511,1.57,Skybet,+0.0222,yes
+1,2026-12-12,16:00,Scarborough,Kettering,ENG_20261212T1500_scarborough-athletic_vs_kettering,0.6941,1.65,10bet,+0.1453,yes
+1,2026-12-12,16:00,Oxford City,Eastbourne Boro,ENG_20261212T1500_oxford-city_vs_eastbourne-borough,0.6650,1.62,7BetUK,+0.0773,yes
 1,2026-12-12,16:00,Morecambe,Tamworth,ENG_20261212T1500_morecambe_vs_tamworth,0.6511,1.53,Skybet,-0.0038,yes
 1,2026-12-12,16:00,Merthyr Town,Woking,ENG_20261212T1500_merthyr-town_vs_woking,0.6858,1.57,Betway,+0.0766,yes
 1,2026-12-12,16:00,Horsham FC,Hashtag,ENG_20261212T1500_horsham-fc_vs_hashtag,0.6491,1.58,Unibetuk,+0.0255,yes
@@ -17,17 +17,17 @@ gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
 1,2026-12-12,16:00,Hartlepool,Ashton Utd,ENG_20261212T1500_hartlepool_vs_ashton-united,0.6650,1.44,Ladbrokes,-0.0424,yes
 1,2026-12-12,16:00,Halesowen,Hednesford,ENG_20261212T1500_halesowen_vs_hednesford,0.6274,1.75,Betway,+0.0980,yes
 1,2026-12-12,16:00,Gateshead,AFC Telford,ENG_20261212T1500_gateshead_vs_telford,0.6511,1.57,Skybet,+0.0222,yes
-1,2026-12-12,16:00,Eastleigh,Bromsgrove,ENG_20261212T1500_eastleigh_vs_bromsgrove,0.4529,1.65,Ladbrokes,-0.2526,no
+1,2026-12-12,16:00,Eastleigh,Bromsgrove,ENG_20261212T1500_eastleigh_vs_bromsgrove,0.4529,1.62,Midnite,-0.2662,no
 1,2026-12-12,16:00,Dover,Brackley Town,ENG_20261212T1500_dover-ath_vs_brackley,0.6144,1.67,William Hill,+0.0260,yes
-1,2026-12-12,16:00,Darlington,Harrogate,ENG_20261212T1500_darlington-fc_vs_harrogate,0.6650,1.67,Midnite,+0.1106,yes
+1,2026-12-12,16:00,Darlington,Harrogate,ENG_20261212T1500_darlington-fc_vs_harrogate,0.6650,1.67,William Hill,+0.1106,yes
 1,2026-12-12,16:00,Dag & Red,Sutton,ENG_20261212T1500_dagenham-red_vs_sutton,0.6370,2.00,William Hill,+0.2740,yes
-1,2026-12-12,16:00,Cray Wanderers,Maidenhead,ENG_20261212T1500_cray-wanderers_vs_maidenhead,0.6650,1.62,Midnite,+0.0773,yes
+1,2026-12-12,16:00,Cray Wanderers,Maidenhead,ENG_20261212T1500_cray-wanderers_vs_maidenhead,0.6650,1.62,Unibetuk,+0.0773,yes
 1,2026-12-12,16:00,Chesham,Wealdstone,ENG_20261212T1500_chesham_vs_wealdstone,0.6511,1.48,Betway,-0.0364,yes
-1,2026-12-12,16:00,Carlisle,Southport,ENG_20261212T1500_carlisle_vs_southport,0.5499,1.40,Midnite,-0.2301,no
-1,2026-12-12,16:00,Bridlington,South Shields,ENG_20261212T1500_bridlington-town_vs_south-shields,0.5094,1.33,Midnite,-0.3225,no
+1,2026-12-12,16:00,Carlisle,Southport,ENG_20261212T1500_carlisle_vs_southport,0.5499,1.40,William Hill,-0.2301,no
+1,2026-12-12,16:00,Bridlington,South Shields,ENG_20261212T1500_bridlington-town_vs_south-shields,0.5094,1.33,Skybet,-0.3225,no
 1,2026-12-12,16:00,Boston Utd,Marine,ENG_20261212T1500_boston-united_vs_marine,0.6370,1.67,Skybet,+0.0638,yes
-1,2026-12-12,16:00,Boreham Wood,Salisbury,ENG_20261212T1500_boreham-wood_vs_salisbury,0.6511,1.50,Skybet,-0.0234,yes
+1,2026-12-12,16:00,Boreham Wood,Salisbury,ENG_20261212T1500_boreham-wood_vs_salisbury,0.6511,1.50,Paddy Power,-0.0234,yes
 1,2026-12-12,16:00,Barrow,Avro,ENG_20261212T1500_barrow_vs_avro,0.5950,1.43,Betway,-0.1491,no
-1,2026-12-12,16:00,Altrincham,Buxton,ENG_20261212T1500_altrincham_vs_buxton,0.6370,1.50,Skybet,-0.0445,yes
+1,2026-12-12,16:00,Altrincham,Buxton,ENG_20261212T1500_altrincham_vs_buxton,0.6370,1.50,William Hill,-0.0445,yes
 1,2026-12-12,16:00,Aldershot,Solihull Moors,ENG_20261212T1500_aldershot_vs_solihull-moors,0.6511,1.58,Unibetuk,+0.0287,yes
 1,2026-12-12,16:00,AFC Fylde,FC Halifax,ENG_20261212T1500_afc-fylde_vs_halifax,0.6511,1.44,Ladbrokes,-0.0624,yes

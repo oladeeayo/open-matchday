@@ -1,12 +1,4 @@
 gw,date,time,home,away
-15,2026-12-12,14:45,Amiens,Paris 13 Atl.
-15,2026-12-12,14:45,Bastia,Valenciennes
-15,2026-12-12,14:45,Cannes,Bourg en Bresse
-15,2026-12-12,14:45,La Roche,Fleury 91
-15,2026-12-12,14:45,Le Puy-en-Velay,Rouen
-15,2026-12-12,14:45,Quevilly Rouen,Aubagne
-15,2026-12-12,14:45,Versailles,Concarneau
-15,2026-12-12,14:45,Villefranche,Thionville
 16,2027-01-16,14:45,Aubagne,Villefranche
 16,2027-01-16,14:45,Bourg en Bresse,Orleans
 16,2027-01-16,14:45,Caen,Quevilly Rouen
@@ -115,3 +107,12 @@ gw,date,time,home,away
 27,2027-04-03,13:45,Thionville,Amiens
 27,2027-04-03,13:45,Valenciennes,Cannes
 27,2027-04-03,13:45,Villefranche,Orleans
+28,2027-04-10,13:45,Amiens,Aubagne
+28,2027-04-10,13:45,Bastia,Rouen
+28,2027-04-10,13:45,Cannes,Thionville
+28,2027-04-10,13:45,Fleury 91,Concarneau
+28,2027-04-10,13:45,La Roche,Paris 13 Atl.
+28,2027-04-10,13:45,Le Puy-en-Velay,Bourg en Bresse
+28,2027-04-10,13:45,Orleans,Valenciennes
+28,2027-04-10,13:45,Quevilly Rouen,Villefranche
+28,2027-04-10,13:45,Versailles,Caen

@@ -1,11 +1,11 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-19,2026-12-19,16:00,Stenhousemuir,Inverness Caledonian Thistle,SCO_20261219T1500_stenhousemuir_vs_inverness,88P1CXgc,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
-19,2026-12-19,16:00,Partick Thistle,Ayr United,SCO_20261219T1500_partick_vs_ayr,r3anAsDT,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
-19,2026-12-19,16:00,Greenock Morton,Arbroath,SCO_20261219T1500_morton_vs_arbroath,lMcWDPD4,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
-19,2026-12-19,16:00,Livingston,Dunfermline Athletic,SCO_20261219T1500_livingston_vs_dunfermline,zwdvC3rH,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T11:37:32Z
-19,2026-12-18,20:30,Queen's Park,Raith Rovers,SCO_20261218T1930_queen-s-park_vs_raith,vZpI4Lzi,2026-12-18T19:30:00Z,2,4.5,3.7,1.67,,,,2026-12-12T11:37:32Z
-16,2026-12-15,20:45,Dunfermline Athletic,Greenock Morton,SCO_20261215T1945_dunfermline_vs_morton,jB1xmd9l,2026-12-15T19:45:00Z,20,1.29,5.5,10.0,2.05,1.67,7BetUK,2026-12-12T11:37:32Z
-18,2026-12-12,16:00,Raith Rovers,Greenock Morton,SCO_20261212T1500_raith_vs_morton,G8aOFoqh,2026-12-12T15:00:00Z,20,1.55,4.1,6.6,2.1,2.0,SpreadEX,2026-12-12T11:37:32Z
-18,2026-12-12,16:00,Inverness Caledonian Thistle,Queen's Park,SCO_20261212T1500_inverness_vs_queen-s-park,l27xhrio,2026-12-12T15:00:00Z,20,1.3,5.5,11.0,2.3,1.67,BetUK,2026-12-12T11:37:32Z
-18,2026-12-12,16:00,Dunfermline Athletic,Stenhousemuir,SCO_20261212T1500_dunfermline_vs_stenhousemuir,r3u5Aj7C,2026-12-12T15:00:00Z,20,1.33,5.0,9.0,2.1,1.67,Midnite,2026-12-12T11:37:32Z
-18,2026-12-12,16:00,Ayr United,Livingston,SCO_20261212T1500_ayr_vs_livingston,AkscCCx0,2026-12-12T15:00:00Z,20,4.0,3.5,1.91,1.8,1.95,bet365,2026-12-12T11:37:32Z
+19,2026-12-19,16:00,Stenhousemuir,Inverness Caledonian Thistle,SCO_20261219T1500_stenhousemuir_vs_inverness,88P1CXgc,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T14:20:11Z
+19,2026-12-19,16:00,Partick Thistle,Ayr United,SCO_20261219T1500_partick_vs_ayr,r3anAsDT,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T14:20:11Z
+19,2026-12-19,16:00,Greenock Morton,Arbroath,SCO_20261219T1500_morton_vs_arbroath,lMcWDPD4,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T14:20:11Z
+19,2026-12-19,16:00,Livingston,Dunfermline Athletic,SCO_20261219T1500_livingston_vs_dunfermline,zwdvC3rH,2026-12-19T15:00:00Z,0,,,,,,,2026-12-12T14:20:11Z
+19,2026-12-18,20:30,Queen's Park,Raith Rovers,SCO_20261218T1930_queen-s-park_vs_raith,vZpI4Lzi,2026-12-18T19:30:00Z,2,4.5,3.7,1.67,,,,2026-12-12T14:20:11Z
+16,2026-12-15,20:45,Dunfermline Athletic,Greenock Morton,SCO_20261215T1945_dunfermline_vs_morton,jB1xmd9l,2026-12-15T19:45:00Z,20,1.29,5.5,10.0,2.05,1.67,7BetUK,2026-12-12T14:20:11Z
+18,2026-12-12,16:00,Raith Rovers,Greenock Morton,SCO_20261212T1500_raith_vs_morton,G8aOFoqh,2026-12-12T15:00:00Z,20,1.53,4.1,6.2,2.25,2.15,bet365,2026-12-12T14:20:11Z
+18,2026-12-12,16:00,Inverness Caledonian Thistle,Queen's Park,SCO_20261212T1500_inverness_vs_queen-s-park,l27xhrio,2026-12-12T15:00:00Z,20,1.3,5.5,11.0,2.2,1.67,Betfair,2026-12-12T14:20:11Z
+18,2026-12-12,16:00,Dunfermline Athletic,Stenhousemuir,SCO_20261212T1500_dunfermline_vs_stenhousemuir,r3u5Aj7C,2026-12-12T15:00:00Z,20,1.3,5.25,10.0,2.25,1.7,bet365,2026-12-12T14:20:11Z
+18,2026-12-12,16:00,Ayr United,Livingston,SCO_20261212T1500_ayr_vs_livingston,AkscCCx0,2026-12-12T15:00:00Z,20,4.2,3.5,1.88,1.85,1.91,William Hill,2026-12-12T14:20:11Z

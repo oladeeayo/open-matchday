@@ -1,11 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-08-21,19:00,Aston Villa U21,Brighton U21,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-21,19:00,Bournemouth U21,Chelsea U21,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-21,19:00,Everton U21,Liverpool U21,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-21,19:00,Fulham U21,Burnley U21,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-21,19:00,Stoke City U21,Brentford U21,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-21,19:00,West Ham U21,Southampton U21,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-22,13:00,Arsenal U21,Crystal Palace U21,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-08-23,12:00,Middlesbrough U21,Norwich U21,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-08-23,13:00,Leeds U21,West Brom U21,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-24,19:00,Manchester City U21,Wolves U21,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -108,3 +101,4 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-11-30,20:00,Newcastle Utd U21,Brentford U21,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-11-30,20:00,Wolves U21,Middlesbrough U21,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-11,20:00,Middlesbrough U21,Leicester U21,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,13:00,Southampton U21,Stoke City U21,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
