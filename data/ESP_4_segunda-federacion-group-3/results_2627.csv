@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-3,2026-09-19,18:00,Valencia B,Castellon B,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-19,18:15,Castellonense,Cieza,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,10:00,Deportiva Minera,Orihuela,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,10:30,Alcoyano,Poblense,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,10:30,Baleares,UCAM Murcia,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -106,3 +104,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-06,17:00,Orihuela,Alcoyano,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,18:00,Lorca Deportiva,Deportiva Minera,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,18:15,Cieza,Castellon B,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,17:00,CF Intercity,Orihuela,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,11:00,Deportiva Minera,Baleares,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,11:30,Castellonense,Pena Deportiva,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

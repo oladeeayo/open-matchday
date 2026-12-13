@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-8,2026-10-13,19:45,Burgess Hill,Dulwich Hamlet,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-13,19:45,Three Bridges,Lewes,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-13,19:45,Wingate & Finchley,Ramsgate,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-14,19:45,Whyteleafe,Whitehawk,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-17,15:00,Aveley,Chatham,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-17,15:00,Cheshunt,Whitehawk,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-17,15:00,Dulwich Hamlet,Carshalton,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -107,3 +103,11 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 21,2026-12-05,16:00,Wingate & Finchley,Cheshunt,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-12-08,20:45,St. Albans,Eastbourne Boro,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-08,20:45,Whitehawk,Wingate & Finchley,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Brentwood,Carshalton,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Cheshunt,Whyteleafe,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Lewes,Aveley,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Ramsgate,Welling,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Stanway,St. Albans,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Three Bridges,Dulwich Hamlet,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Whitehawk,Enfield Town,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-12-12,16:00,Wingate & Finchley,Chatham,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -1,12 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-12,2026-10-13,19:45,Bracknell,Hanworth,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-13,19:45,Chippenham,Frome,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-13,19:45,Evesham,Bath,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-13,19:45,Hanwell Town,Chertsey,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-13,19:45,Havant & W,Basingstoke,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-13,19:45,Malvern Town,Yate Town,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-13,19:45,Plymouth Parkway,Wimborne,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-13,19:45,Sholing,Chichester,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-17,15:00,Bracknell,Chichester,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-17,15:00,Chippenham,Poole,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-17,15:00,Evesham,Taunton,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -109,3 +101,13 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 22,2026-12-05,16:00,Sholing,Basingstoke,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-08,20:45,Malvern Town,Bath,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-12-08,20:45,Sholing,Uxbridge,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Basingstoke,Yate Town,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Bracknell,Bath,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Chertsey,Havant & W,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Chichester,Taunton,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Chippenham,Hanwell Town,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Evesham,Wimborne,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Gloucester,Gosport,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Malvern Town,Poole,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Plymouth Parkway,Berkhamsted,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Sholing,Hanworth,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway

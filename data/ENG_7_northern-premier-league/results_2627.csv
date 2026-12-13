@@ -1,14 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-12,2026-10-06,19:45,Alfreton,FC United,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Cleethorpes,Hyde,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Curzon Ashton,Redcar Athletic,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Ilkeston,Guiseley,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Leek,Warrington Rylands,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Quorn,Ashton Utd,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Stockton,Bury,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Warrington,Workington,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-06,19:45,Whitby,Gainsborough,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-07,19:45,Avro,Lancaster,5,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-10,15:00,Alfreton,Bury,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-10,15:00,Avro,Guiseley,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-10-10,15:00,Cleethorpes,Warrington Rylands,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -118,3 +108,11 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 22,2026-12-05,16:00,Workington,Avro,2,6,A,,,,,,,,,,,,,,,,,,,,,soccerway
 19,2026-12-08,20:45,Hyde,Workington,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 23,2026-12-11,20:45,Curzon Ashton,Cleethorpes,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Emley,Warrington,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,FC United,Redcar Athletic,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Hyde,Bamber Bridge,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Ilkeston,Bury,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Lancaster,Guiseley,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Leek,Workington,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Warrington Rylands,Alfreton,7,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-12-12,16:00,Whitby,Quorn,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway

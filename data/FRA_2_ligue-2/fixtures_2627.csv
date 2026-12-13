@@ -1,7 +1,4 @@
 gw,date,time,home,away
-15,2026-12-12,14:00,Pau FC,AS Saint-Étienne
-15,2026-12-12,14:00,Red Star FC,Grenoble Foot 38
-15,2026-12-12,20:00,FC Metz,Stade de Reims
 15,2026-12-14,20:45,FC Sochaux-Montbéliard,Montpellier Hérault SC
 16,2027-01-02,14:00,FC Metz,AS Nancy Lorraine
 16,2027-01-02,19:00,Clermont Foot 63,Pau FC
@@ -12,33 +9,33 @@ gw,date,time,home,away
 16,2027-01-02,19:00,Stade de Reims,Stade Lavallois MFC
 16,2027-01-02,19:00,USL Dunkerque,US Boulogne CO
 16,2027-01-04,20:45,FC Annecy,AS Saint-Étienne
-17,2027-01-14,00:00,AS Nancy Lorraine,Grenoble Foot 38
-17,2027-01-14,00:00,AS Saint-Étienne,US Boulogne CO
-17,2027-01-14,00:00,Dijon FCO,USL Dunkerque
-17,2027-01-14,00:00,FC Nantes,FC Metz
-17,2027-01-14,00:00,FC Sochaux-Montbéliard,Rodez Aveyron Football
-17,2027-01-14,00:00,Montpellier Hérault SC,Clermont Foot 63
-17,2027-01-14,00:00,Pau FC,Stade de Reims
-17,2027-01-14,00:00,Red Star FC,FC Annecy
-17,2027-01-14,00:00,Stade Lavallois MFC,En Avant Guingamp
-18,2027-01-21,00:00,Clermont Foot 63,AS Saint-Étienne
-18,2027-01-21,00:00,En Avant Guingamp,AS Nancy Lorraine
-18,2027-01-21,00:00,FC Metz,Dijon FCO
-18,2027-01-21,00:00,Grenoble Foot 38,Montpellier Hérault SC
-18,2027-01-21,00:00,Rodez Aveyron Football,FC Annecy
-18,2027-01-21,00:00,Stade Lavallois MFC,Pau FC
-18,2027-01-21,00:00,Stade de Reims,Red Star FC
-18,2027-01-21,00:00,US Boulogne CO,FC Sochaux-Montbéliard
-18,2027-01-21,00:00,USL Dunkerque,FC Nantes
-19,2027-01-28,00:00,AS Nancy Lorraine,US Boulogne CO
-19,2027-01-28,00:00,AS Saint-Étienne,USL Dunkerque
-19,2027-01-28,00:00,Dijon FCO,Clermont Foot 63
-19,2027-01-28,00:00,FC Annecy,Grenoble Foot 38
-19,2027-01-28,00:00,FC Nantes,En Avant Guingamp
-19,2027-01-28,00:00,FC Sochaux-Montbéliard,Stade de Reims
-19,2027-01-28,00:00,Montpellier Hérault SC,Rodez Aveyron Football
-19,2027-01-28,00:00,Pau FC,FC Metz
-19,2027-01-28,00:00,Red Star FC,Stade Lavallois MFC
+17,2027-01-15,20:00,AS Nancy Lorraine,Grenoble Foot 38
+17,2027-01-15,20:00,Dijon FCO,USL Dunkerque
+17,2027-01-15,20:00,FC Sochaux-Montbéliard,Rodez Aveyron Football
+17,2027-01-15,20:00,Montpellier Hérault SC,Clermont Foot 63
+17,2027-01-15,20:00,Stade Lavallois MFC,En Avant Guingamp
+17,2027-01-16,14:00,FC Nantes,FC Metz
+17,2027-01-16,14:00,Red Star FC,FC Annecy
+17,2027-01-16,20:00,AS Saint-Étienne,US Boulogne CO
+17,2027-01-18,20:45,Pau FC,Stade de Reims
+18,2027-01-22,20:00,Grenoble Foot 38,Montpellier Hérault SC
+18,2027-01-22,20:00,Rodez Aveyron Football,FC Annecy
+18,2027-01-22,20:00,Stade Lavallois MFC,Pau FC
+18,2027-01-22,20:00,US Boulogne CO,FC Sochaux-Montbéliard
+18,2027-01-22,20:00,USL Dunkerque,FC Nantes
+18,2027-01-23,14:00,FC Metz,Dijon FCO
+18,2027-01-23,14:00,Stade de Reims,Red Star FC
+18,2027-01-23,20:00,Clermont Foot 63,AS Saint-Étienne
+18,2027-01-25,20:45,En Avant Guingamp,AS Nancy Lorraine
+19,2027-01-29,20:00,Dijon FCO,Clermont Foot 63
+19,2027-01-29,20:00,FC Annecy,Grenoble Foot 38
+19,2027-01-29,20:00,FC Sochaux-Montbéliard,Stade de Reims
+19,2027-01-29,20:00,Montpellier Hérault SC,Rodez Aveyron Football
+19,2027-01-29,20:00,Pau FC,FC Metz
+19,2027-01-29,20:00,Red Star FC,Stade Lavallois MFC
+19,2027-01-30,14:00,AS Nancy Lorraine,US Boulogne CO
+19,2027-01-30,14:00,FC Nantes,En Avant Guingamp
+19,2027-01-30,20:00,AS Saint-Étienne,USL Dunkerque
 20,2027-02-04,00:00,En Avant Guingamp,USL Dunkerque
 20,2027-02-04,00:00,FC Metz,FC Annecy
 20,2027-02-04,00:00,FC Sochaux-Montbéliard,Pau FC

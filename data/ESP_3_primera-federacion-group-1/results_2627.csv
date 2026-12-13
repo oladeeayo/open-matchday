@@ -1,9 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-5,2026-09-26,11:00,CD Extremadura,Zamora,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-26,15:30,Cultural Leonesa,CD Coria,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-26,15:30,Lugo,Racing Club Ferrol,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-26,17:45,Arenas Getxo,Ath Bilbao B,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-26,17:45,Dep. Fabril,R. Union,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-09-27,11:00,Barakaldo,Real Aviles,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-09-27,11:00,UD Ourense,Cacereno,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-09-27,15:00,Mirandes,Unionistas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -109,3 +104,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-06,20:30,Pontevedra,Unionistas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-07,16:00,AD Merida,Zamora,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-07,18:15,Mirandes,CD Extremadura,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-12,16:30,Lugo,Cultural Leonesa,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-12,16:30,Mirandes,Dep. Fabril,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-12,18:45,CD Coria,UD Logrones,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-12,18:45,R. Union,Pontevedra,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-12,18:45,Unionistas,Ponferradina,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway

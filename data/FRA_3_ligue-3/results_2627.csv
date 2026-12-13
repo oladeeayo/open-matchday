@@ -1,13 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-2,2026-08-14,18:00,Amiens,La Roche,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Aubagne,Bastia,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Cannes,Fleury 91,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Orleans,Rouen,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Quevilly Rouen,Concarneau,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Thionville,Caen,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Valenciennes,Bourg en Bresse,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Versailles,Le Puy-en-Velay,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-14,18:00,Villefranche,Paris 13 Atl.,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-20,19:45,Bastia,Versailles,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-20,19:45,Bourg en Bresse,Thionville,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-20,19:45,Caen,Aubagne,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -117,3 +108,11 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-05,14:45,Thionville,Quevilly Rouen,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-05,14:45,Valenciennes,Villefranche,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-10,20:45,Orleans,Caen,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,Amiens,Paris 13 Atl.,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,Bastia,Valenciennes,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,Cannes,Bourg en Bresse,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,La Roche,Fleury 91,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,Le Puy-en-Velay,Rouen,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,Quevilly Rouen,Aubagne,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,Versailles,Concarneau,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,14:45,Villefranche,Thionville,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

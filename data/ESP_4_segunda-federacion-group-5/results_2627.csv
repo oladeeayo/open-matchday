@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-3,2026-09-19,17:00,San Sebastian Reyes,Numancia,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-19,19:30,Atl. Paso,Atl. Madrid C,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,10:30,Getafe B,CF Talavera,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,11:00,Conquense,Salamanca,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,11:00,RSD Alcala,Gimnastica Segoviana,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -107,3 +105,5 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-06,17:00,CF Talavera,Guadalajara,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,17:00,Real Avila,Atl. Tordesillas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,18:00,Conquense,San Sebastian Reyes,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,11:30,Getafe B,Atl. Madrid C,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,11:30,San Sebastian Reyes,Atl. Paso,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway

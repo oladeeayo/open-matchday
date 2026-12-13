@@ -4,17 +4,6 @@ gw,date,time,home,away
 15,2026-11-14,16:00,Leicester City,Bradford City
 15,2026-11-14,16:00,Stevenage,Mansfield Town
 15,2026-11-14,16:00,Wycombe Wanderers,Huddersfield Town
-19,2026-12-12,13:30,Burton Albion,Reading
-19,2026-12-12,13:30,Stevenage,Stockport County
-19,2026-12-12,16:00,Bradford City,AFC Wimbledon
-19,2026-12-12,16:00,Doncaster Rovers,Bromley
-19,2026-12-12,16:00,Huddersfield Town,Leyton Orient
-19,2026-12-12,16:00,Luton Town,Wigan Athletic
-19,2026-12-12,16:00,MK Dons,Cambridge United
-19,2026-12-12,16:00,Mansfield Town,Wycombe Wanderers
-19,2026-12-12,16:00,Notts County,Plymouth Argyle
-19,2026-12-12,16:00,Oxford United,Blackpool
-19,2026-12-12,16:00,Peterborough United,Barnsley
 9,2026-12-15,20:45,Barnsley,MK Dons
 8,2026-12-15,20:45,Doncaster Rovers,Oxford United
 9,2026-12-15,20:45,Peterborough United,Notts County
@@ -30,7 +19,7 @@ gw,date,time,home,away
 20,2026-12-19,16:00,Stockport County,MK Dons
 20,2026-12-19,16:00,Wigan Athletic,Peterborough United
 20,2026-12-19,16:00,Wycombe Wanderers,Doncaster Rovers
-20,2026-12-22,20:45,Mansfield Town,Leyton Orient
+8,2026-12-22,20:45,Mansfield Town,Leyton Orient
 21,2026-12-26,16:00,Bradford City,Stockport County
 21,2026-12-26,16:00,Burton Albion,Sheffield Wednesday
 21,2026-12-26,16:00,Doncaster Rovers,Wigan Athletic
@@ -67,7 +56,6 @@ gw,date,time,home,away
 23,2027-01-02,16:00,Cambridge United,Mansfield Town
 23,2027-01-02,16:00,Plymouth Argyle,Luton Town
 23,2027-01-02,16:00,Stockport County,Burton Albion
-24,2027-01-08,21:00,Burton Albion,Blackpool
 24,2027-01-09,13:30,Oxford United,AFC Wimbledon
 24,2027-01-09,13:30,Stevenage,Cambridge United
 24,2027-01-09,16:00,Bradford City,Bromley
@@ -79,6 +67,7 @@ gw,date,time,home,away
 24,2027-01-09,16:00,Mansfield Town,Plymouth Argyle
 24,2027-01-09,16:00,Notts County,Leyton Orient
 24,2027-01-09,16:00,Peterborough United,Wigan Athletic
+24,2027-01-09,21:00,Burton Albion,Blackpool
 8,2027-01-12,20:45,Notts County,Blackpool
 25,2027-01-16,13:30,Bromley,Stockport County
 25,2027-01-16,13:30,Luton Town,MK Dons

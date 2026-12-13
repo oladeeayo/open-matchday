@@ -1,4 +1,15 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
+1,2026-12-20,21:00,Lens,Reipertswiller,FRA_20261220T2000_lens_vs_reipertswiller,0.5298,1.22,Midnite,-0.3536,no
+1,2026-12-20,17:30,Saint-Omer,Besancon,FRA_20261220T1630_saint-omer_vs_besancon-rc,0.4642,1.62,Midnite,-0.2480,no
+1,2026-12-20,17:30,Riviera,Monaco,FRA_20261220T1630_riviera_vs_monaco,0.6297,1.13,bet365,-0.2885,yes
+1,2026-12-20,17:30,Marseille Endoume,Bourg en Bresse,FRA_20261220T1630_marseille-endoume_vs_bourg-peronnas,0.6729,1.67,bet365,+0.1237,yes
+1,2026-12-20,17:30,Fleury 91,Concarneau,FRA_20261220T1630_fleury-91_vs_concarneau,0.6967,2.00,Betfred,+0.3934,yes
+1,2026-12-20,17:30,Bressuire,Genets,FRA_20261220T1630_bressuire_vs_genets,0.6454,1.70,Ladbrokes,+0.0973,yes
+1,2026-12-20,14:45,Valenciennes,Lille,FRA_20261220T1345_valenciennes_vs_lille,0.6297,1.57,Betway,-0.0114,yes
+1,2026-12-20,14:45,US Castanet,Marseille,FRA_20261220T1345_us-castanet_vs_marseille,0.5298,1.25,bet365,-0.3377,no
+1,2026-12-20,14:45,Sable,Rennes,FRA_20261220T1345_sable_vs_rennes,0.6297,1.33,bet365,-0.1625,yes
+1,2026-12-20,14:45,Paris FC,Sochaux,FRA_20261220T1345_paris-fc_vs_sochaux,0.5379,1.44,bet365,-0.2255,no
+1,2026-12-20,14:45,Lyon,Nancy,FRA_20261220T1345_lyon_vs_nancy,0.6597,1.62,Betfred,+0.0687,yes
 1,2026-12-19,21:00,Milizac,PSG,FRA_20261219T2000_saint-pierre-milizac_vs_psg,0.6681,1.14,bet365,-0.2383,yes
 1,2026-12-19,18:00,Saint Paul en Jarez,Troyes,FRA_20261219T1700_saint-paul-en-jarez_vs_troyes,0.5298,1.05,bet365,-0.4437,no
 1,2026-12-19,18:00,Racing CFF,Le Havre,FRA_20261219T1700_racing-club-de-france_vs_le-havre,0.6297,1.75,Betway,+0.1019,yes
@@ -6,17 +17,17 @@ gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
 1,2026-12-19,18:00,Cosne,Auxerre,FRA_20261219T1700_cosne-us_vs_auxerre,0.6466,1.14,bet365,-0.2629,yes
 1,2026-12-19,18:00,Chateaubriant,Brest,FRA_20261219T1700_voltigeurs-de-chateaubriant_vs_brest,0.6681,1.53,Skybet,+0.0222,yes
 1,2026-12-19,15:30,Saint-Pryve,Orleans,FRA_20261219T1430_saint-pryve_vs_orleans,0.6086,2.00,bet365,+0.2172,yes
-1,2026-12-19,15:30,Reims,Rouen,FRA_20261219T1430_reims_vs_rouen,0.4976,1.80,Betfair,-0.1044,no
+1,2026-12-19,15:30,Reims,Rouen,FRA_20261219T1430_reims_vs_rouen,0.4976,1.80,Skybet,-0.1044,no
 1,2026-12-19,15:30,Montpellier,Tamponnaise,FRA_20261219T1430_montpellier_vs_tamponnaise,0.6195,1.22,bet365,-0.2442,yes
-1,2026-12-19,15:30,Limonest,Annecy,FRA_20261219T1430_limonest_vs_annecy,0.6352,1.73,Midnite,+0.0989,yes
-1,2026-12-19,15:30,Chambly,Epinal,FRA_20261219T1430_chambly_vs_epinal,0.5107,2.10,Betfair,+0.0724,no
-1,2026-12-19,13:00,Thaon,Quevilly Rouen,FRA_20261219T1200_thaon_vs_quevilly,0.6400,1.43,Betway,-0.0848,yes
+1,2026-12-19,15:30,Limonest,Annecy,FRA_20261219T1430_limonest_vs_annecy,0.6352,1.73,bet365,+0.0989,yes
+1,2026-12-19,15:30,Chambly,Epinal,FRA_20261219T1430_chambly_vs_epinal,0.5107,2.10,Skybet,+0.0724,no
+1,2026-12-19,13:00,Thaon,Quevilly Rouen,FRA_20261219T1200_thaon_vs_quevilly,0.6400,1.44,Ladbrokes,-0.0784,yes
 1,2026-12-19,13:00,Les Ulis,St Ouen,FRA_20261219T1200_les-ulis_vs_st-ouen,0.5298,2.10,Paddy Power,+0.1127,no
 1,2026-12-18,21:00,Pontarlier,St Etienne,FRA_20261218T2000_pontarlier_vs_st-etienne,0.7016,1.57,Betfair,+0.1015,yes
-1,2026-12-18,20:45,Versailles,Nantes,FRA_20261218T1945_versailles_vs_nantes,0.7880,2.00,Skybet,+0.5761,yes
+1,2026-12-18,20:45,Versailles,Nantes,FRA_20261218T1945_versailles_vs_nantes,0.7880,2.00,bet365,+0.5761,yes
 1,2026-12-18,20:45,Stade Bordelais,Lorient,FRA_20261218T1945_stade-bordelais_vs_lorient,0.6195,1.25,bet365,-0.2257,yes
 1,2026-12-18,20:45,Oberlauterbach,Strasbourg,FRA_20261218T1945_oberlauterbach_vs_strasbourg,0.6297,1.17,bet365,-0.2633,yes
 1,2026-12-18,20:45,Clermont,Red Star,FRA_20261218T1945_clermont_vs_red-star,0.4976,2.00,Skybet,-0.0049,no
 1,2026-12-18,20:45,Bayonne,Angers,FRA_20261218T1945_bayonne_vs_angers,0.5761,1.65,bet365,-0.0494,no
-1,2026-12-18,18:00,Nimes,Cannes,FRA_20261218T1700_nimes_vs_cannes,0.4709,1.91,Paddy Power,-0.1006,no
-1,2026-12-18,18:00,Nice,Toulouse,FRA_20261218T1700_nice_vs_toulouse,0.6297,1.70,bet365,+0.0704,yes
+1,2026-12-18,18:00,Nimes,Cannes,FRA_20261218T1700_nimes_vs_cannes,0.4709,1.91,Skybet,-0.1006,no
+1,2026-12-18,18:00,Nice,Toulouse,FRA_20261218T1700_nice_vs_toulouse,0.6297,1.60,William Hill,+0.0075,yes

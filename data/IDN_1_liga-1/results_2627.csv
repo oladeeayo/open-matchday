@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-2,2026-09-12,09:30,PSS Sleman,Madura United,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-12,09:30,Persija Jakarta,Persib Bandung,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-12,13:00,Bali United,Isenmulang Kalteng,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-12,13:00,Persijap Jepara,Borneo,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-09-13,09:30,PSM Makassar,Arema FC,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-09-13,09:30,Persita,Java United,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-09-13,13:00,Persebaya,PSIM Yogyakarta,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -106,3 +102,4 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 13,2026-12-10,13:00,Persijap Jepara,Persita,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-12,09:30,Madura United,Isenmulang Kalteng,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-12,13:00,Persija Jakarta,Bali United,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-12-13,09:30,Java United,PSM Makassar,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway

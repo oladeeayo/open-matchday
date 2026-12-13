@@ -1,10 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-7,2026-09-26,13:30,Giana Erminio,Pro Vercelli,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-26,13:30,Lumezzane,Folgore Caratese,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-26,13:30,Pergolettese,Trento,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-26,16:30,Desenzano,Juventus U23,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-26,16:30,Novara,Ospitaletto,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-26,19:30,Cittadella,Lecco,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-27,13:30,Brescia,Dolomiti Bellunesi,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-27,16:30,Carpi,Arzignano,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-27,16:30,Renate,Treviso,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -109,3 +103,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 17,2026-12-06,14:30,Trento,Renate,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-06,17:30,Alcione Milano,Pergolettese,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-06,17:30,Lecco,Ospitaletto,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,14:30,Lumezzane,Treviso,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,17:30,AlbinoLeffe,Lecco,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,17:30,Ospitaletto,Giana Erminio,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,17:30,Renate,Pro Vercelli,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

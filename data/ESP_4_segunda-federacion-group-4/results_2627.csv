@@ -1,13 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-2,2026-09-13,10:30,Don Benito,Las Palmas B,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-13,11:00,Sanluqueno,Tamaraceite,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-13,11:00,Sevilla FC B,Marbella,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-13,11:00,Tenerife B,Atletico Central,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-13,18:00,Betis B,Antoniano,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-13,18:00,Mijas Las Lagunas,Ciudad de Lucena,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-13,18:00,Xerez CD,CD Badajoz,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-09-13,19:00,Recreativo Huelva,Puente Genil,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-19,18:00,Puente Genil,CD Estepona,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,10:30,Linares,Las Palmas B,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,10:30,Sevilla FC B,Sanluqueno,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-09-20,11:00,Ciudad de Lucena,Tenerife B,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -114,3 +105,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-06,12:30,Linares,Puente Genil,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,13:00,Tamaraceite,CD Badajoz,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-06,18:30,Ciudad de Lucena,Sevilla FC B,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-12,16:30,Mijas Las Lagunas,Linares,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,11:30,Don Benito,Tamaraceite,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,11:30,Sevilla FC B,Xerez CD,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway

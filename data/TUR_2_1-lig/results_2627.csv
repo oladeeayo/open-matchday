@@ -1,9 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-7,2026-09-13,15:00,Igdir FK,Mardin 1969,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-13,15:00,Sivasspor,Muglaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-13,18:00,Bursaspor,Erokspor,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-13,18:00,Karagumruk,Manisa FK,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-14,18:00,Kayserispor,Istanbulspor AS,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-18,14:00,Bandirmaspor,Umraniyespor,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-18,18:00,Muglaspor,Igdir FK,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-19,15:00,Keciorengucu,Sivasspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -106,3 +101,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-12-11,18:00,Antalyaspor,Manisa FK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-12,11:30,Keciorengucu,Mardin 1969,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-12,11:30,Sivasspor,Karagumruk,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,14:00,Pendikspor,Muglaspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,17:00,Bodrumspor,Igdir FK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,11:30,Bandirmaspor,Kayserispor,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,11:30,Boluspor,Istanbulspor AS,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
