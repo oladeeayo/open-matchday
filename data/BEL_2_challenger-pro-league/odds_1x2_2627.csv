@@ -1,13 +1,13 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Unibetuk,2.45,3.6,2.45,2.45,3.6,2.45
-BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Talksportbet,2.45,3.6,2.45,2.55,3.6,2.38
-BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Betano.co.uk,2.45,3.6,2.45,2.55,3.6,2.38
-BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,William Hill,2.45,3.4,2.4,2.4,3.5,2.4
-BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Betfred,2.4,3.5,2.38,2.38,3.5,2.4
 BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Parimatch.uk,2.45,3.6,2.45,2.55,3.6,2.38
+BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Betfred,2.4,3.5,2.38,2.38,3.5,2.4
+BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Unibetuk,2.45,3.6,2.45,2.45,3.6,2.45
 BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,BetVictor,2.45,3.6,2.45,2.55,3.6,2.38
-BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,William Hill,1.73,3.5,4.0,1.73,3.5,4.0
+BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Betano.co.uk,2.45,3.6,2.45,2.55,3.6,2.38
+BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,Talksportbet,2.45,3.6,2.45,2.55,3.6,2.38
+BEL_20261219T1500_gent_vs_rfc-liege,0YvnbixH,William Hill,2.45,3.4,2.4,2.4,3.5,2.4
 BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,Unibetuk,1.75,3.6,4.0,1.75,3.6,4.0
+BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,William Hill,1.73,3.5,4.0,1.73,3.5,4.0
 BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,BetVictor,1.7,3.7,4.2,1.7,3.7,4.2
 BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,Talksportbet,1.7,3.7,4.2,1.7,3.7,4.2
 BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,Betano.co.uk,1.7,3.7,4.2,1.7,3.7,4.2
@@ -15,48 +15,28 @@ BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,Parimatch.uk,1.7,3.7,4.2,1.7,3
 BEL_20261218T1900_patro-eisden_vs_virton,8brfdV6T,Betfred,1.73,3.5,4.0,1.7,3.5,4.0
 BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,Unibetuk,2.3,3.5,2.75,2.25,3.5,2.8
 BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,William Hill,2.3,3.25,2.7,2.3,3.25,2.7
-BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,BetVictor,2.3,3.5,2.7,2.3,3.5,2.7
-BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,Betfred,2.2,3.4,2.63,2.2,3.4,2.63
 BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,Parimatch.uk,2.3,3.5,2.7,2.3,3.5,2.7
 BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,Betano.co.uk,2.3,3.5,2.7,2.3,3.5,2.7
 BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,Talksportbet,2.3,3.5,2.7,2.3,3.5,2.7
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,William Hill,1.53,4.0,4.8,1.6,3.9,4.33
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Unibetuk,1.58,4.35,4.75,1.62,4.0,4.25
+BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,BetVictor,2.3,3.5,2.7,2.3,3.5,2.7
+BEL_20261218T1900_anderlecht_vs_rfc-seraing,SKtv0D74,Betfred,2.2,3.4,2.63,2.2,3.4,2.63
 BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Ladbrokes,1.53,4.0,4.5,1.55,4.0,4.5
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,BetMGM.uk,1.52,4.33,4.5,1.52,4.33,4.5
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,bet365,1.53,4.1,4.5,1.53,4.1,4.5
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,BetUK,1.55,4.35,4.65,1.55,4.33,4.6
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Midnite,1.53,4.2,4.8,1.53,4.2,4.8
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Talksportbet,1.53,4.33,4.75,1.53,4.33,4.75
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Unibetuk,1.58,4.35,4.5,1.62,4.0,4.25
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betano.co.uk,1.55,4.33,4.6,1.53,4.33,4.75
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,SpreadEX,1.5,4.33,4.75,1.5,4.2,4.75
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,William Hill,1.55,4.0,4.6,1.6,3.9,4.33
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betway,1.53,4.5,4.75,1.5,4.33,4.5
 BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Coral,1.53,4.0,4.5,1.55,4.0,4.5
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,BetVictor,1.53,4.2,4.8,1.53,4.33,4.75
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betfair,1.5,4.33,4.75,1.5,4.4,4.75
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,BetMGM.uk,1.57,4.3,4.3,1.52,4.33,4.5
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,bet365,1.55,4.1,4.5,1.53,4.1,4.5
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betfred,1.53,4.0,4.5,1.57,4.0,4.2
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,BetUK,1.57,4.2,4.4,1.55,4.33,4.6
 BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Paddy Power,1.5,4.33,4.75,1.5,4.4,4.75
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,7BetUK,1.52,4.0,4.5,1.47,4.2,4.75
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Parimatch.uk,1.53,4.2,4.8,1.53,4.33,4.75
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,7BetUK,1.56,4.0,4.25,1.47,4.2,4.75
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Parimatch.uk,1.55,4.33,4.6,1.53,4.33,4.75
 BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Skybet,1.5,4.2,4.6,1.5,4.0,4.33
 BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,10bet,1.54,4.3,4.8,1.54,4.3,4.8
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betway,1.53,4.33,4.75,1.5,4.33,4.5
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betfred,1.5,4.2,4.6,1.57,4.0,4.2
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Talksportbet,1.53,4.2,4.8,1.53,4.33,4.75
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betano.co.uk,1.53,4.2,4.8,1.53,4.33,4.75
-BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,SpreadEX,1.5,4.2,4.75,1.5,4.2,4.75
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,William Hill,1.44,4.0,5.0,1.57,3.8,4.8
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Coral,1.48,4.2,5.25,1.48,4.2,5.25
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Midnite,1.44,4.2,5.5,1.44,4.2,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,BetMGM.uk,1.45,4.33,5.2,1.45,4.3,5.25
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,bet365,1.48,4.1,5.0,1.48,4.1,5.0
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,BetUK,1.47,4.25,5.4,1.47,4.2,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Ladbrokes,1.48,4.2,5.25,1.48,4.2,5.25
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Unibetuk,1.48,4.35,5.5,1.48,4.35,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Betano.co.uk,1.45,4.33,5.5,1.5,4.2,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Talksportbet,1.45,4.33,5.5,1.5,4.2,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,SpreadEX,1.44,4.2,5.0,1.47,4.2,5.0
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Betfred,1.44,4.0,5.5,1.44,4.2,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Betway,1.48,4.5,5.25,1.45,4.33,5.25
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Skybet,1.44,4.2,5.0,1.44,4.0,4.75
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,10bet,1.48,4.3,5.5,1.48,4.3,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Parimatch.uk,1.45,4.33,5.5,1.5,4.2,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Paddy Power,1.44,4.4,5.0,1.44,4.4,5.0
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,7BetUK,1.46,4.0,5.0,1.44,4.0,5.33
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,BetVictor,1.45,4.33,5.5,1.5,4.2,5.5
-BEL_20261213T1500_dender_vs_lierse-sk,vNSPoNnf,Betfair,1.44,4.5,5.5,1.44,4.4,5.0
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Midnite,1.53,4.2,4.6,1.53,4.2,4.8
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,BetVictor,1.55,4.33,4.6,1.53,4.33,4.75
+BEL_20261213T1815_sporting-lokeren_vs_club-brugge,2ybbmzOb,Betfair,1.5,4.33,4.75,1.5,4.4,4.75

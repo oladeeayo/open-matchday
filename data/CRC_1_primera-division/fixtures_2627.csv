@@ -1,0 +1,91 @@
+gw,date,time,home,away
+1,2027-01-17,22:00,Alajuelense,San Carlos
+1,2027-01-17,22:00,Cartagines,Sporting FC
+1,2027-01-17,22:00,Inter San Carlos,Escorpiones
+1,2027-01-17,22:00,Puntarenas FC,Herediano
+1,2027-01-17,22:00,Saprissa,Zeledon
+2,2027-01-24,22:00,Escorpiones,Saprissa
+2,2027-01-24,22:00,Herediano,Cartagines
+2,2027-01-24,22:00,Inter San Carlos,Puntarenas FC
+2,2027-01-24,22:00,Sporting FC,Alajuelense
+2,2027-01-24,22:00,Zeledon,San Carlos
+3,2027-01-31,22:00,Alajuelense,Puntarenas FC
+3,2027-01-31,22:00,San Carlos,Escorpiones
+3,2027-01-31,22:00,Saprissa,Herediano
+3,2027-01-31,22:00,Sporting FC,Inter San Carlos
+3,2027-01-31,22:00,Zeledon,Cartagines
+4,2027-02-07,22:00,Cartagines,Saprissa
+4,2027-02-07,22:00,Escorpiones,Alajuelense
+4,2027-02-07,22:00,Herediano,Sporting FC
+4,2027-02-07,22:00,Inter San Carlos,Zeledon
+4,2027-02-07,22:00,Puntarenas FC,San Carlos
+5,2027-02-14,22:00,Alajuelense,Herediano
+5,2027-02-14,22:00,San Carlos,Cartagines
+5,2027-02-14,22:00,Saprissa,Inter San Carlos
+5,2027-02-14,22:00,Sporting FC,Puntarenas FC
+5,2027-02-14,22:00,Zeledon,Escorpiones
+6,2027-02-21,22:00,Cartagines,Escorpiones
+6,2027-02-21,22:00,Herediano,San Carlos
+6,2027-02-21,22:00,Inter San Carlos,Alajuelense
+6,2027-02-21,22:00,Puntarenas FC,Zeledon
+6,2027-02-21,22:00,Sporting FC,Saprissa
+7,2027-02-28,22:00,Cartagines,Puntarenas FC
+7,2027-02-28,22:00,Escorpiones,Sporting FC
+7,2027-02-28,22:00,San Carlos,Inter San Carlos
+7,2027-02-28,22:00,Saprissa,Alajuelense
+7,2027-02-28,22:00,Zeledon,Herediano
+8,2027-03-03,22:00,Alajuelense,Zeledon
+8,2027-03-03,22:00,Herediano,Escorpiones
+8,2027-03-03,22:00,Inter San Carlos,Cartagines
+8,2027-03-03,22:00,Puntarenas FC,Saprissa
+8,2027-03-03,22:00,Sporting FC,San Carlos
+9,2027-03-07,22:00,Cartagines,Alajuelense
+9,2027-03-07,22:00,Escorpiones,Puntarenas FC
+9,2027-03-07,22:00,Herediano,Inter San Carlos
+9,2027-03-07,22:00,San Carlos,Saprissa
+9,2027-03-07,22:00,Zeledon,Sporting FC
+10,2027-03-14,22:00,Alajuelense,Escorpiones
+10,2027-03-14,22:00,San Carlos,Puntarenas FC
+10,2027-03-14,22:00,Saprissa,Cartagines
+10,2027-03-14,22:00,Sporting FC,Herediano
+10,2027-03-14,22:00,Zeledon,Inter San Carlos
+11,2027-03-21,22:00,Cartagines,San Carlos
+11,2027-03-21,22:00,Escorpiones,Zeledon
+11,2027-03-21,22:00,Herediano,Saprissa
+11,2027-03-21,22:00,Inter San Carlos,Sporting FC
+11,2027-03-21,22:00,Puntarenas FC,Alajuelense
+12,2027-04-04,21:00,Alajuelense,Inter San Carlos
+12,2027-04-04,21:00,Herediano,Puntarenas FC
+12,2027-04-04,21:00,San Carlos,Zeledon
+12,2027-04-04,21:00,Saprissa,Escorpiones
+12,2027-04-04,21:00,Sporting FC,Cartagines
+13,2027-04-11,21:00,Cartagines,Herediano
+13,2027-04-11,21:00,Escorpiones,San Carlos
+13,2027-04-11,21:00,Inter San Carlos,Saprissa
+13,2027-04-11,21:00,Puntarenas FC,Sporting FC
+13,2027-04-11,21:00,Zeledon,Alajuelense
+14,2027-04-18,21:00,Alajuelense,Saprissa
+14,2027-04-18,21:00,Herediano,Zeledon
+14,2027-04-18,21:00,Inter San Carlos,San Carlos
+14,2027-04-18,21:00,Puntarenas FC,Cartagines
+14,2027-04-18,21:00,Sporting FC,Escorpiones
+15,2027-04-21,21:00,Cartagines,Inter San Carlos
+15,2027-04-21,21:00,Escorpiones,Herediano
+15,2027-04-21,21:00,San Carlos,Alajuelense
+15,2027-04-21,21:00,Saprissa,Sporting FC
+15,2027-04-21,21:00,Zeledon,Puntarenas FC
+16,2027-04-25,21:00,Alajuelense,Cartagines
+16,2027-04-25,21:00,Inter San Carlos,Herediano
+16,2027-04-25,21:00,Puntarenas FC,Escorpiones
+16,2027-04-25,21:00,Saprissa,San Carlos
+16,2027-04-25,21:00,Sporting FC,Zeledon
+17,2027-05-02,21:00,Escorpiones,Cartagines
+17,2027-05-02,21:00,Herediano,Alajuelense
+17,2027-05-02,21:00,Puntarenas FC,Inter San Carlos
+17,2027-05-02,21:00,San Carlos,Sporting FC
+17,2027-05-02,21:00,Zeledon,Saprissa
+18,2027-05-09,21:00,Alajuelense,Sporting FC
+18,2027-05-09,21:00,Cartagines,Zeledon
+18,2027-05-09,21:00,Escorpiones,Inter San Carlos
+18,2027-05-09,21:00,San Carlos,Herediano
+18,2027-05-09,21:00,Saprissa,Puntarenas FC

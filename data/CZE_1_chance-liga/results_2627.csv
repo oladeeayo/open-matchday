@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-5,2026-08-23,16:00,Teplice,Zbrojovka Brno,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,19:00,Sigma Olomouc,FK Pardubice,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-29,16:00,FK Pardubice,Artis Brno,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-29,16:00,Zbrojovka Brno,Zlin,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 6,2026-08-29,19:00,Ostrava,Sigma Olomouc,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -104,3 +102,4 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-12-12,15:00,Artis Brno,Ostrava,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-12,15:00,Mlada Boleslav,FK Pardubice,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-12,18:00,Hradec Kralove,Zbrojovka Brno,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,13:00,Sigma Olomouc,Slovacko,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway

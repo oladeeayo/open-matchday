@@ -1,13 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-7,2026-09-27,13:30,Brescia,Dolomiti Bellunesi,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-27,16:30,Carpi,Arzignano,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-27,16:30,Renate,Treviso,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-27,19:30,AlbinoLeffe,Alcione Milano,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-03,13:30,Cittadella,AlbinoLeffe,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-03,16:30,Arzignano,Pergolettese,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-03,19:30,Folgore Caratese,Desenzano,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-03,19:30,Ospitaletto,Renate,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-03,19:30,Pro Vercelli,Carpi,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-10-04,11:30,Lecco,Brescia,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-10-04,11:30,Treviso,Giana Erminio,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-10-04,16:30,Dolomiti Bellunesi,Novara,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -107,3 +98,9 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-12-12,17:30,AlbinoLeffe,Lecco,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-12,17:30,Ospitaletto,Giana Erminio,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-12,17:30,Renate,Pro Vercelli,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,12:30,Carpi,Trento,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,12:30,Juventus U23,Folgore Caratese,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,14:30,Arzignano,Dolomiti Bellunesi,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,14:30,Cittadella,Alcione Milano,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,14:30,Novara,Brescia,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,14:30,Pergolettese,Desenzano,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway

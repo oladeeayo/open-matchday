@@ -1,4 +1,9 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-15,2026-12-13,13:30,VfL Osnabrück,FC St. Pauli,GER_20261213T1230_vfl-osnabruck_vs_st-pauli,0.4936,1.83,10bet,-0.0967,no
-15,2026-12-13,13:30,SpVgg Greuther Fürth,VfL Wolfsburg,GER_20261213T1230_greuther-furth_vs_wolfsburg,0.4990,1.50,bet365,-0.2515,no
-15,2026-12-13,13:30,VfL Bochum,1. FC Heidenheim 1846,GER_20261213T1230_bochum_vs_heidenheim,0.4712,1.54,Unibetuk,-0.2744,no
+16,2026-12-20,13:30,1. FC Heidenheim 1846,Eintracht Braunschweig,GER_20261220T1230_heidenheim_vs_braunschweig,0.6610,1.45,Unibetuk,-0.0416,yes
+16,2026-12-20,13:30,Hannover 96,1. FC Kaiserslautern,GER_20261220T1230_hannover_vs_kaiserslautern,0.4103,1.60,10bet,-0.3435,no
+16,2026-12-20,13:30,SV Darmstadt 98,SpVgg Greuther Fürth,GER_20261220T1230_darmstadt_vs_greuther-furth,0.5528,1.77,10bet,-0.0216,no
+16,2026-12-19,20:30,VfL Bochum,1. FC Magdeburg,GER_20261219T1930_bochum_vs_magdeburg,0.4471,1.67,William Hill,-0.2534,no
+16,2026-12-19,13:00,VfL Wolfsburg,DSC Arminia Bielefeld,GER_20261219T1200_wolfsburg_vs_arminia-bielefeld,0.5661,1.62,10bet,-0.0829,no
+16,2026-12-19,13:00,Karlsruher SC,Dynamo Dresden,GER_20261219T1200_karlsruher_vs_dresden,0.5817,1.60,William Hill,-0.0693,no
+16,2026-12-18,18:30,1. FC Nürnberg,VfL Osnabrück,GER_20261218T1730_nurnberg_vs_vfl-osnabruck,0.5968,1.58,Unibetuk,-0.0571,no
+16,2026-12-18,18:30,Energie Cottbus,Holstein Kiel,GER_20261218T1730_energie-cottbus_vs_holstein-kiel,0.4445,1.50,10bet,-0.3333,no

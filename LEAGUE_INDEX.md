@@ -137,6 +137,22 @@ after changing the registry (do not hand-edit).
 | `GRE_3_gamma-ethniki-group-8` | Gamma Ethniki Group 8 | Greece | Soccerway | ❌ | schedule page |
 | `GRE_3_gamma-ethniki-group-9` | Gamma Ethniki Group 9 | Greece | Soccerway | ❌ | schedule page |
 | `GRE_3_gamma-ethniki-group-10` | Gamma Ethniki Group 10 | Greece | Soccerway | ❌ | schedule page |
+| `NGA_1_npfl` | Nigeria Premier League | Nigeria | Soccerway | ❌ | schedule page |
+| `GHA_1_premier-league` | Ghana Premier League | Ghana | Soccerway | ❌ | schedule page |
+| `PER_1_liga-1` | Liga 1 | Peru | Soccerway | ❌ | schedule page |
+| `UAE_1_uae-league` | UAE Pro League | United Arab Emirates | Soccerway | ❌ | schedule page |
+| `IRQ_1_stars-league` | Iraq Stars League | Iraq | Soccerway | ❌ | schedule page |
+| `JOR_1_premier-league` | Jordan Premier League | Jordan | Soccerway | ❌ | schedule page |
+| `KUW_1_premier-league` | Kuwait Premier League | Kuwait | Soccerway | ❌ | schedule page |
+| `BHR_1_premier-league` | Bahrain Premier League | Bahrain | Soccerway | ❌ | schedule page |
+| `TAN_1_ligi-kuu-bara` | Ligi Kuu Bara | Tanzania | Soccerway | ❌ | schedule page |
+| `BIH_1_wwin-liga` | WWin Liga BiH | Bosnia and Herzegovina | Soccerway | ❌ | schedule page |
+| `CRC_1_primera-division` | Primera División | Costa Rica | Soccerway | ❌ | schedule page |
+| `JAM_1_premier-league` | Jamaica Premier League | Jamaica | Soccerway | ❌ | schedule page |
+| `ECU_1_liga-pro` | LigaPro Serie A | Ecuador | Soccerway | ❌ | schedule page |
+| `ALB_1_abissnet-superiore` | Abissnet Superiore | Albania | Soccerway | ❌ | schedule page |
+| `ITA_3_serie-c-group-c` | Serie C Group C | Italy | Soccerway | ❌ | schedule page |
+| `POR_3_liga-3` | Liga 3 | Portugal | Soccerway | ❌ | schedule page |
 | `UEFA_CUP_nations-league` | UEFA Nations League | UEFA | Soccerway | ❌ | schedule page |
 
 ## Goal-minute availability

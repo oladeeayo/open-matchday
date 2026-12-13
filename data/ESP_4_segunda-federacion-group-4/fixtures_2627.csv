@@ -1,5 +1,4 @@
 gw,date,time,home,away
-15,2026-12-13,12:00,Recreativo Huelva,Tenerife B
 16,2026-12-19,12:30,Puente Genil,Sanluqueno
 16,2026-12-19,13:00,Tamaraceite,Las Palmas B
 16,2026-12-19,16:00,Betis B,Sevilla FC B
@@ -19,11 +18,11 @@ gw,date,time,home,away
 17,2027-01-10,17:00,Mijas Las Lagunas,Don Benito
 17,2027-01-10,17:00,Puente Genil,Xerez CD
 17,2027-01-10,17:00,Tenerife B,Marbella
+18,2027-01-17,12:00,Mijas Las Lagunas,Tenerife B
 18,2027-01-17,17:00,Betis B,Tamaraceite
 18,2027-01-17,17:00,CD Badajoz,Las Palmas B
 18,2027-01-17,17:00,Don Benito,Antoniano
 18,2027-01-17,17:00,Marbella,Puente Genil
-18,2027-01-17,17:00,Mijas Las Lagunas,Tenerife B
 18,2027-01-17,17:00,Recreativo Huelva,Atletico Central
 18,2027-01-17,17:00,Sanluqueno,Ciudad de Lucena
 18,2027-01-17,17:00,Sevilla FC B,Linares
@@ -109,3 +108,12 @@ gw,date,time,home,away
 27,2027-03-21,17:00,Puente Genil,Las Palmas B
 27,2027-03-21,17:00,Sanluqueno,Atletico Central
 27,2027-03-21,17:00,Xerez CD,Recreativo Huelva
+28,2027-03-28,16:00,Antoniano,Xerez CD
+28,2027-03-28,16:00,Atletico Central,CD Estepona
+28,2027-03-28,16:00,CD Badajoz,Ciudad de Lucena
+28,2027-03-28,16:00,Las Palmas B,Tamaraceite
+28,2027-03-28,16:00,Linares,Don Benito
+28,2027-03-28,16:00,Mijas Las Lagunas,Marbella
+28,2027-03-28,16:00,Recreativo Huelva,Sanluqueno
+28,2027-03-28,16:00,Sevilla FC B,Betis B
+28,2027-03-28,16:00,Tenerife B,Puente Genil
