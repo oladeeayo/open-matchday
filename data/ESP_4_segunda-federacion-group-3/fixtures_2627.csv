@@ -1,5 +1,4 @@
 gw,date,time,home,away
-15,2026-12-13,18:45,Real Murcia B,Valencia B
 16,2026-12-19,12:00,UCAM Murcia,Deportiva Minera
 16,2026-12-19,17:00,Ilicitano,La Nucia
 16,2026-12-19,17:30,Yeclano,Lorca Deportiva
@@ -19,11 +18,12 @@ gw,date,time,home,away
 17,2027-01-10,17:00,Real Murcia B,Poblense
 17,2027-01-10,17:00,Valencia B,Yeclano
 18,2027-01-16,11:30,Poblense,La Nucia
+18,2027-01-17,11:30,Deportiva Minera,Cieza
 18,2027-01-17,11:30,Ilicitano,Mallorca B
+18,2027-01-17,11:30,UCAM Murcia,Pena Deportiva
 18,2027-01-17,17:00,Alcoyano,Baleares
 18,2027-01-17,17:00,CF Intercity,Castellon B
 18,2027-01-17,17:00,Castellonense,Valencia B
-18,2027-01-17,17:00,Deportiva Minera,Cieza
 18,2027-01-17,17:00,Lorca Deportiva,Real Murcia B
 18,2027-01-17,17:00,Orihuela,Yeclano
 19,2027-01-24,12:00,Pena Deportiva,Poblense
@@ -37,12 +37,12 @@ gw,date,time,home,away
 19,2027-01-24,17:00,Yeclano,Deportiva Minera
 20,2027-01-31,11:30,Orihuela,Pena Deportiva
 20,2027-01-31,11:30,Poblense,Yeclano
+20,2027-01-31,12:00,Mallorca B,Baleares
 20,2027-01-31,17:00,CF Intercity,Cieza
 20,2027-01-31,17:00,Deportiva Minera,Castellon B
 20,2027-01-31,17:00,Ilicitano,Alcoyano
 20,2027-01-31,17:00,La Nucia,Castellonense
 20,2027-01-31,17:00,Lorca Deportiva,Valencia B
-20,2027-01-31,17:00,Mallorca B,Baleares
 20,2027-01-31,17:00,UCAM Murcia,Real Murcia B
 21,2027-02-06,17:00,Alcoyano,Valencia B
 21,2027-02-06,17:00,Baleares,CF Intercity
@@ -91,6 +91,7 @@ gw,date,time,home,away
 25,2027-03-07,17:00,Yeclano,CF Intercity
 26,2027-03-14,11:00,Pena Deportiva,Castellon B
 26,2027-03-14,11:30,Poblense,UCAM Murcia
+26,2027-03-14,17:00,Castellonense,Deportiva Minera
 26,2027-03-14,17:00,Cieza,Mallorca B
 26,2027-03-14,17:00,La Nucia,Baleares
 26,2027-03-14,17:00,Lorca Deportiva,Yeclano

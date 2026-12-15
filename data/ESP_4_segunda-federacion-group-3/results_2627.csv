@@ -56,6 +56,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 9,2026-11-01,17:30,Cieza,Deportiva Minera,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 9,2026-11-01,17:30,Yeclano,Orihuela,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-11-07,17:00,CF Intercity,Ilicitano,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-11-08,11:00,Castellon B,Pena Deportiva,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-11-08,11:30,Poblense,Cieza,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-11-08,11:45,Castellonense,Alcoyano,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-11-08,12:00,Baleares,La Nucia,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -64,7 +65,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 10,2026-11-08,17:00,Orihuela,UCAM Murcia,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-11-08,18:00,Valencia B,Lorca Deportiva,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-11-11,18:45,Castellonense,La Nucia,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-11-11,19:00,Castellon B,Deportiva Minera,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-11,19:00,Castellon B,Deportiva Minera,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-11-11,19:30,Alcoyano,Ilicitano,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-11-11,20:30,Cieza,Valencia B,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 11,2026-11-15,11:30,Cieza,Pena Deportiva,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -110,3 +111,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-13,12:00,Castellon B,Mallorca B,5,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,12:00,La Nucia,Cieza,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,12:00,Poblense,Ilicitano,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,17:00,Alcoyano,Yeclano,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,17:00,Lorca Deportiva,UCAM Murcia,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,18:45,Real Murcia B,Valencia B,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway

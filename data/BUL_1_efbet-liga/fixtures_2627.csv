@@ -15,6 +15,7 @@ gw,date,time,home,away
 20,2027-02-27,17:00,Botev Vratsa,Arda
 20,2027-02-27,17:00,Cherno More,CSKA Sofia
 20,2027-02-27,17:00,Levski Sofia,Botev Plovdiv
+20,2027-02-27,17:00,Lok. Plovdiv,CSKA 1948 Sofia
 20,2027-02-27,17:00,Lok. Sofia,Dunav Ruse
 20,2027-02-27,17:00,Ludogorets,Spartak Varna
 20,2027-02-27,17:00,Septemvri Sofia,Slavia Sofia
@@ -32,6 +33,7 @@ gw,date,time,home,away
 22,2027-03-13,17:00,Lok. Sofia,Cherno More
 22,2027-03-13,17:00,Septemvri Sofia,Ludogorets
 22,2027-03-13,17:00,Spartak Varna,Slavia Sofia
+23,2027-03-20,17:00,Botev Plovdiv,Septemvri Sofia
 23,2027-03-20,17:00,Botev Vratsa,Dunav Ruse
 23,2027-03-20,17:00,CSKA 1948 Sofia,Slavia Sofia
 23,2027-03-20,17:00,CSKA Sofia,Lok. Plovdiv
@@ -44,6 +46,8 @@ gw,date,time,home,away
 24,2027-04-03,16:00,Levski Sofia,Cherno More
 24,2027-04-03,16:00,Slavia Sofia,Botev Plovdiv
 24,2027-04-03,16:00,Spartak Varna,Botev Vratsa
+25,2027-04-10,16:00,Botev Plovdiv,CSKA 1948 Sofia
+25,2027-04-10,16:00,Botev Vratsa,Lok. Sofia
 25,2027-04-10,16:00,Levski Sofia,Arda
 25,2027-04-10,16:00,Ludogorets,CSKA Sofia
 25,2027-04-10,16:00,Septemvri Sofia,Cherno More
@@ -55,3 +59,4 @@ gw,date,time,home,away
 26,2027-04-17,16:00,Cherno More,Slavia Sofia
 26,2027-04-17,16:00,Dunav Ruse,Botev Plovdiv
 26,2027-04-17,16:00,Lok. Plovdiv,Botev Vratsa
+26,2027-04-17,16:00,Lok. Sofia,Septemvri Sofia

@@ -1,7 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-7,2026-09-05,14:30,Legnica,Chrobry Glogow,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,14:30,S. Rzeszow,Polonia Warszawa,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,14:30,Stal Mielec,Odra Opole,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-06,13:30,Arka Gdynia,LKS Lodz,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-06,16:00,Polonia Bytom,Podbeskidzie,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-07,18:00,Ruch Chorzow,Skierniewice,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -103,3 +100,5 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 18,2026-12-12,15:30,Warta Poznan,Polonia Bytom,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-13,12:00,Stal Mielec,Skierniewice,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-13,14:30,Polonia Warszawa,Puszcza,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,17:00,LKS Lodz,Pogon Siedlce,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-14,18:00,Chrobry Glogow,S. Rzeszow,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway

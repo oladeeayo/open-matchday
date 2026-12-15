@@ -1,8 +1,9 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
 2,2026-07-27,17:00,Dunav Ruse,Ludogorets,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-07-27,19:15,CSKA Sofia,Botev Plovdiv,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-07-31,17:00,Slavia Sofia,Lok. Sofia,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-07-31,19:15,CSKA 1948 Sofia,Arda,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-01,17:00,Levski Sofia,Septemvri Sofia,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-01,17:00,Levski Sofia,Septemvri Sofia,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-01,19:15,Botev Plovdiv,Cherno More,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-02,17:00,Ludogorets,Botev Vratsa,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-02,19:15,CSKA Sofia,Dunav Ruse,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -32,10 +33,11 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 7,2026-08-30,19:15,CSKA Sofia,Cherno More,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-08-31,17:00,Dunav Ruse,Lok. Sofia,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-08-31,19:15,Arda,Botev Vratsa,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-02,18:00,Slavia Sofia,Levski Sofia,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-04,17:00,Septemvri Sofia,Botev Vratsa,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-04,19:15,Arda,Botev Plovdiv,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-05,17:00,Spartak Varna,CSKA Sofia,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-05,19:15,Levski Sofia,CSKA 1948 Sofia,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-05,19:15,Levski Sofia,CSKA 1948 Sofia,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-06,17:00,Lok. Plovdiv,Cherno More,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-06,19:15,Lok. Sofia,Ludogorets,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-07,18:30,Dunav Ruse,Slavia Sofia,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -59,8 +61,9 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 11,2026-10-11,15:30,Cherno More,Levski Sofia,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 11,2026-10-11,18:00,CSKA 1948 Sofia,CSKA Sofia,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 11,2026-10-12,18:00,Ludogorets,Arda,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-23,17:00,CSKA 1948 Sofia,Botev Plovdiv,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-10-24,12:00,Dunav Ruse,Spartak Varna,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,14:30,Lok. Sofia,Botev Vratsa,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,14:30,Lok. Sofia,Botev Vratsa,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-10-26,16:00,Lok. Plovdiv,Slavia Sofia,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-10-26,18:30,CSKA Sofia,Ludogorets,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-10-27,16:00,Cherno More,Septemvri Sofia,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -72,17 +75,19 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-10-31,18:30,CSKA Sofia,Slavia Sofia,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-11-02,16:00,Cherno More,Botev Vratsa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-11-02,18:30,Arda,Septemvri Sofia,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-06,16:00,Septemvri Sofia,Lok. Sofia,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-11-06,18:15,Botev Plovdiv,Dunav Ruse,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-11-07,12:30,Botev Vratsa,Lok. Plovdiv,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-11-07,15:00,Slavia Sofia,Cherno More,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-11-07,17:30,Ludogorets,CSKA 1948 Sofia,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-11-08,13:00,Spartak Varna,Arda,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-08,16:00,Levski Sofia,CSKA Sofia,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-08,16:00,Levski Sofia,CSKA Sofia,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-11-20,17:00,Septemvri Sofia,Lok. Plovdiv,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-11-21,13:45,Slavia Sofia,Arda,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-11-21,16:15,Spartak Varna,Cherno More,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-22,12:00,Botev Vratsa,CSKA 1948 Sofia,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-11-22,14:30,Levski Sofia,Lok. Sofia,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-22,17:00,Botev Plovdiv,CSKA Sofia,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-22,17:00,Botev Plovdiv,CSKA Sofia,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-11-23,17:00,Ludogorets,Dunav Ruse,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-27,17:30,Lok. Sofia,Slavia Sofia,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-11-28,11:45,Lok. Plovdiv,Spartak Varna,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway

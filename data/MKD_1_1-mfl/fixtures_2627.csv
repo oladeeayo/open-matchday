@@ -1,1 +1,91 @@
 gw,date,time,home,away
+19,2027-02-13,17:00,Shkendija,FK Skopje
+19,2027-02-13,17:00,Sileks,Bashkimi
+19,2027-02-13,17:00,Struga,Shkendija Haracine
+19,2027-02-13,17:00,Tikves,Arsimi
+19,2027-02-13,17:00,Vardar,Bregalnica Stip
+20,2027-02-20,17:00,Bashkimi,Tikves
+20,2027-02-20,17:00,Bregalnica Stip,Arsimi
+20,2027-02-20,17:00,FK Skopje,Struga
+20,2027-02-20,17:00,Shkendija Haracine,Sileks
+20,2027-02-20,17:00,Vardar,Shkendija
+21,2027-02-27,17:00,Arsimi,Bashkimi
+21,2027-02-27,17:00,Shkendija,Bregalnica Stip
+21,2027-02-27,17:00,Sileks,FK Skopje
+21,2027-02-27,17:00,Struga,Vardar
+21,2027-02-27,17:00,Tikves,Shkendija Haracine
+22,2027-03-06,17:00,Bregalnica Stip,Bashkimi
+22,2027-03-06,17:00,FK Skopje,Tikves
+22,2027-03-06,17:00,Shkendija,Struga
+22,2027-03-06,17:00,Shkendija Haracine,Arsimi
+22,2027-03-06,17:00,Vardar,Sileks
+23,2027-03-13,17:00,Arsimi,FK Skopje
+23,2027-03-13,17:00,Bashkimi,Shkendija Haracine
+23,2027-03-13,17:00,Sileks,Shkendija
+23,2027-03-13,17:00,Struga,Bregalnica Stip
+23,2027-03-13,17:00,Tikves,Vardar
+24,2027-03-20,17:00,Bregalnica Stip,Shkendija Haracine
+24,2027-03-20,17:00,FK Skopje,Bashkimi
+24,2027-03-20,17:00,Shkendija,Tikves
+24,2027-03-20,17:00,Struga,Sileks
+24,2027-03-20,17:00,Vardar,Arsimi
+25,2027-03-27,17:00,Arsimi,Shkendija
+25,2027-03-27,17:00,Bashkimi,Vardar
+25,2027-03-27,17:00,Shkendija Haracine,FK Skopje
+25,2027-03-27,17:00,Sileks,Bregalnica Stip
+25,2027-03-27,17:00,Tikves,Struga
+26,2027-04-03,16:00,Bregalnica Stip,FK Skopje
+26,2027-04-03,16:00,Shkendija,Bashkimi
+26,2027-04-03,16:00,Sileks,Tikves
+26,2027-04-03,16:00,Struga,Arsimi
+26,2027-04-03,16:00,Vardar,Shkendija Haracine
+27,2027-04-10,16:00,Arsimi,Sileks
+27,2027-04-10,16:00,Bashkimi,Struga
+27,2027-04-10,16:00,FK Skopje,Vardar
+27,2027-04-10,16:00,Shkendija Haracine,Shkendija
+27,2027-04-10,16:00,Tikves,Bregalnica Stip
+28,2027-04-17,16:00,Arsimi,Tikves
+28,2027-04-17,16:00,Bashkimi,Sileks
+28,2027-04-17,16:00,Bregalnica Stip,Vardar
+28,2027-04-17,16:00,FK Skopje,Shkendija
+28,2027-04-17,16:00,Shkendija Haracine,Struga
+29,2027-04-24,16:00,Arsimi,Bregalnica Stip
+29,2027-04-24,16:00,Shkendija,Vardar
+29,2027-04-24,16:00,Sileks,Shkendija Haracine
+29,2027-04-24,16:00,Struga,FK Skopje
+29,2027-04-24,16:00,Tikves,Bashkimi
+30,2027-05-01,16:00,Bashkimi,Arsimi
+30,2027-05-01,16:00,Bregalnica Stip,Shkendija
+30,2027-05-01,16:00,FK Skopje,Sileks
+30,2027-05-01,16:00,Shkendija Haracine,Tikves
+30,2027-05-01,16:00,Vardar,Struga
+31,2027-05-08,16:00,Arsimi,Shkendija Haracine
+31,2027-05-08,16:00,Bashkimi,Bregalnica Stip
+31,2027-05-08,16:00,Sileks,Vardar
+31,2027-05-08,16:00,Struga,Shkendija
+31,2027-05-08,16:00,Tikves,FK Skopje
+32,2027-05-15,16:00,Bregalnica Stip,Struga
+32,2027-05-15,16:00,FK Skopje,Arsimi
+32,2027-05-15,16:00,Shkendija,Sileks
+32,2027-05-15,16:00,Shkendija Haracine,Bashkimi
+32,2027-05-15,16:00,Vardar,Tikves
+33,2027-05-22,16:00,Arsimi,Vardar
+33,2027-05-22,16:00,Bashkimi,FK Skopje
+33,2027-05-22,16:00,Shkendija Haracine,Bregalnica Stip
+33,2027-05-22,16:00,Sileks,Struga
+33,2027-05-22,16:00,Tikves,Shkendija
+34,2027-05-29,16:00,Bregalnica Stip,Sileks
+34,2027-05-29,16:00,FK Skopje,Shkendija Haracine
+34,2027-05-29,16:00,Shkendija,Arsimi
+34,2027-05-29,16:00,Struga,Tikves
+34,2027-05-29,16:00,Vardar,Bashkimi
+35,2027-06-05,16:00,Arsimi,Struga
+35,2027-06-05,16:00,Bashkimi,Shkendija
+35,2027-06-05,16:00,FK Skopje,Bregalnica Stip
+35,2027-06-05,16:00,Shkendija Haracine,Vardar
+35,2027-06-05,16:00,Tikves,Sileks
+36,2027-06-12,16:00,Bregalnica Stip,Tikves
+36,2027-06-12,16:00,Shkendija,Shkendija Haracine
+36,2027-06-12,16:00,Sileks,Arsimi
+36,2027-06-12,16:00,Struga,Bashkimi
+36,2027-06-12,16:00,Vardar,FK Skopje

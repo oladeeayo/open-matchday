@@ -151,10 +151,13 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-06,20:00,Atlético de Madrid,Real Betis,5,6,A,2,1,H,15,13,7,9,12,6,8,3,,,,,0,2,0,0,"6,31,39,46,51,55,64,67,81,86,99",fixturedl
 15,2026-12-07,20:00,Sevilla FC,Málaga CF,6,1,H,2,1,H,17,9,9,1,18,11,5,4,,,,,2,3,0,0,"8,13,30,50,68,81",fixturedl
 8,2026-12-09,20:00,Rayo Vallecano,Athletic Club,0,5,A,,,,,,,,,,,,,,,,,,,,"37,47,92",fixturedl
-16,2026-12-11,21:00,Elche CF,Sevilla FC,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
-16,2026-12-12,14:00,Levante UD,Deportivo Alavés,3,3,D,,,,,,,,,,,,,,,,,,,,"5,18,56,64,102",fixturedl
-16,2026-12-12,16:15,Villarreal CF,Rayo Vallecano,2,0,H,,,,,,,,,,,,,,,,,,,,"18,91",fixturedl
-16,2026-12-12,18:30,Málaga CF,FC Barcelona,0,6,A,,,,,,,,,,,,,,,,,,,,"15,49,76,80,85",fixturedl
-16,2026-12-12,21:00,Real Betis,R. Racing Club,1,1,D,,,,,,,,,,,,,,,,,,,,"30,66",fixturedl
-16,2026-12-13,14:00,Atlético de Madrid,Valencia CF,2,2,D,,,,,,,,,,,,,,,,,,,,"18,29,44",fixturedl
-16,2026-12-13,16:15,RC Deportivo,Athletic Club,1,1,D,,,,,,,,,,,,,,,,,,,,"19,85",fixturedl
+16,2026-12-11,20:00,Elche CF,Sevilla FC,0,0,D,0,0,D,14,9,2,3,16,13,6,1,,,,,2,1,0,0,,fixturedl
+16,2026-12-12,13:00,Levante UD,Deportivo Alavés,3,3,D,2,0,H,15,9,5,4,14,20,2,2,,,,,6,2,0,1,"5,18,56,64,102",fixturedl
+16,2026-12-12,15:15,Villarreal CF,Rayo Vallecano,2,0,H,1,0,H,23,13,7,2,13,15,9,5,,,,,2,4,0,1,"18,91",fixturedl
+16,2026-12-12,17:30,Málaga CF,FC Barcelona,0,6,A,0,3,A,7,21,2,12,15,6,2,5,,,,,4,0,0,0,"15,49,76,80,85",fixturedl
+16,2026-12-12,20:00,Real Betis,R. Racing Club,1,1,D,0,1,A,23,8,6,4,6,5,7,2,,,,,0,1,0,0,"30,66",fixturedl
+16,2026-12-13,13:00,Atlético de Madrid,Valencia CF,2,2,D,2,2,D,12,4,2,3,14,13,3,2,,,,,3,1,0,1,"18,29,44",fixturedl
+16,2026-12-13,15:15,RC Deportivo,Athletic Club,1,1,D,1,0,H,4,25,1,4,6,14,2,8,,,,,2,1,0,0,"19,85",fixturedl
+16,2026-12-13,17:30,Real Sociedad,Getafe CF,2,0,H,1,0,H,13,12,5,3,11,18,10,3,,,,,5,3,0,1,"36,63",fixturedl
+16,2026-12-13,20:00,Real Madrid,CA Osasuna,5,0,H,1,0,H,29,7,10,0,13,17,10,0,,,,,1,2,0,0,"23,51,69,77,87",fixturedl
+16,2026-12-14,20:00,RCD Espanyol de Barcelona,Celta,1,1,D,1,0,H,21,13,6,4,18,13,11,7,,,,,1,4,0,1,"16,84",fixturedl

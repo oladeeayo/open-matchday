@@ -1,13 +1,11 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-20,17:30,Arsenal,Man Utd,ENG_20261220T1630_arsenal_vs_manchester-united,byL7b0nn,2026-12-20T16:30:00Z,20,1.5,4.8,6.8,1.75,1.58,Unibetuk,2026-12-13T17:40:58Z
-16,2026-12-20,15:00,Sunderland,Crystal Palace,ENG_20261220T1400_sunderland_vs_crystal-palace,8UWzkmFk,2026-12-20T14:00:00Z,20,2.2,3.4,3.5,1.8,2.0,BetUK,2026-12-13T17:40:58Z
-16,2026-12-20,15:00,Nott'm Forest,Everton,ENG_20261220T1400_nottingham_vs_everton,4b537eVG,2026-12-20T14:00:00Z,20,2.1,3.4,3.75,1.91,2.1,bet365,2026-12-13T17:40:58Z
-16,2026-12-20,15:00,Brighton,Ipswich,ENG_20261220T1400_brighton_vs_ipswich,ERRNfIoB,2026-12-20T14:00:00Z,20,1.4,5.5,8.5,1.85,1.57,bet365,2026-12-13T17:40:58Z
-16,2026-12-19,18:30,Liverpool,Spurs,ENG_20261219T1730_liverpool_vs_tottenham,OK3mBwWi,2026-12-19T17:30:00Z,20,1.95,4.1,4.0,1.6,1.63,7BetUK,2026-12-13T17:40:58Z
-16,2026-12-19,16:00,Man City,Hull,ENG_20261219T1500_manchester-city_vs_hull-city,dY1e9H04,2026-12-19T15:00:00Z,20,1.22,8.0,14.5,2.0,1.4,BetUK,2026-12-13T17:40:58Z
-16,2026-12-19,16:00,Leeds,Fulham,ENG_20261219T1500_leeds_vs_fulham,dEB1mzvo,2026-12-19T15:00:00Z,20,1.87,3.7,4.33,1.91,2.0,bet365,2026-12-13T17:40:58Z
-16,2026-12-19,16:00,Bournemouth,Coventry,ENG_20261219T1500_bournemouth_vs_coventry,rPpbvc1U,2026-12-19T15:00:00Z,20,1.48,5.0,7.8,1.8,1.57,bet365,2026-12-13T17:40:58Z
-16,2026-12-19,13:30,Brentford,Newcastle,ENG_20261219T1230_brentford_vs_newcastle-utd,61OFdvHb,2026-12-19T12:30:00Z,20,1.93,4.0,4.0,1.52,1.57,bet365,2026-12-13T17:40:58Z
-15,2026-12-14,21:00,Hull,Spurs,ENG_20261214T2000_hull-city_vs_tottenham,YcmJRJHO,2026-12-14T20:00:00Z,20,4.6,3.8,1.84,1.87,2.0,SpreadEX,2026-12-13T17:40:58Z
-15,2026-12-13,20:00,Crystal Palace,Man Utd,ENG_20261213T1900_crystal-palace_vs_manchester-united,hKo3V1Ia,2026-12-13T19:00:00Z,20,3.2,3.9,2.2,1.45,1.54,Unibetuk,2026-12-13T17:40:58Z
-15,2026-12-13,17:30,Coventry,Aston Villa,ENG_20261213T1630_coventry_vs_aston-villa,pfreXNmm,2026-12-13T16:30:00Z,20,3.95,3.75,2.0,1.6,1.7,Unibetuk,2026-12-13T17:40:58Z
+16,2026-12-21,21:00,Chelsea,Aston Villa,ENG_20261221T2000_chelsea_vs_aston-villa,nuQVhdGN,2026-12-21T20:00:00Z,20,2.05,3.8,3.5,1.5,1.58,Unibetuk,2026-12-15T18:37:00Z
+16,2026-12-20,17:30,Arsenal,Man Utd,ENG_20261220T1630_arsenal_vs_manchester-united,byL7b0nn,2026-12-20T16:30:00Z,20,1.37,5.5,8.0,1.73,1.45,10bet,2026-12-15T18:37:00Z
+16,2026-12-20,15:00,Sunderland,Crystal Palace,ENG_20261220T1400_sunderland_vs_crystal-palace,8UWzkmFk,2026-12-20T14:00:00Z,20,2.35,3.4,3.1,1.8,2.0,SpreadEX,2026-12-15T18:37:00Z
+16,2026-12-20,15:00,Nott'm Forest,Everton,ENG_20261220T1400_nottingham_vs_everton,4b537eVG,2026-12-20T14:00:00Z,20,2.15,3.4,3.5,1.91,2.1,bet365,2026-12-15T18:37:00Z
+16,2026-12-20,15:00,Brighton,Ipswich,ENG_20261220T1400_brighton_vs_ipswich,ERRNfIoB,2026-12-20T14:00:00Z,20,1.35,5.5,9.5,1.91,1.54,Unibetuk,2026-12-15T18:37:00Z
+16,2026-12-19,18:30,Liverpool,Spurs,ENG_20261219T1730_liverpool_vs_tottenham,OK3mBwWi,2026-12-19T17:30:00Z,20,1.93,3.8,3.9,1.64,1.69,7BetUK,2026-12-15T18:37:00Z
+16,2026-12-19,16:00,Man City,Hull,ENG_20261219T1500_manchester-city_vs_hull-city,dY1e9H04,2026-12-19T15:00:00Z,20,1.25,7.0,11.0,1.82,1.4,10bet,2026-12-15T18:37:00Z
+16,2026-12-19,16:00,Leeds,Fulham,ENG_20261219T1500_leeds_vs_fulham,dEB1mzvo,2026-12-19T15:00:00Z,20,1.84,3.75,4.5,1.91,2.0,bet365,2026-12-15T18:37:00Z
+16,2026-12-19,16:00,Bournemouth,Coventry,ENG_20261219T1500_bournemouth_vs_coventry,rPpbvc1U,2026-12-19T15:00:00Z,20,1.4,5.25,9.4,1.8,1.57,10bet,2026-12-15T18:37:00Z
+16,2026-12-19,13:30,Brentford,Newcastle,ENG_20261219T1230_brentford_vs_newcastle-utd,61OFdvHb,2026-12-19T12:30:00Z,20,1.98,3.9,3.75,1.55,1.62,bet365,2026-12-15T18:37:00Z

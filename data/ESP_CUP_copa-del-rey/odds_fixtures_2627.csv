@@ -1,16 +1,16 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-1,2026-12-17,21:00,Real Ávila,Real Madrid,ESP_20261217T2000_real-avila_vs_real-madrid,xU20ETSP,2026-12-17T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-17,21:00,Granada,Athletic Club,ESP_20261217T2000_granada-cf_vs_ath-bilbao,pG95AKRi,2026-12-17T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-17,19:00,Cádiz,Sporting Gijón,ESP_20261217T1800_cadiz_vs_gijon,I9HJnHZp,2026-12-17T18:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-17,19:00,FC Andorra,Tenerife,ESP_20261217T1800_fc-andorra_vs_tenerife,htDD8bd4,2026-12-17T18:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-16,21:00,Sant Andreu,Valencia,ESP_20261216T2000_sant-andreu_vs_valencia,QgBL6xRG,2026-12-16T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-16,21:00,Rayo Majadahonda,Osasuna,ESP_20261216T2000_rayo-majadahonda_vs_osasuna,YalW87jm,2026-12-16T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-8,2026-12-16,21:00,Mirandés,Deportivo,ESP_20261216T2000_mirandes_vs_dep-a-coruna,O6C6hn66,2026-12-16T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-16,21:00,Arosa,Atlético Madrid,ESP_20261216T2000_arosa-sc_vs_atl-madrid,jgEbf8yf,2026-12-16T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-16,19:00,Girona,Alavés,ESP_20261216T1800_girona_vs_alaves,nNfn5PkC,2026-12-16T18:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-16,19:00,Castellón,Albacete,ESP_20261216T1800_castellon_vs_albacete,ANAEjQzJ,2026-12-16T18:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-15,21:00,Real Zaragoza,Barcelona,ESP_20261215T2000_zaragoza_vs_barcelona,CpKK1jqK,2026-12-15T20:00:00Z,9,16.5,9.5,1.14,1.8,1.22,Midnite,2026-12-13T17:40:58Z
-1,2026-12-15,21:00,FC Cartagena,Sevilla,ESP_20261215T2000_fc-cartagena-sad_vs_sevilla,tQiv7oLa,2026-12-15T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-15,21:00,Antequera CF,Villarreal,ESP_20261215T2000_antequera_vs_villarreal,rTAjdU6s,2026-12-15T20:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-15,19:00,Zamora CF,Real Betis,ESP_20261215T1800_zamora_vs_betis,KIBJsVil,2026-12-15T18:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
-1,2026-12-15,19:00,CE Europa,Málaga,ESP_20261215T1800_ce-europa_vs_malaga,KjXYwmiD,2026-12-15T18:00:00Z,0,,,,,,,2026-12-13T17:40:58Z
+1,2026-12-17,21:00,Real Ávila,Real Madrid,ESP_20261217T2000_real-avila_vs_real-madrid,xU20ETSP,2026-12-17T20:00:00Z,0,,,,,,,2026-12-15T18:37:00Z
+1,2026-12-17,21:00,Granada,Athletic Club,ESP_20261217T2000_granada-cf_vs_ath-bilbao,pG95AKRi,2026-12-17T20:00:00Z,0,,,,,,,2026-12-15T18:37:00Z
+1,2026-12-17,19:00,Cádiz,Sporting Gijón,ESP_20261217T1800_cadiz_vs_gijon,I9HJnHZp,2026-12-17T18:00:00Z,0,,,,,,,2026-12-15T18:37:00Z
+1,2026-12-17,19:00,FC Andorra,Tenerife,ESP_20261217T1800_fc-andorra_vs_tenerife,htDD8bd4,2026-12-17T18:00:00Z,0,,,,,,,2026-12-15T18:37:00Z
+1,2026-12-16,21:00,Sant Andreu,Valencia,ESP_20261216T2000_sant-andreu_vs_valencia,QgBL6xRG,2026-12-16T20:00:00Z,20,4.0,3.6,1.92,1.8,1.87,Betfair,2026-12-15T18:37:00Z
+1,2026-12-16,21:00,Rayo Majadahonda,Osasuna,ESP_20261216T2000_rayo-majadahonda_vs_osasuna,YalW87jm,2026-12-16T20:00:00Z,20,4.2,3.8,1.84,1.7,1.75,10bet,2026-12-15T18:37:00Z
+8,2026-12-16,21:00,Mirandés,Deportivo,ESP_20261216T2000_mirandes_vs_dep-a-coruna,O6C6hn66,2026-12-16T20:00:00Z,20,3.75,3.75,2.0,1.62,1.7,10bet,2026-12-15T18:37:00Z
+1,2026-12-16,21:00,Arosa,Atlético Madrid,ESP_20261216T2000_arosa-sc_vs_atl-madrid,jgEbf8yf,2026-12-16T20:00:00Z,20,17.0,9.5,1.15,2.15,1.33,10bet,2026-12-15T18:37:00Z
+1,2026-12-16,19:00,Girona,Alavés,ESP_20261216T1800_girona_vs_alaves,nNfn5PkC,2026-12-16T18:00:00Z,20,2.8,3.6,2.45,1.67,1.83,10bet,2026-12-15T18:37:00Z
+1,2026-12-16,19:00,Castellón,Albacete,ESP_20261216T1800_castellon_vs_albacete,ANAEjQzJ,2026-12-16T18:00:00Z,20,1.55,4.5,5.8,1.8,1.67,10bet,2026-12-15T18:37:00Z
+1,2026-12-15,21:00,Real Zaragoza,Barcelona,ESP_20261215T2000_zaragoza_vs_barcelona,CpKK1jqK,2026-12-15T20:00:00Z,20,19.0,13.0,1.11,1.83,1.15,7BetUK,2026-12-15T18:37:00Z
+1,2026-12-15,21:00,FC Cartagena,Sevilla,ESP_20261215T2000_fc-cartagena-sad_vs_sevilla,tQiv7oLa,2026-12-15T20:00:00Z,20,4.75,4.5,1.62,1.55,1.5,Midnite,2026-12-15T18:37:00Z
+1,2026-12-15,21:00,Antequera CF,Villarreal,ESP_20261215T2000_antequera_vs_villarreal,rTAjdU6s,2026-12-15T20:00:00Z,20,9.8,6.0,1.3,1.75,1.42,Unibetuk,2026-12-15T18:37:00Z
+8,2026-12-15,19:00,Zamora CF,Real Betis,ESP_20261215T1800_zamora_vs_betis,KIBJsVil,2026-12-15T18:00:00Z,20,7.2,5.0,1.45,1.78,1.57,bet365,2026-12-15T18:37:00Z
+8,2026-12-15,19:00,CE Europa,Málaga,ESP_20261215T1800_ce-europa_vs_malaga,KjXYwmiD,2026-12-15T18:00:00Z,20,3.25,3.7,2.15,1.58,1.7,Unibetuk,2026-12-15T18:37:00Z

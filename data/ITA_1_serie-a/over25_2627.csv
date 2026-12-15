@@ -1,5 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-15,2026-12-14,20:45,Juventus,Monza,ITA_20261214T1945_juventus_vs_monza,0.6679,1.73,bet365,+0.1554,yes
-15,2026-12-14,18:30,Atalanta,Genoa,ITA_20261214T1730_atalanta_vs_genoa,0.6473,1.70,Unibetuk,+0.1003,yes
-15,2026-12-13,20:45,Napoli,Milan,ITA_20261213T1945_napoli_vs_ac-milan,0.3989,1.80,Betfair,-0.2820,no
-15,2026-12-13,18:00,Parma,Fiorentina,ITA_20261213T1700_parma_vs_fiorentina,0.5819,1.91,bet365,+0.1114,no
+16,2026-12-20,20:45,Atalanta,Napoli,ITA_20261220T1945_atalanta_vs_napoli,0.6300,1.50,bet365,-0.0550,yes
+16,2026-12-20,18:00,Genoa,Udinese,ITA_20261220T1700_genoa_vs_udinese,0.6001,2.30,7BetUK,+0.3802,yes
+16,2026-12-20,15:00,Venezia,Monza,ITA_20261220T1400_venezia_vs_monza,0.5629,1.80,Coral,+0.0133,no
+16,2026-12-20,15:00,Torino,Cagliari,ITA_20261220T1400_torino_vs_cagliari,0.5731,2.10,10bet,+0.2035,no
+16,2026-12-20,12:30,Fiorentina,Bologna,ITA_20261220T1130_fiorentina_vs_bologna,0.5493,1.95,BetVictor,+0.0711,no
+16,2026-12-19,20:45,Roma,Juventus,ITA_20261219T1945_as-roma_vs_juventus,0.6221,1.73,bet365,+0.0763,yes
+16,2026-12-19,18:00,Milan,Como,ITA_20261219T1700_ac-milan_vs_como,0.6501,1.75,Parimatch.uk,+0.1377,yes
+16,2026-12-19,15:00,Sassuolo,Parma,ITA_20261219T1400_sassuolo_vs_parma,0.5714,1.83,Betano.co.uk,+0.0457,no
+16,2026-12-18,20:45,Lecce,Internazionale,ITA_20261218T1945_lecce_vs_inter,0.7252,1.40,Unibetuk,+0.0153,yes
+16,2026-12-18,18:30,Frosinone,Lazio,ITA_20261218T1730_frosinone_vs_lazio,0.6695,1.37,Unibetuk,-0.0828,yes

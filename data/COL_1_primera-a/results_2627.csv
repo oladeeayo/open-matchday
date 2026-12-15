@@ -80,6 +80,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 7,2026-02-28,02:30,Once Caldas,Boyacá Chicó FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
 7,2026-02-28,22:10,Alianza FC,América de Cali,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
 7,2026-03-01,00:10,Deportivo Cali,Fortaleza CEIF,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-03-01,02:30,Independiente Medellín,Atlético Bucaramanga,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
 7,2026-03-01,20:00,Deportivo Pasto,Cúcuta Deportivo,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
 7,2026-03-01,22:00,Águilas Doradas,Internacional de Bogotá,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
 8,2026-03-02,02:30,Deportes Tolima,Atlético Nacional,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
@@ -313,6 +314,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 32,2026-10-03,02:30,Deportivo Cali,Alianza FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
 32,2026-10-03,20:00,Águilas Doradas,Jaguares de Córdoba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
 32,2026-10-03,22:05,Deportes Tolima,Boyacá Chicó FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
+32,2026-10-04,00:10,Atlético Bucaramanga,Atlético Junior,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
 32,2026-10-04,20:00,Deportivo Pasto,Fortaleza CEIF,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
 32,2026-10-04,22:05,Cúcuta Deportivo,Deportivo Pereira,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
 32,2026-10-04,22:05,Internacional de Bogotá,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
@@ -415,3 +417,4 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 42,2026-12-09,02:15,Millonarios,Deportivo Cali,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
 42,2026-12-10,01:30,Atlético Nacional,Once Caldas,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
 42,2026-12-10,01:30,Independiente Santa Fe,Independiente Medellín,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
+42,2026-12-13,00:30,Independiente Santa Fe,Atlético Bucaramanga,0,2,A,,,,,,,,,,,,,,,,,,,,,espn

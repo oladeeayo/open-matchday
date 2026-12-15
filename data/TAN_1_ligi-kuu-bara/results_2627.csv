@@ -1,7 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-08-15,14:00,Polisi Tanzania,Azam,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-15,16:30,Coastal Union,Mashujaa,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-15,19:00,Namungo,Young Africans,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-08-16,14:00,Kagera Sugar,Simba,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-08-16,18:30,JKT Tanzania,TRA United,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-18,14:00,Fountain Gate,Mashujaa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -103,3 +100,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-12,12:00,Fountain Gate,Polisi Tanzania,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-12,14:15,TRA United,Simba,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,14:00,Mashujaa,Namungo,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,17:00,Geita Gold,JKT Tanzania,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-14,14:00,Mbeya City,Coastal Union,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-14,17:00,Azam,Dodoma Jiji,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway

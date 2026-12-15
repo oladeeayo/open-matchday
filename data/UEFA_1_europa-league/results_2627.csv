@@ -1,5 +1,6 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-09-16,17:45,Ararat-Armenia,Sparta Praha,1,4,A,,,,,,,,,,,,,,,,,,,,"22,53",fixturedl
+1,2026-09-16,17:45,Ararat-Armenia,Sparta Praha,1,4,A,,,,,,,,,,,,,,,,,,,,,fixturedl
+1,2026-09-16,17:45,Ararat-Armenia,Sparta Prague,1,4,A,,,,,,,,,,,,,,,,,,,,"22,53",espn
 1,2026-09-16,17:45,Omonia,Celta,1,0,H,,,,,,,,,,,,,,,,,,,,88,fixturedl
 1,2026-09-16,20:00,Anderlecht,Lyon,1,2,A,,,,,,,,,,,,,,,,,,,,"8,22",fixturedl
 1,2026-09-16,20:00,H. Beer-Sheva,GNK Dinamo,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
@@ -22,7 +23,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 2,2026-10-15,17:45,Lech Poznan,Leverkusen,0,4,A,,,,,,,,,,,,,,,,,,,,"29,32,41,88",fixturedl
 2,2026-10-15,17:45,Lyon,Crystal Palace,3,2,H,,,,,,,,,,,,,,,,,,,,"8,47,50,76,81",fixturedl
 2,2026-10-15,17:45,Salzburg,Milan,0,4,A,,,,,,,,,,,,,,,,,,,,"49,72",fixturedl
-2,2026-10-15,17:45,Sparta Praha,Lillestrøm,1,1,D,,,,,,,,,,,,,,,,,,,,"56,91",fixturedl
+2,2026-10-15,17:45,Sparta Prague,Lillestrom,1,1,D,,,,,,,,,,,,,,,,,,,,"56,91",espn
+2,2026-10-15,17:45,Sparta Praha,Lillestrøm,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
 2,2026-10-15,17:45,Torreense,Sunderland,1,2,A,,,,,,,,,,,,,,,,,,,,37,fixturedl
 2,2026-10-15,17:45,Union SG,Real Sociedad,1,1,D,,,,,,,,,,,,,,,,,,,,"46,88",fixturedl
 2,2026-10-15,20:00,Benfica,Celtic,4,1,H,,,,,,,,,,,,,,,,,,,,"5,23,36,89",fixturedl
@@ -50,7 +52,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 3,2026-10-22,20:00,Hoffenheim,Lyon,3,0,H,,,,,,,,,,,,,,,,,,,,"49,83",fixturedl
 3,2026-10-22,20:00,Jagiellonia,Anderlecht,0,3,A,,,,,,,,,,,,,,,,,,,,"21,72,80",fixturedl
 3,2026-10-22,20:00,Lillestrøm,Real Sociedad,0,6,A,,,,,,,,,,,,,,,,,,,,"25,27,33,64,72,80",fixturedl
-3,2026-10-22,20:00,Olympiacos,Sparta Praha,1,0,H,,,,,,,,,,,,,,,,,,,,78,fixturedl
+3,2026-10-22,20:00,Olympiacos,Sparta Praha,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+3,2026-10-22,20:00,Olympiacos,Sparta Prague,1,0,H,,,,,,,,,,,,,,,,,,,,78,espn
 3,2026-10-22,20:00,Omonia,Benfica,1,4,A,,,,,,,,,,,,,,,,,,,,"14,76,85",fixturedl
 3,2026-10-22,20:00,Viktoria Plzen,Levski Sofia,1,2,A,,,,,,,,,,,,,,,,,,,,"44,62,65",fixturedl
 4,2026-11-04,16:30,Rennes,Olympiacos,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
@@ -61,7 +64,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 4,2026-11-05,18:45,Milan,Ferencváros,0,2,A,,,,,,,,,,,,,,,,,,,,"52,66",fixturedl
 4,2026-11-05,18:45,N.E.C.,Omonia,3,1,H,,,,,,,,,,,,,,,,,,,,"23,74,76",fixturedl
 4,2026-11-05,18:45,Real Sociedad,Lyon,1,1,D,,,,,,,,,,,,,,,,,,,,,fixturedl
-4,2026-11-05,18:45,Sparta Praha,Bournemouth,1,3,A,,,,,,,,,,,,,,,,,,,,"35,57,81,90",fixturedl
+4,2026-11-05,18:45,Sparta Prague,AFC Bournemouth,1,3,A,,,,,,,,,,,,,,,,,,,,"35,57,81,90",espn
+4,2026-11-05,18:45,Sparta Praha,Bournemouth,1,3,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 4,2026-11-05,21:00,AZ Alkmaar,Juventus,1,2,A,,,,,,,,,,,,,,,,,,,,"19,37,88",fixturedl
 4,2026-11-05,21:00,Benfica,Lech Poznan,3,1,H,,,,,,,,,,,,,,,,,,,,"6,67,72,90",fixturedl
 4,2026-11-05,21:00,Celta,Union SG,1,2,A,,,,,,,,,,,,,,,,,,,,"11,35,49",fixturedl
@@ -86,7 +90,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 5,2026-11-26,21:00,Lyon,Lillestrøm,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl
 5,2026-11-26,21:00,N.E.C.,Rennes,3,1,H,,,,,,,,,,,,,,,,,,,,"29,36,81",fixturedl
 5,2026-11-26,21:00,OFI Crete,Anderlecht,1,3,A,,,,,,,,,,,,,,,,,,,,"20,39,54,95",fixturedl
-5,2026-11-26,21:00,Sparta Praha,AZ Alkmaar,2,4,A,,,,,,,,,,,,,,,,,,,,"27,52,68,73,84",fixturedl
+5,2026-11-26,21:00,Sparta Prague,AZ Alkmaar,2,4,A,,,,,,,,,,,,,,,,,,,,"27,52,68,73,84",espn
+5,2026-11-26,21:00,Sparta Praha,AZ Alkmaar,2,4,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 5,2026-11-26,21:00,Sunderland,Jagiellonia,1,1,D,,,,,,,,,,,,,,,,,,,,52,fixturedl
 5,2026-11-26,21:00,Torreense,Celtic,1,2,A,,,,,,,,,,,,,,,,,,,,"9,19",fixturedl
 6,2026-12-10,18:45,AZ Alkmaar,Sturm Graz,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
@@ -105,5 +110,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 6,2026-12-10,21:00,Levski Sofia,Lillestrøm,3,3,D,,,,,,,,,,,,,,,,,,,,"7,21,49,76",fixturedl
 6,2026-12-10,21:00,Lyon,Union SG,2,2,D,,,,,,,,,,,,,,,,,,,,"22,83",fixturedl
 6,2026-12-10,21:00,Milan,Sunderland,3,0,H,,,,,,,,,,,,,,,,,,,,"12,34,38",fixturedl
+6,2026-12-10,21:00,RB Salzburg,Sparta Prague,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
 6,2026-12-10,21:00,Real Sociedad,Torreense,3,2,H,,,,,,,,,,,,,,,,,,,,"43,67,73,86",fixturedl
 6,2026-12-10,21:00,Salzburg,Sparta Praha,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl

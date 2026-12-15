@@ -1,23 +1,88 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,7BetUK,3.0,3.6,1.92,2.57,3.5,2.2
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Betfair,2.63,3.4,2.3,2.6,3.6,2.3
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,SpreadEX,2.63,3.6,2.2,2.63,3.6,2.2
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Betfred,2.88,3.5,2.05,2.6,3.5,2.25
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,BetUK,2.55,3.3,2.4,2.65,3.5,2.25
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,BetMGM.uk,2.55,3.3,2.4,2.65,3.5,2.25
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Betway,2.5,3.75,2.25,2.63,3.6,2.2
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Coral,2.6,3.3,2.3,2.6,3.3,2.3
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Unibetuk,2.8,3.5,2.15,2.65,3.5,2.25
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Ladbrokes,2.6,3.3,2.3,2.6,3.3,2.3
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Skybet,2.6,3.2,2.2,2.5,3.3,2.2
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,10bet,2.55,3.35,2.3,2.55,3.35,2.3
-ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Paddy Power,2.63,3.4,2.3,2.6,3.6,2.3
-ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,7BetUK,1.65,4.0,3.67,1.68,3.8,3.67
-ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Betfred,1.62,4.0,4.0,1.62,4.0,4.0
-ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Unibetuk,1.65,4.0,4.0,1.65,4.0,4.0
-ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,7BetUK,1.8,3.8,3.2,2.05,3.6,2.75
-ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Betfred,1.91,3.75,3.0,2.05,3.75,2.75
-ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Unibetuk,1.95,3.6,3.1,2.05,3.6,3.0
-ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Unibetuk,1.48,4.0,5.25,1.48,4.0,5.25
-ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Betfred,1.5,4.0,5.0,1.5,4.0,5.0
-ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,7BetUK,1.54,4.0,4.33,1.54,4.0,4.33
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Ladbrokes,1.65,3.7,4.2,1.91,3.3,3.5
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,William Hill,1.7,3.3,4.33,1.7,3.3,4.33
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Coral,1.65,3.7,4.2,1.91,3.3,3.5
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Skybet,1.53,3.6,4.5,1.8,3.25,3.4
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,10bet,1.62,3.65,4.4,1.8,3.4,3.7
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,SpreadEX,1.67,3.5,4.2,1.8,3.4,3.75
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Paddy Power,1.57,3.8,4.75,1.85,3.5,3.6
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,7BetUK,1.55,3.67,4.75,1.82,3.4,3.5
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Betfair,1.7,3.6,4.2,1.83,3.4,3.6
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Betfred,1.6,3.75,4.5,1.83,3.4,3.6
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Betway,1.62,3.8,4.33,2.0,3.4,3.2
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Talksportbet,1.53,3.25,4.2,1.73,3.1,3.4
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,BetVictor,1.53,3.25,4.2,1.65,3.2,3.6
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Unibetuk,1.62,3.6,4.5,1.98,3.4,3.3
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Betano.co.uk,1.53,3.25,4.2,1.62,3.2,3.7
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,BetMGM.uk,1.62,3.7,4.33,2.1,3.3,3.0
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,BetUK,1.62,3.6,4.45,2.1,3.3,3.0
+ENG_20261221T1945_redditch_vs_worcester,QTVrp9V1,Parimatch.uk,1.53,3.25,4.2,1.65,3.2,3.6
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,BetMGM.uk,3.15,3.5,1.92,2.65,3.5,2.25
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Betfred,3.3,3.6,1.83,2.6,3.5,2.25
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,BetUK,3.2,3.45,1.95,2.65,3.5,2.25
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Betway,3.3,3.8,1.85,2.63,3.6,2.2
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Coral,3.3,3.5,1.85,2.6,3.3,2.3
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,William Hill,3.0,3.3,2.0,2.5,3.2,2.38
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Unibetuk,3.25,3.5,1.95,2.65,3.5,2.25
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Betano.co.uk,3.1,3.3,1.75,2.9,3.25,1.83
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,SpreadEX,3.3,3.75,1.8,2.63,3.6,2.2
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Ladbrokes,3.3,3.5,1.85,2.6,3.3,2.3
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Talksportbet,3.1,3.3,1.75,2.9,3.25,1.83
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Betfair,3.3,3.75,1.83,2.6,3.6,2.3
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,BetVictor,3.1,3.3,1.75,2.9,3.25,1.83
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Skybet,3.2,3.5,1.8,2.5,3.3,2.2
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,10bet,3.3,3.65,1.85,2.55,3.35,2.3
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Parimatch.uk,3.1,3.3,1.75,2.9,3.25,1.83
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,Paddy Power,3.3,3.75,1.83,2.6,3.6,2.3
+ENG_20261215T1945_stourbridge_vs_anstey-nomads,ERqcbajC,7BetUK,3.25,3.67,1.82,2.57,3.5,2.2
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,William Hill,1.6,4.0,3.9,1.6,4.0,3.9
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Betfred,1.6,4.33,3.75,1.62,4.0,4.0
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Paddy Power,1.57,4.5,3.8,1.62,4.5,3.8
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,7BetUK,1.6,4.33,3.67,1.68,3.8,3.67
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Ladbrokes,1.61,4.2,3.8,1.6,4.2,3.9
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Skybet,1.57,4.0,3.6,1.55,4.0,3.9
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,10bet,1.6,4.33,3.85,1.57,4.33,3.95
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Betway,1.62,4.75,3.6,1.67,4.0,3.8
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Coral,1.61,4.2,3.8,1.6,4.2,3.9
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Betfair,1.57,4.5,3.9,1.62,4.5,3.9
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,BetVictor,1.5,3.8,3.7,1.5,3.8,3.7
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Talksportbet,1.5,3.8,3.7,1.5,3.8,3.7
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Unibetuk,1.65,4.25,3.9,1.65,4.0,4.0
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Betano.co.uk,1.5,3.8,3.7,1.5,3.8,3.7
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,BetMGM.uk,1.62,4.2,3.75,1.65,3.95,4.05
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,BetUK,1.65,4.15,3.85,1.65,3.95,4.05
+ENG_20261215T1945_real-bedford_vs_kettering,j7e5QWie,Parimatch.uk,1.5,3.8,3.7,1.5,3.8,3.7
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,William Hill,1.57,3.8,4.4,1.57,3.8,4.4
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,7BetUK,1.5,4.0,4.75,2.05,3.6,2.75
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Betfair,1.47,4.33,4.75,1.87,3.8,3.25
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Paddy Power,1.5,4.33,4.75,1.87,3.8,3.25
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Ladbrokes,1.5,4.2,4.8,1.57,4.0,4.33
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Skybet,1.5,4.0,4.33,1.83,3.5,3.1
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,10bet,1.5,4.2,4.75,1.53,4.1,4.5
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Betway,1.5,4.5,4.75,1.91,3.8,3.1
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Coral,1.5,4.2,4.8,1.57,4.0,4.33
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Betfred,1.5,4.2,4.6,2.05,3.75,2.75
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Parimatch.uk,1.4,3.75,4.4,1.45,3.6,4.1
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,BetVictor,1.4,3.75,4.4,1.45,3.6,4.1
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Unibetuk,1.5,4.25,5.0,2.05,3.6,3.0
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Betano.co.uk,1.4,3.75,4.4,1.45,3.6,4.1
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,Talksportbet,1.4,3.75,4.4,1.45,3.6,4.1
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,BetMGM.uk,1.48,4.2,4.8,1.95,3.6,3.1
+ENG_20261215T1945_halesowen_vs_peterborough-sports,niGXBXx2,BetUK,1.5,4.15,4.9,1.95,3.6,3.1
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,William Hill,1.4,4.2,6.0,1.4,4.2,6.0
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Skybet,1.36,4.33,5.25,1.5,3.9,4.33
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,10bet,1.36,4.6,6.0,1.4,4.33,6.0
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Betway,1.38,5.0,6.0,1.53,4.2,4.5
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Coral,1.36,4.6,5.75,1.44,4.33,5.5
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,BetMGM.uk,1.36,4.6,5.75,1.5,4.1,5.0
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Betfred,1.33,5.0,6.0,1.5,4.0,5.0
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,BetUK,1.38,4.55,6.0,1.5,4.1,5.0
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Ladbrokes,1.36,4.6,5.75,1.44,4.33,5.5
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Talksportbet,1.33,3.9,5.25,1.33,3.9,5.25
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Betano.co.uk,1.33,3.9,5.25,1.33,3.9,5.25
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Unibetuk,1.37,4.5,6.0,1.48,4.0,5.25
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Betfair,1.33,4.75,6.0,1.5,4.2,4.75
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,BetVictor,1.33,3.9,5.25,1.33,3.9,5.25
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,7BetUK,1.35,4.5,6.0,1.54,4.0,4.33
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Paddy Power,1.33,4.75,6.0,1.5,4.2,4.75
+ENG_20261215T1945_alvechurch_vs_leighton-town,zg4ZpqHl,Parimatch.uk,1.33,3.9,5.25,1.33,3.9,5.25

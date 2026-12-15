@@ -16,9 +16,11 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 1,2026-09-10,20:00,Bayern München,Bodø/Glimt,5,0,H,,,,,,,,,,,,,,,,,,,,"47,77,83,92",fixturedl
 1,2026-09-10,20:00,Como,Leipzig,4,1,H,,,,,,,,,,,,,,,,,,,,"15,38,54,58,90",fixturedl
 1,2026-09-10,20:00,Man Utd,Sabah,4,0,H,,,,,,,,,,,,,,,,,,,,"42,45,68",fixturedl
-1,2026-09-10,20:00,Slavia Praha,Lens,2,3,A,,,,,,,,,,,,,,,,,,,,"51,73,88,93",fixturedl
+1,2026-09-10,20:00,Slavia Prague,Lens,2,3,A,,,,,,,,,,,,,,,,,,,,"51,73,88,93",espn
+1,2026-09-10,20:00,Slavia Praha,Lens,2,3,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 2,2026-10-13,17:45,Lens,Sporting CP,0,2,A,,,,,,,,,,,,,,,,,,,,"22,74",fixturedl
-2,2026-10-13,17:45,Sabah,Slavia Praha,2,0,H,,,,,,,,,,,,,,,,,,,,"49,88",fixturedl
+2,2026-10-13,17:45,Sabah,Slavia Praha,2,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
+2,2026-10-13,17:45,Sabah FK,Slavia Prague,2,0,H,,,,,,,,,,,,,,,,,,,,"49,88",espn
 2,2026-10-13,20:00,Arsenal,Lille,3,0,H,,,,,,,,,,,,,,,,,,,,"64,67,71",fixturedl
 2,2026-10-13,20:00,Atleti,Man Utd,2,0,H,,,,,,,,,,,,,,,,,,,,"1,79",fixturedl
 2,2026-10-13,20:00,Galatasaray,Barcelona,1,4,A,,,,,,,,,,,,,,,,,,,,"28,43,53,65",fixturedl
@@ -35,7 +37,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 2,2026-10-14,20:00,Roma,Real Madrid,3,4,A,,,,,,,,,,,,,,,,,,,,"20,25,51,57,83",fixturedl
 2,2026-10-14,20:00,S. Bratislava,Stuttgart,0,3,A,,,,,,,,,,,,,,,,,,,,"29,64",fixturedl
 2,2026-10-14,20:00,Shakhtar,AEK Athens,3,1,H,,,,,,,,,,,,,,,,,,,,"28,34,80,86",fixturedl
-3,2026-10-20,17:45,Fenerbahçe,Slavia Praha,2,2,D,,,,,,,,,,,,,,,,,,,,"4,11,15,90",fixturedl
+3,2026-10-20,17:45,Fenerbahce,Slavia Prague,2,2,D,,,,,,,,,,,,,,,,,,,,"4,11,15,90",espn
+3,2026-10-20,17:45,Fenerbahçe,Slavia Praha,2,2,D,,,,,,,,,,,,,,,,,,,,,fixturedl
 3,2026-10-20,17:45,Sabah,B. Dortmund,1,2,A,,,,,,,,,,,,,,,,,,,,10,fixturedl
 3,2026-10-20,20:00,Liverpool,Villarreal,4,3,H,,,,,,,,,,,,,,,,,,,,"4,29,65,68",fixturedl
 3,2026-10-20,20:00,Man City,AEK Athens,5,1,H,,,,,,,,,,,,,,,,,,,,"12,34,52,57,65,76",fixturedl
@@ -69,7 +72,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 4,2026-11-04,21:00,Lens,Como,1,9,A,,,,,,,,,,,,,,,,,,,,"32,40,47,57,62,69,91",fixturedl
 4,2026-11-04,21:00,PSV,Club Brugge,1,2,A,,,,,,,,,,,,,,,,,,,,"54,65",fixturedl
 4,2026-11-04,21:00,Porto,Napoli,4,1,H,,,,,,,,,,,,,,,,,,,,"43,71,90",fixturedl
-4,2026-11-04,21:00,Slavia Praha,Arsenal,1,2,A,,,,,,,,,,,,,,,,,,,,"9,38,90",fixturedl
+4,2026-11-04,21:00,Slavia Prague,Arsenal,1,2,A,,,,,,,,,,,,,,,,,,,,"9,38,90",espn
+4,2026-11-04,21:00,Slavia Praha,Arsenal,1,2,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 4,2026-11-04,21:00,Viking,Sabah,4,1,H,,,,,,,,,,,,,,,,,,,,"11,27,69,94",fixturedl
 5,2026-11-24,18:45,Bodø/Glimt,LASK,1,0,H,,,,,,,,,,,,,,,,,,,,92,fixturedl
 5,2026-11-24,18:45,Galatasaray,Aston Villa,1,0,H,,,,,,,,,,,,,,,,,,,,,fixturedl
@@ -81,7 +85,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 5,2026-11-24,21:00,Real Madrid,PSV,5,1,H,,,,,,,,,,,,,,,,,,,,"32,50,64,84,87",fixturedl
 5,2026-11-24,21:00,S. Bratislava,Real Betis,0,2,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 5,2026-11-25,18:45,Sabah,Barcelona,1,4,A,,,,,,,,,,,,,,,,,,,,"31,55,60,63",fixturedl
-5,2026-11-25,18:45,Slavia Praha,Villarreal,0,1,A,,,,,,,,,,,,,,,,,,,,62,fixturedl
+5,2026-11-25,18:45,Slavia Prague,Villarreal,0,1,A,,,,,,,,,,,,,,,,,,,,62,espn
+5,2026-11-25,18:45,Slavia Praha,Villarreal,0,1,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 5,2026-11-25,21:00,Atleti,Viking,2,0,H,,,,,,,,,,,,,,,,,,,,19,fixturedl
 5,2026-11-25,21:00,Club Brugge,Liverpool,0,3,A,,,,,,,,,,,,,,,,,,,,"13,79,82",fixturedl
 5,2026-11-25,21:00,Inter,Stuttgart,2,0,H,,,,,,,,,,,,,,,,,,,,"57,74",fixturedl
@@ -94,7 +99,8 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 6,2026-12-08,21:00,AEK Athens,Galatasaray,3,3,D,,,,,,,,,,,,,,,,,,,,"25,49,69",fixturedl
 6,2026-12-08,21:00,Aston Villa,Paris,1,1,D,,,,,,,,,,,,,,,,,,,,35,fixturedl
 6,2026-12-08,21:00,Barcelona,Man City,2,1,H,,,,,,,,,,,,,,,,,,,,78,fixturedl
-6,2026-12-08,21:00,Bayern München,Slavia Praha,3,5,A,,,,,,,,,,,,,,,,,,,,"5,19,46,49,64,76,78",fixturedl
+6,2026-12-08,21:00,Bayern Munich,Slavia Prague,3,5,A,,,,,,,,,,,,,,,,,,,,"5,19,46,49,64,76,78",espn
+6,2026-12-08,21:00,Bayern München,Slavia Praha,3,5,A,,,,,,,,,,,,,,,,,,,,,fixturedl
 6,2026-12-08,21:00,Man Utd,Leipzig,1,1,D,,,,,,,,,,,,,,,,,,,,"33,63",fixturedl
 6,2026-12-08,21:00,Napoli,Club Brugge,2,1,H,,,,,,,,,,,,,,,,,,,,"10,36,81",fixturedl
 6,2026-12-08,21:00,Roma,Sporting CP,0,0,D,,,,,,,,,,,,,,,,,,,,,fixturedl

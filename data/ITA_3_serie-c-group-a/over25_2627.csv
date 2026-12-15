@@ -1,11 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-19,2026-12-20,17:30,Treviso,Carpi,ITA_20261220T1630_treviso_vs_carpi,0.2384,,,,no
-19,2026-12-20,17:30,Lecco,Renate,ITA_20261220T1630_lecco_vs_renate,0.6383,,,,yes
-19,2026-12-20,14:30,Pro Vercelli,AlbinoLeffe,ITA_20261220T1330_pro-vercelli_vs_albinoleffe,0.7011,,,,yes
-19,2026-12-20,14:30,Giana Erminio,Arzignano,ITA_20261220T1330_giana-erminio_vs_arzignano,0.4916,,,,no
-19,2026-12-20,14:30,Folgore Caratese,Ospitaletto,ITA_20261220T1330_folgore-caratese_vs_ospitaletto,0.4261,,,,no
-19,2026-12-20,14:30,Brescia,Lumezzane,ITA_20261220T1330_union-brescia_vs_lumezzane,0.4824,,,,no
-19,2026-12-20,12:30,Dolomiti Bellunesi,Pergolettese,ITA_20261220T1130_dolomiti-bellunesi_vs_pergolettese,0.5516,,,,no
-19,2026-12-20,12:30,Desenzano,Cittadella,ITA_20261220T1130_desenzano-calvina_vs_cittadella,0.3961,,,,no
-19,2026-12-19,14:30,Trento,Novara,ITA_20261219T1330_trento_vs_novara,0.4111,,,,no
-19,2026-12-19,14:30,Alcione Milano,Juventus U23,ITA_20261219T1330_alcione-milano_vs_juventus,0.5723,,,,no
+19,2026-12-20,17:30,Treviso,Carpi,ITA_20261220T1630_treviso_vs_carpi,0.2384,2.00,Skybet,-0.5232,no
+19,2026-12-20,17:30,Lecco,Renate,ITA_20261220T1630_lecco_vs_renate,0.6383,1.88,Unibetuk,+0.1999,yes
+19,2026-12-20,14:30,Pro Vercelli,AlbinoLeffe,ITA_20261220T1330_pro-vercelli_vs_albinoleffe,0.7011,1.95,Unibetuk,+0.3671,yes
+19,2026-12-20,14:30,Giana Erminio,Arzignano,ITA_20261220T1330_giana-erminio_vs_arzignano,0.4916,2.00,Skybet,-0.0168,no
+19,2026-12-20,14:30,Folgore Caratese,Ospitaletto,ITA_20261220T1330_folgore-caratese_vs_ospitaletto,0.4261,2.10,Betfair,-0.1052,no
+19,2026-12-20,14:30,Brescia,Lumezzane,ITA_20261220T1330_union-brescia_vs_lumezzane,0.4824,1.95,Unibetuk,-0.0592,no
+19,2026-12-20,12:30,Dolomiti Bellunesi,Pergolettese,ITA_20261220T1130_dolomiti-bellunesi_vs_pergolettese,0.5516,2.20,Unibetuk,+0.2135,no
+19,2026-12-20,12:30,Desenzano,Cittadella,ITA_20261220T1130_desenzano-calvina_vs_cittadella,0.3961,2.10,Paddy Power,-0.1683,no
+19,2026-12-19,14:30,Trento,Novara,ITA_20261219T1330_trento_vs_novara,0.4111,2.10,Paddy Power,-0.1368,no
+19,2026-12-19,14:30,Alcione Milano,Juventus U23,ITA_20261219T1330_alcione-milano_vs_juventus,0.5723,2.00,Skybet,+0.1445,no
