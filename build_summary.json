@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-15T18:36:40Z",
+  "generated_utc": "2026-12-15T19:10:41Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -964,11 +964,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 97,
+      "results": 98,
       "fixtures": 84,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-14"
+      "latest": "2026-12-15"
     },
     {
       "league": "Nike Liga",
@@ -1268,8 +1268,8 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 134,
-      "fixtures": 172,
+      "results": 135,
+      "fixtures": 171,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-15"

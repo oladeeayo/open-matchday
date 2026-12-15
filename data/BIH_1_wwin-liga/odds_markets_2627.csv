@@ -1,62 +1,4 @@
 match_id,event_id,bookmaker,market,scope,line,selection,selection_index,odds,odds_open
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,first_half,,home,0,5.5,5.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,first_half,,away,1,2.13,2.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,first_half,,draw,2,2.0,2.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,full_time,,home,0,5.0,5.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,full_time,,away,1,1.57,1.57
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,second_half,,home,0,5.33,5.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,second_half,,away,1,1.93,1.93
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,second_half,,draw,2,2.25,2.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,draw_no_bet,full_time,,home,0,3.75,3.75
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,draw_no_bet,full_time,,away,1,1.2,1.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,first_half,0.5,over,0,1.38,1.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,first_half,0.5,under,1,2.36,2.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,full_time,2.5,over,0,2.14,2.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,full_time,2.5,under,1,1.58,1.58
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,asian_handicap,full_time,0.5,home,0,2.17,2.17
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,asian_handicap,full_time,-0.5,away,1,1.57,1.57
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,double_chance,full_time,,12,0,1.25,1.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,double_chance,full_time,,1X,1,2.05,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,double_chance,full_time,,X2,2,1.13,1.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,1/1,0,8.5,8.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,x/1,1,11.0,11.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,2/1,2,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,1/x,3,18.0,18.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,x/x,4,4.5,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,2/x,5,18.0,18.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,1/2,6,31.0,31.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,x/2,7,3.8,3.8
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,2/2,8,2.2,2.22
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,0,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,1,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,2,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,3,36.0,36.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,4,13.0,13.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,5,9.5,9.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,6,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,7,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,8,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,9,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,10,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,11,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,12,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,13,31.0,31.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,14,21.0,21.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,15,7.0,7.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,16,10.0,9.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,17,6.0,6.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,18,4.5,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,19,26.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,20,16.0,16.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,21,19.0,20.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,22,7.5,7.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,23,5.5,5.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,24,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.87
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,odd_or_even,full_time,,even,1,1.82,1.83
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,both_teams_to_score,full_time,,yes,0,2.14,2.17
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,both_teams_to_score,full_time,,no,1,1.58,1.57
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Unibetuk,home_draw_away,first_half,,home,0,6.0,6.0
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Unibetuk,home_draw_away,first_half,,away,1,2.25,2.2
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Unibetuk,home_draw_away,first_half,,draw,2,2.05,2.0
@@ -147,87 +89,6 @@ BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Unibetuk,both_teams_
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Unibetuk,both_teams_to_score,first_half,,no,1,1.13,1.13
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Unibetuk,both_teams_to_score,full_time,,yes,0,2.2,2.2
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Unibetuk,both_teams_to_score,full_time,,no,1,1.6,1.58
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,first_half,,home,0,6.0,5.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,first_half,,away,1,2.1,2.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,first_half,,draw,2,2.1,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,full_time,,home,0,5.0,4.8
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,full_time,,away,1,1.62,1.67
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,full_time,,draw,2,3.3,3.3
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,second_half,,home,0,5.0,5.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,second_half,,away,1,2.0,2.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,second_half,,draw,2,2.3,2.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,0.5,over,0,1.4,1.44
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,1.5,over,1,2.75,3.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,2.5,over,2,7.0,9.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,0.5,under,3,2.75,2.62
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,1.5,under,4,1.4,1.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,2.5,under,5,1.08,1.06
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,0.5,over,0,1.06,1.08
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,1.5,over,1,1.33,1.4
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,2.5,over,2,2.0,2.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,3.5,over,3,3.75,4.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,4.5,over,4,6.5,9.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,5.5,over,5,12.0,23.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,0.5,under,6,8.0,7.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,1.5,under,7,3.25,2.75
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,2.5,under,8,1.73,1.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,3.5,under,9,1.25,1.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,4.5,under,10,1.1,1.06
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,5.5,under,11,1.02,1.02
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,double_chance,full_time,,12,0,1.29,1.3
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,double_chance,full_time,,1X,1,2.2,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,double_chance,full_time,,X2,2,1.14,1.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,0,56.0,56.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,1,56.0,56.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,2,81.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,3,29.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,4,15.0,15.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,5,11.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,6,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,7,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,8,126.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,9,126.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,10,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,11,101.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,12,66.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,13,29.0,36.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,14,23.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,15,8.0,7.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,16,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,17,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,18,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,19,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,20,56.0,67.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,21,71.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,22,101.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,23,126.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,24,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,25,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,26,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,27,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,28,101.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,29,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,30,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,31,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,32,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,33,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,34,12.0,11.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,35,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,36,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,37,6.5,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,38,5.5,5.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,39,29.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,40,15.0,15.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,41,19.0,19.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,42,7.5,7.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,43,6.5,7.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,44,81.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,first_half,,yes,0,4.75,5.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,first_half,,no,1,1.15,1.12
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,full_time,,yes,0,2.0,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,full_time,,no,1,1.73,1.67
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,second_half,,yes,0,3.75,4.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,second_half,,no,1,1.25,1.2
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,10bet,home_draw_away,first_half,,home,0,5.25,5.25
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,10bet,home_draw_away,first_half,,away,1,2.2,2.2
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,10bet,home_draw_away,first_half,,draw,2,2.1,2.1
@@ -340,6 +201,711 @@ BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,10bet,both_teams_to_
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,10bet,both_teams_to_score,full_time,,no,1,1.62,1.62
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,10bet,both_teams_to_score,second_half,,yes,0,4.0,4.0
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,10bet,both_teams_to_score,second_half,,no,1,1.2,1.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,first_half,,home,0,6.0,5.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,first_half,,away,1,2.1,2.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,first_half,,draw,2,2.1,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,full_time,,home,0,5.0,4.8
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,full_time,,away,1,1.62,1.67
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,full_time,,draw,2,3.3,3.3
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,second_half,,home,0,5.0,5.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,second_half,,away,1,2.0,2.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,home_draw_away,second_half,,draw,2,2.3,2.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,0.5,over,0,1.4,1.44
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,1.5,over,1,2.75,3.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,2.5,over,2,7.0,9.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,0.5,under,3,2.75,2.62
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,1.5,under,4,1.4,1.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,first_half,2.5,under,5,1.08,1.06
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,0.5,over,0,1.06,1.08
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,1.5,over,1,1.33,1.4
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,2.5,over,2,2.0,2.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,3.5,over,3,3.75,4.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,4.5,over,4,6.5,9.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,5.5,over,5,12.0,23.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,0.5,under,6,8.0,7.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,1.5,under,7,3.25,2.75
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,2.5,under,8,1.73,1.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,3.5,under,9,1.25,1.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,4.5,under,10,1.1,1.06
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,over_under,full_time,5.5,under,11,1.02,1.02
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,double_chance,full_time,,12,0,1.29,1.3
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,double_chance,full_time,,1X,1,2.2,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,double_chance,full_time,,X2,2,1.14,1.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,0,56.0,56.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,1,56.0,56.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,2,81.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,3,29.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,4,15.0,15.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,5,11.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,6,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,7,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,8,126.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,9,126.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,10,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,11,101.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,12,66.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,13,29.0,36.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,14,23.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,15,8.0,7.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,16,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,17,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,18,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,19,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,20,56.0,67.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,21,71.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,22,101.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,23,126.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,24,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,25,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,26,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,27,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,28,101.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,29,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,30,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,31,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,32,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,33,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,34,12.0,11.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,35,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,36,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,37,6.5,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,38,5.5,5.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,39,29.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,40,15.0,15.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,41,19.0,19.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,42,7.5,7.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,43,6.5,7.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,correct_score,full_time,,,44,81.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,first_half,,yes,0,4.75,5.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,first_half,,no,1,1.15,1.12
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,full_time,,yes,0,2.0,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,full_time,,no,1,1.73,1.67
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,second_half,,yes,0,3.75,4.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,William Hill,both_teams_to_score,second_half,,no,1,1.25,1.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,first_half,,home,0,5.5,5.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,first_half,,away,1,2.13,2.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,first_half,,draw,2,2.0,2.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,full_time,,home,0,5.0,5.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,full_time,,away,1,1.57,1.57
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,second_half,,home,0,5.33,5.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,second_half,,away,1,1.93,1.93
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,home_draw_away,second_half,,draw,2,2.25,2.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,draw_no_bet,full_time,,home,0,3.75,3.75
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,draw_no_bet,full_time,,away,1,1.2,1.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,first_half,0.5,over,0,1.38,1.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,first_half,0.5,under,1,2.36,2.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,full_time,2.5,over,0,2.14,2.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,over_under,full_time,2.5,under,1,1.58,1.58
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,asian_handicap,full_time,0.5,home,0,2.17,2.17
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,asian_handicap,full_time,-0.5,away,1,1.57,1.57
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,double_chance,full_time,,12,0,1.25,1.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,double_chance,full_time,,1X,1,2.05,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,double_chance,full_time,,X2,2,1.13,1.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,1/1,0,8.5,8.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,x/1,1,11.0,11.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,2/1,2,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,1/x,3,18.0,18.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,x/x,4,4.5,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,2/x,5,18.0,18.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,1/2,6,31.0,31.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,x/2,7,3.8,3.8
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,half_full_time,full_time,,2/2,8,2.2,2.22
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,0,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,1,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,2,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,3,36.0,36.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,4,13.0,13.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,5,9.5,9.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,6,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,7,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,8,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,9,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,10,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,11,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,12,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,13,31.0,31.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,14,21.0,21.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,15,7.0,7.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,16,10.0,9.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,17,6.0,6.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,18,4.5,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,19,26.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,20,16.0,16.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,21,19.0,20.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,22,7.5,7.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,23,5.5,5.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,correct_score,full_time,,,24,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.87
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,odd_or_even,full_time,,even,1,1.82,1.83
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,both_teams_to_score,full_time,,yes,0,2.14,2.17
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,7BetUK,both_teams_to_score,full_time,,no,1,1.58,1.57
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,first_half,,home,0,5.25,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,first_half,,away,1,2.0,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,first_half,,draw,2,1.95,1.93
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,full_time,,home,0,5.0,4.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,full_time,,away,1,1.45,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,full_time,,draw,2,3.2,3.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,draw_no_bet,full_time,,home,0,3.2,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,draw_no_bet,full_time,,away,1,1.13,1.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,0.5,over,0,1.33,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,1.5,over,1,2.5,2.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,2.5,over,2,4.5,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,3.5,over,3,5.0,5.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,4.5,over,4,5.4,5.4
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,0.5,under,5,2.2,2.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,1.5,under,6,1.25,1.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,2.5,under,7,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,3.5,under,8,1.0,1.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,4.5,under,9,1.0,1.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,0.5,over,0,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,1.5,over,1,1.29,1.29
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,2.5,over,2,1.85,1.91
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,3.5,over,3,2.9,3.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,4.5,over,4,4.33,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,0.5,under,5,4.5,4.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,1.5,under,6,2.4,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,2.5,under,7,1.5,1.47
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,3.5,under,8,1.17,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,4.5,under,9,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.0,home,0,2.83,2.82
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.0,away,1,1.18,1.18
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.5,home,2,1.48,1.47
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.5,away,3,1.91,1.93
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.75,home,4,1.3,1.28
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.75,away,5,2.34,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.25,home,6,1.79,1.77
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.25,away,7,1.1,1.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.25,home,8,3.45,3.45
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.25,away,9,1.56,1.57
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,0.5,home,0,2.06,1.95
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-0.5,away,1,1.4,1.46
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,0.75,home,2,1.84,1.73
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-0.75,away,3,1.52,1.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,1.0,home,4,1.6,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-1.0,away,5,1.74,1.87
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,1.25,home,6,1.43,1.37
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-1.25,away,7,2.0,2.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,1.5,home,8,1.33,1.32
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-1.5,away,9,2.23,2.26
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,0.25,home,10,2.39,2.34
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-0.25,away,11,1.28,1.3
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,1.0,home,0,2.2,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,1.0,away,1,1.13,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-1.0,home,2,10.0,9.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-1.0,away,3,2.45,2.63
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,2.0,home,4,1.4,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,2.0,away,5,1.03,1.04
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-2.0,home,6,15.0,13.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-2.0,away,7,4.5,4.8
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,3.0,home,8,1.14,1.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-3.0,away,9,8.0,8.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,1.0,,10,3.0,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-1.0,,11,4.75,4.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,2.0,,12,3.8,3.9
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-2.0,,13,6.0,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,3.0,,14,5.0,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,double_chance,full_time,,12,0,1.08,1.09
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,double_chance,full_time,,1X,1,2.2,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,double_chance,full_time,,X2,2,1.13,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,0,67.0,61.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,1,67.0,67.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,2,91.0,91.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,3,31.0,31.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,4,13.0,14.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,5,10.5,11.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,6,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,7,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,8,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,9,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,10,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,11,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,12,67.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,13,26.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,14,22.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,15,4.5,4.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,16,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,17,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,18,61.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,19,71.0,76.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,20,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,21,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,22,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,23,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,24,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,25,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,26,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,27,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,28,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,29,13.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,30,7.0,7.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,31,5.25,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,32,31.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,33,18.0,17.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,34,20.0,19.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,35,8.0,8.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,36,6.0,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,37,151.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,odd_or_even,full_time,,odd,0,1.83,1.83
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,odd_or_even,full_time,,even,1,1.83,1.83
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,both_teams_to_score,full_time,,yes,0,1.87,1.87
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,both_teams_to_score,full_time,,no,1,1.5,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,first_half,,home,0,6.0,6.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,first_half,,away,1,2.0,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,first_half,,draw,2,2.2,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,full_time,,home,0,6.0,6.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,full_time,,away,1,1.5,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,full_time,,draw,2,3.75,3.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,0.5,over,0,1.4,1.4
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,1.5,over,1,2.88,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,2.5,over,2,7.5,8.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,3.5,over,3,15.0,21.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,0.5,under,4,2.75,2.75
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,1.5,under,5,1.36,1.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,2.5,under,6,1.06,1.06
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,3.5,under,7,1.01,1.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,0.5,over,0,1.04,1.04
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,1.5,over,1,1.3,1.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,2.5,over,2,2.1,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,3.5,over,3,3.75,3.75
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,4.5,over,4,7.0,8.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,5.5,over,5,12.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,0.5,under,6,9.5,9.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,1.5,under,7,3.2,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,2.5,under,8,1.67,1.67
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,3.5,under,9,1.25,1.22
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,4.5,under,10,1.07,1.06
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,5.5,under,11,1.02,1.02
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,double_chance,full_time,,12,0,1.2,1.22
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,double_chance,full_time,,1X,1,2.4,2.3
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,double_chance,full_time,,X2,2,1.08,1.08
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,1/1,0,10.0,11.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,x/1,1,12.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,2/1,2,71.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,1/x,3,17.0,17.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,x/x,4,5.5,5.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,2/x,5,17.0,15.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,1/2,6,23.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,x/2,7,4.2,4.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,2/2,8,2.3,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,0,56.0,61.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,1,67.0,67.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,2,101.0,101.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,3,26.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,4,11.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,5,8.5,9.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,6,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,7,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,8,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,9,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,10,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,11,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,12,56.0,67.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,13,23.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,14,18.0,19.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,15,8.0,8.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,16,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,17,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,18,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,19,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,20,46.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,21,71.0,76.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,22,151.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,23,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,24,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,25,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,26,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,27,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,28,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,29,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,30,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,31,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,32,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,33,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,34,176.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,35,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,36,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,37,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,38,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,39,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,40,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,41,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,42,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,43,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,44,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,45,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,46,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,47,11.0,10.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,48,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,49,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,50,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,51,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,52,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,53,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,54,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,55,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,56,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,57,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,58,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,59,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,60,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,61,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,62,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,63,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,64,6.0,6.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,65,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,66,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,67,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,68,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,69,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,70,5.0,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,71,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,72,26.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,73,15.0,15.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,74,15.0,15.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,75,7.0,7.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,76,5.5,5.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,77,101.0,101.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,both_teams_to_score,full_time,,yes,0,2.2,2.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,both_teams_to_score,full_time,,no,1,1.6,1.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,first_half,,home,0,6.0,6.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,first_half,,away,1,2.1,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,first_half,,draw,2,2.2,2.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,full_time,,home,0,5.25,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,full_time,,away,1,1.5,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,full_time,,draw,2,3.5,3.4
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,0.5,over,0,1.4,1.4
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,1.5,over,1,3.0,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,2.5,over,2,8.0,9.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,3.5,over,3,26.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,0.5,under,4,2.75,2.75
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,1.5,under,5,1.36,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,2.5,under,6,1.07,1.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,3.5,under,7,1.01,1.01
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,0.5,over,0,1.04,1.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,1.5,over,1,1.33,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,2.5,over,2,2.1,2.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,3.5,over,3,3.75,4.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,4.5,over,4,8.0,9.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,5.5,over,5,17.0,21.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,0.5,under,6,10.0,9.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,1.5,under,7,3.25,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,2.5,under,8,1.67,1.67
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,3.5,under,9,1.25,1.22
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,4.5,under,10,1.07,1.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,5.5,under,11,1.01,1.01
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,double_chance,full_time,,12,0,1.25,1.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,double_chance,full_time,,1X,1,2.5,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,double_chance,full_time,,X2,2,1.11,1.11
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,1/1,0,11.0,11.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,x/1,1,13.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,2/1,2,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,1/x,3,17.0,17.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,x/x,4,5.5,5.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,2/x,5,17.0,17.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,1/2,6,23.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,x/2,7,4.33,4.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,2/2,8,2.38,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,0,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,1,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,2,81.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,3,29.0,34.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,4,13.0,15.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,5,10.0,11.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,6,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,7,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,8,126.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,9,126.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,10,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,11,126.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,12,51.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,13,26.0,34.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,14,21.0,23.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,15,9.5,9.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,16,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,17,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,18,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,19,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,20,41.0,51.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,21,67.0,67.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,22,101.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,23,126.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,24,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,25,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,26,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,27,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,28,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,29,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,30,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,31,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,32,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,33,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,34,101.0,126.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,35,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,36,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,37,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,38,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,39,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,40,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,41,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,42,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,43,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,44,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,45,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,46,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,47,13.0,13.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,48,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,49,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,50,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,51,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,52,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,53,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,54,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,55,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,56,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,57,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,58,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,59,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,60,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,61,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,62,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,63,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,64,7.5,7.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,65,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,66,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,67,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,68,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,69,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,70,6.0,5.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,71,201.0,201.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,72,29.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,73,19.0,19.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,74,19.0,19.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,75,8.5,8.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,76,6.5,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,77,81.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,both_teams_to_score,full_time,,yes,0,2.1,2.2
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,both_teams_to_score,full_time,,no,1,1.67,1.62
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,first_half,,home,0,5.25,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,first_half,,away,1,2.0,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,first_half,,draw,2,1.95,1.93
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,full_time,,home,0,5.0,4.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,full_time,,away,1,1.45,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,full_time,,draw,2,3.2,3.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,draw_no_bet,full_time,,home,0,3.2,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,draw_no_bet,full_time,,away,1,1.13,1.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,0.5,over,0,1.33,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,1.5,over,1,2.5,2.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,2.5,over,2,4.5,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,3.5,over,3,5.0,5.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,4.5,over,4,5.4,5.4
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,0.5,under,5,2.2,2.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,1.5,under,6,1.25,1.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,2.5,under,7,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,3.5,under,8,1.0,1.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,4.5,under,9,1.0,1.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,0.5,over,0,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,1.5,over,1,1.29,1.29
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,2.5,over,2,1.85,1.91
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,3.5,over,3,2.9,3.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,4.5,over,4,4.33,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,0.5,under,5,4.5,4.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,1.5,under,6,2.4,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,2.5,under,7,1.5,1.47
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,3.5,under,8,1.17,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,4.5,under,9,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.0,home,0,2.83,2.82
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.0,away,1,1.18,1.18
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.5,home,2,1.48,1.47
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.5,away,3,1.91,1.93
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.75,home,4,1.3,1.28
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.75,away,5,2.34,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.25,home,6,1.79,1.77
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.25,away,7,1.1,1.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.25,home,8,3.45,3.45
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.25,away,9,1.56,1.57
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,0.5,home,0,2.06,1.95
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-0.5,away,1,1.4,1.46
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,0.75,home,2,1.84,1.73
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-0.75,away,3,1.52,1.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,1.0,home,4,1.6,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-1.0,away,5,1.74,1.87
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,1.25,home,6,1.43,1.37
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-1.25,away,7,2.0,2.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,1.5,home,8,1.33,1.32
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-1.5,away,9,2.23,2.26
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,0.25,home,10,2.39,2.34
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-0.25,away,11,1.28,1.3
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,1.0,home,0,2.2,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,1.0,away,1,1.13,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-1.0,home,2,10.0,9.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-1.0,away,3,2.45,2.63
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,2.0,home,4,1.4,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,2.0,away,5,1.03,1.04
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-2.0,home,6,15.0,13.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-2.0,away,7,4.5,4.8
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,3.0,home,8,1.14,1.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-3.0,away,9,8.0,8.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,1.0,,10,3.0,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-1.0,,11,4.75,4.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,2.0,,12,3.8,3.9
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-2.0,,13,6.0,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,3.0,,14,5.0,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,double_chance,full_time,,12,0,1.08,1.09
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,double_chance,full_time,,1X,1,2.2,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,double_chance,full_time,,X2,2,1.13,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,0,67.0,61.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,1,67.0,67.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,2,91.0,91.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,3,31.0,31.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,4,13.0,14.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,5,10.5,11.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,6,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,7,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,8,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,9,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,10,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,11,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,12,67.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,13,26.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,14,22.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,15,4.5,4.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,16,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,17,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,18,61.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,19,71.0,76.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,20,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,21,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,22,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,23,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,24,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,25,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,26,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,27,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,28,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,29,13.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,30,7.0,7.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,31,5.25,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,32,31.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,33,18.0,17.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,34,20.0,19.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,35,8.0,8.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,36,6.0,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,37,151.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,odd_or_even,full_time,,odd,0,1.83,1.83
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,odd_or_even,full_time,,even,1,1.83,1.83
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,both_teams_to_score,full_time,,yes,0,1.87,1.87
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,both_teams_to_score,full_time,,no,1,1.5,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,first_half,,home,0,5.25,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,first_half,,away,1,2.0,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,first_half,,draw,2,1.95,1.93
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,full_time,,home,0,5.0,4.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,full_time,,away,1,1.45,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,full_time,,draw,2,3.2,3.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,draw_no_bet,full_time,,home,0,3.2,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,draw_no_bet,full_time,,away,1,1.13,1.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,0.5,over,0,1.33,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,1.5,over,1,2.5,2.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,2.5,over,2,4.5,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,3.5,over,3,5.0,5.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,4.5,over,4,5.4,5.4
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,0.5,under,5,2.2,2.15
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,1.5,under,6,1.25,1.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,2.5,under,7,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,3.5,under,8,1.0,1.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,4.5,under,9,1.0,1.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,0.5,over,0,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,1.5,over,1,1.29,1.29
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,2.5,over,2,1.85,1.91
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,3.5,over,3,2.9,3.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,4.5,over,4,4.33,4.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,0.5,under,5,4.5,4.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,1.5,under,6,2.4,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,2.5,under,7,1.5,1.47
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,3.5,under,8,1.17,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,4.5,under,9,1.03,1.03
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.0,home,0,2.83,2.82
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.0,away,1,1.18,1.18
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.5,home,2,1.48,1.47
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.5,away,3,1.91,1.93
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.75,home,4,1.3,1.28
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.75,away,5,2.34,2.38
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.25,home,6,1.79,1.77
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.25,away,7,1.1,1.1
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.25,home,8,3.45,3.45
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.25,away,9,1.56,1.57
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,0.5,home,0,2.06,1.95
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-0.5,away,1,1.4,1.46
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,0.75,home,2,1.84,1.73
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-0.75,away,3,1.52,1.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,1.0,home,4,1.6,1.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-1.0,away,5,1.74,1.87
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,1.25,home,6,1.43,1.37
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-1.25,away,7,2.0,2.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,1.5,home,8,1.33,1.32
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-1.5,away,9,2.23,2.26
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,0.25,home,10,2.39,2.34
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-0.25,away,11,1.28,1.3
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,1.0,home,0,2.2,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,1.0,away,1,1.13,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-1.0,home,2,10.0,9.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-1.0,away,3,2.45,2.63
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,2.0,home,4,1.4,1.36
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,2.0,away,5,1.03,1.04
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-2.0,home,6,15.0,13.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-2.0,away,7,4.5,4.8
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,3.0,home,8,1.14,1.13
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-3.0,away,9,8.0,8.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,1.0,,10,3.0,3.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-1.0,,11,4.75,4.6
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,2.0,,12,3.8,3.9
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-2.0,,13,6.0,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,3.0,,14,5.0,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,double_chance,full_time,,12,0,1.08,1.09
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,double_chance,full_time,,1X,1,2.2,2.05
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,double_chance,full_time,,X2,2,1.13,1.14
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,0,67.0,61.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,1,67.0,67.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,2,91.0,91.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,3,31.0,31.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,4,13.0,14.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,5,10.5,11.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,6,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,7,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,8,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,9,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,10,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,11,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,12,67.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,13,26.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,14,22.0,26.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,15,4.5,4.33
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,16,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,17,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,18,61.0,71.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,19,71.0,76.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,20,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,21,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,22,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,23,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,24,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,25,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,26,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,27,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,28,151.0,151.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,29,13.0,12.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,30,7.0,7.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,31,5.25,5.25
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,32,31.0,29.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,33,18.0,17.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,34,20.0,19.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,35,8.0,8.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,36,6.0,6.5
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,37,151.0,81.0
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,odd_or_even,full_time,,odd,0,1.83,1.83
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,odd_or_even,full_time,,even,1,1.83,1.83
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,both_teams_to_score,full_time,,yes,0,1.87,1.87
+BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,both_teams_to_score,full_time,,no,1,1.5,1.5
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betfair,home_draw_away,first_half,,home,0,6.0,6.0
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betfair,home_draw_away,first_half,,away,1,2.0,2.1
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betfair,home_draw_away,first_half,,draw,2,2.2,2.1
@@ -602,569 +1168,3 @@ BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betfred,both_teams_t
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betfred,both_teams_to_score,full_time,,no,1,1.67,1.67
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betfred,both_teams_to_score,second_half,,yes,0,3.75,4.33
 BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betfred,both_teams_to_score,second_half,,no,1,1.2,1.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,first_half,,home,0,5.25,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,first_half,,away,1,2.0,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,first_half,,draw,2,1.95,1.93
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,full_time,,home,0,5.0,4.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,full_time,,away,1,1.45,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,home_draw_away,full_time,,draw,2,3.2,3.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,draw_no_bet,full_time,,home,0,3.2,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,draw_no_bet,full_time,,away,1,1.13,1.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,0.5,over,0,1.33,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,1.5,over,1,2.5,2.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,2.5,over,2,4.5,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,3.5,over,3,5.0,5.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,4.5,over,4,5.4,5.4
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,0.5,under,5,2.2,2.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,1.5,under,6,1.25,1.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,2.5,under,7,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,3.5,under,8,1.0,1.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,first_half,4.5,under,9,1.0,1.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,0.5,over,0,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,1.5,over,1,1.29,1.29
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,2.5,over,2,1.85,1.91
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,3.5,over,3,2.9,3.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,4.5,over,4,4.33,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,0.5,under,5,4.5,4.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,1.5,under,6,2.4,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,2.5,under,7,1.5,1.47
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,3.5,under,8,1.17,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,over_under,full_time,4.5,under,9,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.0,home,0,2.83,2.82
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.0,away,1,1.18,1.18
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.5,home,2,1.48,1.47
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.5,away,3,1.91,1.93
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.75,home,4,1.3,1.28
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.75,away,5,2.34,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.25,home,6,1.79,1.77
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,0.25,away,7,1.1,1.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.25,home,8,3.45,3.45
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,first_half,-0.25,away,9,1.56,1.57
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,0.5,home,0,2.06,1.95
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-0.5,away,1,1.4,1.46
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,0.75,home,2,1.84,1.73
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-0.75,away,3,1.52,1.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,1.0,home,4,1.6,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-1.0,away,5,1.74,1.87
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,1.25,home,6,1.43,1.37
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-1.25,away,7,2.0,2.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,1.5,home,8,1.33,1.32
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-1.5,away,9,2.23,2.26
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,0.25,home,10,2.39,2.34
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,asian_handicap,full_time,-0.25,away,11,1.28,1.3
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,1.0,home,0,2.2,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,1.0,away,1,1.13,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-1.0,home,2,10.0,9.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-1.0,away,3,2.45,2.63
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,2.0,home,4,1.4,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,2.0,away,5,1.03,1.04
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-2.0,home,6,15.0,13.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-2.0,away,7,4.5,4.8
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,3.0,home,8,1.14,1.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-3.0,away,9,8.0,8.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,1.0,,10,3.0,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-1.0,,11,4.75,4.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,2.0,,12,3.8,3.9
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,-2.0,,13,6.0,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,european_handicap,full_time,3.0,,14,5.0,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,double_chance,full_time,,12,0,1.08,1.09
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,double_chance,full_time,,1X,1,2.2,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,double_chance,full_time,,X2,2,1.13,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,0,67.0,61.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,1,67.0,67.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,2,91.0,91.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,3,31.0,31.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,4,13.0,14.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,5,10.5,11.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,6,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,7,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,8,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,9,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,10,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,11,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,12,67.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,13,26.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,14,22.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,15,4.5,4.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,16,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,17,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,18,61.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,19,71.0,76.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,20,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,21,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,22,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,23,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,24,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,25,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,26,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,27,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,28,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,29,13.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,30,7.0,7.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,31,5.25,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,32,31.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,33,18.0,17.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,34,20.0,19.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,35,8.0,8.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,36,6.0,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,correct_score,full_time,,,37,151.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,odd_or_even,full_time,,odd,0,1.83,1.83
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,odd_or_even,full_time,,even,1,1.83,1.83
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,both_teams_to_score,full_time,,yes,0,1.87,1.87
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Talksportbet,both_teams_to_score,full_time,,no,1,1.5,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,first_half,,home,0,5.25,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,first_half,,away,1,2.0,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,first_half,,draw,2,1.95,1.93
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,full_time,,home,0,5.0,4.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,full_time,,away,1,1.45,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,home_draw_away,full_time,,draw,2,3.2,3.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,draw_no_bet,full_time,,home,0,3.2,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,draw_no_bet,full_time,,away,1,1.13,1.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,0.5,over,0,1.33,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,1.5,over,1,2.5,2.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,2.5,over,2,4.5,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,3.5,over,3,5.0,5.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,4.5,over,4,5.4,5.4
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,0.5,under,5,2.2,2.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,1.5,under,6,1.25,1.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,2.5,under,7,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,3.5,under,8,1.0,1.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,first_half,4.5,under,9,1.0,1.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,0.5,over,0,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,1.5,over,1,1.29,1.29
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,2.5,over,2,1.85,1.91
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,3.5,over,3,2.9,3.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,4.5,over,4,4.33,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,0.5,under,5,4.5,4.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,1.5,under,6,2.4,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,2.5,under,7,1.5,1.47
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,3.5,under,8,1.17,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,over_under,full_time,4.5,under,9,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.0,home,0,2.83,2.82
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.0,away,1,1.18,1.18
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.5,home,2,1.48,1.47
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.5,away,3,1.91,1.93
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.75,home,4,1.3,1.28
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.75,away,5,2.34,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.25,home,6,1.79,1.77
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,0.25,away,7,1.1,1.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.25,home,8,3.45,3.45
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,first_half,-0.25,away,9,1.56,1.57
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,0.5,home,0,2.06,1.95
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-0.5,away,1,1.4,1.46
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,0.75,home,2,1.84,1.73
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-0.75,away,3,1.52,1.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,1.0,home,4,1.6,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-1.0,away,5,1.74,1.87
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,1.25,home,6,1.43,1.37
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-1.25,away,7,2.0,2.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,1.5,home,8,1.33,1.32
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-1.5,away,9,2.23,2.26
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,0.25,home,10,2.39,2.34
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,asian_handicap,full_time,-0.25,away,11,1.28,1.3
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,1.0,home,0,2.2,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,1.0,away,1,1.13,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-1.0,home,2,10.0,9.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-1.0,away,3,2.45,2.63
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,2.0,home,4,1.4,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,2.0,away,5,1.03,1.04
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-2.0,home,6,15.0,13.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-2.0,away,7,4.5,4.8
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,3.0,home,8,1.14,1.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-3.0,away,9,8.0,8.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,1.0,,10,3.0,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-1.0,,11,4.75,4.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,2.0,,12,3.8,3.9
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,-2.0,,13,6.0,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,european_handicap,full_time,3.0,,14,5.0,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,double_chance,full_time,,12,0,1.08,1.09
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,double_chance,full_time,,1X,1,2.2,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,double_chance,full_time,,X2,2,1.13,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,0,67.0,61.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,1,67.0,67.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,2,91.0,91.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,3,31.0,31.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,4,13.0,14.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,5,10.5,11.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,6,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,7,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,8,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,9,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,10,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,11,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,12,67.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,13,26.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,14,22.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,15,4.5,4.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,16,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,17,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,18,61.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,19,71.0,76.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,20,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,21,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,22,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,23,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,24,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,25,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,26,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,27,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,28,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,29,13.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,30,7.0,7.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,31,5.25,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,32,31.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,33,18.0,17.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,34,20.0,19.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,35,8.0,8.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,36,6.0,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,correct_score,full_time,,,37,151.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,odd_or_even,full_time,,odd,0,1.83,1.83
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,odd_or_even,full_time,,even,1,1.83,1.83
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,both_teams_to_score,full_time,,yes,0,1.87,1.87
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Betano.co.uk,both_teams_to_score,full_time,,no,1,1.5,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,first_half,,home,0,6.0,6.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,first_half,,away,1,2.1,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,first_half,,draw,2,2.2,2.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,full_time,,home,0,5.25,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,full_time,,away,1,1.5,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,home_draw_away,full_time,,draw,2,3.5,3.4
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,0.5,over,0,1.4,1.4
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,1.5,over,1,3.0,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,2.5,over,2,8.0,9.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,3.5,over,3,26.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,0.5,under,4,2.75,2.75
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,1.5,under,5,1.36,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,2.5,under,6,1.07,1.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,first_half,3.5,under,7,1.01,1.01
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,0.5,over,0,1.04,1.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,1.5,over,1,1.33,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,2.5,over,2,2.1,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,3.5,over,3,3.75,4.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,4.5,over,4,8.0,9.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,5.5,over,5,17.0,21.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,0.5,under,6,10.0,9.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,1.5,under,7,3.25,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,2.5,under,8,1.67,1.67
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,3.5,under,9,1.25,1.22
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,4.5,under,10,1.07,1.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,over_under,full_time,5.5,under,11,1.01,1.01
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,double_chance,full_time,,12,0,1.25,1.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,double_chance,full_time,,1X,1,2.5,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,double_chance,full_time,,X2,2,1.11,1.11
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,1/1,0,11.0,11.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,x/1,1,13.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,2/1,2,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,1/x,3,17.0,17.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,x/x,4,5.5,5.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,2/x,5,17.0,17.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,1/2,6,23.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,x/2,7,4.33,4.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,half_full_time,full_time,,2/2,8,2.38,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,0,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,1,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,2,81.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,3,29.0,34.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,4,13.0,15.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,5,10.0,11.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,6,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,7,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,8,126.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,9,126.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,10,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,11,126.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,12,51.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,13,26.0,34.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,14,21.0,23.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,15,9.5,9.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,16,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,17,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,18,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,19,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,20,41.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,21,67.0,67.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,22,101.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,23,126.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,24,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,25,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,26,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,27,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,28,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,29,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,30,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,31,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,32,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,33,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,34,101.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,35,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,36,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,37,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,38,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,39,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,40,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,41,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,42,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,43,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,44,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,45,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,46,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,47,13.0,13.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,48,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,49,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,50,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,51,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,52,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,53,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,54,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,55,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,56,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,57,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,58,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,59,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,60,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,61,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,62,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,63,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,64,7.5,7.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,65,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,66,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,67,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,68,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,69,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,70,6.0,5.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,71,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,72,29.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,73,19.0,19.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,74,19.0,19.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,75,8.5,8.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,76,6.5,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,correct_score,full_time,,,77,81.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,both_teams_to_score,full_time,,yes,0,2.1,2.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Skybet,both_teams_to_score,full_time,,no,1,1.67,1.62
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,first_half,,home,0,5.25,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,first_half,,away,1,2.0,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,first_half,,draw,2,1.95,1.93
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,full_time,,home,0,5.0,4.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,full_time,,away,1,1.45,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,home_draw_away,full_time,,draw,2,3.2,3.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,draw_no_bet,full_time,,home,0,3.2,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,draw_no_bet,full_time,,away,1,1.13,1.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,0.5,over,0,1.33,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,1.5,over,1,2.5,2.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,2.5,over,2,4.5,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,3.5,over,3,5.0,5.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,4.5,over,4,5.4,5.4
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,0.5,under,5,2.2,2.15
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,1.5,under,6,1.25,1.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,2.5,under,7,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,3.5,under,8,1.0,1.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,first_half,4.5,under,9,1.0,1.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,0.5,over,0,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,1.5,over,1,1.29,1.29
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,2.5,over,2,1.85,1.91
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,3.5,over,3,2.9,3.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,4.5,over,4,4.33,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,0.5,under,5,4.5,4.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,1.5,under,6,2.4,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,2.5,under,7,1.5,1.47
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,3.5,under,8,1.17,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,over_under,full_time,4.5,under,9,1.03,1.03
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.0,home,0,2.83,2.82
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.0,away,1,1.18,1.18
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.5,home,2,1.48,1.47
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.5,away,3,1.91,1.93
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.75,home,4,1.3,1.28
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.75,away,5,2.34,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.25,home,6,1.79,1.77
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,0.25,away,7,1.1,1.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.25,home,8,3.45,3.45
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,first_half,-0.25,away,9,1.56,1.57
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,0.5,home,0,2.06,1.95
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-0.5,away,1,1.4,1.46
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,0.75,home,2,1.84,1.73
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-0.75,away,3,1.52,1.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,1.0,home,4,1.6,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-1.0,away,5,1.74,1.87
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,1.25,home,6,1.43,1.37
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-1.25,away,7,2.0,2.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,1.5,home,8,1.33,1.32
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-1.5,away,9,2.23,2.26
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,0.25,home,10,2.39,2.34
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,asian_handicap,full_time,-0.25,away,11,1.28,1.3
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,1.0,home,0,2.2,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,1.0,away,1,1.13,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-1.0,home,2,10.0,9.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-1.0,away,3,2.45,2.63
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,2.0,home,4,1.4,1.36
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,2.0,away,5,1.03,1.04
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-2.0,home,6,15.0,13.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-2.0,away,7,4.5,4.8
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,3.0,home,8,1.14,1.13
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-3.0,away,9,8.0,8.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,1.0,,10,3.0,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-1.0,,11,4.75,4.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,2.0,,12,3.8,3.9
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,-2.0,,13,6.0,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,european_handicap,full_time,3.0,,14,5.0,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,double_chance,full_time,,12,0,1.08,1.09
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,double_chance,full_time,,1X,1,2.2,2.05
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,double_chance,full_time,,X2,2,1.13,1.14
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,0,67.0,61.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,1,67.0,67.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,2,91.0,91.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,3,31.0,31.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,4,13.0,14.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,5,10.5,11.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,6,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,7,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,8,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,9,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,10,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,11,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,12,67.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,13,26.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,14,22.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,15,4.5,4.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,16,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,17,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,18,61.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,19,71.0,76.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,20,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,21,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,22,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,23,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,24,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,25,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,26,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,27,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,28,151.0,151.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,29,13.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,30,7.0,7.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,31,5.25,5.25
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,32,31.0,29.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,33,18.0,17.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,34,20.0,19.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,35,8.0,8.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,36,6.0,6.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,correct_score,full_time,,,37,151.0,81.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,odd_or_even,full_time,,odd,0,1.83,1.83
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,odd_or_even,full_time,,even,1,1.83,1.83
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,both_teams_to_score,full_time,,yes,0,1.87,1.87
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Parimatch.uk,both_teams_to_score,full_time,,no,1,1.5,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,first_half,,home,0,6.0,6.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,first_half,,away,1,2.0,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,first_half,,draw,2,2.2,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,full_time,,home,0,6.0,6.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,full_time,,away,1,1.5,1.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,home_draw_away,full_time,,draw,2,3.75,3.6
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,0.5,over,0,1.4,1.4
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,1.5,over,1,2.88,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,2.5,over,2,7.5,8.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,3.5,over,3,15.0,21.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,0.5,under,4,2.75,2.75
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,1.5,under,5,1.36,1.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,2.5,under,6,1.06,1.06
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,first_half,3.5,under,7,1.01,1.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,0.5,over,0,1.04,1.04
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,1.5,over,1,1.3,1.33
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,2.5,over,2,2.1,2.1
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,3.5,over,3,3.75,3.75
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,4.5,over,4,7.0,8.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,5.5,over,5,12.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,0.5,under,6,9.5,9.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,1.5,under,7,3.2,3.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,2.5,under,8,1.67,1.67
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,3.5,under,9,1.25,1.22
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,4.5,under,10,1.07,1.06
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,over_under,full_time,5.5,under,11,1.02,1.02
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,double_chance,full_time,,12,0,1.2,1.22
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,double_chance,full_time,,1X,1,2.4,2.3
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,double_chance,full_time,,X2,2,1.08,1.08
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,1/1,0,10.0,11.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,x/1,1,12.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,2/1,2,71.0,71.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,1/x,3,17.0,17.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,x/x,4,5.5,5.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,2/x,5,17.0,15.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,1/2,6,23.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,x/2,7,4.2,4.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,half_full_time,full_time,,2/2,8,2.3,2.38
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,0,56.0,61.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,1,67.0,67.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,2,101.0,101.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,3,26.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,4,11.0,12.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,5,8.5,9.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,6,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,7,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,8,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,9,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,10,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,11,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,12,56.0,67.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,13,23.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,14,18.0,19.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,15,8.0,8.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,16,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,17,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,18,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,19,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,20,46.0,51.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,21,71.0,76.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,22,151.0,126.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,23,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,24,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,25,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,26,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,27,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,28,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,29,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,30,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,31,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,32,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,33,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,34,176.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,35,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,36,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,37,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,38,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,39,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,40,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,41,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,42,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,43,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,44,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,45,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,46,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,47,11.0,10.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,48,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,49,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,50,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,51,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,52,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,53,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,54,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,55,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,56,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,57,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,58,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,59,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,60,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,61,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,62,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,63,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,64,6.0,6.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,65,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,66,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,67,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,68,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,69,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,70,5.0,4.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,71,201.0,201.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,72,26.0,26.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,73,15.0,15.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,74,15.0,15.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,75,7.0,7.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,76,5.5,5.5
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,correct_score,full_time,,,77,101.0,101.0
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,both_teams_to_score,full_time,,yes,0,2.2,2.2
-BIH_20261220T1200_velez-mostar_vs_borac-banja-luka,x2zw4tHq,Paddy Power,both_teams_to_score,full_time,,no,1,1.6,1.6
