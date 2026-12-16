@@ -1,14 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-23,2026-12-19,16:00,Whyteleafe,Three Bridges,ENG_20261219T1500_whyteleafe_vs_three-bridges,YwBYro7l,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,St. Albans,Dartford,ENG_20261219T1500_st-albans_vs_dartford,MyPncySb,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Maldon & Tiptree,Cheshunt,ENG_20261219T1500_maldon-tiptree_vs_cheshunt,EBLvaccn,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Enfield Town,Leatherhead,ENG_20261219T1500_enfield-town_vs_leatherhead,h2rNtGsI,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Eastbourne Boro,Wingate & Finchley,ENG_20261219T1500_eastbourne-borough_vs_wingate-finchley,pxuFrxD5,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Dulwich Hamlet,Ramsgate,ENG_20261219T1500_dulwich-hamlet_vs_ramsgate,COt7pbrg,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Chatham,Stanway,ENG_20261219T1500_chatham_vs_stanway-rovers,baoVvfCU,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Carshalton,Whitehawk,ENG_20261219T1500_carshalton_vs_whitehawk,4bwanKDt,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Burgess Hill,Lewes,ENG_20261219T1500_burgess-hill_vs_lewes,EHClu36D,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-19,16:00,Aveley,Cray Wanderers,ENG_20261219T1500_aveley_vs_cray-wanderers,t4EtsPy1,2026-12-19T15:00:00Z,0,,,,,,,2026-12-15T19:10:57Z
-23,2026-12-18,20:45,Welling,Brentwood,ENG_20261218T1945_welling_vs_brentwood,U1SfeFdB,2026-12-18T19:45:00Z,0,,,,,,,2026-12-15T19:10:57Z
-11,2026-12-15,20:45,St. Albans,Brentwood,ENG_20261215T1945_st-albans_vs_brentwood,6eNKhXbt,2026-12-15T19:45:00Z,14,2.15,4.2,2.8,1.48,1.54,7BetUK,2026-12-15T19:10:57Z
-17,2026-12-15,20:45,Cray Wanderers,Leatherhead,ENG_20261215T1945_cray-wanderers_vs_leatherhead,OflQBRN8,2026-12-15T19:45:00Z,13,1.5,5.0,5.5,1.45,1.54,7BetUK,2026-12-15T19:10:57Z
+23,2026-12-19,16:00,Whyteleafe,Three Bridges,ENG_20261219T1500_whyteleafe_vs_three-bridges,YwBYro7l,2026-12-19T15:00:00Z,1,1.7,4.0,3.5,1.4,1.4,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,St. Albans,Dartford,ENG_20261219T1500_st-albans_vs_dartford,MyPncySb,2026-12-19T15:00:00Z,1,2.4,3.6,2.38,1.5,1.57,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Maldon & Tiptree,Cheshunt,ENG_20261219T1500_maldon-tiptree_vs_cheshunt,EBLvaccn,2026-12-19T15:00:00Z,1,2.4,3.75,2.25,1.44,1.5,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Enfield Town,Leatherhead,ENG_20261219T1500_enfield-town_vs_leatherhead,h2rNtGsI,2026-12-19T15:00:00Z,1,1.57,4.2,4.0,1.44,1.4,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Eastbourne Boro,Wingate & Finchley,ENG_20261219T1500_eastbourne-borough_vs_wingate-finchley,pxuFrxD5,2026-12-19T15:00:00Z,1,1.73,3.75,3.5,1.5,1.5,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Dulwich Hamlet,Ramsgate,ENG_20261219T1500_dulwich-hamlet_vs_ramsgate,COt7pbrg,2026-12-19T15:00:00Z,1,2.4,3.6,2.38,1.5,1.53,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Chatham,Stanway,ENG_20261219T1500_chatham_vs_stanway-rovers,baoVvfCU,2026-12-19T15:00:00Z,1,1.4,4.33,5.5,1.57,1.44,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Carshalton,Whitehawk,ENG_20261219T1500_carshalton_vs_whitehawk,4bwanKDt,2026-12-19T15:00:00Z,1,1.5,4.2,4.6,1.5,1.4,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Burgess Hill,Lewes,ENG_20261219T1500_burgess-hill_vs_lewes,EHClu36D,2026-12-19T15:00:00Z,1,2.05,3.75,2.75,1.44,1.5,Betfred,2026-12-16T11:37:40Z
+23,2026-12-19,16:00,Aveley,Cray Wanderers,ENG_20261219T1500_aveley_vs_cray-wanderers,t4EtsPy1,2026-12-19T15:00:00Z,1,2.15,4.0,2.5,1.36,1.4,Betfred,2026-12-16T11:37:40Z
+23,2026-12-18,20:45,Welling,Brentwood,ENG_20261218T1945_welling_vs_brentwood,U1SfeFdB,2026-12-18T19:45:00Z,3,1.8,3.8,3.5,1.5,1.5,Betfred,2026-12-16T11:37:40Z

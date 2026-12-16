@@ -1,15 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-13,2026-10-10,15:00,Alfreton,Bury,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Avro,Guiseley,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Cleethorpes,Warrington Rylands,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Curzon Ashton,Hyde,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Emley,Gainsborough,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Ilkeston,Redcar Athletic,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Leek,Ashton Utd,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Quorn,Workington,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Stockton,FC United,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Warrington,Lancaster,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-10,15:00,Whitby,Bamber Bridge,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-13,19:45,Ashton Utd,Alfreton,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-13,19:45,Bamber Bridge,Warrington,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-13,19:45,FC United,Emley,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -116,3 +105,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 23,2026-12-12,16:00,Leek,Workington,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 23,2026-12-12,16:00,Warrington Rylands,Alfreton,7,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 23,2026-12-12,16:00,Whitby,Quorn,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-15,20:45,Ashton Utd,Bury,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+21,2026-12-15,20:45,Gainsborough,Alfreton,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-15,20:45,Guiseley,Bamber Bridge,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway

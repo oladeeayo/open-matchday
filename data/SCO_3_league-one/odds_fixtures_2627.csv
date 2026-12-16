@@ -1,7 +1,8 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-19,2026-12-19,16:00,Queen of South,Peterhead,SCO_20261219T1500_queen-of-the-south_vs_peterhead,2yn2E6kI,2026-12-19T15:00:00Z,10,2.6,3.6,2.45,1.62,1.7,bet365,2026-12-15T19:10:57Z
-19,2026-12-19,16:00,Montrose,East Kilbride,SCO_20261219T1500_montrose_vs_east-kilbride,ATTfGSK5,2026-12-19T15:00:00Z,10,3.7,3.9,1.84,1.53,1.57,bet365,2026-12-15T19:10:57Z
-19,2026-12-19,16:00,Hamilton,Alloa,SCO_20261219T1500_hamilton_vs_alloa,23QnIljg,2026-12-19T15:00:00Z,10,1.45,4.6,6.0,1.8,1.6,bet365,2026-12-15T19:10:57Z
-19,2026-12-19,16:00,East Fife,Cove Rangers,SCO_20261219T1500_east-fife_vs_cove-rangers,UkSvKALt,2026-12-19T15:00:00Z,10,2.88,3.5,2.25,1.62,1.73,bet365,2026-12-15T19:10:57Z
-19,2026-12-19,16:00,Airdrieonians,Ross County,SCO_20261219T1500_airdrieonians_vs_ross-county,4ABTCgED,2026-12-19T15:00:00Z,10,5.0,4.33,1.55,1.67,1.57,bet365,2026-12-15T19:10:57Z
-12,2026-12-15,20:45,Cove Rangers,East Kilbride,SCO_20261215T1945_cove-rangers_vs_east-kilbride,SSE9QIsK,2026-12-15T19:45:00Z,20,3.6,3.75,1.95,1.57,1.58,Unibetuk,2026-12-15T19:10:57Z
+20,2026-12-23,20:45,Ross County,Montrose,SCO_20261223T1945_ross-county_vs_montrose,fyCuBh0N,2026-12-23T19:45:00Z,0,,,,,,,2026-12-16T11:37:40Z
+20,2026-12-23,20:45,Alloa,East Fife,SCO_20261223T1945_alloa_vs_east-fife,zkpACpKU,2026-12-23T19:45:00Z,0,,,,,,,2026-12-16T11:37:40Z
+19,2026-12-19,16:00,Queen of South,Peterhead,SCO_20261219T1500_queen-of-the-south_vs_peterhead,2yn2E6kI,2026-12-19T15:00:00Z,10,2.6,3.6,2.45,1.62,1.7,bet365,2026-12-16T11:37:40Z
+19,2026-12-19,16:00,Montrose,East Kilbride,SCO_20261219T1500_montrose_vs_east-kilbride,ATTfGSK5,2026-12-19T15:00:00Z,10,3.7,3.9,1.85,1.55,1.57,bet365,2026-12-16T11:37:40Z
+19,2026-12-19,16:00,Hamilton,Alloa,SCO_20261219T1500_hamilton_vs_alloa,23QnIljg,2026-12-19T15:00:00Z,10,1.45,4.6,6.0,1.8,1.6,bet365,2026-12-16T11:37:40Z
+19,2026-12-19,16:00,East Fife,Cove Rangers,SCO_20261219T1500_east-fife_vs_cove-rangers,UkSvKALt,2026-12-19T15:00:00Z,10,2.88,3.5,2.25,1.65,1.73,bet365,2026-12-16T11:37:40Z
+19,2026-12-19,16:00,Airdrieonians,Ross County,SCO_20261219T1500_airdrieonians_vs_ross-county,4ABTCgED,2026-12-19T15:00:00Z,10,5.0,4.33,1.55,1.67,1.57,bet365,2026-12-16T11:37:40Z

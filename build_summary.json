@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-15T19:10:41Z",
+  "generated_utc": "2026-12-16T11:37:23Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -148,11 +148,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 84,
-      "fixtures": 4,
+      "results": 85,
+      "fixtures": 3,
       "errors": [],
       "warnings": [],
-      "latest": "2026-10-29"
+      "latest": "2026-12-15"
     },
     {
       "league": "FA Cup",
@@ -180,11 +180,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 111,
-      "fixtures": 17,
+      "results": 116,
+      "fixtures": 12,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-03"
+      "latest": "2026-12-15"
     },
     {
       "league": "Coppa Italia",
@@ -196,11 +196,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 31,
+      "results": 32,
       "fixtures": 5,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-03"
+      "latest": "2026-12-15"
     },
     {
       "league": "DFB-Pokal",
@@ -374,13 +374,13 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 216,
-      "fixtures": 336,
+      "results": 219,
+      "fixtures": 333,
       "errors": [],
       "warnings": [
         "fotmob corners: fotmob blocked earlier in this run; using cache"
       ],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "EFL League Two",
@@ -392,13 +392,13 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 225,
-      "fixtures": 327,
+      "results": 226,
+      "fixtures": 326,
       "errors": [],
       "warnings": [
         "fotmob corners: fotmob blocked earlier in this run; using cache"
       ],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "National League",
@@ -442,11 +442,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 115,
-      "fixtures": 114,
+      "results": 117,
+      "fixtures": 125,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Northern Premier League",
@@ -458,11 +458,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 117,
-      "fixtures": 122,
+      "results": 109,
+      "fixtures": 119,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Scottish Premiership",
@@ -490,11 +490,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 88,
-      "fixtures": 92,
+      "results": 89,
+      "fixtures": 91,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Scottish League One",
@@ -506,11 +506,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 89,
-      "fixtures": 91,
+      "results": 90,
+      "fixtures": 90,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Scottish League Two",
@@ -522,11 +522,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 83,
-      "fixtures": 97,
+      "results": 84,
+      "fixtures": 96,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "2. Bundesliga",
@@ -933,7 +933,7 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "results": 106,
-      "fixtures": 96,
+      "fixtures": 98,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-14"
@@ -1332,11 +1332,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 88,
-      "fixtures": 152,
+      "results": 93,
+      "fixtures": 147,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-09"
+      "latest": "2026-12-15"
     },
     {
       "league": "Indian Super League",
@@ -1508,7 +1508,7 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 105,
+      "results": 107,
       "fixtures": 83,
       "errors": [],
       "warnings": [],
@@ -1572,11 +1572,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 106,
-      "fixtures": 104,
+      "results": 105,
+      "fixtures": 103,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-14"
+      "latest": "2026-12-16"
     },
     {
       "league": "División Profesional",
@@ -1844,11 +1844,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 112,
+      "results": 114,
       "fixtures": 119,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Southern League Premier Central",
@@ -1860,11 +1860,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 109,
-      "fixtures": 113,
+      "results": 106,
+      "fixtures": 121,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-12"
+      "latest": "2026-12-15"
     },
     {
       "league": "Isthmian League Premier Division",
@@ -1876,11 +1876,11 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "results": 113,
-      "fixtures": 121,
+      "results": 106,
+      "fixtures": 119,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-14"
+      "latest": "2026-12-15"
     },
     {
       "league": "Campeonato de Portugal Group A",
@@ -2245,7 +2245,7 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "results": 104,
-      "fixtures": 112,
+      "fixtures": 113,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-14"
@@ -2277,7 +2277,7 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "results": 94,
-      "fixtures": 92,
+      "fixtures": 91,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-13"
