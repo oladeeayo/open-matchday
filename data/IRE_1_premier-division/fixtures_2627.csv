@@ -1,1 +1,108 @@
 gw,date,time,home,away
+1,2027-02-04,21:00,St. Patricks,Shamrock Rovers
+1,2027-02-05,20:45,Cork City,Dundalk
+1,2027-02-05,20:45,Galway,Bohemians
+1,2027-02-05,20:45,Shelbourne,UC Dublin
+1,2027-02-05,20:45,Waterford,Derry City
+2,2027-02-12,20:45,Bohemians,St. Patricks
+2,2027-02-12,20:45,Derry City,Cork City
+2,2027-02-12,20:45,Dundalk,Galway
+2,2027-02-12,20:45,UC Dublin,Waterford
+2,2027-02-12,21:00,Shamrock Rovers,Shelbourne
+3,2027-02-19,20:45,Cork City,St. Patricks
+3,2027-02-19,20:45,Dundalk,Bohemians
+3,2027-02-19,20:45,Galway,Waterford
+3,2027-02-19,20:45,Shelbourne,Derry City
+3,2027-02-19,21:00,Shamrock Rovers,UC Dublin
+4,2027-02-26,20:45,Bohemians,Shamrock Rovers
+4,2027-02-26,20:45,Derry City,Galway
+4,2027-02-26,20:45,St. Patricks,Shelbourne
+4,2027-02-26,20:45,UC Dublin,Cork City
+4,2027-02-26,20:45,Waterford,Dundalk
+5,2027-03-05,20:45,Cork City,Galway
+5,2027-03-05,20:45,Derry City,UC Dublin
+5,2027-03-05,20:45,Shelbourne,Bohemians
+5,2027-03-05,20:45,Waterford,St. Patricks
+5,2027-03-05,21:00,Shamrock Rovers,Dundalk
+6,2027-03-12,20:45,Bohemians,UC Dublin
+6,2027-03-12,20:45,Cork City,Waterford
+6,2027-03-12,20:45,Dundalk,Shelbourne
+6,2027-03-12,20:45,Galway,Shamrock Rovers
+6,2027-03-12,20:45,St. Patricks,Derry City
+7,2027-03-15,20:45,Derry City,Dundalk
+7,2027-03-15,20:45,Shelbourne,Galway
+7,2027-03-15,20:45,UC Dublin,St. Patricks
+7,2027-03-15,20:45,Waterford,Bohemians
+7,2027-03-15,21:00,Shamrock Rovers,Cork City
+8,2027-03-19,20:45,Bohemians,Derry City
+8,2027-03-19,20:45,Cork City,Shelbourne
+8,2027-03-19,20:45,Dundalk,UC Dublin
+8,2027-03-19,20:45,Galway,St. Patricks
+8,2027-03-19,21:00,Shamrock Rovers,Waterford
+9,2027-04-02,19:45,Bohemians,Cork City
+9,2027-04-02,19:45,Derry City,Shamrock Rovers
+9,2027-04-02,19:45,St. Patricks,Dundalk
+9,2027-04-02,19:45,UC Dublin,Galway
+9,2027-04-02,19:45,Waterford,Shelbourne
+10,2027-04-05,19:45,Cork City,UC Dublin
+10,2027-04-05,19:45,Dundalk,Waterford
+10,2027-04-05,19:45,Galway,Derry City
+10,2027-04-05,19:45,Shelbourne,Shamrock Rovers
+10,2027-04-05,19:45,St. Patricks,Bohemians
+11,2027-04-09,19:45,Derry City,St. Patricks
+11,2027-04-09,19:45,Galway,Dundalk
+11,2027-04-09,19:45,UC Dublin,Shelbourne
+11,2027-04-09,19:45,Waterford,Cork City
+11,2027-04-09,20:00,Shamrock Rovers,Bohemians
+12,2027-04-16,19:45,Bohemians,Galway
+12,2027-04-16,19:45,Cork City,Derry City
+12,2027-04-16,19:45,Shelbourne,Dundalk
+12,2027-04-16,19:45,St. Patricks,Waterford
+12,2027-04-16,19:45,UC Dublin,Shamrock Rovers
+13,2027-04-23,19:45,Derry City,Bohemians
+13,2027-04-23,19:45,Dundalk,Cork City
+13,2027-04-23,19:45,Galway,Shelbourne
+13,2027-04-23,19:45,Waterford,UC Dublin
+13,2027-04-23,20:00,Shamrock Rovers,St. Patricks
+14,2027-04-30,19:45,Bohemians,Dundalk
+14,2027-04-30,19:45,Cork City,Shamrock Rovers
+14,2027-04-30,19:45,Shelbourne,Waterford
+14,2027-04-30,19:45,St. Patricks,Galway
+14,2027-04-30,19:45,UC Dublin,Derry City
+15,2027-05-03,17:00,Bohemians,Waterford
+15,2027-05-03,17:00,Derry City,Shelbourne
+15,2027-05-03,17:00,Dundalk,Shamrock Rovers
+15,2027-05-03,17:00,Galway,UC Dublin
+15,2027-05-03,17:00,St. Patricks,Cork City
+16,2027-05-07,19:45,Cork City,Bohemians
+16,2027-05-07,19:45,Shelbourne,St. Patricks
+16,2027-05-07,19:45,UC Dublin,Dundalk
+16,2027-05-07,19:45,Waterford,Galway
+16,2027-05-07,20:00,Shamrock Rovers,Derry City
+17,2027-05-14,19:45,Bohemians,Shelbourne
+17,2027-05-14,19:45,Dundalk,Derry City
+17,2027-05-14,19:45,Galway,Cork City
+17,2027-05-14,19:45,St. Patricks,UC Dublin
+17,2027-05-14,19:45,Waterford,Shamrock Rovers
+18,2027-05-21,19:45,Derry City,Waterford
+18,2027-05-21,19:45,Dundalk,St. Patricks
+18,2027-05-21,19:45,Shelbourne,Cork City
+18,2027-05-21,19:45,UC Dublin,Bohemians
+18,2027-05-21,20:00,Shamrock Rovers,Galway
+24,2027-05-24,19:45,Bohemians,Shamrock Rovers
+24,2027-05-24,19:45,St. Patricks,Derry City
+19,2027-05-28,19:45,Cork City,Dundalk
+19,2027-05-28,19:45,Derry City,UC Dublin
+19,2027-05-28,19:45,Galway,Bohemians
+19,2027-05-28,19:45,Waterford,St. Patricks
+19,2027-05-28,20:00,Shamrock Rovers,Shelbourne
+20,2027-06-04,19:45,Bohemians,Waterford
+20,2027-06-04,19:45,Dundalk,Galway
+20,2027-06-04,19:45,Shelbourne,Derry City
+20,2027-06-04,19:45,St. Patricks,Shamrock Rovers
+20,2027-06-04,19:45,UC Dublin,Cork City
+21,2027-06-18,19:45,Bohemians,Derry City
+21,2027-06-18,19:45,Cork City,St. Patricks
+21,2027-06-18,19:45,Galway,Waterford
+21,2027-06-18,19:45,Shelbourne,UC Dublin
+21,2027-06-18,20:00,Shamrock Rovers,Dundalk

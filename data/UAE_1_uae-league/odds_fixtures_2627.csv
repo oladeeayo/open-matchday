@@ -1,4 +1,6 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-12,2026-12-23,16:35,Ajman,Al Wasl,UAE_20261223T1535_ajman_vs_al-wasl,WtRFPgwq,2026-12-23T15:35:00Z,0,,,,,,,2026-12-16T11:37:40Z
-12,2026-12-23,13:50,Ittihad Kalba,Bani Yas,UAE_20261223T1250_ittihad-kalba_vs_bani-yas,8WRrBfOk,2026-12-23T12:50:00Z,0,,,,,,,2026-12-16T11:37:40Z
-12,2026-12-23,13:50,Hatta,United FC,UAE_20261223T1250_hatta_vs_united-fc,C0tDGG0S,2026-12-23T12:50:00Z,0,,,,,,,2026-12-16T11:37:40Z
+12,2026-12-24,16:35,Al Sharjah,Al Ain,UAE_20261224T1535_al-sharjah_vs_al-ain,v7UNNX7e,2026-12-24T15:35:00Z,0,,,,,,,2026-12-17T05:20:30Z
+12,2026-12-24,13:50,Al Nasr,Khorfakkan,UAE_20261224T1250_al-nasr_vs_khorfakkan,GdVj9Yh2,2026-12-24T12:50:00Z,0,,,,,,,2026-12-17T05:20:30Z
+12,2026-12-23,16:35,Ajman,Al Wasl,UAE_20261223T1535_ajman_vs_al-wasl,WtRFPgwq,2026-12-23T15:35:00Z,7,4.0,4.5,1.62,1.42,1.36,Skybet,2026-12-17T05:20:30Z
+12,2026-12-23,13:50,Ittihad Kalba,Bani Yas,UAE_20261223T1250_ittihad-kalba_vs_bani-yas,8WRrBfOk,2026-12-23T12:50:00Z,7,2.3,3.5,2.7,1.54,1.62,Unibetuk,2026-12-17T05:20:30Z
+12,2026-12-23,13:50,Hatta,United FC,UAE_20261223T1250_hatta_vs_united-fc,C0tDGG0S,2026-12-23T12:50:00Z,7,3.1,3.5,2.0,1.54,1.62,Betfred,2026-12-17T05:20:30Z

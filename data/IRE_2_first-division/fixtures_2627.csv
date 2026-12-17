@@ -1,1 +1,106 @@
 gw,date,time,home,away
+1,2027-02-05,20:45,Athlone,Bray
+1,2027-02-05,20:45,Finn Harps,Drogheda
+1,2027-02-05,20:45,Kerry,Cobh Ramblers
+1,2027-02-05,20:45,Limerick,Wexford
+1,2027-02-06,20:30,Longford,Sligo Rovers
+2,2027-02-12,20:45,Bray,Kerry
+2,2027-02-12,20:45,Cobh Ramblers,Finn Harps
+2,2027-02-12,20:45,Drogheda,Athlone
+2,2027-02-12,20:45,Wexford,Longford
+2,2027-02-13,20:45,Sligo Rovers,Limerick
+3,2027-02-19,20:45,Bray,Limerick
+3,2027-02-19,20:45,Drogheda,Cobh Ramblers
+3,2027-02-19,20:45,Finn Harps,Kerry
+3,2027-02-20,20:30,Longford,Athlone
+3,2027-02-20,20:45,Sligo Rovers,Wexford
+4,2027-02-26,20:45,Athlone,Sligo Rovers
+4,2027-02-26,20:45,Cobh Ramblers,Bray
+4,2027-02-26,20:45,Kerry,Drogheda
+4,2027-02-26,20:45,Limerick,Longford
+4,2027-02-26,20:45,Wexford,Finn Harps
+5,2027-03-05,20:45,Bray,Sligo Rovers
+5,2027-03-05,20:45,Cobh Ramblers,Limerick
+5,2027-03-05,20:45,Drogheda,Longford
+5,2027-03-05,20:45,Finn Harps,Athlone
+5,2027-03-05,20:45,Kerry,Wexford
+6,2027-03-12,20:45,Athlone,Kerry
+6,2027-03-12,20:45,Limerick,Drogheda
+6,2027-03-12,20:45,Longford,Bray
+6,2027-03-12,20:45,Sligo Rovers,Finn Harps
+6,2027-03-12,20:45,Wexford,Cobh Ramblers
+7,2027-03-15,20:45,Bray,Wexford
+7,2027-03-15,20:45,Cobh Ramblers,Athlone
+7,2027-03-15,20:45,Drogheda,Sligo Rovers
+7,2027-03-15,20:45,Finn Harps,Longford
+7,2027-03-15,20:45,Kerry,Limerick
+8,2027-03-19,20:45,Athlone,Limerick
+8,2027-03-19,20:45,Drogheda,Wexford
+8,2027-03-19,20:45,Finn Harps,Bray
+8,2027-03-20,20:30,Longford,Cobh Ramblers
+8,2027-03-20,20:45,Sligo Rovers,Kerry
+9,2027-04-02,19:45,Bray,Drogheda
+9,2027-04-02,19:45,Cobh Ramblers,Sligo Rovers
+9,2027-04-02,19:45,Kerry,Longford
+9,2027-04-02,19:45,Limerick,Finn Harps
+9,2027-04-02,19:45,Wexford,Athlone
+10,2027-04-05,19:45,Bray,Athlone
+10,2027-04-05,19:45,Cobh Ramblers,Kerry
+10,2027-04-05,19:45,Drogheda,Finn Harps
+10,2027-04-05,19:45,Sligo Rovers,Longford
+10,2027-04-05,19:45,Wexford,Limerick
+11,2027-04-09,19:45,Athlone,Drogheda
+11,2027-04-09,19:45,Finn Harps,Cobh Ramblers
+11,2027-04-09,19:45,Kerry,Bray
+11,2027-04-09,19:45,Limerick,Sligo Rovers
+11,2027-04-10,19:30,Longford,Wexford
+12,2027-04-16,19:45,Athlone,Longford
+12,2027-04-16,19:45,Cobh Ramblers,Drogheda
+12,2027-04-16,19:45,Kerry,Finn Harps
+12,2027-04-16,19:45,Limerick,Bray
+12,2027-04-16,19:45,Wexford,Sligo Rovers
+13,2027-04-23,19:45,Bray,Cobh Ramblers
+13,2027-04-23,19:45,Drogheda,Kerry
+13,2027-04-23,19:45,Finn Harps,Wexford
+13,2027-04-24,19:30,Longford,Limerick
+13,2027-04-24,19:45,Sligo Rovers,Athlone
+14,2027-04-30,19:45,Athlone,Cobh Ramblers
+14,2027-04-30,19:45,Limerick,Kerry
+14,2027-04-30,19:45,Longford,Finn Harps
+14,2027-04-30,19:45,Sligo Rovers,Drogheda
+14,2027-04-30,19:45,Wexford,Bray
+15,2027-05-03,17:00,Bray,Longford
+15,2027-05-03,17:00,Cobh Ramblers,Wexford
+15,2027-05-03,17:00,Drogheda,Limerick
+15,2027-05-03,17:00,Finn Harps,Sligo Rovers
+15,2027-05-03,17:00,Kerry,Athlone
+16,2027-05-07,19:45,Athlone,Finn Harps
+16,2027-05-07,19:45,Limerick,Cobh Ramblers
+16,2027-05-07,19:45,Wexford,Kerry
+16,2027-05-08,19:30,Longford,Drogheda
+16,2027-05-08,19:45,Sligo Rovers,Bray
+17,2027-05-14,19:45,Bray,Finn Harps
+17,2027-05-14,19:45,Cobh Ramblers,Longford
+17,2027-05-14,19:45,Kerry,Sligo Rovers
+17,2027-05-14,19:45,Limerick,Athlone
+17,2027-05-14,19:45,Wexford,Drogheda
+18,2027-05-21,19:45,Athlone,Wexford
+18,2027-05-21,19:45,Drogheda,Bray
+18,2027-05-21,19:45,Finn Harps,Limerick
+18,2027-05-22,19:30,Longford,Kerry
+18,2027-05-22,19:45,Sligo Rovers,Cobh Ramblers
+19,2027-05-28,19:45,Athlone,Sligo Rovers
+19,2027-05-28,19:45,Cobh Ramblers,Bray
+19,2027-05-28,19:45,Kerry,Drogheda
+19,2027-05-28,19:45,Limerick,Longford
+19,2027-05-28,19:45,Wexford,Finn Harps
+20,2027-06-04,19:45,Bray,Limerick
+20,2027-06-04,19:45,Drogheda,Cobh Ramblers
+20,2027-06-04,19:45,Finn Harps,Kerry
+20,2027-06-04,19:45,Longford,Athlone
+20,2027-06-04,19:45,Sligo Rovers,Wexford
+21,2027-06-18,19:45,Athlone,Kerry
+21,2027-06-18,19:45,Limerick,Drogheda
+21,2027-06-18,19:45,Wexford,Cobh Ramblers
+21,2027-06-19,19:30,Longford,Bray
+21,2027-06-19,19:45,Sligo Rovers,Finn Harps
