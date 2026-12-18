@@ -1,1 +1,975 @@
 match_id,event_id,bookmaker,market,scope,line,selection,selection_index,odds,odds_open
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,first_half,,home,0,2.3,2.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,first_half,,away,1,2.9,2.9
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,first_half,,draw,2,2.9,2.9
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,full_time,,home,0,2.0,2.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,full_time,,away,1,2.8,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,second_half,,home,0,2.25,2.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,second_half,,away,1,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,home_draw_away,second_half,,draw,2,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,draw_no_bet,full_time,,home,0,1.6,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,draw_no_bet,full_time,,away,1,2.2,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,0.5,over,0,1.14,1.12
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,1.5,over,1,1.7,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,2.5,over,2,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,3.5,over,3,6.5,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,0.5,under,4,5.0,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,1.5,under,5,2.05,2.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,2.5,under,6,1.36,1.36
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,first_half,3.5,under,7,1.1,1.11
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,1.5,over,0,1.05,1.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,2.5,over,1,1.2,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,3.5,over,2,1.53,1.53
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,4.5,over,3,2.25,2.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,5.5,over,4,3.5,3.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,1.5,under,5,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,2.5,under,6,4.33,4.33
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,3.5,under,7,2.38,2.38
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,4.5,under,8,1.6,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,full_time,5.5,under,9,1.29,1.29
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,0.5,over,0,1.07,1.07
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,1.5,over,1,1.36,1.36
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,2.5,over,2,2.2,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,3.5,over,3,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,4.5,over,4,7.5,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,0.5,under,5,7.5,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,1.5,under,6,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,2.5,under,7,1.62,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,3.5,under,8,1.22,1.22
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,over_under,second_half,4.5,under,9,1.07,1.07
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,asian_handicap,full_time,0.5,away,0,1.73,1.73
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,asian_handicap,full_time,-0.5,home,1,2.0,2.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,1.0,home,0,1.4,1.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,1.0,away,1,1.73,1.73
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-1.0,home,2,3.1,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-1.0,away,3,4.8,4.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,2.0,home,4,1.15,1.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,2.0,away,5,1.3,1.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-2.0,home,6,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-2.0,away,7,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,3.0,home,8,1.05,1.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,3.0,away,9,1.12,1.12
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-3.0,home,10,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-3.0,away,11,23.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,4.0,home,12,1.01,1.01
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,4.0,away,13,1.04,1.04
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-4.0,home,14,26.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-4.0,away,15,61.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,5.0,home,16,1.0,1.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,5.0,away,17,1.01,1.01
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-5.0,home,18,66.0,66.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-5.0,away,19,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,1.0,,20,5.0,5.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-1.0,,21,4.6,4.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,2.0,,22,8.0,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-2.0,,23,5.8,5.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,3.0,,24,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-3.0,,25,9.5,9.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,4.0,,26,34.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-4.0,,27,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,5.0,,28,71.0,71.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,european_handicap,full_time,-5.0,,29,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,double_chance,full_time,,12,0,1.22,1.22
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,double_chance,full_time,,1X,1,1.4,1.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,double_chance,full_time,,X2,2,1.73,1.73
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,0,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,1,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,2,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,3,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,4,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,5,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,6,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,7,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,8,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,9,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,10,34.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,11,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,12,29.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,13,34.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,14,61.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,15,26.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,16,61.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,17,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,18,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,19,71.0,71.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,20,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,21,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,22,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,23,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,24,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,25,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,26,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,27,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,28,61.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,29,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,30,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,31,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,32,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,33,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,34,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,35,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,36,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,37,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,38,151.0,151.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,39,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,40,23.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,41,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,42,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,43,9.5,9.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,44,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,45,23.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,correct_score,full_time,,,46,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,both_teams_to_score,full_time,,yes,0,1.22,1.22
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,William Hill,both_teams_to_score,full_time,,no,1,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,first_half,,home,0,2.38,2.38
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,first_half,,away,1,3.2,3.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,first_half,,draw,2,2.6,2.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,full_time,,home,0,2.0,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,full_time,,away,1,2.8,2.88
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,full_time,,draw,2,4.1,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,second_half,,home,0,2.25,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,second_half,,away,1,2.8,2.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,home_draw_away,second_half,,draw,2,3.1,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,draw_no_bet,full_time,,home,0,1.6,1.55
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,draw_no_bet,full_time,,away,1,2.2,2.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,0.5,over,0,1.15,1.17
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,1.25,over,1,1.5,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,1.5,over,2,1.73,1.85
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,1.75,over,3,1.95,1.93
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,0.5,under,4,4.5,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,1.25,under,5,2.38,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,1.5,under,6,1.95,1.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,first_half,1.75,under,7,1.73,1.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,2.5,over,0,1.22,1.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,3.5,over,1,1.57,1.77
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,3.75,over,2,1.65,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,4.0,over,3,1.8,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,4.25,over,4,2.0,2.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,4.5,over,5,2.2,2.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,5.5,over,6,3.5,3.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,2.5,under,7,3.8,3.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,3.5,under,8,2.3,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,3.75,under,9,2.05,1.77
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,4.0,under,10,1.87,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,4.25,under,11,1.7,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,4.5,under,12,1.62,1.42
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,full_time,5.5,under,13,1.25,1.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,second_half,2.5,over,0,2.05,2.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,over_under,second_half,2.5,under,1,1.7,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,asian_handicap,full_time,0.5,away,0,1.77,1.77
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,asian_handicap,full_time,-0.5,home,1,1.9,1.91
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,asian_handicap,full_time,0.25,away,2,1.9,1.91
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,asian_handicap,full_time,-0.25,home,3,1.77,1.77
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,european_handicap,full_time,1.0,away,0,1.73,1.77
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,european_handicap,full_time,-1.0,home,1,3.3,3.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,european_handicap,full_time,-1.0,,2,4.2,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,double_chance,full_time,,12,0,1.17,1.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,double_chance,full_time,,1X,1,1.33,1.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,double_chance,full_time,,X2,2,1.73,1.77
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,1/1,0,3.1,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,x/1,1,6.0,5.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,2/1,2,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,1/x,3,12.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,x/x,4,8.0,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,1/2,6,19.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,x/2,7,7.0,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,half_full_time,full_time,,2/2,8,4.75,4.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,0,26.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,1,61.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,2,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,3,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,4,41.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,5,46.0,46.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,6,76.0,71.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,7,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,8,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,9,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,10,101.0,91.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,11,4.5,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,12,5.25,4.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,13,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,14,6.25,5.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,15,9.5,8.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,16,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,17,21.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,18,12.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,19,13.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,first_half,,,20,23.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,0,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,1,11.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,2,17.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,3,13.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,4,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,5,34.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,6,46.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,7,34.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,8,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,9,19.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,10,26.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,11,31.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,12,26.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,13,31.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,14,61.0,56.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,15,26.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,16,71.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,17,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,18,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,19,81.0,91.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,20,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,21,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,22,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,23,41.0,46.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,24,56.0,71.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,25,91.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,26,76.0,91.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,27,101.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,28,61.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,29,67.0,91.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,30,91.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,31,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,32,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,33,17.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,34,10.0,8.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,35,19.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,36,17.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,37,9.0,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,38,9.0,9.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,39,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,40,23.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,full_time,,,41,23.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,0,15.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,1,23.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,2,51.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,3,29.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,4,21.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,5,29.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,6,46.0,46.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,7,41.0,46.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,8,56.0,71.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,9,101.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,10,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,11,67.0,91.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,12,56.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,13,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,14,8.0,6.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,15,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,16,91.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,17,6.5,5.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,18,5.5,5.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,19,7.0,6.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,20,9.5,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,21,7.5,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,22,12.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,23,8.5,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,24,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,correct_score,second_half,,,25,19.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,odd_or_even,first_half,,odd,0,1.93,1.91
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,odd_or_even,first_half,,even,1,1.77,1.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,odd_or_even,full_time,,odd,0,1.85,1.85
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,odd_or_even,full_time,,even,1,1.85,1.85
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,odd_or_even,second_half,,odd,0,1.87,1.87
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,odd_or_even,second_half,,even,1,1.83,1.83
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,both_teams_to_score,first_half,,yes,0,2.45,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,both_teams_to_score,first_half,,no,1,1.45,1.35
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,both_teams_to_score,full_time,,yes,0,1.2,1.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,both_teams_to_score,full_time,,no,1,3.7,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,both_teams_to_score,second_half,,yes,0,1.8,2.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,10bet,both_teams_to_score,second_half,,no,1,1.91,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,home_draw_away,first_half,,home,0,2.38,2.38
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,home_draw_away,first_half,,away,1,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,home_draw_away,first_half,,draw,2,2.88,2.88
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,home_draw_away,full_time,,home,0,1.91,1.91
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,home_draw_away,full_time,,away,1,2.7,2.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,home_draw_away,full_time,,draw,2,3.9,3.9
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,0.5,over,0,1.1,1.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,1.5,over,1,1.62,1.65
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,2.5,over,2,3.1,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,3.5,over,3,6.5,6.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,4.5,over,4,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,0.5,under,5,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,1.5,under,6,2.2,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,2.5,under,7,1.33,1.33
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,3.5,under,8,1.08,1.08
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,first_half,4.5,under,9,1.02,1.02
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,0.5,over,0,1.01,1.01
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,1.5,over,1,1.03,1.03
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,2.5,over,2,1.17,1.17
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,3.5,over,3,1.5,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,4.5,over,4,2.2,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,5.5,over,5,3.5,3.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,0.5,under,6,71.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,1.5,under,7,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,2.5,under,8,4.5,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,3.5,under,9,2.5,2.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,4.5,under,10,1.67,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,over_under,full_time,5.5,under,11,1.29,1.29
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,double_chance,full_time,,12,0,1.2,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,double_chance,full_time,,1X,1,1.4,1.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,double_chance,full_time,,X2,2,1.8,1.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,1/1,0,3.25,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,x/1,1,6.5,6.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,2/1,2,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,x/x,4,8.5,8.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,1/2,6,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,x/2,7,8.5,8.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,half_full_time,full_time,,2/2,8,4.5,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,0,29.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,1,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,2,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,3,41.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,4,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,5,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,6,67.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,7,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,8,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,9,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,10,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,11,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,12,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,13,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,14,6.5,6.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,15,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,16,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,17,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,18,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,19,13.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,first_half,,,20,26.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,0,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,1,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,2,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,3,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,4,19.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,5,34.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,6,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,7,34.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,8,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,9,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,10,29.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,11,34.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,12,29.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,13,34.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,14,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,15,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,16,51.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,17,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,18,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,19,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,20,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,21,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,22,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,23,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,24,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,25,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,26,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,27,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,28,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,29,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,30,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,31,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,32,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,33,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,34,51.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,35,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,36,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,37,126.0,126.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,38,126.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,39,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,40,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,41,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,42,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,43,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,44,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,45,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,46,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,47,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,48,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,49,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,50,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,51,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,52,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,53,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,54,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,55,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,56,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,57,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,58,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,59,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,60,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,61,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,62,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,63,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,64,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,65,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,66,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,67,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,68,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,69,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,70,23.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,71,201.0,201.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,72,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,73,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,74,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,75,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,76,26.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,correct_score,full_time,,,77,23.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,both_teams_to_score,full_time,,yes,0,1.2,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Skybet,both_teams_to_score,full_time,,no,1,4.2,4.33
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,first_half,,home,0,2.45,2.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,first_half,,away,1,3.1,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,first_half,,draw,2,2.75,2.65
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,full_time,,home,0,2.0,2.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,full_time,,away,1,2.85,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,second_half,,home,0,2.25,2.35
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,second_half,,away,1,2.9,2.9
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,home_draw_away,second_half,,draw,2,3.25,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,draw_no_bet,first_half,,home,0,1.65,1.67
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,draw_no_bet,first_half,,away,1,2.1,2.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,draw_no_bet,full_time,,home,0,1.58,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,draw_no_bet,full_time,,away,1,2.2,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,draw_no_bet,second_half,,home,0,1.65,1.67
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,draw_no_bet,second_half,,away,1,2.05,2.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,first_half,1.5,over,0,1.67,1.78
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,first_half,1.5,under,1,2.05,1.93
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,full_time,3.5,over,0,1.6,1.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,full_time,3.5,under,1,2.2,1.98
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,second_half,1.5,over,0,1.48,1.48
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,second_half,2.5,over,1,2.25,2.45
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,second_half,1.5,under,2,2.4,2.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,over_under,second_half,2.5,under,3,1.54,1.48
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,asian_handicap,first_half,0.5,away,0,1.5,1.48
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,asian_handicap,first_half,-0.5,home,1,2.4,2.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,asian_handicap,full_time,0.5,away,0,1.73,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,asian_handicap,full_time,-0.5,home,1,2.0,2.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,double_chance,first_half,,12,0,1.37,1.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,double_chance,first_half,,1X,1,1.29,1.29
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,double_chance,first_half,,X2,2,1.45,1.42
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,double_chance,full_time,,12,0,1.19,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,double_chance,full_time,,1X,1,1.35,1.37
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,double_chance,full_time,,X2,2,1.67,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,1/1,0,3.1,3.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,x/1,1,6.5,6.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,2/1,2,17.0,18.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,x/x,4,8.0,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,1/2,6,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,x/2,7,8.5,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,half_full_time,full_time,,2/2,8,4.75,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,0,5.25,4.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,1,5.5,5.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,2,6.0,6.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,3,6.5,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,4,10.5,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,5,11.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,6,21.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,7,13.0,14.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,first_half,,,8,14.0,14.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,0,14.0,14.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,1,14.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,2,19.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,3,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,4,21.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,5,46.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,6,51.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,7,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,8,26.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,9,23.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,10,31.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,11,36.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,12,31.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,13,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,14,91.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,15,31.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,16,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,17,51.0,56.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,18,181.0,161.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,19,91.0,91.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,20,46.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,21,51.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,22,81.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,23,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,24,71.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,25,91.0,111.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,26,18.0,16.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,27,11.0,9.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,28,21.0,18.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,29,19.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,30,10.5,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,31,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,32,12.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,33,26.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,correct_score,full_time,,,34,29.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,odd_or_even,full_time,,odd,0,1.88,1.88
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,both_teams_to_score,first_half,,yes,0,2.35,2.55
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,both_teams_to_score,first_half,,no,1,1.5,1.45
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,both_teams_to_score,full_time,,yes,0,1.23,1.29
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Unibetuk,both_teams_to_score,full_time,,no,1,3.75,3.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,home_draw_away,first_half,,home,0,2.38,2.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,home_draw_away,first_half,,away,1,3.1,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,home_draw_away,first_half,,draw,2,2.6,2.63
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,home_draw_away,full_time,,home,0,1.95,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,home_draw_away,full_time,,away,1,2.75,2.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,draw_no_bet,full_time,,home,0,1.5,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,draw_no_bet,full_time,,away,1,2.2,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,0.5,over,0,1.1,1.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,1.5,over,1,1.67,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,2.5,over,2,2.88,2.88
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,3.5,over,3,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,4.5,over,4,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,0.5,under,5,4.75,4.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,1.5,under,6,1.9,2.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,2.5,under,7,1.29,1.29
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,3.5,under,8,1.06,1.06
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,first_half,4.5,under,9,1.0,1.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,0.5,over,0,1.0,1.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,1.5,over,1,1.02,1.02
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,2.5,over,2,1.18,1.18
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,3.5,over,3,1.53,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,4.5,over,4,2.2,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,5.5,over,5,3.4,3.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,6.5,over,6,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,7.5,over,7,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,8.5,over,8,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,0.5,under,9,29.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,1.5,under,10,7.0,7.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,2.5,under,11,3.6,3.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,3.5,under,12,2.1,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,4.5,under,13,1.5,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,5.5,under,14,1.2,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,6.5,under,15,1.06,1.06
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,7.5,under,16,1.0,1.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,over_under,full_time,8.5,under,17,1.0,1.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,1.0,home,0,1.33,1.33
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,1.0,away,1,1.7,1.73
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-1.0,home,2,3.1,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-1.0,away,3,4.75,5.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,2.0,home,4,1.11,1.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,2.0,away,5,1.25,1.29
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-2.0,home,6,5.5,5.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-2.0,away,7,8.5,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,3.0,home,8,1.01,1.01
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,3.0,away,9,1.08,1.09
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-3.0,home,10,9.5,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-3.0,away,11,23.0,23.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,1.0,,12,4.75,4.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-1.0,,13,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,2.0,,14,7.0,7.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-2.0,,15,5.25,5.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,3.0,,16,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,european_handicap,full_time,-3.0,,17,7.5,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,double_chance,full_time,,12,0,1.18,1.18
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,double_chance,full_time,,1X,1,1.36,1.36
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,double_chance,full_time,,X2,2,1.73,1.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,1/1,0,3.1,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,x/1,1,5.8,5.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,2/1,2,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,1/x,3,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,x/x,4,7.5,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,2/x,5,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,1/2,6,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,x/2,7,7.5,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,half_full_time,full_time,,2/2,8,4.75,4.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,odd_or_even,full_time,,odd,0,1.8,1.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,odd_or_even,full_time,,even,1,1.8,1.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,both_teams_to_score,full_time,,yes,0,1.2,1.18
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,SpreadEX,both_teams_to_score,full_time,,no,1,3.4,3.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,home_draw_away,first_half,,home,0,2.3,2.29
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,home_draw_away,first_half,,away,1,3.0,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,home_draw_away,first_half,,draw,2,2.63,2.57
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,home_draw_away,full_time,,home,0,1.96,1.86
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,home_draw_away,full_time,,away,1,2.8,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,home_draw_away,full_time,,draw,2,3.8,4.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,draw_no_bet,full_time,,home,0,1.53,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,draw_no_bet,full_time,,away,1,2.14,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,over_under,first_half,1.5,over,0,1.65,1.76
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,over_under,first_half,1.5,under,1,1.95,1.82
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,over_under,full_time,3.5,over,0,1.58,1.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,over_under,full_time,3.5,under,1,2.14,1.89
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,double_chance,full_time,,12,0,1.22,1.18
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,double_chance,full_time,,1X,1,1.32,1.32
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,double_chance,full_time,,X2,2,1.6,1.69
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,1/1,0,2.75,2.83
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,x/1,1,6.0,5.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,2/1,2,19.0,16.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,1/x,3,14.0,14.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,x/x,4,8.0,8.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,2/x,5,14.0,14.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,1/2,6,26.0,20.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,x/2,7,8.0,7.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,half_full_time,full_time,,2/2,8,4.0,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,0,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,1,13.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,2,18.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,3,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,4,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,5,41.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,6,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,7,41.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,8,21.0,20.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,9,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,10,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,11,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,12,31.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,13,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,14,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,15,36.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,16,18.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,17,8.5,9.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,18,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,19,16.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,20,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,21,8.5,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,22,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,23,26.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,correct_score,full_time,,,24,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,odd_or_even,full_time,,odd,0,1.91,1.83
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,7BetUK,odd_or_even,full_time,,even,1,1.8,1.87
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,home_draw_away,first_half,,home,0,2.38,2.38
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,home_draw_away,first_half,,away,1,3.0,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,home_draw_away,first_half,,draw,2,2.8,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,home_draw_away,full_time,,home,0,1.95,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,home_draw_away,full_time,,away,1,2.8,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,0.5,over,0,1.08,1.08
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,1.5,over,1,1.62,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,2.5,over,2,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,3.5,over,3,6.5,6.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,4.5,over,4,15.0,16.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,0.5,under,5,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,1.5,under,6,2.2,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,2.5,under,7,1.33,1.33
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,3.5,under,8,1.08,1.08
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,first_half,4.5,under,9,1.02,1.02
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,0.5,over,0,1.01,1.01
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,1.5,over,1,1.03,1.03
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,2.5,over,2,1.17,1.17
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,3.5,over,3,1.5,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,4.5,over,4,2.15,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,5.5,over,5,3.4,3.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,0.5,under,6,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,1.5,under,7,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,2.5,under,8,4.5,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,3.5,under,9,2.45,2.45
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,4.5,under,10,1.65,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,over_under,full_time,5.5,under,11,1.25,1.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,double_chance,full_time,,12,0,1.17,1.17
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,double_chance,full_time,,1X,1,1.36,1.36
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,double_chance,full_time,,X2,2,1.73,1.73
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,1/1,0,3.1,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,x/1,1,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,2/1,2,14.0,14.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,x/x,4,8.5,8.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,1/2,6,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,x/2,7,8.0,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,half_full_time,full_time,,2/2,8,4.5,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,0,23.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,1,56.0,56.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,2,61.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,3,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,4,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,5,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,6,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,7,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,8,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,9,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,10,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,11,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,12,5.0,5.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,13,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,14,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,15,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,16,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,17,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,18,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,19,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,first_half,,,20,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,0,12.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,1,12.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,2,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,3,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,4,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,5,34.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,6,56.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,7,36.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,8,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,9,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,10,26.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,11,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,12,23.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,13,31.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,14,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,15,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,16,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,17,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,18,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,19,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,20,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,21,76.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,22,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,23,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,24,46.0,46.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,25,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,26,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,27,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,28,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,29,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,30,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,31,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,32,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,33,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,34,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,35,76.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,36,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,37,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,38,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,39,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,40,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,41,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,42,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,43,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,44,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,45,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,46,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,47,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,48,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,49,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,50,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,51,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,52,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,53,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,54,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,55,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,56,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,57,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,58,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,59,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,60,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,61,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,62,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,63,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,64,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,65,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,66,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,67,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,68,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,69,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,70,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,71,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,72,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,73,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,74,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,75,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,76,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,correct_score,full_time,,,77,21.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,both_teams_to_score,full_time,,yes,0,1.2,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Paddy Power,both_teams_to_score,full_time,,no,1,4.2,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,home_draw_away,full_time,,home,0,2.0,2.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,home_draw_away,full_time,,away,1,2.8,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,over_under,full_time,3.5,over,0,1.58,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,over_under,full_time,3.5,under,1,2.18,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,asian_handicap,full_time,0.5,away,0,1.7,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,asian_handicap,full_time,-0.5,home,1,1.95,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,european_handicap,full_time,1.0,away,0,1.7,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,european_handicap,full_time,-1.0,home,1,3.3,3.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,european_handicap,full_time,-1.0,,2,4.4,4.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,double_chance,full_time,,12,0,1.24,1.24
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,double_chance,full_time,,1X,1,1.38,1.38
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,double_chance,full_time,,X2,2,1.7,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,both_teams_to_score,full_time,,yes,0,1.22,1.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetUK,both_teams_to_score,full_time,,no,1,3.55,3.35
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,home_draw_away,full_time,,home,0,1.95,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,home_draw_away,full_time,,away,1,2.75,2.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,over_under,full_time,3.5,over,0,1.57,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,over_under,full_time,3.5,under,1,2.18,2.12
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,asian_handicap,full_time,0.5,away,0,1.7,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,asian_handicap,full_time,-0.5,home,1,1.95,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,european_handicap,full_time,1.0,away,0,1.7,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,european_handicap,full_time,-1.0,home,1,3.3,3.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,european_handicap,full_time,-1.0,,2,4.4,4.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,double_chance,full_time,,12,0,1.24,1.24
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,double_chance,full_time,,1X,1,1.38,1.38
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,double_chance,full_time,,X2,2,1.7,1.7
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,both_teams_to_score,full_time,,yes,0,1.22,1.24
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,BetMGM.uk,both_teams_to_score,full_time,,no,1,3.45,3.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,home_draw_away,first_half,,home,0,2.38,2.38
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,home_draw_away,first_half,,away,1,3.0,3.1
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,home_draw_away,first_half,,draw,2,2.8,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,home_draw_away,full_time,,home,0,1.95,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,home_draw_away,full_time,,away,1,2.8,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,0.5,over,0,1.08,1.08
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,1.5,over,1,1.62,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,2.5,over,2,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,3.5,over,3,6.5,6.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,4.5,over,4,15.0,16.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,5.5,over,5,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,0.5,under,6,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,1.5,under,7,2.2,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,2.5,under,8,1.33,1.33
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,3.5,under,9,1.08,1.08
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,4.5,under,10,1.02,1.02
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,first_half,5.5,under,11,1.0,1.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,0.5,over,0,1.01,1.01
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,1.5,over,1,1.03,1.03
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,2.5,over,2,1.17,1.17
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,3.5,over,3,1.5,1.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,4.5,over,4,2.15,2.15
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,5.5,over,5,3.4,3.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,0.5,under,6,51.0,51.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,1.5,under,7,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,2.5,under,8,4.5,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,3.5,under,9,2.45,2.45
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,4.5,under,10,1.65,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,over_under,full_time,5.5,under,11,1.25,1.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,double_chance,full_time,,12,0,1.17,1.17
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,double_chance,full_time,,1X,1,1.4,1.36
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,double_chance,full_time,,X2,2,1.73,1.73
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,1/1,0,3.1,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,x/1,1,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,2/1,2,14.0,14.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,x/x,4,8.5,8.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,1/2,6,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,x/2,7,8.0,8.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,half_full_time,full_time,,2/2,8,4.5,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,0,23.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,1,56.0,56.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,2,61.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,3,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,4,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,5,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,6,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,7,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,8,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,9,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,10,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,11,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,12,5.0,5.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,13,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,14,6.0,6.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,15,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,16,10.0,10.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,17,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,18,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,19,12.0,12.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,first_half,,,20,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,0,12.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,1,12.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,2,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,3,13.0,13.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,4,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,5,34.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,6,56.0,61.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,7,36.0,34.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,8,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,9,17.0,17.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,10,26.0,29.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,11,36.0,36.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,12,23.0,26.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,13,31.0,31.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,14,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,15,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,16,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,17,41.0,41.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,18,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,19,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,20,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,21,76.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,22,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,23,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,24,46.0,46.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,25,67.0,67.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,26,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,27,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,28,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,29,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,30,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,31,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,32,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,33,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,34,67.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,35,76.0,76.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,36,81.0,81.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,37,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,38,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,39,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,40,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,41,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,42,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,43,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,44,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,45,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,46,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,47,19.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,48,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,49,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,50,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,51,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,52,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,53,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,54,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,55,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,56,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,57,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,58,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,59,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,60,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,61,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,62,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,63,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,64,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,65,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,66,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,67,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,68,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,69,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,70,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,71,101.0,101.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,72,15.0,15.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,73,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,74,9.0,9.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,75,11.0,11.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,76,21.0,21.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,correct_score,full_time,,,77,21.0,19.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,both_teams_to_score,full_time,,yes,0,1.2,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betfair,both_teams_to_score,full_time,,no,1,4.2,4.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,home_draw_away,first_half,,home,0,2.3,2.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,home_draw_away,first_half,,away,1,3.0,3.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,home_draw_away,first_half,,draw,2,2.75,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,home_draw_away,full_time,,home,0,1.95,1.95
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,home_draw_away,full_time,,away,1,2.75,2.75
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,home_draw_away,full_time,,draw,2,4.33,4.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,draw_no_bet,full_time,,home,0,1.57,1.57
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,draw_no_bet,full_time,,away,1,2.2,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,0.5,over,0,1.11,1.11
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,1.5,over,1,1.67,1.62
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,2.5,over,2,3.0,2.8
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,3.5,over,3,6.0,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,0.5,under,4,5.0,5.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,1.5,under,5,2.0,2.05
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,2.5,under,6,1.3,1.33
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,first_half,3.5,under,7,1.08,1.09
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,2.5,over,0,1.2,1.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,3.5,over,1,1.55,1.55
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,4.5,over,2,2.2,2.2
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,5.5,over,3,3.4,3.4
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,6.5,over,4,5.5,5.5
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,2.5,under,5,4.0,4.0
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,3.5,under,6,2.3,2.3
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,4.5,under,7,1.6,1.6
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,5.5,under,8,1.25,1.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,over_under,full_time,6.5,under,9,1.11,1.11
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,both_teams_to_score,full_time,,yes,0,1.22,1.25
+ENG_20261218T1400_bristol-city_vs_cardiff,t46NyIzA,Betway,both_teams_to_score,full_time,,no,1,3.6,3.6

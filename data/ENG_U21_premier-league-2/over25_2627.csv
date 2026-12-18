@@ -1,9 +1,8 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
 15,2026-12-19,15:00,Brentford U21,Crystal Palace U21,ENG_20261219T1400_brentford_vs_crystal-palace,0.6806,,,,yes
 15,2026-12-19,13:00,Liverpool U21,Aston Villa U21,ENG_20261219T1200_liverpool_vs_aston-villa,0.7169,,,,yes
-15,2026-12-18,20:00,West Ham U21,Leeds U21,ENG_20261218T1900_west-ham_vs_leeds,0.7138,,,,yes
-15,2026-12-18,20:00,Stoke City U21,Blackburn U21,ENG_20261218T1900_stoke-city_vs_blackburn,0.6909,,,,yes
-15,2026-12-18,20:00,Southampton U21,Manchester Utd U21,ENG_20261218T1900_southampton_vs_manchester-united,0.8105,,,,yes
-15,2026-12-18,20:00,Burnley U21,Middlesbrough U21,ENG_20261218T1900_burnley_vs_middlesbrough,0.6342,,,,yes
-15,2026-12-18,20:00,Arsenal U21,Manchester City U21,ENG_20261218T1900_arsenal_vs_manchester-city,0.7846,,,,yes
-15,2026-12-18,14:00,Norwich U21,Ipswich U21,ENG_20261218T1300_norwich_vs_ipswich,0.8230,,,,yes
+15,2026-12-18,20:00,West Ham U21,Leeds U21,ENG_20261218T1900_west-ham_vs_leeds,0.7138,1.33,10bet,-0.0507,yes
+15,2026-12-18,20:00,Stoke City U21,Blackburn U21,ENG_20261218T1900_stoke-city_vs_blackburn,0.6909,1.33,10bet,-0.0811,yes
+15,2026-12-18,20:00,Southampton U21,Manchester Utd U21,ENG_20261218T1900_southampton_vs_manchester-united,0.8105,1.33,Betway,+0.0779,yes
+15,2026-12-18,20:00,Burnley U21,Middlesbrough U21,ENG_20261218T1900_burnley_vs_middlesbrough,0.6342,1.40,Betway,-0.1121,yes
+15,2026-12-18,20:00,Arsenal U21,Manchester City U21,ENG_20261218T1900_arsenal_vs_manchester-city,0.7846,1.18,Betway,-0.0741,yes

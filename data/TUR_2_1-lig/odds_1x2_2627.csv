@@ -1,135 +1,159 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Unibetuk,2.25,3.4,2.9,2.2,3.4,3.0
-TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Betfred,2.2,3.1,2.88,2.1,3.25,3.0
-TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,7BetUK,2.14,3.33,2.83,2.1,3.33,2.9
-TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,7BetUK,1.9,3.5,3.25,1.9,3.5,3.25
-TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Unibetuk,2.0,3.5,3.4,2.0,3.5,3.4
-TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Betfred,1.91,3.4,3.3,1.95,3.4,3.2
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Unibetuk,1.95,3.6,3.5,2.2,3.4,3.0
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Coral,1.91,3.4,3.4,1.91,3.4,3.3
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,William Hill,1.91,3.5,3.5,1.95,3.3,3.5
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Ladbrokes,1.91,3.4,3.4,1.91,3.4,3.3
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Betfred,1.9,3.5,3.3,2.1,3.25,3.0
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Betfair,1.87,3.6,3.4,1.9,3.5,3.4
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Skybet,1.83,3.4,3.2,1.85,3.3,3.2
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,Paddy Power,1.87,3.6,3.4,1.9,3.5,3.4
+TUR_20261221T1700_manisa-fk_vs_sariyer,OCi6dG7E,7BetUK,1.85,3.6,3.33,2.1,3.33,2.9
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Betfred,1.83,3.5,3.5,1.95,3.4,3.2
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Ladbrokes,1.85,3.4,3.5,1.95,3.4,3.2
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Paddy Power,1.85,3.5,3.6,1.91,3.5,3.3
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Unibetuk,1.9,3.5,3.75,2.0,3.5,3.4
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,7BetUK,1.8,3.5,3.6,1.9,3.5,3.25
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Skybet,1.8,3.3,3.4,1.91,3.25,3.1
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,William Hill,1.85,3.4,3.6,1.95,3.3,3.75
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Coral,1.85,3.4,3.5,1.95,3.4,3.2
+TUR_20261221T1400_mardin-1969_vs_pendikspor,S8tpkYal,Betfair,1.85,3.5,3.6,1.91,3.5,3.3
 TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Betfred,3.0,3.25,2.1,2.4,3.2,2.5
 TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,bet365,3.1,3.4,2.1,3.1,3.4,2.1
-TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Ladbrokes,2.9,3.4,2.05,2.9,3.4,2.05
-TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,7BetUK,3.0,3.25,2.08,2.5,3.25,2.43
-TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Unibetuk,3.25,3.4,2.1,2.75,3.4,2.3
-TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,SpreadEX,3.0,3.3,2.1,3.0,3.3,2.1
-TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Paddy Power,3.1,3.4,2.05,3.1,3.4,2.05
-TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,William Hill,3.1,3.3,2.15,3.0,3.1,2.25
-TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Skybet,2.9,3.2,2.0,2.9,3.2,2.0
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,BetUK,3.1,3.35,2.08,3.1,3.4,2.08
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,BetMGM.uk,3.05,3.4,2.05,3.05,3.4,2.05
 TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Coral,2.9,3.4,2.05,2.9,3.4,2.05
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Betway,3.0,3.4,2.1,3.0,3.4,2.1
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,William Hill,3.1,3.3,2.15,3.0,3.1,2.25
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Unibetuk,3.25,3.5,2.15,2.75,3.4,2.3
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,SpreadEX,3.0,3.3,2.1,3.0,3.3,2.1
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Ladbrokes,2.9,3.4,2.05,2.9,3.4,2.05
 TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Betfair,3.1,3.4,2.05,3.1,3.4,2.05
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Midnite,3.1,3.3,2.1,3.1,3.3,2.1
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Skybet,3.0,3.3,2.05,2.9,3.2,2.0
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,Paddy Power,3.1,3.4,2.05,3.1,3.4,2.05
+TUR_20261220T1600_muglaspor_vs_keciorengucu,0zfimCU0,7BetUK,3.0,3.25,2.08,2.5,3.25,2.43
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Unibetuk,1.6,3.9,5.25,1.58,3.9,5.25
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Coral,1.57,3.7,4.8,1.57,3.7,4.8
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Betway,1.55,3.8,5.0,1.55,3.8,5.0
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,bet365,1.57,3.6,5.5,1.57,3.6,5.5
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,BetMGM.uk,1.55,3.8,4.9,1.55,3.85,5.0
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,BetUK,1.57,3.75,5.1,1.57,3.8,5.0
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Midnite,1.57,3.75,5.0,1.57,3.75,5.0
 TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,SpreadEX,1.55,3.7,4.75,1.55,3.7,4.75
 TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Ladbrokes,1.57,3.7,4.8,1.57,3.7,4.8
-TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Unibetuk,1.58,3.9,5.25,1.58,3.9,5.25
-TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,William Hill,1.62,3.6,5.0,1.62,3.6,5.0
 TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,7BetUK,1.55,3.67,5.0,1.57,3.67,4.75
-TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Skybet,1.53,3.5,4.5,1.53,3.5,4.5
-TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Coral,1.57,3.7,4.8,1.57,3.7,4.8
-TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,bet365,1.57,3.6,5.5,1.57,3.6,5.5
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,William Hill,1.62,3.6,5.0,1.62,3.6,5.0
+TUR_20261220T1300_igdir-fk_vs_vanspor-fk,ngHvMZV1,Skybet,1.55,3.75,4.8,1.53,3.5,4.5
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,William Hill,2.3,3.2,2.8,2.45,3.3,2.62
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Unibetuk,2.4,3.4,2.8,2.4,3.5,2.6
 TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Ladbrokes,2.25,3.4,2.62,2.25,3.4,2.62
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,7BetUK,2.4,3.0,2.71,2.33,3.33,2.55
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Betfred,2.38,3.2,2.63,2.3,3.3,2.6
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,SpreadEX,2.4,3.0,2.7,2.3,3.4,2.6
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,bet365,2.38,3.3,2.7,2.38,3.3,2.7
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Paddy Power,2.4,3.1,2.7,2.4,3.1,2.7
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,BetMGM.uk,2.3,3.3,2.65,2.3,3.3,2.65
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,BetUK,2.35,3.3,2.7,2.35,3.3,2.7
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,bet365,2.4,3.3,2.63,2.38,3.3,2.7
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Midnite,2.4,3.25,2.7,2.4,3.25,2.7
 TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Coral,2.25,3.4,2.62,2.25,3.4,2.62
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,SpreadEX,2.4,3.0,2.7,2.3,3.4,2.6
 TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Betfair,2.4,3.1,2.7,2.4,3.1,2.7
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Unibetuk,2.38,3.4,2.75,2.4,3.5,2.6
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,William Hill,2.45,3.3,2.62,2.45,3.3,2.62
-TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Skybet,2.3,3.0,2.6,2.3,3.0,2.6
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,bet365,1.8,3.4,4.0,1.8,3.4,4.0
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,BetUK,1.83,3.3,3.85,1.83,3.3,3.9
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,BetMGM.uk,1.83,3.35,3.8,1.8,3.35,3.85
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Ladbrokes,1.83,3.4,3.7,1.8,3.25,4.0
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,7BetUK,1.83,3.25,3.75,1.85,3.4,3.5
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Unibetuk,1.88,3.4,4.0,1.88,3.5,3.75
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,William Hill,1.91,3.2,3.9,1.91,3.3,3.7
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,SpreadEX,1.87,3.2,3.75,1.75,3.3,4.0
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Skybet,1.8,3.25,3.8,1.73,3.2,3.8
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Coral,1.83,3.4,3.7,1.8,3.25,4.0
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Betway,1.88,3.4,3.75,1.88,3.4,3.75
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Midnite,1.83,3.4,3.9,1.83,3.4,3.9
-TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Betfred,1.83,3.25,3.75,1.83,3.5,3.5
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,William Hill,1.08,9.5,29.0,1.1,9.5,19.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Unibetuk,1.08,9.5,23.0,1.1,8.0,21.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Ladbrokes,1.08,9.0,17.0,1.06,10.0,19.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,BetMGM.uk,1.06,9.0,17.0,1.06,9.0,17.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,BetUK,1.07,8.5,20.0,1.07,8.5,19.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,bet365,1.08,9.5,21.0,1.08,9.5,21.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Midnite,1.06,9.5,19.0,1.06,9.5,19.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Coral,1.08,9.0,17.0,1.06,10.0,19.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Betway,1.06,13.0,19.0,1.06,13.0,19.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Betfair,1.05,13.0,20.0,1.04,13.0,21.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Betfred,1.06,9.0,17.0,1.08,8.0,13.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,SpreadEX,1.04,10.0,23.0,1.04,10.0,23.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Paddy Power,1.05,13.0,20.0,1.04,13.0,21.0
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Betway,2.4,3.1,2.75,2.4,3.1,2.75
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Betfred,2.38,3.2,2.63,2.3,3.3,2.6
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,7BetUK,2.4,3.0,2.71,2.33,3.33,2.55
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Paddy Power,2.4,3.1,2.7,2.4,3.1,2.7
+TUR_20261220T1030_istanbulspor-as_vs_sivasspor,Oh1CzZpe,Skybet,2.38,3.1,2.7,2.3,3.0,2.6
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,William Hill,2.05,3.25,3.3,1.91,3.3,3.7
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Midnite,2.0,3.3,3.4,1.83,3.4,3.9
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,BetVictor,2.0,3.4,3.3,2.0,3.4,3.3
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,7BetUK,1.95,3.25,3.33,1.85,3.4,3.5
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Skybet,1.95,3.25,3.3,1.73,3.2,3.8
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,10bet,1.95,3.3,3.45,1.95,3.35,3.4
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Parimatch.uk,2.0,3.4,3.3,2.0,3.4,3.3
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Betway,2.0,3.4,3.25,1.88,3.4,3.75
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Coral,2.0,3.3,3.2,1.8,3.25,4.0
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,BetMGM.uk,1.98,3.3,3.3,1.8,3.35,3.85
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Betfred,2.0,3.2,3.3,1.83,3.5,3.5
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,bet365,1.95,3.3,3.5,1.8,3.4,4.0
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,BetUK,2.0,3.25,3.35,1.83,3.3,3.9
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,SpreadEX,2.0,3.3,3.3,1.75,3.3,4.0
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Ladbrokes,2.0,3.3,3.2,1.8,3.25,4.0
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Unibetuk,2.05,3.4,3.5,1.88,3.5,3.75
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Talksportbet,2.0,3.4,3.3,2.0,3.4,3.3
+TUR_20261219T1600_f-karagumruk_vs_bodrumspor,Ea9QqwO8,Betano.co.uk,2.0,3.4,3.3,2.0,3.4,3.3
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,William Hill,1.07,11.0,26.0,1.1,9.5,19.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Unibetuk,1.07,10.0,29.0,1.1,8.0,21.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Betano.co.uk,1.06,9.5,23.0,1.06,9.5,23.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Ladbrokes,1.06,10.0,19.0,1.06,10.0,19.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,SpreadEX,1.05,11.0,26.0,1.04,10.0,23.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Talksportbet,1.06,9.5,23.0,1.06,9.5,23.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,BetMGM.uk,1.05,9.0,19.0,1.06,9.0,17.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Betfred,1.05,9.0,17.0,1.08,8.0,13.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,bet365,1.06,11.0,26.0,1.08,9.5,21.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,BetUK,1.06,9.0,20.0,1.07,8.5,19.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Betway,1.06,13.0,21.0,1.06,13.0,19.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Coral,1.06,10.0,19.0,1.06,10.0,19.0
 TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Skybet,1.03,11.0,17.0,1.03,10.0,17.0
-TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,7BetUK,1.06,8.0,20.0,1.08,7.5,16.0
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,BetUK,1.44,4.2,6.0,1.44,4.2,6.0
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,BetMGM.uk,1.42,4.3,5.75,1.42,4.3,5.75
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Ladbrokes,1.44,4.2,5.5,1.44,4.0,5.5
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Unibetuk,1.45,4.35,6.5,1.54,4.0,5.5
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,William Hill,1.44,4.2,6.5,1.7,3.7,4.4
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,10bet,1.05,9.0,23.0,1.06,8.5,26.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Parimatch.uk,1.06,9.5,23.0,1.06,9.5,23.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,7BetUK,1.05,8.0,21.0,1.08,7.5,16.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Paddy Power,1.04,13.0,21.0,1.04,13.0,21.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Midnite,1.05,10.0,19.0,1.06,9.5,19.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,Betfair,1.04,14.0,23.0,1.04,13.0,21.0
+TUR_20261219T1300_kayserispor_vs_boluspor,Ieb4xeGr,BetVictor,1.06,9.5,23.0,1.06,9.5,23.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Betway,1.4,4.33,6.0,1.4,4.5,6.0
 TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Coral,1.44,4.2,5.5,1.44,4.0,5.5
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Midnite,1.4,4.33,6.5,1.44,4.2,6.25
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,bet365,1.44,4.0,6.5,1.42,4.0,7.0
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Skybet,1.4,4.2,5.75,1.4,4.0,5.25
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,7BetUK,1.38,4.25,6.33,1.47,4.0,5.33
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Paddy Power,1.36,4.4,6.0,1.4,4.33,6.0
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Betfair,1.36,4.4,6.0,1.4,4.33,6.0
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,SpreadEX,1.36,4.2,6.0,1.4,4.33,6.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,BetMGM.uk,1.42,4.3,5.75,1.42,4.3,5.75
 TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Betfred,1.36,4.2,6.5,1.53,3.75,5.0
-TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Betway,1.4,4.5,6.5,1.4,4.5,6.0
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Coral,1.95,3.5,3.1,2.0,3.25,3.2
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,BetMGM.uk,1.98,3.45,3.2,1.98,3.45,3.2
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,bet365,2.0,3.4,3.3,2.0,3.4,3.3
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,BetUK,2.0,3.4,3.25,2.0,3.4,3.25
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,bet365,1.48,3.9,6.25,1.42,4.0,7.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,BetUK,1.44,4.2,6.0,1.44,4.2,6.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Ladbrokes,1.44,4.2,5.5,1.44,4.0,5.5
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,SpreadEX,1.4,4.33,6.0,1.4,4.33,6.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Talksportbet,1.4,4.33,6.5,1.4,4.33,6.5
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,William Hill,1.44,4.0,6.5,1.7,3.7,4.4
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Unibetuk,1.45,4.35,6.5,1.54,4.0,5.5
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Betano.co.uk,1.4,4.33,6.5,1.4,4.33,6.5
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Midnite,1.4,4.33,6.5,1.44,4.2,6.25
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Betfair,1.4,4.5,6.5,1.4,4.33,6.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Paddy Power,1.36,4.4,6.0,1.4,4.33,6.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,7BetUK,1.44,4.0,5.67,1.47,4.0,5.33
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,BetVictor,1.4,4.33,6.5,1.4,4.33,6.5
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Skybet,1.4,4.2,5.75,1.4,4.0,5.25
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,10bet,1.4,4.2,7.0,1.4,4.2,7.0
+TUR_20261219T1300_erokspor_vs_bandirmaspor,d6aKYCF7,Parimatch.uk,1.4,4.33,6.5,1.4,4.33,6.5
 TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Midnite,2.0,3.4,3.25,2.0,3.4,3.25
 TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Ladbrokes,1.95,3.5,3.1,2.0,3.25,3.2
 TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,William Hill,2.0,3.4,3.4,2.05,3.3,3.3
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,10bet,1.95,3.4,3.35,1.95,3.4,3.35
 TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Unibetuk,2.05,3.5,3.4,2.0,3.5,3.25
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Betfred,2.0,3.3,3.2,1.95,3.4,3.2
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Betfair,2.0,3.4,3.25,2.0,3.4,3.25
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Betway,1.95,3.5,3.3,2.0,3.5,3.1
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Coral,1.95,3.5,3.1,2.0,3.25,3.2
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,bet365,2.0,3.4,3.3,2.0,3.4,3.3
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,BetMGM.uk,1.98,3.45,3.2,1.98,3.45,3.2
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,BetUK,2.0,3.4,3.25,2.0,3.4,3.25
 TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Skybet,2.0,3.3,3.2,1.95,3.2,3.1
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,SpreadEX,1.95,3.3,3.3,2.0,3.3,3.2
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Parimatch.uk,2.0,3.5,3.25,2.0,3.5,3.25
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,7BetUK,1.94,3.4,3.2,2.0,3.33,3.14
 TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Paddy Power,2.0,3.4,3.25,2.0,3.4,3.25
-TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,7BetUK,1.92,3.33,3.33,2.0,3.33,3.14
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,10bet,1.29,5.0,9.0,1.29,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Parimatch.uk,1.29,5.0,8.5,1.29,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betway,1.25,5.5,8.5,1.25,5.5,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Coral,1.3,5.0,7.0,1.28,4.8,7.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,BetMGM.uk,1.27,5.2,7.5,1.27,5.2,8.0
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betfred,1.25,5.0,8.0,1.25,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,BetUK,1.28,5.0,7.9,1.28,5.0,8.0
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,bet365,1.3,5.0,8.0,1.3,5.0,8.0
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Ladbrokes,1.3,5.0,7.0,1.28,4.8,7.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,SpreadEX,1.25,5.25,8.5,1.25,5.25,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Unibetuk,1.3,5.25,9.0,1.27,5.0,9.0
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Talksportbet,1.29,5.0,8.5,1.29,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betano.co.uk,1.29,5.0,8.5,1.29,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,William Hill,1.3,5.0,9.0,1.3,5.0,9.0
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Midnite,1.29,5.0,8.5,1.25,5.25,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betfair,1.22,5.5,9.0,1.25,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,BetVictor,1.29,5.0,8.5,1.29,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,7BetUK,1.23,5.33,8.5,1.25,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Paddy Power,1.22,5.5,9.0,1.25,5.0,8.5
-TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Skybet,1.22,5.25,8.0,1.25,4.75,7.0
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,William Hill,1.83,3.6,3.75,1.85,3.3,4.0
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Coral,1.8,3.4,3.8,1.8,3.4,3.75
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Midnite,1.75,3.6,3.9,1.8,3.5,3.9
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,BetMGM.uk,1.77,3.5,3.85,1.8,3.4,3.85
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,bet365,1.8,3.4,4.1,1.83,3.3,4.0
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,BetUK,1.8,3.45,3.9,1.83,3.3,3.9
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Ladbrokes,1.8,3.4,3.8,1.8,3.4,3.75
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,7BetUK,1.78,3.4,3.8,1.78,3.4,3.8
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Unibetuk,1.84,3.6,4.0,1.8,3.5,4.0
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,10bet,1.77,3.6,3.9,1.77,3.55,3.9
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Betano.co.uk,1.8,3.5,4.0,1.7,3.7,4.2
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,SpreadEX,1.83,3.8,3.8,1.75,3.4,3.8
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Talksportbet,1.8,3.5,4.0,1.7,3.7,4.2
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Betfred,1.73,3.5,3.75,1.73,3.3,4.0
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Betway,1.8,3.8,3.6,1.78,3.6,3.8
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Skybet,1.75,3.6,3.75,1.75,3.3,3.6
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Parimatch.uk,1.8,3.5,4.0,1.7,3.7,4.2
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Paddy Power,1.75,3.7,3.8,1.75,3.5,3.8
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,Betfair,1.75,3.7,3.8,1.75,3.5,3.9
-TUR_20261217T1400_mardin-1969_vs_sariyer,6FTtXvN5,BetVictor,1.8,3.5,4.0,1.7,3.7,4.2
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Betfair,2.0,3.4,3.3,2.0,3.4,3.25
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,BetVictor,2.0,3.5,3.25,2.0,3.5,3.25
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Betano.co.uk,2.0,3.5,3.25,2.0,3.5,3.25
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,SpreadEX,1.95,3.4,3.3,2.0,3.3,3.2
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Talksportbet,2.0,3.5,3.25,2.0,3.5,3.25
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Betfred,2.0,3.3,3.2,1.95,3.4,3.2
+TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,WxeEffxR,Betway,1.95,3.5,3.3,2.0,3.5,3.1
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,BetUK,1.3,4.95,7.4,1.28,5.0,8.0
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,BetMGM.uk,1.3,5.0,7.0,1.27,5.2,8.0
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,bet365,1.3,5.0,7.5,1.3,5.0,8.0
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,7BetUK,1.31,4.5,7.5,1.25,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Paddy Power,1.25,5.0,8.0,1.25,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Skybet,1.25,5.0,7.5,1.25,4.75,7.0
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,10bet,1.3,5.0,7.75,1.29,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Parimatch.uk,1.3,4.8,8.5,1.29,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betfair,1.25,5.0,8.0,1.25,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Midnite,1.29,5.25,8.0,1.25,5.25,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,BetVictor,1.3,4.8,8.5,1.29,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Talksportbet,1.3,4.8,8.5,1.29,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Ladbrokes,1.33,4.8,6.5,1.28,4.8,7.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,SpreadEX,1.3,5.25,8.5,1.25,5.25,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Unibetuk,1.33,5.25,8.0,1.27,5.0,9.0
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,William Hill,1.3,5.0,8.5,1.3,5.0,9.0
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betano.co.uk,1.3,4.8,8.5,1.29,5.0,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Coral,1.33,4.8,6.5,1.28,4.8,7.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betway,1.3,5.25,8.0,1.25,5.5,8.5
+TUR_20261218T1700_bursaspor_vs_umraniyespor,nD7YsHhL,Betfred,1.29,5.0,7.5,1.25,5.0,8.5

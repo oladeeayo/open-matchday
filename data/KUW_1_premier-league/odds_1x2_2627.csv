@@ -1,34 +1,37 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Betano.co.uk,1.29,4.0,6.0,1.25,4.1,6.5
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Betway,1.35,4.5,7.0,1.35,4.75,6.5
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,BetVictor,1.29,4.0,6.0,1.25,4.1,6.5
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,7BetUK,1.32,4.33,7.5,1.4,4.2,6.0
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Talksportbet,1.29,4.0,6.0,1.25,4.1,6.5
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Parimatch.uk,1.29,4.0,6.0,1.25,4.1,6.5
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,10bet,1.33,4.5,8.2,1.3,4.6,8.0
-KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Unibetuk,1.37,4.5,7.5,1.52,4.0,5.5
-KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,10bet,1.2,5.2,13.0,1.2,5.2,13.0
-KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Unibetuk,1.2,5.5,12.0,1.2,5.5,12.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Parimatch.uk,1.3,3.9,5.75,1.25,4.1,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,10bet,1.35,4.33,7.6,1.3,4.6,8.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Skybet,1.36,4.2,6.5,1.36,4.2,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,7BetUK,1.35,4.25,7.0,1.4,4.2,6.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Paddy Power,1.33,4.4,7.0,1.36,4.33,7.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Midnite,1.33,4.5,7.0,1.36,4.33,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,BetVictor,1.3,3.9,5.75,1.25,4.1,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Betfair,1.33,4.4,7.0,1.36,4.33,7.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,William Hill,1.35,4.2,7.0,1.36,4.4,6.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Unibetuk,1.37,4.5,7.0,1.52,4.0,5.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Betano.co.uk,1.3,3.9,5.75,1.25,4.1,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Ladbrokes,1.36,4.5,6.0,1.36,4.5,6.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Talksportbet,1.3,3.9,5.75,1.25,4.1,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,SpreadEX,1.36,4.2,7.0,1.36,4.2,7.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,BetMGM.uk,1.33,4.5,6.5,1.33,4.4,7.0
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Betfred,1.33,4.2,6.5,1.33,4.2,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,BetUK,1.36,4.5,6.8,1.35,4.3,7.1
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Betway,1.38,4.5,7.0,1.35,4.75,6.5
+KUW_20261218T1640_al-kuwait_vs_kazma-sc,Yss73yU8,Coral,1.36,4.5,6.0,1.36,4.5,6.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Unibetuk,1.2,5.75,12.0,1.2,5.5,12.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Midnite,1.2,5.5,11.0,1.2,5.5,11.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,10bet,1.2,5.5,11.0,1.2,5.2,13.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,William Hill,1.2,5.0,13.0,1.2,5.0,13.0
 KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,7BetUK,1.2,5.33,10.0,1.2,5.33,10.0
-KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,BetVictor,1.17,4.4,8.5,1.17,4.4,8.5
-KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Betway,1.2,5.5,11.0,1.22,5.25,11.0
-KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Parimatch.uk,1.17,4.4,8.5,1.17,4.4,8.5
-KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Talksportbet,1.17,4.4,8.5,1.17,4.4,8.5
-KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Betano.co.uk,1.17,4.4,8.5,1.17,4.4,8.5
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Unibetuk,2.6,3.4,2.4,1.93,3.4,3.6
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Midnite,2.45,3.4,2.45,1.73,3.6,4.0
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,William Hill,2.2,3.25,2.7,1.91,3.1,3.4
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,10bet,2.5,3.45,2.45,2.05,3.3,3.2
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Talksportbet,2.4,3.0,2.2,1.87,3.1,2.9
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,SpreadEX,2.45,3.25,2.25,1.62,3.6,4.5
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Betano.co.uk,2.4,3.0,2.2,1.87,3.1,2.9
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Betway,2.5,3.6,2.3,2.1,3.0,3.25
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,BetUK,2.55,3.35,2.35,1.67,3.6,4.33
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,BetMGM.uk,2.55,3.4,2.35,1.64,3.6,4.3
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Paddy Power,2.6,3.4,2.3,1.67,3.6,4.5
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,7BetUK,2.6,3.14,2.4,2.6,3.14,2.4
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Parimatch.uk,2.4,3.0,2.2,1.87,3.1,2.9
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Skybet,2.6,3.3,2.3,1.67,3.5,4.33
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,BetVictor,2.4,3.0,2.2,1.87,3.1,2.9
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Betfair,2.6,3.4,2.3,1.67,3.6,4.5
-KUW_20261217T1545_al-arabi-kuwait_vs_al-salmiya,rHzvtsWp,Betfred,2.38,3.25,2.38,1.67,3.5,3.75
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Betway,1.2,6.0,10.0,1.22,5.25,11.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Skybet,1.17,5.75,9.5,1.17,5.75,9.5
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Parimatch.uk,1.14,4.6,9.0,1.17,4.4,8.5
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,BetVictor,1.14,4.6,9.0,1.17,4.4,8.5
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Paddy Power,1.17,6.0,11.0,1.17,6.0,11.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Betfair,1.17,6.0,11.0,1.17,6.0,11.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Betano.co.uk,1.14,4.6,9.0,1.17,4.4,8.5
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Talksportbet,1.14,4.6,9.0,1.17,4.4,8.5
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,SpreadEX,1.18,5.8,10.0,1.18,5.8,10.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,BetUK,1.18,5.6,10.5,1.18,5.4,12.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,BetMGM.uk,1.18,5.75,10.0,1.17,5.6,11.0
+KUW_20261218T1425_al-qadisiya_vs_al-sahel,lK8PuQ2b,Betfred,1.18,5.5,11.0,1.18,5.5,11.0

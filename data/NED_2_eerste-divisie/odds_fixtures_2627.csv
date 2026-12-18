@@ -1,11 +1,11 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-20,2026-12-19,20:00,Almere City,Vitesse,NED_20261219T1900_almere-city_vs_vitesse,l8nPwRnA,2026-12-19T19:00:00Z,20,1.62,4.4,4.8,1.5,1.45,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-19,16:30,VVV-Venlo,Jong FC Utrecht,NED_20261219T1530_venlo_vs_jong-utrecht,AsNjs0g2,2026-12-19T15:30:00Z,20,1.67,4.5,4.35,1.35,1.33,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,RKC Waalwijk,Jong Ajax,NED_20261218T1900_waalwijk_vs_jong-ajax,xUOrqMOk,2026-12-18T19:00:00Z,20,1.5,5.1,5.5,1.4,1.3,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,NAC Breda,Roda JC Kerkrade,NED_20261218T1900_nac-breda_vs_roda,6oYClr1S,2026-12-18T19:00:00Z,20,1.54,4.75,5.7,1.62,1.52,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,MVV Maastricht,TOP Oss,NED_20261218T1900_maastricht_vs_top-oss,bLU4j4WF,2026-12-18T19:00:00Z,20,2.05,3.7,3.5,1.67,1.75,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,Jong PSV,FC Eindhoven,NED_20261218T1900_jong-psv_vs_eindhoven-fc,GvAx53o9,2026-12-18T19:00:00Z,20,1.98,4.1,3.3,1.4,1.42,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,Helmond Sport,Jong AZ,NED_20261218T1900_helmond-sport_vs_jong-az-alkmaar,Q7WdhQ13,2026-12-18T19:00:00Z,20,2.4,4.2,2.55,1.36,1.4,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,FC Volendam,FC Emmen,NED_20261218T1900_fc-volendam_vs_fc-emmen,0UvBUM9d,2026-12-18T19:00:00Z,20,1.98,4.1,3.3,1.36,1.37,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,FC Dordrecht,FC Den Bosch,NED_20261218T1900_dordrecht_vs_den-bosch,h4y3Wrup,2026-12-18T19:00:00Z,20,2.6,3.8,2.5,1.4,1.5,Unibetuk,2026-12-17T05:20:30Z
-20,2026-12-18,20:00,De Graafschap,Heracles Almelo,NED_20261218T1900_de-graafschap_vs_heracles,dYkXy5HM,2026-12-18T19:00:00Z,20,4.1,4.5,1.7,1.4,1.37,Unibetuk,2026-12-17T05:20:30Z
+20,2026-12-19,20:00,Almere City,Vitesse,NED_20261219T1900_almere-city_vs_vitesse,l8nPwRnA,2026-12-19T19:00:00Z,20,1.62,4.4,4.8,1.5,1.45,Unibetuk,2026-12-18T04:47:31Z
+20,2026-12-19,16:30,VVV-Venlo,Jong FC Utrecht,NED_20261219T1530_venlo_vs_jong-utrecht,AsNjs0g2,2026-12-19T15:30:00Z,20,1.67,4.5,4.35,1.35,1.33,Unibetuk,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,RKC Waalwijk,Jong Ajax,NED_20261218T1900_waalwijk_vs_jong-ajax,xUOrqMOk,2026-12-18T19:00:00Z,20,1.54,5.0,5.0,1.44,1.34,Unibetuk,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,NAC Breda,Roda JC Kerkrade,NED_20261218T1900_nac-breda_vs_roda,6oYClr1S,2026-12-18T19:00:00Z,20,1.53,4.5,5.9,1.7,1.6,bet365,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,MVV Maastricht,TOP Oss,NED_20261218T1900_maastricht_vs_top-oss,bLU4j4WF,2026-12-18T19:00:00Z,20,2.15,3.7,3.2,1.65,1.73,bet365,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,Jong PSV,FC Eindhoven,NED_20261218T1900_jong-psv_vs_eindhoven-fc,GvAx53o9,2026-12-18T19:00:00Z,20,2.02,4.1,3.25,1.4,1.42,Unibetuk,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,Helmond Sport,Jong AZ,NED_20261218T1900_helmond-sport_vs_jong-az-alkmaar,Q7WdhQ13,2026-12-18T19:00:00Z,20,2.25,4.0,2.75,1.4,1.4,Unibetuk,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,FC Volendam,FC Emmen,NED_20261218T1900_fc-volendam_vs_fc-emmen,0UvBUM9d,2026-12-18T19:00:00Z,20,1.9,4.33,3.5,1.36,1.35,Unibetuk,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,FC Dordrecht,FC Den Bosch,NED_20261218T1900_dordrecht_vs_den-bosch,h4y3Wrup,2026-12-18T19:00:00Z,20,2.55,3.8,2.52,1.4,1.5,Unibetuk,2026-12-18T04:47:31Z
+20,2026-12-18,20:00,De Graafschap,Heracles Almelo,NED_20261218T1900_de-graafschap_vs_heracles,dYkXy5HM,2026-12-18T19:00:00Z,20,4.0,4.5,1.73,1.4,1.37,Unibetuk,2026-12-18T04:47:31Z

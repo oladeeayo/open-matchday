@@ -1,13 +1,41 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-WAL_20261219T1430_porthmadog_vs_gresford,fyOlSqKP,7BetUK,1.32,5.33,5.75,1.32,5.33,5.75
-WAL_20261219T1400_rhyl_vs_llanuwchllyn,2sy34tSI,7BetUK,1.85,4.0,3.0,1.85,4.0,3.0
-WAL_20261219T1400_denbigh_vs_guilsfield,fHXf62c6,7BetUK,2.3,4.0,2.3,2.3,4.0,2.3
-WAL_20261219T1400_bala_vs_penrhyncoch,niUn8OSg,7BetUK,1.07,7.5,19.0,1.07,7.5,19.0
-WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,7BetUK,4.5,4.33,1.5,4.5,4.33,1.5
-WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,Betway,5.0,4.33,1.48,5.0,4.33,1.48
-WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,7BetUK,1.8,3.8,3.33,1.8,3.8,3.33
-WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,Betway,1.8,3.8,3.5,1.8,3.8,3.5
-WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,7BetUK,2.45,4.0,2.17,2.45,4.0,2.17
-WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,Betway,2.5,3.8,2.2,2.5,3.8,2.2
-WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,7BetUK,1.5,4.5,4.33,1.5,4.5,4.33
-WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,Betway,1.48,4.5,4.75,1.48,4.5,4.75
+WAL_20261219T1430_porthmadog_vs_gresford,fyOlSqKP,SpreadEX,1.33,5.25,5.8,1.33,5.25,5.8
+WAL_20261219T1430_porthmadog_vs_gresford,fyOlSqKP,Betway,1.25,5.75,8.0,1.25,5.75,8.0
+WAL_20261219T1430_porthmadog_vs_gresford,fyOlSqKP,7BetUK,1.29,5.0,7.0,1.32,5.33,5.75
+WAL_20261219T1400_rhyl_vs_llanuwchllyn,2sy34tSI,7BetUK,1.83,3.75,3.25,1.85,4.0,3.0
+WAL_20261219T1400_rhyl_vs_llanuwchllyn,2sy34tSI,Betway,1.88,3.8,3.1,1.88,3.8,3.1
+WAL_20261219T1400_rhyl_vs_llanuwchllyn,2sy34tSI,SpreadEX,1.85,3.9,3.1,1.85,3.9,3.1
+WAL_20261219T1400_denbigh_vs_guilsfield,fHXf62c6,7BetUK,2.4,3.67,2.33,2.3,4.0,2.3
+WAL_20261219T1400_denbigh_vs_guilsfield,fHXf62c6,Betway,2.4,3.8,2.3,2.4,3.8,2.3
+WAL_20261219T1400_denbigh_vs_guilsfield,fHXf62c6,SpreadEX,2.3,4.0,2.3,2.3,4.0,2.3
+WAL_20261219T1400_bala_vs_penrhyncoch,niUn8OSg,7BetUK,1.04,8.5,26.0,1.07,7.5,19.0
+WAL_20261219T1400_bala_vs_penrhyncoch,niUn8OSg,Betway,1.06,12.0,21.0,1.06,12.0,21.0
+WAL_20261219T1400_bala_vs_penrhyncoch,niUn8OSg,SpreadEX,1.11,7.5,12.0,1.11,7.5,12.0
+WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,7BetUK,4.75,3.8,1.55,4.5,4.33,1.5
+WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,Betway,4.5,4.2,1.55,5.0,4.33,1.48
+WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,Paddy Power,4.5,4.0,1.5,5.0,4.33,1.4
+WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,SpreadEX,4.6,4.0,1.55,4.6,4.0,1.55
+WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,Skybet,4.33,3.8,1.5,4.75,4.0,1.44
+WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,Betfair,4.75,4.2,1.5,5.0,4.5,1.44
+WAL_20261218T1945_ruthin-town_vs_brickfield-rangers,EwWvApbs,Betfred,4.5,3.75,1.5,5.0,4.0,1.44
+WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,7BetUK,1.71,3.67,3.8,1.8,3.8,3.33
+WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,Skybet,1.67,3.6,3.75,1.75,3.5,3.4
+WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,Betfair,1.67,3.8,4.0,1.75,3.8,3.6
+WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,SpreadEX,1.67,3.8,4.0,1.67,3.8,4.0
+WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,Betway,1.67,3.8,4.0,1.8,3.8,3.5
+WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,Paddy Power,1.65,3.75,3.8,1.73,3.7,3.5
+WAL_20261218T1945_newtown_vs_mold-alexandra,pOu9F6zK,Betfred,1.67,3.6,3.75,1.73,3.75,3.3
+WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,Betfred,2.5,3.6,2.1,2.5,3.75,2.1
+WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,SpreadEX,2.63,3.75,2.1,2.63,3.75,2.1
+WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,7BetUK,2.57,3.6,2.2,2.45,4.0,2.17
+WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,Betway,2.63,4.0,2.15,2.5,3.8,2.2
+WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,Paddy Power,2.6,3.7,2.1,2.6,3.7,2.1
+WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,Betfair,2.63,3.8,2.15,2.63,3.8,2.15
+WAL_20261218T1945_buckley_vs_caersws-fc,Gl1P7fHD,Skybet,2.5,3.5,2.1,2.5,3.5,2.1
+WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,7BetUK,1.43,4.33,5.33,1.5,4.5,4.33
+WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,SpreadEX,1.4,4.75,5.25,1.4,4.75,5.25
+WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,Betway,1.43,5.0,5.25,1.48,4.5,4.75
+WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,Paddy Power,1.36,4.75,5.0,1.36,4.75,5.0
+WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,Betfred,1.36,4.6,5.5,1.44,4.33,4.33
+WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,Skybet,1.4,4.33,4.8,1.4,4.33,4.8
+WAL_20261218T1945_bangor-1876_vs_holyhead,ry3H9Gn1,Betfair,1.4,4.75,5.5,1.4,4.75,5.5
