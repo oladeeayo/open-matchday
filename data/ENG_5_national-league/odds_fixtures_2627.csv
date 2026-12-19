@@ -1,13 +1,24 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-18,2026-12-20,17:00,Carlisle United,Aldershot Town,ENG_20261220T1600_carlisle_vs_aldershot,zF9nktlg,2026-12-20T16:00:00Z,19,1.25,6.5,9.5,1.87,1.4,bet365,2026-12-18T04:47:31Z
-18,2026-12-20,15:00,Wealdstone,Barrow,ENG_20261220T1400_wealdstone_vs_barrow,GhB2obmI,2026-12-20T14:00:00Z,19,3.2,3.5,2.15,1.62,1.73,bet365,2026-12-18T04:47:31Z
-18,2026-12-20,13:00,FC Halifax Town,Solihull Moors,ENG_20261220T1200_halifax_vs_solihull-moors,ruDfmKI5,2026-12-20T12:00:00Z,19,1.67,4.2,4.5,1.57,1.54,Unibetuk,2026-12-18T04:47:31Z
-18,2026-12-19,20:45,Tamworth,Hartlepool United,ENG_20261219T1945_tamworth_vs_hartlepool,KUDNYK3C,2026-12-19T19:45:00Z,20,2.7,3.5,2.45,1.57,1.67,bet365,2026-12-18T04:47:31Z
-18,2026-12-19,18:30,Worthing,Gateshead,ENG_20261219T1730_worthing-fc_vs_gateshead,Sl6vi2Jt,2026-12-19T17:30:00Z,20,1.42,5.0,6.0,1.62,1.42,Unibetuk,2026-12-18T04:47:31Z
-18,2026-12-19,18:30,Forest Green Rovers,Scunthorpe United,ENG_20261219T1730_forest-green_vs_scunthorpe,YipzeBKE,2026-12-19T17:30:00Z,20,1.75,4.1,4.0,1.48,1.44,bet365,2026-12-18T04:47:31Z
-18,2026-12-19,18:30,Altrincham,Boreham Wood,ENG_20261219T1730_altrincham_vs_boreham-wood,fsatZTce,2026-12-19T17:30:00Z,20,4.2,4.4,1.68,1.42,1.37,Unibetuk,2026-12-18T04:47:31Z
-18,2026-12-19,13:30,Woking,Eastleigh,ENG_20261219T1230_woking_vs_eastleigh,CxWUWbYO,2026-12-19T12:30:00Z,20,1.95,3.5,4.33,1.7,1.8,bet365,2026-12-18T04:47:31Z
-18,2026-12-19,13:30,Sutton United,Kidderminster Harriers,ENG_20261219T1230_sutton_vs_kidderminster,C4AFzsZa,2026-12-19T12:30:00Z,20,2.05,3.4,3.6,1.95,2.1,Betfair,2026-12-18T04:47:31Z
-18,2026-12-19,13:30,AFC Hornchurch,Harrogate Town,ENG_20261219T1230_hornchurch_vs_harrogate,viC7x34m,2026-12-19T12:30:00Z,20,4.33,3.75,1.78,1.8,1.85,bet365,2026-12-18T04:47:31Z
-18,2026-12-19,13:30,Boston United,Yeovil Town,ENG_20261219T1230_boston-united_vs_yeovil,SfclX7S7,2026-12-19T12:30:00Z,20,2.5,3.5,2.6,1.55,1.62,bet365,2026-12-18T04:47:31Z
-18,2026-12-18,20:45,AFC Fylde,Southend United,ENG_20261218T1945_afc-fylde_vs_southend,nHeYzjTr,2026-12-18T19:45:00Z,20,3.0,4.0,2.05,1.33,1.35,Unibetuk,2026-12-18T04:47:31Z
+19,2026-12-26,16:00,Yeovil Town,Sutton United,ENG_20261226T1500_yeovil_vs_sutton,tdCxD4cc,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Southend United,AFC Hornchurch,ENG_20261226T1500_southend_vs_hornchurch,l2Pjk15j,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Solihull Moors,Tamworth,ENG_20261226T1500_solihull-moors_vs_tamworth,IJYKfNsT,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Scunthorpe United,Altrincham,ENG_20261226T1500_scunthorpe_vs_altrincham,phLDdqDG,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Kidderminster Harriers,Forest Green Rovers,ENG_20261226T1500_kidderminster_vs_forest-green,CvN5b5r4,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Hartlepool United,Boston United,ENG_20261226T1500_hartlepool_vs_boston-united,4EJc0RDi,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Harrogate Town,FC Halifax Town,ENG_20261226T1500_harrogate_vs_halifax,zuuEhFfo,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Gateshead,Carlisle United,ENG_20261226T1500_gateshead_vs_carlisle,v9grbyXN,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Boreham Wood,Wealdstone,ENG_20261226T1500_boreham-wood_vs_wealdstone,QomS1JXb,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,16:00,Barrow,AFC Fylde,ENG_20261226T1500_barrow_vs_afc-fylde,hYlK3u3n,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,13:30,Eastleigh,Worthing,ENG_20261226T1230_eastleigh_vs_worthing-fc,YBjz0c2B,2026-12-26T12:30:00Z,0,,,,,,,2026-12-19T04:41:39Z
+19,2026-12-26,13:30,Aldershot Town,Woking,ENG_20261226T1230_aldershot_vs_woking,299AqxIU,2026-12-26T12:30:00Z,0,,,,,,,2026-12-19T04:41:39Z
+18,2026-12-20,17:00,Carlisle United,Aldershot Town,ENG_20261220T1600_carlisle_vs_aldershot,zF9nktlg,2026-12-20T16:00:00Z,20,1.25,6.5,9.5,1.8,1.4,bet365,2026-12-19T04:41:39Z
+18,2026-12-20,15:00,Wealdstone,Barrow,ENG_20261220T1400_wealdstone_vs_barrow,GhB2obmI,2026-12-20T14:00:00Z,20,3.2,3.5,2.15,1.62,1.73,bet365,2026-12-19T04:41:39Z
+18,2026-12-20,13:00,FC Halifax Town,Solihull Moors,ENG_20261220T1200_halifax_vs_solihull-moors,ruDfmKI5,2026-12-20T12:00:00Z,20,1.69,4.2,4.5,1.57,1.54,Unibetuk,2026-12-19T04:41:39Z
+18,2026-12-19,20:45,Tamworth,Hartlepool United,ENG_20261219T1945_tamworth_vs_hartlepool,KUDNYK3C,2026-12-19T19:45:00Z,20,2.75,3.5,2.38,1.57,1.67,bet365,2026-12-19T04:41:39Z
+18,2026-12-19,18:30,Worthing,Gateshead,ENG_20261219T1730_worthing-fc_vs_gateshead,Sl6vi2Jt,2026-12-19T17:30:00Z,20,1.43,4.75,6.0,1.62,1.45,Unibetuk,2026-12-19T04:41:39Z
+18,2026-12-19,18:30,Forest Green Rovers,Scunthorpe United,ENG_20261219T1730_forest-green_vs_scunthorpe,YipzeBKE,2026-12-19T17:30:00Z,20,1.65,4.33,4.33,1.5,1.42,Unibetuk,2026-12-19T04:41:39Z
+18,2026-12-19,18:30,Altrincham,Boreham Wood,ENG_20261219T1730_altrincham_vs_boreham-wood,fsatZTce,2026-12-19T17:30:00Z,20,4.2,4.33,1.68,1.4,1.37,Unibetuk,2026-12-19T04:41:39Z
+18,2026-12-19,13:30,Woking,Eastleigh,ENG_20261219T1230_woking_vs_eastleigh,CxWUWbYO,2026-12-19T12:30:00Z,20,1.91,3.6,4.2,1.62,1.67,bet365,2026-12-19T04:41:39Z
+18,2026-12-19,13:30,Sutton United,Kidderminster Harriers,ENG_20261219T1230_sutton_vs_kidderminster,C4AFzsZa,2026-12-19T12:30:00Z,20,1.85,3.5,4.0,1.95,2.1,bet365,2026-12-19T04:41:39Z
+18,2026-12-19,13:30,AFC Hornchurch,Harrogate Town,ENG_20261219T1230_hornchurch_vs_harrogate,viC7x34m,2026-12-19T12:30:00Z,20,3.8,3.4,2.05,1.75,1.85,bet365,2026-12-19T04:41:39Z
+18,2026-12-19,13:30,Boston United,Yeovil Town,ENG_20261219T1230_boston-united_vs_yeovil,SfclX7S7,2026-12-19T12:30:00Z,20,2.63,3.7,2.45,1.53,1.62,bet365,2026-12-19T04:41:39Z

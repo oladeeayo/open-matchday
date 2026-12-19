@@ -1,41 +1,33 @@
 gw,date,time,home,away
-20,2026-12-18,20:00,De Graafschap,Heracles Almelo
-20,2026-12-18,20:00,FC Dordrecht,FC Den Bosch
-20,2026-12-18,20:00,FC Volendam,FC Emmen
-20,2026-12-18,20:00,Helmond Sport,Jong AZ
-20,2026-12-18,20:00,Jong PSV,FC Eindhoven
-20,2026-12-18,20:00,MVV Maastricht,TOP Oss
-20,2026-12-18,20:00,NAC Breda,Roda JC Kerkrade
-20,2026-12-18,20:00,RKC Waalwijk,Jong Ajax
 20,2026-12-19,16:30,VVV-Venlo,Jong FC Utrecht
 20,2026-12-19,20:00,Almere City,Vitesse
 21,2027-01-08,20:00,FC Den Bosch,De Graafschap
 21,2027-01-08,20:00,FC Eindhoven,Jong AZ
 21,2027-01-08,20:00,FC Volendam,Helmond Sport
+21,2027-01-08,20:00,Jong PSV,Almere City
 21,2027-01-08,20:00,Roda JC Kerkrade,VVV-Venlo
 21,2027-01-09,16:30,FC Emmen,RKC Waalwijk
 21,2027-01-10,12:15,Heracles Almelo,NAC Breda
 21,2027-01-10,16:45,TOP Oss,Vitesse
 22,2027-01-11,20:00,Jong Ajax,FC Dordrecht
 22,2027-01-11,20:00,Jong FC Utrecht,MVV Maastricht
-22,2027-01-11,20:00,Jong PSV,Almere City
-22,2027-01-15,20:00,De Graafschap,FC Eindhoven
 22,2027-01-15,20:00,FC Dordrecht,Jong FC Utrecht
 22,2027-01-15,20:00,Helmond Sport,TOP Oss
 22,2027-01-15,20:00,MVV Maastricht,FC Den Bosch
-22,2027-01-15,20:00,NAC Breda,Jong PSV
 22,2027-01-15,20:00,RKC Waalwijk,Roda JC Kerkrade
 22,2027-01-15,20:00,VVV-Venlo,FC Volendam
 22,2027-01-15,20:00,Vitesse,Jong Ajax
 22,2027-01-16,16:30,Almere City,FC Emmen
+22,2027-01-16,18:45,De Graafschap,FC Eindhoven
 23,2027-01-18,20:00,Jong AZ,Heracles Almelo
+23,2027-01-18,20:00,NAC Breda,Jong PSV
 23,2027-01-22,20:00,FC Eindhoven,Almere City
 23,2027-01-22,20:00,FC Emmen,NAC Breda
 23,2027-01-22,20:00,Heracles Almelo,Helmond Sport
 23,2027-01-22,20:00,Roda JC Kerkrade,FC Dordrecht
 23,2027-01-22,20:00,TOP Oss,VVV-Venlo
 23,2027-01-22,20:00,Vitesse,MVV Maastricht
-23,2027-01-23,16:30,FC Den Bosch,RKC Waalwijk
+23,2027-01-23,18:45,FC Den Bosch,RKC Waalwijk
 24,2027-01-25,20:00,Jong AZ,Jong PSV
 24,2027-01-25,20:00,Jong Ajax,FC Volendam
 24,2027-01-25,20:00,Jong FC Utrecht,De Graafschap
@@ -49,7 +41,7 @@ gw,date,time,home,away
 24,2027-01-29,20:00,VVV-Venlo,FC Dordrecht
 24,2027-01-30,16:30,Roda JC Kerkrade,Heracles Almelo
 25,2027-02-01,20:00,Jong PSV,Vitesse
-25,2027-02-05,20:00,FC Den Bosch,Jong PSV
+25,2027-02-04,18:45,FC Den Bosch,Jong PSV
 25,2027-02-05,20:00,FC Dordrecht,MVV Maastricht
 25,2027-02-05,20:00,FC Volendam,Almere City
 25,2027-02-05,20:00,Helmond Sport,FC Emmen

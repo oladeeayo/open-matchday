@@ -1,7 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-3,2026-08-22,11:00,Leixoes,Leiria,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-22,14:00,Vizela,Amarante,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-22,18:00,Lusitania FC,Torreense,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-23,11:00,Chaves,AFS,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-23,14:00,Penafiel,Sporting CP B,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-24,18:00,SC Farense,Felgueiras,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -104,3 +101,4 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 14,2026-12-14,19:00,Benfica B,Vizela,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-14,19:45,Felgueiras,Torreense,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-15,16:30,Chaves,FC Porto B,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-18,21:15,Academica,AFS,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway

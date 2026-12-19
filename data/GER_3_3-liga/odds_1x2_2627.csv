@@ -1,161 +1,141 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,7BetUK,1.45,4.5,4.75,1.5,4.33,4.5
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Paddy Power,1.5,4.5,4.75,1.5,4.5,4.5
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Betfred,1.5,4.33,4.6,1.5,4.33,4.6
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Ladbrokes,1.5,4.33,4.6,1.55,4.2,4.33
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,BetVictor,1.4,3.8,4.33,1.45,3.75,4.1
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Betfair,1.47,4.6,5.0,1.5,4.5,4.6
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,SpreadEX,1.47,4.6,5.0,1.47,4.4,4.75
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Midnite,1.5,4.5,5.0,1.5,4.5,5.0
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Parimatch.uk,1.4,3.8,4.33,1.45,3.75,4.1
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,10bet,1.49,4.65,5.5,1.54,4.7,4.85
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Skybet,1.44,4.33,4.8,1.5,4.0,4.2
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,7BetUK,1.48,4.25,4.75,1.5,4.33,4.5
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Paddy Power,1.44,4.5,5.0,1.5,4.5,4.5
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Betfred,1.44,4.33,5.0,1.5,4.33,4.6
 GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,bet365,1.48,4.2,5.0,1.53,4.2,4.5
 GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,BetUK,1.5,4.45,4.95,1.5,4.5,4.8
 GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,BetMGM.uk,1.48,4.5,4.8,1.48,4.5,4.8
 GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Coral,1.5,4.33,4.6,1.55,4.2,4.33
 GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Betway,1.48,4.75,5.0,1.48,4.5,4.75
 GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Unibetuk,1.5,4.5,5.0,1.52,4.5,4.75
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,William Hill,1.5,4.2,4.8,1.55,4.2,4.5
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Betano.co.uk,1.44,3.75,4.33,1.45,3.75,4.1
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Talksportbet,1.44,3.75,4.33,1.45,3.75,4.1
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Ladbrokes,1.5,4.33,4.6,1.55,4.2,4.33
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Betfair,1.47,4.5,4.75,1.5,4.5,4.6
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,BetVictor,1.44,3.75,4.33,1.45,3.75,4.1
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,SpreadEX,1.47,4.4,4.75,1.47,4.4,4.75
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Midnite,1.5,4.5,5.0,1.5,4.5,5.0
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,10bet,1.51,4.6,5.2,1.54,4.7,4.85
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Parimatch.uk,1.44,3.75,4.33,1.45,3.75,4.1
-GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Skybet,1.5,4.33,4.6,1.5,4.0,4.2
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,10bet,2.42,3.75,2.58,2.22,3.95,2.74
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,William Hill,2.4,3.4,2.45,2.25,3.5,2.62
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Unibetuk,2.45,3.75,2.5,2.2,3.75,2.7
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Ladbrokes,2.37,3.6,2.4,2.15,3.5,2.7
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,7BetUK,2.36,3.5,2.43,2.13,3.67,2.67
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,BetMGM.uk,2.35,3.7,2.4,2.38,3.7,2.4
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,bet365,2.38,3.6,2.4,2.25,3.6,2.55
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,BetUK,2.4,3.65,2.45,2.4,3.6,2.45
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Midnite,2.38,3.75,2.45,2.38,3.75,2.45
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Betano.co.uk,1.4,3.8,4.33,1.45,3.75,4.1
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,William Hill,1.44,4.33,5.0,1.55,4.2,4.5
+GER_20261220T1530_verl_vs_tsv-havelse,OrtmEBz9,Talksportbet,1.4,3.8,4.33,1.45,3.75,4.1
 GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Coral,2.37,3.6,2.4,2.15,3.5,2.7
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Paddy Power,2.3,3.7,2.5,2.3,3.7,2.5
 GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Parimatch.uk,2.2,3.3,2.25,2.05,3.4,2.4
 GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Skybet,2.3,3.5,2.45,2.25,3.4,2.4
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,10bet,2.42,3.75,2.58,2.22,3.95,2.74
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Paddy Power,2.3,3.7,2.5,2.3,3.7,2.5
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,7BetUK,2.36,3.6,2.38,2.13,3.67,2.67
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Midnite,2.38,3.75,2.45,2.38,3.75,2.45
 GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,BetVictor,2.2,3.3,2.25,2.05,3.4,2.4
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Talksportbet,2.2,3.3,2.25,2.05,3.4,2.4
 GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Betfair,2.3,3.7,2.5,2.3,3.7,2.5
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,SpreadEX,2.3,3.5,2.45,2.4,3.5,2.45
 GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Betano.co.uk,2.2,3.3,2.25,2.05,3.4,2.4
-GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Betway,2.4,3.6,2.5,2.4,3.6,2.4
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Unibetuk,2.45,3.75,2.5,2.2,3.75,2.7
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,William Hill,2.4,3.4,2.45,2.25,3.5,2.62
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Ladbrokes,2.37,3.6,2.4,2.15,3.5,2.7
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Talksportbet,2.2,3.3,2.25,2.05,3.4,2.4
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,SpreadEX,2.4,3.6,2.5,2.4,3.5,2.45
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,BetMGM.uk,2.38,3.65,2.4,2.38,3.7,2.4
 GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Betfred,2.38,3.6,2.4,2.1,3.75,2.63
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,William Hill,2.5,3.3,2.4,2.62,3.3,2.25
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,10bet,2.52,3.65,2.52,2.76,3.7,2.28
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Unibetuk,2.5,3.6,2.5,2.65,3.6,2.3
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,7BetUK,2.4,3.5,2.4,2.63,3.6,2.17
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Ladbrokes,2.45,3.4,2.37,2.6,3.4,2.25
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,bet365,2.4,3.6,2.4,2.55,3.6,2.25
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,BetMGM.uk,2.4,3.55,2.4,2.45,3.6,2.35
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,BetUK,2.45,3.5,2.45,2.5,3.5,2.4
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Midnite,2.45,3.5,2.45,2.5,3.6,2.38
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Coral,2.45,3.4,2.37,2.6,3.4,2.25
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betano.co.uk,2.25,3.2,2.25,2.4,3.25,2.1
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,bet365,2.38,3.6,2.4,2.25,3.6,2.55
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,BetUK,2.4,3.6,2.45,2.4,3.6,2.45
+GER_20261220T1230_vfb-stuttgart_vs_saarbrucken,YyYY47ce,Betway,2.4,3.6,2.5,2.4,3.6,2.4
 GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,BetVictor,2.25,3.2,2.25,2.4,3.25,2.1
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betfair,2.5,3.6,2.4,2.63,3.5,2.25
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Paddy Power,2.5,3.5,2.38,2.63,3.5,2.25
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Parimatch.uk,2.25,3.2,2.25,2.4,3.25,2.1
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Skybet,2.45,3.4,2.38,2.5,3.3,2.2
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betway,2.5,3.6,2.4,2.4,3.6,2.4
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betfred,2.4,3.5,2.38,2.6,3.5,2.25
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betfair,2.4,3.5,2.4,2.63,3.5,2.25
 GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Talksportbet,2.25,3.2,2.25,2.4,3.25,2.1
-GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,SpreadEX,2.5,3.5,2.4,2.45,3.4,2.4
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Ladbrokes,2.4,3.5,2.4,2.6,3.4,2.25
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,SpreadEX,2.45,3.6,2.5,2.45,3.4,2.4
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,William Hill,2.45,3.4,2.45,2.62,3.3,2.25
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Unibetuk,2.5,3.6,2.5,2.65,3.6,2.3
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betano.co.uk,2.25,3.2,2.25,2.4,3.25,2.1
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betway,2.4,3.6,2.5,2.4,3.6,2.4
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Coral,2.4,3.5,2.4,2.6,3.4,2.25
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,BetMGM.uk,2.45,3.55,2.4,2.45,3.6,2.35
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Betfred,2.4,3.5,2.4,2.6,3.5,2.25
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,bet365,2.4,3.6,2.4,2.55,3.6,2.25
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,BetUK,2.45,3.5,2.45,2.5,3.5,2.4
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,7BetUK,2.43,3.5,2.43,2.63,3.6,2.17
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Paddy Power,2.4,3.5,2.4,2.63,3.5,2.25
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Skybet,2.4,3.4,2.4,2.5,3.3,2.2
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Parimatch.uk,2.25,3.2,2.25,2.4,3.25,2.1
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,10bet,2.52,3.65,2.52,2.76,3.7,2.28
+GER_20261219T1530_meppen_vs_ingolstadt,t2ys3oS7,Midnite,2.45,3.5,2.45,2.5,3.6,2.38
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,7BetUK,2.05,3.25,3.2,2.0,3.33,3.14
 GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Ladbrokes,2.0,3.3,3.2,2.05,3.25,3.1
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,BetVictor,1.87,3.0,3.0,1.95,3.0,2.8
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Betfair,1.95,3.4,3.4,2.05,3.3,3.1
 GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Midnite,2.0,3.3,3.4,2.1,3.25,3.2
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,SpreadEX,2.0,3.3,3.3,2.1,3.25,3.0
 GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,10bet,2.0,3.45,3.55,2.12,3.4,3.3
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,William Hill,2.0,3.2,3.3,2.1,3.1,3.1
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Unibetuk,2.1,3.4,3.25,2.1,3.4,3.25
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Coral,2.0,3.3,3.2,2.05,3.25,3.1
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,BetMGM.uk,2.05,3.3,3.15,2.08,3.4,3.05
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,bet365,2.0,3.4,3.1,2.05,3.4,3.0
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,BetUK,2.08,3.25,3.2,2.1,3.3,3.1
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Betano.co.uk,1.87,3.0,3.0,1.95,3.0,2.8
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,BetVictor,1.87,3.0,3.0,1.95,3.0,2.8
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Betfair,1.95,3.3,3.4,2.05,3.3,3.1
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Paddy Power,1.95,3.3,3.4,2.0,3.3,3.3
 GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Parimatch.uk,1.87,3.0,3.0,1.95,3.0,2.8
 GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Skybet,1.95,3.25,3.3,1.95,3.1,3.1
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,7BetUK,2.0,3.2,3.25,2.0,3.33,3.14
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Paddy Power,1.95,3.3,3.4,2.0,3.3,3.3
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Betway,2.0,3.5,3.4,2.05,3.3,3.1
 GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Betfred,1.95,3.25,3.3,2.05,3.2,3.1
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,bet365,2.0,3.4,3.1,2.05,3.4,3.0
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,BetMGM.uk,1.98,3.35,3.25,2.08,3.4,3.05
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,BetUK,2.0,3.35,3.35,2.1,3.3,3.1
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Coral,2.0,3.3,3.2,2.05,3.25,3.1
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Betway,2.0,3.4,3.3,2.05,3.3,3.1
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Unibetuk,2.05,3.4,3.4,2.1,3.4,3.25
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,William Hill,2.0,3.2,3.3,2.1,3.1,3.1
-GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Betano.co.uk,1.87,3.0,3.0,1.95,3.0,2.8
 GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,Talksportbet,1.87,3.0,3.0,1.95,3.0,2.8
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,William Hill,2.25,3.3,2.75,2.2,3.3,2.88
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,10bet,2.24,3.7,2.84,2.18,3.55,3.05
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Unibetuk,2.25,3.6,2.75,2.2,3.5,2.9
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Ladbrokes,2.2,3.4,2.7,2.15,3.4,2.8
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,7BetUK,2.17,3.5,2.67,2.0,3.5,3.0
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,bet365,2.2,3.6,2.63,2.2,3.6,2.63
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,BetMGM.uk,2.2,3.55,2.65,2.18,3.6,2.65
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,BetUK,2.2,3.5,2.7,2.2,3.6,2.7
+GER_20261219T1300_regensburg_vs_fortuna-koln,0OZQ6TSr,SpreadEX,2.0,3.4,3.5,2.1,3.25,3.0
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,7BetUK,2.17,3.5,2.75,2.0,3.5,3.0
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Ladbrokes,2.15,3.4,2.75,2.15,3.4,2.8
 GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Midnite,2.2,3.5,2.75,2.2,3.5,2.75
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Coral,2.2,3.4,2.7,2.15,3.4,2.8
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,10bet,2.24,3.7,2.84,2.18,3.55,3.05
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,William Hill,2.2,3.3,2.8,2.2,3.3,2.88
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Unibetuk,2.2,3.6,2.85,2.2,3.5,2.9
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Coral,2.15,3.4,2.75,2.15,3.4,2.8
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,BetMGM.uk,2.15,3.55,2.75,2.18,3.6,2.65
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,bet365,2.15,3.6,2.7,2.2,3.6,2.63
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,BetUK,2.18,3.5,2.8,2.2,3.6,2.7
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Betano.co.uk,2.05,3.2,2.5,2.0,3.2,2.55
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,BetVictor,2.05,3.2,2.5,2.0,3.2,2.55
 GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Paddy Power,2.2,3.5,2.75,2.2,3.5,2.75
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Betfair,2.2,3.5,2.75,2.2,3.5,2.75
 GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Parimatch.uk,2.05,3.2,2.5,2.05,3.2,2.5
 GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Skybet,2.2,3.4,2.7,2.15,3.25,2.63
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,BetVictor,2.05,3.2,2.5,2.0,3.2,2.55
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Betfair,2.2,3.5,2.8,2.2,3.5,2.75
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Talksportbet,2.05,3.2,2.5,2.0,3.2,2.55
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,SpreadEX,2.2,3.5,2.8,2.2,3.4,2.7
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Betano.co.uk,2.05,3.2,2.5,2.0,3.2,2.55
-GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Betway,2.2,3.6,2.75,2.2,3.5,2.7
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Betway,2.2,3.6,2.8,2.2,3.5,2.7
 GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Betfred,2.15,3.5,2.75,2.1,3.5,2.8
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Coral,2.1,3.5,2.87,2.1,3.5,2.87
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,BetMGM.uk,2.1,3.55,2.8,2.05,3.6,2.9
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,Talksportbet,2.05,3.2,2.5,2.0,3.2,2.55
+GER_20261219T1300_hoffenheim_vs_wehen,tx6FaCLF,SpreadEX,2.2,3.6,2.9,2.2,3.4,2.7
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,William Hill,2.15,3.3,2.88,2.1,3.4,2.88
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Coral,2.1,3.4,2.87,2.1,3.5,2.87
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Midnite,2.1,3.5,3.0,2.15,3.5,2.9
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,BetMGM.uk,2.1,3.55,2.85,2.05,3.6,2.9
 GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,bet365,2.1,3.5,2.88,2.1,3.5,2.88
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,BetUK,2.12,3.5,2.85,2.08,3.5,2.95
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Midnite,2.1,3.6,2.88,2.15,3.5,2.9
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,7BetUK,2.13,3.4,2.8,1.89,3.67,3.14
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Ladbrokes,2.1,3.5,2.87,2.1,3.5,2.87
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,10bet,2.16,3.75,2.95,2.16,3.65,3.0
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,William Hill,2.15,3.4,2.8,2.1,3.4,2.88
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,BetUK,2.12,3.5,2.9,2.08,3.5,2.95
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,7BetUK,2.14,3.5,2.8,1.89,3.67,3.14
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Ladbrokes,2.1,3.4,2.87,2.1,3.5,2.87
 GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Unibetuk,2.15,3.6,2.9,2.1,3.75,2.9
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betano.co.uk,2.0,3.2,2.6,1.95,3.25,2.63
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Talksportbet,2.0,3.2,2.6,1.95,3.25,2.63
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,SpreadEX,2.2,3.5,2.75,2.1,3.5,2.8
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betfred,2.1,3.5,2.8,2.05,3.6,2.8
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betway,2.15,3.6,2.8,2.0,3.6,2.9
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Skybet,2.1,3.4,2.75,1.95,3.4,2.9
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Parimatch.uk,2.0,3.2,2.6,1.95,3.25,2.63
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Paddy Power,2.1,3.5,2.8,2.0,3.6,3.0
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betfair,2.15,3.6,2.8,2.0,3.6,3.0
-GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,BetVictor,2.0,3.2,2.6,1.95,3.25,2.63
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,BetMGM.uk,1.5,4.4,4.7,1.45,4.4,5.2
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,BetUK,1.53,4.35,4.85,1.47,4.33,5.25
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Ladbrokes,1.53,4.2,4.6,1.48,4.4,5.0
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,7BetUK,1.52,4.2,4.75,1.43,4.33,5.33
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Unibetuk,1.54,4.5,5.0,1.45,4.75,5.25
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,William Hill,1.53,4.0,4.6,1.44,4.2,5.0
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,10bet,1.52,4.4,5.4,1.47,4.9,5.4
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Coral,1.53,4.2,4.6,1.48,4.4,5.0
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Midnite,1.5,4.33,4.8,1.44,4.5,5.25
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,bet365,1.55,3.9,5.0,1.48,4.0,5.25
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Betfred,1.5,4.2,4.6,1.44,4.33,5.0
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Betway,1.55,4.5,4.5,1.45,4.5,5.0
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Betano.co.uk,1.44,3.7,4.2,1.4,3.8,4.6
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Talksportbet,1.44,3.7,4.2,1.4,3.8,4.6
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,BetVictor,1.44,3.7,4.2,1.4,3.8,4.6
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Betfair,1.5,4.33,4.75,1.44,4.6,5.0
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,SpreadEX,1.53,4.5,4.75,1.44,4.6,5.25
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Parimatch.uk,1.44,3.7,4.2,1.4,3.8,4.5
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Skybet,1.5,4.2,4.5,1.44,4.2,4.75
-GER_20261218T1800_fc-viktoria-koln_vs_mannheim,W8qeCk5L,Paddy Power,1.5,4.33,4.75,1.44,4.5,5.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Unibetuk,1.7,3.9,4.25,1.62,4.0,4.5
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betano.co.uk,1.6,3.3,3.75,1.53,3.4,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betfair,1.67,3.9,4.2,1.62,3.9,4.33
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,BetVictor,1.6,3.3,3.75,1.53,3.4,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Midnite,1.67,3.8,4.2,1.67,3.8,4.2
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,7BetUK,1.68,3.67,4.0,1.57,3.8,4.5
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Paddy Power,1.65,3.8,4.2,1.62,3.8,4.33
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,10bet,1.7,3.95,4.35,1.59,4.1,5.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Parimatch.uk,1.6,3.3,3.75,1.53,3.4,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Skybet,1.67,3.75,4.0,1.6,3.6,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Coral,1.7,3.7,3.9,1.6,3.75,4.4
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betway,1.7,4.0,4.0,1.67,3.8,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betfred,1.67,3.75,4.0,1.57,3.75,4.6
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,10bet,2.16,3.6,3.0,2.16,3.65,3.0
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betway,2.15,3.5,2.9,2.0,3.6,2.9
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Skybet,2.1,3.4,2.88,1.95,3.4,2.9
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Parimatch.uk,1.95,3.2,2.63,1.95,3.25,2.63
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Paddy Power,2.1,3.5,2.88,2.0,3.6,3.0
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,BetVictor,1.95,3.2,2.63,1.95,3.25,2.63
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betfair,2.1,3.5,2.88,2.0,3.6,3.0
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betano.co.uk,1.95,3.2,2.63,1.95,3.25,2.63
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Talksportbet,1.95,3.2,2.63,1.95,3.25,2.63
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,SpreadEX,2.2,3.5,2.9,2.1,3.5,2.8
+GER_20261219T1300_duisburg_vs_alemannia-aachen,OOkghUDk,Betfred,2.1,3.4,2.88,2.05,3.6,2.8
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Coral,1.67,3.6,4.0,1.6,3.75,4.4
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,BetMGM.uk,1.68,3.75,4.0,1.67,3.8,4.0
 GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,bet365,1.67,3.7,4.2,1.53,3.9,5.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,BetMGM.uk,1.67,3.8,4.1,1.67,3.8,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,BetUK,1.67,3.75,4.2,1.7,3.75,4.1
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,BetUK,1.7,3.7,4.15,1.7,3.75,4.1
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Midnite,1.67,3.8,4.2,1.67,3.8,4.2
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Ladbrokes,1.67,3.6,4.0,1.6,3.75,4.4
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,7BetUK,1.67,3.67,4.2,1.57,3.8,4.5
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,10bet,1.7,3.95,4.35,1.59,4.1,5.0
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,William Hill,1.7,3.5,4.2,1.62,3.75,4.5
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Unibetuk,1.7,3.9,4.25,1.62,4.0,4.5
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betfair,1.65,3.9,4.2,1.62,3.9,4.33
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,BetVictor,1.6,3.3,3.75,1.53,3.4,4.0
 GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Talksportbet,1.6,3.3,3.75,1.53,3.4,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Ladbrokes,1.7,3.7,3.9,1.6,3.75,4.4
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,SpreadEX,1.67,3.9,4.0,1.67,3.8,4.0
-GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,William Hill,1.7,3.6,4.0,1.62,3.75,4.5
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,SpreadEX,1.67,4.0,4.2,1.67,3.8,4.0
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betano.co.uk,1.6,3.3,3.75,1.53,3.4,4.0
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betway,1.67,4.0,4.2,1.67,3.8,4.0
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Betfred,1.67,3.75,4.0,1.57,3.75,4.6
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Paddy Power,1.65,3.8,4.2,1.62,3.8,4.33
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Skybet,1.67,3.75,4.0,1.6,3.6,4.0
+GER_20261219T1300_hansa-rostock_vs_preussen-munster,Wlg1j8r2,Parimatch.uk,1.6,3.3,3.75,1.53,3.4,4.0

@@ -1,14 +1,51 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-GRE_20261221T1300_pyrgos_vs_panthrakikos,AXBmHxRF,Unibetuk,1.78,3.5,4.0,1.78,3.5,4.0
-GRE_20261221T1300_asteras-tripolis_vs_panionios,zaTErIKj,Unibetuk,3.75,3.1,1.95,3.6,3.1,1.98
+GRE_20261221T1300_pyrgos_vs_panthrakikos,AXBmHxRF,SpreadEX,1.75,3.4,3.9,1.75,3.4,3.9
+GRE_20261221T1300_pyrgos_vs_panthrakikos,AXBmHxRF,Unibetuk,1.8,3.5,4.0,1.78,3.5,4.0
+GRE_20261221T1300_asteras-tripolis_vs_panionios,zaTErIKj,Unibetuk,3.9,3.1,1.98,3.6,3.1,1.98
+GRE_20261221T1300_asteras-tripolis_vs_panionios,zaTErIKj,SpreadEX,3.6,3.0,1.95,3.6,3.0,1.95
+GRE_20261220T1300_zakynthos_vs_chrisoupolis,xKDuJbd3,SpreadEX,2.5,2.9,2.63,2.45,3.1,2.63
 GRE_20261220T1300_zakynthos_vs_chrisoupolis,xKDuJbd3,Unibetuk,3.6,3.4,1.95,3.6,3.25,1.93
 GRE_20261220T1245_panserraikos_vs_marko,ShG06LCc,Unibetuk,2.2,3.25,3.0,2.2,3.25,3.0
+GRE_20261220T1245_panserraikos_vs_marko,ShG06LCc,SpreadEX,2.1,3.0,3.1,2.15,3.2,3.0
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Paddy Power,3.2,3.0,2.15,3.2,3.0,2.15
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Ladbrokes,3.2,2.9,2.15,3.2,2.9,2.15
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,7BetUK,3.14,2.9,2.14,3.14,2.9,2.14
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,SpreadEX,3.25,2.9,2.15,3.25,2.9,2.15
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Skybet,3.0,2.88,2.1,3.0,2.88,2.1
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,10bet,3.2,2.95,2.15,3.2,2.95,2.15
 GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Unibetuk,3.25,3.0,2.2,3.25,3.0,2.2
 GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Coral,3.2,2.9,2.15,3.2,2.9,2.15
-GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Ladbrokes,3.2,2.9,2.15,3.2,2.9,2.15
-GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Unibetuk,1.8,3.25,4.5,1.8,3.1,4.35
-GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Coral,1.8,3.1,4.2,1.8,3.1,4.2
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Betway,3.0,3.0,2.15,3.0,3.0,2.15
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Betfred,3.1,2.88,2.1,3.1,2.88,2.1
+GRE_20261219T1500_karditsa_vs_ael-larissa,I53ncHZq,Betfair,3.2,3.0,2.15,3.2,3.0,2.15
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Unibetuk,2.1,2.9,3.75,1.8,3.1,4.35
 GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Ladbrokes,1.8,3.1,4.2,1.8,3.1,4.2
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Paddy Power,2.05,2.9,3.6,1.8,3.1,4.33
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Betfair,2.05,2.9,3.6,1.85,2.9,4.5
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,SpreadEX,2.1,2.8,3.6,2.1,2.9,3.4
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Skybet,2.0,2.8,3.4,1.75,3.0,3.9
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,10bet,2.05,2.85,3.6,2.05,2.88,3.55
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Betway,2.05,2.9,3.5,1.8,3.2,3.8
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Coral,1.8,3.1,4.2,1.8,3.1,4.2
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,7BetUK,2.05,2.8,3.5,1.78,3.0,4.25
+GRE_20261219T1300_niki-volos_vs_athens-kallithea,MZHG2wCM,Betfred,2.0,2.75,3.5,1.95,2.8,3.5
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,Unibetuk,3.6,3.1,2.05,3.9,3.25,1.93
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,Betway,3.5,3.1,1.95,3.4,3.2,1.95
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,Paddy Power,3.6,3.1,2.0,3.6,3.1,2.0
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,Betfair,3.6,3.1,2.0,3.6,3.1,2.0
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,SpreadEX,3.6,3.0,1.95,3.5,3.0,2.0
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,Skybet,3.4,2.9,1.95,3.4,2.9,1.95
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,10bet,3.1,3.0,2.15,3.1,3.0,2.15
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,7BetUK,3.0,3.1,2.1,3.5,2.9,2.0
+GRE_20261219T1300_apollon-kalamaria_vs_ellas-syrou,E9E84asA,Betfred,3.2,3.0,2.0,3.25,2.88,2.0
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Unibetuk,1.98,3.4,3.5,2.15,3.25,3.1
 GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Ladbrokes,2.1,3.2,3.0,2.1,3.2,3.0
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Paddy Power,1.9,3.4,3.6,2.1,3.2,3.1
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,7BetUK,1.91,3.2,3.4,2.1,3.0,3.1
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Betfair,1.9,3.4,3.6,2.1,3.2,3.1
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Skybet,1.85,3.2,3.3,2.05,3.0,2.9
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,SpreadEX,1.85,3.4,3.6,2.0,3.25,3.25
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,10bet,1.91,3.3,3.45,1.91,3.25,3.4
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Betway,1.83,3.4,3.5,2.1,3.25,3.0
 GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Coral,2.1,3.2,3.0,2.1,3.2,3.0
-GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Unibetuk,2.15,3.25,3.1,2.15,3.25,3.1
+GRE_20261219T1245_olympiacos-piraeus_vs_paok,QV6fee4d,Betfred,1.83,3.2,3.4,2.0,3.1,3.1

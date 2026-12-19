@@ -1,13 +1,21 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-15,2026-12-22,20:45,Taunton,Frome,ENG_20261222T1945_taunton-town_vs_frome-town,hYEQVo87,2026-12-22T19:45:00Z,16,2.2,3.6,2.8,1.5,1.57,Paddy Power,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Yate Town,Chichester,ENG_20261219T1500_yate_vs_chichester-city,Wdk0ilBO,2026-12-19T15:00:00Z,8,2.7,3.6,2.2,1.52,1.6,Unibetuk,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Wimborne,Sholing,ENG_20261219T1500_wimborne_vs_sholing,bqihgAtC,2026-12-19T15:00:00Z,8,1.95,3.5,3.25,1.65,1.78,Unibetuk,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Taunton,Chippenham,ENG_20261219T1500_taunton-town_vs_chippenham-town,jJmpeWBa,2026-12-19T15:00:00Z,8,1.58,4.2,4.6,1.52,1.4,Talksportbet,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Poole,Gloucester,ENG_20261219T1500_poole-town_vs_gloucester-city,rgpxchsm,2026-12-19T15:00:00Z,8,2.3,3.6,2.7,1.58,1.7,Unibetuk,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Havant & W,Evesham,ENG_20261219T1500_havant-waterlooville_vs_evesham,nNb62EJP,2026-12-19T15:00:00Z,8,1.58,4.0,4.75,1.6,1.54,7BetUK,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Hanworth,Uxbridge,ENG_20261219T1500_hanworth-villa_vs_uxbridge,KGKMf20J,2026-12-19T15:00:00Z,8,2.15,3.75,2.75,1.5,1.54,Unibetuk,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Hanwell Town,Bracknell,ENG_20261219T1500_hanwell-town_vs_bracknell-town,CjHEdOV6,2026-12-19T15:00:00Z,8,1.85,3.75,3.4,1.54,1.58,Unibetuk,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Gosport,Plymouth Parkway,ENG_20261219T1500_gosport-borough_vs_plymouth-parkway,vwJ6bp1f,2026-12-19T15:00:00Z,8,2.7,3.75,2.15,1.48,1.53,Betano.co.uk,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Frome,Basingstoke,ENG_20261219T1500_frome-town_vs_basingstoke,WCFb06Ws,2026-12-19T15:00:00Z,8,1.83,3.8,3.5,1.52,1.53,7BetUK,2026-12-18T04:47:31Z
-24,2026-12-19,16:00,Bath,Chertsey,ENG_20261219T1500_bath-city_vs_chertsey-town,8IjteBf2,2026-12-19T15:00:00Z,8,2.0,3.75,3.0,1.5,1.54,7BetUK,2026-12-18T04:47:31Z
-24,2026-12-18,20:45,Berkhamsted,Malvern Town,ENG_20261218T1945_berkhamsted-town_vs_malvern-town,0CwSIEn9,2026-12-18T19:45:00Z,15,1.55,4.25,4.75,1.5,1.58,Unibetuk,2026-12-18T04:47:31Z
+25,2026-12-26,16:00,Yate Town,Bath,ENG_20261226T1500_yate_vs_bath-city,MJ5Uz8Pi,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,16:00,Sholing,Havant & W,ENG_20261226T1500_sholing_vs_havant-waterlooville,pvSCIQ9N,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,16:00,Plymouth Parkway,Taunton,ENG_20261226T1500_plymouth-parkway_vs_taunton-town,CQT4KnuB,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,16:00,Malvern Town,Evesham,ENG_20261226T1500_malvern-town_vs_evesham,40QdM8Ab,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,16:00,Gloucester,Chippenham,ENG_20261226T1500_gloucester-city_vs_chippenham-town,lGUX5mQH,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,16:00,Frome,Poole,ENG_20261226T1500_frome-town_vs_poole-town,tjRP79e5,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,16:00,Basingstoke,Wimborne,ENG_20261226T1500_basingstoke_vs_wimborne,0CP9Bidt,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,14:00,Hanworth,Hanwell Town,ENG_20261226T1300_hanworth-villa_vs_hanwell-town,tOnu4RfU,2026-12-26T13:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+25,2026-12-26,14:00,Berkhamsted,Bracknell,ENG_20261226T1300_berkhamsted-town_vs_bracknell-town,8xTH9VQh,2026-12-26T13:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+15,2026-12-22,20:45,Taunton,Frome,ENG_20261222T1945_taunton-town_vs_frome-town,hYEQVo87,2026-12-22T19:45:00Z,16,2.2,3.6,2.8,1.5,1.57,Paddy Power,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Yate Town,Chichester,ENG_20261219T1500_yate_vs_chichester-city,Wdk0ilBO,2026-12-19T15:00:00Z,16,3.3,3.6,2.2,1.53,1.6,Betano.co.uk,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Wimborne,Sholing,ENG_20261219T1500_wimborne_vs_sholing,bqihgAtC,2026-12-19T15:00:00Z,16,2.1,3.25,3.2,1.73,1.91,Ladbrokes,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Taunton,Chippenham,ENG_20261219T1500_taunton-town_vs_chippenham-town,jJmpeWBa,2026-12-19T15:00:00Z,16,1.67,4.4,4.33,1.45,1.4,SpreadEX,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Poole,Gloucester,ENG_20261219T1500_poole-town_vs_gloucester-city,rgpxchsm,2026-12-19T15:00:00Z,16,2.3,3.5,3.0,1.57,1.67,Skybet,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Havant & W,Evesham,ENG_20261219T1500_havant-waterlooville_vs_evesham,nNb62EJP,2026-12-19T15:00:00Z,16,1.57,4.75,6.0,1.67,1.55,Ladbrokes,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Hanworth,Uxbridge,ENG_20261219T1500_hanworth-villa_vs_uxbridge,KGKMf20J,2026-12-19T15:00:00Z,16,2.2,3.6,2.75,1.48,1.55,Ladbrokes,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Hanwell Town,Bracknell,ENG_20261219T1500_hanwell-town_vs_bracknell-town,CjHEdOV6,2026-12-19T15:00:00Z,16,1.91,3.7,3.7,1.57,1.62,SpreadEX,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Gosport,Plymouth Parkway,ENG_20261219T1500_gosport-borough_vs_plymouth-parkway,vwJ6bp1f,2026-12-19T15:00:00Z,16,2.65,3.5,2.3,1.48,1.58,Unibetuk,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Frome,Basingstoke,ENG_20261219T1500_frome-town_vs_basingstoke,WCFb06Ws,2026-12-19T15:00:00Z,16,2.2,3.8,3.0,1.48,1.53,7BetUK,2026-12-19T04:41:39Z
+24,2026-12-19,16:00,Bath,Chertsey,ENG_20261219T1500_bath-city_vs_chertsey-town,8IjteBf2,2026-12-19T15:00:00Z,16,1.67,4.0,4.1,1.54,1.55,BetMGM.uk,2026-12-19T04:41:39Z

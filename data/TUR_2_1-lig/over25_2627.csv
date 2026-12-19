@@ -1,11 +1,10 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-19,2026-12-21,18:00,Manisa FK,Sariyer,TUR_20261221T1700_manisa-fk_vs_sariyer,0.4080,1.70,Unibetuk,-0.3064,no
-19,2026-12-21,15:00,Mardin 1969,Pendikspor,TUR_20261221T1400_mardin-1969_vs_pendikspor,0.3340,1.73,Ladbrokes,-0.4222,no
-19,2026-12-20,17:00,Muglaspor,Keciorengucu,TUR_20261220T1600_muglaspor_vs_keciorengucu,0.5834,1.73,Unibetuk,+0.0093,no
-19,2026-12-20,14:00,Igdir FK,Vanspor FK,TUR_20261220T1300_igdir-fk_vs_vanspor-fk,0.5020,1.87,Betfair,-0.0613,no
-19,2026-12-20,11:30,Istanbulspor AS,Sivasspor,TUR_20261220T1030_istanbulspor-as_vs_sivasspor,0.2841,1.80,bet365,-0.4886,no
-19,2026-12-19,17:00,Karagumruk,Bodrumspor,TUR_20261219T1600_f-karagumruk_vs_bodrumspor,0.5490,1.87,Betfair,+0.0266,no
-19,2026-12-19,14:00,Kayserispor,Boluspor,TUR_20261219T1300_kayserispor_vs_boluspor,0.7194,1.29,bet365,-0.0720,yes
-19,2026-12-19,14:00,Erokspor,Bandirmaspor,TUR_20261219T1300_erokspor_vs_bandirmaspor,0.5228,1.73,Betfair,-0.0956,no
-19,2026-12-19,11:30,Batman Petrolspor,Antalyaspor,TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,0.4998,1.70,10bet,-0.1504,no
-19,2026-12-18,18:00,Bursaspor,Umraniyespor,TUR_20261218T1700_bursaspor_vs_umraniyespor,0.4757,1.62,bet365,-0.2294,no
+19,2026-12-21,18:00,Manisa FK,Sariyer,TUR_20261221T1700_manisa-fk_vs_sariyer,0.4072,1.75,Unibetuk,-0.2873,no
+19,2026-12-21,15:00,Mardin 1969,Pendikspor,TUR_20261221T1400_mardin-1969_vs_pendikspor,0.3328,1.75,Betfair,-0.4176,no
+19,2026-12-20,17:00,Muglaspor,Keciorengucu,TUR_20261220T1600_muglaspor_vs_keciorengucu,0.5838,1.73,Unibetuk,+0.0100,no
+19,2026-12-20,14:00,Igdir FK,Vanspor FK,TUR_20261220T1300_igdir-fk_vs_vanspor-fk,0.5010,1.87,Betfair,-0.0632,no
+19,2026-12-20,11:30,Istanbulspor AS,Sivasspor,TUR_20261220T1030_istanbulspor-as_vs_sivasspor,0.2939,1.80,Betfair,-0.4709,no
+19,2026-12-19,17:00,Karagumruk,Bodrumspor,TUR_20261219T1600_f-karagumruk_vs_bodrumspor,0.5503,1.85,bet365,+0.0181,no
+19,2026-12-19,14:00,Kayserispor,Boluspor,TUR_20261219T1300_kayserispor_vs_boluspor,0.7143,1.29,Unibetuk,-0.0785,yes
+19,2026-12-19,14:00,Erokspor,Bandirmaspor,TUR_20261219T1300_erokspor_vs_bandirmaspor,0.5489,1.73,Midnite,-0.0505,no
+19,2026-12-19,11:30,Batman Petrolspor,Antalyaspor,TUR_20261219T1030_batman-petrolspor_vs_antalyaspor,0.5015,1.70,Unibetuk,-0.1474,no

@@ -1,9 +1,4 @@
 gw,date,time,home,away
-15,2026-12-18,20:00,Arsenal U21,Manchester City U21
-15,2026-12-18,20:00,Burnley U21,Middlesbrough U21
-15,2026-12-18,20:00,Southampton U21,Manchester Utd U21
-15,2026-12-18,20:00,Stoke City U21,Blackburn U21
-15,2026-12-18,20:00,West Ham U21,Leeds U21
 15,2026-12-19,13:00,Liverpool U21,Aston Villa U21
 15,2026-12-19,15:00,Brentford U21,Crystal Palace U21
 16,2026-12-21,20:00,Birmingham U21,Reading U21
@@ -80,7 +75,6 @@ gw,date,time,home,away
 22,2027-02-12,20:00,Burnley U21,West Brom U21
 22,2027-02-12,20:00,Fulham U21,Tottenham U21
 22,2027-02-12,20:00,Leicester U21,Sunderland U21
-22,2027-02-12,20:00,Manchester City U21,Middlesbrough U21
 22,2027-02-12,20:00,Nottingham U21,Brighton U21
 22,2027-02-12,20:00,Stoke City U21,West Ham U21
 22,2027-02-12,20:00,Wolves U21,Newcastle Utd U21
@@ -88,6 +82,7 @@ gw,date,time,home,away
 23,2027-02-15,13:00,Crystal Palace U21,Ipswich U21
 23,2027-02-15,20:00,Bournemouth U21,Liverpool U21
 23,2027-02-15,20:00,Derby U21,Leeds U21
+23,2027-02-15,20:00,Manchester City U21,Middlesbrough U21
 23,2027-02-15,20:00,Manchester Utd U21,Chelsea U21
 23,2027-02-15,20:00,Reading U21,Aston Villa U21
 23,2027-02-19,20:00,Arsenal U21,Bournemouth U21
@@ -102,3 +97,15 @@ gw,date,time,home,away
 23,2027-02-20,15:00,Liverpool U21,Nottingham U21
 23,2027-02-21,13:00,Middlesbrough U21,Fulham U21
 23,2027-02-21,14:00,Brentford U21,Tottenham U21
+24,2027-02-22,20:00,Blackburn U21,Wolves U21
+24,2027-02-22,20:00,Leeds U21,Burnley U21
+24,2027-02-22,20:00,Newcastle Utd U21,Derby U21
+24,2027-02-26,20:00,Aston Villa U21,Chelsea U21
+24,2027-02-26,20:00,Birmingham U21,Leeds U21
+24,2027-02-26,20:00,Brighton U21,Brentford U21
+24,2027-02-26,20:00,Burnley U21,Manchester City U21
+24,2027-02-26,20:00,Crystal Palace U21,Newcastle Utd U21
+24,2027-02-26,20:00,Fulham U21,Manchester Utd U21
+24,2027-02-26,20:00,Ipswich U21,West Ham U21
+24,2027-02-26,20:00,Nottingham U21,Stoke City U21
+24,2027-02-26,20:00,Southampton U21,Leicester U21

@@ -1,13 +1,25 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-22,2026-12-19,16:00,Scarborough,Hednesford,ENG_20261219T1500_scarborough-athletic_vs_hednesford,hAAultdf,2026-12-19T15:00:00Z,14,3.0,3.3,2.25,1.73,1.87,Betfair,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Radcliffe,Macclesfield,ENG_20261219T1500_radcliffe_vs_macclesfield,pp7Xk2Rs,2026-12-19T15:00:00Z,13,4.5,4.2,1.62,1.53,1.47,Betfair,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Oxford City,Spalding United,ENG_20261219T1500_oxford-city_vs_spalding-united,zBL1eO3K,2026-12-19T15:00:00Z,14,1.73,3.8,4.2,1.67,1.67,bet365,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Morecambe,Harborough,ENG_20261219T1500_morecambe_vs_harborough,rHYFXKBD,2026-12-19T15:00:00Z,14,1.75,3.8,4.0,1.57,1.57,bet365,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Merthyr Town,Spennymoor,ENG_20261219T1500_merthyr-town_vs_spennymoor,dSWXim8k,2026-12-19T15:00:00Z,14,1.91,3.8,3.4,1.5,1.47,Betfair,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Marine,Hereford,ENG_20261219T1500_marine_vs_hereford,ziV7Zts1,2026-12-19T15:00:00Z,14,3.0,3.5,2.15,1.57,1.62,William Hill,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,King’s Lynn,Chester,ENG_20261219T1500_king-s-lynn_vs_chester,SQRay3Cl,2026-12-19T15:00:00Z,14,3.0,3.3,2.25,1.73,1.91,William Hill,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Hebburn Town,Brackley Town,ENG_20261219T1500_hebburn-town_vs_brackley,WftUtPlR,2026-12-19T15:00:00Z,14,2.5,3.4,2.5,1.62,1.75,Betfair,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Darlington,Bedford,ENG_20261219T1500_darlington-fc_vs_bedford,vmOMroKE,2026-12-19T15:00:00Z,14,2.0,3.8,3.2,1.5,1.5,bet365,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Chorley,South Shields,ENG_20261219T1500_chorley_vs_south-shields,CtWzLsS7,2026-12-19T15:00:00Z,14,3.1,3.5,2.1,1.62,1.7,bet365,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Buxton,Southport,ENG_20261219T1500_buxton_vs_southport,vTXSM3ce,2026-12-19T15:00:00Z,14,1.62,4.2,4.75,1.6,1.54,Unibetuk,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,AFC Telford,Worksop,ENG_20261219T1500_telford_vs_worksop,W2UKOPSr,2026-12-19T15:00:00Z,14,2.1,3.8,2.9,1.5,1.6,Unibetuk,2026-12-18T04:47:31Z
+23,2026-12-26,16:00,Worksop,Hednesford,ENG_20261226T1500_worksop_vs_hednesford,lby6eqLH,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Radcliffe,Spennymoor,ENG_20261226T1500_radcliffe_vs_spennymoor,tYXcc5j5,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Marine,Southport,ENG_20261226T1500_marine_vs_southport,8KZkaRLh,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Macclesfield,Buxton,ENG_20261226T1500_macclesfield_vs_buxton,0fWs1mit,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,King’s Lynn,Spalding United,ENG_20261226T1500_king-s-lynn_vs_spalding-united,r1fycyuP,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Hereford,Merthyr Town,ENG_20261226T1500_hereford_vs_merthyr-town,4hztjRx2,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Harborough,Bedford,ENG_20261226T1500_harborough_vs_bedford,2NhL0Ju0,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Darlington,Scarborough,ENG_20261226T1500_darlington-fc_vs_scarborough-athletic,fckD2uBm,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Chorley,Morecambe,ENG_20261226T1500_chorley_vs_morecambe,bR3s81mQ,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Chester,AFC Telford,ENG_20261226T1500_chester_vs_telford,YmCepbeJ,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,14:00,Brackley Town,Oxford City,ENG_20261226T1300_brackley_vs_oxford-city,QN8mnKQ6,2026-12-26T13:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,13:30,Hebburn Town,South Shields,ENG_20261226T1230_hebburn-town_vs_south-shields,AmdTbcAC,2026-12-26T12:30:00Z,0,,,,,,,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Scarborough,Hednesford,ENG_20261219T1500_scarborough-athletic_vs_hednesford,hAAultdf,2026-12-19T15:00:00Z,20,3.1,3.25,2.3,1.83,2.05,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Radcliffe,Macclesfield,ENG_20261219T1500_radcliffe_vs_macclesfield,pp7Xk2Rs,2026-12-19T15:00:00Z,20,3.6,4.0,1.87,1.5,1.44,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Oxford City,Spalding United,ENG_20261219T1500_oxford-city_vs_spalding-united,zBL1eO3K,2026-12-19T15:00:00Z,20,1.75,3.8,4.1,1.67,1.7,Talksportbet,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Morecambe,Harborough,ENG_20261219T1500_morecambe_vs_harborough,rHYFXKBD,2026-12-19T15:00:00Z,20,1.75,3.8,3.95,1.57,1.57,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Merthyr Town,Spennymoor,ENG_20261219T1500_merthyr-town_vs_spennymoor,dSWXim8k,2026-12-19T15:00:00Z,20,1.83,3.9,3.7,1.5,1.45,10bet,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Marine,Hereford,ENG_20261219T1500_marine_vs_hereford,ziV7Zts1,2026-12-19T15:00:00Z,20,3.0,3.5,2.15,1.57,1.62,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,King’s Lynn,Chester,ENG_20261219T1500_king-s-lynn_vs_chester,SQRay3Cl,2026-12-19T15:00:00Z,20,3.0,3.3,2.25,1.73,1.91,William Hill,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Hebburn Town,Brackley Town,ENG_20261219T1500_hebburn-town_vs_brackley,WftUtPlR,2026-12-19T15:00:00Z,20,2.5,3.4,2.75,1.62,1.75,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Darlington,Bedford,ENG_20261219T1500_darlington-fc_vs_bedford,vmOMroKE,2026-12-19T15:00:00Z,20,2.0,3.8,3.2,1.5,1.53,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Chorley,South Shields,ENG_20261219T1500_chorley_vs_south-shields,CtWzLsS7,2026-12-19T15:00:00Z,20,3.1,3.5,2.15,1.62,1.7,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Buxton,Southport,ENG_20261219T1500_buxton_vs_southport,vTXSM3ce,2026-12-19T15:00:00Z,20,1.54,4.4,5.0,1.62,1.57,bet365,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,AFC Telford,Worksop,ENG_20261219T1500_telford_vs_worksop,W2UKOPSr,2026-12-19T15:00:00Z,20,2.1,3.8,2.9,1.5,1.6,Unibetuk,2026-12-19T04:41:39Z

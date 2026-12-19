@@ -1,121 +1,159 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,BetUK,1.53,4.4,5.2,1.48,4.7,5.25
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,7BetUK,1.56,4.2,4.75,1.47,4.5,5.33
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Paddy Power,1.53,4.33,5.0,1.44,4.5,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,10bet,1.53,4.4,5.3,1.5,4.65,5.3
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Skybet,1.55,4.2,4.8,1.44,4.2,5.25
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Parimatch.uk,1.53,4.2,5.0,1.5,4.2,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Betfair,1.55,4.4,5.0,1.47,4.6,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Midnite,1.53,4.33,5.0,1.5,4.6,5.25
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Talksportbet,1.53,4.2,5.0,1.5,4.2,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,SpreadEX,1.57,4.33,4.75,1.47,4.33,4.75
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Ladbrokes,1.57,4.33,5.0,1.5,4.6,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,BetVictor,1.53,4.2,5.0,1.5,4.2,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,William Hill,1.57,4.0,5.0,1.5,4.2,5.0
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Unibetuk,1.54,4.35,5.25,1.48,4.5,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Coral,1.57,4.33,5.25,1.5,4.8,5.5
+SCO_20261226T1745_kilmarnock_vs_rangers,UBJO4rsR,bet365,8.5,6.25,1.25,9.5,6.0,1.25
+SCO_20261226T1745_kilmarnock_vs_rangers,UBJO4rsR,Betfred,8.5,5.5,1.25,9.0,5.5,1.25
+SCO_20261226T1745_kilmarnock_vs_rangers,UBJO4rsR,SpreadEX,7.5,5.8,1.22,8.5,5.6,1.22
+SCO_20261226T1745_kilmarnock_vs_rangers,UBJO4rsR,Midnite,9.0,5.75,1.25,9.5,6.0,1.22
+SCO_20261226T1745_kilmarnock_vs_rangers,UBJO4rsR,10bet,10.25,5.7,1.26,10.25,5.7,1.26
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,10bet,2.4,3.6,2.66,2.4,3.6,2.66
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,Coral,2.37,3.7,2.75,2.37,3.7,2.75
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,Ladbrokes,2.37,3.6,2.75,2.37,3.6,2.75
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,Midnite,2.3,3.6,2.7,2.3,3.5,2.7
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,bet365,2.3,3.6,2.7,2.3,3.6,2.7
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,SpreadEX,2.25,3.5,2.63,2.25,3.5,2.63
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,Paddy Power,2.3,3.7,2.7,2.3,3.7,2.7
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,Skybet,2.25,3.5,2.6,2.25,3.5,2.6
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,Betfred,2.3,3.5,2.63,2.3,3.5,2.63
+SCO_20261226T1500_st-johnstone_vs_aberdeen,0fAfaM4l,Betfair,2.3,3.75,2.7,2.3,3.75,2.7
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,10bet,2.58,3.75,2.4,2.58,3.75,2.4
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,Midnite,2.6,3.75,2.3,2.63,3.75,2.3
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,Betfair,2.75,3.7,2.3,2.75,3.7,2.3
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,bet365,2.7,3.6,2.3,2.7,3.6,2.3
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,Betfred,2.6,3.6,2.3,2.6,3.6,2.3
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,SpreadEX,2.63,3.5,2.25,2.63,3.5,2.25
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,Paddy Power,2.7,3.6,2.3,2.7,3.6,2.3
+SCO_20261226T1500_falkirk_vs_dundee-utd,4jJVr1K7,Skybet,2.6,3.4,2.25,2.6,3.4,2.25
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,10bet,2.28,3.7,2.76,2.28,3.7,2.76
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,bet365,2.25,3.6,2.75,2.25,3.6,2.75
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,Midnite,2.3,3.6,2.7,2.25,3.5,2.8
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,Betfair,2.3,3.75,2.8,2.3,3.75,2.8
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,SpreadEX,2.2,3.5,2.7,2.2,3.5,2.7
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,Betfred,2.25,3.6,2.63,2.25,3.6,2.63
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,Skybet,2.2,3.5,2.63,2.2,3.5,2.63
+SCO_20261226T1500_dundee-fc_vs_st-mirren,dQFNpNke,Paddy Power,2.25,3.7,2.75,2.25,3.7,2.75
+SCO_20261226T1500_celtic_vs_motherwell,l0CFnqLr,Betfred,1.25,5.5,8.5,1.25,5.5,8.5
+SCO_20261226T1500_celtic_vs_motherwell,l0CFnqLr,10bet,1.26,5.7,10.25,1.26,5.7,10.25
+SCO_20261226T1500_celtic_vs_motherwell,l0CFnqLr,Coral,1.3,6.0,8.0,1.3,6.5,8.0
+SCO_20261226T1500_celtic_vs_motherwell,l0CFnqLr,SpreadEX,1.22,5.6,8.5,1.22,5.6,8.5
+SCO_20261226T1500_celtic_vs_motherwell,l0CFnqLr,Ladbrokes,1.3,6.0,8.0,1.3,6.5,7.5
+SCO_20261226T1500_celtic_vs_motherwell,l0CFnqLr,Midnite,1.25,5.75,8.5,1.25,5.75,9.0
+SCO_20261226T1500_celtic_vs_motherwell,l0CFnqLr,bet365,1.25,6.0,9.5,1.25,6.0,9.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Skybet,1.6,4.2,4.6,1.44,4.2,5.25
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Parimatch.uk,1.55,4.2,4.8,1.5,4.2,5.5
 SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Betway,1.57,4.33,4.75,1.48,4.5,5.25
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Betano.co.uk,1.53,4.2,5.0,1.5,4.2,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,bet365,1.53,4.33,5.25,1.5,4.5,5.2
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Betfred,1.5,4.33,5.0,1.44,4.5,5.5
-SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,BetMGM.uk,1.52,4.3,5.0,1.45,4.6,5.2
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Talksportbet,5.75,4.5,1.44,5.75,4.5,1.44
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Coral,1.61,4.33,4.8,1.5,4.8,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,BetMGM.uk,1.58,4.3,4.75,1.45,4.6,5.2
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,bet365,1.62,4.33,4.75,1.5,4.5,5.2
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Betfred,1.53,4.2,5.0,1.44,4.5,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,BetUK,1.58,4.3,4.8,1.48,4.7,5.25
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,SpreadEX,1.57,4.33,5.0,1.47,4.33,4.75
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Ladbrokes,1.61,4.33,4.6,1.5,4.6,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Unibetuk,1.6,4.35,5.0,1.48,4.5,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Talksportbet,1.55,4.2,4.8,1.5,4.2,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Betano.co.uk,1.55,4.2,4.8,1.5,4.2,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,William Hill,1.6,4.0,4.8,1.5,4.2,5.0
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Midnite,1.53,4.33,4.8,1.5,4.6,5.25
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Betfair,1.62,4.33,4.75,1.47,4.6,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,BetVictor,1.55,4.2,4.8,1.5,4.2,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,7BetUK,1.58,4.25,4.5,1.47,4.5,5.33
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,Paddy Power,1.62,4.33,4.75,1.44,4.5,5.5
+SCO_20261220T1430_rangers_vs_hearts,CGnz7D6c,10bet,1.6,4.4,4.55,1.5,4.65,5.3
 SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,SpreadEX,6.0,4.75,1.44,5.0,4.4,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Ladbrokes,5.75,4.8,1.48,5.25,4.8,1.5
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Unibetuk,5.75,4.75,1.48,5.5,4.75,1.45
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,William Hill,5.5,4.4,1.44,5.5,4.4,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betano.co.uk,5.75,4.5,1.44,5.75,4.5,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Coral,5.75,4.8,1.48,5.5,4.8,1.5
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betway,5.75,4.75,1.44,5.75,4.75,1.43
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,bet365,5.75,4.75,1.48,5.25,4.6,1.48
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betfred,5.5,4.5,1.44,5.5,4.5,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,BetMGM.uk,5.5,4.7,1.44,5.25,4.6,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,BetUK,5.6,4.8,1.45,5.5,4.7,1.45
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,7BetUK,5.75,4.75,1.42,5.75,4.75,1.42
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Paddy Power,5.5,4.75,1.44,5.5,4.75,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,10bet,6.0,4.6,1.45,6.0,4.6,1.45
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Skybet,5.5,4.5,1.44,5.25,4.33,1.4
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Parimatch.uk,5.75,4.5,1.44,5.75,4.5,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betfair,5.5,4.75,1.44,5.5,4.75,1.44
 SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Midnite,5.75,4.6,1.44,5.5,4.5,1.44
-SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,BetVictor,5.75,4.5,1.44,5.75,4.5,1.44
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Unibetuk,2.2,3.5,3.1,2.6,3.75,2.35
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,William Hill,2.2,3.25,3.1,2.7,3.4,2.38
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,10bet,2.22,3.4,3.1,2.64,3.65,2.4
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Ladbrokes,5.75,4.8,1.48,5.25,4.8,1.5
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betfair,5.5,4.75,1.44,5.5,4.75,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,BetVictor,6.0,4.6,1.4,5.75,4.5,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Skybet,5.5,4.5,1.44,5.25,4.33,1.4
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,10bet,6.0,4.6,1.45,6.0,4.6,1.45
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Parimatch.uk,6.0,4.6,1.4,5.75,4.5,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,7BetUK,5.33,4.5,1.47,5.75,4.75,1.42
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Paddy Power,5.5,4.75,1.44,5.5,4.75,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betfred,5.5,4.5,1.44,5.5,4.5,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,BetMGM.uk,5.6,4.75,1.45,5.25,4.6,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,bet365,5.75,4.75,1.48,5.25,4.6,1.48
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,BetUK,5.75,4.8,1.45,5.5,4.7,1.45
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Coral,5.75,4.8,1.48,5.5,4.8,1.5
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betway,5.75,4.75,1.43,5.75,4.75,1.43
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Unibetuk,5.75,4.75,1.48,5.5,4.75,1.45
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,William Hill,5.8,4.5,1.44,5.5,4.4,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Betano.co.uk,6.0,4.6,1.4,5.75,4.5,1.44
+SCO_20261220T1200_aberdeen_vs_celtic,fc72hEi4,Talksportbet,6.0,4.6,1.4,5.75,4.5,1.44
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Midnite,2.15,3.4,3.1,2.6,3.6,2.4
 SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Ladbrokes,2.25,3.5,3.0,2.75,3.5,2.4
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,7BetUK,2.2,3.5,2.86,2.57,3.6,2.36
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Midnite,2.2,3.4,3.0,2.6,3.6,2.4
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,bet365,2.2,3.6,3.0,2.6,3.6,2.38
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,BetUK,2.18,3.5,3.05,2.6,3.7,2.35
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,BetMGM.uk,2.15,3.45,3.05,2.55,3.65,2.3
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,7BetUK,2.17,3.5,3.0,2.57,3.6,2.36
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,William Hill,2.15,3.3,3.1,2.7,3.4,2.38
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,10bet,2.22,3.45,3.0,2.64,3.65,2.4
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Unibetuk,2.2,3.5,3.1,2.6,3.75,2.35
 SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Coral,2.25,3.5,3.0,2.75,3.5,2.4
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betano.co.uk,2.2,3.5,2.9,2.2,3.4,2.9
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,SpreadEX,2.2,3.4,3.1,2.55,3.5,2.3
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Talksportbet,2.2,3.5,2.9,2.2,3.4,2.9
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betfred,2.2,3.3,3.0,2.6,3.5,2.38
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betway,2.15,3.4,3.0,2.5,3.6,2.3
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Skybet,2.2,3.3,3.0,2.15,3.2,2.88
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Parimatch.uk,2.2,3.5,2.9,2.2,3.4,2.9
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Paddy Power,2.2,3.4,3.0,2.2,3.4,3.0
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betfair,2.2,3.4,3.0,2.2,3.4,3.0
-SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,BetVictor,2.2,3.5,2.9,2.2,3.4,2.9
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Midnite,1.8,3.6,3.9,1.67,3.9,4.5
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Ladbrokes,1.83,3.7,4.0,1.67,4.2,4.5
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,7BetUK,1.76,3.67,4.0,1.62,4.0,4.5
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,William Hill,1.8,3.5,4.0,1.67,3.8,4.5
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,bet365,2.2,3.6,3.0,2.6,3.6,2.38
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,BetUK,2.2,3.55,3.1,2.6,3.7,2.35
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,BetMGM.uk,2.15,3.5,3.05,2.55,3.65,2.3
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,SpreadEX,2.2,3.5,3.2,2.55,3.5,2.3
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betfair,2.2,3.5,3.2,2.2,3.4,3.0
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Talksportbet,2.15,3.4,3.0,2.2,3.4,2.9
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,BetVictor,2.15,3.4,3.0,2.2,3.4,2.9
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betano.co.uk,2.15,3.4,3.0,2.2,3.4,2.9
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betway,2.15,3.5,3.1,2.5,3.6,2.3
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Betfred,2.15,3.4,3.0,2.6,3.5,2.38
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Paddy Power,2.15,3.5,3.1,2.2,3.4,3.0
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Skybet,2.15,3.6,3.0,2.15,3.2,2.88
+SCO_20261219T1500_st-mirren_vs_falkirk,IDkr5iyA,Parimatch.uk,2.15,3.4,3.0,2.2,3.4,2.9
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Coral,1.83,3.8,4.0,1.67,4.2,4.5
 SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,10bet,1.81,3.75,4.0,1.63,4.2,4.65
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Skybet,1.75,4.0,4.0,1.7,3.6,3.9
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Parimatch.uk,1.75,3.7,4.0,1.73,3.7,4.1
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,7BetUK,1.8,3.67,4.0,1.62,4.0,4.5
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Paddy Power,1.8,3.8,4.0,1.75,3.8,4.2
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Midnite,1.75,3.75,4.0,1.67,3.9,4.5
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Betfair,1.8,3.8,4.2,1.75,3.9,4.2
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,BetVictor,1.75,3.7,4.0,1.73,3.7,4.1
 SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Unibetuk,1.84,3.75,4.0,1.65,4.0,4.5
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Coral,1.83,3.75,4.0,1.67,4.2,4.5
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,bet365,1.8,3.9,4.1,1.67,4.0,4.33
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,BetMGM.uk,1.83,3.65,3.9,1.62,4.1,4.3
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,BetUK,1.83,3.7,3.95,1.64,4.2,4.4
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,SpreadEX,1.8,3.75,4.0,1.62,3.8,4.0
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Betfair,1.8,3.75,4.1,1.75,3.9,4.2
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Talksportbet,1.8,3.6,3.9,1.73,3.7,4.1
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,BetVictor,1.8,3.6,3.9,1.73,3.7,4.1
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Betano.co.uk,1.8,3.6,3.9,1.73,3.7,4.1
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Betway,1.8,3.75,3.8,1.65,4.0,4.2
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Betano.co.uk,1.75,3.7,4.0,1.73,3.7,4.1
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,William Hill,1.8,3.6,4.0,1.67,3.8,4.5
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Ladbrokes,1.83,3.75,3.9,1.67,4.2,4.5
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,SpreadEX,1.8,3.8,4.0,1.62,3.8,4.0
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Talksportbet,1.75,3.7,4.0,1.73,3.7,4.1
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,BetMGM.uk,1.8,3.7,3.9,1.62,4.1,4.3
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,bet365,1.8,3.8,4.1,1.67,4.0,4.33
 SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Betfred,1.73,3.6,4.0,1.67,3.75,4.33
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Paddy Power,1.8,3.75,4.0,1.75,3.8,4.2
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Skybet,1.8,3.6,3.9,1.7,3.6,3.9
-SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Parimatch.uk,1.8,3.6,3.9,1.73,3.7,4.1
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,10bet,1.73,3.75,4.45,1.73,3.8,4.35
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,William Hill,1.75,3.6,4.2,1.75,3.6,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Unibetuk,1.78,3.75,4.25,1.7,3.9,4.25
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Ladbrokes,1.8,3.8,4.2,1.75,3.8,4.33
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,7BetUK,1.73,3.67,4.2,1.73,3.67,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,BetMGM.uk,1.77,3.7,4.0,1.68,3.8,4.1
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,bet365,1.8,3.9,4.1,1.7,3.9,4.2
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,BetUK,1.85,3.75,4.0,1.64,4.2,4.4
+SCO_20261219T1500_motherwell_vs_dundee-fc,pAflqAEj,Betway,1.8,3.8,3.8,1.65,4.0,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Paddy Power,1.73,3.8,4.4,1.75,3.8,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,7BetUK,1.73,3.8,4.2,1.73,3.67,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,BetUK,1.75,3.9,4.3,1.7,3.9,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Skybet,1.7,4.0,4.2,1.7,3.5,4.0
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,10bet,1.73,3.8,4.35,1.73,3.8,4.35
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Parimatch.uk,1.7,3.8,4.2,1.7,3.75,4.2
 SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Midnite,1.73,3.75,4.2,1.7,3.9,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,BetUK,1.8,3.75,4.1,1.7,3.9,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Coral,1.8,3.9,4.2,1.75,3.8,4.33
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Skybet,1.75,3.6,4.2,1.7,3.5,4.0
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betway,1.75,3.8,4.2,1.75,3.75,4.0
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Parimatch.uk,1.73,3.75,4.1,1.7,3.75,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betfred,1.73,3.6,4.2,1.7,3.75,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Talksportbet,1.73,3.75,4.1,1.7,3.75,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,SpreadEX,1.75,3.8,4.33,1.67,3.75,4.0
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betano.co.uk,1.73,3.75,4.1,1.7,3.75,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betfair,1.75,3.8,4.33,1.75,3.8,4.33
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,BetVictor,1.73,3.75,4.1,1.7,3.75,4.2
-SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Paddy Power,1.75,3.8,4.33,1.75,3.8,4.2
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,William Hill,1.91,3.9,3.3,1.73,4.0,3.9
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,10bet,1.84,4.1,3.5,1.67,4.2,4.3
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Unibetuk,1.93,4.0,3.4,1.67,4.25,4.0
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Ladbrokes,1.91,4.0,3.4,1.7,4.33,4.0
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,7BetUK,1.83,4.0,3.4,1.67,4.2,4.0
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,bet365,1.9,4.1,3.4,1.7,4.2,3.9
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,BetUK,1.95,4.0,3.3,1.68,4.4,3.95
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,BetMGM.uk,1.92,3.95,3.25,1.64,4.3,3.85
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Midnite,1.85,4.0,3.4,1.7,4.0,4.0
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Coral,1.91,4.0,3.4,1.73,4.4,4.0
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Talksportbet,1.87,3.9,3.3,1.8,4.0,3.5
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,SpreadEX,1.91,4.0,3.4,1.67,4.0,3.75
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betano.co.uk,1.87,3.9,3.3,1.8,4.0,3.5
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betfred,1.83,4.0,3.3,1.67,4.2,3.75
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betway,1.88,4.0,3.3,1.7,4.2,3.75
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Skybet,1.91,3.9,3.3,1.75,3.9,3.3
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Parimatch.uk,1.87,3.9,3.3,1.8,4.0,3.5
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Paddy Power,1.91,4.0,3.4,1.83,4.2,3.5
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betfair,1.91,4.1,3.4,1.85,4.2,3.6
-SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,BetVictor,1.87,3.9,3.3,1.8,4.0,3.5
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betfair,1.73,3.9,4.4,1.75,3.8,4.33
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,SpreadEX,1.73,3.9,4.5,1.67,3.75,4.0
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Ladbrokes,1.75,3.8,4.33,1.75,3.8,4.33
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Talksportbet,1.7,3.8,4.2,1.7,3.75,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,BetVictor,1.7,3.8,4.2,1.7,3.75,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,William Hill,1.75,3.6,4.33,1.75,3.6,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Unibetuk,1.75,3.9,4.25,1.7,3.9,4.25
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betano.co.uk,1.7,3.8,4.2,1.7,3.75,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betway,1.73,3.8,4.33,1.75,3.75,4.0
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Coral,1.75,3.9,4.4,1.75,3.8,4.33
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,BetMGM.uk,1.73,3.8,4.1,1.68,3.8,4.1
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,bet365,1.7,4.0,4.33,1.7,3.9,4.2
+SCO_20261219T1500_hibernian_vs_st-johnstone,lv9IlWjT,Betfred,1.7,3.75,4.2,1.7,3.75,4.2
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betway,1.95,4.0,3.2,1.7,4.2,3.75
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,10bet,1.97,3.95,3.25,1.67,4.2,4.3
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Skybet,1.91,4.33,3.2,1.75,3.9,3.3
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Parimatch.uk,1.9,3.9,3.25,1.8,4.0,3.5
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,7BetUK,1.91,4.0,3.25,1.67,4.2,4.0
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Paddy Power,1.95,4.0,3.3,1.83,4.2,3.5
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Midnite,1.91,3.9,3.25,1.7,4.0,4.0
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betfair,1.95,4.2,3.3,1.85,4.2,3.6
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,BetVictor,1.9,3.9,3.25,1.8,4.0,3.5
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Unibetuk,1.98,4.0,3.25,1.67,4.25,4.0
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,William Hill,1.95,3.9,3.25,1.73,4.0,3.9
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betano.co.uk,1.9,3.9,3.25,1.8,4.0,3.5
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Talksportbet,1.9,3.9,3.25,1.8,4.0,3.5
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,SpreadEX,1.95,4.0,3.3,1.67,4.0,3.75
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Ladbrokes,1.95,4.0,3.3,1.7,4.33,4.0
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,bet365,1.91,4.1,3.3,1.7,4.2,3.9
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Betfred,1.9,4.0,3.2,1.67,4.2,3.75
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,BetMGM.uk,1.95,3.95,3.2,1.64,4.3,3.85
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,BetUK,1.98,4.0,3.3,1.68,4.4,3.95
+SCO_20261219T1500_dundee-utd_vs_kilmarnock,tE5AjhMG,Coral,1.95,4.0,3.3,1.73,4.4,4.0

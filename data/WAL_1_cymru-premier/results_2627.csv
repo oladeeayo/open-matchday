@@ -1,18 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-6,2026-08-31,14:30,Airbus,Holywell,6,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,14:30,Ammanford,Cardiff Metropolitan,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,14:30,Briton Ferry,Barry,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,14:30,Cambrian United,Penybont,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,14:30,Flint,Connahs Q.,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,14:30,Haverfordwest,Trefelin,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,15:00,Caernarfon,TNS,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,17:15,Colwyn Bay,Llandudno,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,19:45,Briton Ferry,Airbus,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,19:45,Caernarfon,Flint,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,19:45,Cardiff Metropolitan,Cambrian United,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,19:45,Connahs Q.,Haverfordwest,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,19:45,Holywell,Trefelin,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-04,19:45,Llandudno,Ammanford,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-05,12:30,Penybont,Colwyn Bay,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 7,2026-09-05,17:15,TNS,Barry,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-09-11,19:45,Airbus,TNS,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -110,3 +96,10 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 19,2026-12-05,18:15,Barry,Colwyn Bay,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
 19,2026-12-05,18:15,TNS,Penybont,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-09,20:45,Holywell,Llandudno,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-12-18,20:45,Airbus,Llandudno,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-12-18,20:45,Ammanford,Barry,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-12-18,20:45,Briton Ferry,Caernarfon,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-12-18,20:45,Cardiff Metropolitan,Connahs Q.,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-12-18,20:45,Colwyn Bay,TNS,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-12-18,20:45,Flint,Trefelin,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-12-18,20:45,Penybont,Holywell,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway

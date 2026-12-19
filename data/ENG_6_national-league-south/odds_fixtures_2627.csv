@@ -1,13 +1,25 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-22,2026-12-19,16:00,Truro,Chelmsford,ENG_20261219T1500_truro_vs_chelmsford,4CO3dlsI,2026-12-19T15:00:00Z,13,1.7,3.8,4.33,1.65,1.65,Unibetuk,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Torquay,Tonbridge,ENG_20261219T1500_torquay_vs_tonbridge,WbQebAC5,2026-12-19T15:00:00Z,13,1.75,3.8,4.2,1.58,1.58,Unibetuk,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Slough,Dover,ENG_20261219T1500_slough-town_vs_dover-ath,OYMm0Wsg,2026-12-19T15:00:00Z,9,2.45,3.8,2.4,1.36,1.36,Skybet,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Salisbury,Horsham FC,ENG_20261219T1500_salisbury_vs_horsham-fc,xIOu2hDt,2026-12-19T15:00:00Z,13,2.15,3.5,3.0,1.57,1.67,William Hill,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Maidstone,Walton & Hersham,ENG_20261219T1500_maidstone_vs_walton-hersham,nkDUfy6D,2026-12-19T15:00:00Z,13,1.33,5.5,7.5,1.62,1.4,Betfair,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Hemel Hempstead,Farnborough,ENG_20261219T1500_hemel-hempstead_vs_farnborough,vP9Mdcy1,2026-12-19T15:00:00Z,13,2.15,3.75,2.88,1.45,1.58,Unibetuk,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Hampton & Richmond,Weston-super-Mare,ENG_20261219T1500_hampton-richmond_vs_weston-super-mare,Wb6EbJ6l,2026-12-19T15:00:00Z,13,3.0,3.5,2.2,1.6,1.7,BetVictor,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Folkestone,Ebbsfleet,ENG_20261219T1500_folkestone_vs_ebbsfleet,zTKr4uqR,2026-12-19T15:00:00Z,13,4.4,3.9,1.7,1.62,1.62,Unibetuk,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Farnham,Dag & Red,ENG_20261219T1500_farnham_vs_dagenham-red,UVHz61EE,2026-12-19T15:00:00Z,13,2.5,3.5,2.5,1.48,1.58,Unibetuk,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Dorking,Maidenhead,ENG_20261219T1500_dorking-wanderers_vs_maidenhead,2PPlrbM7,2026-12-19T15:00:00Z,13,1.53,4.6,5.0,1.5,1.4,Betfair,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Chesham,Braintree,ENG_20261219T1500_chesham_vs_braintree,UBRtpKie,2026-12-19T15:00:00Z,13,1.85,4.0,3.5,1.5,1.54,Unibetuk,2026-12-18T04:47:31Z
-22,2026-12-19,16:00,Billericay,AFC Totton,ENG_20261219T1500_billericay_vs_afc-totton,MoOYotNr,2026-12-19T15:00:00Z,13,1.6,4.33,5.0,1.5,1.44,10bet,2026-12-18T04:47:31Z
+23,2026-12-26,16:00,Walton & Hersham,Hampton & Richmond,ENG_20261226T1500_walton-hersham_vs_hampton-richmond,nTstvnQc,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Truro,Torquay,ENG_20261226T1500_truro_vs_torquay,fZffGrYj,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Tonbridge,AFC Totton,ENG_20261226T1500_tonbridge_vs_afc-totton,QJ4OL4AT,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Slough,Maidenhead,ENG_20261226T1500_slough-town_vs_maidenhead,Ig1GNQuH,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Salisbury,Weston-super-Mare,ENG_20261226T1500_salisbury_vs_weston-super-mare,pt38PnB4,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Farnborough,Farnham,ENG_20261226T1500_farnborough_vs_farnham,SMNzBmdB,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Dorking,Horsham FC,ENG_20261226T1500_dorking-wanderers_vs_horsham-fc,nqMKEVdn,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,16:00,Chelmsford,Braintree,ENG_20261226T1500_chelmsford_vs_braintree,CxSBfSBU,2026-12-26T15:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,15:00,Hemel Hempstead,Chesham,ENG_20261226T1400_hemel-hempstead_vs_chesham,WICE35lo,2026-12-26T14:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,14:00,Maidstone,Billericay,ENG_20261226T1300_maidstone_vs_billericay,xGa0R8th,2026-12-26T13:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,14:00,Folkestone,Dover,ENG_20261226T1300_folkestone_vs_dover-ath,zmRr9RQN,2026-12-26T13:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+23,2026-12-26,14:00,Ebbsfleet,Dag & Red,ENG_20261226T1300_ebbsfleet_vs_dagenham-red,KdKSC9Rb,2026-12-26T13:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Truro,Chelmsford,ENG_20261219T1500_truro_vs_chelmsford,4CO3dlsI,2026-12-19T15:00:00Z,19,1.87,3.65,3.9,1.62,1.67,SpreadEX,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Torquay,Tonbridge,ENG_20261219T1500_torquay_vs_tonbridge,WbQebAC5,2026-12-19T15:00:00Z,19,1.75,3.8,4.2,1.58,1.58,Unibetuk,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Slough,Dover,ENG_20261219T1500_slough-town_vs_dover-ath,OYMm0Wsg,2026-12-19T15:00:00Z,15,2.35,3.9,2.55,1.33,1.36,10bet,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Salisbury,Horsham FC,ENG_20261219T1500_salisbury_vs_horsham-fc,xIOu2hDt,2026-12-19T15:00:00Z,19,1.75,3.8,4.4,1.62,1.65,Unibetuk,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Maidstone,Walton & Hersham,ENG_20261219T1500_maidstone_vs_walton-hersham,nkDUfy6D,2026-12-19T15:00:00Z,19,1.33,5.5,7.5,1.62,1.36,10bet,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Hemel Hempstead,Farnborough,ENG_20261219T1500_hemel-hempstead_vs_farnborough,vP9Mdcy1,2026-12-19T15:00:00Z,19,2.15,3.8,2.88,1.45,1.58,Unibetuk,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Hampton & Richmond,Weston-super-Mare,ENG_20261219T1500_hampton-richmond_vs_weston-super-mare,Wb6EbJ6l,2026-12-19T15:00:00Z,19,2.75,3.6,2.38,1.58,1.7,Unibetuk,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Folkestone,Ebbsfleet,ENG_20261219T1500_folkestone_vs_ebbsfleet,zTKr4uqR,2026-12-19T15:00:00Z,19,4.5,3.9,1.67,1.62,1.6,10bet,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Farnham,Dag & Red,ENG_20261219T1500_farnham_vs_dagenham-red,UVHz61EE,2026-12-19T15:00:00Z,19,2.55,4.33,2.5,1.55,1.58,Unibetuk,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Dorking,Maidenhead,ENG_20261219T1500_dorking-wanderers_vs_maidenhead,2PPlrbM7,2026-12-19T15:00:00Z,19,1.53,4.75,5.0,1.5,1.38,10bet,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Chesham,Braintree,ENG_20261219T1500_chesham_vs_braintree,UBRtpKie,2026-12-19T15:00:00Z,19,1.85,4.0,3.5,1.5,1.54,Unibetuk,2026-12-19T04:41:39Z
+22,2026-12-19,16:00,Billericay,AFC Totton,ENG_20261219T1500_billericay_vs_afc-totton,MoOYotNr,2026-12-19T15:00:00Z,19,1.6,4.33,5.0,1.5,1.42,10bet,2026-12-19T04:41:39Z
