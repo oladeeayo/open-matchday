@@ -1,0 +1,795 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-01-28,Chapecoense,Santos,16,1,0,Walter Clar,H,,Penalty - Scored
+1,2026-01-28,Chapecoense,Santos,46,1,1,Gabriel Menino,A,Igor,Goal
+1,2026-01-28,Chapecoense,Santos,67,1,2,Álvaro Barreal,A,Zé Rafael,Goal
+1,2026-01-28,Chapecoense,Santos,73,2,2,Higor Matheus Meritão,H,,Goal
+1,2026-01-28,Chapecoense,Santos,90,3,2,Rafael Cavalheira,H,Jean,Goal
+1,2026-01-28,Corinthians,Bahia,12,1,0,Breno Bidon,H,Rodrigo Garro,Goal
+1,2026-01-28,Corinthians,Bahia,32,1,1,Jean Lucas,A,Gilberto,Goal
+1,2026-01-28,Corinthians,Bahia,46,1,2,Willian José,A,,Penalty - Scored
+1,2026-01-28,Atlético-MG,Palmeiras,44,1,0,Victor Hugo,H,Renan Lodi,Goal
+1,2026-01-28,Atlético-MG,Palmeiras,74,2,0,Khellven,H,,Own Goal
+1,2026-01-28,Atlético-MG,Palmeiras,84,2,1,Vitor Roque,A,,Goal
+1,2026-01-28,Internacional,Athletico-PR,9,0,1,Stiven Mendoza,A,Kevin Viveros,Goal
+1,2026-01-28,Vitória,Remo,77,1,0,Gabriel Baralhas,H,Erick,Goal
+1,2026-01-28,Fluminense,Grêmio,46,1,0,Nonato,H,,Goal
+1,2026-01-28,Fluminense,Grêmio,59,2,0,Luciano Acosta,H,René,Goal
+1,2026-01-28,Fluminense,Grêmio,75,2,1,Carlos Vinícius,A,Gustavo Martins,Goal
+1,2026-01-29,Mirassol,Vasco da Gama,32,1,0,Carlos Cuesta,H,,Own Goal
+1,2026-01-29,Mirassol,Vasco da Gama,54,2,0,Carlos Eduardo,H,Alesson,Goal
+1,2026-01-29,São Paulo,Flamengo,54,0,1,Gonzalo Plata,A,Pedro,Goal
+1,2026-01-29,São Paulo,Flamengo,71,1,1,Danielzinho,H,,Goal
+1,2026-01-30,Botafogo,Cruzeiro,48,1,0,Danilo Santos,H,Arthur Cabral,Goal
+1,2026-01-30,Botafogo,Cruzeiro,76,2,0,Matheus Martins,H,Álvaro Montoro,Goal
+1,2026-01-30,Botafogo,Cruzeiro,91,3,0,Artur,H,,Goal
+2,2026-02-04,Remo,Mirassol,8,1,0,João Pedro,H,Alef Manga,Goal
+2,2026-02-04,Remo,Mirassol,39,2,0,Alef Manga,H,,Goal
+2,2026-02-04,Remo,Mirassol,81,2,1,Igor Marques,A,José Aldo,Goal
+2,2026-02-04,Remo,Mirassol,89,2,2,Nathan Fogaça,A,João Victor,Goal
+2,2026-02-04,Santos,São Paulo,50,1,0,Zé Rafael,H,,Goal
+2,2026-02-04,Flamengo,Internacional,47,0,1,Rafael Borré,A,Johan Carbonero,Goal
+2,2026-02-04,Flamengo,Internacional,68,1,1,Giorgian de Arrascaeta,H,,Penalty - Scored
+2,2026-02-04,Red Bull Bragantino,Atlético-MG,38,1,0,Gustavinho,H,,Goal
+2,2026-02-05,Vasco da Gama,Chapecoense,55,1,0,José Luis Rodríguez,H,Andrés Gómez,Goal
+2,2026-02-05,Grêmio,Botafogo,17,0,1,Arthur Cabral,A,Alexander Barboza,Goal
+2,2026-02-05,Grêmio,Botafogo,26,1,1,Carlos Vinícius,H,,Goal
+2,2026-02-05,Grêmio,Botafogo,36,1,2,Danilo Santos,A,Álvaro Montoro,Goal
+2,2026-02-05,Grêmio,Botafogo,57,2,2,Carlos Vinícius,H,,Penalty - Scored
+2,2026-02-05,Grêmio,Botafogo,60,3,2,Mateus Tetê,H,Francis Amuzu,Goal
+2,2026-02-05,Grêmio,Botafogo,79,4,2,Edenilson,H,,Goal
+2,2026-02-05,Grêmio,Botafogo,86,4,3,Danilo Santos,A,Alexander Barboza,Goal
+2,2026-02-05,Palmeiras,Vitória,28,1,0,Gustavo Gómez,H,Murilo,Goal
+2,2026-02-05,Palmeiras,Vitória,50,2,0,Maurício,H,Joaquín Piquerez,Goal
+2,2026-02-05,Palmeiras,Vitória,56,2,1,Dudu,A,Fabrício Santos,Goal
+2,2026-02-05,Palmeiras,Vitória,63,3,1,Allan Elias,H,Andreas Pereira,Goal
+2,2026-02-05,Palmeiras,Vitória,80,4,1,Ramón Sosa,H,Andreas Pereira,Goal
+2,2026-02-05,Bahia,Fluminense,20,0,1,John Kennedy,A,Nonato,Goal
+2,2026-02-05,Bahia,Fluminense,78,1,1,Cristian Olivera,H,,Goal
+2,2026-02-06,Cruzeiro,Coritiba,19,1,0,Matheus Pereira,H,Lucas Romero,Goal
+2,2026-02-06,Cruzeiro,Coritiba,45,1,1,Joaquín Lavega,A,Bruno Melo,Goal
+2,2026-02-06,Cruzeiro,Coritiba,53,1,2,Breno,A,,Goal
+3,2026-02-11,Atlético-MG,Remo,22,1,0,Hulk,H,Victor Hugo,Goal
+3,2026-02-11,Atlético-MG,Remo,42,1,1,Vitor Bueno,A,,Goal
+3,2026-02-11,Atlético-MG,Remo,87,1,2,Yago Pikachu,A,Patrick de Paula,Goal
+3,2026-02-11,Atlético-MG,Remo,92,1,3,Alef Manga,A,Patrick de Paula,Goal
+3,2026-02-11,Atlético-MG,Remo,99,2,3,Dudu,H,,Goal
+3,2026-02-11,Vitória,Flamengo,15,0,1,Erick Pulgar,A,Everton,Goal
+3,2026-02-11,Vitória,Flamengo,49,0,2,Everton,A,Léo Ortiz,Goal
+3,2026-02-11,Vitória,Flamengo,51,1,2,Matheus,H,Gabriel Baralhas,Goal
+3,2026-02-11,Chapecoense,Coritiba,41,0,1,Breno,A,Lucas Ronier,Goal
+3,2026-02-11,Chapecoense,Coritiba,45,1,1,Walter Clar,H,Everton,Goal
+3,2026-02-11,Chapecoense,Coritiba,57,1,2,Breno,A,,Goal
+3,2026-02-11,Chapecoense,Coritiba,59,1,3,Pedro Rocha,A,Lucas Ronier,Goal
+3,2026-02-11,Chapecoense,Coritiba,91,2,3,Rubens Tadeu Hartmann Ricoldi,H,Walter Clar,Goal
+3,2026-02-11,Mirassol,Cruzeiro,23,0,1,Wanderson,A,Lucas Romero,Goal
+3,2026-02-11,Mirassol,Cruzeiro,38,1,1,Nathan Fogaça,H,,Goal
+3,2026-02-11,Mirassol,Cruzeiro,53,2,1,Negueba,H,,Goal
+3,2026-02-11,Mirassol,Cruzeiro,85,2,2,Kaio Jorge,A,,Penalty - Scored
+3,2026-02-12,Corinthians,Red Bull Bragantino,74,1,0,Matheus Bidu,H,,Goal
+3,2026-02-12,São Paulo,Grêmio,24,1,0,Lucas Moura,H,,Penalty - Scored
+3,2026-02-12,São Paulo,Grêmio,59,2,0,Jonathan Calleri,H,Luciano,Goal
+3,2026-02-12,Vasco da Gama,Bahia,22,0,1,Luciano Juba,A,Éverton Ribeiro,Goal
+3,2026-02-12,Athletico-PR,Santos,6,1,0,Julimar,H,,Penalty - Scored
+3,2026-02-12,Athletico-PR,Santos,17,1,1,Thaciano,A,,Goal
+3,2026-02-12,Athletico-PR,Santos,91,2,1,Kevin Viveros,H,Lucas Esquivel,Goal
+3,2026-02-13,Internacional,Palmeiras,36,1,0,Ronaldo,H,,Goal
+3,2026-02-13,Internacional,Palmeiras,52,1,1,Vitor Roque,A,,Goal
+3,2026-02-13,Internacional,Palmeiras,82,1,2,Andreas Pereira,A,Lucas Evangelista,Goal
+4,2026-02-19,Athletico-PR,Corinthians,20,0,1,Rodrigo Garro,A,,Goal
+5,2026-02-25,Cruzeiro,Corinthians,9,1,0,Matheus Pereira,H,,Goal
+5,2026-02-25,Red Bull Bragantino,Athletico-PR,79,0,1,Julimar,A,Gastón Benavídez,Goal
+5,2026-02-25,Remo,Internacional,4,0,1,Alan Patrick,A,Vitinho,Goal
+5,2026-02-25,Remo,Internacional,14,1,1,Leonel Picco,H,Alef Manga,Goal
+5,2026-02-25,Coritiba,São Paulo,57,0,1,Cauly,A,,Penalty - Scored
+5,2026-02-26,Grêmio,Atlético-MG,56,0,1,Victor Hugo,A,Éverson,Goal
+5,2026-02-26,Grêmio,Atlético-MG,66,1,1,Marlon,H,Erick Noriega,Goal
+5,2026-02-26,Palmeiras,Fluminense,9,1,0,Vitor Roque,H,,Penalty - Scored
+5,2026-02-26,Palmeiras,Fluminense,13,2,0,Allan Elias,H,José Manuel López,Goal
+5,2026-02-26,Palmeiras,Fluminense,40,2,1,Luciano Acosta,A,,Goal
+5,2026-02-26,Santos,Vasco da Gama,25,1,0,Neymar,H,Moisés,Goal
+5,2026-02-26,Santos,Vasco da Gama,43,1,1,Cauan Barros,A,,Goal
+5,2026-02-26,Santos,Vasco da Gama,61,2,1,Neymar,H,,Goal
+6,2026-03-11,Bahia,Vitória,47,0,1,Ramon,A,,Goal
+6,2026-03-11,Bahia,Vitória,51,1,1,Jean Lucas,H,Willian José,Goal
+6,2026-03-11,Mirassol,Santos,21,1,0,Igor Marques,H,Alesson,Goal
+6,2026-03-11,Mirassol,Santos,71,2,0,Negueba,H,Shaylon,Goal
+6,2026-03-11,Mirassol,Santos,80,2,1,Gabriel Barbosa,A,,Goal
+6,2026-03-11,Mirassol,Santos,88,2,2,Gabriel Barbosa,A,,Penalty - Scored
+6,2026-03-11,Atlético-MG,Internacional,2,1,0,Tomás Cuello,H,Hulk,Goal
+6,2026-03-12,São Paulo,Chapecoense,60,1,0,Jonathan Calleri,H,Damián Bobadilla,Goal
+6,2026-03-12,Flamengo,Cruzeiro,5,1,0,Pedro,H,,Goal
+6,2026-03-12,Flamengo,Cruzeiro,98,2,0,Jorge Carrascal,H,Samuel Lino,Goal
+6,2026-03-12,Remo,Fluminense,16,0,1,John Kennedy,A,René,Goal
+6,2026-03-12,Vasco da Gama,Palmeiras,40,0,1,José Manuel López,A,Marlon Freitas,Goal
+6,2026-03-12,Vasco da Gama,Palmeiras,63,1,1,Thiago Mendes,H,David,Goal
+6,2026-03-12,Vasco da Gama,Palmeiras,74,2,1,Cuiabano,H,Paulo Henrique,Goal
+6,2026-03-13,Grêmio,Red Bull Bragantino,66,0,1,Rodriguinho,A,Juninho Capixaba,Goal
+6,2026-03-14,Botafogo,Flamengo,13,0,1,Samuel Lino,A,Guillermo Varela,Goal
+6,2026-03-14,Botafogo,Flamengo,49,0,2,Pedro,A,Guillermo Varela,Goal
+6,2026-03-14,Vitória,Atlético-MG,68,1,0,Erick,H,Gabriel Baralhas,Goal
+6,2026-03-15,Cruzeiro,Vasco da Gama,70,1,0,Neyser Villareal,H,Chico,Goal
+6,2026-03-15,Cruzeiro,Vasco da Gama,86,1,1,Brenner,A,José Luis Rodríguez,Goal
+6,2026-03-15,Red Bull Bragantino,São Paulo,36,1,0,José Herrera,H,,Goal
+6,2026-03-15,Red Bull Bragantino,São Paulo,53,1,1,Sabino,A,Danielzinho,Goal
+6,2026-03-15,Fluminense,Athletico-PR,5,0,1,Stiven Mendoza,A,Bruno Zapelli,Goal
+6,2026-03-15,Fluminense,Athletico-PR,9,1,1,Hércules,H,Jefferson Savarino,Goal
+6,2026-03-15,Fluminense,Athletico-PR,37,2,1,Agustín Canobbio,H,Jefferson Savarino,Goal
+6,2026-03-15,Fluminense,Athletico-PR,94,3,1,Guilherme Arana,H,,Goal
+6,2026-03-15,Internacional,Bahia,23,0,1,Willian José,A,,Goal
+6,2026-03-15,Santos,Corinthians,18,0,1,Memphis Depay,A,Kaio,Goal
+6,2026-03-15,Santos,Corinthians,21,1,1,Gabriel Barbosa,H,Neymar,Goal
+6,2026-03-15,Coritiba,Remo,24,1,0,Pedro Rocha,H,Breno,Goal
+6,2026-03-15,Palmeiras,Mirassol,26,1,0,José Manuel López,H,Maurício,Goal
+7,2026-03-16,Chapecoense,Grêmio,28,1,0,Walter Clar,H,,Penalty - Scored
+7,2026-03-16,Chapecoense,Grêmio,48,1,1,Juan Nardoni,A,,Goal
+7,2026-03-18,Mirassol,Coritiba,64,0,1,Joaquín Lavega,A,,Goal
+7,2026-03-18,Bahia,Red Bull Bragantino,17,1,0,Luciano Juba,H,Jean Lucas,Goal
+7,2026-03-18,Bahia,Red Bull Bragantino,40,2,0,Erick,H,,Goal
+7,2026-03-18,Palmeiras,Botafogo,9,1,0,Allan Elias,H,Andreas Pereira,Goal
+7,2026-03-18,Palmeiras,Botafogo,53,2,0,Jhon Arias,H,Andreas Pereira,Goal
+7,2026-03-18,Palmeiras,Botafogo,59,2,1,Danilo Santos,A,,Goal
+7,2026-03-18,Athletico-PR,Cruzeiro,1,1,0,Stiven Mendoza,H,,Goal
+7,2026-03-18,Athletico-PR,Cruzeiro,10,2,0,Kevin Viveros,H,,Penalty - Scored
+7,2026-03-18,Athletico-PR,Cruzeiro,58,2,1,Neyser Villareal,A,Kaiki,Goal
+7,2026-03-19,Flamengo,Remo,48,1,0,Samuel Lino,H,Luiz Araújo,Goal
+7,2026-03-19,Flamengo,Remo,54,2,0,Luiz Araújo,H,,Goal
+7,2026-03-19,Santos,Internacional,46,0,1,Zé Ivaldo,A,,Own Goal
+7,2026-03-19,Santos,Internacional,56,1,1,Neymar,H,,Penalty - Scored
+7,2026-03-19,Santos,Internacional,95,1,2,Johan Carbonero,A,,Goal
+7,2026-03-19,Vasco da Gama,Fluminense,1,0,1,Agustín Canobbio,A,Luciano Acosta,Goal
+7,2026-03-19,Vasco da Gama,Fluminense,54,0,2,Hércules,A,Luciano Acosta,Goal
+7,2026-03-19,Vasco da Gama,Fluminense,59,1,2,Nuno Moreira,H,,Goal
+7,2026-03-19,Grêmio,Vitória,27,1,0,Camutanga,H,,Own Goal
+7,2026-03-19,Grêmio,Vitória,54,2,0,Francis Amuzu,H,Weverton,Goal
+7,2026-03-21,Red Bull Bragantino,Botafogo,8,0,1,Alex Telles,A,,Penalty - Scored
+7,2026-03-21,Red Bull Bragantino,Botafogo,15,1,1,Lucas Barbosa,H,Henry Mosquera,Goal
+7,2026-03-22,Corinthians,Flamengo,3,0,1,Lucas Paquetá,A,Pedro,Goal
+7,2026-03-22,Corinthians,Flamengo,19,1,1,Yuri Alberto,H,Matheus Bidu,Goal
+7,2026-03-22,São Paulo,Palmeiras,6,0,1,Jhon Arias,A,José Manuel López,Goal
+7,2026-03-22,Athletico-PR,Coritiba,22,1,0,Eduardo,H,Julimar,Goal
+7,2026-03-22,Athletico-PR,Coritiba,56,2,0,Kevin Viveros,H,Gastón Benavídez,Goal
+7,2026-03-22,Remo,Bahia,49,1,0,Gabriel Taliari,H,,Goal
+7,2026-03-22,Remo,Bahia,54,2,0,Vitor Bueno,H,,Goal
+7,2026-03-22,Remo,Bahia,58,3,0,Gabriel Taliari,H,Vitor Bueno,Goal
+7,2026-03-22,Remo,Bahia,83,4,0,Jajá,H,Alef Manga,Goal
+7,2026-03-22,Vasco da Gama,Grêmio,7,1,0,Thiago Mendes,H,Cuiabano,Goal
+7,2026-03-22,Vasco da Gama,Grêmio,34,2,0,David,H,Cuiabano,Goal
+7,2026-03-22,Vasco da Gama,Grêmio,38,2,1,Carlos Vinícius,A,Juan Nardoni,Goal
+7,2026-03-22,Internacional,Chapecoense,51,1,0,Alan Patrick,H,,Penalty - Scored
+7,2026-03-22,Vitória,Mirassol,28,1,0,Gabriel Baralhas,H,,Goal
+8,2026-03-29,Athletico-PR,Botafogo,4,1,0,Kevin Viveros,H,Eduardo,Goal
+8,2026-03-29,Athletico-PR,Botafogo,43,1,1,Edenilson,A,,Goal
+8,2026-03-29,Athletico-PR,Botafogo,48,2,1,Kevin Viveros,H,Gastón Benavídez,Goal
+9,2026-04-01,Bahia,Athletico-PR,35,1,0,Everaldo,H,Luciano Juba,Goal
+9,2026-04-01,Bahia,Athletico-PR,93,2,0,Luciano Juba,H,,Goal
+9,2026-04-01,Cruzeiro,Vitória,33,1,0,Christian,H,Matheus Pereira,Goal
+9,2026-04-01,Cruzeiro,Vitória,36,2,0,Kauã Moraes Silva,H,Matheus Cunha Queiroz,Goal
+9,2026-04-01,Coritiba,Vasco da Gama,24,0,1,Tchê Tchê,A,Paulo Henrique,Goal
+9,2026-04-01,Coritiba,Vasco da Gama,90,1,1,Alan Saldivia,H,,Own Goal
+9,2026-04-01,Botafogo,Mirassol,11,1,0,Arthur Cabral,H,Edenilson,Goal
+9,2026-04-01,Botafogo,Mirassol,21,1,1,Shaylon,A,,Goal
+9,2026-04-01,Botafogo,Mirassol,43,2,1,Alex Telles,H,,Penalty - Scored
+9,2026-04-01,Botafogo,Mirassol,66,3,1,Júnior Santos,H,,Goal
+9,2026-04-01,Internacional,São Paulo,23,1,0,Alerrando,H,Brian Aguirre,Goal
+9,2026-04-01,Internacional,São Paulo,87,1,1,Jonathan Calleri,A,Wendell,Goal
+9,2026-04-02,Fluminense,Corinthians,20,1,0,John Kennedy,H,Kevin Serna,Goal
+9,2026-04-02,Fluminense,Corinthians,48,2,0,Hércules,H,,Goal
+9,2026-04-02,Fluminense,Corinthians,83,3,0,Rodrigo Castillo,H,Martinelli,Goal
+9,2026-04-02,Fluminense,Corinthians,89,3,1,André,A,,Goal
+9,2026-04-02,Chapecoense,Atlético-MG,23,0,1,Bernard,A,,Goal
+9,2026-04-02,Chapecoense,Atlético-MG,30,0,2,Reiner,A,Hulk,Goal
+9,2026-04-02,Chapecoense,Atlético-MG,35,0,3,Tomás Cuello,A,Reiner,Goal
+9,2026-04-02,Chapecoense,Atlético-MG,95,0,4,Dudu,A,Tomás Cuello,Goal
+9,2026-04-02,Santos,Remo,40,1,0,Thaciano,H,Neymar,Goal
+9,2026-04-02,Santos,Remo,82,2,0,Moisés,H,Gonzalo Escobar,Goal
+9,2026-04-03,Palmeiras,Grêmio,54,0,1,Carlos Vinícius,A,Gustavo Martins,Goal
+9,2026-04-03,Palmeiras,Grêmio,72,1,1,Marlon Freitas,H,,Goal
+9,2026-04-03,Red Bull Bragantino,Flamengo,17,1,0,Isidro Pitta,H,Juninho Capixaba,Goal
+9,2026-04-03,Red Bull Bragantino,Flamengo,39,2,0,Gabriel,H,Henry Mosquera,Goal
+9,2026-04-04,Coritiba,Fluminense,74,1,0,Tiago,H,Josué Pesqueira,Goal
+9,2026-04-04,São Paulo,Cruzeiro,12,1,0,Jonathan Calleri,H,,Penalty - Scored
+9,2026-04-04,São Paulo,Cruzeiro,16,2,0,Ferreira,H,Artur,Goal
+9,2026-04-04,São Paulo,Cruzeiro,47,2,1,Christian,A,Keny Arroyo,Goal
+9,2026-04-04,São Paulo,Cruzeiro,62,3,1,Ferreira,H,,Goal
+9,2026-04-04,São Paulo,Cruzeiro,91,4,1,Ferreira,H,Marcos Antonio,Goal
+9,2026-04-05,Mirassol,Red Bull Bragantino,51,0,1,Isidro Pitta,A,Lucas Barbosa,Goal
+9,2026-04-05,Vasco da Gama,Botafogo,61,1,0,David,H,José Luis Rodríguez,Goal
+9,2026-04-05,Vasco da Gama,Botafogo,79,1,1,Matheus Martins,A,Álvaro Montoro,Goal
+9,2026-04-05,Chapecoense,Vitória,93,0,1,Matheus,A,,Penalty - Scored
+9,2026-04-05,Atlético-MG,Athletico-PR,6,1,0,Victor Hugo,H,,Goal
+9,2026-04-05,Atlético-MG,Athletico-PR,80,2,0,Gustavo Scarpa,H,Natanael,Goal
+9,2026-04-05,Flamengo,Santos,48,0,1,Lautaro Díaz,A,Christian Oliva,Goal
+9,2026-04-05,Flamengo,Santos,71,1,1,Jorginho,H,,Penalty - Scored
+9,2026-04-05,Flamengo,Santos,89,2,1,Lucas Paquetá,H,Gonzalo Plata,Goal
+9,2026-04-05,Bahia,Palmeiras,42,0,1,Jhon Arias,A,José Manuel López,Goal
+9,2026-04-05,Bahia,Palmeiras,88,0,2,Santiago Ramos,A,,Own Goal
+9,2026-04-05,Corinthians,Internacional,78,0,1,Alexander Bernabei,A,Vitinho,Goal
+10,2026-04-11,Santos,Atlético-MG,63,1,0,Moisés,H,Gabriel Barbosa,Goal
+10,2026-04-11,Remo,Vasco da Gama,54,0,1,Andrés Gómez,A,Thiago Mendes,Goal
+10,2026-04-11,Vitória,São Paulo,35,1,0,Cacá,H,Nathan,Goal
+10,2026-04-11,Vitória,São Paulo,83,2,0,Ramon,H,Gabriel Baralhas,Goal
+10,2026-04-11,Mirassol,Bahia,14,1,0,David Duarte,H,,Own Goal
+10,2026-04-11,Mirassol,Bahia,65,1,1,Luciano Juba,A,,Penalty - Scored
+10,2026-04-11,Mirassol,Bahia,89,1,2,Mateo Sanabria,A,,Goal
+10,2026-04-12,Athletico-PR,Chapecoense,57,1,0,Stiven Mendoza,H,,Goal
+10,2026-04-12,Athletico-PR,Chapecoense,81,2,0,Kevin Viveros,H,João Cruz,Goal
+10,2026-04-12,Botafogo,Coritiba,33,0,1,Breno,A,Josué Pesqueira,Goal
+10,2026-04-12,Botafogo,Coritiba,55,1,1,Danilo Santos,H,Vitinho,Goal
+10,2026-04-12,Botafogo,Coritiba,77,2,1,Arthur Cabral,H,Edenilson,Goal
+10,2026-04-12,Botafogo,Coritiba,79,2,2,Joaquín Lavega,A,,Goal
+10,2026-04-12,Fluminense,Flamengo,7,0,1,Pedro,A,Samuel Lino,Goal
+10,2026-04-12,Fluminense,Flamengo,51,0,2,Pedro,A,Samuel Lino,Goal
+10,2026-04-12,Fluminense,Flamengo,76,1,2,Jefferson Savarino,H,,Goal
+10,2026-04-12,Cruzeiro,Red Bull Bragantino,6,0,1,José Hurtado,A,Isidro Pitta,Goal
+10,2026-04-12,Cruzeiro,Red Bull Bragantino,18,1,1,Neyser Villareal,H,Fagner,Goal
+10,2026-04-12,Cruzeiro,Red Bull Bragantino,49,2,1,Christian,H,Keny Arroyo,Goal
+11,2026-04-18,Cruzeiro,Grêmio,51,1,0,Christian,H,Gerson,Goal
+11,2026-04-18,Cruzeiro,Grêmio,66,2,0,Lucas Romero,H,Matheus Pereira,Goal
+11,2026-04-18,Chapecoense,Botafogo,10,0,1,Edenilson,A,Alex Telles,Goal
+11,2026-04-18,Chapecoense,Botafogo,14,0,2,Matheus Martins,A,Danilo Santos,Goal
+11,2026-04-18,Chapecoense,Botafogo,48,1,2,Marcinho,H,Yannick Bolasie,Goal
+11,2026-04-18,Chapecoense,Botafogo,80,1,3,Matheus Martins,A,Joaquín Correa,Goal
+11,2026-04-18,Vasco da Gama,São Paulo,10,0,1,Luciano,A,,Goal
+11,2026-04-18,Vasco da Gama,São Paulo,72,1,1,José Luis Rodríguez,H,,Penalty - Scored
+11,2026-04-18,Vasco da Gama,São Paulo,88,2,1,Andrés Gómez,H,Brenner,Goal
+11,2026-04-19,Internacional,Mirassol,22,0,1,Lucas Oliveira,A,Alesson,Goal
+11,2026-04-19,Internacional,Mirassol,45,0,2,André Luis,A,Alesson,Goal
+11,2026-04-19,Internacional,Mirassol,93,1,2,Alan Patrick,H,Rafael Borré,Goal
+11,2026-04-19,Coritiba,Atlético-MG,7,1,0,Breno,H,,Goal
+11,2026-04-19,Coritiba,Atlético-MG,58,2,0,Pedro Rocha,H,,Goal
+11,2026-04-19,Santos,Fluminense,9,1,0,Gabriel Barbosa,H,,Goal
+11,2026-04-19,Santos,Fluminense,24,1,1,Jefferson Savarino,A,Rodrigo Castillo,Goal
+11,2026-04-19,Santos,Fluminense,57,2,1,Álvaro Barreal,H,Gabriel Barbosa,Goal
+11,2026-04-19,Santos,Fluminense,86,2,2,John Kennedy,A,Guga,Goal
+11,2026-04-19,Palmeiras,Athletico-PR,15,1,0,Gustavo Gómez,H,,Goal
+11,2026-04-19,Red Bull Bragantino,Remo,19,1,0,Isidro Pitta,H,,Goal
+11,2026-04-19,Red Bull Bragantino,Remo,28,1,1,Gabriel Taliari,A,,Goal
+11,2026-04-19,Red Bull Bragantino,Remo,37,2,1,Isidro Pitta,H,Matheus Fernandes,Goal
+11,2026-04-19,Red Bull Bragantino,Remo,47,3,1,Duplexe Tchamba,H,,Own Goal
+11,2026-04-19,Red Bull Bragantino,Remo,51,4,1,Duplexe Tchamba,H,,Own Goal
+11,2026-04-19,Flamengo,Bahia,17,1,0,Giorgian de Arrascaeta,H,Pedro,Goal
+11,2026-04-19,Flamengo,Bahia,80,2,0,Lucas Paquetá,H,Saúl Ñíguez,Goal
+12,2026-04-25,Bahia,Santos,22,0,1,Benjamín Rollheiser,A,,Penalty - Scored
+12,2026-04-25,Bahia,Santos,49,0,2,Benjamín Rollheiser,A,,Penalty - Scored
+12,2026-04-25,Botafogo,Internacional,54,1,0,Danilo Santos,H,Mateo Ponte,Goal
+12,2026-04-25,Botafogo,Internacional,59,1,1,Johan Carbonero,A,Alerrando,Goal
+12,2026-04-25,Botafogo,Internacional,65,2,1,Cristian Medina,H,,Goal
+12,2026-04-25,Botafogo,Internacional,74,2,2,Alexander Bernabei,A,,Goal
+12,2026-04-25,Remo,Cruzeiro,34,0,1,Keny Arroyo,A,Bruno Rodrigues,Goal
+12,2026-04-26,Atlético-MG,Flamengo,8,0,1,Pedro,A,Samuel Lino,Goal
+12,2026-04-26,Atlético-MG,Flamengo,31,0,2,Gonzalo Plata,A,Samuel Lino,Goal
+12,2026-04-26,Atlético-MG,Flamengo,84,0,3,Pedro,A,Evertton,Goal
+12,2026-04-26,Fluminense,Chapecoense,56,1,0,Jefferson Savarino,H,,Penalty - Scored
+12,2026-04-26,Fluminense,Chapecoense,78,1,1,Ênio,A,Marcinho,Goal
+12,2026-04-26,Fluminense,Chapecoense,86,2,1,John Kennedy,H,Alisson,Goal
+12,2026-04-26,Corinthians,Vasco da Gama,38,1,0,Matheus Bidu,H,Rodrigo Garro,Goal
+12,2026-04-26,Grêmio,Coritiba,43,1,0,Gabriel Mec,H,José Enamorado,Goal
+12,2026-04-26,Athletico-PR,Vitória,22,0,1,Renê,A,Matheus,Goal
+12,2026-04-26,Athletico-PR,Vitória,34,1,1,Kevin Viveros,H,,Penalty - Scored
+12,2026-04-26,Athletico-PR,Vitória,92,2,1,Kevin Viveros,H,,Goal
+12,2026-04-26,Athletico-PR,Vitória,98,3,1,Luiz Gustavo,H,Gastón Benavídez,Goal
+12,2026-04-26,Red Bull Bragantino,Palmeiras,21,0,1,José Manuel López,A,Ramón Sosa,Goal
+13,2026-05-02,Botafogo,Remo,70,0,1,Alef Manga,A,,Goal
+13,2026-05-02,Botafogo,Remo,93,0,2,Jajá,A,,Goal
+13,2026-05-02,Palmeiras,Santos,26,0,1,Benjamín Rollheiser,A,,Goal
+13,2026-05-02,Palmeiras,Santos,64,1,1,José Manuel López,H,Andreas Pereira,Goal
+13,2026-05-02,Vitória,Coritiba,15,1,0,Renê,H,Luan Cândido,Goal
+13,2026-05-02,Vitória,Coritiba,55,2,0,Diego Tarzia,H,Renê,Goal
+13,2026-05-02,Vitória,Coritiba,61,3,0,Erick,H,,Penalty - Scored
+13,2026-05-03,Mirassol,Corinthians,23,1,0,Carlos Eduardo,H,,Penalty - Scored
+13,2026-05-03,Mirassol,Corinthians,80,1,1,Dieguinho,A,Zakaria Labyad,Goal
+13,2026-05-03,Cruzeiro,Atlético-MG,12,0,1,Alan Minda,A,Mateo Casierra,Goal
+13,2026-05-03,Cruzeiro,Atlético-MG,32,0,2,Maycon,A,,Penalty - Scored
+13,2026-05-03,Cruzeiro,Atlético-MG,86,1,2,Kaio Jorge,H,,Penalty - Scored
+13,2026-05-03,Flamengo,Vasco da Gama,8,1,0,Pedro,H,Gonzalo Plata,Goal
+13,2026-05-03,Flamengo,Vasco da Gama,60,2,0,Jorginho,H,,Penalty - Scored
+13,2026-05-03,São Paulo,Bahia,17,1,0,Artur,H,Wendell,Goal
+13,2026-05-03,São Paulo,Bahia,62,1,1,Luciano Juba,A,Éverton Ribeiro,Goal
+13,2026-05-03,Chapecoense,Red Bull Bragantino,73,0,1,Lucas Barbosa,A,Gustavinho,Goal
+13,2026-05-03,Internacional,Fluminense,39,1,0,Alexander Bernabei,H,Alerrando,Goal
+13,2026-05-03,Internacional,Fluminense,49,2,0,Alerrando,H,,Goal
+14,2026-05-09,Coritiba,Internacional,28,1,0,Joaquín Lavega,H,Josué Pesqueira,Goal
+14,2026-05-09,Coritiba,Internacional,69,1,1,Rafael Borré,A,,Goal
+14,2026-05-09,Coritiba,Internacional,96,1,2,Félix Torres,A,,Goal
+14,2026-05-09,Fluminense,Vitória,36,1,0,John Kennedy,H,,Goal
+14,2026-05-09,Fluminense,Vitória,63,1,1,Renato Kayzer,A,,Penalty - Scored
+14,2026-05-09,Fluminense,Vitória,67,1,2,Renê,A,Renato Kayzer,Goal
+14,2026-05-09,Fluminense,Vitória,90,2,2,Kevin Serna,H,John Kennedy,Goal
+14,2026-05-10,Vasco da Gama,Athletico-PR,37,1,0,Thiago Mendes,H,José Luis Rodríguez,Goal
+14,2026-05-10,Bahia,Cruzeiro,27,1,0,Luciano Juba,H,,Penalty - Scored
+14,2026-05-10,Bahia,Cruzeiro,41,1,1,Kauã Moraes Silva,A,Neyser Villareal,Goal
+14,2026-05-10,Bahia,Cruzeiro,86,1,2,Kaique Kenji,A,Lucas Romero,Goal
+14,2026-05-10,Atlético-MG,Botafogo,23,1,0,Mateo Casierra,H,,Goal
+14,2026-05-10,Atlético-MG,Botafogo,90,1,1,Arthur Cabral,A,,Goal
+14,2026-05-10,Remo,Palmeiras,2,1,0,Alef Manga,H,Yago Pikachu,Goal
+14,2026-05-10,Remo,Palmeiras,24,1,1,Ramón Sosa,A,Allan Elias,Goal
+14,2026-05-10,Corinthians,São Paulo,41,0,1,Luciano,A,Damián Bobadilla,Goal
+14,2026-05-10,Corinthians,São Paulo,52,1,1,Mateuzinho,H,André Carrillo,Goal
+14,2026-05-10,Corinthians,São Paulo,57,2,1,Breno Bidon,H,Rodrigo Garro,Goal
+14,2026-05-10,Corinthians,São Paulo,89,2,2,Mateuzinho,A,,Own Goal
+14,2026-05-10,Mirassol,Chapecoense,71,1,0,Carlos Eduardo,H,Willian Machado,Goal
+14,2026-05-10,Mirassol,Chapecoense,81,1,1,João Victor,A,,Own Goal
+14,2026-05-10,Santos,Red Bull Bragantino,50,1,0,Neymar,H,Gabriel Bontempo,Goal
+14,2026-05-10,Santos,Red Bull Bragantino,76,2,0,Adonis Frias,H,,Goal
+14,2026-05-10,Grêmio,Flamengo,68,0,1,Jorge Carrascal,A,Emerson Royal,Goal
+15,2026-05-16,Atlético-MG,Mirassol,17,1,0,Alan Minda,H,Bernard,Goal
+15,2026-05-16,Atlético-MG,Mirassol,61,2,0,Maycon,H,,Penalty - Scored
+15,2026-05-16,Atlético-MG,Mirassol,82,3,0,Mamady Cissé,H,,Goal
+15,2026-05-16,Internacional,Vasco da Gama,21,1,0,Johan Carbonero,H,Alexander Bernabei,Goal
+15,2026-05-16,Internacional,Vasco da Gama,24,2,0,Alerrando,H,Johan Carbonero,Goal
+15,2026-05-16,Internacional,Vasco da Gama,62,3,0,Alexander Bernabei,H,Johan Carbonero,Goal
+15,2026-05-16,Internacional,Vasco da Gama,71,4,0,Johan Carbonero,H,Alerrando,Goal
+15,2026-05-16,Internacional,Vasco da Gama,85,4,1,Andrés Gómez,A,Ramon Rique,Goal
+15,2026-05-16,Fluminense,São Paulo,19,1,0,John Kennedy,H,Guilherme Arana,Goal
+15,2026-05-16,Fluminense,São Paulo,44,2,0,Agustín Canobbio,H,Luciano Acosta,Goal
+15,2026-05-16,Fluminense,São Paulo,79,2,1,Dória,A,Sabino,Goal
+15,2026-05-17,Palmeiras,Cruzeiro,11,0,1,Keny Arroyo,A,Christian,Goal
+15,2026-05-17,Palmeiras,Cruzeiro,20,1,1,Felipe Anderson,H,,Goal
+15,2026-05-17,Santos,Coritiba,6,0,1,Breno,A,Josué Pesqueira,Goal
+15,2026-05-17,Santos,Coritiba,20,0,2,Breno,A,Pedro Rocha,Goal
+15,2026-05-17,Santos,Coritiba,39,0,3,Josué Pesqueira,A,,Penalty - Scored
+15,2026-05-17,Bahia,Grêmio,72,1,0,Mateo Sanabria,H,,Goal
+15,2026-05-17,Botafogo,Corinthians,7,1,0,Arthur Cabral,H,Lucas Villalba,Goal
+15,2026-05-17,Botafogo,Corinthians,11,1,1,Rodrigo Garro,A,Jesse Lingard,Goal
+15,2026-05-17,Botafogo,Corinthians,32,2,1,Arthur Cabral,H,José Kadir,Goal
+15,2026-05-17,Botafogo,Corinthians,70,3,1,Arthur Cabral,H,Kauan Toledo,Goal
+15,2026-05-17,Chapecoense,Remo,16,0,1,Yago Pikachu,A,Vitor Bueno,Goal
+15,2026-05-17,Chapecoense,Remo,24,1,1,Neto,H,Bruno Pacheco,Goal
+15,2026-05-17,Chapecoense,Remo,47,2,1,Rafael Cavalheira,H,Neto,Goal
+15,2026-05-17,Chapecoense,Remo,50,2,2,Jajá,A,,Goal
+15,2026-05-17,Chapecoense,Remo,87,2,3,Bruno Leonardo,A,,Own Goal
+15,2026-05-17,Red Bull Bragantino,Vitória,41,1,0,Tiago Volpi,H,,Penalty - Scored
+15,2026-05-17,Red Bull Bragantino,Vitória,100,2,0,Lucas Barbosa,H,Fernando,Goal
+15,2026-05-17,Athletico-PR,Flamengo,11,1,0,Stiven Mendoza,H,Gastón Benavídez,Goal
+15,2026-05-17,Athletico-PR,Flamengo,84,1,1,Pedro,A,Bruno Henrique,Goal
+16,2026-05-23,São Paulo,Botafogo,4,1,0,Luciano,H,,Goal
+16,2026-05-23,São Paulo,Botafogo,90,1,1,Jordan Barrera,A,,Goal
+16,2026-05-23,Vitória,Internacional,97,1,0,Diego Tarzia,H,Luan Cândido,Goal
+16,2026-05-23,Grêmio,Santos,32,0,1,Gabriel Barbosa,A,Miguel Terceros,Goal
+16,2026-05-23,Grêmio,Santos,55,0,2,Gabriel Barbosa,A,Gabriel Bontempo,Goal
+16,2026-05-23,Grêmio,Santos,59,1,2,Carlos Vinícius,H,Cristian Pavón,Goal
+16,2026-05-23,Grêmio,Santos,63,2,2,Mateus Tetê,H,Cristian Pavón,Goal
+16,2026-05-23,Mirassol,Fluminense,36,1,0,Denilson,H,,Goal
+16,2026-05-24,Vasco da Gama,Red Bull Bragantino,46,0,1,Rodriguinho,A,Isidro Pitta,Goal
+16,2026-05-24,Vasco da Gama,Red Bull Bragantino,60,0,2,Isidro Pitta,A,Henry Mosquera,Goal
+16,2026-05-24,Vasco da Gama,Red Bull Bragantino,77,0,3,Fernando,A,,Goal
+16,2026-05-24,Flamengo,Palmeiras,38,0,1,José Manuel López,A,Allan Elias,Goal
+16,2026-05-24,Flamengo,Palmeiras,57,0,2,Allan Elias,A,,Goal
+16,2026-05-24,Flamengo,Palmeiras,95,0,3,Paulinho,A,Jefté,Goal
+16,2026-05-24,Cruzeiro,Chapecoense,27,1,0,Kaio Jorge,H,,Penalty - Scored
+16,2026-05-24,Cruzeiro,Chapecoense,73,2,0,Luis Sinisterra,H,Christian,Goal
+16,2026-05-24,Remo,Athletico-PR,14,1,0,Jajá,H,,Goal
+16,2026-05-24,Remo,Athletico-PR,45,1,1,Kevin Viveros,A,Claudinho,Goal
+16,2026-05-24,Remo,Athletico-PR,53,1,2,Kevin Viveros,A,Jádson,Goal
+16,2026-05-24,Corinthians,Atlético-MG,88,1,0,Zakaria Labyad,H,Mateuzinho,Goal
+17,2026-05-25,Coritiba,Bahia,26,0,1,Tiago,A,,Own Goal
+17,2026-05-25,Coritiba,Bahia,65,1,1,Joaquín Lavega,H,,Goal
+17,2026-05-25,Coritiba,Bahia,68,2,1,Breno,H,Joaquín Lavega,Goal
+17,2026-05-30,Santos,Vitória,19,1,0,Miguel Terceros,H,Christian Oliva,Goal
+17,2026-05-30,Santos,Vitória,54,2,0,Álvaro Barreal,H,,Goal
+17,2026-05-30,Athletico-PR,Mirassol,88,1,0,Kevin Viveros,H,João Cruz,Goal
+17,2026-05-30,Flamengo,Coritiba,11,1,0,Samuel Lino,H,Pedro,Goal
+17,2026-05-30,Flamengo,Coritiba,60,2,0,Pedro,H,Samuel Lino,Goal
+17,2026-05-30,Flamengo,Coritiba,70,3,0,Samuel Lino,H,Ayrton Lucas,Goal
+17,2026-05-30,Bahia,Botafogo,7,0,1,Victor Hugo,A,,Goal
+17,2026-05-30,Bahia,Botafogo,57,1,1,Nahuel Ferraresi,H,,Own Goal
+17,2026-05-30,Bahia,Botafogo,92,2,1,David Duarte,H,Ademir,Goal
+17,2026-05-30,Grêmio,Corinthians,7,1,0,Gabriel Mec,H,,Goal
+17,2026-05-30,Grêmio,Corinthians,47,1,1,André,A,,Goal
+17,2026-05-30,Grêmio,Corinthians,65,1,2,André,A,Yuri Alberto,Goal
+17,2026-05-30,Grêmio,Corinthians,67,1,3,Kaio,A,Yuri Alberto,Goal
+17,2026-05-31,Cruzeiro,Fluminense,43,0,1,John Kennedy,A,Jemmes,Goal
+17,2026-05-31,Remo,São Paulo,94,1,0,Marcelinho,H,Leonel Picco,Goal
+17,2026-05-31,Red Bull Bragantino,Internacional,18,1,0,Fernando,H,Lucas Barbosa,Goal
+17,2026-05-31,Red Bull Bragantino,Internacional,52,2,0,Tiago Volpi,H,,Penalty - Scored
+17,2026-05-31,Red Bull Bragantino,Internacional,79,2,1,Brian Aguirre,A,Bruno Henrique,Goal
+17,2026-05-31,Palmeiras,Chapecoense,65,1,0,Paulinho,H,Felipe Anderson,Goal
+18,2026-07-16,Botafogo,Santos,41,1,0,Lucas Emanuel,H,Kauan Toledo,Goal
+18,2026-07-16,Botafogo,Santos,95,2,0,José Kadir,H,,Goal
+18,2026-07-16,Vitória,Vasco da Gama,69,1,0,Renato Kayzer,H,Diego Tarzia,Goal
+18,2026-07-17,Mirassol,Grêmio,16,1,0,Bruno Santos,H,Igor Marques,Goal
+18,2026-07-17,Mirassol,Grêmio,40,2,0,Edson Carioca,H,Denilson,Goal
+18,2026-07-17,Mirassol,Grêmio,77,2,1,Carlos Vinícius,A,Cristian Pavón,Goal
+18,2026-07-17,Bahia,Chapecoense,12,1,0,Rodrigo Nestor,H,,Penalty - Scored
+19,2026-07-21,Atlético-MG,Bahia,57,0,1,Ademir,A,Rodrigo Nestor,Goal
+19,2026-07-22,Coritiba,Palmeiras,9,0,1,Maurício,A,Ramón Sosa,Goal
+19,2026-07-22,Coritiba,Palmeiras,19,0,2,Maurício,A,,Goal
+19,2026-07-22,Coritiba,Palmeiras,67,0,3,Ramón Sosa,A,Joaquín Piquerez,Goal
+19,2026-07-22,Coritiba,Palmeiras,68,1,3,Paulo Roberto,H,Josué Pesqueira,Goal
+19,2026-07-23,Chapecoense,Flamengo,26,0,1,Pedro,A,Bruno Henrique,Goal
+19,2026-07-23,Chapecoense,Flamengo,38,0,2,Rafael Thyere,A,,Own Goal
+19,2026-07-23,Internacional,Cruzeiro,11,0,1,Kaio Jorge,A,Fagner,Goal
+19,2026-07-23,Internacional,Cruzeiro,64,0,2,Matheus Pereira,A,Fagner,Goal
+19,2026-07-23,Internacional,Cruzeiro,83,1,2,Johan Carbonero,H,Matheus Bahia,Goal
+19,2026-07-23,São Paulo,Athletico-PR,46,0,1,Leozinho,A,,Goal
+19,2026-07-23,São Paulo,Athletico-PR,51,0,2,Leozinho,A,Lucas Esquivel,Goal
+19,2026-07-23,Corinthians,Remo,26,1,0,Yuri Alberto,H,André,Goal
+19,2026-07-23,Corinthians,Remo,47,2,0,Yuri Alberto,H,Zakaria Labyad,Goal
+19,2026-07-25,Vasco da Gama,Mirassol,30,0,1,Igor Marques,A,Reinaldo,Goal
+19,2026-07-25,Vasco da Gama,Mirassol,80,1,1,Andrés Gómez,H,,Goal
+19,2026-07-25,Athletico-PR,Internacional,46,1,0,Leozinho,H,Kevin Viveros,Goal
+19,2026-07-25,Athletico-PR,Internacional,60,2,0,Kevin Viveros,H,,Goal
+19,2026-07-25,Santos,Chapecoense,36,1,0,Neymar,H,Álvaro Barreal,Goal
+19,2026-07-25,Santos,Chapecoense,51,1,1,Marcinho,A,Giovanni Augusto,Goal
+19,2026-07-25,Santos,Chapecoense,62,1,2,João Ananias,A,,Own Goal
+19,2026-07-25,Santos,Chapecoense,89,2,2,Neymar,H,,Penalty - Scored
+19,2026-07-26,Bahia,Corinthians,8,0,1,Fabrizio Angileri,A,André,Goal
+19,2026-07-26,Flamengo,São Paulo,57,1,0,Léo Pereira,H,Jorginho,Goal
+19,2026-07-26,Grêmio,Fluminense,65,0,1,Hulk,A,,Penalty - Scored
+19,2026-07-26,Grêmio,Fluminense,89,1,1,Diego Caito,H,Jovane Cabral,Goal
+19,2026-07-26,Palmeiras,Atlético-MG,54,0,1,Victor Hugo,A,,Goal
+19,2026-07-26,Palmeiras,Atlético-MG,75,1,1,Felipe Anderson,H,Vitor Roque,Goal
+19,2026-07-26,Palmeiras,Atlético-MG,77,1,2,Igor Gomes,A,Alan Minda,Goal
+19,2026-07-26,Remo,Vitória,39,1,0,Jajá,H,Mayk,Goal
+19,2026-07-26,Remo,Vitória,54,2,0,Alef Manga,H,Zé Ricardo,Goal
+20,2026-07-29,Internacional,Flamengo,27,1,0,Vitinho,H,,Goal
+20,2026-07-29,Internacional,Flamengo,79,1,1,Samuel Lino,A,Bruno Henrique,Goal
+20,2026-07-29,Mirassol,Remo,30,1,0,Marllon,H,,Own Goal
+20,2026-07-29,Mirassol,Remo,46,1,1,Leonel Picco,A,,Goal
+20,2026-07-30,Vitória,Palmeiras,46,0,1,Maurício,A,Jhon Arias,Goal
+20,2026-07-30,Vitória,Palmeiras,51,0,2,Fabiano,A,,Own Goal
+20,2026-07-30,Vitória,Palmeiras,70,0,3,Jhon Arias,A,Joaquín Piquerez,Goal
+21,2026-08-08,Coritiba,Chapecoense,82,1,0,Pedro Rocha,H,Joaquín Lavega,Goal
+21,2026-08-08,Coritiba,Chapecoense,95,1,1,Túlio Eduardo Silva De Oliveira,A,Kevin Ramírez,Goal
+21,2026-08-08,Grêmio,São Paulo,47,0,1,Marcos Antonio,A,Luciano,Goal
+21,2026-08-08,Remo,Atlético-MG,3,1,0,Jajá,H,Marllon,Goal
+21,2026-08-08,Remo,Atlético-MG,38,1,1,Bernard,A,Alan Minda,Goal
+21,2026-08-08,Remo,Atlético-MG,74,2,1,Gabriel Taliari,H,Vitor Bueno,Goal
+21,2026-08-09,Cruzeiro,Mirassol,12,1,0,João Marcelo,H,Bruno Rodrigues,Goal
+21,2026-08-09,Cruzeiro,Mirassol,27,1,1,Reinaldo,A,,Penalty - Scored
+21,2026-08-09,Cruzeiro,Mirassol,76,2,1,Kaio Jorge,H,Fagner,Goal
+21,2026-08-09,Cruzeiro,Mirassol,84,3,1,Wesley Ribeiro,H,Lucas Villalba,Goal
+21,2026-08-09,Red Bull Bragantino,Corinthians,59,0,1,Rodrigo Garro,A,,Goal
+21,2026-08-09,Santos,Athletico-PR,14,0,1,Kevin Viveros,A,,Goal
+21,2026-08-09,Santos,Athletico-PR,26,0,2,Kevin Viveros,A,João Cruz,Goal
+21,2026-08-09,Flamengo,Vitória,14,1,0,Erick Pulgar,H,Léo Pereira,Goal
+21,2026-08-09,Flamengo,Vitória,80,2,0,Bruno Henrique,H,Jorge Carrascal,Goal
+22,2026-08-15,Fluminense,Palmeiras,82,0,1,Maurício,A,José Manuel López,Goal
+22,2026-08-15,Fluminense,Palmeiras,85,1,1,Kevin Serna,H,,Goal
+22,2026-08-15,Athletico-PR,Red Bull Bragantino,75,1,0,Kerwin Vargas,H,Kevin Viveros,Goal
+22,2026-08-16,São Paulo,Coritiba,43,1,0,Pablo Maia,H,Joao Victor,Goal
+22,2026-08-16,Chapecoense,Bahia,13,0,1,Alejo Veliz,A,,Penalty - Scored
+22,2026-08-16,Chapecoense,Bahia,19,1,1,Giovanni Augusto,H,Yago Felipe,Goal
+22,2026-08-16,Chapecoense,Bahia,42,1,2,Kauan,A,,Own Goal
+22,2026-08-16,Chapecoense,Bahia,48,2,2,Marcinho,H,Giovanni Augusto,Goal
+22,2026-08-16,Chapecoense,Bahia,65,2,3,Nicolás Acevedo,A,Jean Lucas,Goal
+22,2026-08-16,Atlético-MG,Grêmio,62,1,0,Tomás Cuello,H,Renan Lodi,Goal
+22,2026-08-16,Atlético-MG,Grêmio,66,2,0,Tomás Cuello,H,,Goal
+22,2026-08-16,Vasco da Gama,Santos,68,0,1,Gabriel Barbosa,A,Benjamín Rollheiser,Goal
+22,2026-08-16,Vasco da Gama,Santos,77,0,2,Willian Arão,A,,Goal
+22,2026-08-16,Vasco da Gama,Santos,81,0,3,Luan Peres,A,,Goal
+22,2026-08-16,Mirassol,Flamengo,22,0,1,Jorge Carrascal,A,Gonzalo Plata,Goal
+22,2026-08-16,Mirassol,Flamengo,53,0,2,Luiz Araújo,A,Jorge Carrascal,Goal
+22,2026-08-16,Mirassol,Flamengo,56,0,3,Pedro,A,Ayrton Lucas,Goal
+22,2026-08-16,Mirassol,Flamengo,66,0,4,Pedro,A,Jorge Carrascal,Goal
+22,2026-08-16,Mirassol,Flamengo,74,0,5,Samuel Lino,A,Giorgian de Arrascaeta,Goal
+22,2026-08-16,Vitória,Botafogo,27,1,0,Matheus,H,,Penalty - Scored
+22,2026-08-16,Corinthians,Cruzeiro,36,0,1,Bruno Rodrigues,A,,Goal
+23,2026-08-17,Internacional,Remo,3,1,0,Johan Carbonero,H,Matheus Bahia,Goal
+23,2026-08-22,Cruzeiro,Flamengo,22,0,1,Pedro,A,Giorgian de Arrascaeta,Goal
+23,2026-08-22,Cruzeiro,Flamengo,55,1,1,Keny Arroyo,H,Matheus Henrique,Goal
+23,2026-08-22,Fluminense,Remo,31,0,1,Jajá,A,Marcelinho,Goal
+23,2026-08-23,Palmeiras,Vasco da Gama,47,1,0,José Manuel López,H,Allan Elias,Goal
+23,2026-08-23,Palmeiras,Vasco da Gama,51,2,0,Vitor Roque,H,,Penalty - Scored
+23,2026-08-23,Palmeiras,Vasco da Gama,56,3,0,Maurício,H,Andreas Pereira,Goal
+23,2026-08-23,Palmeiras,Vasco da Gama,89,4,0,José Manuel López,H,Jhon Arias,Goal
+23,2026-08-23,Vitória,Bahia,97,0,1,Jean Lucas,A,Michel Araújo,Goal
+23,2026-08-23,Santos,Mirassol,36,0,1,Carlos Eduardo,A,,Goal
+23,2026-08-23,Santos,Mirassol,68,1,1,Álvaro Barreal,H,Neymar,Goal
+23,2026-08-23,Coritiba,Corinthians,40,1,0,Pedro Rocha,H,João Pedro Chermont,Goal
+24,2026-08-24,Botafogo,Athletico-PR,13,0,1,Kevin Viveros,A,Dantas,Goal
+24,2026-08-24,Botafogo,Athletico-PR,78,0,2,Kevin Viveros,A,Kerwin Vargas,Goal
+24,2026-08-24,Botafogo,Athletico-PR,85,1,2,Santiago Rodríguez,H,,Goal
+24,2026-08-24,Botafogo,Athletico-PR,92,2,2,Santiago Rodríguez,H,Danilo,Goal
+24,2026-08-29,São Paulo,Red Bull Bragantino,14,1,0,Luciano,H,,Penalty - Scored
+24,2026-08-29,São Paulo,Red Bull Bragantino,49,2,0,Gustavo Santana,H,,Goal
+24,2026-08-29,São Paulo,Red Bull Bragantino,90,2,1,Fernando,A,Henry Mosquera,Goal
+24,2026-08-29,Atlético-MG,Vitória,25,1,0,Thiago Borbas,H,Reiner,Goal
+24,2026-08-29,Atlético-MG,Vitória,63,2,0,Reiner,H,,Goal
+24,2026-08-29,Atlético-MG,Vitória,87,2,1,Erick,A,,Goal
+24,2026-08-30,Vasco da Gama,Cruzeiro,33,1,0,Tchê Tchê,H,,Goal
+24,2026-08-30,Vasco da Gama,Cruzeiro,55,2,0,Lucas Freitas,H,Lucas Piton,Goal
+24,2026-08-30,Athletico-PR,Fluminense,64,0,1,Agustín Canobbio,A,,Goal
+24,2026-08-30,Athletico-PR,Fluminense,95,1,1,Kevin Viveros,H,,Penalty - Scored
+24,2026-08-30,Corinthians,Santos,33,0,1,Christian Oliva,A,,Goal
+24,2026-08-30,Flamengo,Botafogo,13,1,0,Samuel Lino,H,Jorginho,Goal
+24,2026-08-30,Flamengo,Botafogo,86,2,0,Samuel Lino,H,Jorge Carrascal,Goal
+24,2026-08-30,Flamengo,Botafogo,90,3,0,Jorge Carrascal,H,Everton,Goal
+24,2026-08-30,Grêmio,Chapecoense,15,0,1,Maurício Garcez,A,Giovanni Augusto,Goal
+24,2026-08-30,Grêmio,Chapecoense,18,1,1,Gustavo Martins,H,José Enamorado,Goal
+24,2026-08-30,Grêmio,Chapecoense,28,2,1,Cristian Pavón,H,,Goal
+24,2026-08-30,Mirassol,Palmeiras,75,0,1,Maurício,A,Gustavo Gómez,Goal
+24,2026-08-30,Bahia,Internacional,16,0,1,Alan Patrick,A,Thiago Maia,Goal
+24,2026-08-30,Bahia,Internacional,42,1,1,Erick Pulga,H,Alejo Veliz,Goal
+24,2026-08-30,Bahia,Internacional,49,2,1,Erick,H,,Goal
+24,2026-08-30,Bahia,Internacional,52,2,2,Vitinho,A,Alan Patrick,Goal
+25,2026-08-31,Remo,Coritiba,47,0,1,José Welison,A,,Own Goal
+25,2026-08-31,Remo,Coritiba,61,1,1,Zé Ricardo,H,Duplexe Tchamba,Goal
+25,2026-08-31,Remo,Coritiba,64,2,1,Yago Pikachu,H,,Goal
+25,2026-08-31,Remo,Coritiba,76,2,2,Fabinho,A,Paulo Roberto,Goal
+25,2026-08-31,Remo,Coritiba,93,2,3,Pedro Rocha,A,Sebastián Gómez,Goal
+25,2026-09-02,Flamengo,Mirassol,14,1,0,Jorge Carrascal,H,Pedro,Goal
+25,2026-09-05,Red Bull Bragantino,Bahia,14,1,0,Lucas Barbosa,H,Wallace Yan,Goal
+25,2026-09-05,Red Bull Bragantino,Bahia,34,1,1,Luciano Juba,A,,Penalty - Scored
+25,2026-09-05,Red Bull Bragantino,Bahia,46,2,1,Santiago Ramos,H,,Own Goal
+25,2026-09-05,São Paulo,Atlético-MG,67,1,0,Luciano,H,Artur,Goal
+25,2026-09-06,Fluminense,Vasco da Gama,61,1,0,Luciano Acosta,H,Yeferson Soteldo,Goal
+25,2026-09-06,Coritiba,Mirassol,61,1,0,Pedro Rocha,H,Fabinho,Goal
+25,2026-09-06,Coritiba,Mirassol,64,1,1,Gustavo Mosquito,A,Igor Marques,Goal
+25,2026-09-06,Coritiba,Mirassol,84,1,2,Bruno Santos,A,Igor Marques,Goal
+25,2026-09-06,Cruzeiro,Athletico-PR,46,0,1,João Cruz,A,,Goal
+25,2026-09-06,Cruzeiro,Athletico-PR,71,1,1,Lucas Romero,H,Matheus Pereira,Goal
+25,2026-09-06,Cruzeiro,Athletico-PR,82,2,1,Kaio Jorge,H,,Penalty - Scored
+25,2026-09-06,Internacional,Santos,8,0,1,Gabriel Barbosa,A,,Goal
+25,2026-09-06,Internacional,Santos,29,0,2,Gabriel Barbosa,A,,Penalty - Scored
+25,2026-09-06,Internacional,Santos,48,1,2,Brian Aguirre,H,Thiago Maia,Goal
+25,2026-09-06,Internacional,Santos,91,2,2,Bruno Henrique,H,,Penalty - Scored
+25,2026-09-06,Remo,Flamengo,65,0,1,Samuel Lino,A,Giorgian de Arrascaeta,Goal
+25,2026-09-06,Corinthians,Chapecoense,2,1,0,Matheus Bidu,H,Gustavo Henrique,Goal
+26,2026-09-12,Botafogo,Red Bull Bragantino,30,0,1,Lucas Monzón,A,,Own Goal
+26,2026-09-12,Coritiba,Athletico-PR,30,0,1,Arthur Dias,A,João Cruz,Goal
+26,2026-09-12,Coritiba,Athletico-PR,47,1,1,Tiago,H,,Goal
+26,2026-09-12,Coritiba,Athletico-PR,63,1,2,Kevin Viveros,A,,Penalty - Scored
+26,2026-09-12,Atlético-MG,Fluminense,61,1,0,Reiner,H,Tomás Cuello,Goal
+26,2026-09-12,Atlético-MG,Fluminense,63,2,0,Tomás Cuello,H,,Goal
+26,2026-09-12,Atlético-MG,Fluminense,81,3,0,Vitão,H,Mateo Casierra,Goal
+26,2026-09-12,Atlético-MG,Fluminense,90,3,1,Rodrigo Castillo,A,Kevin Serna,Goal
+26,2026-09-12,Grêmio,Vasco da Gama,39,1,0,Mathías Villasanti,H,,Goal
+26,2026-09-12,Grêmio,Vasco da Gama,76,1,1,Thiago Mendes,A,,Goal
+26,2026-09-12,Grêmio,Vasco da Gama,80,1,2,Facundo Colidio,A,Bruno Duarte,Goal
+26,2026-09-12,Chapecoense,Internacional,25,0,1,Bruno Henrique,A,Johan Carbonero,Goal
+26,2026-09-12,Chapecoense,Internacional,67,0,2,Johan Carbonero,A,,Goal
+26,2026-09-12,Palmeiras,São Paulo,46,1,0,Murilo,H,,Goal
+26,2026-09-12,Palmeiras,São Paulo,50,2,0,Vitor Roque,H,Khellven,Goal
+26,2026-09-13,Santos,Cruzeiro,28,1,0,Benjamín Rollheiser,H,,Goal
+26,2026-09-13,Santos,Cruzeiro,32,2,0,Fabrício Bruno,H,,Own Goal
+26,2026-09-13,Santos,Cruzeiro,90,2,1,Matheus Pereira,A,Luciano Rodríguez,Goal
+26,2026-09-13,Mirassol,Vitória,3,0,1,Renê,A,Lucas Arcanjo,Goal
+26,2026-09-13,Mirassol,Vitória,12,0,2,Renê,A,Erick,Goal
+26,2026-09-13,Mirassol,Vitória,68,1,2,Bruno Santos,H,,Goal
+26,2026-09-13,Mirassol,Vitória,90,2,2,Edson Carioca,H,Shaylon,Goal
+26,2026-09-13,Flamengo,Corinthians,48,1,0,Lucas Paquetá,H,,Goal
+26,2026-09-13,Flamengo,Corinthians,78,1,1,Gui Negão,A,Kaio,Goal
+27,2026-09-14,Bahia,Remo,20,1,0,Jean Lucas,H,Cristian Olivera,Goal
+27,2026-09-14,Bahia,Remo,91,2,0,Luciano Juba,H,,Penalty - Scored
+27,2026-09-14,Bahia,Remo,96,2,1,Vitor Bueno,A,,Penalty - Scored
+27,2026-09-16,Botafogo,Grêmio,30,1,0,Danilo Santos,H,Álvaro Montoro,Goal
+27,2026-09-16,Botafogo,Grêmio,52,2,0,Álvaro Montoro,H,Vitinho,Goal
+27,2026-09-16,Botafogo,Grêmio,79,3,0,Danilo Santos,H,Álvaro Montoro,Goal
+27,2026-09-19,Vasco da Gama,Coritiba,24,1,0,Facundo Colidio,H,,Goal
+27,2026-09-19,Vasco da Gama,Coritiba,44,2,0,Bruno Duarte,H,Andrés Gómez,Goal
+27,2026-09-19,Vasco da Gama,Coritiba,56,3,0,Alan Lescano,H,,Penalty - Scored
+27,2026-09-19,Vasco da Gama,Coritiba,63,4,0,Andrés Gómez,H,Alan Saldivia,Goal
+27,2026-09-19,Vasco da Gama,Coritiba,73,5,0,Ramon Rique,H,,Goal
+27,2026-09-19,Atlético-MG,Chapecoense,44,0,1,Túlio Eduardo Silva De Oliveira,A,Dudu,Goal
+27,2026-09-19,Atlético-MG,Chapecoense,69,1,1,Mateo Casierra,H,,Goal
+27,2026-09-19,Mirassol,Botafogo,16,1,0,Carlos Eduardo,H,Igor Marques,Goal
+27,2026-09-19,Mirassol,Botafogo,47,2,0,Carlos Eduardo,H,,Goal
+27,2026-09-19,Remo,Santos,78,0,1,Rony,A,Gabriel Barbosa,Goal
+27,2026-09-19,Remo,Santos,83,1,1,Marllon,H,Yago Pikachu,Goal
+27,2026-09-19,Remo,Santos,87,1,2,Gabriel Barbosa,A,Lucas Verissimo,Goal
+27,2026-09-20,São Paulo,Internacional,15,1,0,Jonathan Calleri,H,,Penalty - Scored
+27,2026-09-20,Corinthians,Fluminense,24,0,1,Hulk,A,Luciano Acosta,Goal
+27,2026-09-20,Corinthians,Fluminense,56,1,1,Gustavo Henrique,H,,Goal
+27,2026-09-20,Corinthians,Fluminense,76,1,2,Hulk,A,Ganso,Goal
+27,2026-09-20,Corinthians,Fluminense,93,1,3,Kevin Serna,A,Martinelli,Goal
+27,2026-09-20,Vitória,Cruzeiro,39,1,0,Renê,H,Matheus,Goal
+27,2026-09-20,Vitória,Cruzeiro,46,1,1,Keny Arroyo,A,Kaio Jorge,Goal
+27,2026-09-20,Vitória,Cruzeiro,66,1,2,Lucas Villalba,A,Keny Arroyo,Goal
+27,2026-09-20,Vitória,Cruzeiro,97,1,3,Matheus Pereira,A,Keny Arroyo,Goal
+27,2026-09-20,Flamengo,Red Bull Bragantino,13,1,0,Guillermo Varela,H,Jorge Carrascal,Goal
+27,2026-09-20,Flamengo,Red Bull Bragantino,71,2,0,Pedro,H,Jorginho,Goal
+27,2026-09-20,Flamengo,Red Bull Bragantino,86,2,1,Bruno Henrique,A,,Own Goal
+27,2026-09-20,Athletico-PR,Bahia,16,1,0,Lucas Esquivel,H,Kerwin Vargas,Goal
+27,2026-09-20,Athletico-PR,Bahia,26,1,1,Erick Pulga,A,,Goal
+27,2026-09-20,Athletico-PR,Bahia,69,2,1,Jorge Rivaldo,H,Kerwin Vargas,Goal
+28,2026-10-02,São Paulo,Santos,34,1,0,Luciano,H,,Penalty - Scored
+28,2026-10-02,São Paulo,Santos,54,1,1,Gabriel Barbosa,A,Everton,Goal
+28,2026-10-03,Atlético-MG,Red Bull Bragantino,18,1,0,Bernard,H,,Goal
+29,2026-10-07,Vitória,Chapecoense,18,1,0,Erick,H,Matheus,Goal
+29,2026-10-07,Vitória,Chapecoense,53,2,0,Matheus,H,Matheusinho,Goal
+29,2026-10-07,Vitória,Chapecoense,61,3,0,Erick,H,Matheus,Goal
+29,2026-10-07,Vitória,Chapecoense,74,4,0,Matheus,H,,Goal
+29,2026-10-07,Botafogo,Vasco da Gama,28,0,1,Alan Lescano,A,Bruno Duarte,Goal
+29,2026-10-07,Botafogo,Vasco da Gama,51,0,2,David,A,Facundo Colidio,Goal
+29,2026-10-07,Internacional,Corinthians,1,1,0,Vitinho,H,Alan Patrick,Goal
+29,2026-10-07,Internacional,Corinthians,77,2,0,Alan Patrick,H,Bruno Henrique,Goal
+29,2026-10-07,Red Bull Bragantino,Mirassol,51,1,0,Eduardo Sasha,H,Wallace Yan,Goal
+29,2026-10-07,Red Bull Bragantino,Mirassol,70,1,1,André Luis,A,Alesson,Goal
+29,2026-10-07,Remo,Grêmio,48,0,1,Wálter Kannemann,A,Wallace,Goal
+29,2026-10-08,Athletico-PR,Atlético-MG,8,1,0,Kerwin Vargas,H,Gilberto,Goal
+29,2026-10-08,Athletico-PR,Atlético-MG,93,2,0,Kevin Viveros,H,,Goal
+29,2026-10-08,Athletico-PR,Atlético-MG,97,2,1,Lyanco,A,Thiago Borbas,Goal
+29,2026-10-08,Cruzeiro,São Paulo,44,1,0,Kaio Jorge,H,Matheus Pereira,Goal
+29,2026-10-08,Santos,Flamengo,43,0,1,Danilo,A,Pedro,Goal
+29,2026-10-08,Santos,Flamengo,82,1,1,Neymar,H,,Penalty - Scored
+29,2026-10-08,Santos,Flamengo,88,2,1,Neymar,H,,Penalty - Scored
+29,2026-10-09,Fluminense,Coritiba,30,1,0,Jefferson Savarino,H,Hulk,Goal
+29,2026-10-09,Fluminense,Coritiba,49,2,0,Jefferson Savarino,H,Thiago Silva,Goal
+29,2026-10-09,Fluminense,Coritiba,65,3,0,Jefferson Savarino,H,Kevin Serna,Goal
+29,2026-10-09,Fluminense,Coritiba,93,4,0,Luciano Acosta,H,Wesley Natã,Goal
+29,2026-10-11,São Paulo,Vitória,39,0,1,Emmanuel Martínez,A,Erick,Goal
+29,2026-10-11,São Paulo,Vitória,70,1,1,Jonathan Calleri,H,,Goal
+29,2026-10-11,Atlético-MG,Santos,88,0,1,Gabriel Barbosa,A,Philippe Coutinho,Goal
+29,2026-10-11,Flamengo,Fluminense,65,1,0,Jorge Carrascal,H,Lucas Paquetá,Goal
+29,2026-10-11,Grêmio,Internacional,33,0,1,Vitinho,A,Alerrando,Goal
+29,2026-10-11,Grêmio,Internacional,73,1,1,Wallace,H,,Goal
+29,2026-10-11,Palmeiras,Corinthians,46,1,0,Agustín Giay,H,Jhon Arias,Goal
+29,2026-10-11,Palmeiras,Corinthians,46,2,0,Matheus Bidu,H,,Own Goal
+29,2026-10-11,Palmeiras,Corinthians,51,3,0,Agustín Giay,H,,Goal
+29,2026-10-11,Bahia,Mirassol,38,1,0,Luciano Juba,H,,Penalty - Scored
+30,2026-10-12,Coritiba,Botafogo,22,1,0,Fernando Marçal,H,,Own Goal
+30,2026-10-12,Coritiba,Botafogo,34,1,1,Danilo Santos,A,Cristian Medina,Goal
+30,2026-10-12,Chapecoense,Athletico-PR,6,0,1,Leozinho,A,Gilberto,Goal
+30,2026-10-12,Chapecoense,Athletico-PR,29,0,2,Luiz Gustavo,A,,Goal
+30,2026-10-12,Chapecoense,Athletico-PR,31,0,3,Kevin Viveros,A,Gilberto,Goal
+30,2026-10-12,Chapecoense,Athletico-PR,78,0,4,Kevin Viveros,A,Eduardo,Goal
+30,2026-10-13,Red Bull Bragantino,Cruzeiro,20,1,0,Kaio Jorge,H,,Own Goal
+30,2026-10-13,Red Bull Bragantino,Cruzeiro,30,2,0,Ramires,H,,Goal
+30,2026-10-13,Red Bull Bragantino,Cruzeiro,43,2,1,Zé Lucas,A,Kaio Jorge,Goal
+30,2026-10-13,Red Bull Bragantino,Cruzeiro,89,2,2,Matheus Henrique,A,,Goal
+30,2026-10-13,Red Bull Bragantino,Cruzeiro,91,3,2,José Herrera,H,Isidro Pitta,Goal
+30,2026-10-16,Mirassol,Internacional,48,1,0,Carlos Eduardo,H,Edson Carioca,Goal
+30,2026-10-16,Mirassol,Internacional,87,2,0,André Luis,H,Fernando,Goal
+30,2026-10-17,Atlético-MG,Coritiba,78,1,0,Igor Gomes,H,Natanael,Goal
+30,2026-10-17,Athletico-PR,Palmeiras,6,0,1,Maurício,A,José Manuel López,Goal
+30,2026-10-18,São Paulo,Vasco da Gama,68,1,0,Artur,H,Pedro Lima,Goal
+30,2026-10-18,Fluminense,Santos,4,1,0,Rodrigo Castillo,H,Igor Rabello,Goal
+30,2026-10-18,Fluminense,Santos,49,1,1,Gabriel Barbosa,A,Rodinei,Goal
+30,2026-10-18,Grêmio,Cruzeiro,17,1,0,Carlos Vinícius,H,,Penalty - Scored
+30,2026-10-18,Grêmio,Cruzeiro,23,1,1,Kaio Jorge,A,Matheus Pereira,Goal
+30,2026-10-18,Grêmio,Cruzeiro,41,2,1,Cristian Pavón,H,,Goal
+30,2026-10-18,Grêmio,Cruzeiro,48,2,2,Kaio Jorge,A,,Goal
+30,2026-10-18,Grêmio,Cruzeiro,61,2,3,Kaio Jorge,A,William,Goal
+30,2026-10-18,Bahia,Flamengo,64,0,1,Jorginho,A,,Penalty - Scored
+30,2026-10-18,Bahia,Flamengo,78,0,2,Lucas Paquetá,A,Guillermo Varela,Goal
+30,2026-10-18,Remo,Red Bull Bragantino,10,0,1,Lucas Barbosa,A,,Goal
+30,2026-10-18,Remo,Red Bull Bragantino,55,1,1,Jajá,H,Gabriel Taliari,Goal
+31,2026-10-19,Corinthians,Vitória,46,0,1,Renê,A,,Goal
+31,2026-10-19,Corinthians,Vitória,66,1,1,Yuri Alberto,H,,Penalty - Scored
+31,2026-10-24,Internacional,Botafogo,32,1,0,Matheus Bahia,H,,Goal
+31,2026-10-24,Internacional,Botafogo,42,2,0,Juninho,H,,Goal
+31,2026-10-24,Internacional,Botafogo,66,3,0,Alexander Bernabei,H,Alerrando,Goal
+31,2026-10-24,Mirassol,São Paulo,7,1,0,Rafael,H,,Own Goal
+31,2026-10-24,Mirassol,São Paulo,39,1,1,Pedro Lima,A,Damián Bobadilla,Goal
+31,2026-10-24,Vitória,Athletico-PR,23,0,1,Jamerson,A,,Own Goal
+31,2026-10-24,Vitória,Athletico-PR,29,1,1,Renato Kayzer,H,Emanuel Britez,Goal
+31,2026-10-24,Palmeiras,Red Bull Bragantino,56,1,0,Maurício,H,,Penalty - Scored
+31,2026-10-24,Palmeiras,Red Bull Bragantino,77,2,0,Agustín Giay,H,José Manuel López,Goal
+31,2026-10-24,Vasco da Gama,Corinthians,35,1,0,José Luis Rodríguez,H,,Goal
+31,2026-10-24,Vasco da Gama,Corinthians,57,1,1,Matheus Bidu,A,Fabrizio Angileri,Goal
+31,2026-10-24,Vasco da Gama,Corinthians,88,2,1,Marino Hinestroza,H,,Goal
+31,2026-10-24,Vasco da Gama,Corinthians,90,3,1,Marino Hinestroza,H,David,Goal
+31,2026-10-24,Chapecoense,Fluminense,9,1,0,Yannick Bolasie,H,Giovanni Augusto,Goal
+31,2026-10-24,Chapecoense,Fluminense,30,1,1,Guga,A,Hulk,Goal
+31,2026-10-24,Chapecoense,Fluminense,56,2,1,Giovanni Augusto,H,Túlio Eduardo Silva De Oliveira,Goal
+31,2026-10-25,Santos,Bahia,39,0,1,Luciano Juba,A,,Goal
+32,2026-10-26,Flamengo,Atlético-MG,7,0,1,Bernard,A,Ángelo Preciado,Goal
+32,2026-10-26,Flamengo,Atlético-MG,34,1,1,Gonzalo Plata,H,Guillermo Varela,Goal
+32,2026-10-26,Flamengo,Atlético-MG,41,2,1,Giorgian de Arrascaeta,H,Samuel Lino,Goal
+32,2026-10-26,Flamengo,Atlético-MG,99,3,1,Jorge Carrascal,H,,Penalty - Scored
+32,2026-10-28,Fluminense,Internacional,46,0,1,Alan Patrick,A,Matheus Bahia,Goal
+32,2026-10-28,Fluminense,Internacional,78,1,1,Hércules,H,,Goal
+32,2026-10-28,Fluminense,Internacional,97,2,1,Luciano Acosta,H,,Goal
+32,2026-10-28,Red Bull Bragantino,Chapecoense,43,1,0,Wallace Yan,H,,Goal
+32,2026-10-28,Red Bull Bragantino,Chapecoense,51,2,0,Wallace Yan,H,Lucas Barbosa,Goal
+32,2026-10-29,Vasco da Gama,Flamengo,15,1,0,Alan Lescano,H,Brenner,Goal
+32,2026-10-29,Vasco da Gama,Flamengo,41,1,1,Pedro,A,,Goal
+32,2026-10-29,Vasco da Gama,Flamengo,53,1,2,Samuel Lino,A,,Goal
+32,2026-10-29,Vasco da Gama,Flamengo,85,1,3,Samuel Lino,A,,Goal
+32,2026-10-29,Bahia,São Paulo,10,1,0,Erick Pulga,H,Marcos Victor,Goal
+32,2026-10-29,Bahia,São Paulo,43,1,1,Lucas Moura,A,Jonathan Calleri,Goal
+32,2026-10-29,Bahia,São Paulo,50,1,2,Damián Bobadilla,A,,Goal
+32,2026-10-29,Remo,Botafogo,8,1,0,Jajá,H,,Goal
+32,2026-10-29,Remo,Botafogo,54,2,0,Leonel Picco,H,,Goal
+32,2026-10-30,Corinthians,Mirassol,58,1,0,Matheus Bidu,H,Mateuzinho,Goal
+32,2026-10-30,Corinthians,Mirassol,80,2,0,Kaio,H,Rodrigo Garro,Goal
+32,2026-10-30,Grêmio,Athletico-PR,52,1,0,Fabián Balbuena,H,,Goal
+32,2026-10-31,Coritiba,Vitória,58,1,0,Pedro Rocha,H,,Goal
+33,2026-11-02,Red Bull Bragantino,Santos,4,1,0,Rodinei,H,,Own Goal
+33,2026-11-02,Red Bull Bragantino,Santos,37,1,1,Philippe Coutinho,A,Gabriel Barbosa,Goal
+33,2026-11-03,Chapecoense,Mirassol,49,0,1,Reinaldo,A,,Penalty - Scored
+33,2026-11-03,Chapecoense,Mirassol,57,0,2,Anderson Paixão,A,,Own Goal
+33,2026-11-04,Internacional,Coritiba,95,1,0,Alerrando,H,,Penalty - Scored
+33,2026-11-04,Athletico-PR,Vasco da Gama,22,1,0,Stiven Mendoza,H,Luiz Gustavo,Goal
+33,2026-11-04,Athletico-PR,Vasco da Gama,61,1,1,Juan Felipe Aguirre,A,,Own Goal
+33,2026-11-04,Flamengo,Grêmio,20,1,0,Samuel Lino,H,,Goal
+33,2026-11-04,Flamengo,Grêmio,28,2,0,Pedro,H,Jorge Carrascal,Goal
+33,2026-11-04,Flamengo,Grêmio,47,3,0,Pedro,H,,Goal
+33,2026-11-05,Botafogo,Atlético-MG,19,1,0,Edenilson,H,Vitinho,Goal
+33,2026-11-05,Palmeiras,Remo,4,1,0,Jhon Arias,H,Vitor Roque,Goal
+33,2026-11-05,Palmeiras,Remo,14,2,0,Jhon Arias,H,Khellven,Goal
+33,2026-11-05,Palmeiras,Remo,21,3,0,Maurício,H,Marlon Freitas,Goal
+33,2026-11-05,Palmeiras,Remo,36,4,0,Marcelinho,H,,Own Goal
+33,2026-11-05,Palmeiras,Remo,47,4,1,José Welison,A,,Goal
+33,2026-11-05,Palmeiras,Remo,55,5,1,José Manuel López,H,Khellven,Goal
+33,2026-11-05,Palmeiras,Remo,80,6,1,Felipe Anderson,H,José Manuel López,Goal
+33,2026-11-06,Vitória,Fluminense,15,0,1,Jefferson Savarino,A,Agustín Canobbio,Goal
+33,2026-11-06,Vitória,Fluminense,42,0,2,Agustín Canobbio,A,Nonato,Goal
+33,2026-11-06,Vitória,Fluminense,90,0,3,Rodrigo Castillo,A,Nonato,Goal
+33,2026-11-06,Cruzeiro,Bahia,32,0,1,Cristian Olivera,A,Rodrigo Nestor,Goal
+33,2026-11-06,Cruzeiro,Bahia,47,1,1,Kaio Jorge,H,Keny Arroyo,Goal
+33,2026-11-06,Cruzeiro,Bahia,86,2,1,Kaio Jorge,H,Lucas Romero,Goal
+34,2026-11-14,Chapecoense,Vasco da Gama,81,0,1,Bruno Duarte,A,Loide,Goal
+35,2026-11-18,Remo,Chapecoense,3,1,0,Jajá,H,Patrick,Goal
+35,2026-11-18,Remo,Chapecoense,20,2,0,Patrick,H,,Penalty - Scored
+35,2026-11-18,Cruzeiro,Palmeiras,46,0,1,Ramón Sosa,A,Lucas Evangelista,Goal
+35,2026-11-18,Cruzeiro,Palmeiras,77,1,1,Khellven,H,,Own Goal
+35,2026-11-18,Flamengo,Athletico-PR,11,0,1,Kerwin Vargas,A,Bruno Zapelli,Goal
+35,2026-11-18,Flamengo,Athletico-PR,17,1,1,Jorge Carrascal,H,Guillermo Varela,Goal
+35,2026-11-18,Flamengo,Athletico-PR,27,2,1,Jorginho,H,,Penalty - Scored
+35,2026-11-18,Coritiba,Santos,92,0,1,Gabriel Barbosa,A,,Goal
+35,2026-11-19,Corinthians,Botafogo,28,1,0,Kaio,H,Vitinho,Goal
+35,2026-11-19,Corinthians,Botafogo,34,2,0,Memphis Depay,H,Kaio,Goal
+35,2026-11-19,Corinthians,Botafogo,60,3,0,Kaio,H,Memphis Depay,Goal
+35,2026-11-19,Corinthians,Botafogo,67,4,0,Kaio,H,Vitinho,Goal
+35,2026-11-19,Vasco da Gama,Internacional,26,1,0,Thiago Mendes,H,Facundo Colidio,Goal
+35,2026-11-19,Vasco da Gama,Internacional,63,2,0,Facundo Colidio,H,Andrés Gómez,Goal
+35,2026-11-19,Vitória,Red Bull Bragantino,24,1,0,Renê,H,Matheusinho,Goal
+35,2026-11-19,Vitória,Red Bull Bragantino,73,1,1,Henry Mosquera,A,,Goal
+35,2026-11-20,São Paulo,Fluminense,32,0,1,Hércules,A,Hulk,Goal
+35,2026-11-21,Palmeiras,Flamengo,76,0,1,Samuel Lino,A,Bruno Henrique,Goal
+35,2026-11-21,Bahia,Coritiba,74,0,1,Breno,A,Tinga,Goal
+35,2026-11-22,Chapecoense,Cruzeiro,49,0,1,Matheus Pereira,A,,Goal
+35,2026-11-22,Chapecoense,Cruzeiro,88,0,2,Wesley Ribeiro,A,Lucas Silva,Goal
+35,2026-11-22,Athletico-PR,Remo,9,1,0,Stiven Mendoza,H,,Goal
+35,2026-11-22,Athletico-PR,Remo,32,2,0,Kerwin Vargas,H,,Goal
+35,2026-11-22,Athletico-PR,Remo,62,2,1,David Francisco,A,Antonio Galeano,Goal
+35,2026-11-22,Athletico-PR,Remo,68,3,1,Leozinho,H,João Cruz,Goal
+35,2026-11-22,Athletico-PR,Remo,84,4,1,Jorge Rivaldo,H,João Cruz,Goal
+35,2026-11-22,Fluminense,Mirassol,91,1,0,Riquelme,H,,Goal
+36,2026-11-23,Botafogo,São Paulo,28,0,1,Pedro Lima,A,Luciano,Goal
+36,2026-11-23,Botafogo,São Paulo,81,1,1,Tiquinho Soares,H,,Goal
+36,2026-11-23,Internacional,Vitória,1,0,1,Renê,A,Diego Tarzia,Goal
+36,2026-11-23,Internacional,Vitória,19,0,2,Diego Tarzia,A,Renê,Goal
+36,2026-11-23,Internacional,Vitória,41,1,2,Vitinho,H,,Goal
+36,2026-11-23,Internacional,Vitória,57,1,3,Ramon,A,,Goal
+36,2026-11-23,Internacional,Vitória,87,1,4,Gabriel Baralhas,A,Renato Kayzer,Goal
+36,2026-11-23,Internacional,Vitória,92,1,5,Renato Kayzer,A,Marinho,Goal
+36,2026-11-24,Santos,Grêmio,14,0,1,Francis Amuzu,A,Carlos Vinícius,Goal
+36,2026-11-24,Santos,Grêmio,77,0,2,Martin Braithwaite,A,,Penalty - Scored
+36,2026-11-24,Chapecoense,Palmeiras,5,1,0,Camilo,H,Giovanni Augusto,Goal
+36,2026-11-24,Chapecoense,Palmeiras,32,2,0,Max,H,,Goal
+36,2026-11-24,Chapecoense,Palmeiras,90,3,0,Miguel Carvalho,H,Rubens Tadeu Hartmann Ricoldi,Goal
+36,2026-11-25,Atlético-MG,Corinthians,92,1,0,Tomás Cuello,H,Alexsander,Goal
+36,2026-11-26,São Paulo,Remo,39,1,0,Jonathan Calleri,H,,Goal
+36,2026-11-26,São Paulo,Remo,87,2,0,Ryan Francisco,H,,Goal
+36,2026-11-27,Fluminense,Cruzeiro,3,0,1,Kaio Jorge,A,Bruno Rodrigues,Goal
+36,2026-11-29,Botafogo,Bahia,7,0,1,Rodrigo Nestor,A,Alejo Veliz,Goal
+36,2026-11-29,Botafogo,Bahia,62,1,1,Alex Telles,H,,Penalty - Scored
+36,2026-11-29,Botafogo,Bahia,85,1,2,Michel Araújo,A,,Goal
+36,2026-11-29,Coritiba,Flamengo,19,1,0,Josué Pesqueira,H,Bruno Melo,Goal
+36,2026-11-29,Coritiba,Flamengo,48,1,1,Pedro,A,,Penalty - Scored
+36,2026-11-29,Coritiba,Flamengo,63,1,2,Samuel Lino,A,Jorginho,Goal
+36,2026-11-29,Coritiba,Flamengo,65,2,2,Tinga,H,Josué Pesqueira,Goal
+36,2026-11-29,Vitória,Santos,42,1,0,Gabriel Baralhas,H,Renê,Goal
+36,2026-11-29,Vitória,Santos,83,1,1,Neymar,A,,Penalty - Scored
+36,2026-11-29,Corinthians,Grêmio,9,1,0,Yuri Alberto,H,,Goal
+36,2026-11-29,Corinthians,Grêmio,14,2,0,Kaio,H,Fabrizio Angileri,Goal
+36,2026-11-29,Corinthians,Grêmio,17,3,0,Fabián Balbuena,H,,Own Goal
+36,2026-11-29,Corinthians,Grêmio,47,3,1,Francis Amuzu,A,,Goal
+36,2026-11-29,Mirassol,Athletico-PR,15,1,0,Carlos Eduardo,H,Zé Roberto,Goal
+36,2026-11-29,Mirassol,Athletico-PR,23,2,0,Edson Carioca,H,Igor Marques,Goal
+36,2026-11-29,Mirassol,Athletico-PR,63,3,0,Luiz Gustavo,H,,Own Goal
+36,2026-11-29,Atlético-MG,Vasco da Gama,28,0,1,Bruno Duarte,A,,Goal
+36,2026-11-29,Atlético-MG,Vasco da Gama,80,0,2,Alan Lescano,A,Loide,Goal
+37,2026-12-03,Athletico-PR,São Paulo,22,1,0,Kerwin Vargas,H,Leozinho,Goal
+37,2026-12-03,Athletico-PR,São Paulo,36,1,1,Gastón Benavídez,A,,Own Goal
+37,2026-12-03,Bahia,Atlético-MG,2,1,0,Mateo Sanabria,H,,Goal
+37,2026-12-03,Cruzeiro,Internacional,24,0,1,Alerrando,A,Ronaldo,Goal
+37,2026-12-03,Cruzeiro,Internacional,60,1,1,Gabriel Rojas,H,Kaio Jorge,Goal
+37,2026-12-03,Cruzeiro,Internacional,68,2,1,Kaio Jorge,H,Bruno Rodrigues,Goal
+37,2026-12-03,Cruzeiro,Internacional,77,2,2,Johan Carbonero,A,Alan Patrick,Goal
+37,2026-12-03,Cruzeiro,Internacional,92,3,2,Wesley Ribeiro,H,Matheus Henrique,Goal
+37,2026-12-03,Palmeiras,Coritiba,83,0,1,Breno,A,Josué Pesqueira,Goal
+37,2026-12-03,Palmeiras,Coritiba,95,1,1,Andreas Pereira,H,,Penalty - Scored
+37,2026-12-03,Red Bull Bragantino,Fluminense,56,1,0,Juninho Capixaba,H,Wallace Yan,Goal
+37,2026-12-03,Red Bull Bragantino,Fluminense,67,2,0,Lucas Barbosa,H,,Goal
+37,2026-12-03,Remo,Corinthians,73,0,1,Yuri Alberto,A,Rodrigo Garro,Goal
+37,2026-12-03,Remo,Corinthians,91,0,2,Kaio,A,Vitinho,Goal
+37,2026-12-03,Santos,Botafogo,17,1,0,Everton,H,,Goal
+37,2026-12-03,Santos,Botafogo,27,2,0,Everton,H,,Goal
+37,2026-12-03,Santos,Botafogo,91,3,0,Benjamín Rollheiser,H,Álvaro Barreal,Goal
+37,2026-12-03,Vasco da Gama,Vitória,9,1,0,Alan Lescano,H,José Luis Rodríguez,Goal
+37,2026-12-03,Vasco da Gama,Vitória,43,2,0,Thiago Mendes,H,,Goal
+37,2026-12-03,Vasco da Gama,Vitória,53,3,0,Santiago Sosa,H,,Goal

@@ -1,0 +1,695 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-03-21,Vila Nova,CRB,17,0,1,Mikael,A,,Goal
+1,2026-03-21,Vila Nova,CRB,48,1,1,Dellatorre,H,,Goal
+1,2026-03-21,Vila Nova,CRB,62,2,1,Dudu,H,,Goal
+1,2026-03-21,Vila Nova,CRB,99,2,2,Joao Neto,A,,Goal
+1,2026-03-21,Vila Nova,CRB,99,2,3,Joao Neto,A,,Goal
+1,2026-03-21,Ceará,São Bernardo,7,1,0,Vinicius,H,,Penalty - Scored
+1,2026-03-21,Ceará,São Bernardo,55,1,1,Pará,A,Lucas Rian Santos Oliveira,Goal
+1,2026-03-21,Botafogo-SP,Fortaleza,38,1,0,Everton Morelli,H,,Goal
+1,2026-03-21,Botafogo-SP,Fortaleza,38,2,0,Everton Morelli,H,,Goal
+1,2026-03-21,Botafogo-SP,Fortaleza,52,3,0,Everton Morelli,H,Rafael Gava,Goal
+1,2026-03-21,Botafogo-SP,Fortaleza,52,4,0,Everton Morelli,H,Rafael Gava,Goal
+1,2026-03-22,Novorizontino,Londrina,48,0,1,Bruno Santos,A,Vitinho Mota,Goal
+1,2026-03-22,Novorizontino,Londrina,57,0,2,Lucas Marques,A,Iago Teles Da Silva,Goal
+1,2026-03-22,Novorizontino,Londrina,89,0,3,André Luiz,A,,Goal
+1,2026-03-22,Avaí,Juventude,37,1,0,Felipe Avenatti,H,Thayllon,Goal
+1,2026-03-22,Avaí,Juventude,75,2,0,Walace França,H,,Goal
+1,2026-03-22,Athletic,Ponte Preta,27,1,0,Ian Luccas,H,,Goal
+1,2026-03-22,Athletic,Ponte Preta,45,1,1,Bryan,A,Brandão,Goal
+1,2026-03-22,Athletic,Ponte Preta,46,2,1,Jota,H,,Goal
+1,2026-03-22,Goiás,América Mineiro,9,1,0,Anselmo Ramon,H,,Penalty - Scored
+1,2026-03-22,Goiás,América Mineiro,31,2,0,Tadeu,H,,Penalty - Scored
+1,2026-03-22,Goiás,América Mineiro,86,3,0,Gegê,H,Juninho,Goal
+2,2026-04-01,América Mineiro,Botafogo-SP,59,0,1,Hugo,A,Patrick Brey,Goal
+2,2026-04-01,Atlético Goianiense,Náutico,78,0,1,Vinícius,A,Yuri,Goal
+2,2026-04-01,Londrina,Goiás,38,0,1,Anselmo Ramon,A,,Goal
+2,2026-04-01,Londrina,Goiás,59,1,1,Iago Teles Da Silva,H,Bruno Santos,Goal
+2,2026-04-01,Londrina,Goiás,96,1,2,Esli Garcia,A,,Goal
+2,2026-04-02,Ponte Preta,Ceará,53,1,0,Luis Phelipe,H,,Goal
+2,2026-04-02,Ponte Preta,Ceará,81,1,1,Sanchez,A,Giulio,Goal
+2,2026-04-02,CRB,Avaí,85,0,1,Walace França,A,Allyson,Goal
+2,2026-04-02,Criciúma,Athletic,2,0,1,Ronaldo Tavares,A,,Goal
+2,2026-04-02,Criciúma,Athletic,61,1,1,Jhonata Robert,H,,Penalty - Scored
+2,2026-04-02,São Bernardo,Operário PR,2,1,0,Lino,H,Fabrício Daniel,Goal
+2,2026-04-02,São Bernardo,Operário PR,41,1,1,Pablo,A,Mikael,Goal
+2,2026-04-02,São Bernardo,Operário PR,84,1,2,Gabriel Boschilia,A,Aylon,Goal
+2,2026-04-04,Vila Nova,Atlético Goianiense,65,1,0,Marquinhos Gabriel,H,,Penalty - Scored
+2,2026-04-04,Vila Nova,Atlético Goianiense,88,2,0,Gustavo Puskas Pinheiro Lemos,H,,Goal
+2,2026-04-04,Londrina,Sport,22,1,0,Bruno Santos,H,,Goal
+2,2026-04-04,Londrina,Sport,67,1,1,Chrystian,A,,Penalty - Scored
+2,2026-04-04,Londrina,Sport,87,1,2,Pedro Perotti,A,Augusto Pucci,Goal
+2,2026-04-04,Fortaleza,Juventude,18,1,0,Maílton dos Santos,H,,Penalty - Scored
+2,2026-04-04,Fortaleza,Juventude,46,2,0,Luan Martins Gonçalves,H,,Own Goal
+2,2026-04-04,Cuiabá,Ceará,71,0,1,Juan Alano,A,Wendel,Goal
+2,2026-04-04,Cuiabá,Ceará,79,0,2,Juan Alano,A,João Gabriel,Goal
+2,2026-04-04,Náutico,Ponte Preta,78,1,0,Vinícius,H,,Penalty - Scored
+2,2026-04-05,Athletic,América Mineiro,37,1,0,Ronaldo Tavares,H,Ruan Assis,Goal
+2,2026-04-05,Athletic,América Mineiro,82,1,1,Gonzalo Mastriani,A,,Goal
+2,2026-04-05,Botafogo-SP,São Bernardo,4,1,0,Hygor,H,Jonathan Lemos,Goal
+2,2026-04-05,Botafogo-SP,São Bernardo,49,1,1,Rodrigo Ferreira,A,Pedro Vitor,Goal
+2,2026-04-05,Botafogo-SP,São Bernardo,93,1,2,Daniel Amorim,A,Echaporã,Goal
+2,2026-04-05,Novorizontino,CRB,94,0,1,Dadá,A,Hereda,Goal
+3,2026-04-07,Goiás,Criciúma,58,1,0,Cadu,H,Anselmo Ramon,Goal
+3,2026-04-11,Ceará,Náutico,47,1,0,Fernando,H,,Goal
+3,2026-04-11,Juventude,Goiás,39,1,0,Luiz Felipe,H,,Own Goal
+3,2026-04-11,Ponte Preta,Vila Nova,38,0,1,Ryan Lima,A,Janderson,Goal
+3,2026-04-11,Sport,Avaí,19,0,1,Luiz Henrique,A,,Penalty - Scored
+3,2026-04-11,Sport,Avaí,54,1,1,Chrystian,H,,Penalty - Scored
+3,2026-04-11,Sport,Avaí,89,2,1,Carlos De Peña,H,Marlon,Goal
+3,2026-04-11,Sport,Avaí,96,2,2,João Vitor Oliveira,A,Zé Ricardo,Goal
+3,2026-04-12,CRB,Athletic,49,0,1,Ronaldo Tavares,A,Jota,Goal
+3,2026-04-12,CRB,Athletic,50,1,1,Douglas Baggio,H,,Penalty - Scored
+3,2026-04-12,CRB,Athletic,79,1,2,Ronaldo Tavares,A,Zeca,Goal
+3,2026-04-12,CRB,Athletic,101,1,3,Ronaldo Tavares,A,,Penalty - Scored
+3,2026-04-12,Atlético Goianiense,Londrina,86,1,0,Leo Jacó,H,Guilherme,Goal
+3,2026-04-12,Atlético Goianiense,Londrina,90,1,1,Emiliano Rodríguez,A,Weverton,Goal
+3,2026-04-12,América Mineiro,Novorizontino,71,0,1,Diego Galo,A,Juninho,Goal
+3,2026-04-12,América Mineiro,Novorizontino,92,0,2,Tavinho,A,Juninho,Goal
+4,2026-04-18,Avaí,Ponte Preta,38,1,0,Jean Lucas Figueiredo,H,Thayllon,Goal
+4,2026-04-18,Avaí,Ponte Preta,47,1,1,William Pottker,A,,Penalty - Scored
+4,2026-04-18,Avaí,Ponte Preta,60,1,2,Diego Tavares,A,,Goal
+4,2026-04-18,Náutico,São Bernardo,64,0,1,Pedro Vitor,A,,Goal
+4,2026-04-18,Náutico,São Bernardo,81,0,2,Foguinho,A,Helder Gomes Maciel,Goal
+4,2026-04-18,Náutico,São Bernardo,88,0,3,Pablo Dyego,A,Echaporã,Goal
+4,2026-04-18,Vila Nova,Operário PR,19,1,0,Rafael Silva,H,,Goal
+4,2026-04-19,Fortaleza,Criciúma,8,1,0,Luiz Fernando,H,,Goal
+4,2026-04-19,Fortaleza,Criciúma,29,2,0,Ruan Rodrigues Carvalho,H,,Own Goal
+4,2026-04-19,Fortaleza,Criciúma,50,2,1,Bruno Alves,A,Romarinho,Goal
+4,2026-04-19,Fortaleza,Criciúma,77,3,1,Bruno Alves,H,,Own Goal
+4,2026-04-19,Novorizontino,Athletic,9,1,0,Tavinho,H,Robson,Goal
+4,2026-04-19,Novorizontino,Athletic,21,1,1,Lucas Belezi,A,,Goal
+4,2026-04-19,Botafogo-SP,Atlético Goianiense,4,1,0,Everton Morelli,H,,Goal
+4,2026-04-19,Botafogo-SP,Atlético Goianiense,23,1,1,Gustavo Coutinho,A,,Penalty - Scored
+4,2026-04-19,Goiás,Cuiabá,75,0,1,Hernandes Rodrigues Da Silva,A,Eliel,Goal
+4,2026-04-19,Goiás,Cuiabá,82,0,2,Hernandes Rodrigues Da Silva,A,Weverson,Goal
+5,2026-04-23,Cuiabá,Botafogo-SP,78,0,1,Luiz Guilherme Vieira Da Silva,A,,Penalty - Scored
+5,2026-04-25,Sport,Novorizontino,52,1,0,Pedro Perotti,H,Carlos De Peña,Goal
+5,2026-04-26,Atlético Goianiense,Avaí,22,1,0,Gustavo Coutinho,H,,Penalty - Scored
+5,2026-04-26,Atlético Goianiense,Avaí,69,1,1,Walace França,A,Jean Lucas Figueiredo,Goal
+5,2026-04-26,Atlético Goianiense,Avaí,74,2,1,Guilherme,H,,Goal
+5,2026-04-26,Criciúma,CRB,37,1,0,Nicolás,H,Ruan Rodrigues Carvalho,Goal
+5,2026-04-26,Criciúma,CRB,49,1,1,Mikael,A,Patrick de Lucca,Goal
+5,2026-04-26,Criciúma,CRB,75,2,1,Waguininho,H,,Goal
+5,2026-04-26,Juventude,Londrina,45,1,0,Marcos Paulo,H,Alan Kardec,Goal
+5,2026-04-26,São Bernardo,Goiás,93,1,0,Felipe Garcia,H,,Goal
+5,2026-04-26,Ceará,Vila Nova,13,0,1,Rafael Silva,A,Janderson,Goal
+5,2026-04-26,Ceará,Vila Nova,15,1,1,Lucas Lima,H,,Goal
+5,2026-04-26,Ceará,Vila Nova,44,2,1,Matheus Andrade,H,Melk,Goal
+5,2026-04-26,Ceará,Vila Nova,48,3,1,Matheus Andrade,H,Lucca,Goal
+5,2026-04-26,Ceará,Vila Nova,63,3,2,João Pedro Vieira,A,,Penalty - Scored
+5,2026-04-26,Ceará,Vila Nova,67,3,3,Rafael Silva,A,,Goal
+6,2026-04-27,Athletic,Náutico,81,0,1,Victor Andrade,A,Yuri,Goal
+6,2026-05-02,Fortaleza,Goiás,54,1,0,Vitinho,H,Maurício Júnior,Goal
+6,2026-05-02,Fortaleza,Goiás,61,2,0,Vitinho,H,Pierre,Goal
+6,2026-05-02,Fortaleza,Goiás,78,3,0,Juan Miritello,H,Emanuel Britez,Goal
+6,2026-05-02,Botafogo-SP,Náutico,58,0,1,Victor Andrade,A,,Goal
+6,2026-05-03,América Mineiro,CRB,84,0,1,Guilherme Pato,A,Guilherme Estrella,Goal
+6,2026-05-03,Avaí,Novorizontino,23,1,0,Luiz Henrique,H,,Goal
+6,2026-05-03,Avaí,Novorizontino,23,2,0,Luiz Henrique,H,,Goal
+6,2026-05-03,Avaí,Novorizontino,47,2,1,Robson,A,,Goal
+6,2026-05-03,Avaí,Novorizontino,48,2,2,Robson,A,Rômulo Simão,Goal
+6,2026-05-03,Avaí,Novorizontino,74,2,3,Rômulo Simão,A,Juninho,Goal
+6,2026-05-03,Avaí,Novorizontino,74,2,4,Rômulo Simão,A,,Goal
+6,2026-05-03,Avaí,Novorizontino,90,3,4,Bilu,H,,Goal
+6,2026-05-03,Avaí,Novorizontino,91,4,4,Bilu,H,Wesley Gasolina,Goal
+6,2026-05-03,Avaí,Novorizontino,101,4,5,Leo Naldi,A,,Penalty - Scored
+6,2026-05-03,Avaí,Novorizontino,102,4,6,Leo Naldi,A,,Penalty - Scored
+6,2026-05-03,Avaí,Novorizontino,105,5,6,Paulo Vitor,H,,Goal
+6,2026-05-03,Avaí,Novorizontino,105,6,6,Paulo Vitor,H,,Goal
+6,2026-05-03,Operário PR,Londrina,5,1,0,Gabriel Boschilia,H,,Goal
+6,2026-05-03,Operário PR,Londrina,29,2,0,Aylon,H,,Goal
+6,2026-05-03,Operário PR,Londrina,60,3,0,Gabriel Boschilia,H,Mikael,Goal
+6,2026-05-03,São Bernardo,Ponte Preta,79,1,0,Fabrício Daniel,H,,Penalty - Scored
+6,2026-05-03,Sport,Ceará,53,1,0,Chrystian,H,,Penalty - Scored
+7,2026-05-04,Vila Nova,Athletic,69,1,0,Dellatorre,H,Marquinhos Gabriel,Goal
+7,2026-05-04,Vila Nova,Athletic,87,1,1,Otávio Bruno,A,Lucas Belezi,Goal
+7,2026-05-09,CRB,Operário PR,11,1,0,Pedro Castro,H,Patrick de Lucca,Goal
+7,2026-05-09,CRB,Operário PR,27,2,0,Pedro Castro,H,Mikael,Goal
+7,2026-05-09,Goiás,Vila Nova,79,1,0,Anselmo Ramon,H,Diego Caito,Goal
+7,2026-05-09,Ponte Preta,Sport,31,0,1,Felipinho,A,Chrystian,Goal
+7,2026-05-09,Ponte Preta,Sport,50,0,2,Chrystian,A,,Penalty - Scored
+7,2026-05-09,Ponte Preta,Sport,59,0,3,Pedro Perotti,A,Chrystian,Goal
+7,2026-05-09,Ceará,Atlético Goianiense,29,0,1,Gustavo Coutinho,A,,Penalty - Scored
+7,2026-05-10,Náutico,América Mineiro,50,1,0,Jhonny Cardinoti Pedro,H,,Own Goal
+7,2026-05-10,Náutico,América Mineiro,52,2,0,Vinicius Rodrigues,H,,Goal
+7,2026-05-10,Náutico,América Mineiro,73,3,0,Vinícius,H,Reginaldo,Goal
+7,2026-05-10,Novorizontino,Botafogo-SP,57,1,0,Robson,H,Vinicius Paiva,Goal
+8,2026-05-12,Londrina,São Bernardo,21,0,1,Eduardo,A,,Goal
+8,2026-05-12,Londrina,São Bernardo,85,1,1,Helder Gomes Maciel,H,,Own Goal
+8,2026-05-16,Operário PR,Náutico,7,1,0,Pablo,H,Aylon,Goal
+8,2026-05-16,Operário PR,Náutico,27,1,1,Derek,A,Vinícius,Goal
+8,2026-05-16,Operário PR,Náutico,46,1,2,Reginaldo,A,Vinícius,Goal
+8,2026-05-16,Operário PR,Náutico,53,1,3,Vinícius,A,Victor Andrade,Goal
+8,2026-05-16,Operário PR,Náutico,67,2,3,Gabriel Boschilia,H,,Penalty - Scored
+8,2026-05-16,Operário PR,Náutico,68,2,4,Vinicius Rodrigues,A,Wenderson,Goal
+8,2026-05-16,Operário PR,Náutico,92,2,5,Paulo Sérgio,A,Todinho,Goal
+8,2026-05-16,São Bernardo,América Mineiro,19,0,1,Fernando Elizari,A,Felipe Amaral,Goal
+8,2026-05-16,São Bernardo,América Mineiro,85,1,1,Daniel Davi Simao Roque,H,,Goal
+8,2026-05-17,Sport,CRB,39,0,1,Mikael,A,,Goal
+8,2026-05-17,Sport,CRB,59,0,2,Danielzinho,A,,Goal
+8,2026-05-17,Sport,CRB,78,1,2,Pedro Perotti,H,Iury,Goal
+8,2026-05-17,Athletic,Juventude,28,1,0,Dixon Vera,H,Max,Goal
+8,2026-05-17,Athletic,Juventude,93,1,1,Raí,A,Safira,Goal
+8,2026-05-17,Vila Nova,Avaí,33,1,0,Bruno Cesar Xavier,H,,Goal
+8,2026-05-17,Ceará,Fortaleza,28,0,1,Maílton dos Santos,A,,Penalty - Scored
+8,2026-05-17,Ceará,Fortaleza,58,1,1,Melk,H,Enzo,Goal
+8,2026-05-17,Criciúma,Atlético Goianiense,61,0,1,Ewerton,A,Geovany Soares,Goal
+9,2026-05-18,Ponte Preta,Londrina,24,0,1,Iago Teles Da Silva,A,Bruno Santos,Goal
+9,2026-05-18,Ponte Preta,Londrina,66,0,2,Bruno Santos,A,Thalis,Goal
+9,2026-05-18,Ponte Preta,Londrina,88,0,3,André Cardoso,A,Bruno Santos,Goal
+9,2026-05-18,Ponte Preta,Londrina,93,0,4,João Vitor,A,Paulinho,Goal
+9,2026-05-22,Náutico,Cuiabá,71,1,0,Todinho,H,Luiz Felipe Oliveira De Paula,Goal
+9,2026-05-23,Juventude,Sport,82,0,1,Iury,A,Chrystian,Goal
+9,2026-05-23,Novorizontino,Ceará,7,1,0,Matheus Bianqui,H,Rômulo Simão,Goal
+9,2026-05-23,Novorizontino,Ceará,44,1,1,Melk,A,Fernando,Goal
+9,2026-05-23,Fortaleza,Londrina,36,1,0,Vitinho,H,Matheus Rossetto,Goal
+9,2026-05-23,Fortaleza,Londrina,53,2,0,Luiz Fernando,H,,Penalty - Scored
+9,2026-05-23,Fortaleza,Londrina,99,3,0,Lucca,H,Kayke,Goal
+9,2026-05-24,Operário PR,Criciúma,76,0,1,Marcelo Hermes,A,,Goal
+9,2026-05-24,Operário PR,Criciúma,87,1,1,Trindade,H,,Goal
+9,2026-05-24,CRB,Ponte Preta,33,0,1,Élvis,A,Diego Tavares,Goal
+9,2026-05-24,CRB,Ponte Preta,94,1,1,Luiz Phellype,H,Douglas Baggio,Goal
+9,2026-05-24,América Mineiro,Vila Nova,67,0,1,Ryan Lima,A,Janderson,Goal
+9,2026-05-24,América Mineiro,Vila Nova,76,0,2,Janderson,A,Marquinhos Gabriel,Goal
+9,2026-05-24,Avaí,Goiás,71,0,1,Bruno Sávio,A,Esli Garcia,Goal
+9,2026-05-24,Avaí,Goiás,78,0,2,Anselmo Ramon,A,Diego Caito,Goal
+10,2026-05-25,Botafogo-SP,Athletic,37,0,1,Max,A,Ian Luccas,Goal
+10,2026-05-25,Botafogo-SP,Athletic,69,0,2,Diogo Batista,A,Ian Luccas,Goal
+10,2026-05-30,Sport,Náutico,28,1,0,Chrystian,H,,Penalty - Scored
+10,2026-05-30,Sport,Náutico,83,2,0,Chrystian,H,Carlos De Peña,Goal
+10,2026-05-30,Juventude,América Mineiro,8,1,0,Raí,H,Fábio Lima,Goal
+10,2026-05-30,Juventude,América Mineiro,67,2,0,Safira,H,Aderlan Silva,Goal
+10,2026-05-30,Juventude,América Mineiro,92,3,0,Wadson,H,,Goal
+10,2026-05-30,Atlético Goianiense,Goiás,73,1,0,Guilherme,H,,Penalty - Scored
+10,2026-05-30,Avaí,Criciúma,46,0,1,Fellipe Mateus,A,,Goal
+10,2026-05-30,Athletic,Fortaleza,55,1,0,Ian Luccas,H,,Goal
+10,2026-05-31,Cuiabá,CRB,38,1,0,Pepê,H,,Goal
+10,2026-05-31,Londrina,Vila Nova,65,0,1,André Luis,A,Enzo,Goal
+10,2026-05-31,São Bernardo,Novorizontino,6,0,1,Rômulo Simão,A,,Penalty - Scored
+10,2026-05-31,São Bernardo,Novorizontino,17,1,1,Pedro Vitor,H,,Goal
+10,2026-05-31,Ceará,Operário PR,39,1,0,Melk,H,Júlio César,Goal
+10,2026-05-31,Ceará,Operário PR,59,1,1,Gabriel Feliciano,A,Pablo,Goal
+11,2026-06-05,Operário PR,Juventude,42,1,0,Pablo,H,Mikael,Goal
+11,2026-06-05,Operário PR,Juventude,50,1,1,Raí,A,,Goal
+11,2026-06-05,Operário PR,Juventude,95,2,1,Gabriel Boschilia,H,,Penalty - Scored
+11,2026-06-07,CRB,São Bernardo,26,0,1,Felipe Garcia,A,Hyoran,Goal
+11,2026-06-07,CRB,São Bernardo,29,1,1,Dadá,H,Mikael,Goal
+11,2026-06-07,CRB,São Bernardo,48,1,2,Mário Sérgio,A,Eduardo,Goal
+11,2026-06-07,CRB,São Bernardo,55,2,2,Mikael,H,Crystopher,Goal
+11,2026-06-07,CRB,São Bernardo,74,2,3,Rodrigo Ferreira,A,Eduardo,Goal
+12,2026-06-08,América Mineiro,Atlético Goianiense,33,0,1,Marrony,A,Guilherme,Goal
+12,2026-06-08,América Mineiro,Atlético Goianiense,73,0,2,Gustavo Coutinho,A,Bruno José,Goal
+12,2026-06-08,Vila Nova,Botafogo-SP,21,1,0,André Luis,H,Janderson,Goal
+12,2026-06-09,Náutico,Fortaleza,44,0,1,Mateus,A,,Own Goal
+12,2026-06-09,Ponte Preta,Cuiabá,65,0,1,Kauan,A,Rodrigo,Goal
+12,2026-06-10,Ceará,Avaí,46,1,0,Melk,H,Rafael Ramos,Goal
+12,2026-06-10,Ceará,Avaí,60,1,1,João Vitor Oliveira,A,Jean Lucas Figueiredo,Goal
+12,2026-06-10,Goiás,Novorizontino,32,0,1,Robson,A,Rômulo Simão,Goal
+12,2026-06-10,Goiás,Novorizontino,56,0,2,Robson,A,Nilson Castrillón,Goal
+12,2026-06-10,Goiás,Novorizontino,70,0,3,Rômulo Simão,A,,Penalty - Scored
+12,2026-06-10,Goiás,Novorizontino,76,0,4,Vinicius Paiva,A,Rômulo Simão,Goal
+12,2026-06-11,Sport,Athletic,60,1,0,Augusto Pucci,H,Biel,Goal
+12,2026-06-11,Sport,Athletic,66,1,1,Ian Luccas,A,Diogo Batista,Goal
+12,2026-06-12,Atlético Goianiense,CRB,1,0,1,Mikael,A,Thiago Fernandes,Goal
+12,2026-06-12,Atlético Goianiense,CRB,7,0,2,Thiago Fernandes,A,Crystopher,Goal
+12,2026-06-12,Atlético Goianiense,CRB,31,0,3,Mikael,A,Dadá,Goal
+12,2026-06-12,Atlético Goianiense,CRB,61,1,3,Gustavo Coutinho,H,,Penalty - Scored
+12,2026-06-14,Juventude,Ponte Preta,14,1,0,Marcos Paulo,H,,Goal
+12,2026-06-14,Juventude,Ponte Preta,30,2,0,Marcos Paulo,H,,Goal
+12,2026-06-14,Juventude,Ponte Preta,53,3,0,Fábio Lima,H,,Goal
+12,2026-06-14,Athletic,Goiás,48,0,1,Esli Garcia,A,,Goal
+12,2026-06-14,Athletic,Goiás,67,1,1,Kauan,H,Jota,Goal
+12,2026-06-14,Cuiabá,Vila Nova,92,1,0,Calebe,H,,Goal
+12,2026-06-14,Botafogo-SP,Operário PR,51,0,1,Gabriel Boschilia,A,,Penalty - Scored
+12,2026-06-14,Novorizontino,Náutico,67,1,0,Juninho,H,Carlão,Goal
+12,2026-06-14,Novorizontino,Náutico,76,1,1,Vinicius Rodrigues,A,,Penalty - Scored
+12,2026-06-14,Novorizontino,Náutico,79,2,1,Robson,H,,Goal
+13,2026-06-16,Fortaleza,América Mineiro,30,0,1,Matías Segovia,A,Gabriel De Sousa Barros,Goal
+13,2026-06-16,Fortaleza,América Mineiro,100,0,2,Willian,A,,Penalty - Scored
+13,2026-06-16,Criciúma,Ceará,24,1,0,Fellipe Mateus,H,Waguininho,Goal
+13,2026-06-16,Criciúma,Ceará,80,1,1,João Gabriel,A,Matheuzinho,Goal
+13,2026-06-16,Londrina,Avaí,46,1,0,Luiz Henrique,H,,Own Goal
+13,2026-06-16,Londrina,Avaí,49,1,1,Thayllon,A,,Goal
+13,2026-06-16,Londrina,Avaí,85,2,1,Bruno Santos,H,Paulinho,Goal
+13,2026-06-19,Sport,Atlético Goianiense,25,1,0,Pedro Perotti,H,Felipinho,Goal
+13,2026-06-19,Sport,Atlético Goianiense,95,1,1,Leo Jacó,A,Gebson,Goal
+13,2026-06-20,Londrina,Athletic,66,1,0,Bruno Santos,H,Vitinho Mota,Goal
+13,2026-06-20,Londrina,Athletic,97,2,0,Bruno Santos,H,,Penalty - Scored
+13,2026-06-20,Vila Nova,Náutico,4,1,0,Janderson,H,Dodô,Goal
+13,2026-06-20,Vila Nova,Náutico,8,2,0,André Luis,H,Ryan Lima,Goal
+13,2026-06-20,Vila Nova,Náutico,18,3,0,Janderson,H,André Luis,Goal
+13,2026-06-20,Vila Nova,Náutico,36,3,1,Vinicius Rodrigues,A,,Goal
+13,2026-06-20,Vila Nova,Náutico,42,4,1,Ryan Lima,H,,Goal
+13,2026-06-20,Vila Nova,Náutico,65,4,2,Vinícius,A,,Goal
+13,2026-06-21,Avaí,Cuiabá,31,1,0,Jean Lucas Figueiredo,H,João Vitor Oliveira,Goal
+13,2026-06-21,CRB,Fortaleza,6,1,0,Mikael,H,Dadá,Goal
+13,2026-06-21,CRB,Fortaleza,81,1,1,Juan Miritello,A,Paulo Baya,Goal
+13,2026-06-21,Goiás,Operário PR,6,0,1,Hildeberto Pereira,A,Mikael,Goal
+13,2026-06-21,Goiás,Operário PR,48,0,2,Hildeberto Pereira,A,Pablo,Goal
+14,2026-06-22,Ponte Preta,Novorizontino,32,0,1,Robson,A,,Goal
+14,2026-06-22,Ponte Preta,Novorizontino,59,0,2,Robson,A,Maykon,Goal
+14,2026-06-23,América Mineiro,Criciúma,31,0,1,César,A,Gui Lobo,Goal
+14,2026-06-25,Cuiabá,Londrina,3,0,1,Bruno Santos,A,,Penalty - Scored
+14,2026-06-25,Cuiabá,Londrina,51,0,2,Bruno Santos,A,Vitinho Mota,Goal
+14,2026-06-25,Cuiabá,Londrina,77,1,2,Vinicius Peixoto Trindade Da Silva,H,,Goal
+14,2026-06-26,Novorizontino,Vila Nova,6,1,0,Luis,H,Robson,Goal
+14,2026-06-26,Novorizontino,Vila Nova,94,2,0,Juninho,H,,Goal
+14,2026-06-27,Criciúma,São Bernardo,26,1,0,Rómulo Otero,H,,Penalty - Scored
+14,2026-06-28,Athletic,Avaí,89,1,0,Dixon Vera,H,Zeca,Goal
+14,2026-06-28,Atlético Goianiense,Ponte Preta,18,1,0,Gustavo Coutinho,H,,Penalty - Scored
+14,2026-06-28,Atlético Goianiense,Ponte Preta,20,2,0,Gustavo Coutinho,H,Bruno José,Goal
+14,2026-06-28,Juventude,Ceará,26,1,0,Safira,H,Marcos Paulo,Goal
+14,2026-06-28,Fortaleza,Sport,28,1,0,Rodrigo Santos,H,Luan,Goal
+14,2026-06-28,Fortaleza,Sport,95,2,0,Welliton,H,Juan Miritello,Goal
+14,2026-06-28,Náutico,Goiás,26,0,1,Silva,A,Lucas Lima,Goal
+15,2026-06-30,Botafogo-SP,CRB,17,0,1,Dadá,A,Lucas Lovat,Goal
+15,2026-07-02,Cuiabá,América Mineiro,90,1,0,Aiyran,H,,Goal
+15,2026-07-03,Fortaleza,Ponte Preta,84,1,0,Maílton dos Santos,H,Lucas Sasha,Goal
+15,2026-07-04,Goiás,Ceará,11,1,0,Kadu,H,Lucas Lima,Goal
+15,2026-07-04,Goiás,Ceará,80,2,0,Juninho,H,Anselmo Ramon,Goal
+15,2026-07-04,Londrina,CRB,18,1,0,Bruno Santos,H,,Penalty - Scored
+15,2026-07-04,Londrina,CRB,32,2,0,Iago Teles Da Silva,H,Vitinho Mota,Goal
+15,2026-07-04,Londrina,CRB,47,3,0,Lucas Marques,H,Iago Teles Da Silva,Goal
+15,2026-07-04,Londrina,CRB,77,4,0,Bruno Santos,H,Iago Teles Da Silva,Goal
+15,2026-07-04,Londrina,CRB,84,5,0,Gilberto,H,João Vitor,Goal
+15,2026-07-04,Novorizontino,Atlético Goianiense,34,1,0,Luis,H,Francisco Reidiney Duarte Gomes,Goal
+15,2026-07-04,Novorizontino,Atlético Goianiense,67,2,0,Robson,H,Juninho,Goal
+15,2026-07-04,Novorizontino,Atlético Goianiense,81,3,0,Rômulo Simão,H,Robson,Goal
+16,2026-07-06,Botafogo-SP,Avaí,28,1,0,Everton Morelli,H,Hugo,Goal
+16,2026-07-06,Botafogo-SP,Avaí,54,2,0,Hygor,H,Hugo,Goal
+16,2026-07-06,Botafogo-SP,Avaí,58,2,1,Wallison,A,Thayllon,Goal
+16,2026-07-06,Vila Nova,São Bernardo,23,1,0,Marquinhos Gabriel,H,Higor Luiz De Souza,Goal
+16,2026-07-06,Vila Nova,São Bernardo,52,1,1,Hyoran,A,,Goal
+16,2026-07-06,Vila Nova,São Bernardo,91,2,1,Janderson,H,,Goal
+16,2026-07-07,Athletic,Operário PR,54,0,1,Gian Cabezas,A,,Own Goal
+16,2026-07-08,Ponte Preta,Criciúma,12,0,1,Marcelo Hermes,A,Willean Lepu,Goal
+16,2026-07-08,Ponte Preta,Criciúma,62,1,1,Daniel Goncalves Batista,H,,Goal
+16,2026-07-08,Ponte Preta,Criciúma,94,1,2,Marcelo Hermes,A,Luciano Castan,Goal
+16,2026-07-10,Sport,Botafogo-SP,25,0,1,Hugo,A,Everton Morelli,Goal
+16,2026-07-10,Sport,Botafogo-SP,42,0,2,Rafael Gava,A,,Penalty - Scored
+16,2026-07-10,Sport,Botafogo-SP,47,1,2,Chrystian,H,,Goal
+16,2026-07-10,Sport,Botafogo-SP,96,2,2,Chrystian,H,,Penalty - Scored
+16,2026-07-12,Operário PR,Novorizontino,35,0,1,Robson,A,Rômulo Simão,Goal
+16,2026-07-12,Operário PR,Novorizontino,61,1,1,Gabriel Boschilia,H,,Goal
+16,2026-07-12,Avaí,Náutico,7,1,0,Douglas,H,Wallison,Goal
+16,2026-07-12,Avaí,Náutico,99,2,0,Daniel Penha,H,Juan Rocha,Goal
+16,2026-07-12,São Bernardo,Cuiabá,7,1,0,Lucas Rian Santos Oliveira,H,Eduardo,Goal
+16,2026-07-12,São Bernardo,Cuiabá,12,1,1,Marlon Lopes,A,Pepê,Goal
+16,2026-07-12,São Bernardo,Cuiabá,29,1,2,Alex Alves,A,,Own Goal
+16,2026-07-12,São Bernardo,Cuiabá,46,2,2,Rodrigo Ferreira,H,Daniel Amorim,Goal
+16,2026-07-12,CRB,Goiás,45,0,1,Cadu,A,,Penalty - Scored
+16,2026-07-12,CRB,Goiás,70,1,1,Thiago Fernandes,H,Mikael,Goal
+16,2026-07-12,CRB,Goiás,74,2,1,Mikael,H,,Penalty - Scored
+17,2026-07-13,América Mineiro,Londrina,47,1,0,Matías Segovia,H,Dalbert,Goal
+17,2026-07-16,CRB,Náutico,34,1,0,Mikael,H,,Penalty - Scored
+17,2026-07-17,América Mineiro,Ceará,67,1,0,Matías Segovia,H,Paulo Victor,Goal
+17,2026-07-17,América Mineiro,Ceará,89,1,1,Vinicius,A,,Goal
+17,2026-07-17,Juventude,Cuiabá,71,1,0,Raí,H,Luan Martins Gonçalves,Goal
+17,2026-07-17,São Bernardo,Avaí,62,0,1,Daniel Penha,A,Jean Lucas Figueiredo,Goal
+17,2026-07-18,Fortaleza,Novorizontino,3,1,0,Vitinho,H,,Goal
+17,2026-07-18,Criciúma,Vila Nova,9,1,0,Fellipe Mateus,H,Gui Lobo,Goal
+17,2026-07-18,Criciúma,Vila Nova,85,2,0,Marcelo Hermes,H,Ronald,Goal
+17,2026-07-18,Ponte Preta,Goiás,7,0,1,Kadu,A,Cadu,Goal
+17,2026-07-18,Ponte Preta,Goiás,47,1,1,Élvis,H,,Penalty - Scored
+17,2026-07-18,Ponte Preta,Goiás,48,1,2,Kadu,A,Lucas Lima,Goal
+17,2026-07-18,Sport,Operário PR,6,0,1,Aylon,A,Hildeberto Pereira,Goal
+17,2026-07-18,Sport,Operário PR,17,1,1,Biel,H,,Goal
+17,2026-07-18,Sport,Operário PR,48,2,1,Fábio Matheus,H,Biel,Goal
+18,2026-07-21,Avaí,América Mineiro,87,1,0,Daniel Penha,H,,Penalty - Scored
+18,2026-07-21,Avaí,América Mineiro,88,2,0,Thayllon,H,Daniel Penha,Goal
+18,2026-07-21,Novorizontino,Criciúma,82,0,1,Diego,A,César,Goal
+18,2026-07-22,Goiás,Sport,22,0,1,Pedro Perotti,A,Biel,Goal
+18,2026-07-22,Goiás,Sport,88,1,1,Silva,H,Luiz Felipe,Goal
+18,2026-07-22,Vila Nova,Fortaleza,32,1,0,João Pedro Vieira,H,,Goal
+18,2026-07-22,Vila Nova,Fortaleza,78,1,1,Pedro Henrique,A,,Goal
+18,2026-07-22,Ceará,CRB,49,0,1,Mikael,A,,Penalty - Scored
+18,2026-07-22,Operário PR,Ponte Preta,7,0,1,Brandão,A,Marcio Silva,Goal
+18,2026-07-22,Operário PR,Ponte Preta,31,1,1,Pablo,H,,Goal
+18,2026-07-22,Operário PR,Ponte Preta,49,1,2,Brandão,A,Élvis,Goal
+18,2026-07-22,Operário PR,Ponte Preta,53,2,2,Hildeberto Pereira,H,Gabriel Feliciano,Goal
+18,2026-07-22,Operário PR,Ponte Preta,90,3,2,Caio Dantas,H,,Goal
+18,2026-07-23,Cuiabá,Atlético Goianiense,61,0,1,Bruno José,A,Guilherme Almeida,Goal
+18,2026-07-23,Náutico,Londrina,74,1,0,Jean,H,,Penalty - Scored
+18,2026-07-23,Náutico,Londrina,82,1,1,Gabriel Lacerda,A,João Vitor,Goal
+18,2026-07-23,Athletic,São Bernardo,2,1,0,Max,H,Lucas Belezi,Goal
+18,2026-07-23,Athletic,São Bernardo,26,1,1,Lucas Rian Santos Oliveira,A,Lucas Lima,Goal
+18,2026-07-23,Athletic,São Bernardo,63,2,1,Felipe Negrucci,H,Diogo Batista,Goal
+18,2026-07-24,Botafogo-SP,Juventude,16,1,0,Vilar,H,,Goal
+18,2026-07-24,Botafogo-SP,Juventude,49,2,0,Arthur Caike,H,,Goal
+18,2026-07-24,Botafogo-SP,Juventude,55,2,1,Patryck,A,Marcos Paulo,Goal
+18,2026-07-24,Botafogo-SP,Juventude,58,3,1,Wesley Pinheiro,H,Rafael Gava,Goal
+18,2026-07-24,Botafogo-SP,Juventude,70,3,2,Pablo,A,,Goal
+18,2026-07-26,São Bernardo,Ceará,47,0,1,Nicolás Ferreira,A,Giulio,Goal
+18,2026-07-26,São Bernardo,Ceará,59,1,1,Hugo,H,,Goal
+18,2026-07-26,São Bernardo,Ceará,62,1,2,Vinicius,A,Nicolás Ferreira,Goal
+18,2026-07-26,São Bernardo,Ceará,74,1,3,João Gabriel,A,Giulio,Goal
+18,2026-07-26,São Bernardo,Ceará,81,2,3,Pedrinho,H,Mário Sérgio,Goal
+18,2026-07-26,São Bernardo,Ceará,91,2,4,Enzo,A,,Goal
+18,2026-07-26,América Mineiro,Goiás,61,1,0,Paulo Victor,H,Gonzalo Mastriani,Goal
+18,2026-07-26,Londrina,Novorizontino,16,1,0,Paulinho,H,Heron,Goal
+18,2026-07-26,Londrina,Novorizontino,20,1,1,Rômulo Simão,A,,Goal
+18,2026-07-26,Londrina,Novorizontino,40,1,2,Robson,A,Rômulo Simão,Goal
+18,2026-07-26,Londrina,Novorizontino,50,1,3,Francisco Reidiney Duarte Gomes,A,Robson,Goal
+19,2026-07-27,Atlético Goianiense,Operário PR,3,1,0,Gustavo Coutinho,H,Marrony,Goal
+19,2026-07-27,Atlético Goianiense,Operário PR,31,2,0,Geovany Soares,H,Marrony,Goal
+19,2026-07-27,Atlético Goianiense,Operário PR,48,2,1,Gabriel Boschilia,A,,Penalty - Scored
+19,2026-07-27,Atlético Goianiense,Operário PR,83,3,1,Marrony,H,Geovany Soares,Goal
+19,2026-07-27,CRB,Vila Nova,13,1,0,Bressan,H,Dadá,Goal
+19,2026-07-27,Sport,Cuiabá,53,1,0,Pedro Perotti,H,,Goal
+19,2026-07-28,Juventude,Avaí,93,1,0,Lucas Alves,H,Rodrigo Sam,Goal
+19,2026-07-28,Ponte Preta,Athletic,67,0,1,Ian Luccas,A,,Penalty - Scored
+20,2026-08-07,Ceará,Ponte Preta,29,1,0,Lucca,H,Giovanni Confreste,Goal
+20,2026-08-07,Ceará,Ponte Preta,78,2,0,Giulio,H,Gabriel,Goal
+20,2026-08-07,Operário PR,São Bernardo,30,0,1,Pedrinho,A,Lino,Goal
+20,2026-08-07,Operário PR,São Bernardo,67,1,1,Vinícius Diniz,H,,Goal
+20,2026-08-07,Operário PR,São Bernardo,87,1,2,Lucas Lima,A,Lino,Goal
+20,2026-08-07,Operário PR,São Bernardo,92,1,3,Pedro Vitor,A,Lino,Goal
+20,2026-08-08,Vila Nova,Sport,6,0,1,Chrystian,A,,Goal
+20,2026-08-08,Botafogo-SP,América Mineiro,55,0,1,Fernando Elizari,A,,Goal
+20,2026-08-08,Botafogo-SP,América Mineiro,70,1,1,Filipe Dahora,H,,Own Goal
+20,2026-08-09,Athletic,Criciúma,5,1,0,Pedro Oliveira,H,,Goal
+20,2026-08-09,Athletic,Criciúma,55,2,0,Wilinton Aponza,H,Dixon Vera,Goal
+20,2026-08-09,Novorizontino,Juventude,54,0,1,Raí,A,,Goal
+20,2026-08-09,Náutico,Atlético Goianiense,6,1,0,Maranhão,H,Igor,Goal
+20,2026-08-09,Náutico,Atlético Goianiense,56,1,1,Geovany Soares,A,Henrique,Goal
+20,2026-08-09,Cuiabá,Fortaleza,9,1,0,Jean Dias,H,Eliel,Goal
+20,2026-08-09,Cuiabá,Fortaleza,54,1,1,Maílton dos Santos,A,,Penalty - Scored
+21,2026-08-10,Goiás,Londrina,19,1,0,Kadu,H,,Goal
+21,2026-08-11,Avaí,CRB,34,0,1,Bressan,A,Thiago Fernandes,Goal
+21,2026-08-14,Sport,Londrina,11,1,0,Diego Hernández,H,Clayson,Goal
+21,2026-08-14,Sport,Londrina,43,2,0,Diego Hernández,H,Clayson,Goal
+21,2026-08-14,Ponte Preta,Náutico,40,1,0,Brandão,H,David Conceição,Goal
+21,2026-08-14,Ponte Preta,Náutico,65,1,1,Benjamín Borasi,A,,Goal
+21,2026-08-15,Atlético Goianiense,Vila Nova,49,0,1,João Pedro Vieira,A,Marquinhos Gabriel,Goal
+21,2026-08-15,Ceará,Cuiabá,41,0,1,Jean Dias,A,Eliel,Goal
+21,2026-08-15,Ceará,Cuiabá,54,0,2,Calebe,A,,Goal
+21,2026-08-15,Ceará,Cuiabá,70,1,2,Enzo,H,Lucca,Goal
+21,2026-08-15,Ceará,Cuiabá,97,1,3,Kauan,A,Rodrigo,Goal
+21,2026-08-16,Operário PR,Avaí,91,1,0,Vinicius Mingotti,H,Ángel Quiñones,Goal
+21,2026-08-16,Operário PR,Avaí,98,1,1,Wallison,A,,Goal
+21,2026-08-16,América Mineiro,Athletic,45,0,1,Kauan,A,Max,Goal
+21,2026-08-16,América Mineiro,Athletic,52,0,2,Lucas Sosa,A,,Own Goal
+21,2026-08-16,América Mineiro,Athletic,66,0,3,Carlinhos,A,Jota,Goal
+21,2026-08-16,América Mineiro,Athletic,86,1,3,Gonzalo Mastriani,H,Guilherme Parede,Goal
+22,2026-08-19,Cuiabá,Operário PR,74,1,0,Wesley Dias,H,Fábio,Goal
+22,2026-08-19,Vila Nova,Ponte Preta,9,1,0,Janderson,H,André Luis,Goal
+22,2026-08-19,Vila Nova,Ponte Preta,13,2,0,André Luis,H,Dellatorre,Goal
+22,2026-08-19,Vila Nova,Ponte Preta,40,3,0,Marquinhos Gabriel,H,Higor Luiz De Souza,Goal
+22,2026-08-19,Vila Nova,Ponte Preta,64,4,0,Dudu,H,Janderson,Goal
+22,2026-08-19,Vila Nova,Ponte Preta,66,5,0,Everton,H,Janderson,Goal
+22,2026-08-19,Goiás,Juventude,88,0,1,Fábio Lima,A,Alan Kardec,Goal
+22,2026-08-19,Avaí,Sport,66,0,1,Diego Hernández,A,Edson Pereira,Goal
+22,2026-08-19,Avaí,Sport,73,1,1,Del Piage,H,,Goal
+22,2026-08-19,Avaí,Sport,90,2,1,Léo Gamalho,H,,Goal
+22,2026-08-19,Fortaleza,São Bernardo,32,1,0,Lucas Sasha,H,,Goal
+22,2026-08-19,Fortaleza,São Bernardo,43,1,1,Pedrinho,A,Eduardo,Goal
+22,2026-08-20,Novorizontino,América Mineiro,23,1,0,Patrick,H,Diego Mathias,Goal
+22,2026-08-20,Novorizontino,América Mineiro,81,2,0,Robson,H,,Goal
+22,2026-08-20,Novorizontino,América Mineiro,91,3,0,Carlão,H,Luis,Goal
+22,2026-08-20,Athletic,CRB,33,0,1,Dadá,A,Crystopher,Goal
+22,2026-08-20,Athletic,CRB,56,0,2,Mikael,A,Danielzinho,Goal
+22,2026-08-22,Ceará,Londrina,4,0,1,João Vitor,A,,Penalty - Scored
+22,2026-08-22,Cuiabá,Goiás,28,0,1,Jean Carlos Alves Ferreira,A,Anselmo Ramon,Goal
+22,2026-08-23,Ponte Preta,Avaí,46,0,1,Jean Lucas Figueiredo,A,João Vitor,Goal
+22,2026-08-23,Ponte Preta,Avaí,90,0,2,Wenderson,A,Léo Chú,Goal
+22,2026-08-23,São Bernardo,Náutico,54,1,0,Lucas Lima,H,,Goal
+22,2026-08-23,São Bernardo,Náutico,86,1,1,Derek,A,Wendell Miranda Azevedo,Goal
+22,2026-08-23,Criciúma,Fortaleza,42,0,1,Pedro Henrique,A,Luiz Fernando,Goal
+22,2026-08-23,Criciúma,Fortaleza,87,0,2,Paulo Baya,A,Lucas Sasha,Goal
+23,2026-08-24,Athletic,Novorizontino,59,0,1,Robson,A,,Goal
+23,2026-08-24,Athletic,Novorizontino,77,0,2,Matheus Bianqui,A,Diego Galo,Goal
+23,2026-08-24,Athletic,Novorizontino,81,1,2,Wilinton Aponza,H,Assis,Goal
+23,2026-08-24,Athletic,Novorizontino,95,1,3,Luis,A,Juninho,Goal
+23,2026-08-24,Sport,América Mineiro,13,1,0,Claudinho,H,Juan Alano,Goal
+23,2026-08-24,Sport,América Mineiro,47,2,0,Clayson,H,Juan Alano,Goal
+23,2026-08-24,Sport,América Mineiro,97,3,0,Pedro Perotti,H,,Penalty - Scored
+23,2026-08-25,Atlético Goianiense,Botafogo-SP,4,1,0,Marrony,H,Peixoto,Goal
+23,2026-08-25,Atlético Goianiense,Botafogo-SP,25,2,0,João Pedro,H,Warley,Goal
+23,2026-08-25,Juventude,CRB,46,0,1,Thiago Fernandes,A,Danielzinho,Goal
+23,2026-08-25,Juventude,CRB,67,1,1,Safira,H,,Penalty - Scored
+23,2026-08-25,Juventude,CRB,80,2,1,Alan Kardec,H,Gabriel,Goal
+23,2026-08-28,Novorizontino,Sport,41,1,0,Rômulo Simão,H,Luis,Goal
+23,2026-08-28,Novorizontino,Sport,91,1,1,Pedro Perotti,A,,Goal
+23,2026-08-28,Náutico,Athletic,71,1,0,Derek,H,,Goal
+23,2026-08-28,Náutico,Athletic,91,2,0,Luiz Claudio,H,Betão,Goal
+23,2026-08-28,Goiás,São Bernardo,59,0,1,Pedrinho,A,Pará,Goal
+23,2026-08-28,Goiás,São Bernardo,67,1,1,Kadu,H,,Goal
+23,2026-08-29,Botafogo-SP,Cuiabá,62,0,1,Vitor Mendes,A,,Goal
+23,2026-08-30,América Mineiro,Ponte Preta,59,1,0,Rodrigo Piñeiro,H,Tobías Ostchega,Goal
+23,2026-08-30,CRB,Criciúma,43,1,0,Crystopher,H,,Goal
+23,2026-08-30,CRB,Criciúma,58,2,0,Danielzinho,H,,Goal
+24,2026-08-31,Fortaleza,Operário PR,30,1,0,Maílton dos Santos,H,João Ricardo,Goal
+24,2026-08-31,Fortaleza,Operário PR,33,1,1,Ángel Quiñones,A,Gabriel Boschilia,Goal
+24,2026-09-03,Náutico,Botafogo-SP,76,1,0,Luiz Claudio,H,,Goal
+24,2026-09-04,Athletic,Vila Nova,19,1,0,Yago Santos,H,Kauan,Goal
+24,2026-09-04,Athletic,Vila Nova,40,2,0,Carlinhos,H,,Goal
+24,2026-09-04,Athletic,Vila Nova,45,3,0,Dixon Vera,H,Carlinhos,Goal
+24,2026-09-04,Athletic,Vila Nova,74,4,0,Wilinton Aponza,H,,Penalty - Scored
+24,2026-09-04,Athletic,Vila Nova,91,5,0,Otávio Bruno,H,Kauan,Goal
+24,2026-09-04,Criciúma,Cuiabá,19,1,0,Willean Lepu,H,Rodrigo,Goal
+24,2026-09-04,Criciúma,Cuiabá,53,2,0,Joao Basso,H,,Own Goal
+24,2026-09-05,CRB,América Mineiro,69,1,0,Kevin,H,Danielzinho,Goal
+24,2026-09-05,CRB,América Mineiro,81,1,1,Willian,A,,Goal
+24,2026-09-05,Goiás,Fortaleza,45,0,1,Vitinho,A,Maurício Júnior,Goal
+24,2026-09-05,Novorizontino,Avaí,39,1,0,Robson,H,Francisco Reidiney Duarte Gomes,Goal
+24,2026-09-05,Novorizontino,Avaí,52,2,0,Rômulo Simão,H,Jordi,Goal
+24,2026-09-05,Juventude,Atlético Goianiense,18,0,1,Gustavo Coutinho,A,,Goal
+24,2026-09-05,Juventude,Atlético Goianiense,45,1,1,Luis Mandaca,H,,Goal
+24,2026-09-05,Juventude,Atlético Goianiense,88,1,2,João Pedro,A,Guilherme Almeida,Goal
+24,2026-09-05,Ceará,Sport,88,1,0,Melk,H,,Goal
+24,2026-09-06,Londrina,Operário PR,4,0,1,Hildeberto Pereira,A,,Goal
+24,2026-09-06,Londrina,Operário PR,78,1,1,Gilberto,H,,Penalty - Scored
+24,2026-09-06,Londrina,Operário PR,91,1,2,Gabriel Boschilia,A,,Goal
+24,2026-09-06,Ponte Preta,São Bernardo,45,0,1,Rodrigo Ferreira,A,,Goal
+25,2026-09-08,Cuiabá,Athletic,37,1,0,Fábio,H,Kauan,Goal
+25,2026-09-08,Cuiabá,Athletic,62,2,0,Jhonatan,H,,Own Goal
+25,2026-09-08,Cuiabá,Athletic,69,3,0,Jean Dias,H,Eliel,Goal
+25,2026-09-09,América Mineiro,Náutico,16,1,0,Willian,H,Paulo Victor,Goal
+25,2026-09-09,América Mineiro,Náutico,26,2,0,Tobías Ostchega,H,,Goal
+25,2026-09-09,América Mineiro,Náutico,89,2,1,Todinho,A,Vinícius,Goal
+25,2026-09-09,Operário PR,CRB,40,1,0,Juninho,H,Gabriel Boschilia,Goal
+25,2026-09-09,Criciúma,Juventude,76,0,1,Marcos Paulo,A,Aderlan Silva,Goal
+25,2026-09-09,Botafogo-SP,Novorizontino,21,0,1,Rômulo Simão,A,,Penalty - Scored
+25,2026-09-09,Botafogo-SP,Novorizontino,56,0,2,Robson,A,Leo Naldi,Goal
+25,2026-09-09,Botafogo-SP,Novorizontino,73,0,3,Matheus Bianqui,A,Mádson,Goal
+25,2026-09-09,Fortaleza,Avaí,66,1,0,Maílton dos Santos,H,,Goal
+25,2026-09-10,Atlético Goianiense,Ceará,12,1,0,Geovany Soares,H,Warley,Goal
+25,2026-09-10,Atlético Goianiense,Ceará,39,1,1,Melk,A,Matheus Andrade,Goal
+25,2026-09-10,Vila Nova,Goiás,76,1,0,André Luis,H,João Pedro Vieira,Goal
+25,2026-09-11,São Bernardo,Londrina,43,1,0,Foguinho,H,Mário Sérgio,Goal
+25,2026-09-11,Sport,Ponte Preta,25,1,0,Diego Monteiro Leão,H,,Own Goal
+25,2026-09-11,Sport,Ponte Preta,35,2,0,Chrystian,H,,Penalty - Scored
+25,2026-09-13,Atlético Goianiense,Criciúma,41,1,0,Gustavo Coutinho,H,Geovany Soares,Goal
+25,2026-09-13,Atlético Goianiense,Criciúma,52,2,0,Gustavo Coutinho,H,Geovany Soares,Goal
+25,2026-09-13,Atlético Goianiense,Criciúma,57,3,0,Gustavo Maia,H,Geovany Soares,Goal
+25,2026-09-13,Atlético Goianiense,Criciúma,62,4,0,Gustavo Coutinho,H,Geovany Soares,Goal
+25,2026-09-13,Juventude,Athletic,70,0,1,Wilinton Aponza,A,,Penalty - Scored
+25,2026-09-13,Juventude,Athletic,97,0,2,Kauan Lindes,A,Otávio Bruno,Goal
+25,2026-09-13,Fortaleza,Ceará,30,1,0,Vitinho,H,,Goal
+25,2026-09-13,Fortaleza,Ceará,87,1,1,Melk,A,Matheus Andrade,Goal
+25,2026-09-13,Novorizontino,Cuiabá,37,1,0,Rômulo Simão,H,,Penalty - Scored
+26,2026-09-14,América Mineiro,São Bernardo,80,0,1,Fabrício Daniel,A,Daniel Davi Simao Roque,Goal
+26,2026-09-14,América Mineiro,São Bernardo,88,0,2,Pedro Vitor,A,Rodrigo Ferreira,Goal
+26,2026-09-14,Botafogo-SP,Goiás,18,1,0,Hygor,H,,Goal
+26,2026-09-14,Botafogo-SP,Goiás,27,1,1,Jean Carlos Alves Ferreira,A,Kadu,Goal
+26,2026-09-14,Botafogo-SP,Goiás,50,1,2,Tadeu,A,,Penalty - Scored
+26,2026-09-15,Avaí,Vila Nova,30,0,1,André Luis,A,Janderson,Goal
+26,2026-09-15,Avaí,Vila Nova,38,1,1,Daniel Penha,H,Jean Lucas Figueiredo,Goal
+26,2026-09-15,Londrina,Ponte Preta,42,1,0,Guilherme Maciel Dantas,H,Herbert Mateus Almeida De Oliveira,Goal
+26,2026-09-15,Londrina,Ponte Preta,59,2,0,Herbert Mateus Almeida De Oliveira,H,,Goal
+26,2026-09-15,Londrina,Ponte Preta,85,3,0,João Vitor,H,Lucas Marques,Goal
+26,2026-09-15,Náutico,Operário PR,1,1,0,Vinícius,H,Maranhão,Goal
+26,2026-09-15,Náutico,Operário PR,83,2,0,Jean,H,,Penalty - Scored
+26,2026-09-15,Náutico,Operário PR,88,3,0,Daniel Santos,H,,Goal
+26,2026-09-16,CRB,Sport,16,1,0,Crystopher,H,Mikael,Goal
+26,2026-09-16,CRB,Sport,89,2,0,Hereda,H,Crystopher,Goal
+26,2026-09-16,CRB,Sport,92,2,1,Patrick de Paula,A,Pedro Perotti,Goal
+26,2026-09-18,Ceará,Novorizontino,48,1,0,Melk,H,,Goal
+26,2026-09-18,Vila Nova,América Mineiro,14,1,0,André Luis,H,,Goal
+26,2026-09-19,São Bernardo,Atlético Goianiense,65,1,0,Felipe Garcia,H,,Penalty - Scored
+26,2026-09-19,Sport,Juventude,32,0,1,Luis Mandaca,A,,Penalty - Scored
+26,2026-09-19,Sport,Juventude,46,1,1,Chrystian,H,Willian,Goal
+26,2026-09-20,Ponte Preta,CRB,40,1,0,Brandão,H,Jonathan,Goal
+26,2026-09-20,Goiás,Avaí,35,0,1,Daniel Penha,A,,Goal
+26,2026-09-20,Goiás,Avaí,51,1,1,Kadu,H,,Goal
+26,2026-09-20,Goiás,Avaí,67,2,1,Jean Carlos Alves Ferreira,H,Lucas Lima,Goal
+26,2026-09-20,Londrina,Fortaleza,34,0,1,Heron,A,,Own Goal
+26,2026-09-20,Londrina,Fortaleza,74,1,1,Igor Bahia,H,João Vitor,Goal
+27,2026-09-22,Cuiabá,Náutico,52,1,0,Kauan,H,Fábio,Goal
+27,2026-09-22,Cuiabá,Náutico,63,2,0,Kauan,H,,Goal
+27,2026-09-22,Criciúma,Operário PR,38,0,1,Caio Dantas,A,Mikael,Goal
+27,2026-09-22,Criciúma,Operário PR,96,0,2,Maxwell,A,Gabriel Boschilia,Goal
+27,2026-09-25,Vila Nova,Londrina,47,1,0,Everton,H,Marquinhos Gabriel,Goal
+27,2026-09-26,Náutico,Sport,48,1,0,Jean,H,Derek,Goal
+27,2026-09-26,Náutico,Sport,72,2,0,Gustavo Henrique Da Silva,H,,Goal
+27,2026-09-26,Náutico,Sport,91,2,1,Neto,A,Willian,Goal
+27,2026-09-26,Operário PR,Ceará,9,1,0,Gabriel Boschilia,H,,Goal
+27,2026-09-26,Operário PR,Ceará,60,2,0,Caio Dantas,H,Vinícius Diniz,Goal
+27,2026-09-26,Operário PR,Ceará,69,2,1,Matheus Andrade,A,Melk,Goal
+27,2026-09-26,Operário PR,Ceará,77,2,2,Vinicius,A,Luiz Otavio,Goal
+27,2026-09-27,Criciúma,Avaí,49,1,0,Reynaldo,H,,Own Goal
+27,2026-09-27,Criciúma,Avaí,82,2,0,Willean Lepu,H,Romarinho,Goal
+27,2026-09-27,CRB,Cuiabá,6,1,0,Danielzinho,H,Hereda,Goal
+27,2026-09-27,CRB,Cuiabá,50,2,0,Crystopher,H,Mikael,Goal
+27,2026-09-27,CRB,Cuiabá,75,3,0,Geovane,H,Crystopher,Goal
+27,2026-09-27,Fortaleza,Athletic,42,0,1,Kauan Lindes,A,Douglas,Goal
+27,2026-09-27,Fortaleza,Athletic,50,1,1,Lucas Sasha,H,,Goal
+27,2026-09-27,Fortaleza,Athletic,53,2,1,Maílton dos Santos,H,,Penalty - Scored
+28,2026-09-28,América Mineiro,Juventude,61,0,1,Marcos Paulo,A,Gabriel,Goal
+28,2026-09-29,Botafogo-SP,Ponte Preta,6,1,0,Rafael Gava,H,,Penalty - Scored
+28,2026-09-29,Botafogo-SP,Ponte Preta,40,2,0,Patrick Brey,H,Arthur Caike,Goal
+28,2026-10-01,Athletic,Sport,24,1,0,Kauan,H,Yago Santos,Goal
+28,2026-10-02,Londrina,Criciúma,49,0,1,Yuri,A,Jhonata Robert,Goal
+28,2026-10-02,Londrina,Criciúma,52,0,2,Yuri,A,Rómulo Otero,Goal
+28,2026-10-02,Juventude,Operário PR,22,1,0,Gabriel,H,,Goal
+28,2026-10-02,Juventude,Operário PR,41,2,0,Fábio Lima,H,Aderlan Silva,Goal
+28,2026-10-02,Juventude,Operário PR,56,3,0,Marcos Paulo,H,Luis Mandaca,Goal
+28,2026-10-02,Novorizontino,Goiás,93,1,0,Juninho,H,Ronald Barcellos,Goal
+28,2026-10-02,São Bernardo,CRB,59,1,0,Jemerson,H,Eduardo,Goal
+28,2026-10-02,São Bernardo,CRB,64,2,0,Lucas Lima,H,,Goal
+28,2026-10-02,São Bernardo,CRB,81,3,0,Pedrinho,H,Lucas Lima,Goal
+28,2026-10-03,Fortaleza,Náutico,5,0,1,Vinícius,A,Arnaldo,Goal
+28,2026-10-03,Fortaleza,Náutico,43,1,1,Luiz Fernando,H,Maílton dos Santos,Goal
+28,2026-10-03,Cuiabá,Ponte Preta,26,1,0,Kauan,H,,Goal
+28,2026-10-03,Cuiabá,Ponte Preta,73,2,0,Pedro,H,,Penalty - Scored
+28,2026-10-03,Botafogo-SP,Vila Nova,47,0,1,Janderson,A,Hayner,Goal
+29,2026-10-06,Goiás,Athletic,58,1,0,Felipe Clemente,H,Cadu,Goal
+29,2026-10-06,Goiás,Athletic,91,2,0,Luquinhas,H,Felipe Clemente,Goal
+29,2026-10-06,Sport,São Bernardo,17,1,0,Neto,H,Chrystian,Goal
+29,2026-10-06,Sport,São Bernardo,46,1,1,Pedrinho,A,Lucas Lima,Goal
+29,2026-10-06,Sport,São Bernardo,86,2,1,Patrick de Paula,H,,Goal
+29,2026-10-07,América Mineiro,Fortaleza,3,0,1,Lucas Sasha,A,,Goal
+29,2026-10-07,CRB,Atlético Goianiense,53,1,0,Hereda,H,Crystopher,Goal
+29,2026-10-07,CRB,Atlético Goianiense,61,2,0,Lyncon,H,,Goal
+29,2026-10-07,CRB,Atlético Goianiense,72,3,0,Mikael,H,,Penalty - Scored
+29,2026-10-07,CRB,Atlético Goianiense,92,3,1,Henrique,A,Yuri,Goal
+29,2026-10-07,Ponte Preta,Juventude,36,0,1,Raí,A,,Goal
+29,2026-10-07,Ponte Preta,Juventude,83,0,2,Marcos Paulo,A,Aderlan Silva,Goal
+29,2026-10-07,Avaí,Londrina,6,1,0,Caio Suassuna,H,Jean Lucas Figueiredo,Goal
+29,2026-10-07,Avaí,Londrina,32,2,0,Hyan,H,,Goal
+29,2026-10-07,Avaí,Londrina,49,2,1,William Pottker,A,João Vitor,Goal
+29,2026-10-07,Operário PR,Botafogo-SP,1,1,0,Vinícius Diniz,H,Aylon,Goal
+29,2026-10-07,Operário PR,Botafogo-SP,44,1,1,Patrick Brey,A,,Goal
+29,2026-10-07,Operário PR,Botafogo-SP,54,1,2,Everton Morelli,A,Patrick Brey,Goal
+29,2026-10-08,Ceará,Criciúma,88,1,0,Lenny Lobato,H,Vinicius,Goal
+29,2026-10-08,Náutico,Novorizontino,7,0,1,Nicolas Careca,A,Luis,Goal
+29,2026-10-08,Náutico,Novorizontino,14,0,2,Rômulo Simão,A,,Penalty - Scored
+29,2026-10-11,Juventude,São Bernardo,23,1,0,Rodrigo Sam,H,Raí,Goal
+29,2026-10-11,Juventude,São Bernardo,47,1,1,Felipe Garcia,A,,Penalty - Scored
+29,2026-10-11,Atlético Goianiense,Sport,49,1,0,Geovany Soares,H,Leandro Vilela,Goal
+29,2026-10-11,Atlético Goianiense,Sport,83,1,1,Pedro Perotti,A,,Goal
+29,2026-10-11,Náutico,Vila Nova,22,0,1,Everton,A,,Goal
+29,2026-10-11,Náutico,Vila Nova,43,0,2,Janderson,A,,Goal
+29,2026-10-11,Cuiabá,Avaí,40,0,1,Daniel Penha,A,João Vitor,Goal
+29,2026-10-11,Operário PR,Goiás,31,0,1,Felipe Clemente,A,,Goal
+30,2026-10-12,Fortaleza,CRB,11,1,0,Maílton dos Santos,H,Juan Cantillo,Goal
+30,2026-10-12,Fortaleza,CRB,42,1,1,Thiago Fernandes,A,,Goal
+30,2026-10-12,Fortaleza,CRB,45,2,1,Pedro Castro,H,,Own Goal
+30,2026-10-12,Fortaleza,CRB,54,2,2,Crystopher,A,,Goal
+30,2026-10-12,Novorizontino,Ponte Preta,11,1,0,Ronald Barcellos,H,Rômulo Simão,Goal
+30,2026-10-12,Novorizontino,Ponte Preta,25,2,0,Juninho,H,,Goal
+30,2026-10-12,Novorizontino,Ponte Preta,45,2,1,Danilo,A,Sergio Palacios,Goal
+30,2026-10-12,Novorizontino,Ponte Preta,53,3,1,Rômulo Simão,H,,Penalty - Scored
+30,2026-10-12,Novorizontino,Ponte Preta,81,4,1,Carlão,H,Tavinho,Goal
+30,2026-10-13,Botafogo-SP,Ceará,74,1,0,Hygor,H,,Goal
+30,2026-10-13,Athletic,Londrina,4,0,1,João Vitor,A,,Penalty - Scored
+30,2026-10-13,Athletic,Londrina,84,0,2,João Vitor,A,,Penalty - Scored
+30,2026-10-16,Ponte Preta,Atlético Goianiense,42,1,0,David Conceição,H,Rodrigo Souza,Goal
+30,2026-10-16,Ponte Preta,Atlético Goianiense,87,1,1,João Pedro,A,Bruno José,Goal
+30,2026-10-17,Ceará,Juventude,68,0,1,Raí,A,,Penalty - Scored
+30,2026-10-17,Ceará,Juventude,70,1,1,Saulo,H,João Gabriel,Goal
+30,2026-10-17,Ceará,Juventude,106,2,1,Saulo,H,,Penalty - Scored
+30,2026-10-17,América Mineiro,Operário PR,88,1,0,Guilherme Parede,H,Barreto,Goal
+30,2026-10-18,CRB,Botafogo-SP,79,0,1,Hygor,A,Thiago Moraes,Goal
+30,2026-10-18,Vila Nova,Novorizontino,62,1,0,Dodô,H,Higor Matheus Meritão,Goal
+30,2026-10-18,Vila Nova,Novorizontino,71,2,0,André Luis,H,Dodô,Goal
+31,2026-10-20,Londrina,Cuiabá,35,1,0,William Pottker,H,,Goal
+31,2026-10-23,Operário PR,Athletic,29,1,0,Caio Dantas,H,Dudu,Goal
+31,2026-10-24,Sport,Criciúma,76,1,0,Chrystian,H,Augusto Pucci,Goal
+31,2026-10-24,Sport,Criciúma,92,1,1,Fellipe Mateus,A,Waguininho,Goal
+31,2026-10-24,Sport,Criciúma,100,2,1,Chrystian,H,,Penalty - Scored
+31,2026-10-24,Avaí,Botafogo-SP,43,0,1,Everton Morelli,A,Patrick Brey,Goal
+31,2026-10-24,Avaí,Botafogo-SP,54,0,2,Leandro Maciel,A,Patrick Brey,Goal
+31,2026-10-24,São Bernardo,Vila Nova,2,0,1,Janderson,A,Higor Matheus Meritão,Goal
+31,2026-10-24,São Bernardo,Vila Nova,6,1,1,Lucas Lima,H,Fabrício Daniel,Goal
+31,2026-10-24,São Bernardo,Vila Nova,49,1,2,Everton,A,,Goal
+31,2026-10-24,São Bernardo,Vila Nova,96,2,2,Rodrigo Ferreira,H,,Goal
+31,2026-10-24,CRB,Londrina,33,1,0,Crystopher,H,Danielzinho,Goal
+31,2026-10-24,CRB,Londrina,39,2,0,Danielzinho,H,Crystopher,Goal
+31,2026-10-24,CRB,Londrina,64,2,1,Igor Bahia,A,,Goal
+31,2026-10-24,Ponte Preta,Fortaleza,25,0,1,Maílton dos Santos,A,,Penalty - Scored
+31,2026-10-24,Ponte Preta,Fortaleza,47,1,1,Brandão,H,Gustavo Teles,Goal
+32,2026-10-26,Juventude,Náutico,7,1,0,Fábio Lima,H,Safira,Goal
+32,2026-10-26,Juventude,Náutico,40,2,0,Raí,H,,Goal
+32,2026-10-26,Juventude,Náutico,50,3,0,Aderlan Silva,H,Gabriel,Goal
+32,2026-10-26,Juventude,Náutico,96,4,0,Luis Amarilla,H,Safira,Goal
+32,2026-10-26,América Mineiro,Cuiabá,58,1,0,Matías Segovia,H,Guilherme Parede,Goal
+32,2026-10-27,Ceará,Goiás,92,0,1,Kadu,A,Rodrigo Alves,Goal
+32,2026-10-27,Ceará,Goiás,95,0,2,Kadu,A,,Goal
+32,2026-10-30,Criciúma,Ponte Preta,50,1,0,Fellipe Mateus,H,Nicolás,Goal
+32,2026-10-30,Criciúma,Ponte Preta,89,2,0,Diego,H,,Goal
+32,2026-10-31,Botafogo-SP,Sport,39,1,0,Hygor,H,Gabriel Inocencio,Goal
+32,2026-10-31,Botafogo-SP,Sport,46,1,1,Pedro Perotti,A,,Goal
+32,2026-10-31,Vila Nova,Juventude,55,1,0,Janderson,H,Higor Luiz De Souza,Goal
+32,2026-10-31,Vila Nova,Juventude,86,1,1,Safira,A,Lucas Alves,Goal
+32,2026-10-31,Náutico,Avaí,23,1,0,Benjamín Borasi,H,Arnaldo,Goal
+32,2026-11-01,Londrina,América Mineiro,21,0,1,Artur,A,,Own Goal
+32,2026-11-01,Londrina,América Mineiro,30,0,2,Willian,A,Guilherme Parede,Goal
+32,2026-11-01,Londrina,América Mineiro,60,0,3,Matías Segovia,A,,Penalty - Scored
+32,2026-11-01,Londrina,América Mineiro,64,1,3,Herbert Mateus Almeida De Oliveira,H,Igor Bahia,Goal
+32,2026-11-01,Cuiabá,São Bernardo,14,0,1,Fabrício Daniel,A,Lucas Fernandes,Goal
+32,2026-11-01,Cuiabá,São Bernardo,47,1,1,Calebe,H,David Miguel De Souza Arcanjo,Goal
+32,2026-11-01,Cuiabá,São Bernardo,58,1,2,Daniel Davi Simao Roque,A,Lucas Fernandes,Goal
+32,2026-11-01,Novorizontino,Operário PR,34,1,0,Nicolas Careca,H,,Goal
+32,2026-11-01,Novorizontino,Operário PR,38,2,0,Matheus Bianqui,H,Sander,Goal
+33,2026-11-02,Goiás,CRB,42,1,0,Silva,H,Lourenco,Goal
+33,2026-11-02,Goiás,CRB,76,2,0,Cadu,H,,Goal
+33,2026-11-02,Goiás,CRB,80,2,1,Dadá,A,Pedro Castro,Goal
+33,2026-11-02,Athletic,Ceará,22,0,1,Saulo,A,Melk,Goal
+33,2026-11-02,Athletic,Ceará,35,1,1,Assis,H,,Goal
+33,2026-11-05,Botafogo-SP,Londrina,18,1,0,Jonathan Lemos,H,Everton Morelli,Goal
+33,2026-11-05,Botafogo-SP,Londrina,44,2,0,Hygor,H,Everton Morelli,Goal
+33,2026-11-05,Botafogo-SP,Londrina,49,3,0,Wesley Pinheiro,H,,Goal
+33,2026-11-06,Operário PR,Sport,6,0,1,Carlos De Peña,A,Biel,Goal
+33,2026-11-06,Operário PR,Sport,14,1,1,Claudinho,H,,Own Goal
+33,2026-11-06,Operário PR,Sport,50,2,1,Juninho,H,,Goal
+33,2026-11-07,Cuiabá,Juventude,54,1,0,Fábio Lima,H,,Own Goal
+33,2026-11-07,Cuiabá,Juventude,64,1,1,Juan Christian,A,Luis Mandaca,Goal
+33,2026-11-07,Vila Nova,Criciúma,11,1,0,Marquinhos Gabriel,H,Janderson,Goal
+33,2026-11-07,Avaí,São Bernardo,71,0,1,Fabrício Daniel,A,Pará,Goal
+33,2026-11-07,Avaí,São Bernardo,79,1,1,Pará,H,,Own Goal
+33,2026-11-07,Avaí,São Bernardo,85,2,1,Luis Eduardo,H,Marcio Vitor,Goal
+33,2026-11-07,Novorizontino,Fortaleza,8,0,1,Paulo Baya,A,Jailson,Goal
+33,2026-11-07,Novorizontino,Fortaleza,28,1,1,Matheus Bianqui,H,,Goal
+33,2026-11-07,Novorizontino,Fortaleza,71,2,1,Luis,H,Ronald Barcellos,Goal
+33,2026-11-08,Náutico,CRB,34,0,1,Mikael,A,Lyncon,Goal
+33,2026-11-08,Náutico,CRB,45,0,2,Thiago Fernandes,A,,Goal
+33,2026-11-08,Athletic,Atlético Goianiense,14,1,0,Max,H,Yarlen,Goal
+33,2026-11-08,Athletic,Atlético Goianiense,61,2,0,Gustavo Silva,H,Diogo Batista,Goal
+33,2026-11-08,Athletic,Atlético Goianiense,67,2,1,João Pedro,A,,Goal
+33,2026-11-08,Athletic,Atlético Goianiense,70,2,2,Gustavo Coutinho,A,,Penalty - Scored
+33,2026-11-08,Athletic,Atlético Goianiense,90,2,3,Gustavo Coutinho,A,Geovany Soares,Goal
+33,2026-11-08,Ceará,América Mineiro,51,0,1,Matías Segovia,A,Eduardo Luiz Person,Goal
+34,2026-11-11,Londrina,Náutico,88,1,0,Cachoeira,H,Kauã Jonathan,Goal
+34,2026-11-11,Londrina,Náutico,91,2,0,João Coni,H,Igor Bahia,Goal
+34,2026-11-12,São Bernardo,Athletic,46,0,1,Kauan,A,Yarlen,Goal
+34,2026-11-12,São Bernardo,Athletic,50,1,1,Breno Ruan Melo Almeida,H,,Goal
+34,2026-11-12,São Bernardo,Athletic,82,2,1,Felipe Garcia,H,,Penalty - Scored
+34,2026-11-12,Ponte Preta,Operário PR,72,0,1,Nicolas Schulz,A,,Goal
+34,2026-11-12,Ponte Preta,Operário PR,92,0,2,Dudu,A,João Gabriel Rodrigues Botao,Goal
+34,2026-11-14,América Mineiro,Avaí,71,0,1,Léo Gamalho,A,Daniel Penha,Goal
+34,2026-11-14,Atlético Goianiense,Cuiabá,61,1,0,David Terans,H,Warley,Goal
+34,2026-11-14,CRB,Ceará,88,1,0,Igor Catatau,H,Saymom,Goal
+34,2026-11-14,Criciúma,Novorizontino,68,0,1,Juninho,A,Francisco Reidiney Duarte Gomes,Goal
+34,2026-11-14,Fortaleza,Vila Nova,45,1,0,Maílton dos Santos,H,Pedro Henrique,Goal
+34,2026-11-14,Juventude,Botafogo-SP,57,1,0,Fábio Lima,H,,Goal
+34,2026-11-14,Juventude,Botafogo-SP,65,2,0,Raí,H,Luis Mandaca,Goal
+34,2026-11-14,Sport,Goiás,22,1,0,Chrystian,H,Carlos De Peña,Goal
+34,2026-11-14,Sport,Goiás,41,2,0,Pedro Perotti,H,Carlos De Peña,Goal
+34,2026-11-14,Sport,Goiás,94,3,0,Biel,H,,Goal
+35,2026-11-22,Criciúma,Fortaleza,55,1,0,Marcelo Hermes,H,,Goal
+36,2026-11-27,Vila Nova,Atlético Goianiense,53,1,0,Junior Barreto,H,,Own Goal
+36,2026-11-27,Vila Nova,Atlético Goianiense,77,2,0,João Pedro Vieira,H,Marquinhos Gabriel,Goal
+36,2026-11-28,Fortaleza,Criciúma,27,1,0,Maílton dos Santos,H,Vitinho,Goal
+36,2026-11-28,Fortaleza,Criciúma,49,2,0,Lucas Xavier Gazal,H,Luiz Fernando,Goal

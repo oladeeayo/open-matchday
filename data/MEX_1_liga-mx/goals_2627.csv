@@ -1,0 +1,405 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-07-17,Necaxa,Atlante,47,0,1,Eugenio Pizzuto,A,Luis Calzadilla,Goal
+1,2026-07-17,Necaxa,Atlante,80,1,1,Julián Carranza,H,,Penalty - Scored
+1,2026-07-17,Necaxa,Atlante,93,2,1,Miguel Pedroza,H,Julián Carranza,Goal
+1,2026-07-17,Tijuana,Tigres UANL,31,1,0,Ramiro Árciga,H,Jonathan Padilla,Goal
+1,2026-07-17,Tijuana,Tigres UANL,95,2,0,Mourad El Ghezouani,H,,Penalty - Scored
+1,2026-07-17,Tijuana,Tigres UANL,98,3,0,Mourad El Ghezouani,H,,Goal
+1,2026-07-18,Pumas UNAM,Pachuca,21,0,1,Elías Montiel,A,,Goal
+1,2026-07-18,Atlético de San Luis,Cruz Azul,46,1,0,Sébastien Salles-Lamonge,H,,Goal
+1,2026-07-18,Atlético de San Luis,Cruz Azul,50,2,0,Rafa Llorente,H,Leonardo Flores,Goal
+1,2026-07-18,Atlético de San Luis,Cruz Azul,63,2,1,Gabriel Fernandez,A,,Penalty - Scored
+1,2026-07-18,Atlético de San Luis,Cruz Azul,81,2,2,Ángel Márquez,A,Luka Romero,Goal
+1,2026-07-18,Atlético de San Luis,Cruz Azul,93,2,3,Ángel Márquez,A,Carlos Rodríguez,Goal
+1,2026-07-18,León,Atlas,2,0,1,Duk,A,,Goal
+1,2026-07-18,León,Atlas,27,1,1,Diber Cambindo,H,,Goal
+1,2026-07-18,León,Atlas,50,1,2,Alfonso González,A,Gustavo Ferrareis,Goal
+1,2026-07-18,León,Atlas,73,1,3,Aldo Rocha,A,,Penalty - Scored
+1,2026-07-18,León,Atlas,77,2,3,Jordi Cortizo,H,José Alvarado,Goal
+1,2026-07-19,Monterrey,Santos,20,1,0,Lucas Ocampos,H,Diego Rossi,Goal
+1,2026-07-19,Monterrey,Santos,25,2,0,Lucas Ocampos,H,Óliver Torres,Goal
+1,2026-07-19,Monterrey,Santos,31,3,0,Jesús Corona,H,Lucas Ocampos,Goal
+1,2026-07-19,Monterrey,Santos,40,3,1,Lucas Di Yorio,A,,Goal
+1,2026-07-19,Monterrey,Santos,96,3,2,Eduardo Aguirre,A,Felipe Sanchez,Goal
+1,2026-07-19,Guadalajara,Toluca,42,0,1,Alexis Vega,A,,Penalty - Scored
+1,2026-07-19,Guadalajara,Toluca,74,0,2,Jesús Gallardo,A,Helinho,Goal
+1,2026-07-19,Querétaro,América,83,0,1,Isaías Violante,A,Henry Martín,Goal
+2,2026-07-22,Cruz Azul,Puebla,28,0,1,Fernando Monarrez,A,Alberto Herrera,Goal
+2,2026-07-22,Cruz Azul,Puebla,82,1,1,Osinachi Ebere,H,José Paradela,Goal
+2,2026-07-22,Toluca,Pumas UNAM,57,0,1,Victor Arteaga,A,Robert Morales,Goal
+2,2026-07-25,Atlante,América,65,1,0,Eugenio Pizzuto,H,Jhojan Julio,Goal
+2,2026-07-25,Tijuana,León,53,1,0,Gilberto Mora,H,,Penalty - Scored
+2,2026-07-26,Necaxa,Monterrey,56,1,0,Julián Carranza,H,Francisco Méndez,Goal
+2,2026-07-26,Necaxa,Monterrey,67,1,1,Lucas Ocampos,A,,Penalty - Scored
+2,2026-07-26,Necaxa,Monterrey,91,2,1,Juan Valencia,H,Mauro Zaleta,Goal
+2,2026-07-26,Santos,Atlas,64,0,1,Edgar Zaldivar,A,,Goal
+2,2026-07-26,Tigres UANL,Atlético de San Luis,38,0,1,Rafa Llorente,A,,Goal
+2,2026-07-26,Tigres UANL,Atlético de San Luis,53,1,1,Diego Sánchez,H,Juan Brunetta,Goal
+2,2026-07-26,Tigres UANL,Atlético de San Luis,89,1,2,David Rodriguez,A,Román Torres,Goal
+3,2026-07-27,Pachuca,Querétaro,94,0,1,Ali Avila,A,,Goal
+3,2026-08-01,Querétaro,Tigres UANL,11,1,0,Ali Avila,H,,Goal
+3,2026-08-01,Querétaro,Tigres UANL,18,2,0,Mateo Coronel,H,Santiago Homenchenko,Goal
+3,2026-08-01,Querétaro,Tigres UANL,61,2,1,Juan Brunetta,A,,Penalty - Scored
+3,2026-08-01,Querétaro,Tigres UANL,102,3,1,Santiago Homenchenko,H,,Penalty - Scored
+3,2026-08-01,Puebla,Guadalajara,26,1,0,Eduardo Mustre,H,,Goal
+3,2026-08-01,Puebla,Guadalajara,63,1,1,Roberto Alvarado,A,Efrain Álvarez,Goal
+3,2026-08-01,FC Juárez,Pumas UNAM,18,0,1,Juninho,A,,Penalty - Scored
+3,2026-08-01,FC Juárez,Pumas UNAM,22,0,2,Juninho,A,Robert Morales,Goal
+3,2026-08-01,FC Juárez,Pumas UNAM,48,0,3,Juninho,A,Robert Morales,Goal
+3,2026-08-01,FC Juárez,Pumas UNAM,49,1,3,José Luis Rodríguez,H,Jairo Torres,Goal
+3,2026-08-01,FC Juárez,Pumas UNAM,83,1,4,Guillermo Martínez,A,Adalberto Carrasquilla,Goal
+3,2026-08-02,América,Santos,73,1,0,Brian Rodríguez,H,Kevin Álvarez,Goal
+3,2026-08-02,América,Santos,90,2,0,Alejandro Cárdenas,H,Érick Sánchez,Goal
+3,2026-08-02,Atlas,Monterrey,28,0,1,Diego Rossi,A,,Goal
+3,2026-08-02,Atlas,Monterrey,97,0,2,Lucas Ocampos,A,,Penalty - Scored
+3,2026-08-02,León,Pachuca,41,1,0,Daniel Arcila,H,,Goal
+3,2026-08-02,Cruz Azul,Atlante,47,0,1,Luis Calzadilla,A,Jhojan Julio,Goal
+3,2026-08-02,Cruz Azul,Atlante,60,1,1,Nicolás Ibáñez,H,Carlos Rodríguez,Goal
+3,2026-08-02,Cruz Azul,Atlante,75,1,2,Jhojan Julio,A,,Penalty - Scored
+3,2026-08-02,Cruz Azul,Atlante,100,2,2,Agustín Palavecino,H,Gabriel Fernandez,Goal
+4,2026-08-03,Toluca,Necaxa,29,1,0,Edgar López,H,Jesús Gallardo,Goal
+4,2026-08-03,Toluca,Necaxa,42,1,1,Julián Carranza,A,Alexis Peña,Goal
+4,2026-08-03,Toluca,Necaxa,50,2,1,Everardo López,H,Edgar López,Goal
+4,2026-08-03,Toluca,Necaxa,57,3,1,Luis Jiménez,H,,Own Goal
+5,2026-08-16,América,Atlético de San Luis,26,1,0,Raphael Veiga,H,Dagoberto Espinoza,Goal
+5,2026-08-16,América,Atlético de San Luis,52,2,0,Óscar Perea,H,Raphael Veiga,Goal
+5,2026-08-16,América,Atlético de San Luis,66,3,0,Osvaldo Arriaga,H,Raphael Veiga,Goal
+5,2026-08-16,Monterrey,FC Juárez,6,1,0,Luca Orellano,H,Diego Rossi,Goal
+5,2026-08-16,Monterrey,FC Juárez,15,2,0,Diego Rossi,H,Ricardo Chávez,Goal
+5,2026-08-16,Monterrey,FC Juárez,29,3,0,Hugo Cuypers,H,Orbelín Pineda,Goal
+5,2026-08-16,Monterrey,FC Juárez,32,3,1,Óscar Estupiñán,A,José Luis Rodríguez,Goal
+5,2026-08-16,Monterrey,FC Juárez,48,4,1,Orbelín Pineda,H,Hugo Cuypers,Goal
+5,2026-08-16,Monterrey,FC Juárez,62,5,1,Lucas Ocampos,H,Diego Rossi,Goal
+5,2026-08-16,Atlas,Tigres UANL,21,0,1,Juan Brunetta,A,Rodrigo Aguirre,Goal
+5,2026-08-16,Atlas,Tigres UANL,81,1,1,Luís Esteves,H,Edgar Zaldivar,Goal
+6,2026-08-17,Santos,Guadalajara,75,0,1,Ricardo Marín,A,,Penalty - Scored
+6,2026-08-17,Tijuana,Cruz Azul,44,1,0,Ignacio Rivero,H,Gilberto Mora,Goal
+6,2026-08-17,Tijuana,Cruz Azul,47,1,1,Nicolás Ibáñez,A,Luka Romero,Goal
+6,2026-08-17,Tijuana,Cruz Azul,54,2,1,Gilberto Mora,H,Jesus Vega,Goal
+6,2026-08-18,Necaxa,León,27,0,1,Daniel Arcila,A,,Goal
+6,2026-08-18,Necaxa,León,65,1,1,Matías Espíndola,H,Juan Valencia,Goal
+6,2026-08-18,Necaxa,León,72,1,2,Juan Domínguez,A,Luis Valadez,Goal
+6,2026-08-18,Pachuca,Puebla,16,0,1,Emiliano Gomez,A,Eduardo Mustre,Goal
+6,2026-08-18,Pachuca,Puebla,33,0,2,Kevin Velasco,A,,Penalty - Scored
+6,2026-08-18,Pachuca,Puebla,63,1,2,Salomón Rondón,H,,Penalty - Scored
+6,2026-08-18,Pachuca,Puebla,93,1,3,Facundo Almada,A,Luifer Hernández,Goal
+6,2026-08-22,Guadalajara,Tijuana,47,1,0,Ricardo Marín,H,,Penalty - Scored
+6,2026-08-22,Guadalajara,Tijuana,59,2,0,Roberto Alvarado,H,Brian Gutiérrez,Goal
+6,2026-08-22,Guadalajara,Tijuana,69,3,0,Diego Campillo,H,Roberto Alvarado,Goal
+6,2026-08-22,León,Monterrey,24,1,0,Jordi Cortizo,H,Diber Cambindo,Goal
+6,2026-08-22,León,Monterrey,79,2,0,Daniel Arcila,H,,Penalty - Scored
+6,2026-08-22,Tigres UANL,Atlante,79,1,0,Rodrigo Aguirre,H,Juan Brunetta,Goal
+6,2026-08-22,FC Juárez,América,33,1,0,Óscar Estupiñán,H,José Luis Rodríguez,Goal
+6,2026-08-22,FC Juárez,América,53,1,1,Henry Martín,A,,Penalty - Scored
+6,2026-08-22,Querétaro,Toluca,90,0,1,Federico Viñas,A,,Penalty - Scored
+6,2026-08-23,Atlético de San Luis,Pachuca,83,1,0,Luis Nájera,H,Felipe Mora,Goal
+6,2026-08-23,Puebla,Santos,4,0,1,Facundo Almada,A,,Own Goal
+6,2026-08-23,Puebla,Santos,9,1,1,Eduardo Mustre,H,Carlos Baltazar,Goal
+6,2026-08-23,Puebla,Santos,54,2,1,Eduardo Mustre,H,Juan Pablo Vargas,Goal
+6,2026-08-23,Puebla,Santos,62,3,1,Carlos Baltazar,H,Brayan Garnica,Goal
+6,2026-08-23,Cruz Azul,Atlas,45,0,1,Florián Monzón,A,,Goal
+7,2026-08-24,Pumas UNAM,Necaxa,88,1,0,Luciano Herrera,H,Guillermo Martínez,Goal
+7,2026-08-29,Atlas,Querétaro,39,0,1,Santiago Homenchenko,A,,Penalty - Scored
+7,2026-08-29,Atlas,Querétaro,42,1,1,Carlo García,H,,Own Goal
+7,2026-08-29,Atlas,Querétaro,70,1,2,Santiago Homenchenko,A,Iker Benito,Goal
+7,2026-08-29,Atlas,Querétaro,76,1,3,Carlo García,A,Alejandro Alcala,Goal
+7,2026-08-29,Pachuca,Guadalajara,3,0,1,Roberto Alvarado,A,Hugo Camberos,Goal
+7,2026-08-29,Pachuca,Guadalajara,79,1,1,Salomón Rondón,H,,Penalty - Scored
+7,2026-08-29,Atlante,León,81,0,1,José Alvarado,A,,Penalty - Scored
+7,2026-08-29,Atlante,León,91,1,1,Martín Sarrafiore,H,Jairon Charcopa,Goal
+7,2026-08-29,Necaxa,Cruz Azul,23,0,1,Ángel Márquez,A,Carlos Rodríguez,Goal
+7,2026-08-29,Necaxa,Cruz Azul,46,0,2,Nicolás Ibáñez,A,Carlos Rodríguez,Goal
+7,2026-08-29,Necaxa,Cruz Azul,53,0,3,Willer Ditta,A,José Paradela,Goal
+7,2026-08-29,Necaxa,Cruz Azul,83,1,3,Miguel Rodríguez,H,Pedro Pedraza,Goal
+7,2026-08-29,Tijuana,Pumas UNAM,53,1,0,Gilberto Mora,H,,Penalty - Scored
+7,2026-08-29,Tijuana,Pumas UNAM,81,2,0,Gilberto Mora,H,,Penalty - Scored
+7,2026-08-30,América,Puebla,24,1,0,Ícaro ca Conceição,H,,Goal
+7,2026-08-30,América,Puebla,77,2,0,Brian Rodríguez,H,Ramón Juarez,Goal
+8,2026-08-31,Toluca,FC Juárez,10,1,0,Helinho,H,Everardo López,Goal
+8,2026-08-31,Toluca,FC Juárez,34,2,0,Jesús Murillo,H,,Own Goal
+8,2026-08-31,Toluca,FC Juárez,73,3,0,Oswaldo Virgen,H,,Goal
+8,2026-08-31,Toluca,FC Juárez,79,4,0,Federico Viñas,H,Oswaldo Virgen,Goal
+8,2026-08-31,Monterrey,Atlético de San Luis,5,0,1,David Rodriguez,A,,Goal
+8,2026-08-31,Monterrey,Atlético de San Luis,36,0,2,Rafa Llorente,A,Oscar Macías,Goal
+8,2026-08-31,Monterrey,Atlético de San Luis,73,1,2,Hugo Cuypers,H,Fidel Ambríz,Goal
+8,2026-08-31,Monterrey,Atlético de San Luis,79,1,3,Oscar Macías,A,Leonardo Flores,Goal
+8,2026-09-05,Atlético de San Luis,Guadalajara,6,0,1,Andrés Sánchez,A,,Own Goal
+8,2026-09-05,Atlético de San Luis,Guadalajara,10,0,2,Ricardo Marín,A,Ángel Sepúlveda,Goal
+8,2026-09-05,Atlético de San Luis,Guadalajara,80,0,3,Richard Ledezma,A,Ricardo Marín,Goal
+8,2026-09-05,FC Juárez,Pachuca,53,0,1,Salomón Rondón,A,Carlos Sánchez,Goal
+8,2026-09-05,FC Juárez,Pachuca,100,0,2,Alan Bautista,A,Javier Vallejo,Goal
+8,2026-09-06,Cruz Azul,Santos,89,1,0,José Paradela,H,Andres Montaño,Goal
+8,2026-09-06,Tigres UANL,Necaxa,12,0,1,Owen González,A,,Goal
+8,2026-09-06,Atlas,Atlante,7,1,0,Luís Esteves,H,,Goal
+8,2026-09-06,Atlas,Atlante,48,1,1,Martín Sarrafiore,A,,Goal
+9,2026-09-11,Pumas UNAM,León,87,1,0,Pedro Vite,H,Alan Medina,Goal
+9,2026-09-12,Toluca,Atlas,19,1,0,Alexis Vega,H,,Penalty - Scored
+9,2026-09-12,Toluca,Atlas,22,2,0,Jesús Angulo,H,Nicolás Castro,Goal
+9,2026-09-12,Toluca,Atlas,29,3,0,Federico Viñas,H,Bruno Méndez,Goal
+9,2026-09-12,Toluca,Atlas,53,4,0,Paulinho,H,Jesús Angulo,Goal
+9,2026-09-12,Toluca,Atlas,60,5,0,Jorge Rodríguez,H,,Own Goal
+9,2026-09-12,Toluca,Atlas,79,5,1,Duk,A,,Goal
+9,2026-09-12,Necaxa,Puebla,93,0,1,Mathías Tomás,A,Alejandro Organista,Goal
+9,2026-09-12,Atlante,Pachuca,20,0,1,Kenedy,A,,Goal
+9,2026-09-12,Atlante,Pachuca,38,0,2,Oussama Idrissi,A,Rodolfo Pizarro,Goal
+9,2026-09-12,Tijuana,Querétaro,30,0,1,Mateo Coronel,A,Santiago Homenchenko,Goal
+9,2026-09-13,Cruz Azul,América,19,1,0,Érik Lira,H,José Paradela,Goal
+9,2026-09-13,Cruz Azul,América,35,2,0,José Paradela,H,Carlos Rodríguez,Goal
+9,2026-09-13,Cruz Azul,América,45,3,0,Jesús Orozco,H,José Paradela,Goal
+9,2026-09-13,Cruz Azul,América,72,4,0,Gabriel Fernandez,H,Érik Lira,Goal
+9,2026-09-13,Cruz Azul,América,90,4,1,Óscar Perea,A,Kevin Álvarez,Goal
+9,2026-09-13,Cruz Azul,América,90,4,2,Miguel Borja,A,,Goal
+10,2026-09-14,Santos,FC Juárez,54,0,1,Óscar Estupiñán,A,,Penalty - Scored
+10,2026-09-14,Santos,FC Juárez,78,1,1,Esteban Lozano,H,Ezequiel Bullaude,Goal
+10,2026-09-14,Guadalajara,Pumas UNAM,56,1,0,Santiago Sandoval,H,Ángel Sepúlveda,Goal
+10,2026-09-14,Guadalajara,Pumas UNAM,67,2,0,Bryan González,H,Efrain Álvarez,Goal
+10,2026-09-15,León,Atlético de San Luis,49,1,0,Diber Cambindo,H,Jhohan Romaña,Goal
+10,2026-09-15,León,Atlético de San Luis,71,2,0,Diber Cambindo,H,Fernando Beltrán,Goal
+10,2026-09-16,Puebla,Toluca,69,0,1,Jose Pachuca,A,,Own Goal
+10,2026-09-19,Atlas,Pumas UNAM,51,1,0,Luís Esteves,H,,Goal
+10,2026-09-19,Atlético de San Luis,Necaxa,54,1,0,Christopher Josué Andrade Martín,H,,Own Goal
+10,2026-09-19,Puebla,Atlante,41,0,1,Walter Portales,A,Jhojan Julio,Goal
+10,2026-09-19,Puebla,Atlante,53,1,1,Mathías Tomás,H,Ignacio Maestro Puch,Goal
+10,2026-09-19,FC Juárez,Tigres UANL,66,1,0,Óscar Estupiñán,H,,Penalty - Scored
+10,2026-09-20,Monterrey,Cruz Azul,7,1,0,Cesar Garza,H,Jesús Corona,Goal
+10,2026-09-20,América,Guadalajara,47,0,1,Miguel Vazquez,A,,Own Goal
+10,2026-09-20,América,Guadalajara,71,1,1,Miguel Borja,H,Brian Rodríguez,Goal
+10,2026-09-20,América,Guadalajara,74,2,1,Miguel Borja,H,Henry Martín,Goal
+11,2026-09-21,Pachuca,Tijuana,17,0,1,Gilberto Mora,A,,Penalty - Scored
+11,2026-09-21,Pachuca,Tijuana,42,0,2,Jesús Gómez,A,Jesus Vega,Goal
+11,2026-09-21,Pachuca,Tijuana,90,1,2,Salomón Rondón,H,Sergio Barreto,Goal
+11,2026-09-21,Toluca,Santos,43,1,0,Paulinho,H,Alexis Vega,Goal
+11,2026-09-21,Toluca,Santos,46,1,1,Ezequiel Bullaude,A,,Goal
+11,2026-09-21,Toluca,Santos,86,1,2,Kevin Palacios,A,Francisco Villalba,Goal
+11,2026-09-21,Toluca,Santos,95,1,3,Francisco Villalba,A,Mauricio Cuevas,Goal
+11,2026-09-21,Querétaro,León,54,0,1,Daniel Arcila,A,,Penalty - Scored
+11,2026-09-21,Querétaro,León,60,1,1,Iker Benito,H,Mateo Coronel,Goal
+11,2026-09-26,Guadalajara,Querétaro,12,0,1,Ali Avila,A,Enzo Giménez,Goal
+11,2026-09-26,Guadalajara,Querétaro,68,0,2,Mateo Coronel,A,Enzo Giménez,Goal
+11,2026-09-26,Atlante,Monterrey,11,1,0,Luis Puente,H,Walter Portales,Goal
+11,2026-09-26,Atlante,Monterrey,18,1,1,Hugo Cuypers,A,Óliver Torres,Goal
+11,2026-09-26,Atlante,Monterrey,53,2,1,Luis Calzadilla,H,,Goal
+11,2026-09-26,Atlante,Monterrey,64,3,1,Eduardo Tercero,H,Jhojan Julio,Goal
+11,2026-09-26,Atlante,Monterrey,96,4,1,Jhojan Julio,H,,Goal
+11,2026-09-26,Tijuana,Atlas,15,0,1,Ryan Mmaee,A,Kevin Zenón,Goal
+11,2026-09-26,Tijuana,Atlas,21,1,1,Mourad El Ghezouani,H,,Penalty - Scored
+11,2026-09-26,Tijuana,Atlas,87,1,2,Luís Esteves,A,,Penalty - Scored
+11,2026-09-26,Tijuana,Atlas,91,1,3,Florián Monzón,A,Kevin Zenón,Goal
+11,2026-09-26,Cruz Azul,Toluca,7,1,0,Nicolás Ibáñez,H,José Paradela,Goal
+11,2026-09-26,Cruz Azul,Toluca,55,1,1,Helinho,A,,Penalty - Scored
+11,2026-09-26,Cruz Azul,Toluca,56,1,2,Alexis Vega,A,Helinho,Goal
+11,2026-09-26,Cruz Azul,Toluca,78,1,3,Alexis Vega,A,Nicolás Castro,Goal
+11,2026-09-27,Santos,Pachuca,48,1,0,Francisco Villalba,H,,Penalty - Scored
+11,2026-09-27,Tigres UANL,Puebla,54,1,0,Juan Brunetta,H,,Penalty - Scored
+11,2026-09-27,Pumas UNAM,Atlético de San Luis,23,0,1,Sébastien Salles-Lamonge,A,,Penalty - Scored
+11,2026-09-27,Pumas UNAM,Atlético de San Luis,52,1,1,Rodrigo López,H,,Goal
+11,2026-09-27,Pumas UNAM,Atlético de San Luis,55,1,2,David Rodriguez,A,Sébastien Salles-Lamonge,Goal
+11,2026-09-27,Pumas UNAM,Atlético de San Luis,79,1,3,Sébastien Salles-Lamonge,A,,Penalty - Scored
+11,2026-09-27,Pumas UNAM,Atlético de San Luis,90,2,3,Juninho,H,,Penalty - Scored
+12,2026-09-28,León,FC Juárez,76,1,0,Francisco Nevarez,H,,Own Goal
+12,2026-09-28,León,FC Juárez,94,1,1,Óscar Estupiñán,A,,Penalty - Scored
+12,2026-09-28,León,FC Juárez,99,2,1,José Alvarado,H,Edgar Guerra,Goal
+12,2026-09-28,Necaxa,América,37,1,0,Owen González,H,Julián Carranza,Goal
+12,2026-09-28,Necaxa,América,43,2,0,Julián Carranza,H,,Penalty - Scored
+12,2026-09-28,Necaxa,América,55,2,1,Henry Martín,A,,Penalty - Scored
+12,2026-09-28,Necaxa,América,56,2,2,Miguel Borja,A,,Goal
+12,2026-09-28,Necaxa,América,75,2,3,Henry Martín,A,,Penalty - Scored
+13,2026-10-10,FC Juárez,Tijuana,31,0,1,Mourad El Ghezouani,A,,Penalty - Scored
+13,2026-10-10,Querétaro,Atlante,25,1,0,Santiago Homenchenko,H,,Penalty - Scored
+13,2026-10-10,Querétaro,Atlante,50,2,0,Denilson Muñoz,H,Iker Benito,Goal
+13,2026-10-10,Puebla,León,42,0,1,Ismael Díaz,A,Diber Cambindo,Goal
+13,2026-10-10,Tigres UANL,Toluca,6,1,0,Juan Brunetta,H,,Goal
+13,2026-10-10,Tigres UANL,Toluca,37,2,0,Guillermo Martínez,H,Emiliano Gomez,Goal
+13,2026-10-10,Tigres UANL,Toluca,42,2,1,Paulinho,A,Brian García,Goal
+13,2026-10-10,Tigres UANL,Toluca,54,2,2,Federico Viñas,A,Helinho,Goal
+13,2026-10-10,Tigres UANL,Toluca,60,3,2,Juan Brunetta,H,Fernando Gorriarán,Goal
+13,2026-10-11,Atlético de San Luis,Santos,64,0,1,Tahiel Jiménez,A,,Goal
+13,2026-10-11,Pachuca,Necaxa,15,0,1,Matías Espíndola,A,,Goal
+13,2026-10-11,Pachuca,Necaxa,41,0,2,Julián Carranza,A,Matías Espíndola,Goal
+13,2026-10-11,Pachuca,Necaxa,79,0,3,Juan Valencia,A,,Penalty - Scored
+13,2026-10-11,Pachuca,Necaxa,87,1,3,Salomón Rondón,H,Rodolfo Pizarro,Goal
+13,2026-10-11,Atlas,Guadalajara,52,1,0,Kevin Zenón,H,Paulo Ramírez,Goal
+13,2026-10-11,Atlas,Guadalajara,86,1,1,Ángel Sepúlveda,A,Brian Gutiérrez,Goal
+13,2026-10-11,América,Monterrey,49,1,0,Santiago Bueno,H,,Goal
+14,2026-10-12,Pumas UNAM,Cruz Azul,10,1,0,Juninho,H,César Huerta,Goal
+14,2026-10-12,Pumas UNAM,Cruz Azul,16,2,0,César Huerta,H,Juninho,Goal
+14,2026-10-12,Pumas UNAM,Cruz Azul,48,2,1,Agustín Palavecino,A,Jorge Rodarte,Goal
+14,2026-10-12,Pumas UNAM,Cruz Azul,49,3,1,Robert Morales,H,,Goal
+14,2026-10-12,Pumas UNAM,Cruz Azul,64,3,2,Andres Montaño,A,,Goal
+14,2026-10-12,Pumas UNAM,Cruz Azul,85,3,3,Osinachi Ebere,A,Nicolás Ibáñez,Goal
+14,2026-10-17,Santos,Querétaro,29,1,0,Tahiel Jiménez,H,,Goal
+14,2026-10-17,Santos,Querétaro,44,2,0,Eduardo Aguirre,H,Mauricio Cuevas,Goal
+14,2026-10-17,Santos,Querétaro,63,3,0,Tahiel Jiménez,H,Ezequiel Bullaude,Goal
+14,2026-10-17,Santos,Querétaro,87,4,0,Javier Güemez,H,,Penalty - Scored
+14,2026-10-17,Santos,Querétaro,93,5,0,Tahiel Jiménez,H,José Abella,Goal
+14,2026-10-17,Guadalajara,Tigres UANL,36,0,1,Juan Brunetta,A,Diego Lainez,Goal
+14,2026-10-17,Guadalajara,Tigres UANL,77,1,1,Jordan Carillo,H,Bryan González,Goal
+14,2026-10-17,Necaxa,Atlas,5,0,1,Ryan Mmaee,A,Florián Monzón,Goal
+14,2026-10-17,Necaxa,Atlas,90,0,2,Manuel Capasso,A,,Goal
+14,2026-10-17,Atlante,Pumas UNAM,42,0,1,Juninho,A,Robert Morales,Goal
+14,2026-10-17,Atlante,Pumas UNAM,46,1,1,Luis Calzadilla,H,Edgar Jiménez,Goal
+14,2026-10-17,Atlante,Pumas UNAM,72,1,2,Juninho,A,Adalberto Carrasquilla,Goal
+14,2026-10-18,León,América,24,0,1,Henry Martín,A,,Penalty - Scored
+14,2026-10-18,León,América,34,0,2,Carlos Álvarez,A,Henry Martín,Goal
+14,2026-10-18,León,América,58,0,3,Érick Sánchez,A,Carlos Álvarez,Goal
+14,2026-10-18,León,América,82,1,3,Iván Moreno,H,,Goal
+14,2026-10-18,León,América,84,1,4,Óscar Perea,A,Brian Rodríguez,Goal
+14,2026-10-18,León,América,90,1,5,Brian Rodríguez,A,Óscar Perea,Goal
+14,2026-10-18,Toluca,Atlético de San Luis,67,1,0,Érick Gutiérrez,H,,Goal
+14,2026-10-18,Toluca,Atlético de San Luis,73,1,1,Rafa Llorente,A,,Goal
+14,2026-10-18,Cruz Azul,FC Juárez,4,1,0,Andres Montaño,H,Agustín Palavecino,Goal
+14,2026-10-18,Cruz Azul,FC Juárez,23,2,0,Carlos Rodríguez,H,Alan Mozo,Goal
+14,2026-10-18,Cruz Azul,FC Juárez,48,3,0,Omar Campos,H,Andres Montaño,Goal
+14,2026-10-18,Cruz Azul,FC Juárez,55,4,0,Agustín Palavecino,H,,Goal
+14,2026-10-18,Cruz Azul,FC Juárez,75,5,0,Rogelio González,H,,Goal
+15,2026-10-19,Monterrey,Pachuca,13,1,0,Diego Rossi,H,,Goal
+15,2026-10-19,Monterrey,Pachuca,16,2,0,Jesús Corona,H,Lucas Ocampos,Goal
+15,2026-10-21,Guadalajara,Necaxa,77,1,0,Agustín Oliveros,H,,Own Goal
+15,2026-10-21,Atlético de San Luis,Querétaro,52,1,0,Felipe Mora,H,Rafa Llorente,Goal
+15,2026-10-21,Atlético de San Luis,Querétaro,67,2,0,Daniel Parra,H,,Own Goal
+15,2026-10-21,Atlético de San Luis,Querétaro,74,2,1,Ali Avila,A,,Penalty - Scored
+15,2026-10-21,Tigres UANL,León,19,0,1,Ismael Díaz,A,,Goal
+15,2026-10-21,Tigres UANL,León,89,0,2,Diber Cambindo,A,Rodrigo Echeverría,Goal
+15,2026-10-22,Atlas,América,26,0,1,Miguel Borja,A,Brian Rodríguez,Goal
+15,2026-10-22,Atlas,América,28,0,2,Érick Sánchez,A,Carlos Álvarez,Goal
+15,2026-10-22,Atlas,América,58,0,3,Brian Rodríguez,A,Alejandro Zendejas,Goal
+15,2026-10-22,Atlas,América,63,0,4,Alejandro Zendejas,A,,Goal
+15,2026-10-22,Atlas,América,73,1,4,Luís Esteves,H,,Penalty - Scored
+15,2026-10-22,Atlas,América,78,2,4,Ryan Mmaee,H,Sergio Hernandez,Goal
+15,2026-10-22,Atlas,América,79,2,5,Kevin Álvarez,A,,Goal
+15,2026-10-22,Puebla,Monterrey,31,0,1,Hugo Cuypers,A,,Goal
+15,2026-10-22,Puebla,Monterrey,34,0,2,Lucas Ocampos,A,Óliver Torres,Goal
+15,2026-10-22,Puebla,Monterrey,61,0,3,Roberto de la Rosa,A,Óliver Torres,Goal
+15,2026-10-22,Puebla,Monterrey,66,1,3,Facundo Almada,H,Juan Pablo Vargas,Goal
+15,2026-10-22,Toluca,Tijuana,38,0,1,Elias Manoel,A,Jonathan Padilla,Goal
+15,2026-10-22,Toluca,Tijuana,61,1,1,Federico Viñas,H,Helinho,Goal
+15,2026-10-22,Toluca,Tijuana,65,2,1,Helinho,H,Nicolás Castro,Goal
+15,2026-10-22,Toluca,Tijuana,75,2,2,Jonathan Padilla,A,Rafael Fernández,Goal
+15,2026-10-22,Pachuca,Cruz Azul,13,0,1,Gabriel Fernandez,A,Alan Mozo,Goal
+15,2026-10-22,Pachuca,Cruz Azul,20,1,1,Francisco Venegas,H,Rodolfo Pizarro,Goal
+15,2026-10-22,Pachuca,Cruz Azul,79,1,2,Andres Montaño,A,,Penalty - Scored
+15,2026-10-22,Santos,Pumas UNAM,6,1,0,Eduardo Aguirre,H,,Penalty - Scored
+15,2026-10-22,Santos,Pumas UNAM,80,2,0,Franco Pardo,H,,Penalty - Scored
+15,2026-10-24,León,Toluca,12,1,0,José Alvarado,H,Ismael Díaz,Goal
+15,2026-10-24,León,Toluca,44,1,1,Federico Viñas,A,Jorge Díaz,Goal
+15,2026-10-24,Necaxa,FC Juárez,26,1,0,Owen González,H,,Goal
+15,2026-10-24,Necaxa,FC Juárez,82,1,1,Luca Martinez,A,Daniel Piña,Goal
+15,2026-10-24,Atlante,Atlético de San Luis,59,0,1,Benjamín Galdames,A,Felipe Mora,Goal
+15,2026-10-25,Atlas,Puebla,1,1,0,Florián Monzón,H,Jorge Rodríguez,Goal
+15,2026-10-25,Atlas,Puebla,60,1,1,Jorge Sánchez,A,,Own Goal
+15,2026-10-25,Atlas,Puebla,63,2,1,Kevin Zenón,H,Luís Esteves,Goal
+15,2026-10-25,Atlas,Puebla,68,3,1,José Martín,H,Kevin Zenón,Goal
+15,2026-10-25,Atlas,Puebla,84,3,2,Omar Moreno,A,Alejandro Organista,Goal
+15,2026-10-25,Monterrey,Guadalajara,9,0,1,Roberto Alvarado,A,Santiago Sandoval,Goal
+15,2026-10-25,Pumas UNAM,Tigres UANL,56,1,0,Robert Morales,H,Pablo Bennevendo,Goal
+15,2026-10-25,Pumas UNAM,Tigres UANL,76,1,1,Juan Brunetta,A,,Goal
+16,2026-10-26,Querétaro,Cruz Azul,19,0,1,Andres Montaño,A,,Penalty - Scored
+16,2026-10-26,Querétaro,Cruz Azul,33,1,1,Mateo Coronel,H,Iker Benito,Goal
+16,2026-10-26,Querétaro,Cruz Azul,44,1,2,Nicolás Ibáñez,A,Jesús Orozco,Goal
+16,2026-10-26,Querétaro,Cruz Azul,47,1,3,Osinachi Ebere,A,Andres Montaño,Goal
+16,2026-10-26,América,Pachuca,12,0,1,Alan Bautista,A,,Goal
+16,2026-10-26,América,Pachuca,74,0,2,Oussama Idrissi,A,Salomón Rondón,Goal
+16,2026-10-26,Tijuana,Santos,13,1,0,Francisco González,H,Adonis Preciado,Goal
+16,2026-10-26,Tijuana,Santos,18,2,0,Ignacio Rivero,H,,Goal
+16,2026-10-26,Tijuana,Santos,66,2,1,Esteban Lozano,A,Ezequiel Bullaude,Goal
+16,2026-10-26,Tijuana,Santos,72,3,1,Adonis Preciado,H,Jesus Vega,Goal
+16,2026-10-29,América,Tijuana,12,0,1,Elias Manoel,A,Jesús Gómez,Goal
+16,2026-10-29,América,Tijuana,19,1,1,Miguel Borja,H,Isaías Violante,Goal
+16,2026-10-31,Pachuca,Tigres UANL,42,1,0,Salomón Rondón,H,,Goal
+16,2026-10-31,Pachuca,Tigres UANL,53,2,0,Salomón Rondón,H,Oussama Idrissi,Goal
+16,2026-10-31,Pachuca,Tigres UANL,69,3,0,Kenedy,H,Oussama Idrissi,Goal
+16,2026-10-31,Atlético de San Luis,Atlas,63,0,1,Florián Monzón,A,Milton Valenzuela,Goal
+16,2026-10-31,FC Juárez,Querétaro,39,1,0,Madson,H,Denzell García,Goal
+16,2026-10-31,FC Juárez,Querétaro,83,2,0,José Luis Rodríguez,H,,Goal
+16,2026-10-31,FC Juárez,Querétaro,89,2,1,Ali Avila,A,Mateo Coronel,Goal
+16,2026-10-31,Puebla,Pumas UNAM,10,0,1,Juninho,A,Rodrigo López,Goal
+16,2026-10-31,Puebla,Pumas UNAM,23,1,1,Omar Moreno,H,Luifer Hernández,Goal
+16,2026-11-01,Santos,Necaxa,72,1,0,Matías Espíndola,H,,Own Goal
+16,2026-11-01,Monterrey,Tijuana,19,1,0,Hugo Cuypers,H,,Penalty - Scored
+16,2026-11-01,Monterrey,Tijuana,45,2,0,Hugo Cuypers,H,Ricardo Chávez,Goal
+16,2026-11-01,Monterrey,Tijuana,57,3,0,Lucas Ocampos,H,Óliver Torres,Goal
+16,2026-11-01,Monterrey,Tijuana,60,3,1,Adonis Preciado,A,Ignacio Rivero,Goal
+16,2026-11-01,Guadalajara,Atlante,8,1,0,Santiago Sandoval,H,Luis Romo,Goal
+16,2026-11-01,Guadalajara,Atlante,36,2,0,Diogo Bagüí,H,,Own Goal
+16,2026-11-01,Guadalajara,Atlante,64,3,0,Efrain Álvarez,H,Omar Govea,Goal
+16,2026-11-01,Guadalajara,Atlante,83,3,1,Jhojan Julio,A,,Penalty - Scored
+16,2026-11-01,América,Toluca,42,0,1,Federico Viñas,A,Helinho,Goal
+16,2026-11-01,América,Toluca,62,1,1,Henry Martín,H,,Goal
+16,2026-11-01,América,Toluca,92,2,1,Henry Martín,H,,Penalty - Scored
+17,2026-11-02,Cruz Azul,León,56,1,0,Andres Montaño,H,,Penalty - Scored
+17,2026-11-02,Cruz Azul,León,72,2,0,José Paradela,H,Nicolás Ibáñez,Goal
+17,2026-11-02,Cruz Azul,León,100,2,1,José Alvarado,A,,Penalty - Scored
+17,2026-11-07,Atlas,Pachuca,5,0,1,Manuel Capasso,A,,Own Goal
+17,2026-11-07,Atlas,Pachuca,12,0,2,Oussama Idrissi,A,Salomón Rondón,Goal
+17,2026-11-07,Atlas,Pachuca,51,1,2,Manuel Capasso,H,,Goal
+17,2026-11-07,Atlas,Pachuca,75,1,3,Salomón Rondón,A,,Penalty - Scored
+17,2026-11-07,Atlético de San Luis,FC Juárez,85,0,1,Óscar Estupiñán,A,,Penalty - Scored
+17,2026-11-07,Atlante,Santos,67,0,1,Tahiel Jiménez,A,Ezequiel Bullaude,Goal
+17,2026-11-07,Atlante,Santos,77,0,2,Esteban Lozano,A,Mauricio Cuevas,Goal
+17,2026-11-08,Tigres UANL,Cruz Azul,24,0,1,Nicolás Ibáñez,A,Andres Montaño,Goal
+17,2026-11-08,Tigres UANL,Cruz Azul,39,1,1,Juan Brunetta,H,Fernando Gorriarán,Goal
+17,2026-11-08,Tigres UANL,Cruz Azul,51,1,2,Andres Montaño,A,,Penalty - Scored
+17,2026-11-08,Tigres UANL,Cruz Azul,65,2,2,Guillermo Martínez,H,,Goal
+17,2026-11-08,Tigres UANL,Cruz Azul,78,2,3,Rodolfo Rotondi,A,Ángel Márquez,Goal
+17,2026-11-08,Toluca,Monterrey,8,1,0,Nicolás Castro,H,Brian García,Goal
+17,2026-11-08,Toluca,Monterrey,23,2,0,Paulinho,H,Nicolás Castro,Goal
+17,2026-11-08,Toluca,Monterrey,51,3,0,Paulinho,H,Helinho,Goal
+17,2026-11-08,Toluca,Monterrey,90,4,0,Jesús Gallardo,H,Federico Viñas,Goal
+17,2026-11-08,Pumas UNAM,América,4,1,0,César Huerta,H,Uriel Antuna,Goal
+17,2026-11-08,Pumas UNAM,América,72,1,1,Henry Martín,A,,Penalty - Scored
+17,2026-11-08,Pumas UNAM,América,77,2,1,Robert Morales,H,,Penalty - Scored
+18,2026-11-09,Querétaro,Puebla,9,0,1,Kevin Velasco,A,Omar Moreno,Goal
+18,2026-11-09,Querétaro,Puebla,36,0,2,Omar Moreno,A,Kevin Velasco,Goal
+18,2026-11-09,León,Guadalajara,69,0,1,Ricardo Marín,A,Daniel Aguirre,Goal
+18,2026-11-09,León,Guadalajara,87,1,1,Paul Saracho,H,Jhohan Romaña,Goal
+18,2026-11-14,Querétaro,Monterrey,48,0,1,Diego Rossi,A,,Goal
+19,2026-11-21,Santos,León,37,0,1,Emmanuel Echeverría,A,,Own Goal
+19,2026-11-21,Santos,León,50,1,1,Ramiro Sordo,H,,Goal
+19,2026-11-21,Santos,León,90,1,2,Ismael Díaz,A,Daniel Arcila,Goal
+19,2026-11-21,Puebla,Atlético de San Luis,4,1,0,Mathías Tomás,H,Kevin Velasco,Goal
+19,2026-11-21,Puebla,Atlético de San Luis,48,1,1,Felipe Mora,A,Anderson Duarte,Goal
+19,2026-11-21,FC Juárez,Atlas,93,0,1,Elías Montiel,A,Kevin Zenón,Goal
+19,2026-11-21,FC Juárez,Atlas,98,1,1,José Luis Rodríguez,H,,Penalty - Scored
+19,2026-11-21,Tijuana,Atlante,77,1,0,Gilberto Mora,H,,Penalty - Scored
+19,2026-11-21,Pachuca,Toluca,47,1,0,Alan Bautista,H,Salomón Rondón,Goal
+19,2026-11-21,Pachuca,Toluca,89,2,0,Salomón Rondón,H,,Penalty - Scored
+19,2026-11-22,Pumas UNAM,Monterrey,74,0,1,Luca Orellano,A,Orbelín Pineda,Goal
+19,2026-11-22,Pumas UNAM,Monterrey,91,0,2,Luca Orellano,A,Óliver Torres,Goal
+20,2026-11-23,Querétaro,Necaxa,15,0,1,Miguel Rodríguez,A,Diego Ochoa,Goal
+20,2026-11-23,Querétaro,Necaxa,75,1,1,Enzo Giménez,H,Carlo García,Goal
+20,2026-11-23,Querétaro,Necaxa,89,1,2,Julián Carranza,A,,Penalty - Scored
+20,2026-11-26,Toluca,Atlas,15,1,0,Helinho,H,Nicolás Castro,Goal
+20,2026-11-26,Toluca,Atlas,54,2,0,Helinho,H,,Penalty - Scored
+20,2026-11-27,Pachuca,Guadalajara,6,0,1,Eduardo Bauermann,A,,Own Goal
+20,2026-11-27,Pachuca,Guadalajara,48,1,1,Oussama Idrissi,H,Salomón Rondón,Goal
+20,2026-11-27,Pachuca,Guadalajara,92,2,1,Oussama Idrissi,H,Sergio Barreto,Goal
+20,2026-11-27,León,Cruz Azul,8,0,1,José Paradela,A,Agustín Palavecino,Goal
+20,2026-11-27,León,Cruz Azul,30,0,2,Nicolás Ibáñez,A,Carlos Rodríguez,Goal
+20,2026-11-27,León,Cruz Azul,66,0,3,José Paradela,A,Agustín Palavecino,Goal
+20,2026-11-27,León,Cruz Azul,73,0,4,Gabriel Fernandez,A,,Goal
+20,2026-11-29,Atlas,Toluca,17,1,0,Aldo Rocha,H,,Penalty - Scored
+20,2026-11-29,Atlas,Toluca,46,2,0,Kevin Zenón,H,Elías Montiel,Goal
+20,2026-11-29,Atlas,Toluca,77,2,1,Alexis Vega,A,,Penalty - Scored
+20,2026-11-29,Atlas,Toluca,95,2,2,Helinho,A,Paulinho,Goal
+20,2026-11-29,América,Monterrey,70,0,1,Luca Orellano,A,,Penalty - Scored
+20,2026-11-29,América,Monterrey,82,0,2,Uros Djurdjevic,A,,Penalty - Scored
+21,2026-11-30,Guadalajara,Pachuca,28,1,0,Luis Romo,H,Santiago Sandoval,Goal
+21,2026-11-30,Guadalajara,Pachuca,39,2,0,Ricardo Marín,H,Santiago Sandoval,Goal
+21,2026-11-30,Guadalajara,Pachuca,70,2,1,Salomón Rondón,A,,Penalty - Scored
+21,2026-11-30,Guadalajara,Pachuca,98,3,1,Jesús Hernández,H,Hugo Camberos,Goal
+21,2026-11-30,Cruz Azul,León,22,0,1,Diber Cambindo,A,,Goal
+21,2026-11-30,Cruz Azul,León,71,0,2,Diber Cambindo,A,Daniel Arcila,Goal
+21,2026-11-30,Cruz Azul,León,77,1,2,Gabriel Fernandez,H,Rodolfo Rotondi,Goal
+21,2026-11-30,Cruz Azul,León,84,2,2,Gonzalo Piovi,H,Luka Romero,Goal
+21,2026-12-03,Toluca,Cruz Azul,9,1,0,Paulinho,H,,Goal
+21,2026-12-03,Toluca,Cruz Azul,45,2,0,Nicolás Castro,H,Paulinho,Goal
+21,2026-12-03,Toluca,Cruz Azul,91,2,1,Nicolás Ibáñez,A,Andres Montaño,Goal
+21,2026-12-06,Cruz Azul,Toluca,56,1,0,Gabriel Fernandez,H,Rodolfo Rotondi,Goal
+21,2026-12-06,Cruz Azul,Toluca,68,2,0,José Paradela,H,Carlos Rodríguez,Goal
+22,2026-12-07,Guadalajara,Monterrey,50,1,0,José Castillo,H,Ángel Sepúlveda,Goal
+22,2026-12-11,Cruz Azul,Guadalajara,11,0,1,José Castillo,A,,Goal
+22,2026-12-11,Cruz Azul,Guadalajara,55,1,1,Gabriel Fernandez,H,Rodolfo Rotondi,Goal
+22,2026-12-11,Cruz Azul,Guadalajara,81,2,1,Nicolás Ibáñez,H,Gabriel Fernandez,Goal
+23,2026-12-14,Guadalajara,Cruz Azul,50,1,0,José Castillo,H,Brian Gutiérrez,Goal
+23,2026-12-14,Guadalajara,Cruz Azul,93,1,1,José Paradela,A,Gabriel Fernandez,Goal
+23,2026-12-14,Guadalajara,Cruz Azul,107,2,1,Roberto Alvarado,H,Kevin Castañeda,Goal

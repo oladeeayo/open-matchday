@@ -1,0 +1,549 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-08-14,Real Sociedad II,Castellón,7,0,1,Ousmane Camara,A,,Goal
+1,2026-08-15,FC Andorra,Ceuta,33,1,0,Jordi Cano,H,,Goal
+1,2026-08-15,FC Andorra,Ceuta,62,2,0,Thomas Carrique,H,,Goal
+1,2026-08-15,FC Andorra,Ceuta,69,3,0,Nacho Quintana,H,,Goal
+1,2026-08-15,FC Andorra,Ceuta,84,4,0,Nacho Quintana,H,,Goal
+1,2026-08-15,FC Andorra,Ceuta,87,4,1,Jordi Escobar,A,,Goal
+1,2026-08-15,FC Andorra,Ceuta,93,5,1,Álex Calvo,H,,Goal
+1,2026-08-15,Mallorca,Real Valladolid,62,1,0,Pablo Torre,H,,Goal
+1,2026-08-15,Mallorca,Real Valladolid,72,2,0,Antonio Raíllo,H,,Goal
+1,2026-08-16,Eibar,Tenerife,7,0,1,Enric Gallego,A,,Goal
+1,2026-08-16,Eibar,Tenerife,35,1,1,Jon Bautista,H,,Goal
+1,2026-08-16,Eibar,Tenerife,44,1,2,Jesús Álvarez,A,,Goal
+1,2026-08-16,Eibar,Tenerife,74,1,3,Iván Chapela,A,,Goal
+1,2026-08-16,Burgos,Córdoba,11,0,1,Youssouf Diarra,A,,Goal
+1,2026-08-16,Burgos,Córdoba,24,1,1,Alex Fores,H,,Goal
+1,2026-08-16,Burgos,Córdoba,37,2,1,Javi Llabrés,H,,Goal
+1,2026-08-16,Burgos,Córdoba,50,2,2,Eder García,A,,Goal
+1,2026-08-16,Burgos,Córdoba,90,3,2,David González,H,,Goal
+1,2026-08-16,Girona,Leganés,48,0,1,Naim García,A,,Goal
+1,2026-08-16,Girona,Leganés,90,1,1,Abel Ruiz,H,,Goal
+1,2026-08-16,Las Palmas,Albacete,21,1,0,Jesé,H,,Goal
+1,2026-08-16,Las Palmas,Albacete,85,1,1,Victor San Bartolomé,A,,Goal
+1,2026-08-16,Las Palmas,Albacete,93,2,1,Sandro,H,,Goal
+2,2026-08-17,Almería,Eldense,15,1,0,Federico Bonini,H,,Goal
+2,2026-08-17,Almería,Eldense,47,2,0,Stefan Dzodic,H,,Goal
+2,2026-08-17,Almería,Eldense,50,3,0,Nicolás Melamed,H,,Goal
+2,2026-08-21,Córdoba,Girona,12,1,0,Víctor Sánchez,H,,Goal
+2,2026-08-21,Córdoba,Girona,37,2,0,Diego Bri,H,,Goal
+2,2026-08-21,Córdoba,Girona,85,2,1,Yáser Asprilla,A,,Goal
+2,2026-08-22,Real Oviedo,Leganés,19,0,1,Ismaël Gharbi,A,,Goal
+2,2026-08-22,Albacete,Real Sociedad II,6,0,1,Arkaitz Mariezkurrena,A,,Goal
+2,2026-08-22,Albacete,Real Sociedad II,47,0,2,Gorka Gorosabel,A,,Goal
+2,2026-08-22,Albacete,Real Sociedad II,80,1,2,Daniel Bernabeu,H,,Goal
+2,2026-08-22,Ceuta,Las Palmas,29,0,1,Taisei Miyashiro,A,,Goal
+2,2026-08-22,Ceuta,Las Palmas,69,0,2,Manu Fuster,A,,Goal
+2,2026-08-22,Eldense,Cádiz,49,1,0,Mariano Carmona,H,,Goal
+2,2026-08-22,Eldense,Cádiz,54,1,1,Ibon Sánchez,A,,Goal
+2,2026-08-22,Eldense,Cádiz,70,2,1,Guillermo Macho,H,,Goal
+2,2026-08-22,Eldense,Cádiz,74,2,2,Antonio Cordero,A,,Goal
+2,2026-08-23,Eibar,Real Valladolid,64,1,0,Álvaro Rodríguez Pérez,H,,Goal
+2,2026-08-23,Sporting Gijón,Burgos,6,1,0,Juan Otero,H,,Goal
+2,2026-08-23,Tenerife,Almería,32,1,0,Enric Gallego,H,,Goal
+3,2026-08-24,RC Celta Fortuna,FC Andorra,49,0,1,Hugo López,A,,Goal
+3,2026-08-24,RC Celta Fortuna,FC Andorra,52,0,2,Hugo López,A,,Goal
+3,2026-08-24,RC Celta Fortuna,FC Andorra,55,1,2,Bernard Sarppong Somuah,H,,Goal
+3,2026-08-24,RC Celta Fortuna,FC Andorra,87,2,2,Alvaro Marin,H,,Goal
+3,2026-08-24,RC Celta Fortuna,FC Andorra,97,3,2,Alvaro Marin,H,,Goal
+3,2026-08-24,RC Celta Fortuna,FC Andorra,101,4,2,Andrés Antañón,H,,Goal
+3,2026-08-24,Granada,Mallorca,20,1,0,Pedro Alemañ,H,,Goal
+3,2026-08-24,Granada,Mallorca,81,2,0,Arnau Puigmal,H,,Own Goal
+3,2026-08-28,Tenerife,Sporting Gijón,69,0,1,Alejo Sarco,A,,Goal
+3,2026-08-29,CD Sabadell,Almería,53,1,0,Nicholas Gioacchini,H,,Goal
+3,2026-08-29,Albacete,Real Oviedo,42,0,1,Pablo Sáenz,A,,Goal
+3,2026-08-29,Leganés,Eldense,90,1,0,Miguel Atienza,H,,Goal
+3,2026-08-29,Girona,Las Palmas,22,1,0,Jastin García,H,,Goal
+3,2026-08-29,Girona,Las Palmas,48,1,1,Iván Jaime,A,,Goal
+3,2026-08-29,Girona,Las Palmas,55,2,1,Fran Beltrán,H,,Goal
+3,2026-08-29,Girona,Las Palmas,60,3,1,Yáser Asprilla,H,,Goal
+3,2026-08-29,Girona,Las Palmas,72,4,1,Yáser Asprilla,H,,Goal
+3,2026-08-29,Girona,Las Palmas,85,4,2,Taisei Miyashiro,A,,Goal
+3,2026-08-29,Girona,Las Palmas,91,5,2,Izan González,H,,Goal
+3,2026-08-30,FC Andorra,Eibar,47,0,1,Aleix Garrido,A,,Goal
+3,2026-08-30,Cádiz,Real Valladolid,17,1,0,Urko Izeta,H,,Penalty - Scored
+3,2026-08-30,Cádiz,Real Valladolid,42,1,1,Luis Rodriguez,A,,Goal
+3,2026-08-30,Mallorca,Ceuta,20,1,0,Álex Sala,H,,Goal
+3,2026-08-30,Mallorca,Ceuta,50,2,0,Fuentes,H,,Goal
+3,2026-08-30,Mallorca,Ceuta,89,3,0,Adam Buksa,H,,Goal
+3,2026-08-30,Córdoba,Granada,2,1,0,Percan,H,,Goal
+3,2026-08-30,Córdoba,Granada,65,1,1,Bourama Dembelé,A,,Goal
+3,2026-08-30,Córdoba,Granada,89,1,2,Jorge Pascual Medina,A,,Goal
+3,2026-08-30,Córdoba,Granada,96,1,3,Alejandro Marqués,A,,Goal
+4,2026-08-31,Burgos,Real Sociedad II,13,1,0,Curro,H,,Penalty - Scored
+4,2026-08-31,Burgos,Real Sociedad II,38,1,1,Gorka Carrera,A,,Goal
+4,2026-08-31,Burgos,Real Sociedad II,57,2,1,Alex Fores,H,,Goal
+4,2026-08-31,Burgos,Real Sociedad II,63,2,2,Gorka Gorosabel,A,,Goal
+4,2026-08-31,RC Celta Fortuna,Castellón,9,0,1,Francisco Castillo,A,,Goal
+4,2026-08-31,RC Celta Fortuna,Castellón,48,0,2,Pablo Santiago,A,,Goal
+4,2026-08-31,RC Celta Fortuna,Castellón,79,1,2,Óscar Marcos,H,,Goal
+4,2026-09-05,Real Sociedad II,Tenerife,60,0,1,Fabricio,A,,Goal
+4,2026-09-05,Real Sociedad II,Tenerife,81,1,1,Javier Soroeta,H,,Goal
+4,2026-09-05,Sporting Gijón,Girona,27,0,1,Yáser Asprilla,A,,Goal
+4,2026-09-05,Sporting Gijón,Girona,76,0,2,Carles Pérez,A,,Goal
+4,2026-09-05,Ceuta,RC Celta Fortuna,43,0,1,Adrià Capdevila,A,,Goal
+4,2026-09-05,Ceuta,RC Celta Fortuna,93,0,2,Bernard Sarppong Somuah,A,,Goal
+4,2026-09-05,Real Valladolid,FC Andorra,12,1,0,Diego Alende,H,,Own Goal
+4,2026-09-06,Eibar,Granada,8,1,0,Iván Gil,H,,Goal
+4,2026-09-06,Eibar,Granada,44,2,0,Malcom Adu Ares,H,,Goal
+4,2026-09-06,Eibar,Granada,58,3,0,Jon Guruzeta,H,,Goal
+4,2026-09-06,Castellón,Albacete,56,1,0,Ousmane Camara,H,,Goal
+4,2026-09-06,Castellón,Albacete,62,2,0,Israel Suero,H,,Goal
+4,2026-09-06,Almería,Cádiz,13,1,0,Javi Muñoz,H,,Goal
+4,2026-09-06,Almería,Cádiz,25,1,1,Javier Castro,A,,Goal
+4,2026-09-06,Almería,Cádiz,36,2,1,Miguel de la Fuente,H,,Goal
+4,2026-09-06,Almería,Cádiz,44,3,1,Léo Baptistão,H,,Goal
+4,2026-09-06,Almería,Cádiz,93,3,2,Daijiro Chirino,A,,Own Goal
+5,2026-09-07,CD Sabadell,Córdoba,7,1,0,Nicholas Gioacchini,H,,Goal
+5,2026-09-07,CD Sabadell,Córdoba,11,2,0,Nicholas Gioacchini,H,,Goal
+5,2026-09-07,CD Sabadell,Córdoba,26,2,1,Cristian Carracedo,A,,Penalty - Scored
+5,2026-09-07,CD Sabadell,Córdoba,76,2,2,Enol Rodríguez,A,,Goal
+5,2026-09-07,CD Sabadell,Córdoba,89,3,2,Urri,H,,Penalty - Scored
+5,2026-09-11,Burgos,Ceuta,14,0,1,Carlos Hernández,A,,Goal
+5,2026-09-11,Burgos,Ceuta,20,1,1,Alberto Dadie,H,,Goal
+5,2026-09-11,Burgos,Ceuta,48,2,1,Jon Karrikaburu,H,,Goal
+5,2026-09-11,Burgos,Ceuta,81,3,1,Redru,H,,Own Goal
+5,2026-09-12,FC Andorra,Real Sociedad II,11,0,1,Daniel Díaz,A,,Goal
+5,2026-09-12,FC Andorra,Real Sociedad II,34,0,2,Lander Astiazarán,A,,Goal
+5,2026-09-12,FC Andorra,Real Sociedad II,41,0,3,Iñaki Rupérez,A,,Goal
+5,2026-09-12,FC Andorra,Real Sociedad II,70,1,3,Lautaro De León,H,,Goal
+5,2026-09-12,Cádiz,Las Palmas,60,0,1,Enrique Clemente,A,,Goal
+5,2026-09-12,Girona,Castellón,7,1,0,Holmes Zamorano,H,,Goal
+5,2026-09-12,Girona,Castellón,81,1,1,Agustín Sienra,A,,Goal
+5,2026-09-12,Girona,Castellón,86,1,2,Varo,A,,Goal
+5,2026-09-12,Granada,Albacete,50,1,0,Owen Emeka,H,,Goal
+5,2026-09-12,Granada,Albacete,81,1,1,Higinio Marín,A,,Penalty - Scored
+5,2026-09-12,Córdoba,Almería,52,0,1,Brian Cipenga,A,,Goal
+5,2026-09-12,Córdoba,Almería,70,0,2,Thalys,A,,Goal
+5,2026-09-13,Sporting Gijón,Eldense,76,0,1,Javier Martínez,A,,Goal
+5,2026-09-13,Real Valladolid,Real Oviedo,25,0,1,Carlos Domínguez,A,,Goal
+5,2026-09-13,Real Valladolid,Real Oviedo,53,0,2,Dani Calvo,A,,Goal
+5,2026-09-13,Real Valladolid,Real Oviedo,56,0,3,Pablo Sáenz,A,,Goal
+5,2026-09-13,Mallorca,CD Sabadell,10,1,0,Fuentes,H,,Goal
+5,2026-09-13,Mallorca,CD Sabadell,24,2,0,Fuentes,H,,Goal
+5,2026-09-13,Tenerife,Leganés,25,1,0,Enric Gallego,H,,Penalty - Scored
+5,2026-09-13,Tenerife,Leganés,74,2,0,Enric Gallego,H,,Goal
+6,2026-09-14,RC Celta Fortuna,Eibar,9,0,1,Jon Magunacelaya,A,,Goal
+6,2026-09-14,RC Celta Fortuna,Eibar,13,0,2,Malcom Adu Ares,A,,Goal
+6,2026-09-14,RC Celta Fortuna,Eibar,20,0,3,Jon Guruzeta,A,,Goal
+6,2026-09-14,RC Celta Fortuna,Eibar,43,0,4,Jon Guruzeta,A,,Goal
+6,2026-09-18,Albacete,Córdoba,1,1,0,Álex Rubio,H,,Goal
+6,2026-09-18,Albacete,Córdoba,57,1,1,Isma Ruiz,A,,Goal
+6,2026-09-18,Albacete,Córdoba,71,1,2,Percan,A,,Goal
+6,2026-09-19,Real Sociedad II,Mallorca,81,0,1,Fuentes,A,,Goal
+6,2026-09-19,FC Andorra,Sporting Gijón,7,0,1,Aimar Duñabeitia,A,,Goal
+6,2026-09-19,FC Andorra,Sporting Gijón,48,1,1,Jordi Cano,H,,Goal
+6,2026-09-19,FC Andorra,Sporting Gijón,66,1,2,Antonio Casas,A,,Goal
+6,2026-09-19,FC Andorra,Sporting Gijón,97,1,3,Nikita Iosifov,A,,Goal
+6,2026-09-19,Castellón,Tenerife,9,1,0,Diego Hernández Barriuso,H,,Goal
+6,2026-09-19,Castellón,Tenerife,24,2,0,Matías Orozco,H,,Goal
+6,2026-09-19,Castellón,Tenerife,29,3,0,Ousmane Camara,H,,Goal
+6,2026-09-19,Castellón,Tenerife,62,4,0,Pablo Santiago,H,,Goal
+6,2026-09-19,Castellón,Tenerife,77,5,0,Ousmane Camara,H,,Goal
+6,2026-09-19,Eldense,Eibar,29,0,1,Jon Magunacelaya,A,,Goal
+6,2026-09-19,Eldense,Eibar,63,0,2,Iván Gil,A,,Goal
+6,2026-09-19,Eldense,Eibar,76,1,2,Justin Smith,H,,Goal
+6,2026-09-19,Cádiz,Girona,35,0,1,Vladyslav Vanat,A,,Goal
+6,2026-09-19,Cádiz,Girona,44,0,2,Carles Pérez,A,,Goal
+6,2026-09-19,Cádiz,Girona,47,1,2,David López,H,,Own Goal
+6,2026-09-20,CD Sabadell,Real Oviedo,23,1,0,Gastón Valles,H,,Goal
+6,2026-09-20,CD Sabadell,Real Oviedo,44,2,0,Óscar Sanz,H,,Goal
+6,2026-09-20,CD Sabadell,Real Oviedo,67,2,1,Alberto Reina,A,,Goal
+6,2026-09-20,CD Sabadell,Real Oviedo,78,3,1,Ángel Baena,H,,Goal
+6,2026-09-20,Ceuta,Real Valladolid,53,0,1,Juan Latasa,A,,Goal
+6,2026-09-20,Ceuta,Real Valladolid,101,1,1,Carlos Hernández,H,,Goal
+6,2026-09-20,Almería,RC Celta Fortuna,6,1,0,Nicolás Melamed,H,,Goal
+6,2026-09-20,Almería,RC Celta Fortuna,18,2,0,Javi Muñoz,H,,Goal
+6,2026-09-20,Las Palmas,Burgos,37,1,0,Jesé,H,,Goal
+6,2026-09-20,Las Palmas,Burgos,58,1,1,Alex Fores,A,,Goal
+6,2026-09-20,Las Palmas,Burgos,94,1,2,David González,A,,Goal
+6,2026-09-20,Leganés,Granada,4,1,0,Naim García,H,,Goal
+6,2026-09-20,Leganés,Granada,7,2,0,Serge Patrick Njoh,H,,Goal
+6,2026-09-20,Leganés,Granada,16,2,1,Ignasi Miquel,A,,Own Goal
+6,2026-09-20,Leganés,Granada,52,2,2,Alejandro Marqués,A,,Goal
+6,2026-09-20,Leganés,Granada,90,3,2,Ismaël Gharbi,H,,Goal
+7,2026-09-25,Girona,Albacete,6,1,0,Abel Ruiz,H,,Goal
+7,2026-09-25,Girona,Albacete,43,2,0,Donny van de Beek,H,,Goal
+7,2026-09-26,Ceuta,Real Sociedad II,48,0,1,Kazunari Kita,A,,Goal
+7,2026-09-26,Ceuta,Real Sociedad II,67,1,1,Carlos Hernández,H,,Goal
+7,2026-09-26,Ceuta,Real Sociedad II,81,2,1,Carlos Hernández,H,,Goal
+7,2026-09-26,Ceuta,Real Sociedad II,99,3,1,Jordi Escobar,H,,Goal
+7,2026-09-26,Granada,FC Andorra,7,0,1,Jordi Cano,A,,Goal
+7,2026-09-26,Granada,FC Andorra,33,0,2,Marc Domenech,A,,Goal
+7,2026-09-26,Granada,FC Andorra,48,1,2,Manu Lama,H,,Goal
+7,2026-09-26,Granada,FC Andorra,50,1,3,Jordi Cano,A,,Goal
+7,2026-09-26,Granada,FC Andorra,78,2,3,Mario Jiménez Gambin,H,,Goal
+7,2026-09-26,RC Celta Fortuna,CD Sabadell,6,1,0,Alvaro Marin,H,,Goal
+7,2026-09-26,RC Celta Fortuna,CD Sabadell,23,1,1,Edgar González,A,,Goal
+7,2026-09-26,Tenerife,Cádiz,25,1,0,Enric Gallego,H,,Goal
+7,2026-09-26,Tenerife,Cádiz,74,1,1,Vladyslav Kopotun,A,,Goal
+7,2026-09-27,Real Valladolid,Córdoba,4,0,1,Miguel Rubio,A,,Own Goal
+7,2026-09-27,Real Valladolid,Córdoba,38,1,1,Adrián Arnun,H,,Goal
+7,2026-09-27,Real Valladolid,Córdoba,54,2,1,Víctor Fernández,H,,Goal
+7,2026-09-27,Real Valladolid,Córdoba,73,3,1,Victor Barberà,H,,Goal
+7,2026-09-27,Mallorca,Almería,35,0,1,Miguel de la Fuente,A,,Goal
+7,2026-09-27,Burgos,Eldense,45,1,0,David González,H,,Goal
+7,2026-09-27,Eibar,Las Palmas,6,1,0,Ander Madariaga,H,,Goal
+7,2026-09-27,Eibar,Las Palmas,9,2,0,Álvaro Rodríguez Pérez,H,,Goal
+7,2026-09-27,Eibar,Las Palmas,24,2,1,Valentín Pezzolesi,A,,Goal
+7,2026-09-27,Eibar,Las Palmas,62,3,1,Javier Martón,H,,Goal
+7,2026-09-27,Eibar,Las Palmas,85,3,2,Jefté,A,,Goal
+7,2026-09-27,Real Oviedo,Sporting Gijón,8,1,0,Chris Ramos,H,,Goal
+7,2026-09-27,Real Oviedo,Sporting Gijón,82,2,0,Enzo Pérez Miranda,H,,Goal
+8,2026-09-28,Leganés,Castellón,24,0,1,Israel Suero,A,,Goal
+8,2026-09-28,Leganés,Castellón,47,0,2,Adam Jakobsen,A,,Goal
+8,2026-10-02,Eldense,Real Oviedo,1,0,1,Alberto Reina,A,,Goal
+8,2026-10-02,Eldense,Real Oviedo,56,1,1,Roberto López,H,,Penalty - Scored
+8,2026-10-02,Eldense,Real Oviedo,68,2,1,Fidel,H,,Penalty - Scored
+8,2026-10-02,Eldense,Real Oviedo,90,3,1,Aingeru Olabarrieta,H,,Goal
+8,2026-10-02,Eldense,Real Oviedo,95,4,1,Jorge Rastrojo,H,,Goal
+8,2026-10-03,Albacete,Eibar,3,1,0,Roberto González,H,,Goal
+8,2026-10-03,Albacete,Eibar,48,1,1,Ander Madariaga,A,,Goal
+8,2026-10-03,Albacete,Eibar,66,1,2,Lluis López,A,,Own Goal
+8,2026-10-03,Albacete,Eibar,94,1,3,Pejiño,A,,Goal
+8,2026-10-03,Almería,Burgos,40,0,1,Jon Karrikaburu,A,,Goal
+8,2026-10-03,Almería,Burgos,77,1,1,Brian Cipenga,H,,Goal
+8,2026-10-03,Almería,Burgos,84,2,1,Miguel de la Fuente,H,,Goal
+8,2026-10-03,Cádiz,Leganés,6,1,0,Antonio Cordero,H,,Goal
+8,2026-10-03,Cádiz,Leganés,54,2,0,Vladyslav Kopotun,H,,Goal
+8,2026-10-03,Cádiz,Leganés,71,3,0,Antonio Cordero,H,,Goal
+8,2026-10-03,Cádiz,Leganés,83,4,0,Aimen Moueffek,H,,Goal
+8,2026-10-04,Real Sociedad II,Granada,28,1,0,Gorka Gorosabel,H,,Goal
+8,2026-10-04,Real Sociedad II,Granada,29,2,0,Gorka Carrera,H,,Goal
+8,2026-10-04,Real Sociedad II,Granada,63,2,1,José Arnaiz,A,,Penalty - Scored
+8,2026-10-04,Real Sociedad II,Granada,69,2,2,José Arnaiz,A,,Goal
+8,2026-10-04,Real Sociedad II,Granada,93,2,3,Jorge Pascual Medina,A,,Goal
+8,2026-10-04,Sporting Gijón,RC Celta Fortuna,8,0,1,Óscar Marcos,A,,Goal
+8,2026-10-04,Sporting Gijón,RC Celta Fortuna,33,1,1,Antonio Casas,H,,Goal
+8,2026-10-04,Sporting Gijón,RC Celta Fortuna,56,2,1,Antonio Casas,H,,Goal
+8,2026-10-04,Sporting Gijón,RC Celta Fortuna,59,3,1,Guillermo Rosas,H,,Goal
+8,2026-10-04,Sporting Gijón,RC Celta Fortuna,78,3,2,Aldrine Kibet,A,,Goal
+8,2026-10-04,Castellón,Ceuta,2,1,0,Israel Suero,H,,Goal
+8,2026-10-04,Castellón,Ceuta,53,1,1,Jordi Escobar,A,,Goal
+8,2026-10-04,Las Palmas,Real Valladolid,5,1,0,Valentín Pezzolesi,H,,Goal
+8,2026-10-04,Las Palmas,Real Valladolid,10,1,1,Juan Latasa,A,,Goal
+8,2026-10-04,Las Palmas,Real Valladolid,26,1,2,Julien Ponceau,A,,Goal
+8,2026-10-04,Las Palmas,Real Valladolid,54,2,2,Elias Romero,H,,Goal
+9,2026-10-05,Córdoba,Tenerife,3,1,0,Eder García,H,,Goal
+9,2026-10-05,Córdoba,Tenerife,17,1,1,Christian Gomis,A,,Goal
+9,2026-10-05,Córdoba,Tenerife,23,2,1,Percan,H,,Goal
+9,2026-10-05,Córdoba,Tenerife,68,2,2,Grant-Leon Ranos,A,,Goal
+9,2026-10-05,Córdoba,Tenerife,77,3,2,Isma Ruiz,H,,Goal
+9,2026-10-10,Ceuta,CD Sabadell,26,0,1,Ángel Baena,A,,Goal
+9,2026-10-10,Ceuta,CD Sabadell,50,1,1,Jordi Escobar,H,,Goal
+9,2026-10-10,Ceuta,CD Sabadell,80,1,2,Ángel Baena,A,,Goal
+9,2026-10-10,Eldense,Córdoba,11,0,1,Rubén González,A,,Goal
+9,2026-10-10,Eldense,Córdoba,62,1,1,Jorge Rastrojo,H,,Goal
+9,2026-10-10,Eldense,Córdoba,96,2,1,Fidel,H,,Penalty - Scored
+9,2026-10-10,RC Celta Fortuna,Real Sociedad II,12,1,0,Ángel Arcos,H,,Goal
+9,2026-10-10,RC Celta Fortuna,Real Sociedad II,33,2,0,Alvaro Marin,H,,Penalty - Scored
+9,2026-10-10,RC Celta Fortuna,Real Sociedad II,36,3,0,Alvaro Marin,H,,Goal
+9,2026-10-10,RC Celta Fortuna,Real Sociedad II,59,4,0,Aldrine Kibet,H,,Goal
+9,2026-10-10,RC Celta Fortuna,Real Sociedad II,87,4,1,Jon Balda,A,,Goal
+9,2026-10-11,FC Andorra,Castellón,13,1,0,Moró Sidibe,H,,Goal
+9,2026-10-11,Almería,Leganés,52,1,0,Miguel de la Fuente,H,,Goal
+9,2026-10-11,Almería,Leganés,57,2,0,Miguel de la Fuente,H,,Goal
+9,2026-10-11,Almería,Leganés,61,3,0,Daijiro Chirino,H,,Goal
+9,2026-10-11,Mallorca,Las Palmas,27,1,0,Pablo Torre,H,,Goal
+9,2026-10-11,Mallorca,Las Palmas,53,2,0,Álex Sala,H,,Goal
+9,2026-10-11,Mallorca,Las Palmas,73,2,1,Iván Jaime,A,,Goal
+9,2026-10-11,Mallorca,Las Palmas,82,3,1,Fuentes,H,,Goal
+9,2026-10-11,Cádiz,Sporting Gijón,87,0,1,Pablo García,A,,Goal
+10,2026-10-12,Real Valladolid,Albacete,14,1,0,Julien Ponceau,H,,Goal
+10,2026-10-12,Real Valladolid,Albacete,22,2,0,David Torres,H,,Goal
+10,2026-10-12,Real Valladolid,Albacete,31,3,0,Adrián Arnun,H,,Goal
+10,2026-10-12,Real Valladolid,Albacete,36,4,0,Juan Latasa,H,,Goal
+10,2026-10-12,Real Valladolid,Albacete,54,5,0,Adrián Arnun,H,,Goal
+10,2026-10-12,Burgos,Granada,25,0,1,Pedro Alemañ,A,,Goal
+10,2026-10-12,Real Oviedo,Eibar,3,1,0,Mikel Goti,H,,Goal
+10,2026-10-12,Real Oviedo,Eibar,45,2,0,Carlos Domínguez,H,,Goal
+10,2026-10-12,Real Oviedo,Eibar,74,2,1,Iván Gil,A,,Goal
+10,2026-10-12,Real Oviedo,Eibar,85,3,1,Carlos Domínguez,H,,Goal
+10,2026-10-12,Tenerife,Girona,4,0,1,Yáser Asprilla,A,,Goal
+10,2026-10-12,Tenerife,Girona,26,1,1,Enric Gallego,H,,Goal
+10,2026-10-16,Leganés,Córdoba,83,0,1,Eder García,A,,Goal
+10,2026-10-17,Real Sociedad II,Almería,23,0,1,Brian Cipenga,A,,Goal
+10,2026-10-17,Real Sociedad II,Almería,38,0,2,Miguel de la Fuente,A,,Goal
+10,2026-10-17,Real Sociedad II,Almería,54,0,3,Sergio Arribas,A,,Penalty - Scored
+10,2026-10-17,Real Sociedad II,Almería,58,1,3,Lander Astiazarán,H,,Goal
+10,2026-10-17,Real Sociedad II,Almería,95,2,3,Arkaitz Mariezkurrena,H,,Goal
+10,2026-10-17,Real Sociedad II,Almería,96,2,4,Iñaki Rupérez,A,,Own Goal
+10,2026-10-17,Eibar,Mallorca,52,0,1,Fuentes,A,,Goal
+10,2026-10-17,Eibar,Mallorca,94,1,1,Iván Gil,H,,Penalty - Scored
+10,2026-10-17,Sporting Gijón,Albacete,17,1,0,Alejo Sarco,H,,Goal
+10,2026-10-17,Sporting Gijón,Albacete,86,1,1,Jesús Vallejo,A,,Goal
+10,2026-10-17,Sporting Gijón,Albacete,95,2,1,César Gelabert,H,,Goal
+10,2026-10-17,Las Palmas,Castellón,18,0,1,Israel Suero,A,,Goal
+10,2026-10-17,Las Palmas,Castellón,22,0,2,Agustín Sienra,A,,Goal
+10,2026-10-17,Las Palmas,Castellón,54,0,3,Pablo Santiago,A,,Goal
+10,2026-10-18,Ceuta,Real Oviedo,23,0,1,Samu Rodríguez,A,,Goal
+10,2026-10-18,Ceuta,Real Oviedo,61,0,2,Carlos Domínguez,A,,Goal
+10,2026-10-18,Ceuta,Real Oviedo,83,1,2,Alejandro Camacho,H,,Goal
+10,2026-10-18,Granada,Cádiz,50,1,0,Gerard Gumbau,H,,Goal
+10,2026-10-18,Granada,Cádiz,67,2,0,Jorge Pascual Medina,H,,Goal
+10,2026-10-18,Girona,FC Andorra,5,1,0,Bryan Gil,H,,Goal
+10,2026-10-18,Girona,FC Andorra,31,2,0,Vladyslav Vanat,H,,Goal
+10,2026-10-18,Real Valladolid,Eldense,23,1,0,Adrián Arnun,H,,Goal
+10,2026-10-18,Real Valladolid,Eldense,41,1,1,Jorge Rastrojo,A,,Goal
+10,2026-10-18,Real Valladolid,Eldense,46,1,2,Aingeru Olabarrieta,A,,Goal
+10,2026-10-18,Real Valladolid,Eldense,83,2,2,Victor Barberà,H,,Goal
+10,2026-10-18,Real Valladolid,Eldense,95,2,3,Mariano Carmona,A,,Goal
+10,2026-10-18,Burgos,CD Sabadell,63,1,0,Curro,H,,Penalty - Scored
+11,2026-10-19,RC Celta Fortuna,Tenerife,28,1,0,Alvaro Marin,H,,Goal
+11,2026-10-19,RC Celta Fortuna,Tenerife,50,1,1,Nacho Gil,A,,Goal
+11,2026-10-23,Granada,Real Valladolid,14,1,0,Sergio Rodelas,H,,Goal
+11,2026-10-23,Granada,Real Valladolid,57,1,1,Iván Garriel,A,,Goal
+11,2026-10-23,Granada,Real Valladolid,67,2,1,Jorge Pascual Medina,H,,Goal
+11,2026-10-24,Córdoba,Eibar,50,1,0,Eder García,H,,Goal
+11,2026-10-24,Córdoba,Eibar,56,2,0,Percan,H,,Goal
+11,2026-10-24,Leganés,Mallorca,34,0,1,Zito Luvumbo,A,,Goal
+11,2026-10-24,Leganés,Mallorca,57,1,1,Álex Millán,H,,Goal
+11,2026-10-24,Girona,RC Celta Fortuna,17,1,0,Vladyslav Vanat,H,,Goal
+11,2026-10-24,Girona,RC Celta Fortuna,20,2,0,Unai Hernandez,H,,Goal
+11,2026-10-24,Girona,RC Celta Fortuna,29,3,0,Vladyslav Vanat,H,,Penalty - Scored
+11,2026-10-24,Girona,RC Celta Fortuna,38,4,0,Carles Pérez,H,,Goal
+11,2026-10-24,Girona,RC Celta Fortuna,55,5,0,Vladyslav Vanat,H,,Goal
+11,2026-10-24,Girona,RC Celta Fortuna,59,5,1,Óscar Marcos,A,,Goal
+11,2026-10-24,Las Palmas,Real Sociedad II,8,1,0,Jesé,H,,Goal
+11,2026-10-24,Almería,Real Oviedo,16,1,0,Sergio Arribas,H,,Goal
+11,2026-10-24,Almería,Real Oviedo,27,2,0,Miguel de la Fuente,H,,Goal
+11,2026-10-24,Almería,Real Oviedo,87,2,1,Jacobo González,A,,Goal
+11,2026-10-24,Almería,Real Oviedo,90,2,2,Jorge Pulido,A,,Own Goal
+11,2026-10-25,CD Sabadell,Tenerife,47,1,0,Óscar Sanz,H,,Goal
+11,2026-10-25,CD Sabadell,Tenerife,55,1,1,Enric Gallego,A,,Goal
+11,2026-10-25,Albacete,Eldense,20,1,0,Victor San Bartolomé,H,,Goal
+11,2026-10-25,Albacete,Eldense,45,2,0,Higinio Marín,H,,Goal
+11,2026-10-25,Cádiz,Ceuta,46,0,1,Yann Bodiger,A,,Penalty - Scored
+11,2026-10-25,Cádiz,Ceuta,51,1,1,Ibon Sánchez,H,,Goal
+11,2026-10-25,Cádiz,Ceuta,71,2,1,Antonio Cordero,H,,Penalty - Scored
+11,2026-10-25,Cádiz,Ceuta,95,3,1,Borja Vázquez,H,,Goal
+11,2026-10-25,Castellón,Sporting Gijón,3,1,0,Adam Jakobsen,H,,Goal
+11,2026-10-25,Castellón,Sporting Gijón,26,2,0,Israel Suero,H,,Goal
+11,2026-10-25,Castellón,Sporting Gijón,52,3,0,Adam Jakobsen,H,,Goal
+11,2026-10-25,Castellón,Sporting Gijón,87,4,0,Varo,H,,Goal
+12,2026-10-26,FC Andorra,Burgos,10,0,1,Jon Karrikaburu,A,,Goal
+12,2026-10-26,FC Andorra,Burgos,14,1,1,Lautaro De León,H,,Goal
+12,2026-10-26,FC Andorra,Burgos,17,1,2,Oier Luengo,A,,Goal
+12,2026-10-26,FC Andorra,Burgos,28,1,3,Curro,A,,Penalty - Scored
+12,2026-10-26,FC Andorra,Burgos,43,2,3,Jordi Cano,H,,Goal
+12,2026-10-31,Real Sociedad II,Girona,86,1,0,Lander Astiazarán,H,,Goal
+12,2026-10-31,Eibar,Almería,18,0,1,Quim Junyent,A,,Goal
+12,2026-10-31,Eibar,Almería,87,1,1,Pejiño,H,,Goal
+12,2026-10-31,RC Celta Fortuna,Córdoba,24,1,0,Aldrine Kibet,H,,Goal
+12,2026-10-31,RC Celta Fortuna,Córdoba,27,1,1,Diego Bri,A,,Goal
+12,2026-10-31,RC Celta Fortuna,Córdoba,56,2,1,Alvaro Marin,H,,Goal
+12,2026-10-31,RC Celta Fortuna,Córdoba,72,2,2,Víctor Sánchez,A,,Goal
+12,2026-10-31,Albacete,CD Sabadell,10,1,0,Óscar Sanz,H,,Own Goal
+12,2026-10-31,Albacete,CD Sabadell,38,2,0,Diego Fuoli,H,,Own Goal
+12,2026-10-31,Albacete,CD Sabadell,81,2,1,Eneko Aguilar,A,,Goal
+12,2026-11-01,Eldense,Granada,60,0,1,Rubén Alcaraz,A,,Goal
+12,2026-11-01,Eldense,Granada,91,0,2,Owen Emeka,A,,Goal
+12,2026-11-01,Ceuta,Sporting Gijón,29,0,1,Alejo Sarco,A,,Goal
+12,2026-11-01,Ceuta,Sporting Gijón,67,0,2,Guillermo Rosas,A,,Goal
+12,2026-11-01,Burgos,Castellón,2,0,1,Israel Suero,A,,Goal
+12,2026-11-01,Burgos,Castellón,46,1,1,Oier Luengo,H,,Goal
+13,2026-11-02,Tenerife,FC Andorra,3,1,0,Christian Gomis,H,,Goal
+13,2026-11-02,Tenerife,FC Andorra,39,2,0,Enric Gallego,H,,Penalty - Scored
+13,2026-11-02,Tenerife,FC Andorra,83,2,1,Lautaro De León,A,,Penalty - Scored
+13,2026-11-02,Tenerife,FC Andorra,88,2,2,Stefan Golubović,A,,Goal
+13,2026-11-02,Real Oviedo,Las Palmas,21,0,1,Manu Fuster,A,,Goal
+13,2026-11-02,Real Oviedo,Las Palmas,26,0,2,Jesé,A,,Penalty - Scored
+13,2026-11-02,Real Oviedo,Las Palmas,54,0,3,Taisei Miyashiro,A,,Goal
+13,2026-11-02,Real Oviedo,Las Palmas,62,1,3,Carlos Domínguez,H,,Goal
+13,2026-11-02,Real Oviedo,Las Palmas,80,2,3,Mikel Goti,H,,Goal
+13,2026-11-02,Real Valladolid,Leganés,6,1,0,Miguel Rubio,H,,Goal
+13,2026-11-02,Real Valladolid,Leganés,21,1,1,Álex Millán,A,,Goal
+13,2026-11-02,Real Valladolid,Leganés,24,2,1,Miguel Rubio,H,,Goal
+13,2026-11-02,Real Valladolid,Leganés,30,3,1,Adrián Arnun,H,,Goal
+13,2026-11-02,Real Valladolid,Leganés,54,4,1,Tai Abed,H,,Goal
+13,2026-11-02,Real Valladolid,Leganés,68,4,2,Álvaro Morata,A,,Goal
+13,2026-11-02,Real Valladolid,Leganés,91,4,3,Álvaro Morata,A,,Goal
+13,2026-11-02,Mallorca,Cádiz,50,0,1,Antonio Cordero,A,,Goal
+13,2026-11-02,Mallorca,Cádiz,63,1,1,Pablo Torre,H,,Goal
+13,2026-11-02,Mallorca,Cádiz,89,2,1,Fuentes,H,,Goal
+13,2026-11-07,Burgos,RC Celta Fortuna,12,0,1,Alvaro Marin,A,,Goal
+13,2026-11-07,Burgos,RC Celta Fortuna,68,1,1,Curro,H,,Goal
+13,2026-11-07,Burgos,RC Celta Fortuna,86,2,1,Alex Fores,H,,Goal
+13,2026-11-07,Cádiz,Real Oviedo,22,0,1,Estanis Pedrola,A,,Goal
+13,2026-11-07,Cádiz,Real Oviedo,38,0,2,Ilyas Chaira,A,,Goal
+13,2026-11-07,Cádiz,Real Oviedo,83,1,2,Urko Izeta,H,,Goal
+13,2026-11-07,Córdoba,Ceuta,23,1,0,Anuar,H,,Own Goal
+13,2026-11-07,Córdoba,Ceuta,25,2,0,Percan,H,,Goal
+13,2026-11-07,Córdoba,Ceuta,48,3,0,Percan,H,,Goal
+13,2026-11-07,Leganés,Albacete,20,0,1,Antonio Pacheco Ruiz,A,,Goal
+13,2026-11-07,Leganés,Albacete,48,0,2,Álex Rubio,A,,Goal
+13,2026-11-07,Leganés,Albacete,59,0,3,Higinio Marín,A,,Penalty - Scored
+13,2026-11-07,Leganés,Albacete,68,1,3,Álvaro Morata,H,,Goal
+13,2026-11-08,Girona,Almería,67,0,1,Miguel de la Fuente,A,,Goal
+13,2026-11-08,Sporting Gijón,Real Valladolid,4,0,1,Julien Ponceau,A,,Goal
+13,2026-11-08,Sporting Gijón,Real Valladolid,39,0,2,Tai Abed,A,,Goal
+13,2026-11-08,Sporting Gijón,Real Valladolid,83,1,2,Guillermo Rosas,H,,Goal
+14,2026-11-09,Las Palmas,Eldense,95,1,0,Álex Suárez,H,,Goal
+14,2026-11-09,Las Palmas,Eldense,98,2,0,Jefté,H,,Goal
+14,2026-11-13,Leganés,Burgos,17,1,0,Dani Rodríguez,H,,Penalty - Scored
+14,2026-11-13,Leganés,Burgos,27,2,0,Oier Luengo,H,,Own Goal
+14,2026-11-13,Leganés,Burgos,30,3,0,Álex Millán,H,,Goal
+14,2026-11-13,Leganés,Burgos,94,3,1,Irian Ribas,A,,Goal
+14,2026-11-14,Real Valladolid,Castellón,67,0,1,Adam Jakobsen,A,,Goal
+14,2026-11-14,Real Sociedad II,Sporting Gijón,7,0,1,Àlex Corredera,A,,Penalty - Scored
+14,2026-11-14,Real Sociedad II,Sporting Gijón,47,1,1,Alex Lebarbier,H,,Goal
+14,2026-11-14,Real Sociedad II,Sporting Gijón,56,2,1,Daniel Díaz,H,,Goal
+14,2026-11-14,Real Sociedad II,Sporting Gijón,57,2,2,Aimar Duñabeitia,A,,Goal
+14,2026-11-14,Almería,FC Andorra,26,1,0,Sergio Arribas,H,,Penalty - Scored
+14,2026-11-14,Almería,FC Andorra,39,2,0,Miguel de la Fuente,H,,Goal
+14,2026-11-14,Almería,FC Andorra,66,2,1,Hugo López,A,,Penalty - Scored
+14,2026-11-14,Mallorca,Córdoba,3,0,1,Adnane Ghailan,A,,Goal
+14,2026-11-14,Mallorca,Córdoba,52,0,2,Salim El Jebari,A,,Goal
+14,2026-11-14,Mallorca,Córdoba,63,1,2,Sergi Darder,H,,Goal
+14,2026-11-14,Mallorca,Córdoba,75,1,3,Adnane Ghailan,A,,Goal
+14,2026-11-14,Mallorca,Córdoba,83,2,3,Adam Buksa,H,,Goal
+14,2026-11-14,Mallorca,Córdoba,94,3,3,Sergi Darder,H,,Goal
+14,2026-11-14,Real Oviedo,Girona,47,1,0,Alberto Reina,H,,Goal
+14,2026-11-14,Real Oviedo,Girona,59,1,1,Abel Ruiz,A,,Goal
+14,2026-11-14,Real Oviedo,Girona,64,1,2,Oleksandr Pishchur,A,,Goal
+14,2026-11-15,Tenerife,Ceuta,40,1,0,Nacho Gil,H,,Goal
+14,2026-11-15,Tenerife,Ceuta,86,2,0,Neal Viereck,H,,Goal
+14,2026-11-15,Granada,Las Palmas,54,1,0,Jorge Pascual Medina,H,,Goal
+14,2026-11-15,Eibar,Cádiz,62,1,0,Jon Guruzeta,H,,Goal
+14,2026-11-15,Eibar,Cádiz,75,1,1,Borja Vázquez,A,,Goal
+14,2026-11-15,Eldense,CD Sabadell,11,1,0,Mariano Carmona,H,,Goal
+14,2026-11-15,Eldense,CD Sabadell,49,2,0,Jesus Clemente,H,,Goal
+15,2026-11-16,Albacete,RC Celta Fortuna,10,1,0,Anxo Rodríguez,H,,Own Goal
+15,2026-11-20,FC Andorra,Leganés,31,1,0,Thomas Carrique,H,,Goal
+15,2026-11-20,FC Andorra,Leganés,37,1,1,Álex Millán,A,,Goal
+15,2026-11-20,FC Andorra,Leganés,44,1,2,Álvaro Morata,A,,Goal
+15,2026-11-20,FC Andorra,Leganés,83,1,3,Naim García,A,,Goal
+15,2026-11-21,CD Sabadell,Granada,43,0,1,Pedro Alemañ,A,,Goal
+15,2026-11-21,CD Sabadell,Granada,78,1,1,Alain Ribeiro,H,,Goal
+15,2026-11-21,Real Sociedad II,Cádiz,41,0,1,Antonio Cordero,A,,Goal
+15,2026-11-21,Real Sociedad II,Cádiz,83,0,2,Urko Izeta,A,,Goal
+15,2026-11-21,Real Sociedad II,Cádiz,89,0,3,Borja Vázquez,A,,Goal
+15,2026-11-21,Castellón,Eldense,39,1,0,Agustín Sienra,H,,Goal
+15,2026-11-21,Castellón,Eldense,87,2,0,Álvaro Martín,H,,Goal
+15,2026-11-22,Córdoba,Real Oviedo,13,1,0,Daniel Budesca,H,,Goal
+15,2026-11-22,Córdoba,Real Oviedo,59,2,0,Diego Bri,H,,Goal
+15,2026-11-22,Córdoba,Real Oviedo,90,3,0,Kevin Villodres,H,,Penalty - Scored
+15,2026-11-22,Sporting Gijón,Las Palmas,35,0,1,Enzo Loiodice,A,,Goal
+15,2026-11-22,Sporting Gijón,Las Palmas,81,0,2,Taisei Miyashiro,A,,Goal
+15,2026-11-22,Girona,Eibar,36,1,0,Vladyslav Vanat,H,,Goal
+15,2026-11-22,Girona,Eibar,44,1,1,Ander Madariaga,A,,Penalty - Scored
+15,2026-11-22,Girona,Eibar,59,2,1,Unai Hernandez,H,,Goal
+15,2026-11-22,RC Celta Fortuna,Real Valladolid,53,1,0,Daniel Pérez,H,,Own Goal
+15,2026-11-22,RC Celta Fortuna,Real Valladolid,90,1,1,Victor Barberà,A,,Goal
+15,2026-11-22,Burgos,Albacete,66,1,0,Carlos Neva,H,,Own Goal
+16,2026-11-23,Ceuta,Almería,14,0,1,Sergio Arribas,A,,Goal
+16,2026-11-23,Ceuta,Almería,29,0,2,Sergio Arribas,A,,Goal
+16,2026-11-23,Ceuta,Almería,32,1,2,Cedric Teguia,H,,Goal
+16,2026-11-23,Ceuta,Almería,47,2,2,Yann Bodiger,H,,Penalty - Scored
+16,2026-11-23,Ceuta,Almería,72,2,3,Chumi,A,,Goal
+16,2026-11-28,Las Palmas,FC Andorra,7,0,1,Moró Sidibe,A,,Goal
+16,2026-11-28,Las Palmas,FC Andorra,48,1,1,Manu Fuster,H,,Goal
+16,2026-11-28,Las Palmas,FC Andorra,63,2,1,Valentín Pezzolesi,H,,Goal
+16,2026-11-28,Las Palmas,FC Andorra,74,3,1,Jefté,H,,Goal
+16,2026-11-28,Las Palmas,FC Andorra,80,4,1,Taisei Miyashiro,H,,Goal
+16,2026-11-28,Albacete,Tenerife,12,1,0,Víctor Valverde Da Silva,H,,Goal
+16,2026-11-28,Albacete,Tenerife,52,2,0,Roberto González,H,,Goal
+16,2026-11-28,Albacete,Tenerife,62,3,0,Roberto González,H,,Goal
+16,2026-11-28,Albacete,Tenerife,70,4,0,Álex Rubio,H,,Goal
+16,2026-11-28,Eldense,Girona,2,0,1,Vladyslav Vanat,A,,Goal
+16,2026-11-28,Eldense,Girona,9,1,1,Roberto López,H,,Goal
+16,2026-11-28,Eldense,Girona,36,2,1,Roberto López,H,,Goal
+16,2026-11-28,Eldense,Girona,47,3,1,Manuel Nieto,H,,Goal
+16,2026-11-28,Eldense,Girona,87,3,2,Álex Moreno,A,,Goal
+16,2026-11-28,Eibar,Burgos,7,1,0,Jon Guruzeta,H,,Goal
+16,2026-11-28,Eibar,Burgos,38,2,0,Jon Magunacelaya,H,,Goal
+16,2026-11-28,Eibar,Burgos,52,3,0,Javier Martón,H,,Goal
+16,2026-11-28,Real Valladolid,Real Sociedad II,7,0,1,Javier Soroeta,A,,Goal
+16,2026-11-28,Real Valladolid,Real Sociedad II,26,1,1,Victor Barberà,H,,Penalty - Scored
+16,2026-11-28,Real Valladolid,Real Sociedad II,46,2,1,Víctor Fernández,H,,Penalty - Scored
+16,2026-11-28,Real Valladolid,Real Sociedad II,63,3,1,Víctor Fernández,H,,Goal
+16,2026-11-29,Granada,Ceuta,7,1,0,Jorge Pascual Medina,H,,Goal
+16,2026-11-29,Granada,Ceuta,60,2,0,Gerard Gumbau,H,,Penalty - Scored
+16,2026-11-29,Granada,Ceuta,68,2,1,Diego Pampín,A,,Own Goal
+16,2026-11-29,Granada,Ceuta,97,3,1,José Arnaiz,H,,Penalty - Scored
+16,2026-11-29,Cádiz,Córdoba,22,1,0,García Pascual,H,,Goal
+16,2026-11-29,Cádiz,Córdoba,49,1,1,Adnane Ghailan,A,,Goal
+16,2026-11-29,Cádiz,Córdoba,51,1,2,Diego Bri,A,,Goal
+16,2026-11-29,Cádiz,Córdoba,67,1,3,Rubén González,A,,Goal
+16,2026-11-29,Almería,Sporting Gijón,30,1,0,Quim Junyent,H,,Goal
+17,2026-11-30,Real Oviedo,RC Celta Fortuna,22,1,0,Alexandru Mihai Isfan,H,,Goal
+17,2026-11-30,Real Oviedo,RC Celta Fortuna,67,2,0,Alexandru Mihai Isfan,H,,Goal
+17,2026-11-30,Real Oviedo,RC Celta Fortuna,75,2,1,Alvaro Marin,A,,Penalty - Scored
+17,2026-11-30,Real Oviedo,RC Celta Fortuna,89,2,2,Alexis Olmedo,A,,Goal
+17,2026-12-05,Real Sociedad II,Leganés,20,1,0,Javier Soroeta,H,,Goal
+17,2026-12-05,Real Sociedad II,Leganés,41,2,0,Gorka Carrera,H,,Goal
+17,2026-12-05,FC Andorra,Real Oviedo,23,1,0,Hugo López,H,,Goal
+17,2026-12-05,Tenerife,Eldense,5,1,0,Enric Gallego,H,,Goal
+17,2026-12-05,Tenerife,Eldense,17,1,1,Roberto López,A,,Penalty - Scored
+17,2026-12-06,RC Celta Fortuna,Mallorca,65,0,1,Martin Valjent,A,,Goal
+17,2026-12-06,Castellón,Almería,67,1,0,Antonio Gala,H,,Goal
+17,2026-12-06,Castellón,Almería,75,2,0,Ousmane Camara,H,,Goal
+17,2026-12-06,Girona,Real Valladolid,50,1,0,Donny van de Beek,H,,Goal
+17,2026-12-06,Girona,Real Valladolid,88,2,0,Portu,H,,Goal
+18,2026-12-07,Burgos,Cádiz,5,0,1,Borja Vázquez,A,,Goal
+18,2026-12-07,Burgos,Cádiz,27,1,1,Alberto Dadie,H,,Goal
+18,2026-12-07,Burgos,Cádiz,29,1,2,Urko Izeta,A,,Goal
+18,2026-12-07,Burgos,Cádiz,59,2,2,Alex Fores,H,,Goal
+18,2026-12-07,Burgos,Cádiz,61,3,2,Pablo Galdames,H,,Goal
+18,2026-12-07,Burgos,Cádiz,78,3,3,García Pascual,A,,Goal
+18,2026-12-07,Burgos,Cádiz,95,4,3,Jon Karrikaburu,H,,Goal
+18,2026-12-07,Córdoba,Las Palmas,54,1,0,Percan,H,,Goal
+18,2026-12-07,Córdoba,Las Palmas,64,2,0,Percan,H,,Goal
+18,2026-12-07,Córdoba,Las Palmas,66,2,1,Ale García,A,,Goal
+18,2026-12-07,Córdoba,Las Palmas,69,3,1,Kevin Villodres,H,,Goal
+18,2026-12-07,Córdoba,Las Palmas,98,4,1,Cristian Carracedo,H,,Goal
+18,2026-12-09,Castellón,Eibar,6,1,0,Israel Suero,H,,Goal
+18,2026-12-09,Castellón,Eibar,24,2,0,Antonio Gala,H,,Goal
+18,2026-12-09,FC Andorra,Mallorca,30,1,0,Hugo López,H,,Goal
+18,2026-12-09,Granada,Tenerife,10,0,1,Anes Krdzalic,A,,Goal
+18,2026-12-09,Granada,Tenerife,86,0,2,Fabricio,A,,Goal
+18,2026-12-11,Almería,Albacete,6,0,1,Ortu,A,,Goal
+18,2026-12-11,Almería,Albacete,20,1,1,Guilherme Borges Guedes,H,,Goal
+18,2026-12-11,Almería,Albacete,48,2,1,Daijiro Chirino,H,,Goal
+18,2026-12-11,Almería,Albacete,62,2,2,Agus Medina,A,,Penalty - Scored
+18,2026-12-11,Almería,Albacete,64,3,2,Jon Morcillo,H,,Goal
+18,2026-12-11,Almería,Albacete,83,3,3,Pepe Sanchez,A,,Goal
+18,2026-12-12,Leganés,Ceuta,21,0,1,Anuar,A,,Goal
+18,2026-12-12,Leganés,Ceuta,42,1,1,Álex Sancris,H,,Goal
+18,2026-12-12,Leganés,Ceuta,48,2,1,Álex Sancris,H,,Goal
+18,2026-12-12,Leganés,Ceuta,51,2,2,Kuki Zalazar,A,,Goal
+18,2026-12-12,Leganés,Ceuta,67,3,2,Ignasi Miquel,H,,Goal
+18,2026-12-12,Leganés,Ceuta,90,3,3,Alejandro Camacho,A,,Goal
+18,2026-12-12,Cádiz,CD Sabadell,11,1,0,Ibon Sánchez,H,,Goal
+18,2026-12-12,Cádiz,CD Sabadell,38,2,0,Antonio Cordero,H,,Penalty - Scored
+18,2026-12-12,Cádiz,CD Sabadell,54,2,1,Alain Ribeiro,A,,Goal
+18,2026-12-12,Cádiz,CD Sabadell,57,2,2,Miquel Codina,A,,Goal
+18,2026-12-12,Real Oviedo,Real Sociedad II,43,1,0,Carlos Fernández,H,,Goal
+18,2026-12-12,Real Oviedo,Real Sociedad II,81,2,0,Ilyas Chaira,H,,Goal
+18,2026-12-12,Real Oviedo,Real Sociedad II,89,2,1,Arkaitz Mariezkurrena,A,,Goal
+18,2026-12-12,Las Palmas,RC Celta Fortuna,86,0,1,Ángel Arcos,A,,Goal
+18,2026-12-12,Las Palmas,RC Celta Fortuna,90,1,1,Jefté,H,,Goal
+18,2026-12-13,Córdoba,Castellón,43,1,0,Percan,H,,Goal
+18,2026-12-13,Córdoba,Castellón,47,1,1,Juanjo,A,,Goal
+18,2026-12-13,Córdoba,Castellón,52,1,2,Israel Suero,A,,Penalty - Scored
+18,2026-12-13,Córdoba,Castellón,71,1,3,Adam Jakobsen,A,,Goal
+18,2026-12-13,Córdoba,Castellón,86,1,4,Ousmane Camara,A,,Goal
+18,2026-12-13,Mallorca,Burgos,22,1,0,John Donald,H,,Goal
+18,2026-12-13,Real Valladolid,Tenerife,22,1,0,Adrián Arnun,H,,Goal
+18,2026-12-13,Real Valladolid,Tenerife,42,2,0,Adrián Arnun,H,,Goal
+18,2026-12-13,Real Valladolid,Tenerife,59,2,1,Christian Gomis,A,,Penalty - Scored
+19,2026-12-14,Eldense,FC Andorra,10,1,0,Marcos Bustillo,H,,Goal
+19,2026-12-14,Eldense,FC Andorra,20,1,1,Hugo López,A,,Goal
+19,2026-12-14,Eldense,FC Andorra,47,1,2,Moró Sidibe,A,,Goal
+19,2026-12-19,CD Sabadell,Las Palmas,55,0,1,Manu Fuster,A,,Goal
+19,2026-12-19,CD Sabadell,Las Palmas,80,1,1,Urri,H,,Goal
+19,2026-12-19,CD Sabadell,Las Palmas,85,2,1,Nikolai Óbolo,H,,Goal
+19,2026-12-19,Ceuta,Eibar,23,0,1,Jon Magunacelaya,A,,Goal
+19,2026-12-19,Ceuta,Eibar,65,0,2,Javier Martón,A,,Goal
+19,2026-12-19,Burgos,Girona,35,0,1,Yáser Asprilla,A,,Goal
+19,2026-12-19,Burgos,Girona,61,1,1,Javi Llabrés,H,,Goal
+19,2026-12-19,Burgos,Girona,66,2,1,Curro,H,,Goal
+19,2026-12-19,Burgos,Girona,83,3,1,Santiago Lencina,H,,Goal
+19,2026-12-19,Real Sociedad II,Córdoba,7,1,0,Alex Marchal,H,,Goal
+19,2026-12-19,Real Sociedad II,Córdoba,22,1,1,Eder García,A,,Goal
+19,2026-12-19,Real Sociedad II,Córdoba,39,1,2,Percan,A,,Goal
+19,2026-12-19,Real Sociedad II,Córdoba,82,2,2,Arkaitz Mariezkurrena,H,,Goal
+19,2026-12-19,Almería,Real Valladolid,7,0,1,Adrián Arnun,A,,Goal
+19,2026-12-19,Almería,Real Valladolid,9,0,2,Adrián Arnun,A,,Goal
+19,2026-12-19,Almería,Real Valladolid,17,0,3,Adrián Arnun,A,,Goal
+19,2026-12-19,Almería,Real Valladolid,78,1,3,Sergio Arribas,H,,Penalty - Scored

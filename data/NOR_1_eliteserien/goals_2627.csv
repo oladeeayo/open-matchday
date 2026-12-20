@@ -1,0 +1,825 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-03-14,Hamarkameratene,Viking FK,36,1,0,Henrik Udahl,H,,Goal
+1,2026-03-14,Hamarkameratene,Viking FK,38,2,0,Loris Mettler,H,,Goal
+1,2026-03-14,Hamarkameratene,Viking FK,49,2,1,Gianni Stensness,A,,Goal
+1,2026-03-14,Molde,Rosenborg,31,1,0,Emil Breivik,H,,Goal
+1,2026-03-14,Molde,Rosenborg,57,2,0,Eirik Hestad,H,,Goal
+1,2026-03-15,Kristiansund BK,SK Brann,3,1,0,Mustapha Ubandoma,H,,Penalty - Scored
+1,2026-03-15,Kristiansund BK,SK Brann,46,1,1,Joachim Soltvedt,A,,Penalty - Scored
+1,2026-03-15,Kristiansund BK,SK Brann,65,1,2,Bard Finne,A,,Goal
+1,2026-03-15,Kristiansund BK,SK Brann,84,2,2,Promise Meliga,H,,Goal
+1,2026-03-15,Kristiansund BK,SK Brann,93,3,2,Promise Meliga,H,,Goal
+1,2026-03-15,Aalesund,Lillestrom,6,1,0,Kristian Lonebu,H,,Goal
+1,2026-03-15,Aalesund,Lillestrom,18,1,1,Vá,A,,Goal
+1,2026-03-15,Aalesund,Lillestrom,58,1,2,Thomas Lehne Olsen,A,,Goal
+1,2026-03-15,Aalesund,Lillestrom,79,1,3,Thomas Lehne Olsen,A,,Goal
+1,2026-03-15,KFUM Oslo,IK Start,58,1,0,Teodor Haltvik,H,,Goal
+1,2026-03-15,KFUM Oslo,IK Start,72,2,0,Rasmus Vinge,H,,Goal
+1,2026-03-15,Vålerenga,Sandefjord,5,1,0,Carl Lange,H,,Goal
+1,2026-03-15,Tromso,Fredrikstad,3,1,0,Heine Larsen,H,,Goal
+1,2026-03-15,Tromso,Fredrikstad,64,2,0,Jens Hjerto Dahl,H,,Goal
+1,2026-03-15,Tromso,Fredrikstad,72,3,0,Jens Hjerto Dahl,H,,Goal
+1,2026-03-15,Tromso,Fredrikstad,86,4,0,Jens Hjerto Dahl,H,,Goal
+2,2026-03-21,IK Start,Aalesund,8,0,1,Kristian Lonebu,A,,Goal
+2,2026-03-21,IK Start,Aalesund,48,1,1,Erlend Dahl Reitan,H,,Goal
+2,2026-03-21,Viking FK,Molde,7,1,0,Niklas Fuglestad,H,,Goal
+2,2026-03-21,Viking FK,Molde,9,1,1,Emil Breivik,A,,Goal
+2,2026-03-21,Viking FK,Molde,25,2,1,Henrik Heggheim,H,,Goal
+2,2026-03-21,Viking FK,Molde,31,3,1,Henrik Heggheim,H,,Goal
+2,2026-03-21,Viking FK,Molde,61,4,1,Niklas Fuglestad,H,,Goal
+2,2026-03-22,Rosenborg,Vålerenga,58,0,1,Carl Lange,A,,Goal
+2,2026-03-22,Rosenborg,Vålerenga,63,0,2,Ivan Näsberg,A,,Goal
+2,2026-03-22,Fredrikstad,KFUM Oslo,10,1,0,Simen Hestnes,H,,Own Goal
+2,2026-03-22,Fredrikstad,KFUM Oslo,19,2,0,Rocco Robert Shein,H,,Goal
+2,2026-03-22,Fredrikstad,KFUM Oslo,23,2,1,Teodor Haltvik,A,,Goal
+2,2026-03-22,Fredrikstad,KFUM Oslo,31,3,1,Johannes Hummelvoll-Nuñez,H,,Goal
+2,2026-03-22,SK Brann,Tromso,10,0,1,Alexander Warneryd,A,,Goal
+2,2026-03-22,SK Brann,Tromso,43,1,1,Felix Horn Myhre,H,,Goal
+2,2026-03-22,SK Brann,Tromso,47,1,2,Daniel Braut,A,,Goal
+2,2026-03-22,Sandefjord,Sarpsborg FK,30,0,1,Sondre Sörli,A,,Goal
+2,2026-03-22,Sandefjord,Sarpsborg FK,35,0,2,Daniel Karlsbakk,A,,Penalty - Scored
+3,2026-04-06,Vålerenga,Viking FK,45,0,1,Simen Kvia-Egeskog,A,,Goal
+3,2026-04-06,Hamarkameratene,SK Brann,32,0,1,Noah Holm,A,,Goal
+3,2026-04-06,Hamarkameratene,SK Brann,37,0,2,Jon Dagur Thorsteinsson,A,,Goal
+3,2026-04-06,Hamarkameratene,SK Brann,59,0,3,Bard Finne,A,,Goal
+3,2026-04-06,Hamarkameratene,SK Brann,74,1,3,Mame Niang,H,,Goal
+3,2026-04-06,Hamarkameratene,SK Brann,80,1,4,Markus Haaland,A,,Goal
+3,2026-04-06,Hamarkameratene,SK Brann,85,1,5,Kristian Eriksen,A,,Goal
+3,2026-04-06,Kristiansund BK,Bodo/Glimt,28,0,1,Fredrik André Bjørkan,A,,Goal
+3,2026-04-06,Kristiansund BK,Bodo/Glimt,35,0,2,Ole Didrik Blomberg,A,,Goal
+3,2026-04-06,Kristiansund BK,Bodo/Glimt,54,0,3,Fredrik Sjøvold,A,,Goal
+3,2026-04-06,Molde,Lillestrom,49,0,1,Thomas Lehne Olsen,A,,Goal
+3,2026-04-06,Sarpsborg FK,IK Start,33,0,1,Jesper Cornelius,A,,Goal
+3,2026-04-06,Sarpsborg FK,IK Start,35,1,1,Claus Niyukuri,H,,Goal
+3,2026-04-06,Tromso,Rosenborg,27,1,0,Jens Hjerto Dahl,H,,Goal
+3,2026-04-06,Tromso,Rosenborg,48,2,0,Heine Larsen,H,,Goal
+3,2026-04-07,Aalesund,Fredrikstad,31,1,0,Henrik Melland,H,,Goal
+3,2026-04-07,Aalesund,Fredrikstad,44,1,1,Samuel Leach Holm,A,,Goal
+3,2026-04-07,Aalesund,Fredrikstad,49,2,1,Kristian Lonebu,H,,Goal
+3,2026-04-07,Aalesund,Fredrikstad,70,2,2,Rocco Robert Shein,A,,Goal
+3,2026-04-07,Aalesund,Fredrikstad,88,2,3,Eirik Granaas,A,,Goal
+3,2026-04-07,KFUM Oslo,Sandefjord,5,0,1,Jakob Nielsen,A,,Goal
+3,2026-04-07,KFUM Oslo,Sandefjord,16,1,1,Teodor Haltvik,H,,Goal
+3,2026-04-07,KFUM Oslo,Sandefjord,30,1,2,Evangelos Patoulidis,A,,Penalty - Scored
+3,2026-04-11,Lillestrom,IK Start,17,1,0,Markus Karlsbakk,H,,Goal
+3,2026-04-11,Lillestrom,IK Start,48,2,0,Markus Karlsbakk,H,,Goal
+3,2026-04-11,Lillestrom,IK Start,68,3,0,Vá,H,,Goal
+3,2026-04-11,Lillestrom,IK Start,80,3,1,Ousmane Touré,A,,Goal
+3,2026-04-11,Tromso,Kristiansund BK,60,1,0,Lars Olden Larsen,H,,Goal
+3,2026-04-11,Tromso,Kristiansund BK,68,2,0,Daniel Braut,H,,Goal
+3,2026-04-11,Viking FK,Bodo/Glimt,5,1,0,Peter Christiansen,H,,Goal
+3,2026-04-11,Viking FK,Bodo/Glimt,14,2,0,Kristoffer Askildsen,H,,Goal
+3,2026-04-11,Viking FK,Bodo/Glimt,16,3,0,Simen Kvia-Egeskog,H,,Goal
+3,2026-04-11,Viking FK,Bodo/Glimt,74,4,0,Simen Kvia-Egeskog,H,,Goal
+3,2026-04-11,Viking FK,Bodo/Glimt,87,5,0,Zlatko Tripic,H,,Goal
+3,2026-04-12,Rosenborg,Sarpsborg FK,5,0,1,Aimar Sher,A,,Goal
+3,2026-04-12,Rosenborg,Sarpsborg FK,33,1,1,Mads Bomholt,H,,Goal
+3,2026-04-12,Rosenborg,Sarpsborg FK,51,2,1,Simen Bolkan Nordli,H,,Goal
+3,2026-04-12,Aalesund,KFUM Oslo,12,0,1,Simen Hestnes,A,,Goal
+3,2026-04-12,Aalesund,KFUM Oslo,16,1,1,Henrik Melland,H,,Goal
+3,2026-04-12,Aalesund,KFUM Oslo,63,1,2,Håkon Hoseth,A,,Goal
+3,2026-04-12,Aalesund,KFUM Oslo,88,2,2,Ivan Djantou,H,,Goal
+3,2026-04-12,Fredrikstad,Vålerenga,25,0,1,Mathias Grundetjern,A,,Goal
+3,2026-04-12,Fredrikstad,Vålerenga,79,1,1,Daniel Eid,H,,Goal
+3,2026-04-12,Molde,Hamarkameratene,3,1,0,Emil Breivik,H,,Goal
+3,2026-04-12,Molde,Hamarkameratene,14,2,0,Jalal Abdulai,H,,Goal
+3,2026-04-12,Molde,Hamarkameratene,37,3,0,Fredrik Sjølstad,H,,Own Goal
+3,2026-04-12,Molde,Hamarkameratene,48,4,0,Emil Breivik,H,,Goal
+3,2026-04-12,Molde,Hamarkameratene,58,4,1,Henrik Udahl,A,,Goal
+3,2026-04-12,SK Brann,Sandefjord,16,0,1,Sander Mork,A,,Goal
+4,2026-04-15,Sarpsborg FK,Bodo/Glimt,33,1,0,Sander Christiansen,H,,Goal
+4,2026-04-15,Sarpsborg FK,Bodo/Glimt,64,1,1,Sondre Brunstad Fet,A,,Penalty - Scored
+4,2026-04-18,Bodo/Glimt,Aalesund,23,1,0,Anders Klynge,H,,Goal
+4,2026-04-18,Bodo/Glimt,Aalesund,71,2,0,Fredrik Sjøvold,H,,Goal
+4,2026-04-18,Bodo/Glimt,Aalesund,89,3,0,Emil Engqvist,H,,Own Goal
+4,2026-04-18,Viking FK,SK Brann,10,1,0,Kristoffer Haugen,H,,Goal
+4,2026-04-18,Viking FK,SK Brann,37,1,1,Noah Holm,A,,Goal
+4,2026-04-18,Viking FK,SK Brann,42,2,1,Henrik Heggheim,H,,Goal
+4,2026-04-18,Viking FK,SK Brann,58,2,2,Joachim Soltvedt,A,,Goal
+4,2026-04-18,Viking FK,SK Brann,90,3,2,Sondre Flem Bjørnshol,H,,Goal
+4,2026-04-19,Vålerenga,Lillestrom,86,0,1,Markus Karlsbakk,A,,Goal
+4,2026-04-19,Vålerenga,Lillestrom,104,0,2,Kparobo Arierhi,A,,Goal
+4,2026-04-19,Hamarkameratene,KFUM Oslo,24,1,0,Henrik Udahl,H,,Penalty - Scored
+4,2026-04-19,Hamarkameratene,KFUM Oslo,41,2,0,Henrik Udahl,H,,Penalty - Scored
+4,2026-04-19,Hamarkameratene,KFUM Oslo,50,3,0,Mame Niang,H,,Goal
+4,2026-04-19,Hamarkameratene,KFUM Oslo,81,4,0,Mame Niang,H,,Goal
+4,2026-04-19,Kristiansund BK,Fredrikstad,48,1,0,Promise Meliga,H,,Goal
+4,2026-04-19,Kristiansund BK,Fredrikstad,59,2,0,Leander Alvheim,H,,Goal
+4,2026-04-19,Sarpsborg FK,Tromso,59,0,1,Alexander Warneryd,A,,Goal
+4,2026-04-19,IK Start,Molde,22,1,0,Jesper Cornelius,H,,Goal
+4,2026-04-19,IK Start,Molde,64,1,1,Emil Breivik,A,,Goal
+5,2026-04-25,Fredrikstad,Viking FK,49,0,1,Peter Christiansen,A,,Goal
+5,2026-04-25,Fredrikstad,Viking FK,59,0,2,Gianni Stensness,A,,Goal
+5,2026-04-25,Fredrikstad,Viking FK,65,1,2,Oskar Øhlenschlaeger,H,,Goal
+5,2026-04-25,Rosenborg,SK Brann,13,1,0,Iver Fossum,H,,Goal
+5,2026-04-25,Rosenborg,SK Brann,19,1,1,Jon Dagur Thorsteinsson,A,,Goal
+5,2026-04-26,Molde,Vålerenga,21,1,0,Fredrik Gulbrandsen,H,,Goal
+5,2026-04-26,Molde,Vålerenga,46,1,1,Lucas Haren,A,,Goal
+5,2026-04-26,Molde,Vålerenga,51,2,1,Emil Breivik,H,,Goal
+5,2026-04-26,Molde,Vålerenga,55,3,1,Fredrik Gulbrandsen,H,,Goal
+5,2026-04-26,Molde,Vålerenga,57,4,1,Eirik Hestad,H,,Goal
+5,2026-04-26,Molde,Vålerenga,86,5,1,Sondre Granaas,H,,Goal
+5,2026-04-26,Aalesund,Kristiansund BK,62,0,1,Wilfred Igor,A,,Goal
+5,2026-04-26,Aalesund,Kristiansund BK,83,1,1,Kristian Lonebu,H,,Goal
+5,2026-04-26,Hamarkameratene,IK Start,47,0,1,Eirik Schulze,A,,Goal
+5,2026-04-26,Hamarkameratene,IK Start,78,1,1,Mame Niang,H,,Goal
+5,2026-04-26,Hamarkameratene,IK Start,87,2,1,Markus Johnsgård,H,,Goal
+5,2026-04-26,KFUM Oslo,Sarpsborg FK,33,1,0,Magnus Retsius Grødem,H,,Goal
+5,2026-04-26,Tromso,Sandefjord,16,1,0,Heine Larsen,H,,Goal
+5,2026-04-26,Tromso,Sandefjord,28,2,0,Vetle Skjaervik,H,,Goal
+5,2026-04-26,Tromso,Sandefjord,48,2,1,Evangelos Patoulidis,A,,Goal
+5,2026-04-26,Tromso,Sandefjord,57,3,1,Troy Nyhammer,H,,Goal
+5,2026-04-26,Lillestrom,Bodo/Glimt,37,0,1,Hakon Evjen,A,,Goal
+5,2026-04-26,Lillestrom,Bodo/Glimt,48,0,2,Kasper Høgh,A,,Goal
+6,2026-04-29,Tromso,SK Brann,19,0,1,Kristall Máni Ingason,A,,Goal
+6,2026-04-29,Tromso,SK Brann,22,0,2,Kristall Máni Ingason,A,,Goal
+6,2026-04-29,Tromso,SK Brann,37,0,3,Kristall Máni Ingason,A,,Goal
+6,2026-04-29,Tromso,SK Brann,50,0,4,Ulrick Mathisen,A,,Goal
+6,2026-04-29,Tromso,SK Brann,93,0,5,Markus Haaland,A,,Goal
+6,2026-04-30,Bodo/Glimt,IK Start,16,1,0,Isak Dybvik Määttä,H,,Goal
+6,2026-04-30,Bodo/Glimt,IK Start,22,2,0,Kasper Høgh,H,,Goal
+6,2026-04-30,Bodo/Glimt,IK Start,66,3,0,Kasper Høgh,H,,Goal
+6,2026-04-30,Bodo/Glimt,IK Start,79,4,0,Andreas Helmersen,H,,Goal
+6,2026-04-30,Bodo/Glimt,IK Start,93,5,0,Andreas Helmersen,H,,Goal
+6,2026-05-01,Viking FK,Rosenborg,2,1,0,Henrik Falchener,H,,Goal
+6,2026-05-01,Viking FK,Rosenborg,15,2,0,Kristoffer Askildsen,H,,Goal
+6,2026-05-01,Viking FK,Rosenborg,67,3,0,Zlatko Tripic,H,,Goal
+6,2026-05-02,SK Brann,Fredrikstad,6,1,0,Kristall Máni Ingason,H,,Goal
+6,2026-05-02,SK Brann,Fredrikstad,69,2,0,Joachim Soltvedt,H,,Goal
+6,2026-05-02,SK Brann,Fredrikstad,96,3,0,Bard Finne,H,,Penalty - Scored
+6,2026-05-02,SK Brann,Fredrikstad,99,3,1,Ulrik Fredriksen,A,,Goal
+6,2026-05-03,Lillestrom,Sarpsborg FK,4,1,0,Markus Karlsbakk,H,,Penalty - Scored
+6,2026-05-03,Lillestrom,Sarpsborg FK,11,2,0,Gustav Nyheim,H,,Goal
+6,2026-05-03,Lillestrom,Sarpsborg FK,76,3,0,Camil Jebara,H,,Goal
+6,2026-05-03,Lillestrom,Sarpsborg FK,90,4,0,Salieu Drammeh,H,,Penalty - Scored
+6,2026-05-03,IK Start,Tromso,33,0,1,Jens Hjerto Dahl,A,,Goal
+6,2026-05-03,IK Start,Tromso,75,1,1,Erlend Segberg,H,,Goal
+6,2026-05-03,Kristiansund BK,Hamarkameratene,60,1,0,Leander Alvheim,H,,Goal
+6,2026-05-03,Kristiansund BK,Hamarkameratene,94,1,1,Ethan Amundsen-Day,A,,Goal
+6,2026-05-03,Sandefjord,Aalesund,88,1,0,Sebastian Mathisen,H,,Goal
+6,2026-05-03,Vålerenga,KFUM Oslo,2,1,0,Håkon Hoseth,H,,Own Goal
+6,2026-05-03,Vålerenga,KFUM Oslo,33,1,1,Magnus Retsius Grødem,A,,Goal
+6,2026-05-03,Vålerenga,KFUM Oslo,51,2,1,Lucas Haren,H,,Goal
+6,2026-05-03,Vålerenga,KFUM Oslo,55,2,2,Magnus Wolff Eikrem,A,,Goal
+7,2026-05-04,Bodo/Glimt,Molde,36,0,1,Fredrik Gulbrandsen,A,,Goal
+7,2026-05-08,Hamarkameratene,Vålerenga,7,1,0,Henrik Udahl,H,,Goal
+7,2026-05-09,Sarpsborg FK,Fredrikstad,17,0,1,Fredrik Holmé,A,,Goal
+7,2026-05-09,Sarpsborg FK,Fredrikstad,41,1,1,Victor Halvorsen,H,,Goal
+7,2026-05-09,Sarpsborg FK,Fredrikstad,98,2,1,Victor Halvorsen,H,,Goal
+7,2026-05-10,Rosenborg,Lillestrom,9,1,0,Simen Bolkan Nordli,H,,Penalty - Scored
+7,2026-05-10,Rosenborg,Lillestrom,24,2,0,Amin Chiakha,H,,Goal
+7,2026-05-10,KFUM Oslo,Viking FK,2,0,1,Peter Christiansen,A,,Goal
+7,2026-05-10,KFUM Oslo,Viking FK,79,0,2,Peter Christiansen,A,,Goal
+7,2026-05-10,Sandefjord,Kristiansund BK,50,1,0,Ruben Alte,H,,Goal
+7,2026-05-10,Sandefjord,Kristiansund BK,66,2,0,Nikolaj Moller,H,,Goal
+7,2026-05-10,Tromso,Molde,80,1,0,Isak Vadebu,H,,Goal
+7,2026-05-10,Tromso,Molde,98,2,0,Troy Nyhammer,H,,Goal
+8,2026-05-16,SK Brann,KFUM Oslo,36,1,0,Noah Holm,H,,Goal
+8,2026-05-16,SK Brann,KFUM Oslo,43,2,0,Vetle Dragsnes,H,,Goal
+8,2026-05-16,SK Brann,KFUM Oslo,49,2,1,Bilal Njie,A,,Goal
+8,2026-05-16,Fredrikstad,Hamarkameratene,36,1,0,Simen Rafn,H,,Goal
+8,2026-05-16,Fredrikstad,Hamarkameratene,44,2,0,Martin Gjone,H,,Own Goal
+8,2026-05-16,Fredrikstad,Hamarkameratene,97,2,1,Anders Trondsen,A,,Goal
+8,2026-05-16,Lillestrom,Sandefjord,12,1,0,Lars Ranger,H,,Goal
+8,2026-05-16,Lillestrom,Sandefjord,49,1,1,Nikolaj Moller,A,,Goal
+8,2026-05-16,Lillestrom,Sandefjord,84,2,1,Gustav Nyheim,H,,Goal
+8,2026-05-16,Lillestrom,Sandefjord,93,3,1,Linus Alperud,H,,Goal
+8,2026-05-16,Molde,Kristiansund BK,42,1,0,Vebjorn Hoff,H,,Goal
+8,2026-05-16,Rosenborg,Aalesund,3,1,0,Amin Chiakha,H,,Goal
+8,2026-05-16,Rosenborg,Aalesund,29,1,1,Kristian Lonebu,A,,Goal
+8,2026-05-16,Rosenborg,Aalesund,50,1,2,Mathias Christensen,A,,Goal
+8,2026-05-16,Rosenborg,Aalesund,78,2,2,Emil Konradsen Ceïde,H,,Goal
+8,2026-05-16,Rosenborg,Aalesund,80,2,3,Endre Osenbroch,A,,Goal
+8,2026-05-16,Viking FK,IK Start,3,0,1,Ousmane Touré,A,,Goal
+8,2026-05-16,Viking FK,IK Start,32,0,2,Steve Regis Mvoue,A,,Goal
+8,2026-05-16,Viking FK,IK Start,41,1,2,Gianni Stensness,H,,Goal
+8,2026-05-16,Viking FK,IK Start,46,1,3,Tom Strannegard,A,,Goal
+8,2026-05-16,Viking FK,IK Start,46,2,3,Peter Christiansen,H,,Goal
+8,2026-05-16,Viking FK,IK Start,53,3,3,Simen Kvia-Egeskog,H,,Goal
+8,2026-05-16,Viking FK,IK Start,60,4,3,Peter Christiansen,H,,Goal
+8,2026-05-16,Viking FK,IK Start,63,5,3,Kristoffer Askildsen,H,,Goal
+8,2026-05-16,Viking FK,IK Start,85,6,3,Zlatko Tripic,H,,Goal
+8,2026-05-16,Bodo/Glimt,Tromso,21,1,0,Hakon Evjen,H,,Goal
+8,2026-05-16,Bodo/Glimt,Tromso,66,2,0,Sondre Brunstad Fet,H,,Goal
+8,2026-05-16,Bodo/Glimt,Tromso,68,3,0,Jens Petter Hauge,H,,Goal
+8,2026-05-16,Bodo/Glimt,Tromso,79,4,0,Kasper Høgh,H,,Goal
+8,2026-05-16,Bodo/Glimt,Tromso,89,5,0,Kasper Høgh,H,,Penalty - Scored
+8,2026-05-16,Vålerenga,Sarpsborg FK,6,1,0,Filip Thorvaldsen,H,,Goal
+8,2026-05-16,Vålerenga,Sarpsborg FK,11,1,1,Daniel Karlsbakk,A,,Goal
+8,2026-05-16,Vålerenga,Sarpsborg FK,20,2,1,Elias Sörensen,H,,Goal
+8,2026-05-16,Vålerenga,Sarpsborg FK,28,2,2,Andreas Nibe Hansen,A,,Goal
+8,2026-05-16,Vålerenga,Sarpsborg FK,90,3,2,Mathias Grundetjern,H,,Goal
+9,2026-05-20,IK Start,Bodo/Glimt,24,0,1,Fredrik Sjøvold,A,,Goal
+9,2026-05-20,IK Start,Bodo/Glimt,44,0,2,Sondre Auklend,A,,Goal
+9,2026-05-20,IK Start,Bodo/Glimt,52,1,2,Hakon Lorentzen,H,,Penalty - Scored
+9,2026-05-20,IK Start,Bodo/Glimt,78,1,3,Patrick Berg,A,,Goal
+9,2026-05-20,IK Start,Bodo/Glimt,87,1,4,Hakon Evjen,A,,Goal
+9,2026-05-20,Lillestrom,Kristiansund BK,14,0,1,Adrian Rønning,A,,Goal
+9,2026-05-20,Lillestrom,Kristiansund BK,55,1,1,Salieu Drammeh,H,,Goal
+9,2026-05-20,Lillestrom,Kristiansund BK,56,1,2,Leander Alvheim,A,,Goal
+9,2026-05-20,Aalesund,SK Brann,26,1,0,Marcus Haagensen Reed,H,,Goal
+9,2026-05-20,Aalesund,SK Brann,68,1,1,Noah Holm,A,,Goal
+9,2026-05-20,Aalesund,SK Brann,94,2,1,Henrik Melland,H,,Goal
+9,2026-05-24,Bodo/Glimt,SK Brann,25,1,0,Ole Didrik Blomberg,H,,Goal
+9,2026-05-24,Bodo/Glimt,SK Brann,45,2,0,Hakon Evjen,H,,Goal
+9,2026-05-24,Bodo/Glimt,SK Brann,56,3,0,Hakon Evjen,H,,Penalty - Scored
+9,2026-05-24,Bodo/Glimt,SK Brann,96,3,1,Sondre Auklend,A,,Own Goal
+9,2026-05-24,Kristiansund BK,Viking FK,2,0,1,Simen Kvia-Egeskog,A,,Goal
+9,2026-05-24,Kristiansund BK,Viking FK,72,0,2,Henrik Falchener,A,,Goal
+9,2026-05-24,Kristiansund BK,Viking FK,79,1,2,Leander Alvheim,H,,Goal
+10,2026-05-25,IK Start,Vålerenga,5,1,0,Jesper Cornelius,H,,Goal
+10,2026-05-25,IK Start,Vålerenga,32,2,0,Steve Regis Mvoue,H,,Goal
+10,2026-05-25,Hamarkameratene,Lillestrom,26,1,0,Aksel Potur,H,,Goal
+10,2026-05-25,Hamarkameratene,Lillestrom,83,2,0,Aksel Potur,H,,Goal
+10,2026-05-25,KFUM Oslo,Rosenborg,14,1,0,Daniel Schneider,H,,Goal
+10,2026-05-25,KFUM Oslo,Rosenborg,27,2,0,Teodor Haltvik,H,,Goal
+10,2026-05-25,Sarpsborg FK,Molde,5,1,0,Daniel Karlsbakk,H,,Penalty - Scored
+10,2026-05-25,Sarpsborg FK,Molde,45,1,1,Eirik Hestad,A,,Goal
+10,2026-05-25,Sarpsborg FK,Molde,59,2,1,Anders Hiim,H,,Goal
+10,2026-05-25,Tromso,Aalesund,2,1,0,Sander Innvær,H,,Goal
+10,2026-05-25,Tromso,Aalesund,57,1,1,Mathias Christensen,A,,Goal
+10,2026-05-25,Sandefjord,Fredrikstad,63,1,0,Nikolaj Moller,H,,Goal
+10,2026-05-25,Sandefjord,Fredrikstad,91,1,1,Benjamin Thoresen Faraas,A,,Goal
+10,2026-05-29,Aalesund,Hamarkameratene,24,1,0,Vidar Ari Jonsson,H,,Own Goal
+10,2026-05-29,Aalesund,Hamarkameratene,44,1,1,Markus Johnsgård,A,,Goal
+10,2026-05-29,Aalesund,Hamarkameratene,54,1,2,Martin Gjone,A,,Goal
+10,2026-05-29,Aalesund,Hamarkameratene,57,2,2,Marcus Haagensen Reed,H,,Goal
+10,2026-05-29,Fredrikstad,IK Start,8,0,1,Jesper Cornelius,A,,Goal
+10,2026-05-29,Fredrikstad,IK Start,65,1,1,Daniel Eid,H,,Goal
+10,2026-05-29,Fredrikstad,IK Start,75,2,1,Oskar Øhlenschlaeger,H,,Goal
+10,2026-05-29,Rosenborg,Bodo/Glimt,32,0,1,Kasper Høgh,A,,Goal
+10,2026-05-29,Rosenborg,Bodo/Glimt,36,1,1,Dino Islamovic,H,,Goal
+10,2026-05-29,Rosenborg,Bodo/Glimt,62,2,1,Dino Islamovic,H,,Goal
+10,2026-05-29,Rosenborg,Bodo/Glimt,67,2,2,Kasper Høgh,A,,Goal
+10,2026-05-29,SK Brann,Sarpsborg FK,29,1,0,Rasmus Holten,H,,Goal
+10,2026-05-29,SK Brann,Sarpsborg FK,41,1,1,Victor Halvorsen,A,,Goal
+10,2026-05-29,SK Brann,Sarpsborg FK,46,1,2,Sondre Sörli,A,,Goal
+10,2026-05-29,Vålerenga,Kristiansund BK,1,1,0,Lucas Haren,H,,Goal
+10,2026-05-29,Vålerenga,Kristiansund BK,69,2,0,Carl Lange,H,,Goal
+10,2026-05-29,Vålerenga,Kristiansund BK,75,3,0,Magnus Westergaard,H,,Goal
+10,2026-05-29,Vålerenga,Kristiansund BK,83,3,1,Leander Alvheim,A,,Goal
+10,2026-05-30,Molde,Sandefjord,6,1,0,Fredrik Gulbrandsen,H,,Goal
+10,2026-05-30,Molde,Sandefjord,57,2,0,Eirik Hestad,H,,Goal
+10,2026-05-30,Molde,Sandefjord,89,2,1,Sebastian Mathisen,A,,Goal
+11,2026-07-11,Fredrikstad,Lillestrom,62,0,1,Gustav Nyheim,A,,Goal
+11,2026-07-11,Fredrikstad,Lillestrom,73,0,2,Thomas Lehne Olsen,A,,Goal
+11,2026-07-11,Aalesund,Molde,14,1,0,Endre Osenbroch,H,,Goal
+11,2026-07-11,Aalesund,Molde,18,1,1,Oskar Spiten-Nysæter,A,,Goal
+11,2026-07-11,Aalesund,Molde,31,1,2,Eirik Hestad,A,,Goal
+11,2026-07-11,Aalesund,Molde,96,2,2,Mathias Christensen,H,,Goal
+11,2026-07-11,Tromso,Vålerenga,12,1,0,Heine Larsen,H,,Goal
+11,2026-07-11,Tromso,Vålerenga,22,2,0,Jens Hjerto Dahl,H,,Goal
+11,2026-07-11,Tromso,Vålerenga,47,3,0,Heine Larsen,H,,Goal
+11,2026-07-11,Tromso,Vålerenga,80,4,0,Troy Nyhammer,H,,Goal
+11,2026-07-12,KFUM Oslo,Bodo/Glimt,24,0,1,Sondre Brunstad Fet,A,,Goal
+11,2026-07-12,KFUM Oslo,Bodo/Glimt,74,0,2,Andreas Helmersen,A,,Goal
+11,2026-07-12,Rosenborg,Kristiansund BK,25,1,0,Jonas Svensson,H,,Goal
+11,2026-07-12,Rosenborg,Kristiansund BK,31,2,0,Dávid Duris,H,,Goal
+11,2026-07-12,Rosenborg,Kristiansund BK,53,3,0,Amin Chiakha,H,,Goal
+11,2026-07-12,Rosenborg,Kristiansund BK,59,3,1,Mustapha Ubandoma,A,,Goal
+11,2026-07-12,SK Brann,IK Start,53,0,1,Hakon Lorentzen,A,,Goal
+11,2026-07-12,SK Brann,IK Start,68,1,1,Noah Holm,H,,Goal
+11,2026-07-12,SK Brann,IK Start,90,2,1,Kristian Eriksen,H,,Goal
+11,2026-07-12,Sandefjord,Hamarkameratene,4,1,0,Bendik Berntsen,H,,Goal
+11,2026-07-12,Sandefjord,Hamarkameratene,61,1,1,Aksel Potur,A,,Goal
+11,2026-07-12,Sandefjord,Hamarkameratene,74,2,1,Edvard Pettersen,H,,Goal
+11,2026-07-12,Sandefjord,Hamarkameratene,94,2,2,Mame Niang,A,,Goal
+11,2026-07-12,Sarpsborg FK,Viking FK,22,1,0,Daniel Karlsbakk,H,,Goal
+12,2026-07-16,Vålerenga,Aalesund,39,1,0,Lucas Haren,H,,Goal
+12,2026-07-16,Vålerenga,Aalesund,42,2,0,Lucas Haren,H,,Goal
+12,2026-07-16,Vålerenga,Aalesund,46,3,0,Filip Thorvaldsen,H,,Goal
+12,2026-07-16,Vålerenga,Aalesund,53,4,0,Filip Thorvaldsen,H,,Goal
+12,2026-07-16,Vålerenga,Aalesund,74,4,1,Endre Osenbroch,A,,Goal
+12,2026-07-16,Vålerenga,Aalesund,83,5,1,Mohamed Ofkir,H,,Goal
+12,2026-07-16,Vålerenga,Aalesund,89,6,1,Mohamed Ofkir,H,,Goal
+12,2026-07-17,Bodo/Glimt,Fredrikstad,48,1,0,Ole Didrik Blomberg,H,,Penalty - Scored
+12,2026-07-18,Hamarkameratene,Tromso,28,0,1,Heine Larsen,A,,Goal
+12,2026-07-18,Hamarkameratene,Tromso,47,0,2,Jens Hjerto Dahl,A,,Goal
+12,2026-07-18,Hamarkameratene,Tromso,52,0,3,Ruben Jenssen,A,,Goal
+12,2026-07-18,Hamarkameratene,Tromso,58,1,3,Mame Niang,H,,Goal
+12,2026-07-18,Hamarkameratene,Tromso,92,1,4,Ieltsin Camões,A,,Goal
+12,2026-07-18,IK Start,Rosenborg,35,0,1,Amin Chiakha,A,,Penalty - Scored
+12,2026-07-18,IK Start,Rosenborg,93,0,2,Simen Bolkan Nordli,A,,Goal
+12,2026-07-18,IK Start,Rosenborg,95,0,3,Amin Chiakha,A,,Goal
+12,2026-07-18,Lillestrom,KFUM Oslo,5,0,1,Rasmus Vinge,A,,Goal
+12,2026-07-18,Lillestrom,KFUM Oslo,6,1,1,Gustav Nyheim,H,,Goal
+12,2026-07-18,Lillestrom,KFUM Oslo,85,2,1,Vá,H,,Goal
+12,2026-07-18,Molde,SK Brann,8,0,1,Denzel De Roeve,A,,Goal
+12,2026-07-18,Molde,SK Brann,35,0,2,Kristian Eriksen,A,,Goal
+12,2026-07-18,Molde,SK Brann,88,1,2,Seydina Mohamed Diop,H,,Goal
+12,2026-07-18,Viking FK,Sandefjord,9,1,0,Zlatko Tripic,H,,Penalty - Scored
+12,2026-07-18,Viking FK,Sandefjord,54,1,1,Evangelos Patoulidis,A,,Goal
+12,2026-07-18,Viking FK,Sandefjord,79,2,1,Edvin Austbø,H,,Goal
+13,2026-07-22,Bodo/Glimt,Hamarkameratene,24,1,0,Andreas Helmersen,H,,Goal
+13,2026-07-22,Bodo/Glimt,Hamarkameratene,50,2,0,Andreas Helmersen,H,,Goal
+13,2026-07-22,Bodo/Glimt,Hamarkameratene,75,3,0,Patrick Berg,H,,Goal
+13,2026-07-22,Lillestrom,Viking FK,31,0,1,Kristoffer Askildsen,A,,Goal
+13,2026-07-22,Lillestrom,Viking FK,55,0,2,Peter Christiansen,A,,Goal
+13,2026-07-22,Lillestrom,Viking FK,63,1,2,Lars Ranger,H,,Goal
+13,2026-07-25,Kristiansund BK,IK Start,15,1,0,Sander Kilen,H,,Goal
+13,2026-07-25,Kristiansund BK,IK Start,25,1,1,Erlend Segberg,A,,Goal
+13,2026-07-25,Kristiansund BK,IK Start,91,1,2,Tom Strannegard,A,,Goal
+13,2026-07-26,SK Brann,Vålerenga,24,0,1,Henrik Bjørdal,A,,Goal
+13,2026-07-26,SK Brann,Vålerenga,41,0,2,Carl Lange,A,,Goal
+13,2026-07-26,SK Brann,Vålerenga,49,0,3,Lucas Haren,A,,Goal
+13,2026-07-26,SK Brann,Vålerenga,65,1,3,Niklas Castro,H,,Penalty - Scored
+13,2026-07-26,SK Brann,Vålerenga,77,2,3,Felix Horn Myhre,H,,Goal
+13,2026-07-26,KFUM Oslo,Molde,1,1,0,Rasmus Vinge,H,,Goal
+13,2026-07-26,KFUM Oslo,Molde,40,1,1,Daniel Daga,A,,Goal
+13,2026-07-26,KFUM Oslo,Molde,58,1,2,Emil Breivik,A,,Goal
+13,2026-07-26,KFUM Oslo,Molde,60,2,2,Bilal Njie,H,,Goal
+13,2026-07-26,KFUM Oslo,Molde,85,2,3,Martin Linnes,A,,Goal
+13,2026-07-26,KFUM Oslo,Molde,93,2,4,Samukele Kabini,A,,Goal
+13,2026-07-26,Sandefjord,Bodo/Glimt,1,0,1,Ola Brynhildsen,A,,Goal
+13,2026-07-26,Sandefjord,Bodo/Glimt,90,0,2,Jens Petter Hauge,A,,Goal
+13,2026-07-26,Sandefjord,Bodo/Glimt,92,0,3,Mikkel Hansen,A,,Goal
+13,2026-07-26,Sarpsborg FK,Hamarkameratene,29,1,0,Andreas Nibe Hansen,H,,Goal
+13,2026-07-26,Aalesund,Viking FK,46,0,1,Kristoffer Askildsen,A,,Goal
+13,2026-07-26,Aalesund,Viking FK,46,1,1,Mathias Christensen,H,,Goal
+14,2026-07-27,Rosenborg,Fredrikstad,10,1,0,Adrian Pereira,H,,Goal
+14,2026-07-27,Rosenborg,Fredrikstad,13,2,0,Emil Konradsen Ceïde,H,,Goal
+14,2026-07-27,Rosenborg,Fredrikstad,77,3,0,Amin Chiakha,H,,Goal
+14,2026-07-27,Rosenborg,Fredrikstad,88,4,0,Iver Fossum,H,,Goal
+14,2026-07-31,Vålerenga,Hamarkameratene,48,0,1,Aksel Potur,A,,Goal
+14,2026-07-31,Vålerenga,Hamarkameratene,68,0,2,Martin Gjone,A,,Goal
+14,2026-07-31,Vålerenga,Hamarkameratene,83,0,3,Patrick Metcalfe,A,,Goal
+14,2026-07-31,Bodo/Glimt,Lillestrom,17,1,0,Ole Didrik Blomberg,H,,Penalty - Scored
+14,2026-07-31,Bodo/Glimt,Lillestrom,25,2,0,Sondre Brunstad Fet,H,,Goal
+14,2026-07-31,Bodo/Glimt,Lillestrom,63,3,0,Jens Petter Hauge,H,,Goal
+14,2026-07-31,Bodo/Glimt,Lillestrom,77,4,0,Markus Karlsbakk,H,,Own Goal
+14,2026-08-01,Fredrikstad,Sandefjord,39,1,0,Fredrik Holmé,H,,Goal
+14,2026-08-01,IK Start,Viking FK,5,0,1,Zlatko Tripic,A,,Penalty - Scored
+14,2026-08-01,IK Start,Viking FK,18,0,2,Peter Christiansen,A,,Goal
+14,2026-08-01,IK Start,Viking FK,22,0,3,Edvin Austbø,A,,Goal
+14,2026-08-02,Aalesund,Tromso,9,0,1,David Edvardsson,A,,Goal
+14,2026-08-02,Aalesund,Tromso,42,1,1,Isak Vadebu,H,,Own Goal
+14,2026-08-02,Aalesund,Tromso,46,1,2,Alexander Warneryd,A,,Goal
+14,2026-08-02,Aalesund,Tromso,54,1,3,Alexander Warneryd,A,,Goal
+14,2026-08-02,Aalesund,Tromso,59,2,3,Endre Osenbroch,H,,Goal
+14,2026-08-02,Aalesund,Tromso,69,2,4,Alexander Warneryd,A,,Goal
+14,2026-08-02,Aalesund,Tromso,81,2,5,Heine Larsen,A,,Goal
+14,2026-08-02,Aalesund,Tromso,92,2,6,Ulrik Syversen,A,,Own Goal
+14,2026-08-02,KFUM Oslo,Kristiansund BK,16,1,0,Magnus Wolff Eikrem,H,,Goal
+14,2026-08-02,KFUM Oslo,Kristiansund BK,25,2,0,Bilal Njie,H,,Goal
+14,2026-08-02,KFUM Oslo,Kristiansund BK,92,2,1,Tobias Hammer Svendsen,A,,Goal
+14,2026-08-02,Molde,Sarpsborg FK,22,1,0,Sondre Granaas,H,,Goal
+14,2026-08-02,Molde,Sarpsborg FK,33,1,1,Daniel Karlsbakk,A,,Goal
+14,2026-08-02,Molde,Sarpsborg FK,51,1,2,Andreas Nibe Hansen,A,,Goal
+14,2026-08-02,Molde,Sarpsborg FK,56,2,2,Eirik Hestad,H,,Goal
+14,2026-08-02,Molde,Sarpsborg FK,60,3,2,Daniel Daga,H,,Goal
+14,2026-08-02,Molde,Sarpsborg FK,89,3,3,Albert Posiadala,A,,Own Goal
+14,2026-08-02,SK Brann,Rosenborg,14,1,0,Niklas Castro,H,,Goal
+14,2026-08-02,SK Brann,Rosenborg,62,1,1,Amin Chiakha,A,,Penalty - Scored
+14,2026-08-02,SK Brann,Rosenborg,67,1,2,Iver Fossum,A,,Goal
+14,2026-08-02,SK Brann,Rosenborg,75,2,2,Kristall Máni Ingason,H,,Goal
+14,2026-08-02,SK Brann,Rosenborg,92,3,2,Kristian Eriksen,H,,Goal
+15,2026-08-07,Sandefjord,KFUM Oslo,48,0,1,Håkon Hoseth,A,,Goal
+15,2026-08-08,Vålerenga,Bodo/Glimt,19,0,1,Andreas Helmersen,A,,Goal
+15,2026-08-08,Vålerenga,Bodo/Glimt,76,0,2,Haitam Aleesami,A,,Goal
+15,2026-08-08,Vålerenga,Bodo/Glimt,87,1,2,Gabriel Rajkovic,H,,Goal
+15,2026-08-08,Viking FK,Sarpsborg FK,40,1,0,Henrik Heggheim,H,,Goal
+15,2026-08-08,Viking FK,Sarpsborg FK,81,1,1,Sondre Sörli,A,,Goal
+15,2026-08-08,Viking FK,Sarpsborg FK,95,2,1,Zlatko Tripic,H,,Penalty - Scored
+15,2026-08-08,IK Start,Fredrikstad,29,0,1,Gabriel Wesseh,A,,Goal
+15,2026-08-09,Lillestrom,Rosenborg,39,0,1,Noah Sahsah,A,,Goal
+15,2026-08-09,Lillestrom,Rosenborg,90,0,2,Amin Chiakha,A,,Goal
+15,2026-08-09,Hamarkameratene,Aalesund,46,0,1,Endre Osenbroch,A,,Goal
+15,2026-08-09,Hamarkameratene,Aalesund,55,1,1,Martin Gjone,H,,Goal
+15,2026-08-09,Kristiansund BK,Molde,25,1,0,Sander Kilen,H,,Goal
+15,2026-08-09,Kristiansund BK,Molde,76,2,0,Leander Alvheim,H,,Goal
+15,2026-08-09,Kristiansund BK,Molde,89,2,1,Trent Kone-Doherty,A,,Goal
+16,2026-08-14,Rosenborg,Viking FK,15,1,0,Emil Konradsen Ceïde,H,,Goal
+16,2026-08-14,Rosenborg,Viking FK,81,1,1,Peter Christiansen,A,,Goal
+16,2026-08-14,Rosenborg,Viking FK,95,2,1,Amin Chiakha,H,,Goal
+16,2026-08-15,KFUM Oslo,Lillestrom,48,0,1,Vá,A,,Goal
+16,2026-08-15,KFUM Oslo,Lillestrom,83,1,1,Bjørn Martin Kristensen,H,,Goal
+18,2026-08-16,Aalesund,Vålerenga,3,1,0,Mathias Christensen,H,,Penalty - Scored
+18,2026-08-16,Aalesund,Vålerenga,14,1,1,Mathias Grundetjern,A,,Goal
+18,2026-08-16,Aalesund,Vålerenga,16,2,1,Marcus Haagensen Reed,H,,Goal
+18,2026-08-16,Aalesund,Vålerenga,29,3,1,Elias Hagen,H,,Goal
+18,2026-08-16,Aalesund,Vålerenga,33,3,2,Lucas Haren,A,,Goal
+18,2026-08-16,Aalesund,Vålerenga,35,4,2,Jakob Nyland Orsahl,H,,Goal
+18,2026-08-16,Aalesund,Vålerenga,56,5,2,Mathias Christensen,H,,Goal
+18,2026-08-16,Aalesund,Vålerenga,63,5,3,Petter Strand,A,,Goal
+18,2026-08-16,Aalesund,Vålerenga,70,5,4,Mathias Grundetjern,A,,Goal
+18,2026-08-16,Aalesund,Vålerenga,85,5,5,Carl Lange,A,,Goal
+18,2026-08-16,Molde,Tromso,41,1,0,Eirik Hestad,H,,Penalty - Scored
+18,2026-08-16,Molde,Tromso,53,1,1,Heine Larsen,A,,Goal
+18,2026-08-16,Molde,Tromso,55,2,1,Oskar Spiten-Nysæter,H,,Goal
+18,2026-08-16,Molde,Tromso,92,3,1,Trent Kone-Doherty,H,,Goal
+18,2026-08-16,Molde,Tromso,98,3,2,Ieltsin Camões,A,,Goal
+16,2026-08-16,SK Brann,Hamarkameratene,49,1,0,Joachim Soltvedt,H,,Goal
+16,2026-08-16,SK Brann,Hamarkameratene,73,2,0,Noah Holm,H,,Goal
+16,2026-08-16,SK Brann,Hamarkameratene,95,3,0,Bard Finne,H,,Goal
+18,2026-08-16,Sarpsborg FK,Sandefjord,29,0,1,Oscar Kapskarmo,A,,Goal
+18,2026-08-16,Sarpsborg FK,Sandefjord,37,1,1,Daniel Karlsbakk,H,,Goal
+18,2026-08-16,Sarpsborg FK,Sandefjord,57,1,2,Foster Apetorgbor,A,,Goal
+18,2026-08-16,Fredrikstad,Kristiansund BK,4,1,0,Oskar Øhlenschlaeger,H,,Goal
+19,2026-08-30,Bodo/Glimt,Rosenborg,35,0,1,Simen Bolkan Nordli,A,,Goal
+19,2026-08-30,Bodo/Glimt,Rosenborg,40,1,1,Fredrik André Bjørkan,H,,Goal
+19,2026-08-30,Bodo/Glimt,Rosenborg,58,2,1,Fredrik André Bjørkan,H,,Goal
+19,2026-08-30,Bodo/Glimt,Rosenborg,61,3,1,Andreas Helmersen,H,,Goal
+19,2026-08-30,Bodo/Glimt,Rosenborg,77,4,1,Andreas Helmersen,H,,Goal
+19,2026-08-30,Bodo/Glimt,Rosenborg,88,4,2,Emil Konradsen Ceïde,A,,Goal
+17,2026-08-30,Hamarkameratene,Kristiansund BK,49,0,1,Sander Svendsen,A,,Goal
+17,2026-08-30,Hamarkameratene,Kristiansund BK,51,1,1,Blerton Isufi,H,,Goal
+17,2026-08-30,Hamarkameratene,Kristiansund BK,62,1,2,Leander Alvheim,A,,Goal
+17,2026-08-30,Hamarkameratene,Kristiansund BK,73,2,2,Danilo Al-Saed,H,,Goal
+19,2026-08-30,IK Start,KFUM Oslo,3,1,0,Altin Ujkani,H,,Goal
+19,2026-08-30,IK Start,KFUM Oslo,27,1,1,Bilal Njie,A,,Penalty - Scored
+19,2026-08-30,IK Start,KFUM Oslo,44,2,1,Erlend Dahl Reitan,H,,Goal
+19,2026-08-30,IK Start,KFUM Oslo,81,3,1,Hakon Lorentzen,H,,Goal
+19,2026-08-30,IK Start,KFUM Oslo,96,4,1,Deni Dasjajev,H,,Goal
+19,2026-08-30,Viking FK,Aalesund,4,0,1,Uba Charles,A,,Goal
+19,2026-08-30,Viking FK,Aalesund,73,1,1,Simen Kvia-Egeskog,H,,Goal
+19,2026-08-30,Viking FK,Aalesund,94,2,1,Simen Kvia-Egeskog,H,,Goal
+19,2026-08-30,Vålerenga,Molde,11,0,1,Eirik Hestad,A,,Goal
+19,2026-08-30,Vålerenga,Molde,19,1,1,Lucas Haren,H,,Goal
+19,2026-08-30,Vålerenga,Molde,21,2,1,Mathias Grundetjern,H,,Goal
+19,2026-08-30,Vålerenga,Molde,30,2,2,Sondre Granaas,A,,Goal
+19,2026-08-30,Vålerenga,Molde,40,2,3,Jalal Abdulai,A,,Goal
+19,2026-08-30,Vålerenga,Molde,45,2,4,Caleb Sery,A,,Goal
+19,2026-08-30,Vålerenga,Molde,48,3,4,Carl Lange,H,,Goal
+19,2026-08-30,Lillestrom,Fredrikstad,8,0,1,Solomon Owusu,A,,Goal
+19,2026-08-30,Lillestrom,Fredrikstad,18,0,2,Max Nilsson,A,,Penalty - Scored
+19,2026-08-30,Lillestrom,Fredrikstad,37,1,2,Fredrik Gulbrandsen,H,,Penalty - Scored
+19,2026-08-30,Lillestrom,Fredrikstad,65,1,3,Benjamin Thoresen Faraas,A,,Goal
+19,2026-08-30,Lillestrom,Fredrikstad,79,1,4,Benjamin Thoresen Faraas,A,,Goal
+20,2026-09-04,Aalesund,IK Start,20,1,0,Elias Hagen,H,,Goal
+20,2026-09-04,Aalesund,IK Start,24,2,0,Mathias Christensen,H,,Goal
+20,2026-09-04,Fredrikstad,Bodo/Glimt,29,0,1,Ole Didrik Blomberg,A,,Goal
+20,2026-09-04,Fredrikstad,Bodo/Glimt,56,1,1,Bryan Fiabema,H,,Goal
+20,2026-09-04,Fredrikstad,Bodo/Glimt,73,1,2,Jens Petter Hauge,A,,Goal
+20,2026-09-04,Sandefjord,Viking FK,60,1,0,Tobias Børkeeiet,H,,Goal
+20,2026-09-04,Sandefjord,Viking FK,94,1,1,Henrik Bjørdal,A,,Goal
+18,2026-09-05,Rosenborg,Hamarkameratene,1,1,0,Emil Konradsen Ceïde,H,,Goal
+18,2026-09-05,Rosenborg,Hamarkameratene,52,2,0,Noah Sahsah,H,,Goal
+18,2026-09-05,Rosenborg,Hamarkameratene,59,3,0,Amin Chiakha,H,,Goal
+18,2026-09-05,Rosenborg,Hamarkameratene,76,4,0,Amin Chiakha,H,,Goal
+20,2026-09-05,SK Brann,Lillestrom,6,0,1,Vá,A,,Goal
+20,2026-09-05,SK Brann,Lillestrom,22,0,2,Fredrik Gulbrandsen,A,,Goal
+20,2026-09-05,SK Brann,Lillestrom,89,1,2,Bard Finne,H,,Goal
+20,2026-09-06,Molde,KFUM Oslo,37,1,0,Oskar Spiten-Nysæter,H,,Goal
+20,2026-09-06,Molde,KFUM Oslo,73,2,0,Trent Kone-Doherty,H,,Goal
+20,2026-09-06,Sarpsborg FK,Vålerenga,28,1,0,Claus Niyukuri,H,,Goal
+20,2026-09-06,Sarpsborg FK,Vålerenga,80,2,0,Sondre Sörli,H,,Goal
+20,2026-09-06,Sarpsborg FK,Vålerenga,83,2,1,Petter Strand,A,,Goal
+20,2026-09-06,Sarpsborg FK,Vålerenga,92,2,2,Gabriel Rajkovic,A,,Goal
+20,2026-09-06,Kristiansund BK,Tromso,14,1,0,Leander Alvheim,H,,Goal
+20,2026-09-06,Kristiansund BK,Tromso,77,2,0,Leander Alvheim,H,,Goal
+21,2026-09-12,Lillestrom,Vålerenga,25,1,0,Ruben Gabrielsen,H,,Goal
+21,2026-09-12,Lillestrom,Vålerenga,96,2,0,Thomas Lehne Olsen,H,,Goal
+21,2026-09-12,Rosenborg,Tromso,3,1,0,Ole Selnaes,H,,Goal
+21,2026-09-12,Rosenborg,Tromso,5,2,0,Amin Chiakha,H,,Goal
+21,2026-09-12,Rosenborg,Tromso,34,3,0,Noah Sahsah,H,,Goal
+21,2026-09-12,Rosenborg,Tromso,43,4,0,Aslak Witry,H,,Goal
+21,2026-09-12,Rosenborg,Tromso,47,5,0,Noah Sahsah,H,,Goal
+21,2026-09-12,Rosenborg,Tromso,71,5,1,Troy Nyhammer,A,,Goal
+21,2026-09-12,Rosenborg,Tromso,75,5,2,Heine Larsen,A,,Penalty - Scored
+21,2026-09-12,Rosenborg,Tromso,77,5,3,Ole Selnaes,A,,Own Goal
+21,2026-09-13,Viking FK,Kristiansund BK,4,1,0,Peter Christiansen,H,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,6,2,0,Henrik Heggheim,H,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,20,3,0,Kristoffer Haugen,H,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,29,4,0,Erik Botheim,H,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,46,5,0,Erik Botheim,H,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,49,5,1,Leander Alvheim,A,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,58,6,1,Henrik Bjørdal,H,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,82,7,1,Niklas Fuglestad,H,,Goal
+21,2026-09-13,Viking FK,Kristiansund BK,91,8,1,Simen Kvia-Egeskog,H,,Goal
+19,2026-09-13,Hamarkameratene,Molde,5,0,1,Jalal Abdulai,A,,Goal
+19,2026-09-13,Hamarkameratene,Molde,46,1,1,Mohamed Ofkir,H,,Goal
+19,2026-09-13,Hamarkameratene,Molde,56,1,2,Trent Kone-Doherty,A,,Goal
+19,2026-09-13,Hamarkameratene,Molde,58,1,3,Trent Kone-Doherty,A,,Goal
+19,2026-09-13,Hamarkameratene,Molde,84,1,4,Trent Kone-Doherty,A,,Goal
+19,2026-09-13,Hamarkameratene,Molde,90,1,5,Kristian Lonebu,A,,Goal
+21,2026-09-13,IK Start,SK Brann,44,1,0,Ousmane Touré,H,,Goal
+21,2026-09-13,IK Start,SK Brann,94,2,0,Jesper Cornelius,H,,Goal
+21,2026-09-13,KFUM Oslo,Aalesund,10,1,0,Bilal Njie,H,,Goal
+21,2026-09-13,KFUM Oslo,Aalesund,39,1,1,Marcus Haagensen Reed,A,,Goal
+21,2026-09-13,KFUM Oslo,Aalesund,48,2,1,Håkon Hoseth,H,,Goal
+21,2026-09-13,Fredrikstad,Sarpsborg FK,19,1,0,Max Nilsson,H,,Goal
+21,2026-09-13,Fredrikstad,Sarpsborg FK,28,1,1,Olaus Skarsem,A,,Goal
+21,2026-09-14,Bodo/Glimt,Sandefjord,34,1,0,Jens Petter Hauge,H,,Goal
+21,2026-09-14,Bodo/Glimt,Sandefjord,54,2,0,Andreas Helmersen,H,,Goal
+21,2026-09-14,Bodo/Glimt,Sandefjord,58,3,0,Andreas Helmersen,H,,Goal
+21,2026-09-14,Bodo/Glimt,Sandefjord,69,3,1,Jakob Dunsby,A,,Goal
+21,2026-09-14,Bodo/Glimt,Sandefjord,91,3,2,Evangelos Patoulidis,A,,Goal
+22,2026-09-18,Sarpsborg FK,KFUM Oslo,24,0,1,Bjørn Martin Kristensen,A,,Goal
+22,2026-09-18,Sarpsborg FK,KFUM Oslo,46,1,1,Daniel Karlsbakk,H,,Penalty - Scored
+22,2026-09-18,Sarpsborg FK,KFUM Oslo,47,1,2,Håkon Hoseth,A,,Goal
+22,2026-09-18,Sarpsborg FK,KFUM Oslo,73,1,3,Julian Gonstad,A,,Goal
+22,2026-09-19,Kristiansund BK,Rosenborg,31,1,0,David Tufekcic,H,,Goal
+22,2026-09-19,Kristiansund BK,Rosenborg,33,1,1,Mads Bomholt,A,,Goal
+22,2026-09-19,Kristiansund BK,Rosenborg,50,1,2,Noah Sahsah,A,,Goal
+22,2026-09-19,Kristiansund BK,Rosenborg,83,1,3,Amin Chiakha,A,,Goal
+22,2026-09-19,Molde,Aalesund,7,0,1,Mathias Christensen,A,,Goal
+22,2026-09-19,Molde,Aalesund,44,0,2,Isak Gabriel Skotheim,A,,Goal
+22,2026-09-19,Molde,Aalesund,82,1,2,Kristian Lonebu,H,,Goal
+22,2026-09-20,Vålerenga,Fredrikstad,52,0,1,Solomon Owusu,A,,Goal
+22,2026-09-20,Vålerenga,Fredrikstad,76,1,1,Sebastian Jarl,H,,Goal
+22,2026-09-20,Sandefjord,IK Start,64,1,0,Ervin Gigovic,H,,Goal
+22,2026-09-20,Sandefjord,IK Start,72,2,0,Edvard Pettersen,H,,Goal
+22,2026-09-20,Sandefjord,IK Start,80,3,0,Mathias Dahl Sauer,H,,Goal
+20,2026-09-20,Tromso,Hamarkameratene,41,0,1,Mohamed Ofkir,A,,Goal
+20,2026-09-20,Tromso,Hamarkameratene,44,1,1,Morten Bjorlo,H,,Goal
+20,2026-09-20,Tromso,Hamarkameratene,60,2,1,Heine Larsen,H,,Goal
+20,2026-09-20,Tromso,Hamarkameratene,85,3,1,Vegard Østraat Erlien,H,,Goal
+20,2026-09-20,Tromso,Hamarkameratene,87,3,2,Vetle Skjaervik,A,,Own Goal
+22,2026-09-20,Viking FK,Lillestrom,8,1,0,Kristoffer Haugen,H,,Goal
+22,2026-09-20,Viking FK,Lillestrom,43,2,0,Gianni Stensness,H,,Goal
+22,2026-09-20,Viking FK,Lillestrom,79,3,0,Peter Christiansen,H,,Penalty - Scored
+22,2026-09-20,SK Brann,Bodo/Glimt,14,0,1,Andreas Helmersen,A,,Goal
+22,2026-09-20,SK Brann,Bodo/Glimt,19,1,1,Eggert Aron Gudmundsson,H,,Goal
+22,2026-09-20,SK Brann,Bodo/Glimt,57,2,1,Kristall Máni Ingason,H,,Goal
+23,2026-10-09,SK Brann,Viking FK,11,0,1,Henrik Heggheim,A,,Goal
+23,2026-10-09,SK Brann,Viking FK,20,0,2,Peter Christiansen,A,,Goal
+23,2026-10-10,Bodo/Glimt,Kristiansund BK,44,1,0,Ola Brynhildsen,H,,Goal
+23,2026-10-10,Bodo/Glimt,Kristiansund BK,66,1,1,Leander Alvheim,A,,Goal
+23,2026-10-10,Bodo/Glimt,Kristiansund BK,72,2,1,Frederik Flex,H,,Own Goal
+23,2026-10-10,Bodo/Glimt,Kristiansund BK,79,3,1,Andreas Helmersen,H,,Goal
+23,2026-10-10,Rosenborg,Sandefjord,5,1,0,Amin Chiakha,H,,Penalty - Scored
+23,2026-10-10,Rosenborg,Sandefjord,73,1,1,Vetle Egeli,A,,Goal
+23,2026-10-11,Fredrikstad,Tromso,26,0,1,Troy Nyhammer,A,,Goal
+23,2026-10-11,Fredrikstad,Tromso,67,1,1,Fredrik Holmé,H,,Goal
+23,2026-10-11,Aalesund,Sarpsborg FK,5,0,1,Eirik Wichne,A,,Goal
+23,2026-10-11,Aalesund,Sarpsborg FK,51,0,2,Sondre Sörli,A,,Goal
+23,2026-10-11,Aalesund,Sarpsborg FK,54,0,3,Noa Williams,A,,Goal
+23,2026-10-11,Aalesund,Sarpsborg FK,65,0,4,Olaus Skarsem,A,,Penalty - Scored
+23,2026-10-11,Aalesund,Sarpsborg FK,70,1,4,Elias Hagen,H,,Goal
+23,2026-10-11,Aalesund,Sarpsborg FK,74,2,4,Elias Hagen,H,,Goal
+21,2026-10-11,IK Start,Hamarkameratene,36,0,1,Luc Mares,A,,Penalty - Scored
+21,2026-10-11,IK Start,Hamarkameratene,43,1,1,John Olav Norheim,H,,Goal
+21,2026-10-11,IK Start,Hamarkameratene,53,1,2,Loris Mettler,A,,Goal
+21,2026-10-11,IK Start,Hamarkameratene,74,1,3,Mohamed Ofkir,A,,Goal
+21,2026-10-11,IK Start,Hamarkameratene,92,1,4,Mohamed Ofkir,A,,Goal
+21,2026-10-11,IK Start,Hamarkameratene,94,2,4,Erlend Segberg,H,,Goal
+23,2026-10-11,Lillestrom,Molde,10,0,1,Sander Kilen,A,,Goal
+23,2026-10-11,Lillestrom,Molde,16,1,1,Vá,H,,Goal
+23,2026-10-11,Lillestrom,Molde,26,1,2,Emil Breivik,A,,Goal
+23,2026-10-11,Lillestrom,Molde,87,2,2,Sander Moen Foss,H,,Goal
+23,2026-10-12,KFUM Oslo,Vålerenga,26,0,1,Aaron Olsen,A,,Goal
+23,2026-10-12,KFUM Oslo,Vålerenga,31,1,1,Bilal Njie,H,,Goal
+23,2026-10-12,KFUM Oslo,Vålerenga,55,2,1,Bjørn Martin Kristensen,H,,Penalty - Scored
+22,2026-10-17,Hamarkameratene,Bodo/Glimt,19,0,1,Ole Didrik Blomberg,A,,Goal
+22,2026-10-17,Hamarkameratene,Bodo/Glimt,38,0,2,Joel Mvuka,A,,Goal
+24,2026-10-17,Kristiansund BK,Aalesund,27,1,0,David Tufekcic,H,,Goal
+24,2026-10-17,Kristiansund BK,Aalesund,36,1,1,Marcus Haagensen Reed,A,,Goal
+24,2026-10-17,Kristiansund BK,Aalesund,65,1,2,Marcus Haagensen Reed,A,,Goal
+24,2026-10-17,Kristiansund BK,Aalesund,76,1,3,Paul Ngongo,A,,Goal
+24,2026-10-17,Kristiansund BK,Aalesund,88,1,4,Mathias Christensen,A,,Goal
+24,2026-10-17,Viking FK,Fredrikstad,7,1,0,Simen Kvia-Egeskog,H,,Goal
+24,2026-10-17,Viking FK,Fredrikstad,27,1,1,Bryan Fiabema,A,,Goal
+24,2026-10-17,Viking FK,Fredrikstad,40,1,2,Gabriel Wesseh,A,,Goal
+24,2026-10-17,Viking FK,Fredrikstad,56,2,2,Peter Christiansen,H,,Goal
+24,2026-10-17,Viking FK,Fredrikstad,57,3,2,Peter Christiansen,H,,Goal
+24,2026-10-18,Sarpsborg FK,Rosenborg,29,0,1,Aslak Witry,A,,Goal
+24,2026-10-18,Sarpsborg FK,Rosenborg,36,0,2,Adrian Pereira,A,,Goal
+24,2026-10-18,Sarpsborg FK,Rosenborg,97,0,3,Jonas Mortensen,A,,Goal
+24,2026-10-18,Molde,IK Start,29,1,0,Sander Kilen,H,,Goal
+24,2026-10-18,Molde,IK Start,39,2,0,Kristian Lonebu,H,,Penalty - Scored
+24,2026-10-18,Molde,IK Start,54,2,1,John Olav Norheim,A,,Goal
+24,2026-10-18,Molde,IK Start,56,3,1,Caleb Sery,H,,Goal
+24,2026-10-18,Molde,IK Start,65,4,1,Sander Kilen,H,,Goal
+24,2026-10-18,Molde,IK Start,76,5,1,Sander Kilen,H,,Goal
+24,2026-10-18,Molde,IK Start,79,6,1,Emil Breivik,H,,Goal
+24,2026-10-18,Sandefjord,Lillestrom,13,0,1,Thomas Lehne Olsen,A,,Goal
+24,2026-10-18,Sandefjord,Lillestrom,24,0,2,Eric Kitolano,A,,Goal
+24,2026-10-18,Vålerenga,SK Brann,36,1,0,Sebastian Jarl,H,,Goal
+24,2026-10-18,Vålerenga,SK Brann,44,1,1,Kristian Eriksen,A,,Goal
+24,2026-10-18,Vålerenga,SK Brann,62,2,1,Lucas Haren,H,,Goal
+24,2026-10-18,Vålerenga,SK Brann,81,3,1,Lucas Haren,H,,Goal
+24,2026-10-18,Tromso,KFUM Oslo,59,1,0,Troy Nyhammer,H,,Goal
+24,2026-10-18,Tromso,KFUM Oslo,66,1,1,Fredrik Berglie,A,,Goal
+12,2026-10-24,Bodo/Glimt,Vålerenga,65,0,1,Lucas Haren,A,,Goal
+23,2026-10-24,Hamarkameratene,Rosenborg,69,0,1,Luc Mares,A,,Own Goal
+23,2026-10-24,Hamarkameratene,Rosenborg,74,0,2,Amin Chiakha,A,,Goal
+23,2026-10-24,Hamarkameratene,Rosenborg,89,0,3,Emil Konradsen Ceïde,A,,Goal
+12,2026-10-25,Viking FK,Tromso,18,1,0,Peter Christiansen,H,,Goal
+12,2026-10-25,Viking FK,Tromso,31,2,0,Henrik Heggheim,H,,Goal
+12,2026-10-25,Viking FK,Tromso,47,3,0,Erik Botheim,H,,Goal
+12,2026-10-25,Viking FK,Tromso,93,3,1,Jesper Grundt,A,,Goal
+12,2026-10-25,IK Start,Sandefjord,71,1,0,Hakon Lorentzen,H,,Goal
+12,2026-10-25,Kristiansund BK,KFUM Oslo,11,1,0,Leander Alvheim,H,,Goal
+12,2026-10-25,Kristiansund BK,KFUM Oslo,20,2,0,David Tufekcic,H,,Goal
+12,2026-10-25,Kristiansund BK,KFUM Oslo,66,2,1,Bilal Njie,A,,Goal
+12,2026-10-25,Kristiansund BK,KFUM Oslo,70,2,2,Robin Rasch,A,,Penalty - Scored
+12,2026-10-25,Lillestrom,SK Brann,23,1,0,Fredrik Gulbrandsen,H,,Goal
+12,2026-10-25,Lillestrom,SK Brann,60,1,1,Kristian Eriksen,A,,Goal
+12,2026-10-25,Lillestrom,SK Brann,64,2,1,Vá,H,,Goal
+12,2026-10-25,Lillestrom,SK Brann,80,3,1,Vá,H,,Goal
+12,2026-10-25,Lillestrom,SK Brann,86,3,2,Noah Holm,A,,Goal
+12,2026-10-25,Sarpsborg FK,Aalesund,19,0,1,Mathias Christensen,A,,Goal
+12,2026-10-25,Sarpsborg FK,Aalesund,85,1,1,Camil Mmaee,H,,Goal
+12,2026-10-25,Sarpsborg FK,Aalesund,94,2,1,Anders Hiim,H,,Goal
+12,2026-10-25,Molde,Fredrikstad,8,0,1,Bryan Fiabema,A,,Goal
+12,2026-10-25,Molde,Fredrikstad,11,1,1,Kristian Lonebu,H,,Goal
+12,2026-10-25,Molde,Fredrikstad,17,2,1,Kristian Lonebu,H,,Goal
+12,2026-10-25,Molde,Fredrikstad,35,3,1,Emil Breivik,H,,Goal
+12,2026-10-25,Molde,Fredrikstad,60,4,1,Kristian Lonebu,H,,Goal
+12,2026-10-25,Molde,Fredrikstad,63,5,1,Kristian Lonebu,H,,Goal
+25,2026-10-30,Bodo/Glimt,Viking FK,4,1,0,Henrik Falchener,H,,Own Goal
+25,2026-10-30,Bodo/Glimt,Viking FK,15,2,0,Andreas Helmersen,H,,Goal
+25,2026-10-30,Bodo/Glimt,Viking FK,32,2,1,Kristoffer Haugen,A,,Goal
+25,2026-10-30,Bodo/Glimt,Viking FK,39,2,2,Erik Botheim,A,,Goal
+25,2026-10-30,Bodo/Glimt,Viking FK,43,3,2,Jens Petter Hauge,H,,Goal
+25,2026-10-31,Fredrikstad,Rosenborg,45,0,1,Amin Chiakha,A,,Goal
+25,2026-10-31,Fredrikstad,Rosenborg,67,0,2,Mads Bomholt,A,,Goal
+25,2026-10-31,Fredrikstad,Rosenborg,93,0,3,Amin Chiakha,A,,Penalty - Scored
+25,2026-10-31,Aalesund,Sandefjord,16,0,1,Evangelos Patoulidis,A,,Goal
+25,2026-10-31,Aalesund,Sandefjord,30,0,2,Jakob Dunsby,A,,Goal
+25,2026-10-31,Aalesund,Sandefjord,38,1,2,Mathias Christensen,H,,Penalty - Scored
+25,2026-10-31,Aalesund,Sandefjord,47,2,2,Uba Charles,H,,Goal
+25,2026-10-31,Aalesund,Sandefjord,50,2,3,Jakob Dunsby,A,,Goal
+25,2026-10-31,Aalesund,Sandefjord,54,2,4,Oscar Kapskarmo,A,,Goal
+25,2026-10-31,Aalesund,Sandefjord,76,3,4,Elias Myrlid,H,,Goal
+25,2026-11-01,SK Brann,Molde,1,1,0,Jonas Torsvik,H,,Goal
+25,2026-11-01,SK Brann,Molde,23,1,1,Sander Kilen,A,,Goal
+25,2026-11-01,SK Brann,Molde,61,2,1,Noah Holm,H,,Goal
+25,2026-11-01,SK Brann,Molde,68,2,2,Kristian Lonebu,A,,Penalty - Scored
+25,2026-11-01,SK Brann,Molde,81,3,2,Kristall Máni Ingason,H,,Goal
+25,2026-11-01,IK Start,Lillestrom,30,0,1,Gustav Nyheim,A,,Goal
+24,2026-11-01,KFUM Oslo,Hamarkameratene,32,1,0,Magnus Retsius Grødem,H,,Goal
+24,2026-11-01,KFUM Oslo,Hamarkameratene,71,2,0,Magnus Retsius Grødem,H,,Goal
+24,2026-11-01,KFUM Oslo,Hamarkameratene,80,2,1,Patrick Metcalfe,A,,Goal
+24,2026-11-01,KFUM Oslo,Hamarkameratene,86,2,2,Henrik Udahl,A,,Goal
+25,2026-11-01,Sarpsborg FK,Kristiansund BK,3,0,1,Marius Elvius,A,,Goal
+25,2026-11-01,Sarpsborg FK,Kristiansund BK,6,0,2,Zymer Bytyqi,A,,Goal
+25,2026-11-01,Sarpsborg FK,Kristiansund BK,31,0,3,Gustav Christensen,A,,Goal
+25,2026-11-01,Sarpsborg FK,Kristiansund BK,49,1,3,Victor Halvorsen,H,,Goal
+25,2026-11-01,Sarpsborg FK,Kristiansund BK,61,2,3,Sondre Sörli,H,,Penalty - Scored
+25,2026-11-01,Sarpsborg FK,Kristiansund BK,96,2,4,Haakon Haugen,A,,Goal
+25,2026-11-01,Vålerenga,Tromso,9,1,0,Ole Saeter,H,,Penalty - Scored
+25,2026-11-01,Vålerenga,Tromso,21,2,0,Ole Saeter,H,,Goal
+25,2026-11-01,Vålerenga,Tromso,50,3,0,Mathias Grundetjern,H,,Goal
+25,2026-11-01,Vålerenga,Tromso,80,4,0,Gabriel Rajkovic,H,,Goal
+26,2026-11-07,Rosenborg,IK Start,27,1,0,Ole Selnaes,H,,Goal
+26,2026-11-07,Rosenborg,IK Start,42,2,0,Jonas Svensson,H,,Goal
+26,2026-11-07,Rosenborg,IK Start,88,3,0,Amin Chiakha,H,,Penalty - Scored
+26,2026-11-07,Rosenborg,IK Start,93,3,1,Nikolas Koutsakos,A,,Goal
+26,2026-11-07,Rosenborg,IK Start,95,4,1,Deni Dasjajev,H,,Own Goal
+26,2026-11-08,Tromso,Bodo/Glimt,46,0,1,Ola Brynhildsen,A,,Goal
+26,2026-11-08,Tromso,Bodo/Glimt,73,0,2,Ola Brynhildsen,A,,Goal
+25,2026-11-08,Hamarkameratene,Sarpsborg FK,76,1,0,Henrik Udahl,H,,Goal
+25,2026-11-08,Hamarkameratene,Sarpsborg FK,86,2,0,Loris Mettler,H,,Goal
+25,2026-11-08,Hamarkameratene,Sarpsborg FK,93,3,0,Snorre Nilsen,H,,Goal
+26,2026-11-08,Lillestrom,Aalesund,11,1,0,Ruben Gabrielsen,H,,Goal
+26,2026-11-08,Lillestrom,Aalesund,18,1,1,Marcus Haagensen Reed,A,,Goal
+26,2026-11-08,Lillestrom,Aalesund,37,1,2,Marcus Haagensen Reed,A,,Goal
+26,2026-11-08,Lillestrom,Aalesund,51,2,2,Henrik Melland,H,,Goal
+26,2026-11-08,Lillestrom,Aalesund,89,3,2,Ruben Gabrielsen,H,,Goal
+26,2026-11-08,Sandefjord,Molde,1,1,0,Evangelos Patoulidis,H,,Goal
+26,2026-11-08,Sandefjord,Molde,9,2,0,Vetle Egeli,H,,Goal
+26,2026-11-08,Sandefjord,Molde,19,2,1,Caleb Sery,A,,Goal
+26,2026-11-08,Sandefjord,Molde,25,3,1,Evangelos Patoulidis,H,,Goal
+26,2026-11-08,Sandefjord,Molde,28,3,2,Kristian Lonebu,A,,Goal
+26,2026-11-08,Sandefjord,Molde,35,3,3,Kristian Lonebu,A,,Goal
+26,2026-11-08,Sandefjord,Molde,48,3,4,Gustav Højbjerg,A,,Own Goal
+26,2026-11-08,Sandefjord,Molde,69,4,4,Evangelos Patoulidis,H,,Goal
+26,2026-11-08,Sandefjord,Molde,84,5,4,Bendik Berntsen,H,,Goal
+26,2026-11-08,Sandefjord,Molde,89,5,5,Sondre Granaas,A,,Goal
+26,2026-11-08,Viking FK,KFUM Oslo,21,1,0,Henrik Bjørdal,H,,Goal
+26,2026-11-08,Viking FK,KFUM Oslo,49,2,0,Peter Christiansen,H,,Goal
+26,2026-11-08,Viking FK,KFUM Oslo,51,3,0,Peter Christiansen,H,,Goal
+26,2026-11-08,Viking FK,KFUM Oslo,55,3,1,Bilal Njie,A,,Goal
+26,2026-11-08,Viking FK,KFUM Oslo,61,4,1,Peter Christiansen,H,,Goal
+26,2026-11-08,Viking FK,KFUM Oslo,92,5,1,Niklas Fuglestad,H,,Goal
+26,2026-11-08,Fredrikstad,SK Brann,52,1,0,Gabriel Wesseh,H,,Goal
+26,2026-11-08,Fredrikstad,SK Brann,60,2,0,Max Nilsson,H,,Goal
+26,2026-11-08,Fredrikstad,SK Brann,82,2,1,Kristall Máni Ingason,A,,Goal
+26,2026-11-08,Fredrikstad,SK Brann,96,2,2,Bard Finne,A,,Goal
+26,2026-11-09,Kristiansund BK,Vålerenga,27,1,0,Marius Elvius,H,,Goal
+27,2026-11-20,Molde,Bodo/Glimt,11,0,1,Ole Didrik Blomberg,A,,Goal
+27,2026-11-20,Molde,Bodo/Glimt,16,0,2,Ola Brynhildsen,A,,Goal
+27,2026-11-20,Molde,Bodo/Glimt,51,0,3,Ole Didrik Blomberg,A,,Goal
+27,2026-11-20,Molde,Bodo/Glimt,74,1,3,Oskar Spiten-Nysæter,H,,Goal
+27,2026-11-20,Molde,Bodo/Glimt,78,1,4,Andreas Helmersen,A,,Goal
+27,2026-11-20,Molde,Bodo/Glimt,95,2,4,Niklas Odegard,H,,Goal
+27,2026-11-21,Tromso,Viking FK,5,1,0,Sander Innvær,H,,Goal
+27,2026-11-21,Tromso,Viking FK,53,2,0,Heine Larsen,H,,Goal
+27,2026-11-21,Tromso,Viking FK,57,3,0,Alexander Warneryd,H,,Goal
+27,2026-11-21,Tromso,Viking FK,88,3,1,Peter Christiansen,A,,Penalty - Scored
+27,2026-11-21,Tromso,Viking FK,94,3,2,Vetle Skjaervik,A,,Own Goal
+27,2026-11-21,Vålerenga,IK Start,40,1,0,Ole Saeter,H,,Penalty - Scored
+27,2026-11-21,Vålerenga,IK Start,66,1,1,Erlend Segberg,A,,Goal
+27,2026-11-21,Vålerenga,IK Start,85,1,2,Eirik Schulze,A,,Goal
+27,2026-11-22,Aalesund,Rosenborg,16,1,0,Marcus Haagensen Reed,H,,Goal
+27,2026-11-22,Aalesund,Rosenborg,24,1,1,Noah Sahsah,A,,Goal
+27,2026-11-22,Aalesund,Rosenborg,57,1,2,Amin Chiakha,A,,Goal
+27,2026-11-22,Aalesund,Rosenborg,93,2,2,Marius Andresen,H,,Goal
+27,2026-11-22,Kristiansund BK,Sandefjord,8,0,1,Vetle Egeli,A,,Goal
+27,2026-11-22,Kristiansund BK,Sandefjord,45,1,1,Leander Alvheim,H,,Goal
+27,2026-11-22,Kristiansund BK,Sandefjord,47,2,1,Zymer Bytyqi,H,,Goal
+27,2026-11-22,Kristiansund BK,Sandefjord,49,2,2,Sander Mork,A,,Goal
+27,2026-11-22,KFUM Oslo,SK Brann,9,1,0,Bilal Njie,H,,Goal
+27,2026-11-22,KFUM Oslo,SK Brann,29,1,1,Ulrick Mathisen,A,,Goal
+27,2026-11-22,KFUM Oslo,SK Brann,42,1,2,Kristall Máni Ingason,A,,Penalty - Scored
+27,2026-11-22,KFUM Oslo,SK Brann,52,1,3,Brage Skaret,A,,Own Goal
+27,2026-11-22,KFUM Oslo,SK Brann,83,2,3,Håkon Hoseth,H,,Goal
+27,2026-11-22,KFUM Oslo,SK Brann,86,2,4,Noah Holm,A,,Goal
+27,2026-11-22,KFUM Oslo,SK Brann,92,3,4,Magnus Retsius Grødem,H,,Goal
+27,2026-11-22,Sarpsborg FK,Lillestrom,78,0,1,Frederik Elkaer,A,,Goal
+27,2026-11-22,Sarpsborg FK,Lillestrom,84,0,2,Eric Kitolano,A,,Goal
+28,2026-11-28,Bodo/Glimt,KFUM Oslo,4,1,0,Fredrik Sjøvold,H,,Goal
+28,2026-11-28,Bodo/Glimt,KFUM Oslo,12,2,0,Jens Petter Hauge,H,,Goal
+28,2026-11-28,Bodo/Glimt,KFUM Oslo,47,3,0,Ole Didrik Blomberg,H,,Goal
+28,2026-11-28,Bodo/Glimt,KFUM Oslo,50,4,0,Ole Didrik Blomberg,H,,Goal
+28,2026-11-28,Bodo/Glimt,KFUM Oslo,64,5,0,Ole Didrik Blomberg,H,,Goal
+28,2026-11-28,Bodo/Glimt,KFUM Oslo,76,6,0,Joshua Kitolano,H,,Goal
+28,2026-11-28,Rosenborg,Molde,11,1,0,Emil Konradsen Ceïde,H,,Goal
+28,2026-11-28,Rosenborg,Molde,30,1,1,Oskar Spiten-Nysæter,A,,Goal
+28,2026-11-28,Rosenborg,Molde,73,2,1,Amin Chiakha,H,,Goal
+28,2026-11-29,Fredrikstad,Aalesund,20,0,1,Marcus Haagensen Reed,A,,Goal
+28,2026-11-29,Fredrikstad,Aalesund,32,1,1,Samuel Leach Holm,H,,Goal
+28,2026-11-29,Fredrikstad,Aalesund,55,1,2,Marcus Haagensen Reed,A,,Goal
+28,2026-11-29,Fredrikstad,Aalesund,83,2,2,Johannes Hummelvoll-Nuñez,H,,Penalty - Scored
+28,2026-11-29,Fredrikstad,Aalesund,94,3,2,Gabriel Wesseh,H,,Goal
+28,2026-11-29,Fredrikstad,Aalesund,99,3,3,Mathias Christensen,A,,Penalty - Scored
+28,2026-11-29,Fredrikstad,Aalesund,101,4,3,Samuel Leach Holm,H,,Goal
+28,2026-11-29,IK Start,Sarpsborg FK,29,1,0,Jesper Cornelius,H,,Goal
+28,2026-11-29,IK Start,Sarpsborg FK,41,1,1,Olaus Skarsem,A,,Goal
+28,2026-11-29,IK Start,Sarpsborg FK,68,2,1,Mikael Ugland,H,,Goal
+28,2026-11-29,SK Brann,Kristiansund BK,61,1,0,Brage Berg Haugen,H,,Goal
+28,2026-11-29,SK Brann,Kristiansund BK,93,2,0,Julian Laegreid,H,,Goal
+28,2026-11-29,Sandefjord,Tromso,8,0,1,Morten Bjorlo,A,,Goal
+28,2026-11-29,Sandefjord,Tromso,13,0,2,Heine Larsen,A,,Goal
+28,2026-11-29,Sandefjord,Tromso,30,1,2,Oscar Kapskarmo,H,,Goal
+28,2026-11-29,Sandefjord,Tromso,76,2,2,Bendik Berntsen,H,,Goal
+28,2026-11-29,Viking FK,Vålerenga,2,1,0,Henrik Heggheim,H,,Goal
+28,2026-11-29,Viking FK,Vålerenga,24,2,0,Gianni Stensness,H,,Goal
+28,2026-11-29,Viking FK,Vålerenga,32,3,0,Erik Botheim,H,,Goal
+28,2026-11-29,Viking FK,Vålerenga,43,4,0,Henrik Heggheim,H,,Goal
+28,2026-11-29,Viking FK,Vålerenga,66,5,0,Erik Botheim,H,,Goal
+28,2026-11-29,Viking FK,Vålerenga,75,6,0,Gianni Stensness,H,,Goal
+28,2026-11-29,Viking FK,Vålerenga,92,6,1,Havard Nielsen,A,,Goal
+28,2026-11-29,Viking FK,Vålerenga,94,6,2,Havard Nielsen,A,,Goal
+28,2026-11-29,Viking FK,Vålerenga,96,7,2,Veton Berisha,H,,Goal
+29,2026-11-30,Lillestrom,Hamarkameratene,18,1,0,Thomas Lehne Olsen,H,,Goal
+29,2026-11-30,Lillestrom,Hamarkameratene,63,2,0,Stian Kristiansen,H,,Goal
+29,2026-12-04,Molde,Viking FK,14,0,1,Peter Christiansen,A,,Goal
+29,2026-12-04,Molde,Viking FK,26,1,1,Oskar Spiten-Nysæter,H,,Goal
+29,2026-12-04,Molde,Viking FK,40,1,2,Mads Myklebust,A,,Own Goal
+29,2026-12-04,Molde,Viking FK,46,2,2,Daniel Daga,H,,Goal
+29,2026-12-04,Molde,Viking FK,51,2,3,Henrik Heggheim,A,,Goal
+29,2026-12-04,Molde,Viking FK,59,2,4,Zlatko Tripic,A,,Goal
+29,2026-12-04,Molde,Viking FK,74,3,4,Oskar Spiten-Nysæter,H,,Goal
+29,2026-12-04,Molde,Viking FK,90,3,5,Veton Berisha,A,,Goal
+29,2026-12-05,Aalesund,Bodo/Glimt,3,0,1,Joshua Kitolano,A,,Goal
+29,2026-12-05,Aalesund,Bodo/Glimt,12,1,1,Paul Ngongo,H,,Goal
+29,2026-12-05,Aalesund,Bodo/Glimt,82,1,2,Andreas Helmersen,A,,Goal
+29,2026-12-05,Aalesund,Bodo/Glimt,85,1,3,Jens Petter Hauge,A,,Goal
+29,2026-12-05,Aalesund,Bodo/Glimt,88,1,4,Patrick Berg,A,,Goal
+29,2026-12-05,Vålerenga,Rosenborg,25,0,1,Aslak Witry,A,,Goal
+29,2026-12-05,Vålerenga,Rosenborg,33,0,2,Amin Chiakha,A,,Goal
+29,2026-12-05,Vålerenga,Rosenborg,42,0,3,Noah Sahsah,A,,Goal
+29,2026-12-05,Vålerenga,Rosenborg,67,1,3,Mathias Grundetjern,H,,Goal
+29,2026-12-05,Vålerenga,Rosenborg,79,2,3,Lucas Haren,H,,Penalty - Scored
+29,2026-12-05,Vålerenga,Rosenborg,91,3,3,Sebastian Jarl,H,,Goal
+29,2026-12-06,Sarpsborg FK,SK Brann,22,1,0,Sondre Sörli,H,,Goal
+29,2026-12-06,Sarpsborg FK,SK Brann,24,1,1,Fredrik Knudsen,A,,Goal
+29,2026-12-06,Sarpsborg FK,SK Brann,47,2,1,Daniel Karlsbakk,H,,Goal
+29,2026-12-06,Sarpsborg FK,SK Brann,54,3,1,Daniel Karlsbakk,H,,Goal
+29,2026-12-06,Sarpsborg FK,SK Brann,66,3,2,Kristall Máni Ingason,A,,Goal
+29,2026-12-06,KFUM Oslo,Fredrikstad,51,1,0,Jonas Hjorth,H,,Goal
+29,2026-12-06,KFUM Oslo,Fredrikstad,66,2,0,Magnus Retsius Grødem,H,,Goal
+29,2026-12-06,KFUM Oslo,Fredrikstad,82,2,1,Sondre Sorlokk,A,,Goal
+29,2026-12-06,Kristiansund BK,Lillestrom,27,1,0,Heine Gikling Bruseth,H,,Goal
+29,2026-12-06,Kristiansund BK,Lillestrom,31,2,0,Syver Skeide,H,,Goal
+29,2026-12-06,Kristiansund BK,Lillestrom,71,3,0,Sander Svendsen,H,,Goal
+29,2026-12-06,Kristiansund BK,Lillestrom,75,4,0,Jesper Isaksen,H,,Goal
+29,2026-12-06,Tromso,IK Start,10,1,0,John Olav Norheim,H,,Own Goal
+29,2026-12-06,Tromso,IK Start,15,2,0,Lars Olden Larsen,H,,Goal
+29,2026-12-06,Tromso,IK Start,71,3,0,Lars Olden Larsen,H,,Goal
+29,2026-12-06,Tromso,IK Start,90,4,0,Ruben Jenssen,H,,Goal
+29,2026-12-06,Tromso,IK Start,92,5,0,Aleksander Elvebu,H,,Goal
+29,2026-12-06,Hamarkameratene,Sandefjord,17,0,1,Oscar Kapskarmo,A,,Goal
+29,2026-12-06,Hamarkameratene,Sandefjord,23,1,1,Snorre Nilsen,H,,Goal
+29,2026-12-06,Hamarkameratene,Sandefjord,39,1,2,Fredrik Pedersen,A,,Goal
+29,2026-12-06,Hamarkameratene,Sandefjord,62,2,2,Aksel Potur,H,,Goal
+29,2026-12-06,Hamarkameratene,Sandefjord,65,3,2,Henrik Udahl,H,,Goal
+29,2026-12-06,Hamarkameratene,Sandefjord,88,3,3,Jakob Nielsen,A,,Goal
+30,2026-12-13,Bodo/Glimt,Sarpsborg FK,76,1,0,Ole Didrik Blomberg,H,,Penalty - Scored
+30,2026-12-13,Fredrikstad,Molde,11,0,1,Trent Kone-Doherty,A,,Goal
+30,2026-12-13,Fredrikstad,Molde,57,1,1,Gabriel Wesseh,H,,Goal
+30,2026-12-13,Fredrikstad,Molde,61,1,2,Oskar Spiten-Nysæter,A,,Goal
+30,2026-12-13,Fredrikstad,Molde,77,2,2,Benjamin Thoresen Faraas,H,,Goal
+30,2026-12-13,IK Start,Kristiansund BK,4,0,1,Gustav Christensen,A,,Goal
+30,2026-12-13,IK Start,Kristiansund BK,51,0,2,Marius Elvius,A,,Goal
+30,2026-12-13,IK Start,Kristiansund BK,60,0,3,David Tufekcic,A,,Goal
+30,2026-12-13,IK Start,Kristiansund BK,88,1,3,Filip Strømland Lien,H,,Goal
+30,2026-12-13,Lillestrom,Tromso,55,0,1,Heine Larsen,A,,Goal
+30,2026-12-13,Lillestrom,Tromso,69,0,2,Morten Bjorlo,A,,Goal
+30,2026-12-13,Lillestrom,Tromso,79,0,3,Lars Olden Larsen,A,,Goal
+30,2026-12-13,Rosenborg,KFUM Oslo,26,1,0,Amin Chiakha,H,,Goal
+30,2026-12-13,Rosenborg,KFUM Oslo,31,2,0,Emil Konradsen Ceïde,H,,Goal
+30,2026-12-13,Rosenborg,KFUM Oslo,39,3,0,Amin Chiakha,H,,Goal
+30,2026-12-13,Rosenborg,KFUM Oslo,47,4,0,Sander Hansen Sjokvist,H,,Own Goal
+30,2026-12-13,Rosenborg,KFUM Oslo,50,4,1,Magnus Retsius Grødem,A,,Goal
+30,2026-12-13,Rosenborg,KFUM Oslo,81,5,1,Simen Bolkan Nordli,H,,Goal
+30,2026-12-13,SK Brann,Aalesund,26,0,1,Philip Aukland,A,,Goal
+30,2026-12-13,SK Brann,Aalesund,37,0,2,Jakob Nyland Orsahl,A,,Goal
+30,2026-12-13,Sandefjord,Vålerenga,2,1,0,Håkon Krogelien,H,,Goal
+30,2026-12-13,Sandefjord,Vålerenga,11,2,0,Jakob Dunsby,H,,Goal
+30,2026-12-13,Sandefjord,Vålerenga,55,3,0,Oscar Kapskarmo,H,,Penalty - Scored
+30,2026-12-13,Viking FK,Hamarkameratene,61,1,0,Kristoffer Askildsen,H,,Goal
+30,2026-12-13,Viking FK,Hamarkameratene,68,2,0,Peter Christiansen,H,,Goal
+30,2026-12-13,Viking FK,Hamarkameratene,90,3,0,Tobias Moi,H,,Goal

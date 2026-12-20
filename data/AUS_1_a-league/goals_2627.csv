@@ -1,0 +1,107 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-10-17,Auckland FC,Melbourne City FC,35,1,0,Lachlan Bayliss,H,,Goal
+1,2026-10-17,Auckland FC,Melbourne City FC,42,1,1,Quinn Macnicol,A,Kavian Rahmani,Goal
+1,2026-10-17,Auckland FC,Melbourne City FC,53,2,1,Lachlan Bayliss,H,,Goal
+1,2026-10-17,Auckland FC,Melbourne City FC,85,3,1,Lachlan Brook,H,Francis de Vries,Goal
+1,2026-10-17,Macarthur FC,Perth Glory FC,59,0,1,Tom Lawrence,A,William Freney,Goal
+1,2026-10-17,Macarthur FC,Perth Glory FC,86,1,1,Ryan Fraser,H,,Penalty - Scored
+1,2026-10-17,Central Coast Mariners FC,Newcastle Jets,11,1,0,Ali Auglah,H,,Penalty - Scored
+1,2026-10-17,Central Coast Mariners FC,Newcastle Jets,49,1,1,Patrick Wood,A,Joe Shaughnessy,Goal
+1,2026-10-17,Central Coast Mariners FC,Newcastle Jets,60,2,1,Oliver Lavale,H,,Penalty - Scored
+1,2026-10-17,Central Coast Mariners FC,Newcastle Jets,78,2,2,Oliver Lavale,A,,Own Goal
+1,2026-10-18,Wellington Phoenix,Melbourne Victory,24,0,1,Charles Nduka,A,,Goal
+1,2026-10-18,Wellington Phoenix,Melbourne Victory,77,1,1,Riley Bidois,H,Nathan Walker,Goal
+2,2026-10-23,Brisbane Roar FC,Perth Glory FC,28,1,0,Justin Vidic,H,Tate Russell,Goal
+2,2026-10-23,Brisbane Roar FC,Perth Glory FC,42,2,0,Nam Tae-Hee,H,,Goal
+2,2026-10-23,Brisbane Roar FC,Perth Glory FC,60,2,1,Matthew Ellis,A,,Goal
+2,2026-10-24,Newcastle Jets,Macarthur FC,5,1,0,Xavier Bertoncello,H,Daniel Wilmering,Goal
+2,2026-10-24,Newcastle Jets,Macarthur FC,70,1,1,Musa Toure,A,Ryan Fraser,Goal
+2,2026-10-24,Western Sydney Wanderers FC,Auckland FC,24,0,1,Luka Vicelich,A,Francis de Vries,Goal
+2,2026-10-24,Western Sydney Wanderers FC,Auckland FC,43,1,1,Brandon Borrello,H,Dylan Scicluna,Goal
+2,2026-10-24,Western Sydney Wanderers FC,Auckland FC,46,2,1,William Gillion,H,,Goal
+2,2026-10-24,Western Sydney Wanderers FC,Auckland FC,50,3,1,Nicolas Milanovic,H,,Goal
+2,2026-10-24,Western Sydney Wanderers FC,Auckland FC,68,3,2,Brandon Borrello,A,,Own Goal
+2,2026-10-24,Western Sydney Wanderers FC,Auckland FC,86,4,2,Miguel Di Pizio,H,Dylan Scicluna,Goal
+2,2026-10-24,Western Sydney Wanderers FC,Auckland FC,89,5,2,Atiya Waraga,H,Aydan Hammond,Goal
+2,2026-10-24,Melbourne Victory,Melbourne City FC,7,1,0,Keegan Jelacic,H,Charles Nduka,Goal
+2,2026-10-24,Melbourne Victory,Melbourne City FC,53,1,1,Andrew Nabbout,A,Emiliano Marcondes,Goal
+2,2026-10-25,Wellington Phoenix,Central Coast Mariners FC,57,1,0,Corban Piper,H,Kazuki Nagasawa,Goal
+2,2026-10-25,Sydney FC,Adelaide United FC,16,0,1,Brody Burkitt,A,,Goal
+2,2026-10-25,Sydney FC,Adelaide United FC,64,1,1,Rhys Youlley,H,Tiago Quintal,Goal
+2,2026-10-25,Sydney FC,Adelaide United FC,73,2,1,Oriola Sunday,H,Al Hassan Toure,Goal
+3,2026-10-30,Brisbane Roar FC,Auckland FC,11,0,1,Hiroki Sakai,A,,Goal
+3,2026-10-30,Brisbane Roar FC,Auckland FC,95,1,1,Tom Aldred,H,,Goal
+3,2026-10-31,Newcastle Jets,Wellington Phoenix,14,0,1,Corban Piper,A,Kazuki Nagasawa,Goal
+3,2026-10-31,Newcastle Jets,Wellington Phoenix,87,0,2,Riley Bidois,A,Kazuki Nagasawa,Goal
+3,2026-10-31,Newcastle Jets,Wellington Phoenix,93,0,3,Nathan Walker,A,Kazuki Nagasawa,Goal
+3,2026-10-31,Melbourne City FC,Sydney FC,36,0,1,Al Hassan Toure,A,Oriola Sunday,Goal
+3,2026-10-31,Melbourne City FC,Sydney FC,46,1,1,Emiliano Marcondes,H,Julio Cascante,Goal
+3,2026-10-31,Melbourne City FC,Sydney FC,62,2,1,Awer Mabil,H,Emiliano Marcondes,Goal
+3,2026-11-01,Melbourne Victory,Central Coast Mariners FC,69,1,0,Jordi Valadon,H,Charles Nduka,Goal
+3,2026-11-01,Perth Glory FC,Adelaide United FC,16,1,0,Jaiden Kucharski,H,,Goal
+3,2026-11-01,Perth Glory FC,Adelaide United FC,20,2,0,Tadiwanashe Kuzamba,H,Jaiden Kucharski,Goal
+3,2026-11-01,Perth Glory FC,Adelaide United FC,33,3,0,Stefan Colakovski,H,,Goal
+4,2026-11-06,Sydney FC,Central Coast Mariners FC,31,1,0,Al Hassan Toure,H,,Penalty - Scored
+4,2026-11-06,Sydney FC,Central Coast Mariners FC,42,2,0,Al Hassan Toure,H,Akol Akon,Goal
+4,2026-11-06,Sydney FC,Central Coast Mariners FC,50,3,0,Al Hassan Toure,H,Oriola Sunday,Goal
+4,2026-11-06,Sydney FC,Central Coast Mariners FC,85,4,0,Gabriel Popovic,H,Tiago Quintal,Goal
+4,2026-11-06,Sydney FC,Central Coast Mariners FC,91,4,1,Oliver Lavale,A,,Penalty - Scored
+4,2026-11-07,Melbourne City FC,Western Sydney Wanderers FC,4,1,0,Matheus Rossetto,H,,Goal
+4,2026-11-07,Melbourne City FC,Western Sydney Wanderers FC,45,1,1,Nicolas Milanovic,A,Dylan Scicluna,Goal
+4,2026-11-07,Melbourne City FC,Western Sydney Wanderers FC,62,2,1,Andrew Nabbout,H,Julio Cascante,Goal
+4,2026-11-07,Perth Glory FC,Newcastle Jets,39,1,0,Jaiden Kucharski,H,Sebastian Despotovski,Goal
+4,2026-11-07,Perth Glory FC,Newcastle Jets,48,2,0,Jaiden Kucharski,H,Sam Sutton,Goal
+4,2026-11-07,Perth Glory FC,Newcastle Jets,92,2,1,Nikolaos Vergos,A,Daniel Wilmering,Goal
+4,2026-11-08,Macarthur FC,Brisbane Roar FC,48,0,1,Sabit Ngor,A,George Plusnin,Goal
+4,2026-11-08,Macarthur FC,Brisbane Roar FC,64,1,1,Apostolos Stamatelopoulos,H,Musa Toure,Goal
+4,2026-11-08,Macarthur FC,Brisbane Roar FC,95,1,2,Justin Vidic,A,Jordan Lauton,Goal
+4,2026-11-08,Adelaide United FC,Melbourne Victory,48,1,0,Brody Burkitt,H,Juan Muñiz,Goal
+4,2026-11-08,Adelaide United FC,Melbourne Victory,64,1,1,Jordi Valadon,A,,Goal
+4,2026-11-08,Adelaide United FC,Melbourne Victory,70,1,2,Keegan Jelacic,A,Clarismario Rodrigues,Goal
+4,2026-11-08,Adelaide United FC,Melbourne Victory,99,2,2,Joey Garuccio,H,Ryan Kitto,Goal
+5,2026-11-20,Western Sydney Wanderers FC,Adelaide United FC,43,0,1,Jay Barnett,A,Brody Burkitt,Goal
+5,2026-11-20,Western Sydney Wanderers FC,Adelaide United FC,47,1,1,Brandon Borrello,H,William Gillion,Goal
+5,2026-11-20,Western Sydney Wanderers FC,Adelaide United FC,53,1,2,Craig Goodwin,A,Harry Crawford,Goal
+5,2026-11-20,Western Sydney Wanderers FC,Adelaide United FC,57,2,2,Brandon Borrello,H,,Penalty - Scored
+5,2026-11-20,Western Sydney Wanderers FC,Adelaide United FC,88,3,2,William Gillion,H,Atiya Waraga,Goal
+5,2026-11-20,Western Sydney Wanderers FC,Adelaide United FC,93,4,2,William Gillion,H,Atiya Waraga,Goal
+5,2026-11-21,Auckland FC,Melbourne Victory,89,1,0,Lachlan Bayliss,H,Lachlan Brook,Goal
+5,2026-11-22,Wellington Phoenix,Macarthur FC,6,0,1,Apostolos Stamatelopoulos,A,Ryan Fraser,Goal
+5,2026-11-22,Wellington Phoenix,Macarthur FC,19,0,2,Dean Bosnjak,A,Alex Robinson,Goal
+5,2026-11-22,Wellington Phoenix,Macarthur FC,88,1,2,Riley Bidois,H,,Goal
+6,2026-11-27,Macarthur FC,Melbourne City FC,5,1,0,Apostolos Stamatelopoulos,H,,Goal
+6,2026-11-27,Macarthur FC,Melbourne City FC,33,2,0,Ryan Fraser,H,,Goal
+6,2026-11-28,Central Coast Mariners FC,Auckland FC,13,0,1,Hiroki Sakai,A,Logan Rogerson,Goal
+6,2026-11-28,Central Coast Mariners FC,Auckland FC,19,1,1,Bailey Brandtman,H,Storm Roux,Goal
+6,2026-11-28,Central Coast Mariners FC,Auckland FC,34,1,2,Lachlan Brook,A,Lachlan Bayliss,Goal
+6,2026-11-28,Central Coast Mariners FC,Auckland FC,46,2,2,Oliver Lavale,H,Bailey Brandtman,Goal
+7,2026-12-05,Western Sydney Wanderers FC,Perth Glory FC,71,1,0,Miguel Di Pizio,H,Steven Ugarkovic,Goal
+7,2026-12-06,Wellington Phoenix,Adelaide United FC,6,0,1,Juan Muñiz,A,Jonny Yull,Goal
+7,2026-12-06,Wellington Phoenix,Adelaide United FC,11,1,1,Corban Piper,H,Bryce Duke,Goal
+7,2026-12-06,Wellington Phoenix,Adelaide United FC,48,2,1,Rafael Durán,H,,Goal
+7,2026-12-06,Sydney FC,Melbourne Victory,34,0,1,Clarismario Rodrigues,A,Keegan Jelacic,Goal
+7,2026-12-06,Sydney FC,Melbourne Victory,39,0,2,Guillermo May,A,Denis Genreau,Goal
+8,2026-12-12,Auckland FC,Sydney FC,63,0,1,Logan Rogerson,A,,Own Goal
+8,2026-12-12,Central Coast Mariners FC,Brisbane Roar FC,36,0,1,Marko Ilic,A,Nathan Amanatidis,Goal
+8,2026-12-12,Melbourne Victory,Newcastle Jets,5,1,0,Matthew Grimaldi,H,Guillermo May,Goal
+8,2026-12-12,Melbourne Victory,Newcastle Jets,49,2,0,Matthew Grimaldi,H,Denis Genreau,Goal
+8,2026-12-12,Melbourne Victory,Newcastle Jets,72,2,1,Nikolaos Vergos,A,Will Dobson,Goal
+8,2026-12-13,Western Sydney Wanderers FC,Wellington Phoenix,7,0,1,Kazuki Nagasawa,A,Corban Piper,Goal
+8,2026-12-13,Western Sydney Wanderers FC,Wellington Phoenix,20,1,1,Brandon Borrello,H,Angus Thurgate,Goal
+8,2026-12-13,Western Sydney Wanderers FC,Wellington Phoenix,43,1,2,Max Anderson,A,,Goal
+8,2026-12-13,Western Sydney Wanderers FC,Wellington Phoenix,49,1,3,Bill Tuiloma,A,Max Anderson,Goal
+8,2026-12-13,Western Sydney Wanderers FC,Wellington Phoenix,58,1,4,Corban Piper,A,Kazuki Nagasawa,Goal
+8,2026-12-13,Western Sydney Wanderers FC,Wellington Phoenix,76,1,5,Riley Bidois,A,Bryce Duke,Goal
+8,2026-12-13,Western Sydney Wanderers FC,Wellington Phoenix,85,1,6,Riley Bidois,A,Bryce Duke,Goal
+9,2026-12-15,Adelaide United FC,Brisbane Roar FC,12,0,1,Nam Tae-Hee,A,Marko Ilic,Goal
+9,2026-12-18,Sydney FC,Perth Glory FC,61,0,1,Henry Hore,A,,Goal
+9,2026-12-18,Sydney FC,Perth Glory FC,86,1,1,Gabriel Popovic,H,Tiago Quintal,Goal
+9,2026-12-18,Sydney FC,Perth Glory FC,99,2,1,Gabriel Popovic,H,Alexandar Popovic,Goal
+9,2026-12-19,Wellington Phoenix,Auckland FC,7,0,1,Lachlan Bayliss,A,Jonty Bidois,Goal
+9,2026-12-19,Wellington Phoenix,Auckland FC,31,1,1,Ronan Wynne,H,,Own Goal
+9,2026-12-19,Wellington Phoenix,Auckland FC,38,1,2,Lachlan Brook,A,Francis de Vries,Goal
+9,2026-12-19,Wellington Phoenix,Auckland FC,65,1,3,Lachlan Bayliss,A,,Goal
+9,2026-12-19,Brisbane Roar FC,Western Sydney Wanderers FC,60,0,1,Panashe Madanha,A,Miguel Di Pizio,Goal
+9,2026-12-19,Brisbane Roar FC,Western Sydney Wanderers FC,64,0,2,Nicolas Milanovic,A,Brandon Borrello,Goal
+9,2026-12-20,Adelaide United FC,Newcastle Jets,54,0,1,Xavier Bertoncello,A,,Goal
+9,2026-12-20,Adelaide United FC,Newcastle Jets,89,1,1,Juan Muñiz,H,,Penalty - Scored

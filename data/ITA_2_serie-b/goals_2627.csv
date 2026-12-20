@@ -1,0 +1,478 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-08-21,Vicenza,Catanzaro,17,0,1,Marco D'Alessandro,A,,Goal
+1,2026-08-21,Vicenza,Catanzaro,39,1,1,Giuseppe Cuomo,H,,Goal
+1,2026-08-21,Vicenza,Catanzaro,51,1,2,Bruno Verrengia,A,,Goal
+1,2026-08-21,Vicenza,Catanzaro,80,2,2,Alessandro Pietrelli,H,,Goal
+1,2026-08-21,Vicenza,Catanzaro,89,3,2,Claudio Morra,H,,Goal
+1,2026-08-22,Carrarese,Mantova,22,0,1,Francesco Ruocco,A,,Goal
+1,2026-08-22,Carrarese,Mantova,61,0,2,Rares Ilie,A,,Goal
+1,2026-08-22,Carrarese,Mantova,80,1,2,Pietro Pinelli,H,,Goal
+1,2026-08-22,Sudtirol,Virtus Entella,90,1,0,Simone Davi,H,,Goal
+1,2026-08-22,Benevento,Modena,26,1,0,Francesco Salvemini,H,,Goal
+1,2026-08-22,Benevento,Modena,65,1,1,Simone Santoro,A,,Goal
+1,2026-08-22,Benevento,Modena,76,1,2,Guiseppe Caso,A,,Goal
+1,2026-08-22,Empoli,Cremonese,21,1,0,Steven Shpendi,H,,Goal
+1,2026-08-22,US Avellino,Arezzo,15,1,0,Raffaele Russo,H,,Goal
+1,2026-08-22,US Avellino,Arezzo,56,1,1,Pietro Cianci,A,,Penalty - Scored
+1,2026-08-22,US Avellino,Arezzo,90,1,2,Artur Ionita,A,,Goal
+1,2026-08-23,Hellas Verona,Ascoli,21,1,0,Samuele Mulattieri,H,,Goal
+1,2026-08-23,Hellas Verona,Ascoli,53,1,1,Andrea Silipo,A,,Goal
+1,2026-08-23,Hellas Verona,Ascoli,56,1,2,Simone D'Uffizi,A,,Goal
+1,2026-08-23,Pisa,Padova,63,0,1,Pietro Fusi,A,,Goal
+1,2026-08-23,Cesena,Sampdoria,17,1,0,Cristian Shpendi,H,,Goal
+1,2026-08-23,Cesena,Sampdoria,83,1,1,Liam Henderson,A,,Goal
+1,2026-08-23,Palermo,Juve Stabia,4,1,0,Dennis Johnsen,H,,Goal
+2,2026-08-28,Cremonese,Modena,31,0,1,Giacomo Olzer,A,,Goal
+2,2026-08-28,Cremonese,Modena,45,0,2,Giacomo Olzer,A,,Goal
+2,2026-08-28,Cremonese,Modena,55,0,3,Guiseppe Caso,A,,Goal
+2,2026-08-29,Sampdoria,Juve Stabia,48,1,0,Gennaro Tutino,H,,Goal
+2,2026-08-29,Sampdoria,Juve Stabia,73,1,1,Marco Bellich,A,,Goal
+2,2026-08-29,Sampdoria,Juve Stabia,82,1,2,Antonio Di Nardo,A,,Goal
+2,2026-08-29,Virtus Entella,Cesena,25,0,1,Antonio Fiori,A,,Goal
+2,2026-08-29,Virtus Entella,Cesena,36,0,2,Cristian Shpendi,A,,Goal
+2,2026-08-29,Virtus Entella,Cesena,42,1,2,Andrea Tiritiello,H,,Goal
+2,2026-08-29,Ascoli,Carrarese,51,0,1,Fabio Abiuso,A,,Goal
+2,2026-08-29,Ascoli,Carrarese,82,1,1,Gabriele Gori,H,,Goal
+2,2026-08-29,Padova,Hellas Verona,25,1,0,Andrias Edmundsson,H,,Own Goal
+2,2026-08-29,Padova,Hellas Verona,67,1,1,Amin Sarr,A,,Penalty - Scored
+2,2026-08-29,US Avellino,Vicenza,11,1,0,Michele Besaggio,H,,Goal
+2,2026-08-29,US Avellino,Vicenza,16,2,0,Raffaele Russo,H,,Goal
+2,2026-08-29,US Avellino,Vicenza,46,3,0,Brando Moruzzi,H,,Goal
+2,2026-08-30,Arezzo,Palermo,21,0,1,Dennis Johnsen,A,,Goal
+2,2026-08-30,Arezzo,Palermo,55,0,2,Filippo Ranocchia,A,,Goal
+2,2026-08-30,Arezzo,Palermo,60,1,2,Pietro Cianci,H,,Goal
+2,2026-08-30,Arezzo,Palermo,74,2,2,Camillo Tavernelli,H,,Goal
+2,2026-08-30,Arezzo,Palermo,94,2,3,Tommaso Augello,A,,Goal
+2,2026-08-30,Mantova,Empoli,51,0,1,Edoardo Saporiti,A,,Goal
+2,2026-08-30,Mantova,Empoli,58,1,1,Francesco Ruocco,H,,Goal
+2,2026-08-30,Mantova,Empoli,61,2,1,Vanja Vlahovic,H,,Goal
+2,2026-08-30,Mantova,Empoli,90,3,1,Fahem Benaissa-Yahia,H,,Goal
+2,2026-08-30,Benevento,Sudtirol,69,0,1,Silvio Merkaj,A,,Goal
+2,2026-08-30,Benevento,Sudtirol,92,1,1,Francesco Salvemini,H,,Penalty - Scored
+2,2026-08-30,Pisa,Catanzaro,22,0,1,Pietro Iemmello,A,,Goal
+2,2026-08-30,Pisa,Catanzaro,28,1,1,Simone Canestrelli,H,,Goal
+2,2026-08-30,Pisa,Catanzaro,30,2,1,Giuseppe Leone,H,,Goal
+3,2026-09-05,Sudtirol,Catanzaro,86,1,0,Rares Burnete,H,,Goal
+3,2026-09-05,Sudtirol,Catanzaro,89,2,0,Kenny Mixtur,H,,Goal
+3,2026-09-05,Ascoli,Benevento,84,1,0,Matteo Brunori Sandri,H,,Penalty - Scored
+3,2026-09-05,Carrarese,Empoli,74,0,1,Bohdan Popov,A,,Goal
+3,2026-09-06,Cesena,Mantova,31,0,1,Francesco Ruocco,A,,Goal
+3,2026-09-06,Cesena,Mantova,77,1,1,Cristian Shpendi,H,,Goal
+3,2026-09-06,Juve Stabia,Pisa,42,0,1,Arturo Calabresi,A,,Goal
+3,2026-09-06,Juve Stabia,Pisa,68,0,2,Matteo Tramoni,A,,Goal
+3,2026-09-06,Juve Stabia,Pisa,80,0,3,Francesco Coppola,A,,Goal
+3,2026-09-06,Modena,US Avellino,8,0,1,Michele Besaggio,A,,Goal
+3,2026-09-06,Virtus Entella,Vicenza,22,0,1,Gabriele Moncini,A,,Goal
+3,2026-09-06,Virtus Entella,Vicenza,37,1,1,Mattia Alborghetti,H,,Goal
+3,2026-09-06,Virtus Entella,Vicenza,75,1,2,Silvio Merkaj,A,,Goal
+3,2026-09-06,Virtus Entella,Vicenza,86,2,2,Giacomo Corona,H,,Goal
+3,2026-09-06,Hellas Verona,Arezzo,50,1,0,Gabriele Zappa,H,,Goal
+3,2026-09-06,Hellas Verona,Arezzo,58,2,0,Samuele Mulattieri,H,,Goal
+3,2026-09-06,Hellas Verona,Arezzo,75,3,0,Salvatore Cerbone,H,,Goal
+3,2026-09-06,Hellas Verona,Arezzo,78,4,0,Salvatore Cerbone,H,,Goal
+3,2026-09-06,Hellas Verona,Arezzo,85,5,0,Edoardo Iannoni,H,,Goal
+3,2026-09-06,Cremonese,Padova,1,1,0,Federico Bonazzoli,H,,Goal
+3,2026-09-06,Cremonese,Padova,5,2,0,Adin Licina,H,,Goal
+3,2026-09-06,Cremonese,Padova,46,2,1,Marco Pompetti,A,,Goal
+3,2026-09-06,Cremonese,Padova,56,3,1,Federico Bonazzoli,H,,Goal
+4,2026-09-07,Palermo,Sampdoria,9,1,0,Gabriel Strefezza,H,,Goal
+4,2026-09-07,Palermo,Sampdoria,33,2,0,Joel Pohjanpalo,H,,Goal
+4,2026-09-07,Palermo,Sampdoria,63,2,1,Lorenzo Insigne,A,,Goal
+4,2026-09-07,Palermo,Sampdoria,94,3,1,Antonio Palumbo,H,,Goal
+4,2026-09-11,Empoli,Arezzo,74,0,1,Simone Romagnoli,A,,Own Goal
+4,2026-09-11,Benevento,Hellas Verona,17,1,0,Edoardo Pierozzi,H,,Goal
+4,2026-09-11,Benevento,Hellas Verona,24,1,1,Amin Sarr,A,,Goal
+4,2026-09-11,Benevento,Hellas Verona,59,2,1,David Okereke,H,,Goal
+4,2026-09-11,Benevento,Hellas Verona,65,3,1,Davide Lamesta,H,,Goal
+4,2026-09-11,Pisa,Virtus Entella,2,0,1,Bernat Guiu,A,,Goal
+4,2026-09-11,Pisa,Virtus Entella,32,0,2,Luigi Cuppone,A,,Goal
+4,2026-09-11,Pisa,Virtus Entella,47,0,3,Andrea Franzoni,A,,Goal
+4,2026-09-11,Pisa,Virtus Entella,73,1,3,Omar Correia,H,,Goal
+4,2026-09-11,Pisa,Virtus Entella,80,1,4,Mattia Tirelli,A,,Goal
+4,2026-09-12,Padova,Ascoli,63,1,0,Nicolas Galazzi,H,,Goal
+4,2026-09-12,Sudtirol,Modena,35,1,0,Okoro Obinna,H,,Goal
+4,2026-09-12,Sudtirol,Modena,88,1,1,Giuseppe Ambrosino,A,,Goal
+4,2026-09-12,Vicenza,Juve Stabia,52,1,0,Tommaso Corazza,H,,Goal
+4,2026-09-12,Vicenza,Juve Stabia,78,1,1,Antonio Di Nardo,A,,Penalty - Scored
+4,2026-09-12,Catanzaro,Carrarese,83,1,0,Pietro Iemmello,H,,Goal
+4,2026-09-12,Cesena,Cremonese,22,1,0,Cristian Shpendi,H,,Goal
+4,2026-09-12,Cesena,Cremonese,59,2,0,Cristian Shpendi,H,,Penalty - Scored
+4,2026-09-12,Cesena,Cremonese,75,2,1,Michele Collocolo,A,,Goal
+4,2026-09-12,Cesena,Cremonese,80,2,2,Federico Bonazzoli,A,,Goal
+4,2026-09-13,Mantova,Sampdoria,58,1,0,Francesco Ruocco,H,,Goal
+4,2026-09-13,Mantova,Sampdoria,66,2,0,Jean-Pierre Mboyo,H,,Goal
+4,2026-09-13,US Avellino,Palermo,60,1,0,Walid Cheddira,H,,Goal
+4,2026-09-13,US Avellino,Palermo,63,1,1,Dennis Johnsen,A,,Goal
+5,2026-09-18,Juve Stabia,Cesena,30,0,1,Cristian Shpendi,A,,Goal
+5,2026-09-18,Juve Stabia,Cesena,65,1,1,Antonio Di Nardo,H,,Goal
+5,2026-09-19,Carrarese,Benevento,66,0,1,Antonio Prisco,A,,Goal
+5,2026-09-19,Palermo,Padova,7,0,1,Christian Pastina,A,,Goal
+5,2026-09-19,Palermo,Padova,44,1,1,Dominic Vavassori,H,,Goal
+5,2026-09-19,Palermo,Padova,83,2,1,Dominic Vavassori,H,,Goal
+5,2026-09-19,Sampdoria,Catanzaro,47,0,1,Stefan Gartenmann,A,,Own Goal
+5,2026-09-19,Sampdoria,Catanzaro,56,1,1,Lorenzo Insigne,H,,Goal
+5,2026-09-19,Sampdoria,Catanzaro,85,2,1,Tjas Begic,H,,Goal
+5,2026-09-19,Ascoli,US Avellino,17,0,1,Raffaele Russo,A,,Goal
+5,2026-09-19,Ascoli,US Avellino,49,1,1,Patrick Enrici,H,,Own Goal
+5,2026-09-19,Ascoli,US Avellino,72,2,1,Andrea Silipo,H,,Goal
+5,2026-09-19,Ascoli,US Avellino,86,3,1,Andrea Silipo,H,,Goal
+5,2026-09-20,Arezzo,Sudtirol,46,0,1,Fabio Rispoli,A,,Goal
+5,2026-09-20,Arezzo,Sudtirol,54,0,2,Vasco Lopes,A,,Goal
+5,2026-09-20,Arezzo,Sudtirol,68,0,3,Kenny Mixtur,A,,Goal
+5,2026-09-20,Arezzo,Sudtirol,79,0,4,Andrea Giorgini,A,,Goal
+5,2026-09-20,Arezzo,Sudtirol,81,1,4,Leonardo Mancuso,H,,Goal
+5,2026-09-20,Hellas Verona,Vicenza,58,0,1,Nicola Rauti,A,,Goal
+5,2026-09-20,Hellas Verona,Vicenza,74,1,1,Daniel Mosquera,H,,Goal
+5,2026-09-20,Hellas Verona,Vicenza,76,2,1,Daniel Mosquera,H,,Goal
+5,2026-09-20,Mantova,Pisa,8,1,0,Ettore Gliozzi,H,,Goal
+5,2026-09-20,Mantova,Pisa,38,1,1,Filippo Pittarello,A,,Goal
+5,2026-09-20,Mantova,Pisa,57,1,2,Stefano Moreo,A,,Goal
+5,2026-09-20,Mantova,Pisa,93,2,2,Vanja Vlahovic,H,,Goal
+5,2026-09-20,Modena,Empoli,27,0,1,Gerard Yepes,A,,Goal
+5,2026-09-20,Modena,Empoli,61,1,1,Andrea Belotti,H,,Goal
+5,2026-09-20,Modena,Empoli,70,2,1,Giuseppe Ambrosino,H,,Goal
+6,2026-10-09,US Avellino,Sampdoria,12,1,0,Walid Cheddira,H,,Goal
+6,2026-10-09,US Avellino,Sampdoria,18,1,1,Lorenzo Insigne,A,,Goal
+6,2026-10-09,US Avellino,Sampdoria,20,2,1,Martin Palumbo,H,,Goal
+6,2026-10-09,US Avellino,Sampdoria,24,3,1,Raffaele Russo,H,,Goal
+6,2026-10-09,US Avellino,Sampdoria,29,4,1,Michele Besaggio,H,,Goal
+6,2026-10-10,Benevento,Cesena,25,1,0,Antonis Siatounis,H,,Goal
+6,2026-10-10,Benevento,Cesena,93,2,0,Luigi Cherubini,H,,Goal
+6,2026-10-10,Empoli,Palermo,50,1,0,Edoardo Saporiti,H,,Penalty - Scored
+6,2026-10-10,Empoli,Palermo,57,1,1,Joel Pohjanpalo,A,,Goal
+6,2026-10-10,Empoli,Palermo,65,1,2,Antonio Palumbo,A,,Goal
+6,2026-10-10,Empoli,Palermo,69,1,3,Dennis Johnsen,A,,Goal
+6,2026-10-10,Empoli,Palermo,79,2,3,Bohdan Popov,H,,Penalty - Scored
+6,2026-10-10,Empoli,Palermo,88,2,4,Tommaso Cassandro,A,,Goal
+6,2026-10-10,Virtus Entella,Juve Stabia,47,0,1,Antonio Di Nardo,A,,Goal
+6,2026-10-10,Virtus Entella,Juve Stabia,96,1,1,Giacomo Corona,H,,Goal
+6,2026-10-10,Vicenza,Pisa,19,0,1,Filippo Pittarello,A,,Goal
+6,2026-10-10,Vicenza,Pisa,48,0,2,Arturo Calabresi,A,,Goal
+6,2026-10-10,Vicenza,Pisa,92,0,3,Emanuele Rao,A,,Goal
+6,2026-10-11,Catanzaro,Mantova,30,0,1,Bodin Tomasevic,A,,Goal
+6,2026-10-11,Catanzaro,Mantova,34,0,2,Francesco Ruocco,A,,Goal
+6,2026-10-11,Catanzaro,Mantova,55,0,3,Davide Bragantini,A,,Goal
+6,2026-10-11,Catanzaro,Mantova,91,1,3,Matias Antonini Lui,H,,Goal
+6,2026-10-11,Padova,Carrarese,14,0,1,Tommaso Rubino,A,,Goal
+6,2026-10-11,Padova,Carrarese,51,0,2,Jonas Rouhi,A,,Goal
+6,2026-10-11,Modena,Hellas Verona,13,1,0,Guiseppe Caso,H,,Goal
+6,2026-10-11,Modena,Hellas Verona,24,1,1,Daniel Mosquera,A,,Goal
+6,2026-10-11,Modena,Hellas Verona,28,1,2,Daniel Mosquera,A,,Goal
+6,2026-10-11,Modena,Hellas Verona,85,2,2,Daniele Montevago,H,,Goal
+6,2026-10-11,Modena,Hellas Verona,95,3,2,Andrea Belotti,H,,Goal
+7,2026-10-16,Hellas Verona,Catanzaro,11,0,1,Antonio Candela,A,,Goal
+7,2026-10-16,Hellas Verona,Catanzaro,37,1,1,Daniel Mosquera,H,,Goal
+7,2026-10-16,Hellas Verona,Catanzaro,67,2,1,Daniel Mosquera,H,,Goal
+7,2026-10-16,Hellas Verona,Catanzaro,75,2,2,Emanuele Pecorino,A,,Penalty - Scored
+7,2026-10-17,Ascoli,Empoli,14,0,1,Joseph Ceesay,A,,Goal
+7,2026-10-17,Ascoli,Empoli,26,1,1,Nicholas Rizzo,H,,Goal
+7,2026-10-17,Benevento,Vicenza,22,1,0,Antonis Siatounis,H,,Goal
+7,2026-10-17,Benevento,Vicenza,27,2,0,Christian Kouan,H,,Goal
+7,2026-10-17,Benevento,Vicenza,68,2,1,Tommaso Corazza,A,,Goal
+7,2026-10-17,Benevento,Vicenza,87,2,2,Lorenzo Caferri,A,,Goal
+7,2026-10-17,Carrarese,Modena,1,1,0,Fabio Abiuso,H,,Goal
+7,2026-10-17,Carrarese,Modena,52,2,0,Tommaso Rubino,H,,Goal
+7,2026-10-17,Carrarese,Modena,76,2,1,Andrea Belotti,A,,Goal
+7,2026-10-17,Padova,Virtus Entella,28,1,0,Stefano Di Mario,H,,Own Goal
+7,2026-10-17,Padova,Virtus Entella,54,1,1,Tommaso Annoni,A,,Goal
+7,2026-10-17,Padova,Virtus Entella,84,1,2,Bernat Guiu,A,,Goal
+7,2026-10-17,Mantova,Palermo,62,0,1,Jacopo Segre,A,,Goal
+7,2026-10-17,Mantova,Palermo,86,0,2,Hernani,A,,Goal
+7,2026-10-17,Pisa,Cremonese,3,1,0,Matteo Tramoni,H,,Goal
+7,2026-10-17,Pisa,Cremonese,32,1,1,Tommaso Berti,A,,Goal
+7,2026-10-17,Pisa,Cremonese,79,2,1,Stefano Moreo,H,,Goal
+7,2026-10-17,Pisa,Cremonese,88,3,1,Tommaso Marras,H,,Goal
+7,2026-10-18,Juve Stabia,Sudtirol,43,1,0,Giuseppe Sibilli,H,,Goal
+7,2026-10-18,Juve Stabia,Sudtirol,73,2,0,Antonio Di Nardo,H,,Goal
+7,2026-10-18,Juve Stabia,Sudtirol,84,3,0,Romeo Sandrucci,H,,Goal
+7,2026-10-18,Cesena,US Avellino,51,1,0,Antonio Fiori,H,,Goal
+7,2026-10-18,Cesena,US Avellino,67,1,1,Armando Izzo,A,,Goal
+7,2026-10-18,Sampdoria,Arezzo,9,1,0,Liam Henderson,H,,Goal
+7,2026-10-18,Sampdoria,Arezzo,15,1,1,Alessandro Arena,A,,Goal
+7,2026-10-18,Sampdoria,Arezzo,60,1,2,Luca Chierico,A,,Goal
+8,2026-10-23,Empoli,Vicenza,20,0,1,Nicola Rauti,A,,Goal
+8,2026-10-23,Empoli,Vicenza,85,0,2,Giulio Pellizzari,A,,Goal
+8,2026-10-24,Cremonese,Juve Stabia,24,0,1,Marco Bellich,A,,Goal
+8,2026-10-24,Modena,Cesena,19,1,0,Andrea Belotti,H,,Goal
+8,2026-10-24,Modena,Cesena,32,2,0,Andrea Belotti,H,,Goal
+8,2026-10-24,Modena,Cesena,35,3,0,Gianluca Frabotta,H,,Own Goal
+8,2026-10-24,Sudtirol,Sampdoria,34,0,1,Yari Verschaeren,A,,Goal
+8,2026-10-24,Sudtirol,Sampdoria,96,1,1,Salvatore Molina,H,,Penalty - Scored
+8,2026-10-24,US Avellino,Padova,20,0,1,Emanuele Zuelli,A,,Goal
+8,2026-10-24,Virtus Entella,Mantova,10,0,1,Ettore Gliozzi,A,,Goal
+8,2026-10-24,Catanzaro,Ascoli,18,1,0,N'Dri Koffi,H,,Goal
+8,2026-10-24,Catanzaro,Ascoli,21,1,1,Gabriele Gori,A,,Goal
+8,2026-10-24,Catanzaro,Ascoli,32,1,2,Gennaro Acampora,A,,Goal
+8,2026-10-24,Catanzaro,Ascoli,36,1,3,Federico Gattoni,A,,Goal
+8,2026-10-24,Catanzaro,Ascoli,46,1,4,Giovanni Corradini,A,,Goal
+8,2026-10-24,Catanzaro,Ascoli,53,1,5,Tommaso Milanese,A,,Goal
+8,2026-10-24,Catanzaro,Ascoli,76,1,6,Gabriele Gori,A,,Goal
+8,2026-10-24,Arezzo,Benevento,49,0,1,Antonis Siatounis,A,,Goal
+8,2026-10-24,Arezzo,Benevento,66,0,2,David Okereke,A,,Goal
+8,2026-10-24,Arezzo,Benevento,87,0,3,Guglielmo Mignani,A,,Goal
+8,2026-10-25,Palermo,Carrarese,26,1,0,Dennis Johnsen,H,,Goal
+8,2026-10-25,Palermo,Carrarese,74,1,1,Tommaso Rubino,A,,Goal
+8,2026-10-25,Palermo,Carrarese,80,2,1,Dominic Vavassori,H,,Goal
+8,2026-10-25,Hellas Verona,Pisa,51,1,0,Edoardo Iannoni,H,,Goal
+8,2026-10-25,Hellas Verona,Pisa,84,1,1,Tommaso Marras,A,,Goal
+9,2026-10-27,Benevento,Catanzaro,51,1,0,Francesco Salvemini,H,,Penalty - Scored
+9,2026-10-27,Benevento,Catanzaro,92,1,1,Nicoló Buso,A,,Goal
+9,2026-10-27,Ascoli,Sampdoria,55,1,0,Andrea Silipo,H,,Goal
+9,2026-10-27,Ascoli,Sampdoria,82,2,0,Oliver Abildgaard,H,,Own Goal
+9,2026-10-27,Cesena,Empoli,39,1,0,Cristian Shpendi,H,,Goal
+9,2026-10-27,Cesena,Empoli,62,1,1,Edoardo Saporiti,A,,Goal
+9,2026-10-27,Cesena,Empoli,74,2,1,Jacopo Seghetti,H,,Own Goal
+9,2026-10-27,Mantova,Cremonese,1,0,1,Federico Bonazzoli,A,,Goal
+9,2026-10-27,Mantova,Cremonese,80,0,2,Marco Nasti,A,,Goal
+9,2026-10-27,Padova,Sudtirol,19,1,0,Gabriele Artistico,H,,Goal
+9,2026-10-27,Padova,Sudtirol,87,2,0,Alessandro Capelli,H,,Goal
+9,2026-10-27,Vicenza,Modena,13,1,0,Bryant Nieling,H,,Own Goal
+9,2026-10-27,Vicenza,Modena,17,1,1,Andrea Belotti,A,,Goal
+9,2026-10-27,Vicenza,Modena,89,1,2,Giuseppe Ambrosino,A,,Goal
+9,2026-10-27,Virtus Entella,US Avellino,27,1,0,Mattia Tirelli,H,,Goal
+9,2026-10-27,Virtus Entella,US Avellino,94,1,1,Emanuele Adamo,A,,Goal
+9,2026-10-28,Pisa,Palermo,26,1,0,Filippo Pittarello,H,,Goal
+9,2026-10-28,Pisa,Palermo,40,2,0,Filippo Pittarello,H,,Goal
+9,2026-10-28,Pisa,Palermo,53,2,1,Dennis Johnsen,A,,Goal
+9,2026-10-28,Pisa,Palermo,57,2,2,Patryk Peda,A,,Goal
+9,2026-10-28,Pisa,Palermo,69,2,3,Dominic Vavassori,A,,Goal
+9,2026-10-28,Pisa,Palermo,80,3,3,Tommaso Marras,H,,Goal
+9,2026-10-28,Carrarese,Arezzo,83,1,0,Luka Topalovic,H,,Goal
+9,2026-10-28,Carrarese,Arezzo,90,2,0,Gabriele Parlanti,H,,Goal
+9,2026-10-28,Carrarese,Arezzo,95,2,1,Emiliano Pattarello,A,,Penalty - Scored
+9,2026-10-28,Juve Stabia,Hellas Verona,87,0,1,Abdou Harroui,A,,Goal
+9,2026-10-31,Cremonese,Benevento,44,1,0,Tommaso Berti,H,,Goal
+9,2026-10-31,Cremonese,Benevento,87,2,0,Marco Nasti,H,,Goal
+9,2026-10-31,Modena,Mantova,52,1,0,Andrea Belotti,H,,Goal
+9,2026-10-31,Modena,Mantova,84,1,1,Matteo Spinaccè,A,,Goal
+9,2026-10-31,Sudtirol,Cesena,23,1,0,Fabio Rispoli,H,,Goal
+9,2026-10-31,Sudtirol,Cesena,65,1,1,Cristian Shpendi,A,,Goal
+9,2026-10-31,Catanzaro,Padova,27,1,0,Emile Dorval,H,,Goal
+9,2026-10-31,Catanzaro,Padova,66,1,1,Kevin Varas Marcillo,A,,Goal
+9,2026-10-31,Sampdoria,Virtus Entella,23,1,0,Andrea Tiritiello,H,,Own Goal
+9,2026-10-31,Sampdoria,Virtus Entella,42,2,0,Lorenzo Mezzotero,H,,Goal
+9,2026-11-01,Empoli,Juve Stabia,33,0,1,Antonio Di Nardo,A,,Goal
+9,2026-11-01,Empoli,Juve Stabia,38,1,1,Bohdan Popov,H,,Goal
+9,2026-11-01,Empoli,Juve Stabia,44,2,1,Edoardo Saporiti,H,,Goal
+9,2026-11-01,Empoli,Juve Stabia,59,2,2,Antonio Di Nardo,A,,Goal
+9,2026-11-01,US Avellino,Pisa,26,1,0,Luca Di Maggio,H,,Goal
+9,2026-11-01,US Avellino,Pisa,59,2,0,Raffaele Russo,H,,Goal
+9,2026-11-01,Hellas Verona,Carrarese,10,1,0,Abdou Harroui,H,,Goal
+9,2026-11-01,Hellas Verona,Carrarese,22,2,0,Daniel Mosquera,H,,Goal
+9,2026-11-01,Hellas Verona,Carrarese,38,3,0,Amin Sarr,H,,Goal
+9,2026-11-01,Palermo,Vicenza,2,0,1,Niccolò Brighenti,A,,Goal
+9,2026-11-01,Palermo,Vicenza,45,1,1,Dennis Johnsen,H,,Goal
+9,2026-11-01,Palermo,Vicenza,53,2,1,Dominic Vavassori,H,,Goal
+9,2026-11-01,Palermo,Vicenza,85,3,1,Dominic Vavassori,H,,Goal
+10,2026-11-06,Ascoli,Palermo,19,1,0,Matteo Brunori Sandri,H,,Goal
+10,2026-11-06,Ascoli,Palermo,55,1,1,Filippo Ranocchia,A,,Goal
+10,2026-11-07,Cesena,Catanzaro,83,1,0,Jacopo Gelli,H,,Goal
+10,2026-11-07,Juve Stabia,Arezzo,2,1,0,Giuseppe Sibilli,H,,Goal
+10,2026-11-07,Padova,Empoli,14,1,0,Gabriele Artistico,H,,Goal
+10,2026-11-07,Padova,Empoli,30,1,1,Joseph Ceesay,A,,Goal
+10,2026-11-07,Padova,Empoli,36,2,1,Christian Pastina,H,,Goal
+10,2026-11-07,Padova,Empoli,64,2,2,Filippo Distefano,A,,Goal
+10,2026-11-07,Pisa,Sudtirol,26,1,0,Matteo Tramoni,H,,Goal
+10,2026-11-07,Pisa,Sudtirol,33,1,1,Aljosa Vasic,A,,Goal
+10,2026-11-07,Pisa,Sudtirol,73,2,1,Mehdi Léris,H,,Goal
+10,2026-11-07,Pisa,Sudtirol,76,2,2,Aljosa Vasic,A,,Goal
+10,2026-11-07,Benevento,US Avellino,60,1,0,Antonis Siatounis,H,,Goal
+10,2026-11-07,Benevento,US Avellino,67,1,1,Walid Cheddira,A,,Goal
+10,2026-11-08,Virtus Entella,Modena,6,0,1,Daniele Montevago,A,,Goal
+10,2026-11-08,Virtus Entella,Modena,10,0,2,Daniele Montevago,A,,Goal
+10,2026-11-08,Carrarese,Sampdoria,23,0,1,Gennaro Tutino,A,,Goal
+10,2026-11-08,Vicenza,Cremonese,38,0,1,Federico Bonazzoli,A,,Goal
+10,2026-11-08,Vicenza,Cremonese,41,1,1,Silvio Merkaj,H,,Goal
+10,2026-11-08,Vicenza,Cremonese,51,1,2,Giuseppe Pezzella,A,,Goal
+10,2026-11-08,Vicenza,Cremonese,80,1,3,Federico Bonazzoli,A,,Penalty - Scored
+10,2026-11-08,Vicenza,Cremonese,90,1,4,David Stuckler,A,,Goal
+11,2026-11-20,Hellas Verona,Cesena,7,0,1,Matteo Francesconi,A,,Goal
+11,2026-11-20,Hellas Verona,Cesena,65,0,2,Cristian Shpendi,A,,Penalty - Scored
+11,2026-11-21,Ascoli,Vicenza,9,0,1,Giuseppe Cuomo,A,,Goal
+11,2026-11-21,Ascoli,Vicenza,23,1,1,Don Bolsius,H,,Goal
+11,2026-11-21,Ascoli,Vicenza,64,2,1,Matteo Brunori Sandri,H,,Penalty - Scored
+11,2026-11-21,Ascoli,Vicenza,82,2,2,Claudio Morra,A,,Goal
+11,2026-11-21,Carrarese,Virtus Entella,42,1,0,Tommaso Rubino,H,,Goal
+11,2026-11-21,Modena,Juve Stabia,69,1,0,Giuseppe Ambrosino,H,,Goal
+11,2026-11-21,Modena,Juve Stabia,76,2,0,Kleis Bozhanaj,H,,Goal
+11,2026-11-21,Sampdoria,Benevento,10,1,0,Gennaro Tutino,H,,Goal
+11,2026-11-21,Sampdoria,Benevento,15,1,1,Leonardo Sernicola,A,,Goal
+11,2026-11-21,Sampdoria,Benevento,22,2,1,Lorenzo Insigne,H,,Goal
+11,2026-11-21,Sampdoria,Benevento,34,3,1,Lorenzo Mezzotero,H,,Goal
+11,2026-11-21,Sudtirol,Cremonese,12,1,0,Riccardo Stivanello,H,,Goal
+11,2026-11-21,Catanzaro,Palermo,8,1,0,Samuel Giovane,H,,Goal
+11,2026-11-21,Catanzaro,Palermo,38,1,1,Dominic Vavassori,A,,Goal
+11,2026-11-21,Catanzaro,Palermo,69,2,1,Emanuele Pecorino,H,,Goal
+11,2026-11-21,Catanzaro,Palermo,83,3,1,Nicola Mosti,H,,Goal
+11,2026-11-21,Empoli,Pisa,2,0,1,Filippo Pittarello,A,,Goal
+11,2026-11-22,US Avellino,Mantova,4,0,1,Rares Ilie,A,,Goal
+11,2026-11-22,US Avellino,Mantova,16,1,1,Walid Cheddira,H,,Goal
+11,2026-11-22,US Avellino,Mantova,31,2,1,Walid Cheddira,H,,Goal
+11,2026-11-22,US Avellino,Mantova,90,3,1,Luca Pandolfi,H,,Goal
+11,2026-11-22,US Avellino,Mantova,94,4,1,Brando Moruzzi,H,,Goal
+11,2026-11-22,Arezzo,Padova,3,1,0,Leonardo Mancuso,H,,Goal
+11,2026-11-22,Arezzo,Padova,70,1,1,Gabriele Artistico,A,,Goal
+12,2026-11-24,Juve Stabia,Catanzaro,28,0,1,Matias Antonini Lui,A,,Goal
+12,2026-11-24,Juve Stabia,Catanzaro,49,0,2,Marco Ruggero,A,,Goal
+12,2026-11-24,Juve Stabia,Catanzaro,50,0,3,Emanuele Pecorino,A,,Goal
+12,2026-11-24,Juve Stabia,Catanzaro,73,1,3,Fabio Maistro,H,,Goal
+12,2026-11-24,Benevento,Empoli,4,1,0,David Okereke,H,,Goal
+12,2026-11-24,Benevento,Empoli,30,2,0,Antonio Prisco,H,,Goal
+12,2026-11-24,Benevento,Empoli,46,3,0,Marco Tumminello,H,,Goal
+12,2026-11-24,Benevento,Empoli,75,4,0,Antonis Siatounis,H,,Goal
+12,2026-11-24,Benevento,Empoli,79,5,0,Luigi Cherubini,H,,Goal
+12,2026-11-24,Cesena,Ascoli,33,1,0,Maat Caprini,H,,Goal
+12,2026-11-24,Cesena,Ascoli,47,2,0,Jacopo Gelli,H,,Goal
+12,2026-11-24,Cesena,Ascoli,69,3,0,Cristian Shpendi,H,,Goal
+12,2026-11-24,Cesena,Ascoli,84,4,0,Cristian Shpendi,H,,Goal
+12,2026-11-24,Cesena,Ascoli,86,4,1,Giovanni Corradini,A,,Goal
+12,2026-11-24,Cesena,Ascoli,87,5,1,Cristian Shpendi,H,,Goal
+12,2026-11-24,Palermo,Sudtirol,8,1,0,Dennis Johnsen,H,,Goal
+12,2026-11-24,Palermo,Sudtirol,14,2,0,Joel Pohjanpalo,H,,Goal
+12,2026-11-24,Palermo,Sudtirol,46,3,0,Dominic Vavassori,H,,Goal
+12,2026-11-24,Palermo,Sudtirol,52,3,1,Fabio Rispoli,A,,Goal
+12,2026-11-24,Palermo,Sudtirol,68,4,1,Dennis Johnsen,H,,Goal
+12,2026-11-24,Vicenza,Carrarese,7,0,1,Nicholas Schiavi,A,,Goal
+12,2026-11-24,Virtus Entella,Hellas Verona,18,0,1,Amin Sarr,A,,Goal
+12,2026-11-24,Virtus Entella,Hellas Verona,33,1,1,Giacomo Corona,H,,Goal
+12,2026-11-24,Virtus Entella,Hellas Verona,66,2,1,Luigi Cuppone,H,,Goal
+12,2026-11-25,Cremonese,US Avellino,77,0,1,Raffaele Russo,A,,Goal
+12,2026-11-25,Mantova,Arezzo,11,1,0,Matteo Spinaccè,H,,Goal
+12,2026-11-25,Mantova,Arezzo,67,2,0,Rachid Kouda,H,,Penalty - Scored
+12,2026-11-25,Mantova,Arezzo,76,3,0,Davide Bragantini,H,,Goal
+12,2026-11-25,Padova,Sampdoria,19,0,1,Lorenzo Mezzotero,A,,Goal
+12,2026-11-25,Padova,Sampdoria,29,1,1,Giovanni Giunti,H,,Goal
+12,2026-11-25,Padova,Sampdoria,84,1,2,Lorenzo Mezzotero,A,,Goal
+12,2026-11-25,Pisa,Modena,47,1,0,Tommaso Marras,H,,Goal
+12,2026-11-25,Pisa,Modena,64,1,1,Alessandro Bianco,A,,Goal
+12,2026-11-28,Ascoli,Virtus Entella,33,1,0,Simone D'Uffizi,H,,Goal
+12,2026-11-28,Ascoli,Virtus Entella,84,2,0,Matteo Brunori Sandri,H,,Penalty - Scored
+12,2026-11-28,Carrarese,Juve Stabia,47,1,0,Matteo Baldi,H,,Own Goal
+12,2026-11-28,Carrarese,Juve Stabia,55,2,0,Matthias Braunöder,H,,Goal
+12,2026-11-28,Carrarese,Juve Stabia,58,3,0,Gabriele Parlanti,H,,Goal
+12,2026-11-28,Carrarese,Juve Stabia,62,3,1,Antonio Di Nardo,A,,Goal
+12,2026-11-28,Empoli,Hellas Verona,16,1,0,Filippo Bandinelli,H,,Goal
+12,2026-11-28,Empoli,Hellas Verona,23,1,1,Daniel Mosquera,A,,Goal
+12,2026-11-28,Empoli,Hellas Verona,57,2,1,Edoardo Saporiti,H,,Penalty - Scored
+12,2026-11-28,Empoli,Hellas Verona,83,2,2,Daniel Mosquera,A,,Goal
+12,2026-11-28,Vicenza,Cesena,30,0,1,Marco Dalla Vecchia,A,,Goal
+12,2026-11-28,Vicenza,Cesena,67,1,1,Tommaso Corazza,H,,Goal
+12,2026-11-28,Palermo,Benevento,9,1,0,Dennis Johnsen,H,,Goal
+12,2026-11-28,Palermo,Benevento,28,2,0,Joel Pohjanpalo,H,,Goal
+12,2026-11-28,Palermo,Benevento,40,3,0,Dominic Vavassori,H,,Goal
+12,2026-11-29,Modena,Padova,20,1,0,Giacomo Olzer,H,,Goal
+12,2026-11-29,Modena,Padova,51,2,0,Daniele Montevago,H,,Goal
+12,2026-11-29,Modena,Padova,67,3,0,Daniele Montevago,H,,Goal
+12,2026-11-29,Sudtirol,Mantova,48,0,1,Alessio Castellini,A,,Goal
+12,2026-11-29,Sudtirol,Mantova,86,0,2,Ismael Cajazzo,A,,Goal
+12,2026-11-29,Sampdoria,Cremonese,6,0,1,Andrey Krastev,A,,Own Goal
+12,2026-11-29,Sampdoria,Cremonese,79,1,1,Bjorn Meijer,H,,Goal
+12,2026-11-29,Sampdoria,Cremonese,83,1,2,Federico Bonazzoli,A,,Goal
+12,2026-11-29,Arezzo,Pisa,9,1,0,Shaka Mawuli,H,,Goal
+13,2026-11-30,Catanzaro,US Avellino,30,1,0,Matias Antonini Lui,H,,Goal
+13,2026-11-30,Catanzaro,US Avellino,38,2,0,Matias Antonini Lui,H,,Goal
+13,2026-11-30,Catanzaro,US Avellino,59,2,1,Walid Cheddira,A,,Penalty - Scored
+13,2026-12-04,Pisa,Sampdoria,83,1,0,Matteo Tramoni,H,,Goal
+13,2026-12-04,Pisa,Sampdoria,93,2,0,Tommaso Marras,H,,Goal
+13,2026-12-05,Cesena,Carrarese,14,0,1,Tommaso Rubino,A,,Goal
+13,2026-12-05,Cesena,Carrarese,39,0,2,Jonas Rouhi,A,,Goal
+13,2026-12-05,Mantova,Ascoli,4,0,1,Andrea Silipo,A,,Goal
+13,2026-12-05,Mantova,Ascoli,15,1,1,Simone Trimboli,H,,Goal
+13,2026-12-05,Mantova,Ascoli,39,2,1,Rachid Kouda,H,,Goal
+13,2026-12-05,Mantova,Ascoli,42,2,2,Matteo Brunori Sandri,A,,Goal
+13,2026-12-05,Modena,Arezzo,21,1,0,Daniele Montevago,H,,Goal
+13,2026-12-05,Modena,Arezzo,58,2,0,Giuseppe Ambrosino,H,,Goal
+13,2026-12-05,Modena,Arezzo,72,3,0,Giacomo Olzer,H,,Goal
+13,2026-12-05,Padova,Vicenza,28,0,1,Lorenzo Carissoni,A,,Own Goal
+13,2026-12-05,Padova,Vicenza,96,1,1,Luca Moro,H,,Penalty - Scored
+13,2026-12-05,Juve Stabia,Benevento,60,0,1,Francesco Salvemini,A,,Goal
+13,2026-12-05,Juve Stabia,Benevento,69,1,1,Raffaele Romano,H,,Own Goal
+13,2026-12-05,Juve Stabia,Benevento,86,2,1,Christian Pierobon,H,,Goal
+13,2026-12-06,Cremonese,Catanzaro,65,0,1,Emile Dorval,A,,Goal
+13,2026-12-06,Cremonese,Catanzaro,76,1,1,David Stuckler,H,,Goal
+13,2026-12-06,US Avellino,Sudtirol,56,0,1,Kenny Mixtur,A,,Goal
+13,2026-12-06,US Avellino,Sudtirol,76,1,1,Walid Cheddira,H,,Goal
+13,2026-12-06,Hellas Verona,Palermo,26,0,1,Joel Pohjanpalo,A,,Goal
+13,2026-12-06,Hellas Verona,Palermo,64,0,2,Jacopo Segre,A,,Goal
+13,2026-12-06,Hellas Verona,Palermo,71,1,2,Daniel Mosquera,H,,Goal
+13,2026-12-06,Hellas Verona,Palermo,81,2,2,Daniel Mosquera,H,,Goal
+13,2026-12-06,Virtus Entella,Empoli,56,0,1,Filippo Distefano,A,,Goal
+13,2026-12-06,Virtus Entella,Empoli,81,1,1,Bernat Guiu,H,,Goal
+14,2026-12-08,Benevento,Padova,27,0,1,Francesco Di Mariano,A,,Goal
+14,2026-12-08,Benevento,Padova,41,1,1,David Okereke,H,,Goal
+14,2026-12-08,Benevento,Padova,52,2,1,David Okereke,H,,Goal
+14,2026-12-08,Benevento,Padova,70,3,1,Simone Verdi,H,,Goal
+14,2026-12-08,Carrarese,Pisa,51,1,0,Fabio Abiuso,H,,Goal
+14,2026-12-08,Carrarese,Pisa,68,2,0,Gabriele Parlanti,H,,Goal
+14,2026-12-08,Vicenza,Mantova,13,0,1,Vanja Vlahovic,A,,Goal
+14,2026-12-08,Vicenza,Mantova,21,0,2,Vanja Vlahovic,A,,Goal
+14,2026-12-08,Vicenza,Mantova,32,0,3,Rares Ilie,A,,Goal
+14,2026-12-08,Vicenza,Mantova,46,0,4,Rachid Kouda,A,,Penalty - Scored
+14,2026-12-08,Vicenza,Mantova,91,1,4,Tommaso Del Lungo,H,,Own Goal
+14,2026-12-08,Ascoli,Juve Stabia,13,1,0,Matteo Brunori Sandri,H,,Goal
+14,2026-12-08,Ascoli,Juve Stabia,17,1,1,Antonio Di Nardo,A,,Goal
+14,2026-12-08,Ascoli,Juve Stabia,49,1,2,Leonardo Candellone,A,,Goal
+14,2026-12-08,Ascoli,Juve Stabia,70,2,2,Simone D'Uffizi,H,,Goal
+14,2026-12-08,Ascoli,Juve Stabia,76,2,3,Luigi Caccavo,A,,Goal
+14,2026-12-08,Ascoli,Juve Stabia,87,3,3,Abdoul Guiebre,H,,Goal
+14,2026-12-08,Sampdoria,Modena,58,1,0,Filippo Delli Carri,H,,Goal
+14,2026-12-09,Hellas Verona,US Avellino,46,1,0,Samuele Mulattieri,H,,Goal
+14,2026-12-09,Arezzo,Cesena,29,0,1,Matteo Guidi,A,,Goal
+14,2026-12-09,Arezzo,Cesena,35,1,1,Leonardo Mancuso,H,,Penalty - Scored
+14,2026-12-09,Arezzo,Cesena,89,2,1,Marco Olivieri,H,,Goal
+14,2026-12-09,Catanzaro,Virtus Entella,55,1,0,Emile Dorval,H,,Goal
+14,2026-12-09,Catanzaro,Virtus Entella,79,2,0,Pietro Iemmello,H,,Goal
+14,2026-12-09,Catanzaro,Virtus Entella,81,2,1,Giacomo Corona,A,,Goal
+14,2026-12-09,Catanzaro,Virtus Entella,84,3,1,Pietro Iemmello,H,,Goal
+14,2026-12-09,Empoli,Sudtirol,51,0,1,Kenny Mixtur,A,,Goal
+14,2026-12-09,Empoli,Sudtirol,70,0,2,Kenny Mixtur,A,,Goal
+14,2026-12-09,Palermo,Cremonese,3,1,0,Joel Pohjanpalo,H,,Goal
+14,2026-12-09,Palermo,Cremonese,14,1,1,Adin Licina,A,,Goal
+14,2026-12-09,Palermo,Cremonese,64,2,1,Dennis Johnsen,H,,Goal
+14,2026-12-09,Palermo,Cremonese,86,2,2,Tommaso Berti,A,,Goal
+14,2026-12-12,Juve Stabia,Padova,34,1,0,Antonio Di Nardo,H,,Penalty - Scored
+14,2026-12-12,Juve Stabia,Padova,45,1,1,Luca Moro,A,,Goal
+14,2026-12-12,Juve Stabia,Padova,83,2,1,Antonio Di Nardo,H,,Penalty - Scored
+14,2026-12-12,Mantova,Benevento,73,1,0,Ettore Gliozzi,H,,Goal
+14,2026-12-12,Mantova,Benevento,89,1,1,Francesco Salvemini,A,,Penalty - Scored
+14,2026-12-12,Pisa,Ascoli,24,1,0,Emanuele Rao,H,,Goal
+14,2026-12-12,Pisa,Ascoli,36,1,1,Samuele Damiani,A,,Goal
+14,2026-12-12,Cesena,Palermo,77,0,1,Dennis Johnsen,A,,Goal
+14,2026-12-12,Sampdoria,Vicenza,31,1,0,Luca Ravanelli,H,,Goal
+14,2026-12-12,Sampdoria,Vicenza,63,1,1,Tommaso Corazza,A,,Goal
+14,2026-12-12,Sampdoria,Vicenza,81,2,1,Oliver Abildgaard,H,,Goal
+14,2026-12-13,Cremonese,Carrarese,24,1,0,Federico Bonazzoli,H,,Goal
+14,2026-12-13,Cremonese,Carrarese,63,1,1,Fabio Abiuso,A,,Penalty - Scored
+14,2026-12-13,Cremonese,Carrarese,65,1,2,Gabriele Parlanti,A,,Goal
+14,2026-12-13,Cremonese,Carrarese,90,2,2,Federico Bonazzoli,H,,Penalty - Scored
+14,2026-12-13,Sudtirol,Hellas Verona,9,1,0,Lorenzo Anghelè,H,,Goal
+14,2026-12-13,Virtus Entella,Arezzo,80,0,1,Mattia Sala,A,,Goal
+14,2026-12-13,US Avellino,Empoli,31,1,0,Walid Cheddira,H,,Penalty - Scored
+14,2026-12-13,US Avellino,Empoli,33,1,1,Luca Belardinelli,A,,Goal
+14,2026-12-13,US Avellino,Empoli,50,1,2,Filippo Distefano,A,,Goal
+14,2026-12-13,US Avellino,Empoli,66,2,2,Walid Cheddira,H,,Penalty - Scored
+14,2026-12-13,US Avellino,Empoli,72,3,2,Raffaele Russo,H,,Goal
+14,2026-12-13,US Avellino,Empoli,90,3,3,Lapo Deli,A,,Goal
+14,2026-12-13,US Avellino,Empoli,92,4,3,Luca Di Maggio,H,,Goal
+14,2026-12-13,Modena,Catanzaro,25,1,0,Giuseppe Ambrosino,H,,Goal
+15,2026-12-18,Hellas Verona,Cremonese,1,0,1,Tommaso Berti,A,,Goal
+15,2026-12-18,Hellas Verona,Cremonese,51,1,1,Tomás Suslov,H,,Goal
+15,2026-12-18,Hellas Verona,Cremonese,68,2,1,Daniel Mosquera,H,,Goal
+15,2026-12-18,Hellas Verona,Cremonese,77,2,2,David Stuckler,A,,Goal
+15,2026-12-19,Benevento,Pisa,21,1,0,Francesco Salvemini,H,,Goal
+15,2026-12-19,Benevento,Pisa,40,2,0,David Okereke,H,,Goal
+15,2026-12-19,Benevento,Pisa,45,2,1,Isak Vural,A,,Goal
+15,2026-12-19,Benevento,Pisa,57,3,1,Christian Kouan,H,,Goal
+15,2026-12-19,Benevento,Pisa,74,4,1,David Okereke,H,,Goal
+15,2026-12-19,Carrarese,US Avellino,9,1,0,Fabio Abiuso,H,,Goal
+15,2026-12-19,Carrarese,US Avellino,89,1,1,Walid Cheddira,A,,Penalty - Scored
+15,2026-12-19,Juve Stabia,Mantova,9,1,0,Antonio Di Nardo,H,,Penalty - Scored
+15,2026-12-19,Juve Stabia,Mantova,51,1,1,Ettore Gliozzi,A,,Goal
+15,2026-12-19,Juve Stabia,Mantova,90,1,2,Jonathan Silva,A,,Goal
+15,2026-12-19,Padova,Cesena,7,1,0,Alessandro Capelli,H,,Goal
+15,2026-12-19,Padova,Cesena,14,2,0,Luca Moro,H,,Penalty - Scored
+15,2026-12-19,Vicenza,Sudtirol,82,0,1,Rares Burnete,A,,Goal
+15,2026-12-19,Empoli,Sampdoria,21,1,0,Steven Shpendi,H,,Goal
+15,2026-12-19,Empoli,Sampdoria,84,2,0,Edoardo Biondini,H,,Goal
+15,2026-12-19,Ascoli,Modena,10,0,1,Giuseppe Ambrosino,A,,Goal
+15,2026-12-19,Ascoli,Modena,24,0,2,Daniel Tonoli,A,,Goal

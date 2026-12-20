@@ -1,0 +1,449 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-08-07,SC Cambuur,Excelsior Rotterdam,17,0,1,Irakli Yegoian,A,Gyan De Regt,Goal
+1,2026-08-07,SC Cambuur,Excelsior Rotterdam,31,0,2,Noah Naujoks,A,Irakli Yegoian,Goal
+1,2026-08-08,N.E.C. Nijmegen,Telstar,1,0,1,Patrick Brouwer,A,Abdelnour Soualhia,Goal
+1,2026-08-08,N.E.C. Nijmegen,Telstar,24,0,2,Rui Mendes,A,Patrick Brouwer,Goal
+1,2026-08-08,N.E.C. Nijmegen,Telstar,82,1,2,Kaj Sierhuis,H,Dusan Tadic,Goal
+1,2026-08-08,Go Ahead Eagles,Willem II,13,0,1,Devin Haen,A,Nathan Tjoe-A-On,Goal
+1,2026-08-08,Go Ahead Eagles,Willem II,30,1,1,Sören Tengstedt,H,Melle Meulensteen,Goal
+1,2026-08-08,Go Ahead Eagles,Willem II,61,2,1,Melle Meulensteen,H,Mathis Suray,Goal
+1,2026-08-08,Go Ahead Eagles,Willem II,63,3,1,Erik Flataker,H,Victor Edvardsen,Goal
+1,2026-08-08,Go Ahead Eagles,Willem II,69,4,1,Julius Dirksen,H,Mathis Suray,Goal
+1,2026-08-08,PSV,Fortuna Sittard,42,0,1,Ole Romeny,A,,Goal
+1,2026-08-08,PSV,Fortuna Sittard,74,1,1,Noah Fernandez,H,Alassane Pléa,Goal
+1,2026-08-08,PSV,Fortuna Sittard,92,1,2,Edouard Michut,A,,Goal
+1,2026-08-08,AZ,ADO Den Haag,61,1,0,Ro-Zangelo Daal,H,,Goal
+1,2026-08-08,AZ,ADO Den Haag,68,2,0,Calvin Stengs,H,Kees Smit,Goal
+1,2026-08-09,Sparta Rotterdam,Feyenoord,35,0,1,Luciano Valente,A,Gjivai Zechiël,Goal
+1,2026-08-09,FC Groningen,FC Utrecht,8,1,0,Brynjólfur Willumsson,H,,Goal
+1,2026-08-09,FC Groningen,FC Utrecht,79,1,1,Adrian Blake,A,Davy van den Berg,Goal
+1,2026-08-09,PEC Zwolle,Ajax,76,0,1,Jorthy Mokio,A,Tolu Arokodare,Goal
+1,2026-08-09,PEC Zwolle,Ajax,95,0,2,Julian Brandt,A,Mika Godts,Goal
+1,2026-08-09,sc Heerenveen,FC Twente,52,1,0,Luca Oyen,H,Jacob Trenskow,Goal
+2,2026-08-14,Telstar,Sparta Rotterdam,6,0,1,Marvin Young,A,Nökkvi Thórisson,Goal
+2,2026-08-14,Telstar,Sparta Rotterdam,53,0,2,Nökkvi Thórisson,A,Shunsuke Mito,Goal
+2,2026-08-14,Telstar,Sparta Rotterdam,91,1,2,Abdelnour Soualhia,H,,Goal
+2,2026-08-14,Telstar,Sparta Rotterdam,97,1,3,Robin Van Cruijsen,A,Bas Kuipers,Goal
+2,2026-08-15,Willem II,N.E.C. Nijmegen,54,0,1,Tjaronn Chery,A,,Goal
+2,2026-08-15,Willem II,N.E.C. Nijmegen,64,0,2,Bryan Linssen,A,,Goal
+2,2026-08-15,Willem II,N.E.C. Nijmegen,67,0,3,Kaj Sierhuis,A,Tjaronn Chery,Goal
+2,2026-08-15,Willem II,N.E.C. Nijmegen,77,1,3,Thomas Verheydt,H,Hidde ter Avest,Goal
+2,2026-08-15,FC Utrecht,AZ,46,0,1,Peer Koopmeiners,A,,Goal
+2,2026-08-15,FC Utrecht,AZ,47,0,2,Weslley Patati,A,Kees Smit,Goal
+2,2026-08-15,FC Utrecht,AZ,49,0,3,Mexx Meerdink,A,Mateo Chávez,Goal
+2,2026-08-15,FC Utrecht,AZ,84,0,4,Ayoub Oufkir,A,Mateo Chávez,Goal
+2,2026-08-15,Excelsior Rotterdam,PSV,5,0,1,Ruben Van Bommel,A,,Goal
+2,2026-08-15,Excelsior Rotterdam,PSV,56,0,2,Ricardo Pepi,A,Sergiño Dest,Goal
+2,2026-08-15,Fortuna Sittard,SC Cambuur,15,1,0,Lequincio Zeefuik,H,Jasper Dahlhaus,Goal
+2,2026-08-15,Fortuna Sittard,SC Cambuur,22,1,1,Rafik El Arguioui,A,Nicky Souren,Goal
+2,2026-08-15,Fortuna Sittard,SC Cambuur,96,2,1,Shiloh ’t Zand,H,Ivo Pinto,Goal
+2,2026-08-16,ADO Den Haag,FC Groningen,15,0,1,Thom Van Bergen,A,,Goal
+2,2026-08-16,ADO Den Haag,FC Groningen,30,0,2,Brynjólfur Willumsson,A,Etienne Vaessen,Goal
+2,2026-08-16,ADO Den Haag,FC Groningen,47,0,3,David Van Der Werff,A,Tygo Land,Goal
+2,2026-08-16,ADO Den Haag,FC Groningen,55,1,3,Yannick Eduardo,H,Finn De Bruin,Goal
+2,2026-08-16,FC Twente,PEC Zwolle,21,0,1,Elias Sörensen,A,Thijs Oosting,Goal
+2,2026-08-16,FC Twente,PEC Zwolle,38,1,1,Daouda Weidmann,H,Sondre Ørjasaeter,Goal
+2,2026-08-16,FC Twente,PEC Zwolle,59,2,1,Dylan Mbayo,H,,Own Goal
+2,2026-08-16,FC Twente,PEC Zwolle,69,3,1,Daan Rots,H,Ramiz Zerrouki,Goal
+2,2026-08-16,Feyenoord,Go Ahead Eagles,32,1,0,Gjivai Zechiël,H,Ayase Ueda,Goal
+2,2026-08-16,Feyenoord,Go Ahead Eagles,63,1,1,Sören Tengstedt,A,Evert Linthorst,Goal
+2,2026-08-16,Ajax,sc Heerenveen,7,1,0,Bernt Klaverboer,H,,Own Goal
+2,2026-08-16,Ajax,sc Heerenveen,33,2,0,Abdellah Ouazane,H,Caio Henrique,Goal
+2,2026-08-16,Ajax,sc Heerenveen,45,2,1,Jacob Trenskow,A,Sam Kersten,Goal
+2,2026-08-16,Ajax,sc Heerenveen,82,2,2,Maxence Rivera,A,,Goal
+3,2026-08-22,Fortuna Sittard,AZ,58,0,1,Jizz Hornkamp,A,,Goal
+3,2026-08-22,Fortuna Sittard,AZ,94,0,2,Jizz Hornkamp,A,Calvin Stengs,Goal
+3,2026-08-22,Sparta Rotterdam,FC Utrecht,46,0,1,Artem Stepanov,A,Niklas Vesterlund,Goal
+3,2026-08-22,Sparta Rotterdam,FC Utrecht,67,1,1,Milan Zonneveld,H,Shunsuke Mito,Goal
+3,2026-08-22,Sparta Rotterdam,FC Utrecht,76,1,2,Adrian Blake,A,,Goal
+3,2026-08-22,sc Heerenveen,PEC Zwolle,50,0,1,Nick Viergever,A,Dylan Mbayo,Goal
+3,2026-08-22,sc Heerenveen,PEC Zwolle,61,0,2,Koen Kostons,A,Dylan Mbayo,Goal
+3,2026-08-23,Go Ahead Eagles,ADO Den Haag,38,1,0,Sören Tengstedt,H,Alfons Sampsted,Goal
+3,2026-08-23,Go Ahead Eagles,ADO Den Haag,64,2,0,Victor Edvardsen,H,Sören Tengstedt,Goal
+3,2026-08-23,Go Ahead Eagles,ADO Den Haag,78,2,1,Evan Rottier,A,Milan Hokke,Goal
+3,2026-08-23,PSV,FC Groningen,9,0,1,Brynjólfur Willumsson,A,Thom Van Bergen,Goal
+3,2026-08-23,PSV,FC Groningen,11,1,1,Thijmen Blokzijl,H,,Own Goal
+3,2026-08-23,PSV,FC Groningen,35,2,1,Ivan Perisic,H,,Goal
+3,2026-08-23,PSV,FC Groningen,48,3,1,Ricardo Pepi,H,,Penalty - Scored
+3,2026-08-23,PSV,FC Groningen,53,4,1,Ivan Perisic,H,Mauro Júnior,Goal
+3,2026-08-23,PSV,FC Groningen,56,5,1,Sergiño Dest,H,Ruben Van Bommel,Goal
+3,2026-08-23,SC Cambuur,Feyenoord,17,0,1,Gjivai Zechiël,A,,Goal
+3,2026-08-23,SC Cambuur,Feyenoord,26,0,2,Luciano Valente,A,Gaoussou Diarra,Goal
+3,2026-08-23,SC Cambuur,Feyenoord,42,0,3,Thijs Jansen,A,,Own Goal
+3,2026-08-23,SC Cambuur,Feyenoord,46,0,4,Ayase Ueda,A,,Penalty - Scored
+3,2026-08-23,SC Cambuur,Feyenoord,70,1,4,Rafik El Arguioui,H,Nicolas Binder,Goal
+3,2026-08-23,SC Cambuur,Feyenoord,80,2,4,Rafik El Arguioui,H,,Goal
+3,2026-08-23,SC Cambuur,Feyenoord,83,2,5,Gjivai Zechiël,A,Jordan Lotomba,Goal
+4,2026-08-28,FC Groningen,Fortuna Sittard,12,0,1,Mohamed Ihattaren,A,Lequincio Zeefuik,Goal
+4,2026-08-28,FC Groningen,Fortuna Sittard,19,1,1,David Van Der Werff,H,Jorg Schreuders,Goal
+4,2026-08-28,FC Groningen,Fortuna Sittard,28,1,2,Lequincio Zeefuik,A,Edouard Michut,Goal
+4,2026-08-28,FC Groningen,Fortuna Sittard,72,1,3,Anthony Descotte,A,Edouard Michut,Goal
+4,2026-08-28,FC Groningen,Fortuna Sittard,87,2,3,Justin Hubner,H,,Own Goal
+4,2026-08-29,Excelsior Rotterdam,Sparta Rotterdam,24,1,0,Aymen Sliti,H,,Goal
+4,2026-08-29,Excelsior Rotterdam,Sparta Rotterdam,48,1,1,Milan Zonneveld,A,Mitchell van Bergen,Goal
+4,2026-08-29,AZ,Go Ahead Eagles,7,1,0,Dave Kwakman,H,,Goal
+4,2026-08-29,AZ,Go Ahead Eagles,22,1,1,Victor Edvardsen,A,,Goal
+4,2026-08-29,AZ,Go Ahead Eagles,35,2,1,Ro-Zangelo Daal,H,Dave Kwakman,Goal
+4,2026-08-29,AZ,Go Ahead Eagles,49,3,1,Lewis Schouten,H,Mateo Chávez,Goal
+4,2026-08-29,AZ,Go Ahead Eagles,68,4,1,Mateo Chávez,H,,Goal
+4,2026-08-29,AZ,Go Ahead Eagles,86,5,1,Ro-Zangelo Daal,H,Calvin Stengs,Goal
+4,2026-08-29,AZ,Go Ahead Eagles,93,5,2,Mathis Suray,A,,Goal
+4,2026-08-29,PEC Zwolle,N.E.C. Nijmegen,5,0,1,Tjaronn Chery,A,,Penalty - Scored
+4,2026-08-29,PEC Zwolle,N.E.C. Nijmegen,23,0,2,Tjaronn Chery,A,,Penalty - Scored
+4,2026-08-29,PEC Zwolle,N.E.C. Nijmegen,46,1,2,Koen Kostons,H,,Penalty - Scored
+4,2026-08-30,FC Utrecht,PSV,6,1,0,Artem Stepanov,H,Niklas Vesterlund,Goal
+4,2026-08-30,FC Utrecht,PSV,11,1,1,Ruben Van Bommel,A,,Goal
+4,2026-08-30,FC Utrecht,PSV,45,1,2,Guus Til,A,Sergiño Dest,Goal
+4,2026-08-30,FC Utrecht,PSV,86,1,3,Sven Mijnans,A,Paul Wanner,Goal
+4,2026-08-30,FC Utrecht,PSV,88,1,4,Guus Til,A,Amir Bouhamdi,Goal
+4,2026-08-30,FC Utrecht,PSV,93,1,5,Sergiño Dest,A,Amir Bouhamdi,Goal
+4,2026-08-30,Feyenoord,ADO Den Haag,12,0,1,Nigel Thomas,A,Evan Rottier,Goal
+4,2026-08-30,Feyenoord,ADO Den Haag,53,0,2,Sekou Sylla,A,Nigel Thomas,Goal
+4,2026-08-30,Feyenoord,ADO Den Haag,62,1,2,Ayase Ueda,H,Oussama Targhaline,Goal
+4,2026-08-30,Feyenoord,ADO Den Haag,72,2,2,Anis Hadj Moussa,H,Sem Steijn,Goal
+4,2026-08-30,Willem II,sc Heerenveen,61,1,0,Uriel Van Aalst,H,Nathan Tjoe-A-On,Goal
+4,2026-08-30,Willem II,sc Heerenveen,64,1,1,Jacob Trenskow,A,Dylan Vente,Goal
+4,2026-08-30,Willem II,sc Heerenveen,77,1,2,Oliver Braude,A,Levi Smans,Goal
+4,2026-08-30,Willem II,sc Heerenveen,82,2,2,Devin Haen,H,Calvin Twigt,Goal
+4,2026-08-30,Telstar,Ajax,37,0,1,Davy Klaassen,A,Steven Berghuis,Goal
+4,2026-08-30,Telstar,Ajax,56,0,2,Steven Berghuis,A,Oscar Gloukh,Goal
+4,2026-08-30,Telstar,Ajax,60,0,3,Tolu Arokodare,A,Steven Berghuis,Goal
+4,2026-08-30,Telstar,Ajax,78,0,4,Marcos Leonardo,A,,Goal
+4,2026-08-30,SC Cambuur,FC Twente,22,0,1,Ruud Nijstad,A,Bart van Rooij,Goal
+4,2026-08-30,SC Cambuur,FC Twente,26,0,2,Wout Weghorst,A,Joel Drommel,Goal
+4,2026-08-30,SC Cambuur,FC Twente,47,0,3,Marko Pjaca,A,Sondre Ørjasaeter,Goal
+4,2026-08-30,SC Cambuur,FC Twente,82,0,4,Younes Taha,A,,Goal
+4,2026-08-30,SC Cambuur,FC Twente,88,1,4,Ilyes Hamache,H,,Goal
+5,2026-09-04,Sparta Rotterdam,PEC Zwolle,21,0,1,Ibrahim Cissoko,A,Dylan Mbayo,Goal
+5,2026-09-04,Sparta Rotterdam,PEC Zwolle,69,1,1,Isaac Babadi,H,Milan Zonneveld,Goal
+5,2026-09-05,N.E.C. Nijmegen,Feyenoord,52,0,1,Gjivai Zechiël,A,Nacho Ferri,Goal
+5,2026-09-05,N.E.C. Nijmegen,Feyenoord,55,1,1,Darko Nejasmic,H,,Goal
+5,2026-09-05,N.E.C. Nijmegen,Feyenoord,61,1,2,Luciano Valente,A,Gjivai Zechiël,Goal
+5,2026-09-05,N.E.C. Nijmegen,Feyenoord,64,1,3,Jerayno Schaken,A,Gjivai Zechiël,Goal
+5,2026-09-05,Ajax,PSV,23,1,0,Tolu Arokodare,H,,Goal
+5,2026-09-05,Ajax,PSV,46,1,1,Lutsharel Geertruida,A,,Goal
+5,2026-09-05,Ajax,PSV,92,1,2,Esmir Bajraktarevic,A,Sven Mijnans,Goal
+5,2026-09-05,Willem II,Excelsior Rotterdam,8,0,1,David Garden,A,Irakli Yegoian,Goal
+5,2026-09-05,Willem II,Excelsior Rotterdam,85,0,2,Irakli Yegoian,A,Stijn van Gassel,Goal
+5,2026-09-06,FC Groningen,FC Twente,6,0,1,Marko Pjaca,A,Wout Weghorst,Goal
+5,2026-09-06,FC Groningen,FC Twente,18,1,1,Thom Van Bergen,H,David Van Der Werff,Goal
+5,2026-09-06,FC Groningen,FC Twente,29,2,1,Tygo Land,H,Thijmen Blokzijl,Goal
+5,2026-09-06,FC Groningen,FC Twente,40,2,2,Wout Weghorst,A,Younes Taha,Goal
+5,2026-09-06,Telstar,SC Cambuur,53,0,1,Rafik El Arguioui,A,Nicolas Binder,Goal
+5,2026-09-06,Telstar,SC Cambuur,60,0,2,Nicolas Binder,A,Ilyes Hamache,Goal
+5,2026-09-06,Telstar,SC Cambuur,63,1,2,Ronald Koeman,H,,Penalty - Scored
+5,2026-09-06,Telstar,SC Cambuur,101,2,2,Ronald Koeman,H,,Penalty - Scored
+5,2026-09-06,sc Heerenveen,AZ,7,0,1,Ro-Zangelo Daal,A,Wouter Goes,Goal
+5,2026-09-06,sc Heerenveen,AZ,21,1,1,Nolhan Courtens,H,Dylan Vente,Goal
+5,2026-09-06,sc Heerenveen,AZ,30,2,1,Ringo Meerveld,H,Dirk Proper,Goal
+5,2026-09-06,sc Heerenveen,AZ,69,2,2,Mexx Meerdink,A,Valdemar Byskov,Goal
+5,2026-09-06,sc Heerenveen,AZ,83,2,3,Ayoub Oufkir,A,Mexx Meerdink,Goal
+5,2026-09-06,ADO Den Haag,Fortuna Sittard,29,0,1,Mohamed Ihattaren,A,,Goal
+5,2026-09-06,ADO Den Haag,Fortuna Sittard,59,1,1,Yannick Eduardo,H,Evan Rottier,Goal
+5,2026-09-06,ADO Den Haag,Fortuna Sittard,62,1,2,Mohamed Ihattaren,A,,Goal
+5,2026-09-08,FC Utrecht,Go Ahead Eagles,18,0,1,Mathis Suray,A,Victor Edvardsen,Goal
+5,2026-09-08,FC Utrecht,Go Ahead Eagles,49,0,2,Sören Tengstedt,A,,Goal
+5,2026-09-08,FC Utrecht,Go Ahead Eagles,58,0,3,Victor Edvardsen,A,Sören Tengstedt,Goal
+5,2026-09-08,FC Utrecht,Go Ahead Eagles,63,1,3,Dani de Wit,H,,Goal
+5,2026-09-08,FC Utrecht,Go Ahead Eagles,90,2,3,Artem Stepanov,H,,Penalty - Scored
+3,2026-09-08,N.E.C. Nijmegen,Excelsior Rotterdam,10,1,0,Adam Tahaui,H,Willum Thór Willumsson,Goal
+3,2026-09-08,N.E.C. Nijmegen,Excelsior Rotterdam,43,1,1,David Garden,A,Irakli Yegoian,Goal
+3,2026-09-08,N.E.C. Nijmegen,Excelsior Rotterdam,73,1,2,Valentin Sulzbacher,A,Aymen Sliti,Goal
+3,2026-09-08,N.E.C. Nijmegen,Excelsior Rotterdam,92,2,2,Noé Lebreton,H,Perr Schuurs,Goal
+6,2026-09-11,AZ,Willem II,32,1,0,Jordy Clasie,H,Mexx Meerdink,Goal
+6,2026-09-11,AZ,Willem II,81,1,1,Devin Haen,A,Uriel Van Aalst,Goal
+6,2026-09-12,FC Twente,ADO Den Haag,61,1,0,Wout Weghorst,H,,Penalty - Scored
+6,2026-09-12,Go Ahead Eagles,FC Groningen,32,0,1,Brynjólfur Willumsson,A,Pelle Clement,Goal
+6,2026-09-12,Go Ahead Eagles,FC Groningen,82,1,1,Sören Tengstedt,H,Stefan Ingi Sigurdarson,Goal
+6,2026-09-12,Fortuna Sittard,Ajax,35,0,1,Julian Brandt,A,,Goal
+6,2026-09-12,Fortuna Sittard,Ajax,52,1,1,Anthony Descotte,H,,Goal
+6,2026-09-12,Fortuna Sittard,Ajax,79,1,2,Kasper Dolberg,A,Oscar Gloukh,Goal
+6,2026-09-12,SC Cambuur,N.E.C. Nijmegen,21,1,0,Ilyes Hamache,H,Billy Van Duijl,Goal
+6,2026-09-12,SC Cambuur,N.E.C. Nijmegen,54,2,0,Ilyes Hamache,H,,Goal
+6,2026-09-12,SC Cambuur,N.E.C. Nijmegen,92,3,0,Iwan Henstra,H,Jamal Amofa,Goal
+6,2026-09-13,Excelsior Rotterdam,FC Utrecht,36,0,1,Artem Stepanov,A,,Goal
+6,2026-09-13,Excelsior Rotterdam,FC Utrecht,77,1,1,Aymen Sliti,H,Ágúst Þorsteinsson,Goal
+6,2026-09-13,Excelsior Rotterdam,FC Utrecht,92,1,2,Dani de Wit,A,,Goal
+6,2026-09-13,PEC Zwolle,Feyenoord,18,0,1,Simon Graves,A,,Own Goal
+6,2026-09-13,PEC Zwolle,Feyenoord,23,0,2,Nacho Ferri,A,Givairo Read,Goal
+6,2026-09-13,PEC Zwolle,Feyenoord,40,0,3,Gjivai Zechiël,A,Givairo Read,Goal
+6,2026-09-13,PEC Zwolle,Feyenoord,49,0,4,Nacho Ferri,A,,Goal
+6,2026-09-13,PEC Zwolle,Feyenoord,63,0,5,Anis Hadj Moussa,A,Luciano Valente,Goal
+6,2026-09-13,PEC Zwolle,Feyenoord,69,0,6,Jivayno Zinhagel,A,Givairo Read,Goal
+6,2026-09-13,PEC Zwolle,Feyenoord,77,0,7,Anis Hadj Moussa,A,,Goal
+6,2026-09-13,PSV,Sparta Rotterdam,15,0,1,Milan Zonneveld,A,Bas Kuipers,Goal
+6,2026-09-13,PSV,Sparta Rotterdam,39,1,1,Kodai Sano,H,Esmir Bajraktarevic,Goal
+6,2026-09-13,PSV,Sparta Rotterdam,74,2,1,Sven Mijnans,H,,Goal
+6,2026-09-13,PSV,Sparta Rotterdam,88,3,1,Sven Mijnans,H,Lutsharel Geertruida,Goal
+3,2026-09-15,Ajax,Willem II,41,1,0,Davy Klaassen,H,Kasper Dolberg,Goal
+3,2026-09-15,Ajax,Willem II,45,2,0,Julian Brandt,H,Lucas Rosa,Goal
+3,2026-09-15,Ajax,Willem II,69,3,0,Viktor Tsygankov,H,Oscar Gloukh,Goal
+3,2026-09-15,Ajax,Willem II,74,4,0,Oscar Gloukh,H,Kasper Dolberg,Goal
+3,2026-09-15,Ajax,Willem II,76,4,1,Alessandro Ciranni,A,Uriel Van Aalst,Goal
+7,2026-09-18,FC Groningen,PEC Zwolle,20,1,0,Thom Van Bergen,H,David Van Der Werff,Goal
+7,2026-09-18,FC Groningen,PEC Zwolle,43,2,0,Jorg Schreuders,H,,Goal
+7,2026-09-18,FC Groningen,PEC Zwolle,68,3,0,Tygo Land,H,David Van Der Werff,Goal
+7,2026-09-19,ADO Den Haag,SC Cambuur,44,0,1,Fabian Kvam,A,Sami Bouhoudane,Goal
+7,2026-09-19,ADO Den Haag,SC Cambuur,74,1,1,Bárány Donát,H,Yannick Eduardo,Goal
+7,2026-09-19,Sparta Rotterdam,sc Heerenveen,28,0,1,Nolhan Courtens,A,Levi Smans,Goal
+7,2026-09-19,Sparta Rotterdam,sc Heerenveen,43,0,2,Jacob Trenskow,A,Maxence Rivera,Goal
+7,2026-09-19,Sparta Rotterdam,sc Heerenveen,56,0,3,Maxence Rivera,A,Levi Smans,Goal
+7,2026-09-19,Sparta Rotterdam,sc Heerenveen,75,0,4,Marko Farji,A,Luca Oyen,Goal
+7,2026-09-19,Ajax,Excelsior Rotterdam,32,1,0,Julian Brandt,H,Kasper Dolberg,Goal
+7,2026-09-19,Ajax,Excelsior Rotterdam,46,1,1,Lennard Hartjes,A,,Goal
+7,2026-09-19,Ajax,Excelsior Rotterdam,62,1,2,Aymen Sliti,A,Irakli Yegoian,Goal
+7,2026-09-19,Ajax,Excelsior Rotterdam,64,2,2,Tolu Arokodare,H,Oscar Gloukh,Goal
+7,2026-09-19,Willem II,Fortuna Sittard,79,0,1,Philip Brittijn,A,,Goal
+7,2026-09-20,Feyenoord,FC Utrecht,6,1,0,Anis Hadj Moussa,H,Givairo Read,Goal
+7,2026-09-20,Feyenoord,FC Utrecht,9,2,0,Nacho Ferri,H,Mika Mármol,Goal
+7,2026-09-20,Feyenoord,FC Utrecht,33,3,0,Anis Hadj Moussa,H,,Goal
+7,2026-09-20,Feyenoord,FC Utrecht,53,4,0,Luciano Valente,H,,Penalty - Scored
+7,2026-09-20,Feyenoord,FC Utrecht,64,5,0,Gaoussou Diarra,H,Gjivai Zechiël,Goal
+7,2026-09-20,AZ,Telstar,19,1,0,Mexx Meerdink,H,Valdemar Byskov,Goal
+7,2026-09-20,FC Twente,PSV,14,1,0,Younes Taha,H,,Goal
+7,2026-09-20,FC Twente,PSV,29,1,1,Guus Til,A,Paul Wanner,Goal
+7,2026-09-20,FC Twente,PSV,79,2,1,Wout Weghorst,H,Daan Rots,Goal
+7,2026-09-20,FC Twente,PSV,83,3,1,Daouda Weidmann,H,Max Bruns,Goal
+7,2026-09-20,N.E.C. Nijmegen,Go Ahead Eagles,10,0,1,Stefan Ingi Sigurdarson,A,,Goal
+8,2026-10-09,PSV,sc Heerenveen,68,1,0,Marcus Linday,H,,Own Goal
+8,2026-10-10,Go Ahead Eagles,Sparta Rotterdam,23,0,1,Milan Zonneveld,A,Isaac Babadi,Goal
+8,2026-10-10,Go Ahead Eagles,Sparta Rotterdam,50,1,1,Mathis Suray,H,Dean James,Goal
+8,2026-10-10,Go Ahead Eagles,Sparta Rotterdam,60,2,1,Milan Zonneveld,H,,Own Goal
+8,2026-10-10,Go Ahead Eagles,Sparta Rotterdam,75,3,1,Sören Tengstedt,H,Melle Meulensteen,Goal
+8,2026-10-10,Go Ahead Eagles,Sparta Rotterdam,84,3,2,Casper Terho,A,,Goal
+8,2026-10-10,Feyenoord,AZ,13,1,0,Nacho Ferri,H,,Goal
+8,2026-10-10,Fortuna Sittard,FC Twente,34,0,1,Robin Pröpper,A,Wout Weghorst,Goal
+8,2026-10-10,Ajax,N.E.C. Nijmegen,19,0,1,Tjaronn Chery,A,,Penalty - Scored
+8,2026-10-11,FC Utrecht,Willem II,53,1,0,Yoann Cathline,H,Dani de Wit,Goal
+8,2026-10-11,FC Utrecht,Willem II,60,1,1,Jaden Slory,A,Vito van Crooij,Goal
+8,2026-10-11,FC Utrecht,Willem II,75,2,1,Yoann Cathline,H,Oualid Agougil,Goal
+8,2026-10-11,FC Utrecht,Willem II,92,3,1,Ángel Alarcón,H,Adrian Blake,Goal
+8,2026-10-11,PEC Zwolle,SC Cambuur,83,0,1,Nicolas Binder,A,,Goal
+8,2026-10-11,Telstar,ADO Den Haag,16,0,1,Yannick Eduardo,A,Evan Rottier,Goal
+8,2026-10-11,Telstar,ADO Den Haag,37,1,1,Tyrone Owusu,H,Noach Shenkman,Goal
+8,2026-10-11,Excelsior Rotterdam,FC Groningen,7,0,1,Marco Rente,A,,Goal
+8,2026-10-11,Excelsior Rotterdam,FC Groningen,36,1,1,Irakli Yegoian,H,,Penalty - Scored
+8,2026-10-11,Excelsior Rotterdam,FC Groningen,38,1,2,Stijn van Gassel,A,,Own Goal
+8,2026-10-11,Excelsior Rotterdam,FC Groningen,64,1,3,Thom Van Bergen,A,,Penalty - Scored
+8,2026-10-11,Excelsior Rotterdam,FC Groningen,67,1,4,Brynjólfur Willumsson,A,Pelle Clement,Goal
+8,2026-10-11,Excelsior Rotterdam,FC Groningen,95,1,5,Marco Rente,A,,Goal
+9,2026-10-16,sc Heerenveen,Excelsior Rotterdam,11,1,0,Dylan Vente,H,,Penalty - Scored
+9,2026-10-16,sc Heerenveen,Excelsior Rotterdam,54,2,0,Oliver Braude,H,Jacob Trenskow,Goal
+9,2026-10-16,sc Heerenveen,Excelsior Rotterdam,84,3,0,Luca Oyen,H,Ringo Meerveld,Goal
+9,2026-10-17,ADO Den Haag,PSV,21,0,1,Sven Mijnans,A,Guus Til,Goal
+9,2026-10-17,ADO Den Haag,PSV,55,1,1,Juho Kilo,H,Yannick Eduardo,Goal
+9,2026-10-17,Telstar,Feyenoord,1,0,1,Gaoussou Diarra,A,,Goal
+9,2026-10-17,Telstar,Feyenoord,30,1,1,Tyrone Owusu,H,Noach Shenkman,Goal
+9,2026-10-17,Telstar,Feyenoord,32,1,2,Sem Steijn,A,Givairo Read,Goal
+9,2026-10-17,Telstar,Feyenoord,37,2,2,Patrick Brouwer,H,,Goal
+9,2026-10-17,Telstar,Feyenoord,57,2,3,Sem Steijn,A,,Penalty - Scored
+9,2026-10-17,Sparta Rotterdam,Willem II,17,0,1,Tonny Vilhena,A,,Goal
+9,2026-10-17,Sparta Rotterdam,Willem II,39,1,1,Jens Toornstra,H,,Goal
+9,2026-10-17,Sparta Rotterdam,Willem II,50,2,1,Lushendry Martes,H,,Goal
+9,2026-10-17,Sparta Rotterdam,Willem II,68,2,2,Uriel Van Aalst,A,Vito van Crooij,Goal
+9,2026-10-18,PEC Zwolle,Go Ahead Eagles,47,1,0,Sydney van Hooijdonk,H,Dylan Mbayo,Goal
+9,2026-10-18,PEC Zwolle,Go Ahead Eagles,58,2,0,Thijs Oosting,H,,Goal
+9,2026-10-18,PEC Zwolle,Go Ahead Eagles,70,3,0,Thijs Oosting,H,Damian Van Der Haar,Goal
+9,2026-10-18,PEC Zwolle,Go Ahead Eagles,89,4,0,Koen Kostons,H,Ibrahim Cissoko,Goal
+9,2026-10-18,SC Cambuur,AZ,7,1,0,Nicolas Binder,H,Jason Ceka,Goal
+9,2026-10-18,SC Cambuur,AZ,26,1,1,Ro-Zangelo Daal,A,Peer Koopmeiners,Goal
+9,2026-10-18,SC Cambuur,AZ,39,2,1,Ilyes Hamache,H,Billy Van Duijl,Goal
+9,2026-10-18,SC Cambuur,AZ,83,2,2,Mexx Meerdink,A,,Penalty - Scored
+9,2026-10-18,FC Groningen,Ajax,27,0,1,Julian Brandt,A,,Goal
+9,2026-10-18,FC Groningen,Ajax,37,0,2,Aaron Bouwman,A,,Goal
+9,2026-10-18,FC Groningen,Ajax,49,1,2,Brynjólfur Willumsson,H,,Goal
+9,2026-10-18,FC Groningen,Ajax,60,1,3,Julian Brandt,A,Owen Wijndal,Goal
+9,2026-10-18,FC Groningen,Ajax,69,1,4,Jorthy Mokio,A,,Goal
+9,2026-10-18,FC Groningen,Ajax,75,1,5,Jorthy Mokio,A,Davy Klaassen,Goal
+9,2026-10-18,FC Groningen,Ajax,83,2,5,Thom Van Bergen,H,,Goal
+9,2026-10-18,FC Twente,FC Utrecht,28,1,0,Daouda Weidmann,H,Aske Adelgaard,Goal
+9,2026-10-18,FC Twente,FC Utrecht,47,1,1,Ángel Alarcón,A,Arthur Zagre,Goal
+9,2026-10-18,FC Twente,FC Utrecht,63,1,2,Ángel Alarcón,A,Arthur Zagre,Goal
+9,2026-10-18,N.E.C. Nijmegen,Fortuna Sittard,18,0,1,Anthony Descotte,A,Rodrigo Guth,Goal
+9,2026-10-18,N.E.C. Nijmegen,Fortuna Sittard,28,1,1,Kevin Kers,H,Dennis Geiger,Goal
+10,2026-10-23,Go Ahead Eagles,Telstar,7,1,0,Sören Tengstedt,H,Oskar Siira Sivertsen,Goal
+10,2026-10-23,Go Ahead Eagles,Telstar,33,2,0,Sören Tengstedt,H,Mathis Suray,Goal
+10,2026-10-23,Go Ahead Eagles,Telstar,48,2,1,Tyrone Owusu,A,,Goal
+10,2026-10-23,Go Ahead Eagles,Telstar,92,2,2,Sem Valk,A,Patrick Brouwer,Goal
+10,2026-10-24,FC Utrecht,PEC Zwolle,72,0,1,Elias Sörensen,A,Thijs Oosting,Goal
+10,2026-10-24,Willem II,SC Cambuur,9,0,1,Nicolas Binder,A,Morgan Costarelli,Goal
+10,2026-10-24,Willem II,SC Cambuur,13,0,2,Ilyes Hamache,A,Morgan Costarelli,Goal
+10,2026-10-24,Willem II,SC Cambuur,58,0,3,Nicolas Binder,A,Ilyes Hamache,Goal
+10,2026-10-24,Willem II,SC Cambuur,62,0,4,Rafik El Arguioui,A,,Goal
+10,2026-10-24,Willem II,SC Cambuur,82,1,4,Anass Zarrouk,H,Devin Haen,Goal
+10,2026-10-24,Willem II,SC Cambuur,89,1,5,Jason Ceka,A,Wiebe Kooistra,Goal
+10,2026-10-24,ADO Den Haag,sc Heerenveen,24,0,1,Jacob Trenskow,A,Maxence Rivera,Goal
+10,2026-10-24,ADO Den Haag,sc Heerenveen,51,0,2,Ringo Meerveld,A,Oliver Braude,Goal
+10,2026-10-24,ADO Den Haag,sc Heerenveen,57,1,2,Nigel Thomas,H,,Goal
+10,2026-10-24,ADO Den Haag,sc Heerenveen,66,1,3,Jacob Trenskow,A,Maxence Rivera,Goal
+10,2026-10-24,ADO Den Haag,sc Heerenveen,72,2,3,Nigel Thomas,H,Evan Rottier,Goal
+10,2026-10-25,N.E.C. Nijmegen,FC Groningen,34,0,1,Brynjólfur Willumsson,A,Thom Van Bergen,Goal
+10,2026-10-25,N.E.C. Nijmegen,FC Groningen,57,1,1,Clement Bischoff,H,Darko Nejasmic,Goal
+10,2026-10-25,N.E.C. Nijmegen,FC Groningen,71,2,1,Noé Lebreton,H,,Goal
+10,2026-10-25,PSV,Feyenoord,21,1,0,Guus Til,H,Lutsharel Geertruida,Goal
+10,2026-10-25,PSV,Feyenoord,54,1,1,Anis Hadj Moussa,A,Luciano Valente,Goal
+10,2026-10-25,Sparta Rotterdam,Ajax,22,0,1,Abdellah Ouazane,A,Julian Brandt,Goal
+10,2026-10-25,Sparta Rotterdam,Ajax,46,0,2,Tolu Arokodare,A,Julian Brandt,Goal
+10,2026-10-25,AZ,FC Twente,84,0,1,Sondre Ørjasaeter,A,Younes Taha,Goal
+10,2026-10-25,AZ,FC Twente,93,0,2,Lucas Vennegoor Of Hesselink,A,Joel Drommel,Goal
+11,2026-10-31,Feyenoord,Fortuna Sittard,59,1,0,Luciano Valente,H,Anis Hadj Moussa,Goal
+11,2026-10-31,Feyenoord,Fortuna Sittard,86,1,1,Shiloh ’t Zand,A,Sven Simons,Goal
+11,2026-10-31,PSV,Willem II,20,1,0,Mauro Júnior,H,,Goal
+11,2026-10-31,PSV,Willem II,44,2,0,Guus Til,H,Armando Obispo,Goal
+11,2026-10-31,PSV,Willem II,50,3,0,Sven Mijnans,H,Sergiño Dest,Goal
+11,2026-10-31,PSV,Willem II,77,4,0,Kodai Sano,H,Ricardo Pepi,Goal
+11,2026-10-31,PSV,Willem II,81,5,0,Shuryjano Cornecion,H,,Goal
+11,2026-10-31,SC Cambuur,Go Ahead Eagles,15,1,0,Jason Ceka,H,Devid Eugene Bouah,Goal
+11,2026-10-31,SC Cambuur,Go Ahead Eagles,80,2,0,Rafik El Arguioui,H,Sami Bouhoudane,Goal
+11,2026-11-01,PEC Zwolle,ADO Den Haag,45,1,0,Dylan Mbayo,H,Younes Namli,Goal
+11,2026-11-01,Excelsior Rotterdam,FC Twente,32,0,1,Wout Weghorst,A,Sondre Ørjasaeter,Goal
+11,2026-11-01,Excelsior Rotterdam,FC Twente,33,0,2,Wout Weghorst,A,Sondre Ørjasaeter,Goal
+11,2026-11-01,Excelsior Rotterdam,FC Twente,39,0,3,Thomas van den Belt,A,,Goal
+11,2026-11-01,Excelsior Rotterdam,FC Twente,46,0,4,Daan Rots,A,Sondre Ørjasaeter,Goal
+11,2026-11-01,Excelsior Rotterdam,FC Twente,49,0,5,Jordy Bawuah,A,Sondre Ørjasaeter,Goal
+11,2026-11-01,Excelsior Rotterdam,FC Twente,62,0,6,Wout Weghorst,A,,Penalty - Scored
+11,2026-11-01,Excelsior Rotterdam,FC Twente,71,0,7,Ramiz Zerrouki,A,,Penalty - Scored
+11,2026-11-01,Excelsior Rotterdam,FC Twente,82,0,8,Daan Rots,A,Thomas van den Belt,Goal
+11,2026-11-01,Telstar,FC Utrecht,8,1,0,Tyrone Owusu,H,,Goal
+11,2026-11-01,Telstar,FC Utrecht,44,2,0,Nökkvi Thórisson,H,Tyrone Owusu,Goal
+11,2026-11-01,Telstar,FC Utrecht,46,2,1,Yoann Cathline,A,Joris van Overeem,Goal
+11,2026-11-01,Telstar,FC Utrecht,59,3,1,Ar'jany Martha,H,Nökkvi Thórisson,Goal
+11,2026-11-01,FC Groningen,Sparta Rotterdam,1,1,0,Jacob Ondrejka,H,Brynjólfur Willumsson,Goal
+11,2026-11-01,FC Groningen,Sparta Rotterdam,15,1,1,Cedric Hatenboer,A,Marvin Young,Goal
+11,2026-11-01,FC Groningen,Sparta Rotterdam,25,1,2,Milan Zonneveld,A,,Goal
+11,2026-11-01,FC Groningen,Sparta Rotterdam,29,2,2,Thom Van Bergen,H,Hans Hateboer,Goal
+11,2026-11-01,FC Groningen,Sparta Rotterdam,85,2,3,Andrej Kostic,A,,Goal
+12,2026-11-06,Willem II,PEC Zwolle,2,0,1,Sydney van Hooijdonk,A,,Goal
+12,2026-11-06,Willem II,PEC Zwolle,3,1,1,Hidde ter Avest,H,,Goal
+12,2026-11-07,Fortuna Sittard,Telstar,15,1,0,Mohamed Ihattaren,H,,Penalty - Scored
+12,2026-11-07,Fortuna Sittard,Telstar,43,2,0,Sem Valk,H,,Own Goal
+12,2026-11-07,ADO Den Haag,Sparta Rotterdam,50,0,1,Bas Kuipers,A,Milan Zonneveld,Goal
+12,2026-11-07,ADO Den Haag,Sparta Rotterdam,57,1,1,Nigel Thomas,H,,Goal
+12,2026-11-07,ADO Den Haag,Sparta Rotterdam,79,2,1,Daryl van Mieghem,H,Cameron Peupion,Goal
+12,2026-11-07,Excelsior Rotterdam,Go Ahead Eagles,72,0,1,Sören Tengstedt,A,Mathis Suray,Goal
+12,2026-11-08,sc Heerenveen,Feyenoord,25,0,1,Anis Hadj Moussa,A,Nacho Ferri,Goal
+12,2026-11-08,sc Heerenveen,Feyenoord,31,0,2,Nacho Ferri,A,,Penalty - Scored
+12,2026-11-08,sc Heerenveen,Feyenoord,47,1,2,Levi Smans,H,Marcus Linday,Goal
+12,2026-11-08,sc Heerenveen,Feyenoord,48,2,2,Maas Willemsen,H,,Goal
+12,2026-11-08,sc Heerenveen,Feyenoord,61,3,2,Ringo Meerveld,H,,Goal
+12,2026-11-08,sc Heerenveen,Feyenoord,69,3,3,Sem Steijn,A,Nacho Ferri,Goal
+12,2026-11-08,sc Heerenveen,Feyenoord,84,4,3,Ringo Meerveld,H,Jacob Trenskow,Goal
+12,2026-11-08,sc Heerenveen,Feyenoord,93,5,3,Ringo Meerveld,H,Luca Oyen,Goal
+12,2026-11-08,FC Twente,Ajax,66,0,1,Rayane Bounida,A,Oscar Gloukh,Goal
+12,2026-11-08,FC Twente,Ajax,68,1,1,Dies Janse,H,,Own Goal
+12,2026-11-08,FC Twente,Ajax,95,2,1,Wout Weghorst,H,,Penalty - Scored
+12,2026-11-08,AZ,FC Groningen,9,1,0,Mexx Meerdink,H,Ro-Zangelo Daal,Goal
+12,2026-11-08,AZ,FC Groningen,47,1,1,Brynjólfur Willumsson,A,Jacob Ondrejka,Goal
+12,2026-11-08,AZ,FC Groningen,54,1,2,Thom Van Bergen,A,,Goal
+12,2026-11-08,AZ,FC Groningen,61,2,2,Ayoub Oufkir,H,Mexx Meerdink,Goal
+12,2026-11-08,AZ,FC Groningen,76,3,2,Mateo Chávez,H,,Goal
+12,2026-11-08,AZ,FC Groningen,91,4,2,Mexx Meerdink,H,,Penalty - Scored
+12,2026-11-08,SC Cambuur,PSV,15,0,1,Sven Mijnans,A,Ruben Van Bommel,Goal
+12,2026-11-08,SC Cambuur,PSV,19,0,2,Ruben Van Bommel,A,Esmir Bajraktarevic,Goal
+12,2026-11-08,SC Cambuur,PSV,41,1,2,Nicky Souren,H,,Goal
+12,2026-11-08,SC Cambuur,PSV,78,2,2,Iwan Henstra,H,Rafik El Arguioui,Goal
+12,2026-11-08,FC Utrecht,N.E.C. Nijmegen,38,0,1,Dusan Tadic,A,Deveron Fonville,Goal
+12,2026-11-08,FC Utrecht,N.E.C. Nijmegen,56,1,1,Yoann Cathline,H,Ángel Alarcón,Goal
+12,2026-11-08,FC Utrecht,N.E.C. Nijmegen,58,1,2,Dusan Tadic,A,,Goal
+13,2026-11-21,N.E.C. Nijmegen,PSV,14,0,1,Filip Kostic,A,Sven Mijnans,Goal
+13,2026-11-21,N.E.C. Nijmegen,PSV,24,0,2,Ivan Perisic,A,,Penalty - Scored
+13,2026-11-21,N.E.C. Nijmegen,PSV,42,0,3,Ahmetcan Kaplan,A,,Own Goal
+13,2026-11-21,N.E.C. Nijmegen,PSV,64,0,4,Ruben Van Bommel,A,Guus Til,Goal
+13,2026-11-21,N.E.C. Nijmegen,PSV,73,1,4,Bryan Linssen,H,,Goal
+13,2026-11-21,FC Utrecht,SC Cambuur,25,0,1,Nicolas Binder,A,Jason Ceka,Goal
+13,2026-11-21,FC Utrecht,SC Cambuur,55,0,2,Ilyes Hamache,A,Rafik El Arguioui,Goal
+13,2026-11-21,FC Utrecht,SC Cambuur,60,1,2,Artem Stepanov,H,Joris van Overeem,Goal
+13,2026-11-21,FC Utrecht,SC Cambuur,81,2,2,Sem van Duijn,H,Adrian Blake,Goal
+13,2026-11-21,FC Utrecht,SC Cambuur,83,2,3,Morgan Costarelli,A,Sami Bouhoudane,Goal
+13,2026-11-21,Feyenoord,Excelsior Rotterdam,2,1,0,Givairo Read,H,Jerayno Schaken,Goal
+13,2026-11-21,Feyenoord,Excelsior Rotterdam,6,1,1,Mario Dominguez,A,Ágúst Þorsteinsson,Goal
+13,2026-11-21,Feyenoord,Excelsior Rotterdam,40,1,2,Irakli Yegoian,A,,Penalty - Scored
+13,2026-11-21,Feyenoord,Excelsior Rotterdam,67,2,2,Jan Plug,H,,Own Goal
+13,2026-11-21,FC Groningen,sc Heerenveen,41,0,1,Dylan Vente,A,,Goal
+13,2026-11-21,FC Groningen,sc Heerenveen,57,1,1,Thom Van Bergen,H,Pelle Clement,Goal
+13,2026-11-21,FC Groningen,sc Heerenveen,80,1,2,Dirk Proper,A,Ringo Meerveld,Goal
+13,2026-11-21,Telstar,PEC Zwolle,16,1,0,Simon Graves,H,,Own Goal
+13,2026-11-21,Telstar,PEC Zwolle,22,1,1,Dylan Mbayo,A,Simon Graves,Goal
+13,2026-11-21,Telstar,PEC Zwolle,31,1,2,Dylan Mbayo,A,Sydney van Hooijdonk,Goal
+13,2026-11-21,Telstar,PEC Zwolle,54,1,3,Ibrahim Cissoko,A,,Goal
+13,2026-11-22,FC Twente,Willem II,53,0,1,Devin Haen,A,Hidde ter Avest,Goal
+13,2026-11-22,FC Twente,Willem II,59,1,1,Ramiz Zerrouki,H,Daouda Weidmann,Goal
+13,2026-11-22,Ajax,ADO Den Haag,3,1,0,Davy Klaassen,H,Oscar Gloukh,Goal
+13,2026-11-22,Ajax,ADO Den Haag,15,2,0,Jorthy Mokio,H,Davy Klaassen,Goal
+13,2026-11-22,Ajax,ADO Den Haag,43,3,0,Davy Klaassen,H,Lucas Rosa,Goal
+13,2026-11-22,Sparta Rotterdam,AZ,15,1,0,Isaac Babadi,H,Shunsuke Mito,Goal
+13,2026-11-22,Sparta Rotterdam,AZ,17,1,1,Mateo Chávez,A,Ro-Zangelo Daal,Goal
+13,2026-11-22,Sparta Rotterdam,AZ,50,1,2,Calvin Stengs,A,Ro-Zangelo Daal,Goal
+13,2026-11-22,Sparta Rotterdam,AZ,54,1,3,Dave Kwakman,A,Mateo Chávez,Goal
+13,2026-11-22,Sparta Rotterdam,AZ,75,1,4,Ro-Zangelo Daal,A,Mateo Chávez,Goal
+13,2026-11-22,Sparta Rotterdam,AZ,88,1,5,Seiya Maikuma,A,Wassim Bouziane,Goal
+13,2026-11-22,Go Ahead Eagles,Fortuna Sittard,50,0,1,Anthony Descotte,A,Kristoffer Peterson,Goal
+14,2026-11-27,FC Groningen,Willem II,38,0,1,Calvin Twigt,A,,Goal
+14,2026-11-27,FC Groningen,Willem II,93,1,1,Thom Van Bergen,H,,Goal
+14,2026-11-28,PSV,Go Ahead Eagles,30,1,0,Filip Kostic,H,,Goal
+14,2026-11-28,PSV,Go Ahead Eagles,36,2,0,Ruben Van Bommel,H,Sven Mijnans,Goal
+14,2026-11-28,PSV,Go Ahead Eagles,82,3,0,Ruben Van Bommel,H,,Goal
+14,2026-11-28,SC Cambuur,Sparta Rotterdam,16,1,0,Ilyes Hamache,H,Morgan Costarelli,Goal
+14,2026-11-28,SC Cambuur,Sparta Rotterdam,47,1,1,Milan Zonneveld,A,Julian Baas,Goal
+14,2026-11-29,ADO Den Haag,FC Utrecht,6,0,1,Nordin Amrabat,A,Joris van Overeem,Goal
+14,2026-11-29,ADO Den Haag,FC Utrecht,7,1,1,Yannick Eduardo,H,Juho Kilo,Goal
+14,2026-11-29,ADO Den Haag,FC Utrecht,42,1,2,Artem Stepanov,A,Yoann Cathline,Goal
+14,2026-11-29,ADO Den Haag,FC Utrecht,48,1,3,Yoann Cathline,A,Dani de Wit,Goal
+14,2026-11-29,ADO Den Haag,FC Utrecht,52,2,3,Evan Rottier,H,Juho Kilo,Goal
+14,2026-11-29,ADO Den Haag,FC Utrecht,66,3,3,Yannick Eduardo,H,Cameron Peupion,Goal
+14,2026-11-29,Feyenoord,Ajax,4,0,1,Julian Brandt,A,Steven Berghuis,Goal
+14,2026-11-29,Feyenoord,Ajax,8,1,1,Luciano Valente,H,,Goal
+14,2026-11-29,Fortuna Sittard,sc Heerenveen,89,0,1,Rodrigo Guth,A,,Own Goal
+14,2026-11-29,Fortuna Sittard,sc Heerenveen,90,0,2,Luca Oyen,A,,Goal
+14,2026-11-29,PEC Zwolle,AZ,81,0,1,Jordy Clasie,A,Bendegúz Kovács,Goal
+14,2026-11-29,N.E.C. Nijmegen,FC Twente,43,0,1,Sondre Ørjasaeter,A,Wout Weghorst,Goal
+15,2026-12-04,Telstar,FC Groningen,33,0,1,Brynjólfur Willumsson,A,Pelle Clement,Goal
+15,2026-12-04,Telstar,FC Groningen,76,1,1,Rui Mendes,H,Abdelnour Soualhia,Goal
+15,2026-12-05,Willem II,Feyenoord,39,1,0,Devin Haen,H,Tonny Vilhena,Goal
+15,2026-12-05,Sparta Rotterdam,N.E.C. Nijmegen,15,0,1,Clement Bischoff,A,,Goal
+15,2026-12-05,Sparta Rotterdam,N.E.C. Nijmegen,29,0,2,Clement Bischoff,A,,Goal
+15,2026-12-05,Sparta Rotterdam,N.E.C. Nijmegen,32,0,3,Jamiro Monteiro,A,Dusan Tadic,Goal
+15,2026-12-05,AZ,PSV,9,0,1,Sven Mijnans,A,Ruben Van Bommel,Goal
+15,2026-12-05,AZ,PSV,98,0,2,Calvin Stengs,A,,Own Goal
+15,2026-12-06,sc Heerenveen,SC Cambuur,54,0,1,Rafik El Arguioui,A,,Goal
+15,2026-12-06,sc Heerenveen,SC Cambuur,79,1,1,Dylan Vente,H,Levi Smans,Goal
+15,2026-12-06,sc Heerenveen,SC Cambuur,82,2,1,Maxence Rivera,H,Jacob Trenskow,Goal
+15,2026-12-06,Ajax,FC Utrecht,39,1,0,Tolu Arokodare,H,Youri Baas,Goal
+15,2026-12-06,Ajax,FC Utrecht,45,2,0,Tolu Arokodare,H,Julian Brandt,Goal
+15,2026-12-06,Ajax,FC Utrecht,66,3,0,Julian Brandt,H,Oscar Gloukh,Goal
+15,2026-12-06,Ajax,FC Utrecht,78,4,0,Rayane Bounida,H,Dies Janse,Goal
+15,2026-12-06,Go Ahead Eagles,FC Twente,37,1,0,Victor Edvardsen,H,Mathis Suray,Goal
+15,2026-12-06,Go Ahead Eagles,FC Twente,62,1,1,Ramiz Zerrouki,A,,Goal
+15,2026-12-06,Go Ahead Eagles,FC Twente,64,2,1,Mathis Suray,H,Sören Tengstedt,Goal
+15,2026-12-06,Go Ahead Eagles,FC Twente,67,2,2,Marko Pjaca,A,Younes Taha,Goal
+15,2026-12-06,Go Ahead Eagles,FC Twente,85,3,2,Robbin Weijenberg,H,,Goal
+16,2026-12-12,FC Utrecht,Fortuna Sittard,6,1,0,Yoann Cathline,H,Nordin Amrabat,Goal
+16,2026-12-12,sc Heerenveen,Go Ahead Eagles,56,1,0,Dylan Vente,H,Levi Smans,Goal
+16,2026-12-12,sc Heerenveen,Go Ahead Eagles,77,2,0,Maxence Rivera,H,Luca Oyen,Goal
+16,2026-12-12,sc Heerenveen,Go Ahead Eagles,88,3,0,Jacob Trenskow,H,,Penalty - Scored
+16,2026-12-12,PEC Zwolle,Excelsior Rotterdam,2,0,1,Aymen Sliti,A,Irakli Yegoian,Goal
+16,2026-12-12,PEC Zwolle,Excelsior Rotterdam,22,0,2,Mario Dominguez,A,Irakli Yegoian,Goal
+16,2026-12-13,PSV,Telstar,26,1,0,Guus Til,H,,Goal
+16,2026-12-13,PSV,Telstar,29,2,0,Ricardo Pepi,H,Filip Kostic,Goal
+16,2026-12-13,PSV,Telstar,82,3,0,Ricardo Pepi,H,Kiliann Sildillia,Goal
+16,2026-12-13,PSV,Telstar,90,3,1,Rui Mendes,A,,Goal
+16,2026-12-13,PSV,Telstar,93,4,1,Ricardo Pepi,H,,Penalty - Scored
+16,2026-12-13,FC Groningen,Feyenoord,3,1,0,Jacob Ondrejka,H,Tika De Jonge,Goal
+16,2026-12-13,FC Groningen,Feyenoord,25,2,0,Brynjólfur Willumsson,H,Thom Van Bergen,Goal
+16,2026-12-13,FC Groningen,Feyenoord,31,3,0,Jacob Ondrejka,H,,Goal
+16,2026-12-13,FC Groningen,Feyenoord,40,3,1,Gjivai Zechiël,A,,Goal
+16,2026-12-13,FC Groningen,Feyenoord,47,3,2,Anis Hadj Moussa,A,Gjivai Zechiël,Goal
+16,2026-12-13,FC Groningen,Feyenoord,58,4,2,Thom Van Bergen,H,Jacob Ondrejka,Goal
+16,2026-12-13,FC Groningen,Feyenoord,84,5,2,Thom Van Bergen,H,Etienne Vaessen,Goal
+16,2026-12-13,FC Groningen,Feyenoord,87,6,2,Brynjólfur Willumsson,H,Marco Rente,Goal
+16,2026-12-13,FC Groningen,Feyenoord,90,6,3,Jakub Moder,A,Givairo Read,Goal
+16,2026-12-13,AZ,N.E.C. Nijmegen,32,0,1,Bryan Linssen,A,Ahmetcan Kaplan,Goal
+16,2026-12-13,Ajax,SC Cambuur,14,1,0,Julian Brandt,H,Oscar Gloukh,Goal
+16,2026-12-13,Ajax,SC Cambuur,47,1,1,Morgan Costarelli,A,,Goal
+16,2026-12-13,Ajax,SC Cambuur,79,2,1,Oliver Edvardsen,H,,Goal
+17,2026-12-18,Telstar,Willem II,20,1,0,Rui Mendes,H,Patrick Brouwer,Goal
+17,2026-12-19,Excelsior Rotterdam,AZ,3,1,0,Irakli Yegoian,H,Aymen Sliti,Goal
+17,2026-12-19,Excelsior Rotterdam,AZ,69,1,1,Mees De Wit,A,Calvin Stengs,Goal
+17,2026-12-19,Excelsior Rotterdam,AZ,85,1,2,Mexx Meerdink,A,Weslley Patati,Goal
+17,2026-12-19,Fortuna Sittard,Sparta Rotterdam,64,0,1,Milan Zonneveld,A,,Penalty - Scored
+17,2026-12-19,Fortuna Sittard,Sparta Rotterdam,78,0,2,Shunsuke Mito,A,Joel Ideho,Goal

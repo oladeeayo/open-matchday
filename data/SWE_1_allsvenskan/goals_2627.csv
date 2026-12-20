@@ -1,0 +1,675 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-04-04,Degerfors IF,IK Sirius,46,0,1,Neo Jönsson,A,,Goal
+1,2026-04-04,Degerfors IF,IK Sirius,78,0,2,Isak Bjerkebo,A,,Penalty - Scored
+1,2026-04-04,Degerfors IF,IK Sirius,82,0,3,Robbie Ure,A,,Goal
+1,2026-04-04,Hammarby IF,Mjällby AIF,42,1,0,Paulos Abraham,H,,Goal
+1,2026-04-04,Hammarby IF,Mjällby AIF,44,2,0,Paulos Abraham,H,,Goal
+1,2026-04-04,Hammarby IF,Mjällby AIF,48,3,0,Paulos Abraham,H,,Goal
+1,2026-04-05,AIK,Halmstads BK,21,1,0,Ibrahim Cisse,H,,Goal
+1,2026-04-05,AIK,Halmstads BK,64,1,1,Otso Liimatta,A,,Goal
+1,2026-04-05,AIK,Halmstads BK,83,2,1,Zadok Yohanna,H,,Goal
+1,2026-04-05,Kalmar FF,Västerås SK,11,0,1,Zakarias Råvik,A,,Own Goal
+1,2026-04-05,Örgryte IS,Malmö FF,51,1,0,Anton Andreasson,H,,Goal
+1,2026-04-05,Örgryte IS,Malmö FF,73,1,1,Erik Botheim,A,,Goal
+2,2026-04-06,BK Häcken,IF Brommapojkarna,8,0,1,Lukas Björklund,A,,Goal
+2,2026-04-06,BK Häcken,IF Brommapojkarna,47,1,1,Adrian Svanbäck,H,,Goal
+2,2026-04-06,BK Häcken,IF Brommapojkarna,70,2,1,Jordan Simpson,H,,Own Goal
+2,2026-04-06,BK Häcken,IF Brommapojkarna,89,2,2,Andreas Troelsen,A,,Goal
+2,2026-04-06,IF Elfsborg,IFK Göteborg,59,1,0,Taylor Silverholt,H,,Goal
+2,2026-04-06,IF Elfsborg,IFK Göteborg,65,2,0,Júlíus Magnússon,H,,Goal
+2,2026-04-06,GAIS,Djurgården,65,0,1,Patric Åslund,A,,Goal
+2,2026-04-11,IFK Göteborg,BK Häcken,17,0,1,Gustav Lindgren,A,,Goal
+2,2026-04-11,IFK Göteborg,BK Häcken,84,0,2,Mikkel Rygaard,A,,Goal
+2,2026-04-11,Mjällby AIF,Örgryte IS,21,0,1,Anton Andreasson,A,,Goal
+2,2026-04-11,Mjällby AIF,Örgryte IS,26,0,2,Jerome Tibbling Ugwo,A,,Goal
+2,2026-04-11,Västerås SK,IF Elfsborg,49,0,1,Niklas Hult,A,,Goal
+2,2026-04-11,Västerås SK,IF Elfsborg,74,1,1,Mikkel Ladefoged,H,,Goal
+2,2026-04-11,Västerås SK,IF Elfsborg,81,2,1,Mikkel Ladefoged,H,,Goal
+2,2026-04-11,Västerås SK,IF Elfsborg,92,2,2,Ari Sigurpálsson,A,,Goal
+2,2026-04-12,Djurgården,Kalmar FF,2,1,0,Bo Hegland,H,,Goal
+2,2026-04-12,Djurgården,Kalmar FF,7,2,0,Kristian Stromland Lien,H,,Goal
+2,2026-04-12,Djurgården,Kalmar FF,16,2,1,Charlie Rosenquist,A,,Goal
+2,2026-04-12,Djurgården,Kalmar FF,29,2,2,Achraf Dari,A,,Goal
+2,2026-04-12,Djurgården,Kalmar FF,85,3,2,Kristian Stromland Lien,H,,Goal
+2,2026-04-12,Halmstads BK,Degerfors IF,44,0,1,Daniel Sundgren,A,,Goal
+2,2026-04-12,Halmstads BK,Degerfors IF,56,0,2,Sebastian Ohlsson,A,,Goal
+2,2026-04-12,Halmstads BK,Degerfors IF,93,0,3,Marcus Rafferty,A,,Goal
+2,2026-04-12,Malmö FF,GAIS,21,1,0,Pontus Jansson,H,,Goal
+2,2026-04-12,Malmö FF,GAIS,37,2,0,Oscar Sjöstrand,H,,Goal
+2,2026-04-12,Malmö FF,GAIS,42,3,0,Otto Rosengren,H,,Goal
+2,2026-04-12,Malmö FF,GAIS,87,3,1,Shalom Ekong,A,,Goal
+3,2026-04-13,IF Brommapojkarna,AIK,59,0,1,Bersant Celina,A,,Goal
+3,2026-04-13,IF Brommapojkarna,AIK,62,1,1,Mads Hansen,H,,Goal
+3,2026-04-13,IF Brommapojkarna,AIK,78,1,2,Victor Andersson,A,,Goal
+3,2026-04-13,IF Brommapojkarna,AIK,95,2,2,Alex Timossi Andersson,H,,Goal
+3,2026-04-13,IK Sirius,Hammarby IF,9,1,0,Isak Bjerkebo,H,,Goal
+3,2026-04-13,IK Sirius,Hammarby IF,70,2,0,Robbie Ure,H,,Goal
+3,2026-04-17,Degerfors IF,IF Elfsborg,52,0,1,Júlíus Magnússon,A,,Goal
+3,2026-04-17,Djurgården,Malmö FF,61,0,1,Sead Haksabanovic,A,,Goal
+3,2026-04-18,Halmstads BK,IFK Göteborg,62,1,0,Omar Faraj,H,,Goal
+3,2026-04-18,Halmstads BK,IFK Göteborg,64,1,1,Tobias Heintz,A,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,11,1,0,Noah Persson,H,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,18,2,0,Nahir Besara,H,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,22,3,0,Paulos Abraham,H,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,32,3,1,Christoffer Styffe,A,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,33,4,1,Victor Lind,H,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,57,5,1,Montader Madjed,H,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,70,6,1,Nikola Vasic,H,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,79,7,1,Nikola Vasic,H,,Goal
+3,2026-04-18,Hammarby IF,Örgryte IS,86,8,1,Nikola Vasic,H,,Goal
+3,2026-04-18,IK Sirius,Västerås SK,8,1,0,Isak Bjerkebo,H,,Penalty - Scored
+3,2026-04-18,IK Sirius,Västerås SK,31,2,0,Isak Bjerkebo,H,,Penalty - Scored
+3,2026-04-18,IK Sirius,Västerås SK,47,3,0,Tobias Anker,H,,Goal
+3,2026-04-18,IK Sirius,Västerås SK,53,3,1,Frederic Nsabiyumva,A,,Goal
+3,2026-04-18,IK Sirius,Västerås SK,62,4,1,Henrik Castegren,H,,Goal
+3,2026-04-18,Mjällby AIF,IF Brommapojkarna,5,1,0,Ludwig Malachowski,H,,Goal
+3,2026-04-18,Mjällby AIF,IF Brommapojkarna,28,2,0,Jacob Bergstrom,H,,Goal
+3,2026-04-18,Mjällby AIF,IF Brommapojkarna,32,3,0,Abdoulie Manneh,H,,Goal
+3,2026-04-19,AIK,Kalmar FF,26,1,0,Johan Hove,H,,Penalty - Scored
+3,2026-04-19,BK Häcken,GAIS,51,1,0,Abdoulaye Doumbia,H,,Goal
+3,2026-04-19,BK Häcken,GAIS,57,1,1,Frosti Thorkelsson,A,,Goal
+3,2026-04-19,BK Häcken,GAIS,80,2,1,Gustav Lindgren,H,,Goal
+4,2026-04-22,Hammarby IF,Halmstads BK,10,0,1,Otso Liimatta,A,,Goal
+4,2026-04-22,Hammarby IF,Halmstads BK,58,1,1,Frank Junior Adjei,H,,Goal
+4,2026-04-22,IF Elfsborg,Djurgården,19,0,1,Piotr Johansson,A,,Goal
+4,2026-04-22,IF Elfsborg,Djurgården,25,1,1,Frederik Ihler,H,,Penalty - Scored
+4,2026-04-22,IF Elfsborg,Djurgården,88,2,1,Jacob Rinne,H,,Own Goal
+4,2026-04-22,Västerås SK,BK Häcken,4,1,0,Mikkel Ladefoged,H,,Goal
+4,2026-04-22,Västerås SK,BK Häcken,12,1,1,Jeremy Agbonifo,A,,Goal
+4,2026-04-22,Västerås SK,BK Häcken,46,2,1,Mikkel Ladefoged,H,,Goal
+4,2026-04-22,Västerås SK,BK Häcken,58,3,1,Mikkel Ladefoged,H,,Goal
+4,2026-04-22,Västerås SK,BK Häcken,64,3,2,Adrian Svanbäck,A,,Goal
+4,2026-04-22,Västerås SK,BK Häcken,83,3,3,Filip Helander,A,,Goal
+4,2026-04-22,Örgryte IS,IF Brommapojkarna,39,0,1,David Isso,A,,Goal
+4,2026-04-22,Örgryte IS,IF Brommapojkarna,67,1,1,Christoffer Styffe,H,,Goal
+4,2026-04-22,Örgryte IS,IF Brommapojkarna,72,1,2,Lukas Björklund,A,,Goal
+4,2026-04-23,Degerfors IF,AIK,15,1,0,Stanley Wilson,H,,Own Goal
+4,2026-04-23,Degerfors IF,AIK,50,1,1,Johan Hove,A,,Goal
+4,2026-04-23,Degerfors IF,AIK,85,2,1,Armann Taranis,H,,Goal
+4,2026-04-23,Kalmar FF,IFK Göteborg,29,1,0,Charlie Rosenquist,H,,Goal
+4,2026-04-23,Kalmar FF,IFK Göteborg,46,1,1,Tobias Heintz,A,,Goal
+4,2026-04-23,Malmö FF,IK Sirius,13,0,1,Mohamed Soumah,A,,Goal
+4,2026-04-23,Malmö FF,IK Sirius,55,1,1,Sead Haksabanovic,H,,Goal
+4,2026-04-23,Malmö FF,IK Sirius,60,1,2,Isak Bjerkebo,A,,Goal
+4,2026-04-23,Malmö FF,IK Sirius,65,1,3,Robbie Ure,A,,Goal
+4,2026-04-23,Malmö FF,IK Sirius,77,2,3,Adrian Skogmar,H,,Goal
+4,2026-04-26,Djurgården,Hammarby IF,9,1,0,Kristian Stromland Lien,H,,Goal
+4,2026-04-26,Djurgården,Hammarby IF,61,1,1,Nahir Besara,A,,Goal
+4,2026-04-26,IF Brommapojkarna,Västerås SK,3,0,1,Philip Bonde,A,,Goal
+4,2026-04-26,IF Brommapojkarna,Västerås SK,7,1,1,Oliver Berg,H,,Goal
+4,2026-04-26,IF Brommapojkarna,Västerås SK,58,1,2,Philip Bonde,A,,Goal
+4,2026-04-26,IFK Göteborg,GAIS,25,1,0,Rockson Yeboah,H,,Goal
+4,2026-04-26,IFK Göteborg,GAIS,63,1,1,Max Andersson,A,,Goal
+4,2026-04-26,IFK Göteborg,GAIS,69,1,2,William Milovanovic,A,,Goal
+4,2026-04-26,IFK Göteborg,GAIS,72,2,2,David Kruse,H,,Goal
+5,2026-04-27,AIK,Malmö FF,25,0,1,Erik Botheim,A,,Goal
+5,2026-04-27,BK Häcken,IK Sirius,25,1,0,Mikkel Rygaard,H,,Goal
+5,2026-04-27,BK Häcken,IK Sirius,37,2,0,Gustav Lindgren,H,,Goal
+5,2026-04-27,BK Häcken,IK Sirius,40,2,1,Robbie Ure,A,,Goal
+5,2026-04-27,BK Häcken,IK Sirius,86,2,2,Mohamed Soumah,A,,Goal
+5,2026-04-27,Kalmar FF,IF Elfsborg,5,0,1,Frederik Ihler,A,,Goal
+5,2026-04-27,Kalmar FF,IF Elfsborg,12,1,1,Charlie Rosenquist,H,,Goal
+5,2026-04-27,Kalmar FF,IF Elfsborg,57,2,1,Anthony Olusanya,H,,Goal
+5,2026-04-27,Mjällby AIF,Halmstads BK,56,1,0,Jacob Bergstrom,H,,Goal
+5,2026-04-27,Mjällby AIF,Halmstads BK,84,2,0,Villiam Granath,H,,Goal
+5,2026-04-27,Örgryte IS,Degerfors IF,68,0,1,Gideon Yaw,A,,Goal
+5,2026-04-27,Örgryte IS,Degerfors IF,85,1,1,Tobias Sana,H,,Penalty - Scored
+5,2026-05-02,Degerfors IF,BK Häcken,19,0,1,Silas Andersen,A,,Penalty - Scored
+5,2026-05-02,Degerfors IF,BK Häcken,71,1,1,Armann Taranis,H,,Goal
+5,2026-05-02,IK Sirius,Kalmar FF,38,0,1,Charlie Rosenquist,A,,Goal
+5,2026-05-02,IK Sirius,Kalmar FF,45,0,2,Rony Jansson,A,,Goal
+5,2026-05-02,IK Sirius,Kalmar FF,64,1,2,Victor Svensson,H,,Goal
+5,2026-05-02,IK Sirius,Kalmar FF,74,2,2,Isak Bjerkebo,H,,Penalty - Scored
+5,2026-05-02,IK Sirius,Kalmar FF,91,3,2,Odera Adindu,H,,Goal
+5,2026-05-03,Hammarby IF,Västerås SK,67,1,0,Victor Lind,H,,Goal
+5,2026-05-03,Hammarby IF,Västerås SK,73,2,0,Paulos Abraham,H,,Goal
+5,2026-05-03,Hammarby IF,Västerås SK,86,3,0,Montader Madjed,H,,Goal
+5,2026-05-03,Malmö FF,Mjällby AIF,2,0,1,Jacob Bergstrom,A,,Goal
+5,2026-05-03,Malmö FF,Mjällby AIF,49,0,2,Elliot Stroud,A,,Goal
+5,2026-05-03,Malmö FF,Mjällby AIF,57,1,2,Taha Ali,H,,Goal
+5,2026-05-03,Malmö FF,Mjällby AIF,70,1,3,Jacob Bergstrom,A,,Goal
+5,2026-05-03,Malmö FF,Mjällby AIF,81,2,3,Sead Haksabanovic,H,,Goal
+5,2026-05-03,GAIS,Örgryte IS,33,1,0,Max Andersson,H,,Goal
+5,2026-05-03,GAIS,Örgryte IS,46,2,0,Samuel Salter,H,,Goal
+5,2026-05-03,GAIS,Örgryte IS,52,3,0,Joackim Åberg,H,,Penalty - Scored
+5,2026-05-03,GAIS,Örgryte IS,90,4,0,Oscar Pettersson,H,,Goal
+5,2026-05-03,IF Elfsborg,AIK,8,1,0,Ari Sigurpálsson,H,,Goal
+5,2026-05-03,IF Elfsborg,AIK,9,1,1,Zadok Yohanna,A,,Goal
+6,2026-05-04,Djurgården,IFK Göteborg,15,1,0,Jeppe Okkels,H,,Goal
+6,2026-05-04,Djurgården,IFK Göteborg,31,2,0,Patric Åslund,H,,Goal
+6,2026-05-04,Djurgården,IFK Göteborg,34,3,0,Kristian Stromland Lien,H,,Goal
+6,2026-05-04,Djurgården,IFK Göteborg,62,4,0,Patric Åslund,H,,Goal
+6,2026-05-04,Djurgården,IFK Göteborg,81,5,0,Joel Asoro,H,,Goal
+6,2026-05-04,Djurgården,IFK Göteborg,90,6,0,Joel Asoro,H,,Goal
+6,2026-05-04,Halmstads BK,IF Brommapojkarna,59,0,1,Sion Oppong,A,,Goal
+6,2026-05-04,Halmstads BK,IF Brommapojkarna,69,0,2,Kaare Barslund,A,,Goal
+6,2026-05-04,Halmstads BK,IF Brommapojkarna,82,0,3,Mads Hansen,A,,Goal
+6,2026-05-04,Halmstads BK,IF Brommapojkarna,91,1,3,Leo Cavallius,H,,Own Goal
+6,2026-05-08,IF Elfsborg,IF Brommapojkarna,72,1,0,Leo Östman,H,,Goal
+6,2026-05-08,IF Elfsborg,IF Brommapojkarna,93,2,0,Leo Östman,H,,Goal
+6,2026-05-09,Degerfors IF,Mjällby AIF,4,0,1,Jeppe Kjaer Jensen,A,,Goal
+6,2026-05-09,Degerfors IF,Mjällby AIF,30,0,2,Tom Pettersson,A,,Goal
+6,2026-05-09,Degerfors IF,Mjällby AIF,37,0,3,Abdoulie Manneh,A,,Goal
+6,2026-05-09,Degerfors IF,Mjällby AIF,51,1,3,Nasiru Moro,H,,Goal
+6,2026-05-09,Degerfors IF,Mjällby AIF,84,1,4,Elliot Stroud,A,,Goal
+6,2026-05-09,IFK Göteborg,Hammarby IF,94,0,1,Victor Eriksson,A,,Goal
+6,2026-05-09,Västerås SK,GAIS,56,0,1,Frosti Thorkelsson,A,,Goal
+6,2026-05-10,AIK,Djurgården,10,0,1,Hampus Finndell,A,,Goal
+6,2026-05-10,AIK,Djurgården,16,0,2,Miro Tenho,A,,Goal
+6,2026-05-10,AIK,Djurgården,21,1,2,Kevin Filling,H,,Goal
+6,2026-05-10,AIK,Djurgården,47,1,3,Mikael Marqués,A,,Goal
+6,2026-05-10,AIK,Djurgården,63,2,3,Dino Besirovic,H,,Goal
+6,2026-05-10,AIK,Djurgården,85,2,4,Bo Hegland,A,,Goal
+6,2026-05-10,Kalmar FF,Halmstads BK,52,1,0,Charles Sagoe Junior,H,,Goal
+6,2026-05-10,Kalmar FF,Halmstads BK,59,2,0,Anthony Olusanya,H,,Goal
+6,2026-05-10,BK Häcken,Malmö FF,4,1,0,Gustav Lindgren,H,,Goal
+6,2026-05-10,BK Häcken,Malmö FF,20,2,0,Jens Stryger Larsen,H,,Own Goal
+6,2026-05-10,BK Häcken,Malmö FF,24,2,1,Busanello,A,,Goal
+6,2026-05-10,BK Häcken,Malmö FF,37,3,1,Gustav Lindgren,H,,Goal
+6,2026-05-10,BK Häcken,Malmö FF,39,3,2,Erik Botheim,A,,Goal
+7,2026-05-11,IK Sirius,Örgryte IS,39,1,0,Isak Bjerkebo,H,,Goal
+7,2026-05-11,IK Sirius,Örgryte IS,73,2,0,Isak Bjerkebo,H,,Goal
+7,2026-05-16,GAIS,Degerfors IF,12,1,0,William Milovanovic,H,,Goal
+7,2026-05-16,GAIS,Degerfors IF,82,1,1,Erik Lindell,A,,Goal
+7,2026-05-16,Halmstads BK,IF Elfsborg,24,1,0,Hussein Carneil,H,,Goal
+7,2026-05-16,Halmstads BK,IF Elfsborg,81,1,1,Arbër Zeneli,A,,Goal
+7,2026-05-17,Hammarby IF,Malmö FF,13,1,0,Nahir Besara,H,,Penalty - Scored
+7,2026-05-17,Hammarby IF,Malmö FF,29,2,0,Nahir Besara,H,,Goal
+7,2026-05-17,Hammarby IF,Malmö FF,38,2,1,Kenan Busuladzic,A,,Goal
+7,2026-05-17,Hammarby IF,Malmö FF,44,3,1,Nahir Besara,H,,Goal
+7,2026-05-17,Hammarby IF,Malmö FF,73,4,1,Victor Lind,H,,Goal
+7,2026-05-17,IF Brommapojkarna,Kalmar FF,25,1,0,Sion Oppong,H,,Goal
+7,2026-05-17,Mjällby AIF,BK Häcken,75,0,1,Julius Lindberg,A,,Goal
+7,2026-05-17,Västerås SK,AIK,45,1,0,Marcus Baggesen,H,,Goal
+7,2026-05-17,Västerås SK,AIK,49,1,1,Áron Csongvai,A,,Goal
+8,2026-05-18,Djurgården,IK Sirius,13,1,0,Mikkel Anderson,H,,Goal
+8,2026-05-18,Djurgården,IK Sirius,38,1,1,Marcus Lindberg,A,,Goal
+8,2026-05-18,Djurgården,IK Sirius,43,1,2,Robbie Ure,A,,Goal
+8,2026-05-18,Djurgården,IK Sirius,51,2,2,Tobias Anker,H,,Own Goal
+8,2026-05-18,Djurgården,IK Sirius,57,2,3,Neo Jönsson,A,,Goal
+8,2026-05-19,Örgryte IS,IFK Göteborg,21,0,1,August Erlingmark,A,,Goal
+8,2026-05-19,Örgryte IS,IFK Göteborg,28,0,2,Benjamin Brantlind,A,,Goal
+8,2026-05-19,Örgryte IS,IFK Göteborg,37,1,2,William Hofvander,H,,Goal
+8,2026-05-19,Örgryte IS,IFK Göteborg,87,2,2,Daniel Paulson,H,,Goal
+8,2026-05-19,Örgryte IS,IFK Göteborg,90,2,3,Felix Eriksson,A,,Goal
+8,2026-05-20,GAIS,Hammarby IF,26,1,0,Rasmus Niklasson Petrovic,H,,Goal
+8,2026-05-20,GAIS,Hammarby IF,81,2,0,Samuel Salter,H,,Goal
+8,2026-05-21,IF Elfsborg,Mjällby AIF,7,1,0,Leo Östman,H,,Goal
+8,2026-05-21,IF Elfsborg,Mjällby AIF,49,1,1,Jeppe Kjaer Jensen,A,,Goal
+8,2026-05-22,Djurgården,IF Brommapojkarna,24,0,1,Mads Hansen,A,,Goal
+8,2026-05-22,Djurgården,IF Brommapojkarna,28,1,1,Mikkel Anderson,H,,Goal
+8,2026-05-22,Djurgården,IF Brommapojkarna,63,1,2,Simon Strand,A,,Goal
+8,2026-05-23,Halmstads BK,Örgryte IS,32,1,0,Rocco Ascone,H,,Goal
+8,2026-05-23,Halmstads BK,Örgryte IS,54,2,0,Erik Arvidsson,H,,Goal
+8,2026-05-23,Kalmar FF,Degerfors IF,43,1,0,Rony Jansson,H,,Goal
+8,2026-05-23,Kalmar FF,Degerfors IF,67,2,0,Charlie Rosenquist,H,,Goal
+8,2026-05-23,Kalmar FF,Degerfors IF,93,2,1,Juhani Pikkarainen,A,,Goal
+8,2026-05-24,Hammarby IF,AIK,48,1,0,Ibrahima Fofana,H,,Goal
+8,2026-05-24,Hammarby IF,AIK,58,1,1,Johan Hove,A,,Goal
+8,2026-05-24,Hammarby IF,AIK,84,1,2,Bersant Celina,A,,Goal
+8,2026-05-24,IK Sirius,GAIS,6,1,0,Isak Bjerkebo,H,,Goal
+8,2026-05-24,IK Sirius,GAIS,16,1,1,Rasmus Niklasson Petrovic,A,,Goal
+8,2026-05-24,IK Sirius,GAIS,44,2,1,Victor Ekström,H,,Goal
+8,2026-05-24,Malmö FF,Västerås SK,15,1,0,Adrian Skogmar,H,,Goal
+8,2026-05-24,Malmö FF,Västerås SK,36,1,1,Jens Magnusson,A,,Goal
+8,2026-05-24,Malmö FF,Västerås SK,47,1,2,Herman Magnusson,A,,Goal
+8,2026-05-24,Malmö FF,Västerås SK,74,2,2,Erik Botheim,H,,Goal
+8,2026-05-24,Malmö FF,Västerås SK,91,2,3,Mikkel Ladefoged,A,,Goal
+9,2026-05-25,IF Elfsborg,BK Häcken,42,0,1,Silas Andersen,A,,Goal
+9,2026-05-25,IF Elfsborg,BK Häcken,67,1,1,Leo Östman,H,,Goal
+9,2026-05-25,IFK Göteborg,Mjällby AIF,51,1,0,Sebastian Clemmensen,H,,Goal
+9,2026-05-25,IFK Göteborg,Mjällby AIF,58,1,1,Jacob Bergstrom,A,,Penalty - Scored
+9,2026-05-29,Örgryte IS,IF Elfsborg,37,0,1,Arbër Zeneli,A,,Penalty - Scored
+9,2026-05-29,Örgryte IS,IF Elfsborg,67,0,2,Arbër Zeneli,A,,Goal
+9,2026-05-29,Örgryte IS,IF Elfsborg,70,1,2,Noah Christofferson,H,,Goal
+9,2026-05-29,Örgryte IS,IF Elfsborg,77,2,2,Noah Christofferson,H,,Goal
+9,2026-05-30,AIK,IK Sirius,19,0,1,Robbie Ure,A,,Goal
+9,2026-05-30,AIK,IK Sirius,37,0,2,Robbie Ure,A,,Goal
+9,2026-05-30,AIK,IK Sirius,96,0,3,Henrik Castegren,A,,Goal
+9,2026-05-30,GAIS,Kalmar FF,6,1,0,Samuel Salter,H,,Goal
+9,2026-05-30,GAIS,Kalmar FF,81,2,0,Melker Hallberg,H,,Own Goal
+9,2026-05-30,GAIS,Kalmar FF,84,3,0,Anes Cardaklija,H,,Goal
+9,2026-05-30,Malmö FF,Halmstads BK,4,1,0,Adrian Skogmar,H,,Goal
+9,2026-05-30,Malmö FF,Halmstads BK,7,1,1,Omar Faraj,A,,Goal
+9,2026-05-30,Malmö FF,Halmstads BK,26,1,2,Omar Faraj,A,,Goal
+9,2026-05-30,Malmö FF,Halmstads BK,30,2,2,Kenan Busuladzic,H,,Goal
+9,2026-05-30,Malmö FF,Halmstads BK,60,3,2,Erik Botheim,H,,Goal
+9,2026-05-30,Malmö FF,Halmstads BK,62,4,2,Erik Botheim,H,,Goal
+9,2026-05-30,Malmö FF,Halmstads BK,68,5,2,Erik Botheim,H,,Goal
+9,2026-05-31,BK Häcken,Hammarby IF,9,0,1,Victor Lind,A,,Goal
+9,2026-05-31,BK Häcken,Hammarby IF,39,0,2,Victor Lind,A,,Goal
+9,2026-05-31,BK Häcken,Hammarby IF,48,1,2,Amor Layouni,H,,Penalty - Scored
+9,2026-05-31,BK Häcken,Hammarby IF,55,2,2,Silas Andersen,H,,Goal
+9,2026-05-31,BK Häcken,Hammarby IF,79,3,2,Adrian Svanbäck,H,,Goal
+9,2026-05-31,Degerfors IF,IF Brommapojkarna,2,0,1,Mads Hansen,A,,Goal
+9,2026-05-31,Degerfors IF,IF Brommapojkarna,51,0,2,Simon Strand,A,,Goal
+9,2026-05-31,Degerfors IF,IF Brommapojkarna,55,1,2,Simon Strand,H,,Own Goal
+9,2026-05-31,Degerfors IF,IF Brommapojkarna,63,2,2,Marcus Rafferty,H,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,1,0,1,Tobias Heintz,A,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,8,0,2,Tobias Heintz,A,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,9,0,3,Adam Bergmark Wiberg,A,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,27,1,3,Karl Gunnarsson,H,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,30,2,3,Mikkel Ladefoged,H,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,37,2,4,Tobias Heintz,A,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,53,3,4,Axel Taonsa,H,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,66,4,4,Axel Taonsa,H,,Goal
+9,2026-05-31,Västerås SK,IFK Göteborg,79,4,5,Tobias Heintz,A,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,14,1,0,Robbie Ure,H,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,46,2,0,Robbie Ure,H,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,50,3,0,Robbie Ure,H,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,56,3,1,Áki Debes Samuelsen,A,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,65,3,2,Áki Debes Samuelsen,A,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,69,4,2,Robbie Ure,H,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,81,4,3,Ludvig Svanberg,A,,Goal
+10,2026-07-03,IK Sirius,Mjällby AIF,91,4,4,Tom Pettersson,A,,Goal
+10,2026-07-04,Degerfors IF,Malmö FF,52,0,1,Erik Botheim,A,,Goal
+10,2026-07-04,Halmstads BK,Västerås SK,1,1,0,Hussein Carneil,H,,Goal
+10,2026-07-04,Halmstads BK,Västerås SK,4,1,1,Mikkel Ladefoged,A,,Goal
+10,2026-07-04,Halmstads BK,Västerås SK,26,1,2,Axel Taonsa,A,,Goal
+10,2026-07-04,Halmstads BK,Västerås SK,63,1,3,Axel Taonsa,A,,Goal
+10,2026-07-05,IFK Göteborg,AIK,30,1,0,Sebastian Clemmensen,H,,Goal
+10,2026-07-05,IFK Göteborg,AIK,34,1,1,Johan Hove,A,,Goal
+10,2026-07-05,IFK Göteborg,AIK,76,1,2,Axel Kouame,A,,Goal
+10,2026-07-05,Kalmar FF,Örgryte IS,3,1,0,Carl Gustafsson,H,,Goal
+10,2026-07-05,Kalmar FF,Örgryte IS,47,2,0,Abdussalam Magashy,H,,Goal
+10,2026-07-05,Kalmar FF,Örgryte IS,84,3,0,Rony Jansson,H,,Goal
+10,2026-07-05,IF Elfsborg,Hammarby IF,50,0,1,Paulos Abraham,A,,Goal
+10,2026-07-05,IF Elfsborg,Hammarby IF,74,0,2,Montader Madjed,A,,Goal
+10,2026-07-05,IF Elfsborg,Hammarby IF,77,1,2,Ari Sigurpálsson,H,,Goal
+11,2026-07-06,BK Häcken,Djurgården,4,0,1,Oskar Fallenius,A,,Goal
+11,2026-07-06,BK Häcken,Djurgården,29,1,1,Julius Lindberg,H,,Goal
+11,2026-07-06,BK Häcken,Djurgården,41,1,2,Kristian Stromland Lien,A,,Goal
+11,2026-07-06,BK Häcken,Djurgården,73,1,3,Kristian Stromland Lien,A,,Goal
+11,2026-07-06,BK Häcken,Djurgården,83,2,3,Bamir Sadiku,H,,Goal
+11,2026-07-06,BK Häcken,Djurgården,86,2,4,Nino Zugelj,A,,Goal
+11,2026-07-06,IF Brommapojkarna,GAIS,20,1,0,Oliver Berg,H,,Goal
+11,2026-07-06,IF Brommapojkarna,GAIS,36,1,1,Henry Sletsjøe,A,,Goal
+11,2026-07-11,Mjällby AIF,AIK,74,0,1,Victor Andersson,A,,Goal
+11,2026-07-11,Mjällby AIF,AIK,90,0,2,Adrián Helm,A,,Goal
+11,2026-07-11,Mjällby AIF,AIK,92,1,2,Ali Youssef,H,,Goal
+11,2026-07-11,Örgryte IS,BK Häcken,5,1,0,Adam Andersson,H,,Goal
+11,2026-07-11,Örgryte IS,BK Häcken,12,1,1,Julius Lindberg,A,,Goal
+11,2026-07-11,Örgryte IS,BK Häcken,41,1,2,Adrian Svanbäck,A,,Goal
+11,2026-07-11,Örgryte IS,BK Häcken,70,2,2,Noah Christofferson,H,,Goal
+11,2026-07-11,Örgryte IS,BK Häcken,75,3,2,Jerome Tibbling Ugwo,H,,Goal
+11,2026-07-11,Örgryte IS,BK Häcken,77,3,3,Abdoulaye Doumbia,A,,Goal
+11,2026-07-11,Örgryte IS,BK Häcken,87,4,3,Noah Christofferson,H,,Goal
+11,2026-07-12,Hammarby IF,Kalmar FF,10,1,0,Paulos Abraham,H,,Goal
+11,2026-07-12,Hammarby IF,Kalmar FF,51,2,0,Aboubacar Keita,H,,Own Goal
+11,2026-07-12,Malmö FF,IFK Göteborg,9,1,0,Andrej Duric,H,,Goal
+11,2026-07-12,Malmö FF,IFK Göteborg,23,2,0,Erik Botheim,H,,Goal
+11,2026-07-12,Malmö FF,IFK Göteborg,47,3,0,Erik Botheim,H,,Goal
+11,2026-07-12,Malmö FF,IFK Göteborg,48,4,0,Anton Höög,H,,Goal
+11,2026-07-12,Västerås SK,Degerfors IF,8,1,0,Mikkel Ladefoged,H,,Penalty - Scored
+11,2026-07-12,Västerås SK,Degerfors IF,54,2,0,Karl Gunnarsson,H,,Goal
+11,2026-07-12,GAIS,IF Elfsborg,51,1,0,Frosti Thorkelsson,H,,Goal
+11,2026-07-12,IF Brommapojkarna,IK Sirius,18,0,1,Isak Bjerkebo,A,,Goal
+11,2026-07-12,IF Brommapojkarna,IK Sirius,40,0,2,Robbie Ure,A,,Goal
+11,2026-07-12,IF Brommapojkarna,IK Sirius,47,1,2,Andreas Troelsen,H,,Goal
+12,2026-07-13,Djurgården,Halmstads BK,28,1,0,Bo Hegland,H,,Goal
+12,2026-07-13,Djurgården,Halmstads BK,45,2,0,Bo Hegland,H,,Goal
+12,2026-07-13,Djurgården,Halmstads BK,57,3,0,Kristian Stromland Lien,H,,Goal
+12,2026-07-17,IFK Göteborg,IF Brommapojkarna,54,1,0,Rockson Yeboah,H,,Goal
+12,2026-07-17,IFK Göteborg,IF Brommapojkarna,67,1,1,Oliver Berg,A,,Goal
+12,2026-07-17,IFK Göteborg,IF Brommapojkarna,79,2,1,Sebastian Clemmensen,H,,Goal
+12,2026-07-18,AIK,GAIS,49,1,0,Taha Ayari,H,,Goal
+12,2026-07-18,AIK,GAIS,58,2,0,Kevin Filling,H,,Goal
+12,2026-07-19,Halmstads BK,BK Häcken,50,0,1,Gustav Lindgren,A,,Goal
+12,2026-07-19,Halmstads BK,BK Häcken,57,0,2,Gustav Lindgren,A,,Goal
+12,2026-07-19,Hammarby IF,Degerfors IF,40,1,0,Paulos Abraham,H,,Goal
+12,2026-07-19,Hammarby IF,Degerfors IF,69,2,0,Montader Madjed,H,,Goal
+12,2026-07-19,Hammarby IF,Degerfors IF,73,3,0,Tesfaldet Tekie,H,,Goal
+12,2026-07-19,Hammarby IF,Degerfors IF,75,4,0,Montader Madjed,H,,Goal
+12,2026-07-19,IF Elfsborg,IK Sirius,82,0,1,Mohamed Soumah,A,,Goal
+12,2026-07-19,IF Elfsborg,IK Sirius,84,0,2,Robbie Ure,A,,Goal
+12,2026-07-19,IF Elfsborg,IK Sirius,88,1,2,Oscar Krusnell,H,,Own Goal
+12,2026-07-19,IF Elfsborg,IK Sirius,90,1,3,Robbie Ure,A,,Goal
+13,2026-07-20,Kalmar FF,Malmö FF,13,1,0,Carl Gustafsson,H,,Goal
+13,2026-07-20,Kalmar FF,Malmö FF,29,1,1,Noah Astrand John,A,,Goal
+13,2026-07-20,Kalmar FF,Malmö FF,33,2,1,Charlie Rosenquist,H,,Goal
+13,2026-07-20,Kalmar FF,Malmö FF,64,2,2,Adrian Skogmar,A,,Goal
+13,2026-07-24,Västerås SK,Örgryte IS,13,1,0,Axel Taonsa,H,,Goal
+13,2026-07-24,Västerås SK,Örgryte IS,59,2,0,Axel Taonsa,H,,Goal
+13,2026-07-25,Degerfors IF,Djurgården,43,0,1,Bo Hegland,A,,Goal
+13,2026-07-25,Kalmar FF,Mjällby AIF,3,0,1,Elliot Stroud,A,,Goal
+13,2026-07-25,Kalmar FF,Mjällby AIF,17,1,1,Aboubacar Keita,H,,Goal
+13,2026-07-25,Kalmar FF,Mjällby AIF,69,2,1,Charles Sagoe Junior,H,,Goal
+13,2026-07-26,IF Brommapojkarna,Hammarby IF,79,0,1,Victor Lind,A,,Goal
+13,2026-07-26,IF Brommapojkarna,Hammarby IF,90,1,1,Andreas Troelsen,H,,Goal
+13,2026-07-26,IK Sirius,IFK Göteborg,6,1,0,Mohamed Soumah,H,,Goal
+13,2026-07-26,IK Sirius,IFK Göteborg,23,2,0,Robbie Ure,H,,Goal
+13,2026-07-26,IK Sirius,IFK Göteborg,45,2,1,Sam Larsson,A,,Penalty - Scored
+13,2026-07-26,IK Sirius,IFK Göteborg,71,3,1,Marcus Lindberg,H,,Goal
+13,2026-07-26,IK Sirius,IFK Göteborg,83,4,1,August Ljungberg,H,,Goal
+13,2026-07-26,GAIS,Halmstads BK,52,1,0,Henry Sletsjøe,H,,Goal
+13,2026-07-26,GAIS,Halmstads BK,92,1,1,Rocco Ascone,A,,Penalty - Scored
+13,2026-07-26,Malmö FF,IF Elfsborg,5,0,1,Arbër Zeneli,A,,Goal
+13,2026-07-26,Malmö FF,IF Elfsborg,22,1,1,Jens Stryger Larsen,H,,Goal
+13,2026-07-26,Malmö FF,IF Elfsborg,34,1,2,Momoh Kamara,A,,Goal
+14,2026-08-01,BK Häcken,Kalmar FF,12,0,1,Aboubacar Keita,A,,Goal
+14,2026-08-01,BK Häcken,Kalmar FF,24,1,1,Harry Hilvenius,H,,Goal
+14,2026-08-02,IF Brommapojkarna,Malmö FF,51,0,1,Sead Haksabanovic,A,,Goal
+14,2026-08-02,IF Brommapojkarna,Malmö FF,77,1,1,Kamilcan Sever,H,,Goal
+14,2026-08-02,IF Brommapojkarna,Malmö FF,86,1,2,Diego García,A,,Goal
+14,2026-08-02,IFK Göteborg,Degerfors IF,25,1,0,Sam Larsson,H,,Penalty - Scored
+14,2026-08-02,IFK Göteborg,Degerfors IF,94,2,0,Filip Ottosson,H,,Goal
+14,2026-08-02,AIK,Örgryte IS,2,0,1,Noah Christofferson,A,,Goal
+14,2026-08-02,AIK,Örgryte IS,23,0,2,Noah Christofferson,A,,Goal
+14,2026-08-02,AIK,Örgryte IS,67,0,3,Noah Christofferson,A,,Goal
+15,2026-08-03,Djurgården,Västerås SK,5,1,0,Patric Åslund,H,,Goal
+15,2026-08-03,Djurgården,Västerås SK,12,2,0,Kristian Stromland Lien,H,,Goal
+15,2026-08-03,Djurgården,Västerås SK,28,3,0,Adam Stahl,H,,Goal
+15,2026-08-03,Djurgården,Västerås SK,53,4,0,Kristian Stromland Lien,H,,Goal
+15,2026-08-03,Djurgården,Västerås SK,55,5,0,Kristian Stromland Lien,H,,Goal
+15,2026-08-03,Djurgården,Västerås SK,60,6,0,Miro Tenho,H,,Goal
+15,2026-08-03,Halmstads BK,IK Sirius,14,0,1,Tobias Anker,A,,Goal
+15,2026-08-03,Halmstads BK,IK Sirius,16,0,2,Isak Bjerkebo,A,,Penalty - Scored
+15,2026-08-08,Örgryte IS,AIK,13,1,0,Noah Christofferson,H,,Goal
+15,2026-08-08,Örgryte IS,AIK,30,1,1,Linus Carlstrand,A,,Goal
+15,2026-08-08,Örgryte IS,AIK,32,2,1,Anton Andreasson,H,,Goal
+15,2026-08-08,Örgryte IS,AIK,74,2,2,Sixten Gustafsson,A,,Goal
+15,2026-08-08,Örgryte IS,AIK,84,2,3,Linus Carlstrand,A,,Goal
+15,2026-08-08,Örgryte IS,AIK,87,2,4,Yannick Geiger,A,,Goal
+15,2026-08-08,Örgryte IS,AIK,96,3,4,Jerome Tibbling Ugwo,H,,Goal
+15,2026-08-08,Mjällby AIF,IF Elfsborg,22,0,1,Simon Olsson,A,,Goal
+15,2026-08-09,Hammarby IF,BK Häcken,29,1,0,Waylon Renecke,H,,Goal
+15,2026-08-09,Hammarby IF,BK Häcken,38,2,0,Victor Lind,H,,Goal
+15,2026-08-09,Hammarby IF,BK Häcken,56,3,0,Paulos Abraham,H,,Goal
+15,2026-08-09,Malmö FF,Degerfors IF,18,0,1,Dijan Vukojevic,A,,Goal
+15,2026-08-09,Malmö FF,Degerfors IF,48,1,1,Diego García,H,,Goal
+15,2026-08-09,Malmö FF,Degerfors IF,70,1,2,Dijan Vukojevic,A,,Goal
+15,2026-08-09,Halmstads BK,GAIS,65,0,1,Samuel Salter,A,,Goal
+15,2026-08-09,Halmstads BK,GAIS,77,0,2,Samuel Salter,A,,Goal
+15,2026-08-09,IFK Göteborg,Kalmar FF,9,0,1,Charlie Rosenquist,A,,Goal
+15,2026-08-09,IFK Göteborg,Kalmar FF,13,1,1,David Kruse,H,,Goal
+15,2026-08-09,IFK Göteborg,Kalmar FF,77,2,1,Sam Larsson,H,,Penalty - Scored
+15,2026-08-09,IFK Göteborg,Kalmar FF,81,3,1,Alfons Borén,H,,Goal
+15,2026-08-09,IFK Göteborg,Kalmar FF,84,3,2,Charles Sagoe Junior,A,,Goal
+16,2026-08-10,IK Sirius,IF Brommapojkarna,17,1,0,Victor Svensson,H,,Goal
+16,2026-08-10,IK Sirius,IF Brommapojkarna,23,2,0,Isak Bjerkebo,H,,Goal
+16,2026-08-10,IK Sirius,IF Brommapojkarna,25,2,1,Oliver Zandén,A,,Goal
+16,2026-08-10,IK Sirius,IF Brommapojkarna,28,2,2,Obilor Okeke,A,,Goal
+16,2026-08-10,Västerås SK,Djurgården,24,1,0,Bonaventure Lendambi,H,,Goal
+16,2026-08-14,IF Elfsborg,Västerås SK,18,1,0,Júlíus Magnússon,H,,Goal
+16,2026-08-14,IF Elfsborg,Västerås SK,71,2,0,Momoh Kamara,H,,Goal
+16,2026-08-14,IF Elfsborg,Västerås SK,77,3,0,Momoh Kamara,H,,Goal
+16,2026-08-15,Mjällby AIF,IK Sirius,6,0,1,Otso Liimatta,A,,Goal
+16,2026-08-15,Mjällby AIF,IK Sirius,24,0,2,Otso Liimatta,A,,Goal
+16,2026-08-15,Mjällby AIF,IK Sirius,34,0,3,Isak Bjerkebo,A,,Goal
+16,2026-08-15,Mjällby AIF,IK Sirius,46,1,3,Olle Lindberg,H,,Goal
+16,2026-08-15,Mjällby AIF,IK Sirius,54,2,3,Jacob Bergstrom,H,,Goal
+16,2026-08-15,Mjällby AIF,IK Sirius,77,3,3,Jacob Bergstrom,H,,Goal
+16,2026-08-15,Mjällby AIF,IK Sirius,87,4,3,Olle Lindberg,H,,Goal
+16,2026-08-16,Degerfors IF,IFK Göteborg,18,1,0,Dijan Vukojevic,H,,Goal
+16,2026-08-16,Degerfors IF,IFK Göteborg,25,2,0,Dijan Vukojevic,H,,Goal
+16,2026-08-16,Degerfors IF,IFK Göteborg,30,3,0,Samba Diatara,H,,Goal
+16,2026-08-16,Djurgården,AIK,10,0,1,Linus Carlstrand,A,,Goal
+16,2026-08-16,Djurgården,AIK,25,0,2,Linus Carlstrand,A,,Goal
+16,2026-08-16,Djurgården,AIK,39,0,3,Johan Hove,A,,Goal
+16,2026-08-16,Djurgården,AIK,50,1,3,Bo Hegland,H,,Goal
+16,2026-08-16,IF Brommapojkarna,Örgryte IS,28,1,0,Mads Hansen,H,,Goal
+16,2026-08-16,IF Brommapojkarna,Örgryte IS,58,1,1,Benjamin Laturnus,A,,Goal
+16,2026-08-16,IF Brommapojkarna,Örgryte IS,63,2,1,Hampus Gustafsson,H,,Own Goal
+16,2026-08-16,IF Brommapojkarna,Örgryte IS,87,3,1,Lukas Björklund,H,,Goal
+16,2026-08-16,GAIS,Malmö FF,53,0,1,Filip Beckman,A,,Own Goal
+16,2026-08-16,Kalmar FF,Hammarby IF,43,0,1,Frank Junior Adjei,A,,Goal
+16,2026-08-16,Kalmar FF,Hammarby IF,48,0,2,Frederik Winther,A,,Goal
+16,2026-08-16,Kalmar FF,Hammarby IF,54,0,3,Noah Persson,A,,Goal
+16,2026-08-16,Kalmar FF,Hammarby IF,61,0,4,Paulos Abraham,A,,Goal
+17,2026-08-17,BK Häcken,Halmstads BK,36,1,0,Julius Lindberg,H,,Goal
+17,2026-08-21,IK Sirius,BK Häcken,28,0,1,Julius Lindberg,A,,Goal
+17,2026-08-21,IK Sirius,BK Häcken,62,0,2,Gustav Lindgren,A,,Goal
+17,2026-08-21,IK Sirius,BK Häcken,80,0,3,Gustav Lindgren,A,,Goal
+17,2026-08-22,Örgryte IS,Halmstads BK,24,1,0,Tobias Sana,H,,Goal
+17,2026-08-22,Örgryte IS,Halmstads BK,38,1,1,Rocco Ascone,A,,Goal
+18,2026-08-23,IFK Göteborg,IF Elfsborg,63,1,0,Sam Larsson,H,,Penalty - Scored
+18,2026-08-23,IFK Göteborg,IF Elfsborg,90,1,1,Leo Östman,A,,Goal
+18,2026-08-23,Hammarby IF,GAIS,6,1,0,Victor Lind,H,,Goal
+18,2026-08-23,Hammarby IF,GAIS,11,2,0,Paulos Abraham,H,,Goal
+18,2026-08-23,IF Brommapojkarna,Degerfors IF,81,1,0,Mads Hansen,H,,Penalty - Scored
+18,2026-08-23,IF Brommapojkarna,Degerfors IF,88,2,0,Anton Kurochkin,H,,Goal
+18,2026-08-24,Malmö FF,Djurgården,35,0,1,Kristian Stromland Lien,A,,Goal
+18,2026-08-24,Malmö FF,Djurgården,58,0,2,Jeppe Okkels,A,,Goal
+18,2026-08-24,Malmö FF,Djurgården,82,0,3,Patric Åslund,A,,Goal
+19,2026-08-29,BK Häcken,Västerås SK,34,0,1,Simon Gefvert,A,,Goal
+19,2026-08-29,BK Häcken,Västerås SK,38,0,2,Bonaventure Lendambi,A,,Goal
+19,2026-08-29,BK Häcken,Västerås SK,61,0,3,Mattias Hellisdal,A,,Goal
+19,2026-08-29,BK Häcken,Västerås SK,78,1,3,Christ Wawa,H,,Goal
+19,2026-08-29,IF Elfsborg,Degerfors IF,13,1,0,Leo Östman,H,,Goal
+19,2026-08-29,IF Elfsborg,Degerfors IF,87,2,0,Ari Sigurpálsson,H,,Goal
+19,2026-08-29,Halmstads BK,Kalmar FF,93,1,0,Erik Arvidsson,H,,Goal
+19,2026-08-30,AIK,Hammarby IF,14,0,1,Frank Junior Adjei,A,,Goal
+19,2026-08-30,AIK,Hammarby IF,15,1,1,Linus Carlstrand,H,,Goal
+19,2026-08-30,AIK,Hammarby IF,49,1,2,Paulos Abraham,A,,Goal
+19,2026-08-30,AIK,Hammarby IF,72,2,2,Axel Kouame,H,,Goal
+19,2026-08-30,AIK,Hammarby IF,83,3,2,Sixten Gustafsson,H,,Goal
+19,2026-08-30,IFK Göteborg,Örgryte IS,61,1,0,Hjörtur Hermannsson,H,,Goal
+19,2026-08-31,Djurgården,Mjällby AIF,5,1,0,Kristian Stromland Lien,H,,Goal
+19,2026-08-31,Djurgården,Mjällby AIF,14,2,0,Kristian Stromland Lien,H,,Goal
+19,2026-08-31,Djurgården,Mjällby AIF,26,3,0,Patric Åslund,H,,Goal
+19,2026-08-31,Djurgården,Mjällby AIF,87,4,0,Oskar Fallenius,H,,Goal
+19,2026-08-31,GAIS,IF Brommapojkarna,22,1,0,Rasmus Niklasson Petrovic,H,,Goal
+19,2026-08-31,GAIS,IF Brommapojkarna,34,2,0,Frosti Thorkelsson,H,,Goal
+19,2026-08-31,GAIS,IF Brommapojkarna,67,3,0,Samuel Salter,H,,Goal
+19,2026-08-31,GAIS,IF Brommapojkarna,77,4,0,Max Andersson,H,,Goal
+19,2026-08-31,IK Sirius,Malmö FF,44,0,1,Diego García,A,,Goal
+10,2026-09-03,Mjällby AIF,Djurgården,60,0,1,Kristian Stromland Lien,A,,Goal
+10,2026-09-03,Mjällby AIF,Djurgården,64,0,2,Jeppe Okkels,A,,Goal
+20,2026-09-05,Degerfors IF,Halmstads BK,76,1,0,Ludvig Fritzson,H,,Goal
+20,2026-09-05,Degerfors IF,Halmstads BK,88,2,0,Nahom Netabay,H,,Goal
+20,2026-09-05,Västerås SK,IK Sirius,51,0,1,Jesper Uneken,A,,Goal
+20,2026-09-06,Örgryte IS,Hammarby IF,10,1,0,William Hofvander,H,,Goal
+20,2026-09-06,Örgryte IS,Hammarby IF,18,1,1,Victor Lind,A,,Penalty - Scored
+20,2026-09-06,IF Brommapojkarna,IF Elfsborg,2,1,0,Anton Kurochkin,H,,Goal
+20,2026-09-06,IF Brommapojkarna,IF Elfsborg,63,1,1,Momoh Kamara,A,,Goal
+20,2026-09-06,IF Brommapojkarna,IF Elfsborg,93,2,1,Viggo Elfstrom,H,,Own Goal
+20,2026-09-07,Kalmar FF,Djurgården,65,0,1,Bo Hegland,A,,Goal
+20,2026-09-07,Mjällby AIF,IFK Göteborg,59,0,1,Nino Zugelj,A,,Goal
+20,2026-09-07,Mjällby AIF,IFK Göteborg,63,0,2,Alexander Simmelhack,A,,Goal
+20,2026-09-07,Mjällby AIF,IFK Göteborg,75,0,3,Sam Larsson,A,,Goal
+20,2026-09-07,Mjällby AIF,IFK Göteborg,79,0,4,Sam Larsson,A,,Goal
+20,2026-09-07,Mjällby AIF,IFK Göteborg,83,1,4,Olle Lindberg,H,,Goal
+21,2026-09-11,BK Häcken,Mjällby AIF,17,0,1,Jacob Bergstrom,A,,Goal
+21,2026-09-11,BK Häcken,Mjällby AIF,56,1,1,Julius Lindberg,H,,Goal
+21,2026-09-12,AIK,Västerås SK,24,1,0,Johan Hove,H,,Penalty - Scored
+21,2026-09-12,AIK,Västerås SK,60,1,1,Jens Magnusson,A,,Goal
+21,2026-09-12,AIK,Västerås SK,69,1,2,Mamadou Diagné,A,,Goal
+21,2026-09-12,AIK,Västerås SK,71,1,3,Ismet Lushaku,A,,Goal
+21,2026-09-12,AIK,Västerås SK,78,1,4,Abdelrahman Boudah Saidi,A,,Goal
+21,2026-09-12,IFK Göteborg,Halmstads BK,37,1,0,Sam Larsson,H,,Goal
+21,2026-09-12,IFK Göteborg,Halmstads BK,52,2,0,Felix Eriksson,H,,Goal
+21,2026-09-12,IFK Göteborg,Halmstads BK,73,2,1,Rocco Ascone,A,,Penalty - Scored
+21,2026-09-13,Hammarby IF,IF Brommapojkarna,8,1,0,Paulos Abraham,H,,Goal
+21,2026-09-13,Hammarby IF,IF Brommapojkarna,29,1,1,Mads Hansen,A,,Goal
+21,2026-09-13,Hammarby IF,IF Brommapojkarna,46,2,1,Markus Karlsson,H,,Goal
+21,2026-09-13,Hammarby IF,IF Brommapojkarna,56,3,1,Frederik Winther,H,,Goal
+21,2026-09-13,IF Elfsborg,Kalmar FF,51,1,0,Momoh Kamara,H,,Goal
+21,2026-09-13,Malmö FF,Örgryte IS,58,1,0,Jovan Milosavljevic,H,,Goal
+21,2026-09-13,Malmö FF,Örgryte IS,71,2,0,Otto Rosengren,H,,Goal
+21,2026-09-13,Malmö FF,Örgryte IS,82,2,1,Tobias Sana,A,,Penalty - Scored
+21,2026-09-13,Malmö FF,Örgryte IS,90,3,1,Bleon Kurtulus,H,,Goal
+21,2026-09-13,Malmö FF,Örgryte IS,94,4,1,Owen Parker-Prince,H,,Own Goal
+21,2026-09-14,Djurgården,GAIS,35,1,0,Kristian Stromland Lien,H,,Goal
+21,2026-09-14,Djurgården,GAIS,63,2,0,Bo Hegland,H,,Goal
+21,2026-09-14,IK Sirius,Degerfors IF,2,1,0,Ahmad Faqa,H,,Own Goal
+21,2026-09-14,IK Sirius,Degerfors IF,44,2,0,Melker Heier,H,,Goal
+18,2026-09-16,AIK,Mjällby AIF,19,0,1,Jacob Bergstrom,A,,Goal
+18,2026-09-16,AIK,Mjällby AIF,40,1,1,Axel Kouame,H,,Goal
+22,2026-09-19,IF Brommapojkarna,IFK Göteborg,51,0,1,Alexander Simmelhack,A,,Goal
+22,2026-09-19,Västerås SK,Malmö FF,14,1,0,Axel Taonsa,H,,Goal
+22,2026-09-19,Västerås SK,Malmö FF,52,2,0,Axel Taonsa,H,,Goal
+22,2026-09-19,Örgryte IS,IK Sirius,7,0,1,Henrik Castegren,A,,Goal
+22,2026-09-19,Örgryte IS,IK Sirius,62,0,2,Victor Svensson,A,,Goal
+22,2026-09-19,Örgryte IS,IK Sirius,94,1,2,Sebastian Lagerlund,H,,Goal
+22,2026-09-20,Djurgården,IF Elfsborg,44,0,1,Rasmus Wikstrom,A,,Goal
+22,2026-09-20,Djurgården,IF Elfsborg,66,1,1,Jacob Une,H,,Goal
+22,2026-09-20,Djurgården,IF Elfsborg,76,1,2,Simon Olsson,A,,Goal
+22,2026-09-20,Halmstads BK,AIK,48,1,0,Omar Faraj,H,,Goal
+22,2026-09-20,Halmstads BK,AIK,54,1,1,Johan Hove,A,,Goal
+22,2026-09-20,Halmstads BK,AIK,90,2,1,Malte Persson,H,,Goal
+22,2026-09-20,Kalmar FF,BK Häcken,3,0,1,Gustav Lindgren,A,,Goal
+22,2026-09-20,Kalmar FF,BK Häcken,35,0,2,Gustav Lindgren,A,,Goal
+22,2026-09-20,Kalmar FF,BK Häcken,48,0,3,Gustav Lindgren,A,,Goal
+22,2026-09-20,Kalmar FF,BK Häcken,56,0,4,Adrian Svanbäck,A,,Goal
+22,2026-09-20,Kalmar FF,BK Häcken,64,0,5,Julius Lindberg,A,,Goal
+22,2026-09-20,Degerfors IF,Hammarby IF,46,0,1,Paulos Abraham,A,,Goal
+22,2026-09-20,Mjällby AIF,GAIS,13,0,1,Joackim Åberg,A,,Goal
+22,2026-09-20,Mjällby AIF,GAIS,54,0,2,Nikola Vasic,A,,Goal
+22,2026-09-20,Mjällby AIF,GAIS,59,0,3,Nikola Vasic,A,,Goal
+23,2026-10-09,IFK Göteborg,Västerås SK,9,1,0,Noah Tolf,H,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,48,0,1,Simon Strand,A,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,55,1,1,Abdihakim Ali,H,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,59,1,2,Kamilcan Sever,A,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,61,1,3,Wilmer Odefalk,A,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,65,1,4,Kamilcan Sever,A,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,70,1,5,Anton Kurochkin,A,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,73,2,5,Taha Ayari,H,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,81,3,5,Sixten Gustafsson,H,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,83,4,5,Sixten Gustafsson,H,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,97,5,5,Johan Hove,H,,Goal
+23,2026-10-10,AIK,IF Brommapojkarna,99,5,6,Mads Hansen,A,,Goal
+23,2026-10-10,GAIS,IK Sirius,78,0,1,Isak Bjerkebo,A,,Goal
+23,2026-10-10,Mjällby AIF,Degerfors IF,52,0,1,Armann Taranis,A,,Goal
+23,2026-10-10,Mjällby AIF,Degerfors IF,56,1,1,Jeppe Kjaer Jensen,H,,Goal
+23,2026-10-11,Hammarby IF,Djurgården,45,0,1,Bo Hegland,A,,Goal
+23,2026-10-11,BK Häcken,Örgryte IS,7,1,0,Julius Lindberg,H,,Goal
+23,2026-10-11,BK Häcken,Örgryte IS,46,2,0,Julius Lindberg,H,,Goal
+23,2026-10-11,BK Häcken,Örgryte IS,57,3,0,Adrian Svanbäck,H,,Goal
+23,2026-10-12,IF Elfsborg,Halmstads BK,3,1,0,Momoh Kamara,H,,Goal
+23,2026-10-12,IF Elfsborg,Halmstads BK,41,2,0,Pascal Gregor,H,,Own Goal
+23,2026-10-12,IF Elfsborg,Halmstads BK,61,3,0,Leo Östman,H,,Goal
+23,2026-10-12,IF Elfsborg,Halmstads BK,78,4,0,Leo Östman,H,,Goal
+23,2026-10-12,Malmö FF,Kalmar FF,72,1,0,Otto Rosengren,H,,Goal
+24,2026-10-16,IF Brommapojkarna,Djurgården,9,0,1,Christos Almyras,A,,Goal
+24,2026-10-16,IF Brommapojkarna,Djurgården,75,0,2,Kristian Stromland Lien,A,,Goal
+24,2026-10-17,AIK,IFK Göteborg,27,0,1,Nino Zugelj,A,,Goal
+24,2026-10-17,AIK,IFK Göteborg,36,1,1,Diogo Tomas,H,,Goal
+24,2026-10-17,AIK,IFK Göteborg,68,1,2,Alexander Simmelhack,A,,Goal
+24,2026-10-17,AIK,IFK Göteborg,75,2,2,Axel Kouame,H,,Goal
+24,2026-10-18,IK Sirius,IF Elfsborg,20,0,1,Julius Beck,A,,Goal
+24,2026-10-18,IK Sirius,IF Elfsborg,70,1,1,Joakim Persson,H,,Goal
+24,2026-10-18,IK Sirius,IF Elfsborg,73,2,1,Joakim Persson,H,,Goal
+24,2026-10-18,IK Sirius,IF Elfsborg,87,2,2,Leo Östman,A,,Goal
+24,2026-10-18,Västerås SK,Mjällby AIF,20,1,0,Axel Taonsa,H,,Goal
+24,2026-10-18,Halmstads BK,Hammarby IF,91,0,1,Noah Persson,A,,Goal
+24,2026-10-18,Malmö FF,BK Häcken,52,0,1,Adrian Svanbäck,A,,Goal
+24,2026-10-18,Örgryte IS,GAIS,21,1,0,Liam Andersson,H,,Goal
+24,2026-10-18,Örgryte IS,GAIS,41,1,1,Anes Cardaklija,A,,Goal
+24,2026-10-18,Örgryte IS,GAIS,48,1,2,Robin Wendin Thomasson,A,,Goal
+24,2026-10-18,Örgryte IS,GAIS,60,2,2,Tobias Sana,H,,Penalty - Scored
+24,2026-10-18,Örgryte IS,GAIS,70,3,2,Viktor Ekblom,H,,Goal
+24,2026-10-18,Örgryte IS,GAIS,74,4,2,Viktor Ekblom,H,,Goal
+24,2026-10-19,Degerfors IF,Kalmar FF,3,0,1,Marius Söderbäck,A,,Goal
+24,2026-10-19,Degerfors IF,Kalmar FF,17,0,2,Vilmer Tyren,A,,Goal
+24,2026-10-19,Degerfors IF,Kalmar FF,41,1,2,Nahom Netabay,H,,Goal
+25,2026-10-23,Västerås SK,Halmstads BK,45,1,0,Jonathan Karlsson,H,,Goal
+25,2026-10-23,Västerås SK,Halmstads BK,86,1,1,Pascal Gregor,A,,Goal
+25,2026-10-23,Västerås SK,Halmstads BK,92,1,2,Hussein Carneil,A,,Goal
+25,2026-10-24,BK Häcken,Degerfors IF,8,1,0,Gustav Lindgren,H,,Goal
+25,2026-10-24,BK Häcken,Degerfors IF,15,2,0,Brice Wembangomo,H,,Goal
+25,2026-10-24,BK Häcken,Degerfors IF,29,3,0,Mikkel Rygaard,H,,Goal
+25,2026-10-24,BK Häcken,Degerfors IF,32,4,0,Mikkel Rygaard,H,,Goal
+25,2026-10-24,IK Sirius,AIK,30,0,1,Axel Kouame,A,,Goal
+25,2026-10-24,IK Sirius,AIK,32,1,1,Joakim Persson,H,,Goal
+25,2026-10-24,IK Sirius,AIK,47,1,2,Johan Hove,A,,Penalty - Scored
+25,2026-10-24,Djurgården,Örgryte IS,8,1,0,Jeppe Okkels,H,,Goal
+25,2026-10-24,Djurgården,Örgryte IS,60,2,0,Bo Hegland,H,,Goal
+25,2026-10-24,Djurgården,Örgryte IS,66,2,1,William Hofvander,A,,Goal
+25,2026-10-24,Djurgården,Örgryte IS,91,2,2,Viktor Ekblom,A,,Goal
+25,2026-10-24,Kalmar FF,IF Brommapojkarna,21,0,1,Anton Kurochkin,A,,Goal
+25,2026-10-24,Kalmar FF,IF Brommapojkarna,83,0,2,Wilmer Odefalk,A,,Goal
+25,2026-10-24,Kalmar FF,IF Brommapojkarna,86,0,3,Wilmer Odefalk,A,,Goal
+25,2026-10-25,GAIS,IFK Göteborg,32,1,0,Nikola Vasic,H,,Penalty - Scored
+25,2026-10-25,GAIS,IFK Göteborg,72,1,1,Sam Larsson,A,,Goal
+25,2026-10-25,Mjällby AIF,Hammarby IF,68,0,1,Montader Madjed,A,,Goal
+25,2026-10-25,Mjällby AIF,Hammarby IF,89,0,2,Oscar Johansson Schellhas,A,,Goal
+26,2026-10-27,AIK,IF Elfsborg,25,0,1,Júlíus Magnússon,A,,Goal
+26,2026-10-27,AIK,IF Elfsborg,44,1,1,Johan Hove,H,,Goal
+26,2026-10-27,AIK,IF Elfsborg,85,2,1,Sixten Gustafsson,H,,Goal
+26,2026-10-27,AIK,IF Elfsborg,90,2,2,Rasmus Wikstrom,A,,Goal
+26,2026-10-28,Degerfors IF,Västerås SK,25,0,1,Frederic Nsabiyumva,A,,Goal
+26,2026-10-28,Degerfors IF,Västerås SK,56,0,2,Axel Taonsa,A,,Goal
+26,2026-10-28,Degerfors IF,Västerås SK,97,0,3,Marcus Baggesen,A,,Goal
+26,2026-10-28,Halmstads BK,Malmö FF,4,0,1,Jovan Milosavljevic,A,,Goal
+26,2026-10-28,Halmstads BK,Malmö FF,12,0,2,Sead Haksabanovic,A,,Goal
+26,2026-10-28,Halmstads BK,Malmö FF,67,0,3,Daniel Gudjohnsen,A,,Goal
+26,2026-10-28,IFK Göteborg,Djurgården,39,1,0,Nino Zugelj,H,,Goal
+26,2026-10-28,IFK Göteborg,Djurgården,59,1,1,Bo Hegland,A,,Goal
+26,2026-10-29,Hammarby IF,IK Sirius,21,1,0,Victor Lind,H,,Penalty - Scored
+26,2026-10-29,Hammarby IF,IK Sirius,51,2,0,Paulos Abraham,H,,Goal
+26,2026-10-29,Kalmar FF,GAIS,84,0,1,Nikola Vasic,A,,Goal
+26,2026-10-29,Örgryte IS,Mjällby AIF,5,0,1,Jacob Bergstrom,A,,Goal
+26,2026-10-29,Örgryte IS,Mjällby AIF,18,1,1,Mikael Dyrestam,H,,Goal
+26,2026-10-29,Örgryte IS,Mjällby AIF,49,1,2,Tony Miettinen,A,,Goal
+27,2026-11-01,Djurgården,Degerfors IF,4,1,0,Piotr Johansson,H,,Goal
+27,2026-11-01,Djurgården,Degerfors IF,39,2,0,Charlie Rosenquist,H,,Goal
+27,2026-11-01,Djurgården,Degerfors IF,75,2,1,Ludvig Fritzson,A,,Goal
+27,2026-11-01,Malmö FF,Hammarby IF,7,1,0,Diego García,H,,Goal
+27,2026-11-01,Malmö FF,Hammarby IF,53,1,1,Victor Eriksson,A,,Goal
+27,2026-11-01,Malmö FF,Hammarby IF,58,1,2,Montader Madjed,A,,Goal
+27,2026-11-01,BK Häcken,IFK Göteborg,16,1,0,Jonas Bager,H,,Own Goal
+27,2026-11-01,IF Elfsborg,Örgryte IS,52,0,1,Tobias Sana,A,,Goal
+27,2026-11-01,IF Elfsborg,Örgryte IS,65,1,1,Júlíus Magnússon,H,,Goal
+27,2026-11-01,IF Elfsborg,Örgryte IS,93,2,1,Leo Östman,H,,Goal
+27,2026-11-01,Västerås SK,IF Brommapojkarna,77,1,0,Jens Magnusson,H,,Goal
+27,2026-11-02,GAIS,AIK,36,1,0,Max Andersson,H,,Goal
+27,2026-11-02,GAIS,AIK,53,2,0,Rasmus Niklasson Petrovic,H,,Goal
+27,2026-11-02,GAIS,AIK,76,2,1,Axel Kouame,A,,Goal
+27,2026-11-03,IK Sirius,Halmstads BK,22,1,0,Isak Bjerkebo,H,,Penalty - Scored
+27,2026-11-03,IK Sirius,Halmstads BK,45,2,0,Joakim Persson,H,,Goal
+28,2026-11-06,Hammarby IF,IF Elfsborg,39,1,0,Paulos Abraham,H,,Goal
+28,2026-11-06,Hammarby IF,IF Elfsborg,58,2,0,Paulos Abraham,H,,Goal
+28,2026-11-06,Hammarby IF,IF Elfsborg,65,3,0,Thomas Isherwood,H,,Own Goal
+28,2026-11-06,Hammarby IF,IF Elfsborg,76,4,0,Montader Madjed,H,,Goal
+28,2026-11-06,Hammarby IF,IF Elfsborg,81,4,1,Leo Östman,A,,Goal
+28,2026-11-07,Degerfors IF,GAIS,57,1,0,Dijan Vukojevic,H,,Goal
+28,2026-11-07,Degerfors IF,GAIS,84,1,1,Joackim Åberg,A,,Goal
+28,2026-11-07,Degerfors IF,GAIS,92,1,2,Gustav Lundgren,A,,Goal
+28,2026-11-08,Halmstads BK,Djurgården,22,1,0,Omar Faraj,H,,Goal
+28,2026-11-08,Halmstads BK,Djurgården,56,1,1,Jeppe Okkels,A,,Goal
+28,2026-11-08,Halmstads BK,Djurgården,87,2,1,Marvin Illary,H,,Goal
+28,2026-11-08,AIK,BK Häcken,27,1,0,Johan Hove,H,,Goal
+28,2026-11-08,AIK,BK Häcken,50,1,1,Mikkel Rygaard,A,,Goal
+28,2026-11-08,AIK,BK Häcken,52,2,1,Charlie Pavey,H,,Goal
+28,2026-11-08,AIK,BK Häcken,62,2,2,Adrian Svanbäck,A,,Goal
+28,2026-11-08,AIK,BK Häcken,90,3,2,Eskil Edh,H,,Goal
+28,2026-11-08,Kalmar FF,IK Sirius,28,1,0,Amara Camara,H,,Goal
+29,2026-11-21,Mjällby AIF,Malmö FF,31,1,0,Villiam Granath,H,,Goal
+29,2026-11-21,Mjällby AIF,Malmö FF,63,1,1,Mayckel Lahdo,A,,Goal
+29,2026-11-21,GAIS,Västerås SK,10,1,0,Max Andersson,H,,Goal
+29,2026-11-21,GAIS,Västerås SK,19,1,1,Jens Magnusson,A,,Goal
+29,2026-11-21,GAIS,Västerås SK,69,2,1,Gustav Lundgren,H,,Goal
+29,2026-11-21,GAIS,Västerås SK,86,3,1,Gustav Lundgren,H,,Goal
+29,2026-11-22,BK Häcken,IF Elfsborg,7,1,0,Gustav Lindgren,H,,Goal
+29,2026-11-22,BK Häcken,IF Elfsborg,17,1,1,Harry Hilvenius,A,,Own Goal
+29,2026-11-22,BK Häcken,IF Elfsborg,54,2,1,Sebastian Holmén,H,,Own Goal
+29,2026-11-22,IK Sirius,Djurgården,44,1,0,Matthias Nartey,H,,Goal
+29,2026-11-22,IF Brommapojkarna,Halmstads BK,3,0,1,Rocco Ascone,A,,Goal
+29,2026-11-22,IF Brommapojkarna,Halmstads BK,14,0,2,Hussein Carneil,A,,Goal
+29,2026-11-22,IF Brommapojkarna,Halmstads BK,41,0,3,Joel Allansson,A,,Goal
+29,2026-11-23,Hammarby IF,IFK Göteborg,39,1,0,Paulos Abraham,H,,Goal
+29,2026-11-23,Hammarby IF,IFK Göteborg,49,2,0,Montader Madjed,H,,Goal
+29,2026-11-23,Hammarby IF,IFK Göteborg,54,2,1,Kevin Ackermann,A,,Goal
+29,2026-11-23,Hammarby IF,IFK Göteborg,79,3,1,Victor Lind,H,,Goal
+29,2026-11-23,Örgryte IS,Kalmar FF,1,0,1,Vilmer Tyren,A,,Goal
+29,2026-11-23,Örgryte IS,Kalmar FF,35,1,1,Daniel Paulson,H,,Goal
+29,2026-11-23,Örgryte IS,Kalmar FF,41,2,1,Tobias Sana,H,,Penalty - Scored
+29,2026-11-23,Örgryte IS,Kalmar FF,68,2,2,Marius Söderbäck,A,,Goal
+29,2026-11-23,Örgryte IS,Kalmar FF,86,3,2,Sebastian Lagerlund,H,,Goal
+30,2026-11-29,Degerfors IF,Örgryte IS,75,0,1,Tobias Sana,A,,Goal
+30,2026-11-29,Degerfors IF,Örgryte IS,81,0,2,Viktor Ekblom,A,,Goal
+30,2026-11-29,Djurgården,BK Häcken,50,1,0,Matias Siltanen,H,,Goal
+30,2026-11-29,Halmstads BK,Mjällby AIF,7,0,1,Ali Youssef,A,,Goal
+30,2026-11-29,Halmstads BK,Mjällby AIF,8,1,1,Omar Faraj,H,,Goal
+30,2026-11-29,Halmstads BK,Mjällby AIF,16,2,1,André Boman,H,,Goal
+30,2026-11-29,IF Elfsborg,GAIS,50,0,1,Robin Frej,A,,Goal
+30,2026-11-29,IF Elfsborg,GAIS,85,1,1,Júlíus Magnússon,H,,Penalty - Scored
+30,2026-11-29,IFK Göteborg,IK Sirius,87,0,1,Zalán Vancsa,A,,Goal
+30,2026-11-29,Kalmar FF,AIK,24,1,0,Carl Gustafsson,H,,Goal
+30,2026-11-29,Kalmar FF,AIK,32,2,0,Vilmer Tyren,H,,Goal
+30,2026-11-29,Kalmar FF,AIK,53,3,0,Kasper Paananen,H,,Goal
+30,2026-11-29,Kalmar FF,AIK,65,4,0,Vilmer Tyren,H,,Goal
+30,2026-11-29,Kalmar FF,AIK,92,5,0,Abdussalam Magashy,H,,Goal
+30,2026-11-29,Malmö FF,IF Brommapojkarna,51,1,0,Diego García,H,,Goal
+30,2026-11-29,Malmö FF,IF Brommapojkarna,55,1,1,Mads Hansen,A,,Goal
+30,2026-11-29,Västerås SK,Hammarby IF,21,1,0,Axel Taonsa,H,,Goal

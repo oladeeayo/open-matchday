@@ -1,0 +1,642 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-08-15,Newport County,Rochdale,18,1,0,Kyle Cameron,H,,Goal
+1,2026-08-15,Newport County,Rochdale,38,2,0,Shaquille Gwengwe,H,,Goal
+1,2026-08-15,Newport County,Rochdale,91,3,0,Yahya Bamba,H,,Goal
+1,2026-08-15,Oldham Athletic,Port Vale,60,1,0,Calum Kavanagh,H,,Goal
+1,2026-08-15,Oldham Athletic,Port Vale,75,2,0,Calum Kavanagh,H,,Goal
+1,2026-08-15,Accrington Stanley,Colchester United,24,0,1,Ellis Iandolo,A,,Goal
+1,2026-08-15,Accrington Stanley,Colchester United,29,1,1,Charlie Caton,H,,Goal
+1,2026-08-15,Accrington Stanley,Colchester United,46,2,1,Charlie Caton,H,,Goal
+1,2026-08-15,Accrington Stanley,Colchester United,60,2,2,Rob Hunt,A,,Goal
+1,2026-08-15,Barnet,Salford City,24,1,0,Oisin Gallagher,H,,Goal
+1,2026-08-15,Barnet,Salford City,42,2,0,Charlie Lakin,H,,Goal
+1,2026-08-15,Barnet,Salford City,87,3,0,Kabongo Tshimanga,H,,Goal
+1,2026-08-15,Barnet,Salford City,90,3,1,Adebola Oluwo,A,,Goal
+1,2026-08-15,Cheltenham Town,Rotherham United,30,1,0,Charlie Mccann,H,,Goal
+1,2026-08-15,Cheltenham Town,Rotherham United,62,1,1,Jili Buyabu,A,,Goal
+1,2026-08-15,Cheltenham Town,Rotherham United,71,2,1,Jake Evans,H,,Goal
+1,2026-08-15,Chesterfield,Fleetwood Town,35,0,1,Ched Evans,A,,Goal
+1,2026-08-15,Crawley Town,Crewe Alexandra,95,0,1,Josh March,A,,Goal
+1,2026-08-15,Gillingham,Walsall,81,0,1,Isaac Moore,A,,Goal
+1,2026-08-15,Gillingham,Walsall,89,0,2,James Connolly,A,,Goal
+1,2026-08-15,Gillingham,Walsall,96,0,3,Aaron Pressley,A,,Goal
+1,2026-08-15,Grimsby Town,Exeter City,35,1,0,Harvey Rodgers,H,,Goal
+1,2026-08-15,Tranmere Rovers,Shrewsbury Town,35,1,0,Jordan Davies,H,,Goal
+1,2026-08-15,Tranmere Rovers,Shrewsbury Town,63,2,0,Charlie Whitaker,H,,Goal
+1,2026-08-15,York City,Bristol Rovers,30,0,1,Clinton Mola,A,,Goal
+1,2026-08-15,York City,Bristol Rovers,60,1,1,Alex Newby,H,,Goal
+1,2026-08-15,York City,Bristol Rovers,63,2,1,Harry Boyes,H,,Goal
+1,2026-08-15,York City,Bristol Rovers,78,2,2,Tommy Leigh,A,,Penalty - Scored
+1,2026-08-15,York City,Bristol Rovers,80,3,2,Harry Boyes,H,,Goal
+2,2026-08-22,Bristol Rovers,Newport County,1,0,1,Harrison Biggins,A,,Goal
+2,2026-08-22,Bristol Rovers,Newport County,46,1,1,Ben Purrington,H,,Goal
+2,2026-08-22,Bristol Rovers,Newport County,53,2,1,Fabrizio Cavegn,H,,Goal
+2,2026-08-22,Bristol Rovers,Newport County,57,3,1,Lee Jenkins,H,,Own Goal
+2,2026-08-22,Bristol Rovers,Newport County,61,3,2,Shaquille Gwengwe,A,,Goal
+2,2026-08-22,Bristol Rovers,Newport County,74,4,2,Bobby Kamwa,H,,Goal
+2,2026-08-22,Bristol Rovers,Newport County,91,4,3,Cole Jarvis,A,,Goal
+2,2026-08-22,Bristol Rovers,Newport County,99,5,3,Fabrizio Cavegn,H,,Goal
+2,2026-08-22,Salford City,Chesterfield,2,0,1,Lee Bonis,A,,Goal
+2,2026-08-22,Colchester United,Oldham Athletic,20,0,1,Keenan Appiah-Forson,A,,Goal
+2,2026-08-22,Colchester United,Oldham Athletic,63,1,1,Harry Anderson,H,,Goal
+2,2026-08-22,Colchester United,Oldham Athletic,94,2,1,Lewis Temple,H,,Own Goal
+2,2026-08-22,Crewe Alexandra,Northampton Town,53,1,0,Josh March,H,,Goal
+2,2026-08-22,Exeter City,Accrington Stanley,2,1,0,Jack Fitzwater,H,,Goal
+2,2026-08-22,Exeter City,Accrington Stanley,13,2,0,Seamus Conneely,H,,Own Goal
+2,2026-08-22,Port Vale,Tranmere Rovers,18,1,0,George Byers,H,,Penalty - Scored
+2,2026-08-22,Port Vale,Tranmere Rovers,72,1,1,Tom Ince,A,,Goal
+2,2026-08-22,Rochdale,Crawley Town,8,0,1,Oluwalopemiwa Aderoju,A,,Goal
+2,2026-08-22,Rochdale,Crawley Town,54,1,1,Ethan Ebanks-Landell,H,,Goal
+2,2026-08-22,Rochdale,Crawley Town,72,1,2,Louie Watson,A,,Penalty - Scored
+2,2026-08-22,Rotherham United,York City,20,1,0,Ewan Otoo,H,,Goal
+2,2026-08-22,Rotherham United,York City,40,1,1,Alex Newby,A,,Goal
+2,2026-08-22,Shrewsbury Town,Barnet,13,0,1,Jake Reeves,A,,Goal
+2,2026-08-22,Shrewsbury Town,Barnet,41,1,1,Josh Davison,H,,Goal
+2,2026-08-22,Shrewsbury Town,Barnet,83,1,2,Charlie Lakin,A,,Goal
+2,2026-08-22,Shrewsbury Town,Barnet,90,1,3,Tom Knowles,A,,Goal
+2,2026-08-22,Swindon Town,Cheltenham Town,17,1,0,Aaron Drinan,H,,Goal
+2,2026-08-22,Swindon Town,Cheltenham Town,55,2,0,Ollie Clarke,H,,Goal
+2,2026-08-22,Swindon Town,Cheltenham Town,85,2,1,Ryan Broom,A,,Goal
+3,2026-08-29,Barnet,Cheltenham Town,11,1,0,Charlie Lakin,H,,Goal
+3,2026-08-29,Barnet,Cheltenham Town,60,1,1,Ryan Broom,A,,Goal
+3,2026-08-29,Barnet,Cheltenham Town,64,1,2,Charlie Mccann,A,,Goal
+3,2026-08-29,Barnet,Cheltenham Town,78,2,2,Kabongo Tshimanga,H,,Penalty - Scored
+3,2026-08-29,Rotherham United,Chesterfield,12,1,0,Fabio Tavares,H,,Goal
+3,2026-08-29,Rotherham United,Chesterfield,88,1,1,Liam Mandeville,A,,Penalty - Scored
+3,2026-08-29,Rotherham United,Chesterfield,90,2,1,Paul Mullin,H,,Goal
+3,2026-08-29,Colchester United,Rochdale,87,1,0,Jaden Williams,H,,Goal
+3,2026-08-29,Crawley Town,Bristol Rovers,23,0,1,Tom James,A,,Goal
+3,2026-08-29,Crawley Town,Bristol Rovers,41,0,2,Bobby Kamwa,A,,Goal
+3,2026-08-29,Gillingham,Northampton Town,7,1,0,Conor McManus,H,,Goal
+3,2026-08-29,Gillingham,Northampton Town,36,1,1,Logan Briggs,A,,Goal
+3,2026-08-29,Grimsby Town,Fleetwood Town,6,0,1,Will Davies,A,,Goal
+3,2026-08-29,Grimsby Town,Fleetwood Town,37,1,1,Cian Doyle,H,,Goal
+3,2026-08-29,Grimsby Town,Fleetwood Town,64,2,1,Andy Cook,H,,Goal
+3,2026-08-29,Grimsby Town,Fleetwood Town,69,2,2,Finley Potter,A,,Goal
+3,2026-08-29,Newport County,Tranmere Rovers,11,1,0,Shaquille Gwengwe,H,,Goal
+3,2026-08-29,Newport County,Tranmere Rovers,71,1,1,Zane Okoro,A,,Goal
+3,2026-08-29,Newport County,Tranmere Rovers,75,1,2,Dylan Jones,A,,Goal
+3,2026-08-29,Newport County,Tranmere Rovers,90,2,2,Shaquille Gwengwe,H,,Goal
+3,2026-08-29,Oldham Athletic,Swindon Town,41,1,0,Elliott Nevitt,H,,Goal
+3,2026-08-29,Oldham Athletic,Swindon Town,84,2,0,Calum Kavanagh,H,,Penalty - Scored
+3,2026-08-29,Oldham Athletic,Swindon Town,95,3,0,Mike Fondop-Talom,H,,Goal
+3,2026-08-29,Shrewsbury Town,Salford City,74,1,0,William Boyle,H,,Goal
+3,2026-08-29,Walsall,Accrington Stanley,8,1,0,Reece Smith,H,,Goal
+3,2026-08-29,Walsall,Accrington Stanley,12,1,1,Josh Woods,A,,Goal
+3,2026-08-29,Walsall,Accrington Stanley,51,2,1,Harrison Burke,H,,Goal
+3,2026-08-29,Walsall,Accrington Stanley,53,3,1,Aaron Pressley,H,,Goal
+3,2026-08-29,Walsall,Accrington Stanley,57,3,2,Stefan Mols,A,,Goal
+3,2026-08-29,York City,Exeter City,7,1,0,Alex Newby,H,,Goal
+3,2026-08-29,York City,Exeter City,76,2,0,Jovan Malcolm,H,,Goal
+3,2026-08-29,York City,Exeter City,91,2,1,Jack Fitzwater,A,,Goal
+4,2026-09-01,Accrington Stanley,Grimsby Town,6,0,1,Joseph Anderson,A,,Own Goal
+4,2026-09-01,Accrington Stanley,Grimsby Town,38,0,2,Andy Cook,A,,Goal
+4,2026-09-01,Accrington Stanley,Grimsby Town,52,1,2,Josh Woods,H,,Penalty - Scored
+4,2026-09-01,Accrington Stanley,Grimsby Town,60,2,2,Tyler Walton,H,,Goal
+4,2026-09-01,Bristol Rovers,Colchester United,27,1,0,Tom James,H,,Goal
+4,2026-09-01,Bristol Rovers,Colchester United,93,2,0,Ellis Harrison,H,,Goal
+4,2026-09-01,Cheltenham Town,York City,12,0,1,Ollie Pearce,A,,Goal
+4,2026-09-01,Cheltenham Town,York City,17,1,1,Jake Evans,H,,Goal
+4,2026-09-01,Cheltenham Town,York City,65,2,1,Jake Evans,H,,Goal
+4,2026-09-01,Cheltenham Town,York City,73,2,2,Jovan Malcolm,A,,Goal
+4,2026-09-01,Cheltenham Town,York City,86,3,2,Charlie Mccann,H,,Goal
+4,2026-09-01,Chesterfield,Gillingham,22,1,0,Josh Koroma,H,,Goal
+4,2026-09-01,Chesterfield,Gillingham,58,1,1,Ronan Hale,A,,Goal
+4,2026-09-01,Crewe Alexandra,Walsall,42,0,1,Aaron Pressley,A,,Penalty - Scored
+4,2026-09-01,Crewe Alexandra,Walsall,50,1,1,Josh March,H,,Goal
+4,2026-09-01,Crewe Alexandra,Walsall,57,1,2,Aaron Pressley,A,,Goal
+4,2026-09-01,Crewe Alexandra,Walsall,92,2,2,Reece Hutchinson,H,,Goal
+4,2026-09-01,Exeter City,Barnet,60,0,1,Idris Kanu,A,,Goal
+4,2026-09-01,Exeter City,Barnet,67,1,1,Reece Cole,H,,Goal
+4,2026-09-01,Fleetwood Town,Oldham Athletic,45,0,1,Kane Drummond,A,,Goal
+4,2026-09-01,Fleetwood Town,Oldham Athletic,88,1,1,Ronan Coughlan,H,,Goal
+4,2026-09-01,Northampton Town,Crawley Town,38,1,0,Nathaniel Opoku,H,,Goal
+4,2026-09-01,Northampton Town,Crawley Town,67,1,1,Dion Pereira,A,,Goal
+4,2026-09-01,Rochdale,Shrewsbury Town,33,1,0,Babajide Adeeko,H,,Goal
+4,2026-09-01,Rochdale,Shrewsbury Town,43,2,0,Luke Hannant,H,,Goal
+4,2026-09-01,Rochdale,Shrewsbury Town,80,3,0,Jon Smith,H,,Goal
+4,2026-09-01,Salford City,Newport County,71,0,1,Harrison Biggins,A,,Goal
+4,2026-09-01,Salford City,Newport County,83,1,1,Taylor Allen,H,,Goal
+4,2026-09-01,Salford City,Newport County,90,2,1,Kelly N'Mai,H,,Goal
+4,2026-09-01,Swindon Town,Port Vale,2,0,1,Oliver Lynch,A,,Goal
+4,2026-09-01,Swindon Town,Port Vale,13,1,1,Aaron Drinan,H,,Goal
+4,2026-09-01,Swindon Town,Port Vale,71,2,1,Ben Middlemas,H,,Goal
+4,2026-09-01,Swindon Town,Port Vale,94,3,1,Louis Millard,H,,Goal
+4,2026-09-01,Tranmere Rovers,Rotherham United,16,1,0,Zane Okoro,H,,Goal
+4,2026-09-01,Tranmere Rovers,Rotherham United,84,1,1,Aaron Nemane,A,,Goal
+4,2026-09-01,Tranmere Rovers,Rotherham United,87,2,1,Tom Ince,H,,Goal
+4,2026-09-01,Tranmere Rovers,Rotherham United,96,2,2,Tom Bradshaw,A,,Penalty - Scored
+5,2026-09-05,Fleetwood Town,Shrewsbury Town,39,1,0,Ronan Coughlan,H,,Goal
+5,2026-09-05,Fleetwood Town,Shrewsbury Town,86,2,0,Aaron Loupalo-Bi,H,,Goal
+5,2026-09-05,Salford City,Port Vale,52,1,0,Joe Powell,H,,Goal
+5,2026-09-05,Accrington Stanley,Crawley Town,4,1,0,Charlie Caton,H,,Goal
+5,2026-09-05,Accrington Stanley,Crawley Town,20,1,1,Danilo Orsi-Dadomo,A,,Goal
+5,2026-09-05,Accrington Stanley,Crawley Town,55,2,1,Charlie Caton,H,,Goal
+5,2026-09-05,Accrington Stanley,Crawley Town,63,3,1,Devon Matthews,H,,Goal
+5,2026-09-05,Accrington Stanley,Crawley Town,79,3,2,Oluwalopemiwa Aderoju,A,,Goal
+5,2026-09-05,Bristol Rovers,Rotherham United,32,1,0,Tommy Leigh,H,,Goal
+5,2026-09-05,Cheltenham Town,Grimsby Town,12,1,0,Charlie Mccann,H,,Goal
+5,2026-09-05,Cheltenham Town,Grimsby Town,41,2,0,Andreas Weimann,H,,Penalty - Scored
+5,2026-09-05,Cheltenham Town,Grimsby Town,47,2,1,Mark Shelton,A,,Goal
+5,2026-09-05,Cheltenham Town,Grimsby Town,82,2,2,Kieran Green,A,,Goal
+5,2026-09-05,Chesterfield,Barnet,29,0,1,Tom Knowles,A,,Goal
+5,2026-09-05,Chesterfield,Barnet,39,1,1,Louie Marsh,H,,Goal
+5,2026-09-05,Chesterfield,Barnet,48,1,2,Michael Williams,A,,Goal
+5,2026-09-05,Chesterfield,Barnet,71,2,2,Louie Marsh,H,,Goal
+5,2026-09-05,Chesterfield,Barnet,88,2,3,Kabongo Tshimanga,A,,Goal
+5,2026-09-05,Chesterfield,Barnet,93,3,3,Joel Randall,H,,Goal
+5,2026-09-05,Crewe Alexandra,York City,9,1,0,Luke Offord,H,,Goal
+5,2026-09-05,Crewe Alexandra,York City,40,1,1,Alex Newby,A,,Goal
+5,2026-09-05,Northampton Town,Newport County,87,1,0,Joseph O'Brien-Whitmarsh,H,,Goal
+5,2026-09-05,Rochdale,Gillingham,33,0,1,James Brophy,A,,Goal
+5,2026-09-05,Rochdale,Gillingham,53,0,2,Omar Beckles,A,,Goal
+5,2026-09-05,Rochdale,Gillingham,56,0,3,Lamin Sillah,A,,Goal
+5,2026-09-05,Rochdale,Gillingham,68,0,4,James Brophy,A,,Goal
+5,2026-09-05,Rochdale,Gillingham,87,1,4,Charlie Tasker,H,,Goal
+5,2026-09-05,Swindon Town,Colchester United,13,0,1,Kylian Kouassi,A,,Goal
+5,2026-09-05,Swindon Town,Colchester United,49,1,1,Aaron Drinan,H,,Goal
+5,2026-09-05,Swindon Town,Colchester United,77,2,1,Aaron Drinan,H,,Goal
+5,2026-09-05,Swindon Town,Colchester United,79,3,1,Aaron Drinan,H,,Goal
+5,2026-09-05,Tranmere Rovers,Oldham Athletic,17,1,0,Dylan Jones,H,,Goal
+5,2026-09-05,Tranmere Rovers,Oldham Athletic,82,2,0,Joe Ironside,H,,Penalty - Scored
+6,2026-09-12,Crawley Town,Cheltenham Town,7,1,0,Dylan Morgan,H,,Goal
+6,2026-09-12,Crawley Town,Cheltenham Town,32,1,1,Charlie Mccann,A,,Goal
+6,2026-09-12,Crawley Town,Cheltenham Town,35,1,2,Andreas Weimann,A,,Goal
+6,2026-09-12,Crawley Town,Cheltenham Town,54,1,3,Charlie Mccann,A,,Goal
+6,2026-09-12,Grimsby Town,Bristol Rovers,22,1,0,Kieran Green,H,,Goal
+6,2026-09-12,Grimsby Town,Bristol Rovers,40,2,0,Géza Dávid Turi,H,,Goal
+6,2026-09-12,Barnet,Accrington Stanley,27,0,1,Charlie Caton,A,,Goal
+6,2026-09-12,Barnet,Accrington Stanley,57,1,1,Charlie Lakin,H,,Goal
+6,2026-09-12,Barnet,Accrington Stanley,72,2,1,Charlie Lakin,H,,Goal
+6,2026-09-12,Colchester United,Crewe Alexandra,27,1,0,Harry Anderson,H,,Goal
+6,2026-09-12,Colchester United,Crewe Alexandra,93,1,1,Joshua Stephenson,A,,Goal
+6,2026-09-12,Gillingham,Tranmere Rovers,68,1,0,Logan Dobbs,H,,Goal
+6,2026-09-12,Gillingham,Tranmere Rovers,80,2,0,Ronan Hale,H,,Goal
+6,2026-09-12,Newport County,Fleetwood Town,38,1,0,Christian Doidge,H,,Goal
+6,2026-09-12,Newport County,Fleetwood Town,68,1,1,Aaron Loupalo-Bi,A,,Goal
+6,2026-09-12,Oldham Athletic,Chesterfield,18,0,1,Lee Bonis,A,,Goal
+6,2026-09-12,Oldham Athletic,Chesterfield,50,1,1,Favour Fawunmi,H,,Goal
+6,2026-09-12,Oldham Athletic,Chesterfield,52,1,2,Dilan Kumar Markanday,A,,Goal
+6,2026-09-12,Port Vale,Exeter City,70,1,0,George Byers,H,,Penalty - Scored
+6,2026-09-12,Rotherham United,Salford City,9,0,1,Ryan Graydon,A,,Goal
+6,2026-09-12,Rotherham United,Salford City,31,0,2,Joe Powell,A,,Goal
+6,2026-09-12,Rotherham United,Salford City,33,1,2,Brandon Cover,H,,Goal
+6,2026-09-12,Rotherham United,Salford City,35,2,2,Paul Mullin,H,,Penalty - Scored
+6,2026-09-12,Rotherham United,Salford City,55,3,2,Ossama Ashley,H,,Goal
+6,2026-09-12,Rotherham United,Salford City,74,3,3,Macaulay Langstaff,A,,Penalty - Scored
+6,2026-09-12,Shrewsbury Town,Northampton Town,8,1,0,Kian McMahon-Brown,H,,Goal
+6,2026-09-12,Shrewsbury Town,Northampton Town,45,2,0,Kevin Berkoe,H,,Goal
+6,2026-09-12,York City,Swindon Town,16,1,0,Alex Newby,H,,Goal
+6,2026-09-12,York City,Swindon Town,24,2,0,Oliver Banks,H,,Goal
+6,2026-09-12,York City,Swindon Town,72,3,0,Alex Newby,H,,Goal
+6,2026-09-12,York City,Swindon Town,82,4,0,Ollie Pearce,H,,Goal
+7,2026-09-19,Rochdale,Oldham Athletic,7,1,0,Daniel Moss,H,,Goal
+7,2026-09-19,Rochdale,Oldham Athletic,63,2,0,Dajaune Brown,H,,Goal
+7,2026-09-19,Walsall,Port Vale,50,1,0,James Connolly,H,,Goal
+7,2026-09-19,Walsall,Port Vale,89,2,0,Andrew Dallas,H,,Goal
+7,2026-09-19,Barnet,Fleetwood Town,10,1,0,Kabongo Tshimanga,H,,Penalty - Scored
+7,2026-09-19,Barnet,Fleetwood Town,36,1,1,Will Davies,A,,Goal
+7,2026-09-19,Barnet,Fleetwood Town,60,2,1,Charlie Lakin,H,,Goal
+7,2026-09-19,Barnet,Fleetwood Town,62,3,1,Idris Kanu,H,,Goal
+7,2026-09-19,Chesterfield,York City,57,1,0,Lee Bonis,H,,Goal
+7,2026-09-19,Chesterfield,York City,97,2,0,Dilan Kumar Markanday,H,,Goal
+7,2026-09-19,Colchester United,Cheltenham Town,66,1,0,Moses Sesay,H,,Goal
+7,2026-09-19,Colchester United,Cheltenham Town,78,1,1,Andreas Weimann,A,,Penalty - Scored
+7,2026-09-19,Crewe Alexandra,Shrewsbury Town,24,1,0,Jordan Gibson,H,,Goal
+7,2026-09-19,Crewe Alexandra,Shrewsbury Town,39,1,1,George Lloyd,A,,Goal
+7,2026-09-19,Gillingham,Bristol Rovers,55,1,0,James Brophy,H,,Goal
+7,2026-09-19,Gillingham,Bristol Rovers,85,2,0,Sheldon Kendall,H,,Goal
+7,2026-09-19,Gillingham,Bristol Rovers,89,3,0,Sheldon Kendall,H,,Goal
+7,2026-09-19,Grimsby Town,Crawley Town,30,1,0,Iwan Morgan,H,,Penalty - Scored
+7,2026-09-19,Grimsby Town,Crawley Town,42,2,0,Kieran Green,H,,Goal
+7,2026-09-19,Northampton Town,Rotherham United,73,0,1,Paul Mullin,A,,Penalty - Scored
+7,2026-09-19,Salford City,Swindon Town,77,1,0,Joe Powell,H,,Goal
+8,2026-09-26,Bristol Rovers,Exeter City,66,1,0,Fabrizio Cavegn,H,,Goal
+8,2026-09-26,Cheltenham Town,Chesterfield,17,1,0,Charlie Mccann,H,,Goal
+8,2026-09-26,Cheltenham Town,Chesterfield,37,2,0,Andreas Weimann,H,,Goal
+8,2026-09-26,Cheltenham Town,Chesterfield,49,2,1,Louie Marsh,A,,Goal
+8,2026-09-26,Fleetwood Town,Rochdale,8,0,1,Dajaune Brown,A,,Goal
+8,2026-09-26,Fleetwood Town,Rochdale,14,0,2,Aden Flint,A,,Goal
+8,2026-09-26,Fleetwood Town,Rochdale,30,1,2,Mark Helm,H,,Goal
+8,2026-09-26,Newport County,Grimsby Town,57,1,0,Christian Doidge,H,,Goal
+8,2026-09-26,Newport County,Grimsby Town,69,2,0,Shaquille Gwengwe,H,,Goal
+8,2026-09-26,Newport County,Grimsby Town,83,2,1,Jordan Wright,A,,Own Goal
+8,2026-09-26,Rotherham United,Crewe Alexandra,21,0,1,Dominic Iorfa,A,,Own Goal
+8,2026-09-26,Rotherham United,Crewe Alexandra,44,1,1,Paul Mullin,H,,Goal
+8,2026-09-26,Shrewsbury Town,Colchester United,19,0,1,Moses Sesay,A,,Goal
+8,2026-09-26,Shrewsbury Town,Colchester United,29,1,1,Luca Hoole,H,,Goal
+8,2026-09-26,Shrewsbury Town,Colchester United,92,2,1,Isaac Fletcher,H,,Goal
+8,2026-09-26,Shrewsbury Town,Colchester United,95,2,2,Moses Sesay,A,,Goal
+8,2026-09-26,Swindon Town,Accrington Stanley,1,0,1,Josh Woods,A,,Goal
+8,2026-09-26,Swindon Town,Accrington Stanley,31,1,1,Joseph Hungbo,H,,Goal
+8,2026-09-26,Tranmere Rovers,Walsall,73,1,0,Bobby Faulkner,H,,Goal
+8,2026-09-26,Tranmere Rovers,Walsall,91,1,1,Reece Smith,A,,Goal
+8,2026-09-26,York City,Gillingham,2,1,0,Joey Grey,H,,Goal
+8,2026-09-26,York City,Gillingham,75,2,0,Jovan Malcolm,H,,Goal
+8,2026-09-26,York City,Gillingham,79,3,0,Ollie Pearce,H,,Goal
+8,2026-09-26,Oldham Athletic,Salford City,5,0,1,Luke Molyneux,A,,Goal
+8,2026-09-26,Oldham Athletic,Salford City,19,0,2,Kelly N'Mai,A,,Goal
+8,2026-09-26,Oldham Athletic,Salford City,21,1,2,Calum Kavanagh,H,,Goal
+8,2026-09-26,Oldham Athletic,Salford City,57,1,3,Brendan Sarpong-Wiredu,A,,Goal
+8,2026-09-26,Oldham Athletic,Salford City,81,1,4,Adebola Oluwo,A,,Goal
+9,2026-10-03,Chesterfield,Tranmere Rovers,15,1,0,Dilan Kumar Markanday,H,,Goal
+9,2026-10-03,Chesterfield,Tranmere Rovers,59,1,1,Dylan Jones,A,,Goal
+9,2026-10-03,Chesterfield,Tranmere Rovers,83,2,1,Louie Marsh,H,,Goal
+9,2026-10-03,Chesterfield,Tranmere Rovers,85,3,1,Josh Koroma,H,,Goal
+9,2026-10-03,Chesterfield,Tranmere Rovers,91,4,1,Josh Koroma,H,,Goal
+9,2026-10-03,Chesterfield,Tranmere Rovers,94,4,2,Jacob Slater,A,,Goal
+9,2026-10-03,Accrington Stanley,Cheltenham Town,78,1,0,Charlie Warren,H,,Goal
+9,2026-10-03,Accrington Stanley,Cheltenham Town,87,2,0,Charlie Warren,H,,Goal
+9,2026-10-03,Crewe Alexandra,Bristol Rovers,1,1,0,Jack Lankester,H,,Goal
+9,2026-10-03,Crewe Alexandra,Bristol Rovers,21,2,0,Jack Lankester,H,,Penalty - Scored
+9,2026-10-03,Crewe Alexandra,Bristol Rovers,66,3,0,Jordan Gibson,H,,Goal
+9,2026-10-03,Crewe Alexandra,Bristol Rovers,92,3,1,Bobby Kamwa,A,,Goal
+9,2026-10-03,Exeter City,Rotherham United,51,1,0,Anthony Scully,H,,Goal
+9,2026-10-03,Grimsby Town,Shrewsbury Town,19,0,1,George Lloyd,A,,Goal
+9,2026-10-03,Grimsby Town,Shrewsbury Town,60,0,2,Kian McMahon-Brown,A,,Goal
+9,2026-10-03,Grimsby Town,Shrewsbury Town,75,1,2,Finley Cartwright,H,,Goal
+9,2026-10-03,Rochdale,Swindon Town,88,1,0,Cian Hayes,H,,Goal
+9,2026-10-03,Salford City,Fleetwood Town,65,1,0,Macaulay Langstaff,H,,Goal
+10,2026-10-10,Swindon Town,Crewe Alexandra,60,0,1,Jordan Gibson,A,,Goal
+10,2026-10-10,Bristol Rovers,Barnet,4,1,0,Ellis Harrison,H,,Goal
+10,2026-10-10,Bristol Rovers,Barnet,79,1,1,Adam Senior,A,,Goal
+10,2026-10-10,Bristol Rovers,Barnet,86,1,2,Michael Williams,A,,Goal
+10,2026-10-10,Bristol Rovers,Barnet,95,1,3,Kabongo Tshimanga,A,,Goal
+10,2026-10-10,Cheltenham Town,Salford City,84,0,1,Jorge Grant,A,,Goal
+10,2026-10-10,Cheltenham Town,Salford City,93,0,2,Jorge Grant,A,,Goal
+10,2026-10-10,Crawley Town,Chesterfield,23,0,1,Lee Bonis,A,,Goal
+10,2026-10-10,Crawley Town,Chesterfield,56,0,2,Louie Marsh,A,,Goal
+10,2026-10-10,Crawley Town,Chesterfield,61,1,2,Gianmarco Di Biase,H,,Penalty - Scored
+10,2026-10-10,Crawley Town,Chesterfield,66,2,2,Gianmarco Di Biase,H,,Goal
+10,2026-10-10,Fleetwood Town,Walsall,61,1,0,Ronan Coughlan,H,,Goal
+10,2026-10-10,Fleetwood Town,Walsall,82,1,1,Aaron Pressley,A,,Goal
+10,2026-10-10,Newport County,Colchester United,79,1,0,Tanatswa Nyakuhwa,H,,Goal
+10,2026-10-10,Port Vale,Grimsby Town,45,1,0,Kyle Dempsey,H,,Goal
+10,2026-10-10,Rotherham United,Gillingham,17,1,0,Paul Mullin,H,,Goal
+10,2026-10-10,Rotherham United,Gillingham,34,1,1,Ronan Hale,A,,Goal
+10,2026-10-10,Rotherham United,Gillingham,60,1,2,Lamin Sillah,A,,Goal
+10,2026-10-10,Rotherham United,Gillingham,67,1,3,Ronan Hale,A,,Penalty - Scored
+10,2026-10-10,Rotherham United,Gillingham,89,1,4,Tom Eaves,A,,Penalty - Scored
+10,2026-10-10,Shrewsbury Town,Exeter City,86,0,1,Sonny Cox,A,,Goal
+10,2026-10-10,Tranmere Rovers,Rochdale,15,1,0,Tom Conlon,H,,Goal
+10,2026-10-10,Tranmere Rovers,Rochdale,57,1,1,Dajaune Brown,A,,Goal
+10,2026-10-10,York City,Northampton Town,10,0,1,Joseph O'Brien-Whitmarsh,A,,Goal
+10,2026-10-10,York City,Northampton Town,85,1,1,Ollie Pearce,H,,Goal
+11,2026-10-17,Fleetwood Town,Rotherham United,46,1,0,Shaun Rooney,H,,Goal
+11,2026-10-17,Fleetwood Town,Rotherham United,80,2,0,Ronan Coughlan,H,,Goal
+11,2026-10-17,Shrewsbury Town,Bristol Rovers,77,1,0,George Lloyd,H,,Penalty - Scored
+11,2026-10-17,Accrington Stanley,Gillingham,11,1,0,Stefan Mols,H,,Goal
+11,2026-10-17,Accrington Stanley,Gillingham,28,2,0,Josh Woods,H,,Goal
+11,2026-10-17,Accrington Stanley,Gillingham,31,2,1,Devon Matthews,A,,Own Goal
+11,2026-10-17,Accrington Stanley,Gillingham,66,3,1,Josh Woods,H,,Goal
+11,2026-10-17,Crewe Alexandra,Rochdale,39,1,0,Matús Holícek,H,,Goal
+11,2026-10-17,Crewe Alexandra,Rochdale,45,2,0,Jordan Gibson,H,,Goal
+11,2026-10-17,Crewe Alexandra,Rochdale,55,3,0,Jordan Gibson,H,,Goal
+11,2026-10-17,Crewe Alexandra,Rochdale,65,3,1,Joel Tabiner,A,,Own Goal
+11,2026-10-17,Crewe Alexandra,Rochdale,90,3,2,Aden Flint,A,,Goal
+11,2026-10-17,Grimsby Town,Northampton Town,34,0,1,Matthew Warhurst,A,,Goal
+11,2026-10-17,Grimsby Town,Northampton Town,58,0,2,Jon Guthrie,A,,Goal
+11,2026-10-17,Newport County,York City,4,0,1,Ollie Pearce,A,,Goal
+11,2026-10-17,Newport County,York City,54,1,1,Kion Etete,H,,Goal
+11,2026-10-17,Oldham Athletic,Cheltenham Town,19,1,0,Calum Kavanagh,H,,Goal
+11,2026-10-17,Oldham Athletic,Cheltenham Town,25,2,0,Jamie Robson,H,,Goal
+11,2026-10-17,Oldham Athletic,Cheltenham Town,41,3,0,Favour Fawunmi,H,,Goal
+11,2026-10-17,Oldham Athletic,Cheltenham Town,46,3,1,Freddie Willcox,A,,Goal
+11,2026-10-17,Oldham Athletic,Cheltenham Town,81,4,1,Jamie Robson,H,,Goal
+11,2026-10-17,Port Vale,Chesterfield,45,1,0,Onel Hernández,H,,Goal
+11,2026-10-17,Salford City,Crawley Town,17,1,0,Macaulay Langstaff,H,,Goal
+11,2026-10-17,Salford City,Crawley Town,50,2,0,Macaulay Langstaff,H,,Goal
+11,2026-10-17,Salford City,Crawley Town,59,2,1,Dylan Morgan,A,,Goal
+11,2026-10-17,Swindon Town,Walsall,5,1,0,Aaron Drinan,H,,Goal
+11,2026-10-17,Swindon Town,Walsall,55,1,1,Tai Sodje,A,,Goal
+11,2026-10-17,Tranmere Rovers,Barnet,22,1,0,Will Vaulks,H,,Goal
+11,2026-10-17,Tranmere Rovers,Barnet,55,1,1,Kabongo Tshimanga,A,,Goal
+11,2026-10-17,Tranmere Rovers,Barnet,87,1,2,Kabongo Tshimanga,A,,Penalty - Scored
+12,2026-10-20,Barnet,Swindon Town,8,0,1,Mitchell Clark,A,,Goal
+12,2026-10-20,Barnet,Swindon Town,35,0,2,Aaron Drinan,A,,Goal
+12,2026-10-20,Barnet,Swindon Town,37,0,3,Aaron Drinan,A,,Goal
+12,2026-10-20,Barnet,Swindon Town,90,1,3,Kabongo Tshimanga,H,,Goal
+12,2026-10-20,Bristol Rovers,Salford City,6,0,1,Brendan Sarpong-Wiredu,A,,Goal
+12,2026-10-20,Bristol Rovers,Salford City,20,0,2,Daniel Udoh,A,,Goal
+12,2026-10-20,Bristol Rovers,Salford City,57,1,2,Jack Sparkes,H,,Goal
+12,2026-10-20,Cheltenham Town,Fleetwood Town,17,1,0,Jay Lynch,H,,Own Goal
+12,2026-10-20,Cheltenham Town,Fleetwood Town,25,2,0,Kirsten Otchere,H,,Goal
+12,2026-10-20,Cheltenham Town,Fleetwood Town,39,3,0,Jake Evans,H,,Goal
+12,2026-10-20,Cheltenham Town,Fleetwood Town,50,3,1,Ched Evans,A,,Goal
+12,2026-10-20,Cheltenham Town,Fleetwood Town,65,3,2,Ched Evans,A,,Penalty - Scored
+12,2026-10-20,Cheltenham Town,Fleetwood Town,80,4,2,Freddie Willcox,H,,Goal
+12,2026-10-20,Chesterfield,Colchester United,29,1,0,Dilan Kumar Markanday,H,,Goal
+12,2026-10-20,Chesterfield,Colchester United,82,1,1,Ben Perry,A,,Goal
+12,2026-10-20,Crawley Town,Shrewsbury Town,4,1,0,Ade Adeyemo,H,,Goal
+12,2026-10-20,Crawley Town,Shrewsbury Town,62,1,1,Josh Davison,A,,Goal
+12,2026-10-20,Crawley Town,Shrewsbury Town,82,1,2,George Lloyd,A,,Goal
+12,2026-10-20,Crawley Town,Shrewsbury Town,85,2,2,Dylan Morgan,H,,Goal
+12,2026-10-20,Crawley Town,Shrewsbury Town,94,2,3,Josh Davison,A,,Goal
+12,2026-10-20,Exeter City,Crewe Alexandra,21,1,0,Anthony Scully,H,,Penalty - Scored
+12,2026-10-20,Exeter City,Crewe Alexandra,94,2,0,Reece Cole,H,,Goal
+12,2026-10-20,Northampton Town,Tranmere Rovers,37,0,1,Bobby Faulkner,A,,Goal
+12,2026-10-20,Rochdale,Grimsby Town,38,1,0,Dajaune Brown,H,,Goal
+12,2026-10-20,Rochdale,Grimsby Town,57,1,1,Kieran Green,A,,Goal
+12,2026-10-20,Rochdale,Grimsby Town,72,1,2,Jamie Walker,A,,Goal
+12,2026-10-20,Rochdale,Grimsby Town,88,2,2,Ian Henderson,H,,Goal
+12,2026-10-20,Rotherham United,Newport County,4,1,0,Paul Mullin,H,,Penalty - Scored
+12,2026-10-20,Rotherham United,Newport County,12,2,0,Aaron Nemane,H,,Goal
+12,2026-10-20,Rotherham United,Newport County,28,2,1,Harrison Biggins,A,,Penalty - Scored
+12,2026-10-20,Rotherham United,Newport County,54,2,2,Gerard Garner,A,,Goal
+12,2026-10-20,Walsall,Oldham Athletic,21,1,0,Tai Sodje,H,,Goal
+12,2026-10-20,Walsall,Oldham Athletic,26,2,0,Aaron Pressley,H,,Goal
+12,2026-10-20,Walsall,Oldham Athletic,58,3,0,Aaron Pressley,H,,Penalty - Scored
+12,2026-10-20,York City,Accrington Stanley,61,0,1,Josh Woods,A,,Goal
+12,2026-10-20,York City,Accrington Stanley,90,1,1,Ollie Pearce,H,,Goal
+12,2026-10-20,Gillingham,Port Vale,42,1,0,Ronan Hale,H,,Penalty - Scored
+12,2026-10-20,Gillingham,Port Vale,66,1,1,Keyrol Figueroa,A,,Goal
+13,2026-10-24,Cheltenham Town,Newport County,5,1,0,Charlie Mccann,H,,Goal
+13,2026-10-24,Northampton Town,Colchester United,9,1,0,Matthew Warhurst,H,,Goal
+13,2026-10-24,Northampton Town,Colchester United,50,2,0,Sam Hoskins,H,,Goal
+13,2026-10-24,Barnet,Oldham Athletic,20,1,0,Kabongo Tshimanga,H,,Goal
+13,2026-10-24,Barnet,Oldham Athletic,94,1,1,Mike Fondop-Talom,A,,Goal
+13,2026-10-24,Chesterfield,Crewe Alexandra,3,1,0,Josh Koroma,H,,Goal
+13,2026-10-24,Chesterfield,Crewe Alexandra,6,2,0,Tom Naylor,H,,Goal
+13,2026-10-24,Chesterfield,Crewe Alexandra,19,3,0,Fraser Bryden,H,,Goal
+13,2026-10-24,Chesterfield,Crewe Alexandra,35,4,0,Joshua Stephenson,H,,Own Goal
+13,2026-10-24,Chesterfield,Crewe Alexandra,46,5,0,Liam Mandeville,H,,Goal
+13,2026-10-24,Chesterfield,Crewe Alexandra,57,5,1,Charlie McNeill,A,,Goal
+13,2026-10-24,Crawley Town,Tranmere Rovers,52,1,0,Dylan Morgan,H,,Goal
+13,2026-10-24,Crawley Town,Tranmere Rovers,60,1,1,Will Vaulks,A,,Goal
+13,2026-10-24,Exeter City,Fleetwood Town,58,1,0,Charlie Cummins,H,,Goal
+13,2026-10-24,Exeter City,Fleetwood Town,61,1,1,Ronan Coughlan,A,,Goal
+13,2026-10-24,Exeter City,Fleetwood Town,64,2,1,Luca Woodhouse,H,,Goal
+13,2026-10-24,Gillingham,Grimsby Town,7,0,1,Harvey Rodgers,A,,Goal
+13,2026-10-24,Gillingham,Grimsby Town,37,1,1,Ronan Hale,H,,Goal
+13,2026-10-24,Gillingham,Grimsby Town,54,1,2,Iwan Morgan,A,,Penalty - Scored
+13,2026-10-24,Gillingham,Grimsby Town,63,1,3,Géza Dávid Turi,A,,Goal
+13,2026-10-24,Gillingham,Grimsby Town,70,1,4,Sonny Finch,A,,Goal
+13,2026-10-24,Rochdale,Accrington Stanley,14,0,1,Josh Woods,A,,Goal
+13,2026-10-24,Rochdale,Accrington Stanley,38,0,2,Charlie Warren,A,,Goal
+13,2026-10-24,Rochdale,Accrington Stanley,46,0,3,Tyler Walton,A,,Goal
+13,2026-10-24,Rochdale,Accrington Stanley,51,0,4,Tyler Walton,A,,Goal
+13,2026-10-24,Rochdale,Accrington Stanley,66,0,5,Alex Henderson,A,,Goal
+13,2026-10-24,Rotherham United,Shrewsbury Town,15,1,0,Paul Mullin,H,,Goal
+13,2026-10-24,Rotherham United,Shrewsbury Town,18,2,0,Paul Mullin,H,,Goal
+13,2026-10-24,Rotherham United,Shrewsbury Town,24,2,1,Josh Davison,A,,Goal
+13,2026-10-24,Rotherham United,Shrewsbury Town,59,2,2,Joshua Ruffels,A,,Goal
+13,2026-10-24,Rotherham United,Shrewsbury Town,67,2,3,William Boyle,A,,Goal
+13,2026-10-24,Rotherham United,Shrewsbury Town,76,3,3,Tom Bradshaw,H,,Goal
+13,2026-10-24,York City,Port Vale,54,1,0,Zak Johnson,H,,Goal
+13,2026-10-24,York City,Port Vale,61,2,0,Alex Hunt,H,,Goal
+13,2026-10-26,Walsall,Salford City,45,0,1,Macaulay Langstaff,A,,Goal
+13,2026-10-26,Walsall,Salford City,54,0,2,Jorge Grant,A,,Goal
+13,2026-10-26,Walsall,Salford City,58,1,2,Aaron Pressley,H,,Goal
+13,2026-10-26,Walsall,Salford City,66,2,2,Lewis Simper,H,,Goal
+13,2026-10-26,Walsall,Salford City,67,2,3,Kallum Cesay,A,,Goal
+13,2026-10-26,Walsall,Salford City,82,2,4,Adebola Oluwo,A,,Goal
+9,2026-10-27,Barnet,York City,37,0,1,Arthur Read,A,,Goal
+9,2026-10-27,Barnet,York City,39,1,1,Kabongo Tshimanga,H,,Goal
+9,2026-10-27,Barnet,York City,80,2,1,Jake Reeves,H,,Goal
+9,2026-10-27,Barnet,York City,87,3,1,Alfie Mcnally,H,,Own Goal
+14,2026-10-30,Newport County,Chesterfield,14,1,0,Cameron Norman,H,,Goal
+14,2026-10-30,Newport County,Chesterfield,18,2,0,Tom Davies,H,,Goal
+14,2026-10-30,Newport County,Chesterfield,29,3,0,Harrison Biggins,H,,Goal
+14,2026-10-30,Newport County,Chesterfield,47,4,0,Yahya Bamba,H,,Goal
+14,2026-10-30,Newport County,Chesterfield,58,4,1,Liam Mandeville,A,,Goal
+14,2026-10-31,Grimsby Town,York City,13,1,0,Andy Cook,H,,Goal
+14,2026-10-31,Grimsby Town,York City,18,1,1,Alex Hunt,A,,Goal
+14,2026-10-31,Grimsby Town,York City,28,1,2,Jack Hunt,A,,Goal
+14,2026-10-31,Grimsby Town,York City,31,2,2,Iwan Morgan,H,,Goal
+14,2026-10-31,Grimsby Town,York City,75,3,2,Cameron McJannett,H,,Goal
+14,2026-10-31,Grimsby Town,York City,78,4,2,Josh Andrews,H,,Goal
+14,2026-10-31,Grimsby Town,York City,86,5,2,Géza Dávid Turi,H,,Goal
+14,2026-10-31,Port Vale,Rochdale,2,1,0,Onel Hernández,H,,Goal
+14,2026-10-31,Port Vale,Rochdale,11,2,0,George Byers,H,,Penalty - Scored
+14,2026-10-31,Port Vale,Rochdale,22,3,0,Jordan Lawrence-Gabriel,H,,Goal
+14,2026-10-31,Port Vale,Rochdale,82,3,1,Ian Henderson,A,,Goal
+14,2026-10-31,Port Vale,Rochdale,86,4,1,Keyrol Figueroa,H,,Goal
+14,2026-10-31,Port Vale,Rochdale,94,4,2,Charlie Tasker,A,,Goal
+14,2026-10-31,Accrington Stanley,Northampton Town,5,1,0,Charlie Warren,H,,Goal
+14,2026-10-31,Accrington Stanley,Northampton Town,92,1,1,Elliott List,A,,Goal
+14,2026-10-31,Colchester United,Walsall,3,0,1,Declan Skura,A,,Goal
+14,2026-10-31,Colchester United,Walsall,35,1,1,Jack Payne,H,,Penalty - Scored
+14,2026-10-31,Colchester United,Walsall,79,1,2,Aaron Pressley,A,,Goal
+14,2026-10-31,Colchester United,Walsall,96,1,3,Courtney Clarke,A,,Goal
+14,2026-10-31,Crewe Alexandra,Barnet,34,0,1,Tom Knowles,A,,Goal
+14,2026-10-31,Crewe Alexandra,Barnet,85,1,1,Michael Williams,H,,Own Goal
+14,2026-10-31,Fleetwood Town,Bristol Rovers,37,1,0,Aaron Loupalo-Bi,H,,Goal
+14,2026-10-31,Fleetwood Town,Bristol Rovers,59,2,0,Rhys Bennett,H,,Goal
+14,2026-10-31,Fleetwood Town,Bristol Rovers,84,2,1,Reiss-Alexander Russell-Denny,A,,Goal
+14,2026-10-31,Fleetwood Town,Bristol Rovers,90,3,1,Josh Robertson,H,,Goal
+14,2026-10-31,Oldham Athletic,Crawley Town,52,0,1,Danilo Orsi-Dadomo,A,,Goal
+14,2026-10-31,Salford City,Exeter City,34,0,1,Sonny Cox,A,,Goal
+14,2026-10-31,Salford City,Exeter City,66,1,1,Luke Garbutt,H,,Goal
+14,2026-10-31,Salford City,Exeter City,88,2,1,Will Aimson,H,,Goal
+14,2026-10-31,Shrewsbury Town,Gillingham,3,0,1,Harry Waldock,A,,Goal
+14,2026-10-31,Shrewsbury Town,Gillingham,59,1,1,George Lloyd,H,,Penalty - Scored
+14,2026-10-31,Shrewsbury Town,Gillingham,80,1,2,Andy Smith,A,,Goal
+14,2026-10-31,Swindon Town,Rotherham United,48,1,0,Shaun Thomson,H,,Goal
+14,2026-10-31,Swindon Town,Rotherham United,81,2,0,Joseph Hungbo,H,,Goal
+14,2026-10-31,Swindon Town,Rotherham United,87,2,1,Denzel Hall,A,,Goal
+14,2026-10-31,Tranmere Rovers,Cheltenham Town,1,0,1,Charlie Mccann,A,,Goal
+14,2026-10-31,Tranmere Rovers,Cheltenham Town,23,1,1,Dylan Jones,H,,Goal
+14,2026-10-31,Tranmere Rovers,Cheltenham Town,39,2,1,Dylan Jones,H,,Goal
+14,2026-10-31,Tranmere Rovers,Cheltenham Town,48,3,1,Charlie Whitaker,H,,Goal
+9,2026-11-03,Northampton Town,Oldham Athletic,70,0,1,Oliver Norburn,A,,Goal
+15,2026-11-14,Exeter City,Cheltenham Town,51,1,0,Lakyle Samuel,H,,Goal
+15,2026-11-14,Bristol Rovers,Chesterfield,24,0,1,Louie Marsh,A,,Goal
+15,2026-11-14,Bristol Rovers,Chesterfield,77,0,2,Lee Bonis,A,,Goal
+15,2026-11-14,Colchester United,Gillingham,61,1,0,Jack Payne,H,,Penalty - Scored
+15,2026-11-14,Colchester United,Gillingham,72,2,0,Harry Anderson,H,,Goal
+15,2026-11-14,Crewe Alexandra,Newport County,3,0,1,Luke Offord,A,,Own Goal
+15,2026-11-14,Crewe Alexandra,Newport County,34,0,2,Dan Sassi,A,,Goal
+15,2026-11-14,Crewe Alexandra,Newport County,77,1,2,Charlie McNeill,H,,Goal
+15,2026-11-14,Crewe Alexandra,Newport County,90,2,2,Joshua Stephenson,H,,Goal
+15,2026-11-14,Port Vale,Accrington Stanley,8,1,0,Jaheim Headley,H,,Goal
+15,2026-11-14,Port Vale,Accrington Stanley,27,2,0,Kyle Dempsey,H,,Goal
+15,2026-11-14,Port Vale,Accrington Stanley,58,2,1,Alex Henderson,A,,Goal
+15,2026-11-14,Port Vale,Accrington Stanley,61,3,1,Jaheim Headley,H,,Goal
+15,2026-11-14,Port Vale,Accrington Stanley,85,3,2,Tyler Walton,A,,Goal
+15,2026-11-14,Port Vale,Accrington Stanley,90,4,2,Tom Moore,H,,Own Goal
+15,2026-11-14,Rochdale,York City,56,0,1,Ollie Pearce,A,,Goal
+15,2026-11-14,Salford City,Northampton Town,2,0,1,Elliott Moore,A,,Goal
+15,2026-11-14,Salford City,Northampton Town,64,1,1,Kallum Cesay,H,,Goal
+15,2026-11-14,Shrewsbury Town,Oldham Athletic,73,1,0,Kevin Berkoe,H,,Goal
+15,2026-11-14,Shrewsbury Town,Oldham Athletic,77,2,0,Josh Davison,H,,Goal
+15,2026-11-14,Shrewsbury Town,Oldham Athletic,93,2,1,Favour Fawunmi,A,,Goal
+15,2026-11-14,Swindon Town,Grimsby Town,21,0,1,Andy Cook,A,,Goal
+15,2026-11-14,Swindon Town,Grimsby Town,43,0,2,Iwan Morgan,A,,Goal
+15,2026-11-14,Swindon Town,Grimsby Town,58,0,3,Iwan Morgan,A,,Penalty - Scored
+15,2026-11-14,Swindon Town,Grimsby Town,82,0,4,Josh Andrews,A,,Goal
+15,2026-11-14,Swindon Town,Grimsby Town,85,1,4,Aaron Drinan,H,,Goal
+15,2026-11-14,Fleetwood Town,Tranmere Rovers,82,1,0,Shaun Rooney,H,,Goal
+16,2026-11-21,Gillingham,Crewe Alexandra,4,0,1,Conor McManus,A,,Own Goal
+16,2026-11-21,Gillingham,Crewe Alexandra,22,1,1,Ronan Hale,H,,Penalty - Scored
+16,2026-11-21,Gillingham,Crewe Alexandra,40,2,1,Ronan Hale,H,,Penalty - Scored
+16,2026-11-21,Gillingham,Crewe Alexandra,61,2,2,Charlie McNeill,A,,Penalty - Scored
+16,2026-11-21,Gillingham,Crewe Alexandra,74,2,3,Calum Agius,A,,Goal
+16,2026-11-21,Gillingham,Crewe Alexandra,96,3,3,Garath McCleary,H,,Goal
+16,2026-11-21,Newport County,Swindon Town,6,1,0,Aaron Lewis,H,,Goal
+16,2026-11-21,Newport County,Swindon Town,18,2,0,Aaron Lewis,H,,Goal
+16,2026-11-21,Accrington Stanley,Salford City,60,0,1,Elliott Bonds,A,,Goal
+16,2026-11-21,Accrington Stanley,Salford City,69,1,1,Donald Love,H,,Goal
+16,2026-11-21,Barnet,Port Vale,11,0,1,Onel Hernández,A,,Goal
+16,2026-11-21,Barnet,Port Vale,18,1,1,Jasper Moon,H,,Own Goal
+16,2026-11-21,Barnet,Port Vale,49,2,1,Tom Knowles,H,,Goal
+16,2026-11-21,Cheltenham Town,Bristol Rovers,3,0,1,Shaqai Forde,A,,Goal
+16,2026-11-21,Cheltenham Town,Bristol Rovers,43,0,2,Ellis Harrison,A,,Goal
+16,2026-11-21,Cheltenham Town,Bristol Rovers,47,0,3,Tom James,A,,Goal
+16,2026-11-21,Chesterfield,Shrewsbury Town,11,1,0,Dylan Duffy,H,,Goal
+16,2026-11-21,Chesterfield,Shrewsbury Town,18,2,0,Joel Randall,H,,Goal
+16,2026-11-21,Chesterfield,Shrewsbury Town,33,2,1,Kian McMahon-Brown,A,,Goal
+16,2026-11-21,Chesterfield,Shrewsbury Town,37,3,1,Dylan Duffy,H,,Goal
+16,2026-11-21,Chesterfield,Shrewsbury Town,66,4,1,Dilan Kumar Markanday,H,,Goal
+16,2026-11-21,Crawley Town,Fleetwood Town,5,1,0,Kai Jennings,H,,Goal
+16,2026-11-21,Crawley Town,Fleetwood Town,46,2,0,Oluwalopemiwa Aderoju,H,,Goal
+16,2026-11-21,Crawley Town,Fleetwood Town,79,2,1,Will Davies,A,,Goal
+16,2026-11-21,Northampton Town,Rochdale,11,1,0,Owen Dale,H,,Goal
+16,2026-11-21,Northampton Town,Rochdale,51,1,1,Edward Francis,A,,Goal
+16,2026-11-21,Northampton Town,Rochdale,53,1,2,Cian Hayes,A,,Goal
+16,2026-11-21,Northampton Town,Rochdale,65,2,2,Elliott List,H,,Goal
+16,2026-11-21,Northampton Town,Rochdale,74,3,2,Lee Evans,H,,Penalty - Scored
+16,2026-11-21,Oldham Athletic,Exeter City,38,1,0,Keenan Appiah-Forson,H,,Goal
+16,2026-11-21,Oldham Athletic,Exeter City,72,1,1,Donervon Daniels,A,,Own Goal
+16,2026-11-21,Tranmere Rovers,Colchester United,27,1,0,Tom Ince,H,,Goal
+16,2026-11-21,Tranmere Rovers,Colchester United,42,1,1,Sean Raggett,A,,Goal
+16,2026-11-21,Tranmere Rovers,Colchester United,90,2,1,Dylan Jones,H,,Goal
+8,2026-11-24,Port Vale,Northampton Town,50,0,1,Jon Guthrie,A,,Goal
+8,2026-11-24,Port Vale,Northampton Town,54,1,1,Max Watters,H,,Goal
+17,2026-11-28,Bristol Rovers,Tranmere Rovers,3,0,1,Tom Ince,A,,Goal
+17,2026-11-28,Bristol Rovers,Tranmere Rovers,6,0,2,Tom Ince,A,,Goal
+17,2026-11-28,Bristol Rovers,Tranmere Rovers,13,0,3,Dylan Jones,A,,Goal
+17,2026-11-28,Bristol Rovers,Tranmere Rovers,46,1,3,Fabrizio Cavegn,H,,Goal
+17,2026-11-28,Colchester United,York City,11,1,0,Harry Anderson,H,,Goal
+17,2026-11-28,Colchester United,York City,16,1,1,Harry Boyes,A,,Goal
+17,2026-11-28,Colchester United,York City,34,2,1,Oscar Thorn,H,,Goal
+17,2026-11-28,Crewe Alexandra,Grimsby Town,19,0,1,Reece Staunton,A,,Goal
+17,2026-11-28,Crewe Alexandra,Grimsby Town,43,0,2,Iwan Morgan,A,,Goal
+17,2026-11-28,Crewe Alexandra,Grimsby Town,48,1,2,Adrien Thibaut,H,,Goal
+17,2026-11-28,Crewe Alexandra,Grimsby Town,59,1,3,Iwan Morgan,A,,Goal
+17,2026-11-28,Crewe Alexandra,Grimsby Town,95,2,3,Charlie McNeill,H,,Goal
+17,2026-11-28,Fleetwood Town,Accrington Stanley,45,0,1,Devon Matthews,A,,Goal
+17,2026-11-28,Fleetwood Town,Accrington Stanley,79,1,1,Crispin Mclean,H,,Penalty - Scored
+17,2026-11-28,Port Vale,Newport County,48,1,0,Max Watters,H,,Goal
+17,2026-11-28,Port Vale,Newport County,58,1,1,Yahya Bamba,A,,Penalty - Scored
+17,2026-11-28,Port Vale,Newport County,67,2,1,Max Watters,H,,Goal
+17,2026-11-28,Port Vale,Newport County,73,3,1,Oliver Lynch,H,,Goal
+17,2026-11-28,Port Vale,Newport County,81,3,2,Kion Etete,A,,Goal
+17,2026-11-28,Rochdale,Barnet,18,0,1,Jack Reagan Maskell,A,,Goal
+17,2026-11-28,Rochdale,Barnet,31,1,1,Dajaune Brown,H,,Goal
+17,2026-11-28,Rochdale,Barnet,61,2,1,Jamie Paterson,H,,Goal
+17,2026-11-28,Rotherham United,Oldham Athletic,41,1,0,Paul Mullin,H,,Penalty - Scored
+17,2026-11-28,Rotherham United,Oldham Athletic,43,2,0,Paul Mullin,H,,Goal
+17,2026-11-28,Rotherham United,Oldham Athletic,48,3,0,Joshua Austerfield,H,,Goal
+17,2026-11-28,Rotherham United,Oldham Athletic,53,4,0,Kian Spence,H,,Goal
+17,2026-11-28,Rotherham United,Oldham Athletic,57,5,0,Aaron Nemane,H,,Goal
+17,2026-11-28,Salford City,Gillingham,9,0,1,Tom Eaves,A,,Goal
+17,2026-11-28,Salford City,Gillingham,72,1,1,Macaulay Langstaff,H,,Goal
+17,2026-11-28,Salford City,Gillingham,82,1,2,James Brophy,A,,Goal
+17,2026-11-28,Shrewsbury Town,Cheltenham Town,40,0,1,Jonathan Tomkinson,A,,Goal
+17,2026-11-28,Shrewsbury Town,Cheltenham Town,49,0,2,Kirsten Otchere,A,,Goal
+17,2026-11-28,Shrewsbury Town,Cheltenham Town,75,0,3,Andreas Weimann,A,,Goal
+17,2026-11-28,Shrewsbury Town,Cheltenham Town,92,1,3,Kian McMahon-Brown,H,,Goal
+17,2026-11-28,Swindon Town,Chesterfield,7,0,1,Kyle McFadzean,A,,Goal
+17,2026-11-28,Swindon Town,Chesterfield,93,0,2,Joel Randall,A,,Goal
+17,2026-11-28,Walsall,Northampton Town,8,1,0,Reece Smith,H,,Goal
+17,2026-11-28,Walsall,Northampton Town,45,2,0,Andrew Dallas,H,,Goal
+17,2026-11-28,Walsall,Northampton Town,59,3,0,Aaron Pressley,H,,Goal
+18,2026-12-01,Accrington Stanley,Crewe Alexandra,24,0,1,Charlie McNeill,A,,Goal
+18,2026-12-01,Accrington Stanley,Crewe Alexandra,85,0,2,Adrien Thibaut,A,,Goal
+18,2026-12-01,Barnet,Rotherham United,42,1,0,Charlie Lakin,H,,Goal
+18,2026-12-01,Barnet,Rotherham United,56,2,0,Jack Reagan Maskell,H,,Goal
+18,2026-12-01,Barnet,Rotherham United,92,3,0,Michael Williams,H,,Goal
+18,2026-12-01,Cheltenham Town,Rochdale,20,0,1,Harvey Gilmour,A,,Goal
+18,2026-12-01,Cheltenham Town,Rochdale,38,0,2,Luke Hannant,A,,Penalty - Scored
+18,2026-12-01,Cheltenham Town,Rochdale,50,1,2,Jake Evans,H,,Goal
+18,2026-12-01,Chesterfield,Exeter City,57,1,0,Liam Mandeville,H,,Goal
+18,2026-12-01,Crawley Town,Port Vale,38,0,1,Jaheim Headley,A,,Goal
+18,2026-12-01,Crawley Town,Port Vale,55,0,2,Kyle Dempsey,A,,Goal
+18,2026-12-01,Crawley Town,Port Vale,68,0,3,Oliver Lynch,A,,Goal
+18,2026-12-01,Gillingham,Swindon Town,87,1,0,Logan Dobbs,H,,Goal
+18,2026-12-01,Grimsby Town,Colchester United,12,0,1,Ellis Iandolo,A,,Goal
+18,2026-12-01,Grimsby Town,Colchester United,82,1,1,Josh Andrews,H,,Goal
+18,2026-12-01,Grimsby Town,Colchester United,90,2,1,Charles Vernam,H,,Goal
+18,2026-12-01,Newport County,Walsall,24,1,0,Yahya Bamba,H,,Penalty - Scored
+18,2026-12-01,Newport County,Walsall,43,2,0,Michael Adu-Poku,H,,Goal
+18,2026-12-01,Newport County,Walsall,62,2,1,Charlie Crew,A,,Goal
+18,2026-12-01,Newport County,Walsall,70,2,2,Andrew Dallas,A,,Goal
+18,2026-12-01,Northampton Town,Fleetwood Town,52,0,1,Rhys Bennett,A,,Goal
+18,2026-12-01,York City,Shrewsbury Town,9,1,0,Ollie Pearce,H,,Penalty - Scored
+18,2026-12-01,York City,Shrewsbury Town,43,2,0,Josh Stones,H,,Goal
+18,2026-12-01,York City,Shrewsbury Town,67,3,0,Jay Turner-Cook,H,,Own Goal
+18,2026-12-01,York City,Shrewsbury Town,81,3,1,Isaac Fletcher,A,,Goal
+18,2026-12-01,York City,Shrewsbury Town,89,4,1,Ryan Fallowfield,H,,Goal
+18,2026-12-05,Tranmere Rovers,Salford City,29,1,0,Bobby Faulkner,H,,Goal
+18,2026-12-05,Tranmere Rovers,Salford City,47,2,0,David Kamara,H,,Goal
+18,2026-12-05,Tranmere Rovers,Salford City,66,2,1,Kallum Cesay,A,,Goal
+9,2026-12-05,Walsall,Crawley Town,40,0,1,Dion Pereira,A,,Goal
+9,2026-12-05,Walsall,Crawley Town,69,0,2,Kai Jennings,A,,Goal
+19,2026-12-12,Chesterfield,Grimsby Town,88,1,0,Dilan Kumar Markanday,H,,Goal
+19,2026-12-12,Tranmere Rovers,York City,61,1,0,Will Vaulks,H,,Goal
+19,2026-12-12,Tranmere Rovers,York City,81,2,0,Charlie Whitaker,H,,Goal
+19,2026-12-12,Tranmere Rovers,York City,85,3,0,Dylan Jones,H,,Goal
+19,2026-12-12,Tranmere Rovers,York City,93,3,1,Oliver Banks,A,,Goal
+19,2026-12-12,Barnet,Northampton Town,80,1,0,Damola Ajayi,H,,Goal
+19,2026-12-12,Bristol Rovers,Accrington Stanley,10,0,1,Charlie Caton,A,,Goal
+19,2026-12-12,Bristol Rovers,Accrington Stanley,63,0,2,Josh Woods,A,,Goal
+19,2026-12-12,Cheltenham Town,Crewe Alexandra,13,1,0,Ryan Broom,H,,Goal
+19,2026-12-12,Cheltenham Town,Crewe Alexandra,36,1,1,Joe White,A,,Goal
+19,2026-12-12,Cheltenham Town,Crewe Alexandra,57,2,1,Jake Evans,H,,Penalty - Scored
+19,2026-12-12,Cheltenham Town,Crewe Alexandra,66,2,2,Jack Lankester,A,,Goal
+19,2026-12-12,Cheltenham Town,Crewe Alexandra,70,3,2,Jake Evans,H,,Goal
+19,2026-12-12,Cheltenham Town,Crewe Alexandra,97,4,2,George Miller,H,,Goal
+19,2026-12-12,Crawley Town,Newport County,2,0,1,Kyle Cameron,A,,Goal
+19,2026-12-12,Crawley Town,Newport County,55,1,1,Danilo Orsi-Dadomo,H,,Goal
+19,2026-12-12,Crawley Town,Newport County,83,2,1,Oluwalopemiwa Aderoju,H,,Goal
+19,2026-12-12,Crawley Town,Newport County,86,2,2,James Crole,A,,Goal
+19,2026-12-12,Exeter City,Rochdale,36,1,0,Edward James,H,,Goal
+19,2026-12-12,Exeter City,Rochdale,42,2,0,George Birch,H,,Goal
+19,2026-12-12,Exeter City,Rochdale,53,3,0,Josh Gordon,H,,Goal
+19,2026-12-12,Exeter City,Rochdale,58,3,1,Dajaune Brown,A,,Goal
+19,2026-12-12,Exeter City,Rochdale,91,3,2,Edward Francis,A,,Goal
+19,2026-12-12,Fleetwood Town,Swindon Town,5,1,0,Rhys Bennett,H,,Goal
+19,2026-12-12,Fleetwood Town,Swindon Town,83,2,0,Ronan Coughlan,H,,Goal
+19,2026-12-12,Oldham Athletic,Gillingham,25,1,0,Mike Fondop-Talom,H,,Goal
+19,2026-12-12,Oldham Athletic,Gillingham,60,2,0,Gus Scott-Morriss,H,,Goal
+19,2026-12-12,Oldham Athletic,Gillingham,81,2,1,Will Goodwin,A,,Goal
+19,2026-12-12,Oldham Athletic,Gillingham,85,3,1,Thomas Hill,H,,Goal
+19,2026-12-12,Rotherham United,Walsall,35,0,1,Andrew Dallas,A,,Goal
+19,2026-12-12,Rotherham United,Walsall,94,0,2,Aaron Pressley,A,,Goal
+19,2026-12-12,Salford City,Colchester United,76,1,0,Brendan Sarpong-Wiredu,H,,Goal
+19,2026-12-12,Shrewsbury Town,Port Vale,68,0,1,George Byers,A,,Goal
+19,2026-12-12,Shrewsbury Town,Port Vale,76,0,2,George Hall,A,,Goal
+19,2026-12-12,Shrewsbury Town,Port Vale,86,1,2,Michael Golding,H,,Goal
+19,2026-12-12,Shrewsbury Town,Port Vale,93,2,2,Joseph Gbode,H,,Goal
+19,2026-12-12,Shrewsbury Town,Port Vale,96,2,3,Keyrol Figueroa,A,,Goal
+9,2026-12-15,Colchester United,Port Vale,12,1,0,Kien Connolly,H,,Goal
+9,2026-12-15,Colchester United,Port Vale,14,2,0,Jack Payne,H,,Goal
+9,2026-12-15,Colchester United,Port Vale,88,2,1,Maleace Asamoah,A,,Goal
+20,2026-12-17,Crewe Alexandra,Salford City,38,0,1,Will Aimson,A,,Goal
+20,2026-12-17,Crewe Alexandra,Salford City,92,1,1,Jack Lankester,H,,Penalty - Scored
+20,2026-12-19,Northampton Town,Exeter City,3,1,0,Owen Dale,H,,Goal
+20,2026-12-19,Northampton Town,Exeter City,17,1,1,Charlie Cummins,A,,Goal
+20,2026-12-19,Northampton Town,Exeter City,34,1,2,Luca Woodhouse,A,,Goal
+20,2026-12-19,Northampton Town,Exeter City,55,2,2,Jon Guthrie,H,,Goal
+20,2026-12-19,Accrington Stanley,Chesterfield,15,1,0,Charlie Caton,H,,Goal
+20,2026-12-19,Accrington Stanley,Chesterfield,44,2,0,Ronan Darcy,H,,Goal
+20,2026-12-19,Accrington Stanley,Chesterfield,65,2,1,Dilan Kumar Markanday,A,,Goal
+20,2026-12-19,Accrington Stanley,Chesterfield,75,3,1,Farrend Rawson,H,,Goal
+20,2026-12-19,Gillingham,Cheltenham Town,85,1,0,Jack Daley,H,,Goal
+20,2026-12-19,Grimsby Town,Barnet,21,1,0,Adam Senior,H,,Own Goal
+20,2026-12-19,Grimsby Town,Barnet,67,1,1,Charlie Lakin,A,,Goal
+20,2026-12-19,Port Vale,Rotherham United,32,1,0,Jaheim Headley,H,,Goal
+20,2026-12-19,Port Vale,Rotherham United,36,2,0,Jordan Lawrence-Gabriel,H,,Goal
+20,2026-12-19,Port Vale,Rotherham United,55,2,1,Kian Spence,A,,Goal
+20,2026-12-19,Port Vale,Rotherham United,76,3,1,Kyle Dempsey,H,,Goal
+20,2026-12-19,Rochdale,Bristol Rovers,65,1,0,Dajaune Brown,H,,Goal
+20,2026-12-19,Swindon Town,Tranmere Rovers,46,1,0,Anthony Munda,H,,Goal
+20,2026-12-19,Swindon Town,Tranmere Rovers,76,1,1,Sam Finley,A,,Goal
+20,2026-12-19,Walsall,Shrewsbury Town,56,1,0,Reece Smith,H,,Goal
+20,2026-12-19,Walsall,Shrewsbury Town,86,1,1,Lino Sousa,A,,Goal
+20,2026-12-19,Walsall,Shrewsbury Town,97,1,2,Joseph Gbode,A,,Goal
+20,2026-12-19,York City,Crawley Town,14,1,0,Harry Boyes,H,,Goal
+20,2026-12-19,York City,Crawley Town,28,2,0,Ollie Pearce,H,,Goal
+20,2026-12-19,York City,Crawley Town,50,3,0,Ollie Pearce,H,,Penalty - Scored
+20,2026-12-19,York City,Crawley Town,71,3,1,Jude Arthurs,A,,Goal
+20,2026-12-19,York City,Crawley Town,89,4,1,Ryan Fallowfield,H,,Goal

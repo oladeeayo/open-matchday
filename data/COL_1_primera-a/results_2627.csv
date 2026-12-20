@@ -1,421 +1,421 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-01-16,00:20,Deportivo Pereira,Llaneros FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-01-17,00:20,Atlético Nacional,Boyacá Chicó FC,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-01-17,02:30,Fortaleza CEIF,Alianza FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-01-17,22:10,América de Cali,Internacional de Bogotá,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-01-18,00:20,Atlético Junior,Deportes Tolima,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-01-18,02:30,Atlético Bucaramanga,Millonarios,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-01-18,20:00,Deportivo Pasto,Independiente Medellín,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-01-18,22:10,Jaguares de Córdoba,Deportivo Cali,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-19,02:30,Independiente Santa Fe,Águilas Doradas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-19,22:00,Cúcuta Deportivo,Once Caldas,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-23,00:20,Internacional de Bogotá,Cúcuta Deportivo,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-24,00:20,Deportivo Cali,Independiente Medellín,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-24,02:30,Deportes Tolima,Alianza FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-24,20:00,Deportivo Pereira,Fortaleza CEIF,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-24,22:10,Llaneros FC,Atlético Bucaramanga,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-25,00:10,Millonarios,Atlético Junior,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-25,02:30,Boyacá Chicó FC,América de Cali,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-01-25,22:00,Águilas Doradas,Deportivo Pasto,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-26,02:20,Once Caldas,Independiente Santa Fe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-27,00:20,Fortaleza CEIF,Llaneros FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-27,22:00,Cúcuta Deportivo,Atlético Bucaramanga,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-28,00:30,Independiente Santa Fe,Deportivo Pereira,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-28,02:30,Independiente Medellín,Deportes Tolima,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-28,22:10,Alianza FC,Boyacá Chicó FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-29,00:10,Jaguares de Córdoba,Internacional de Bogotá,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-29,02:30,Deportivo Pasto,Millonarios,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-29,22:00,Águilas Doradas,Deportivo Cali,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-30,02:20,América de Cali,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-31,00:10,Boyacá Chicó FC,Independiente Santa Fe,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-01-31,22:00,Cúcuta Deportivo,Fortaleza CEIF,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-01,00:10,Once Caldas,Jaguares de Córdoba,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-01,20:00,Atlético Bucaramanga,Alianza FC,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-01,22:10,Deportivo Cali,Deportivo Pasto,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-02,00:20,Internacional de Bogotá,Deportes Tolima,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-02,02:30,Llaneros FC,Águilas Doradas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-02,21:00,Millonarios,Independiente Medellín,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-03,02:30,Deportivo Pereira,Atlético Junior,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-05,02:00,Atlético Nacional,América de Cali,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-06,00:20,Deportivo Pasto,Atlético Bucaramanga,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-07,00:20,Fortaleza CEIF,Independiente Santa Fe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-07,02:30,Independiente Medellín,Internacional de Bogotá,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-07,20:00,Águilas Doradas,Cúcuta Deportivo,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-07,22:10,Deportes Tolima,Llaneros FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-08,00:20,Deportivo Cali,Millonarios,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-08,02:30,Atlético Junior,Boyacá Chicó FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-08,22:10,Alianza FC,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-09,02:30,Jaguares de Córdoba,Deportivo Pereira,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-10,00:20,Llaneros FC,Deportivo Pasto,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-10,22:00,Cúcuta Deportivo,Independiente Medellín,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-11,00:30,Millonarios,Águilas Doradas,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-11,02:30,Atlético Bucaramanga,Deportes Tolima,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-12,00:20,Once Caldas,Atlético Junior,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-12,02:30,Internacional de Bogotá,Deportivo Cali,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-12,22:10,Boyacá Chicó FC,Jaguares de Córdoba,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-13,02:30,Atlético Nacional,Fortaleza CEIF,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-14,00:30,Independiente Medellín,Deportivo Pereira,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-14,02:00,América de Cali,Independiente Santa Fe,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-14,22:30,Millonarios,Llaneros FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-15,00:30,Deportivo Cali,Atlético Nacional,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-15,02:30,Deportivo Pasto,Internacional de Bogotá,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-02-15,22:20,Deportes Tolima,Once Caldas,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-16,02:30,Fortaleza CEIF,Boyacá Chicó FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-17,00:00,Jaguares de Córdoba,Independiente Santa Fe,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-17,22:00,Alianza FC,Cúcuta Deportivo,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-19,01:30,Atlético Junior,América de Cali,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-20,00:20,Llaneros FC,Independiente Medellín,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-21,00:20,Atlético Nacional,Alianza FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-21,02:30,Deportivo Pereira,Deportivo Pasto,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-21,20:00,Once Caldas,Fortaleza CEIF,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-21,22:10,Atlético Bucaramanga,Deportivo Cali,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-22,00:10,Boyacá Chicó FC,Águilas Doradas,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-22,02:30,Internacional de Bogotá,Millonarios,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-02-22,22:00,Independiente Santa Fe,Atlético Junior,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-02-23,02:30,América de Cali,Jaguares de Córdoba,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-02-23,22:00,Cúcuta Deportivo,Deportes Tolima,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-02-26,01:00,Independiente Santa Fe,Atlético Nacional,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-02-27,01:30,Millonarios,Deportivo Pereira,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-02-28,00:20,Jaguares de Córdoba,Atlético Junior,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-02-28,02:30,Once Caldas,Boyacá Chicó FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-02-28,22:10,Alianza FC,América de Cali,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-01,00:10,Deportivo Cali,Fortaleza CEIF,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-01,02:30,Independiente Medellín,Atlético Bucaramanga,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-01,20:00,Deportivo Pasto,Cúcuta Deportivo,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-01,22:00,Águilas Doradas,Internacional de Bogotá,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-02,02:30,Deportes Tolima,Atlético Nacional,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-05,00:10,Llaneros FC,Internacional de Bogotá,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-05,02:00,Fortaleza CEIF,Jaguares de Córdoba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-06,02:20,Atlético Junior,Alianza FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-07,02:30,Deportivo Cali,Once Caldas,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-07,22:00,Águilas Doradas,Atlético Nacional,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-09,00:20,Millonarios,Cúcuta Deportivo,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-09,22:00,Llaneros FC,Jaguares de Córdoba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-10,00:20,Atlético Bucaramanga,Deportivo Pereira,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-10,02:30,Deportivo Pasto,América de Cali,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-11,02:30,Atlético Junior,Atlético Nacional,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-13,00:20,Once Caldas,Deportivo Pasto,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-14,00:20,Boyacá Chicó FC,Millonarios,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-14,02:30,Atlético Nacional,Llaneros FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-14,20:00,Internacional de Bogotá,Atlético Bucaramanga,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-14,22:10,Cúcuta Deportivo,Deportivo Cali,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-15,00:20,Jaguares de Córdoba,Independiente Medellín,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-15,02:30,Independiente Santa Fe,Alianza FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-15,21:30,Deportivo Pereira,Águilas Doradas,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-03-15,22:10,América de Cali,Deportes Tolima,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-16,02:30,Atlético Junior,Fortaleza CEIF,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-17,22:10,Llaneros FC,Cúcuta Deportivo,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-18,00:20,Internacional de Bogotá,Deportivo Pereira,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-18,02:30,Millonarios,Atlético Nacional,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-18,22:10,Deportivo Pasto,Boyacá Chicó FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-19,00:20,Deportes Tolima,Fortaleza CEIF,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-19,01:30,Atlético Bucaramanga,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-19,02:30,Deportivo Cali,Independiente Santa Fe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-19,22:10,Alianza FC,Jaguares de Córdoba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-20,02:30,Independiente Medellín,Atlético Junior,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-20,22:00,Águilas Doradas,América de Cali,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-21,00:20,Once Caldas,Millonarios,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-22,02:30,Atlético Nacional,Internacional de Bogotá,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-03-22,22:00,Alianza FC,Deportivo Cali,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-23,00:20,Jaguares de Córdoba,Águilas Doradas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-23,20:00,Boyacá Chicó FC,Deportes Tolima,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-23,22:10,Independiente Santa Fe,Independiente Medellín,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-24,00:00,Atlético Junior,Atlético Bucaramanga,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-24,21:30,Deportivo Pereira,Cúcuta Deportivo,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-25,02:00,Fortaleza CEIF,Deportivo Pasto,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-26,02:00,América de Cali,Llaneros FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-27,22:00,Águilas Doradas,Alianza FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-28,00:10,Deportes Tolima,Jaguares de Córdoba,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-28,02:10,Atlético Bucaramanga,Independiente Santa Fe,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-28,22:00,Cúcuta Deportivo,Boyacá Chicó FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-29,00:20,Deportivo Pasto,Atlético Nacional,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-29,02:20,Deportivo Cali,Deportivo Pereira,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-03-29,22:10,Internacional de Bogotá,Atlético Junior,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-03-30,00:10,Independiente Medellín,América de Cali,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-03-30,16:00,Llaneros FC,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-03-31,02:20,Millonarios,Fortaleza CEIF,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-01,00:30,Independiente Santa Fe,Llaneros FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-01,02:00,Deportes Tolima,Águilas Doradas,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-01,22:10,Alianza FC,Deportivo Pasto,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-02,00:20,Jaguares de Córdoba,Millonarios,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-02,02:30,Atlético Nacional,Cúcuta Deportivo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-02,20:00,Boyacá Chicó FC,Deportivo Pereira,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-02,22:10,América de Cali,Atlético Bucaramanga,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-03,00:20,Fortaleza CEIF,Internacional de Bogotá,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-03,02:30,Once Caldas,Independiente Medellín,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-04,02:30,Atlético Junior,Deportivo Cali,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-05,01:30,Deportes Tolima,Independiente Santa Fe,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-05,22:00,Cúcuta Deportivo,América de Cali,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-06,21:30,Deportivo Pereira,Alianza FC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-07,02:10,Atlético Nacional,Jaguares de Córdoba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-07,22:00,Águilas Doradas,Atlético Bucaramanga,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-10,21:30,Deportivo Pereira,Once Caldas,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-11,02:05,Deportivo Pasto,Deportes Tolima,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-11,22:00,Águilas Doradas,Atlético Junior,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-12,00:20,Atlético Bucaramanga,Boyacá Chicó FC,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-12,02:20,Independiente Medellín,Atlético Nacional,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-12,20:00,Millonarios,Independiente Santa Fe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-12,22:10,Deportivo Cali,Llaneros FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-13,02:30,Internacional de Bogotá,Alianza FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-17,22:00,Boyacá Chicó FC,Deportivo Cali,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-17,22:00,Jaguares de Córdoba,Deportivo Pasto,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-18,00:10,Deportes Tolima,Deportivo Pereira,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-19,00:20,Atlético Junior,Llaneros FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-19,02:30,Fortaleza CEIF,Águilas Doradas,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-19,20:00,Independiente Santa Fe,Cúcuta Deportivo,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-04-19,22:10,Alianza FC,Independiente Medellín,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-20,00:20,Once Caldas,Internacional de Bogotá,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-20,02:30,América de Cali,Millonarios,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-21,02:30,Atlético Nacional,Atlético Bucaramanga,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-22,00:20,Independiente Medellín,Boyacá Chicó FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-23,00:00,Deportivo Pasto,Independiente Santa Fe,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-23,02:30,Fortaleza CEIF,América de Cali,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-24,02:00,Millonarios,Deportes Tolima,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-24,22:00,Cúcuta Deportivo,Atlético Junior,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-25,00:10,Deportivo Cali,América de Cali,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-25,20:00,Atlético Bucaramanga,Jaguares de Córdoba,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-25,22:00,Deportivo Pereira,Atlético Nacional,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-26,00:10,Llaneros FC,Alianza FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-26,02:30,Independiente Medellín,Fortaleza CEIF,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-04-26,22:00,Águilas Doradas,Once Caldas,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-04-27,02:20,Internacional de Bogotá,Boyacá Chicó FC,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-01,00:00,Once Caldas,Atlético Nacional,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-02,20:00,Boyacá Chicó FC,Llaneros FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-02,22:00,Jaguares de Córdoba,Cúcuta Deportivo,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-03,21:30,Alianza FC,Millonarios,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-03,21:30,Deportes Tolima,Deportivo Cali,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-03,21:30,Fortaleza CEIF,Atlético Bucaramanga,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-03,21:30,Independiente Medellín,Águilas Doradas,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-03,21:30,Independiente Santa Fe,Internacional de Bogotá,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-03,23:45,América de Cali,Deportivo Pereira,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-03,23:45,Atlético Junior,Deportivo Pasto,4,3,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-09,00:10,Deportes Tolima,Deportivo Pasto,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-09,22:00,Internacional de Bogotá,Atlético Nacional,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-10,00:10,Once Caldas,Atlético Junior,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-10,02:20,América de Cali,Independiente Santa Fe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-05-12,00:20,Atlético Nacional,Internacional de Bogotá,7,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-05-13,00:00,Deportivo Pasto,Deportes Tolima,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-05-13,02:30,Independiente Santa Fe,América de Cali,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-05-14,02:15,Atlético Junior,Once Caldas,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-05-16,00:00,Deportes Tolima,Atlético Nacional,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-05-17,02:30,Independiente Santa Fe,Atlético Junior,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-05-23,00:00,Atlético Nacional,Deportes Tolima,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-05-24,02:30,Atlético Junior,Independiente Santa Fe,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-06-03,01:30,Atlético Junior,Atlético Nacional,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-06-08,23:00,Atlético Nacional,Atlético Junior,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-24,00:10,Llaneros FC,Deportivo Pereira,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-25,00:10,Millonarios,Atlético Bucaramanga,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-25,02:15,Deportivo Cali,Jaguares de Córdoba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-25,22:05,Independiente Medellín,Deportivo Pasto,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-26,00:10,Alianza FC,Fortaleza CEIF,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-26,02:15,Deportes Tolima,Atlético Junior,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-26,20:00,Internacional de Bogotá,América de Cali,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-26,22:05,Águilas Doradas,Independiente Santa Fe,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-27,02:15,Once Caldas,Cúcuta Deportivo,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-31,02:00,Atlético Bucaramanga,Llaneros FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-01,00:10,Independiente Medellín,Deportivo Cali,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-01,02:00,Fortaleza CEIF,Deportivo Pereira,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-01,20:00,Deportivo Pasto,Águilas Doradas,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-01,22:05,Alianza FC,Deportes Tolima,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-02,02:15,Atlético Junior,Millonarios,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-02,21:45,Jaguares de Córdoba,Atlético Nacional,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-02,23:45,América de Cali,Boyacá Chicó FC,7,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-03,02:00,Independiente Santa Fe,Once Caldas,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-04,00:15,Deportes Tolima,Independiente Medellín,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-04,02:00,Atlético Bucaramanga,Cúcuta Deportivo,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-04,22:10,Llaneros FC,Fortaleza CEIF,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-05,00:15,Internacional de Bogotá,Jaguares de Córdoba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-05,02:20,Millonarios,Deportivo Pasto,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-06,02:30,Once Caldas,América de Cali,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-08,00:25,Deportes Tolima,Internacional de Bogotá,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-08,20:00,Independiente Santa Fe,Boyacá Chicó FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-08,22:20,Fortaleza CEIF,Cúcuta Deportivo,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-09,00:10,Jaguares de Córdoba,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-09,02:30,Deportivo Pasto,Deportivo Cali,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-09,22:05,Alianza FC,Atlético Bucaramanga,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-10,02:15,América de Cali,Atlético Nacional,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-19,00:00,Cúcuta Deportivo,Internacional de Bogotá,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-19,22:00,Águilas Doradas,Llaneros FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-21,22:05,Jaguares de Córdoba,Boyacá Chicó FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-22,00:10,Independiente Santa Fe,América de Cali,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-22,01:30,Alianza FC,Deportivo Pereira,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-22,21:30,Águilas Doradas,Millonarios,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-22,22:05,Deportes Tolima,Atlético Bucaramanga,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-23,00:10,Deportivo Cali,Internacional de Bogotá,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-23,02:15,Independiente Medellín,Cúcuta Deportivo,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-23,20:00,Fortaleza CEIF,Atlético Nacional,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-23,22:05,Deportivo Pasto,Llaneros FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-24,02:15,Atlético Junior,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-26,00:20,América de Cali,Atlético Junior,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-26,02:00,Cúcuta Deportivo,Alianza FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-26,22:00,Boyacá Chicó FC,Fortaleza CEIF,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-27,00:10,Llaneros FC,Millonarios,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-27,02:30,Atlético Nacional,Deportivo Cali,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-28,02:15,Internacional de Bogotá,Deportivo Pasto,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-29,00:30,Atlético Junior,Independiente Santa Fe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-29,22:25,Jaguares de Córdoba,América de Cali,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-30,00:15,Millonarios,Internacional de Bogotá,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-30,02:30,Alianza FC,Atlético Nacional,1,5,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-30,20:00,Águilas Doradas,Boyacá Chicó FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-30,22:10,Independiente Medellín,Llaneros FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-31,00:00,Deportivo Pasto,Deportivo Pereira,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-31,02:20,Deportivo Cali,Atlético Bucaramanga,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-01,02:05,Deportes Tolima,Cúcuta Deportivo,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-02,02:00,Fortaleza CEIF,Once Caldas,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-03,02:25,Independiente Santa Fe,Millonarios,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-03,22:00,América de Cali,Alianza FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-04,02:00,Deportivo Pereira,Independiente Medellín,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-05,00:10,Cúcuta Deportivo,Deportivo Pasto,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-05,00:25,Independiente Santa Fe,Fortaleza CEIF,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-05,22:00,Boyacá Chicó FC,Once Caldas,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-06,00:10,Deportivo Pereira,Millonarios,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-06,02:30,Atlético Junior,Jaguares de Córdoba,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-06,22:00,Internacional de Bogotá,Águilas Doradas,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-07,00:00,Llaneros FC,Deportes Tolima,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-11,00:15,Jaguares de Córdoba,Fortaleza CEIF,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-11,02:00,Millonarios,Deportivo Cali,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-12,00:10,Boyacá Chicó FC,Independiente Medellín,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-12,02:30,Independiente Santa Fe,Deportes Tolima,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-12,22:05,Internacional de Bogotá,Llaneros FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-13,00:10,Once Caldas,Deportivo Cali,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-13,02:20,Alianza FC,Atlético Junior,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-13,20:00,Deportivo Pereira,Atlético Bucaramanga,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-13,22:05,Atlético Nacional,Águilas Doradas,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-14,02:15,Cúcuta Deportivo,Millonarios,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-15,02:00,América de Cali,Deportivo Pasto,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-16,00:15,Once Caldas,Deportes Tolima,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-16,01:30,Boyacá Chicó FC,Alianza FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-17,02:20,Internacional de Bogotá,Atlético Nacional,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-18,01:00,Atlético Bucaramanga,Independiente Medellín,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-18,22:00,Águilas Doradas,Deportivo Pereira,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-19,00:10,Deportivo Cali,Cúcuta Deportivo,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-19,20:00,Millonarios,Boyacá Chicó FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-19,22:05,Alianza FC,Independiente Santa Fe,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-20,00:10,Deportes Tolima,América de Cali,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-20,02:15,Deportivo Pasto,Once Caldas,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-20,20:00,Fortaleza CEIF,Atlético Junior,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-20,22:05,Atlético Bucaramanga,Internacional de Bogotá,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-21,02:15,Llaneros FC,Atlético Nacional,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-22,00:00,Independiente Medellín,Jaguares de Córdoba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-23,02:00,Independiente Santa Fe,Deportivo Cali,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-24,01:30,América de Cali,Águilas Doradas,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-25,00:10,Boyacá Chicó FC,Deportivo Pasto,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-25,01:30,Atlético Nacional,Millonarios,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-26,00:15,Cúcuta Deportivo,Llaneros FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-26,02:15,Once Caldas,Atlético Bucaramanga,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-26,22:00,Deportivo Pereira,Internacional de Bogotá,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-27,00:05,Fortaleza CEIF,Deportes Tolima,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-27,02:20,Atlético Junior,Independiente Medellín,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-27,22:00,Jaguares de Córdoba,Alianza FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-28,02:10,Deportivo Cali,Águilas Doradas,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-29,21:30,Deportivo Pereira,Independiente Santa Fe,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-30,02:05,Independiente Medellín,Millonarios,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-01,02:00,Atlético Nacional,Atlético Junior,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-03,02:30,Deportivo Cali,Alianza FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-03,20:00,Águilas Doradas,Jaguares de Córdoba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-03,22:05,Deportes Tolima,Boyacá Chicó FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-04,00:10,Atlético Bucaramanga,Atlético Junior,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-04,20:00,Deportivo Pasto,Fortaleza CEIF,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-04,22:05,Cúcuta Deportivo,Deportivo Pereira,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-04,22:05,Internacional de Bogotá,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-05,02:15,Llaneros FC,América de Cali,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-06,01:00,Independiente Medellín,Independiente Santa Fe,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-08,00:05,Atlético Nacional,Deportes Tolima,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-09,00:00,Alianza FC,Águilas Doradas,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-09,02:10,Fortaleza CEIF,Millonarios,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-10,00:10,Atlético Junior,Internacional de Bogotá,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-10,02:10,Once Caldas,Llaneros FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-10,21:30,Deportivo Pereira,Deportivo Cali,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-11,00:10,Boyacá Chicó FC,Cúcuta Deportivo,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-11,22:05,Jaguares de Córdoba,Deportes Tolima,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-12,02:15,América de Cali,Independiente Medellín,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-13,00:30,Atlético Bucaramanga,Águilas Doradas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-14,22:30,Atlético Junior,Deportivo Pereira,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-17,00:00,Millonarios,Jaguares de Córdoba,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-17,21:00,Boyacá Chicó FC,Atlético Nacional,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-18,00:05,Llaneros FC,Independiente Santa Fe,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-18,02:10,Independiente Medellín,Once Caldas,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-18,20:00,Águilas Doradas,Deportes Tolima,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-18,22:00,Atlético Bucaramanga,América de Cali,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-19,02:10,Deportivo Cali,Atlético Junior,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-20,00:15,Internacional de Bogotá,Fortaleza CEIF,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-20,00:30,Cúcuta Deportivo,Atlético Nacional,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-20,02:05,Deportivo Pasto,Alianza FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-20,22:30,Deportivo Pereira,Boyacá Chicó FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-21,00:15,Llaneros FC,Deportivo Cali,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-21,02:30,Millonarios,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-22,02:20,Independiente Santa Fe,Jaguares de Córdoba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-23,00:00,Boyacá Chicó FC,Atlético Bucaramanga,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-23,02:00,Atlético Nacional,Deportivo Pasto,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-24,00:05,América de Cali,Cúcuta Deportivo,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-24,02:10,Atlético Junior,Águilas Doradas,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-25,00:10,Atlético Nacional,Independiente Medellín,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-25,02:15,Once Caldas,Deportivo Pereira,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-25,20:00,Fortaleza CEIF,Deportivo Cali,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-25,22:05,Alianza FC,Internacional de Bogotá,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-26,00:00,Jaguares de Córdoba,Llaneros FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-26,02:15,Deportes Tolima,Deportivo Pasto,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-27,00:00,Cúcuta Deportivo,Águilas Doradas,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-27,02:05,Independiente Santa Fe,Atlético Bucaramanga,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-28,00:00,Once Caldas,Alianza FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-28,02:05,Boyacá Chicó FC,Atlético Junior,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-29,00:30,América de Cali,Fortaleza CEIF,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-29,02:05,Internacional de Bogotá,Independiente Medellín,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-30,02:30,Atlético Nacional,Independiente Santa Fe,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-30,22:00,Deportivo Pereira,Jaguares de Córdoba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-31,00:00,Llaneros FC,Atlético Junior,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-31,02:05,Atlético Bucaramanga,Deportivo Pasto,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-11-01,00:10,Independiente Medellín,Alianza FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-11-01,22:05,Deportivo Cali,Boyacá Chicó FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-02,22:05,Águilas Doradas,Fortaleza CEIF,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-03,00:20,Deportivo Pasto,Jaguares de Córdoba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-03,02:15,Atlético Bucaramanga,Atlético Nacional,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-03,21:30,Deportivo Pereira,Deportes Tolima,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-04,00:30,Cúcuta Deportivo,Independiente Santa Fe,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-05,02:30,Millonarios,América de Cali,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-06,00:00,Boyacá Chicó FC,Internacional de Bogotá,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-07,00:10,Atlético Nacional,Deportivo Pereira,4,3,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-07,02:00,Fortaleza CEIF,Independiente Medellín,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-07,22:05,Once Caldas,Águilas Doradas,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-08,00:10,Deportes Tolima,Millonarios,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-08,20:00,Independiente Santa Fe,Deportivo Pasto,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-08,22:05,Jaguares de Córdoba,Atlético Bucaramanga,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-09,02:15,Alianza FC,Llaneros FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-09,02:45,América de Cali,Deportivo Cali,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-10,01:00,Atlético Junior,Cúcuta Deportivo,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-12,00:00,Deportivo Pasto,Atlético Junior,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-13,01:00,Llaneros FC,Boyacá Chicó FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,02:30,Internacional de Bogotá,Independiente Santa Fe,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,21:30,Atlético Bucaramanga,Fortaleza CEIF,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,21:30,Atlético Nacional,Once Caldas,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,21:30,Cúcuta Deportivo,Jaguares de Córdoba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,21:30,Deportivo Cali,Deportes Tolima,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,21:30,Deportivo Pereira,América de Cali,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,21:30,Millonarios,Alianza FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-14,21:30,Águilas Doradas,Independiente Medellín,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-39,2026-11-20,00:35,Atlético Bucaramanga,América de Cali,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-39,2026-11-20,22:30,Independiente Medellín,Independiente Santa Fe,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-39,2026-11-21,02:40,Deportivo Cali,Millonarios,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-39,2026-11-22,02:15,Once Caldas,Atlético Nacional,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-24,00:20,Millonarios,Atlético Bucaramanga,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-25,00:20,Independiente Santa Fe,Once Caldas,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-25,02:30,América de Cali,Deportivo Cali,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-26,02:30,Atlético Nacional,Independiente Medellín,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-27,00:35,Deportivo Cali,Atlético Bucaramanga,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-28,02:40,Millonarios,América de Cali,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-29,00:30,Independiente Medellín,Once Caldas,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-29,01:30,Independiente Santa Fe,Atlético Nacional,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-12-01,00:20,Atlético Bucaramanga,Deportivo Cali,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-12-02,00:20,Once Caldas,Independiente Medellín,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-12-02,02:30,América de Cali,Millonarios,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-12-03,02:30,Atlético Nacional,Independiente Santa Fe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-12-06,00:30,Independiente Medellín,Atlético Nacional,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-12-06,01:00,Atlético Bucaramanga,Millonarios,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-12-06,01:00,Deportivo Cali,América de Cali,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-12-07,01:00,Once Caldas,Independiente Santa Fe,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-12-09,02:15,América de Cali,Atlético Bucaramanga,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-12-09,02:15,Millonarios,Deportivo Cali,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-12-10,01:30,Atlético Nacional,Once Caldas,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-12-10,01:30,Independiente Santa Fe,Independiente Medellín,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-12-13,00:30,Independiente Santa Fe,Atlético Bucaramanga,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-43,2026-12-17,01:30,Atlético Bucaramanga,Independiente Santa Fe,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+1,2026-01-16,00:20,Deportivo Pereira,Llaneros FC,0,2,A,,,,7,13,1,5,12,7,1,6,,,,,3,2,1,0,41.0,59.0,4,3,4,1,3,1,349,504,287,434,7,12,2,6,,,,,,,,,,,,,67,espn
+1,2026-01-17,00:20,Atlético Nacional,Boyacá Chicó FC,4,0,H,,,,25,11,10,2,15,8,7,2,,,,,3,2,0,0,59.8,40.2,8,3,5,2,2,6,451,306,405,254,23,9,7,3,,,,,,,,,,,,,"41,55,84",espn
+1,2026-01-17,02:30,Fortaleza CEIF,Alianza FC,1,0,H,,,,11,10,6,2,13,11,2,2,,,,,1,1,0,0,59.2,40.8,1,3,4,3,3,3,515,352,448,293,14,10,4,4,,,,,,,,,,,,,82,espn
+1,2026-01-17,22:10,América de Cali,Internacional de Bogotá,3,0,H,,,,11,9,5,3,19,16,1,3,,,,,3,2,1,0,56.7,43.3,6,3,2,0,3,2,516,389,464,335,3,10,1,3,,,,,,,,,,,,,"13,31,71",espn
+1,2026-01-18,00:20,Atlético Junior,Deportes Tolima,0,2,A,,,,21,8,3,5,11,13,12,1,,,,,3,3,1,2,67.0,33.0,7,1,2,1,3,3,531,268,449,207,22,5,6,1,,,,,,,,,,,,,"8,20",espn
+1,2026-01-18,02:30,Atlético Bucaramanga,Millonarios,2,1,H,,,,18,9,5,1,14,12,7,2,,,,,3,4,0,0,58.2,41.8,4,3,0,1,1,3,496,369,419,281,23,9,5,1,,,,,,,,,,,,,"41,60",espn
+1,2026-01-18,20:00,Deportivo Pasto,Independiente Medellín,1,0,H,,,,7,14,2,4,20,12,4,5,,,,,3,3,0,0,43.2,56.8,1,4,2,2,4,1,232,297,164,225,8,19,3,6,,,,,,,,,,,,,52,espn
+1,2026-01-18,22:10,Jaguares de Córdoba,Deportivo Cali,1,0,H,,,,6,9,2,2,17,15,7,1,,,,,3,3,0,0,44.5,55.5,2,2,1,1,2,1,333,421,253,356,15,15,3,3,,,,,,,,,,,,,70,espn
+2,2026-01-19,02:30,Independiente Santa Fe,Águilas Doradas,1,1,D,,,,19,6,8,2,8,14,5,1,,,,,2,2,0,0,63.3,36.7,6,0,0,0,0,7,496,293,437,220,27,9,5,3,,,,,,,,,,,,,"17,50",espn
+2,2026-01-19,22:00,Cúcuta Deportivo,Once Caldas,1,2,A,,,,6,17,4,10,17,12,2,13,,,,,3,4,1,0,35.6,64.4,0,3,4,3,8,3,263,462,215,418,6,25,1,6,,,,,,,,,,,,,"35,62,87",espn
+2,2026-01-23,00:20,Internacional de Bogotá,Cúcuta Deportivo,2,1,H,,,,16,4,5,1,10,11,8,2,,,,,5,1,0,0,53.5,46.5,4,0,0,1,0,3,398,361,328,297,26,9,7,2,,,,,,,,,,,,,"19,48,50",espn
+2,2026-01-24,00:20,Deportivo Cali,Independiente Medellín,3,1,H,,,,8,8,4,3,19,15,3,3,,,,,5,3,0,1,60.7,39.3,0,1,0,0,2,1,383,252,320,176,22,11,3,3,,,,,,,,,,,,,"37,63,74,82",espn
+2,2026-01-24,02:30,Deportes Tolima,Alianza FC,2,0,H,,,,15,6,5,1,7,12,6,2,,,,,2,2,0,0,61.0,39.0,2,0,1,0,1,2,599,384,529,314,13,8,6,1,,,,,,,,,,,,,"58,67",espn
+2,2026-01-24,20:00,Deportivo Pereira,Fortaleza CEIF,0,0,D,,,,10,9,3,1,8,12,4,5,,,,,1,4,0,0,37.9,62.1,1,1,5,0,1,3,307,515,245,449,12,18,5,1,,,,,,,,,,,,,,espn
+2,2026-01-24,22:10,Llaneros FC,Atlético Bucaramanga,1,1,D,,,,7,14,3,6,14,9,1,4,,,,,4,1,0,0,44.1,55.9,2,3,0,2,5,2,308,397,229,319,14,20,3,3,,,,,,,,,,,,,43,espn
+2,2026-01-25,00:10,Millonarios,Atlético Junior,1,2,A,,,,17,15,5,8,12,9,9,4,,,,,3,5,0,0,54.8,45.2,3,3,2,3,6,4,380,327,306,261,28,10,10,4,,,,,,,,,,,,,"27,38",espn
+2,2026-01-25,02:30,Boyacá Chicó FC,América de Cali,0,1,A,,,,14,8,3,4,20,20,5,1,,,,,4,3,0,0,48.6,51.4,1,0,3,1,3,3,355,389,288,305,23,5,7,0,,,,,,,,,,,,,30,espn
+2,2026-01-25,22:00,Águilas Doradas,Deportivo Pasto,1,2,A,,,,17,9,5,4,15,15,8,1,,,,,3,5,0,0,46.2,53.8,5,1,5,2,2,5,267,320,186,235,24,12,7,4,,,,,,,,,,,,,21,espn
+3,2026-01-26,02:20,Once Caldas,Independiente Santa Fe,1,1,D,,,,16,12,5,5,9,7,8,5,,,,,2,2,0,0,58.9,41.1,3,3,1,1,4,4,510,355,442,283,27,14,7,3,,,,,,,,,,,,,77,espn
+3,2026-01-27,00:20,Fortaleza CEIF,Llaneros FC,1,1,D,,,,23,5,7,1,10,10,11,2,,,,,3,3,0,1,68.4,31.6,4,1,0,2,0,6,431,202,364,139,32,10,10,4,,,,,,,,,,,,,"18,99",espn
+3,2026-01-27,22:00,Cúcuta Deportivo,Atlético Bucaramanga,2,2,D,,,,10,10,2,4,15,18,0,6,,,,,3,3,0,0,48.2,51.8,4,3,0,2,2,0,368,393,293,319,11,17,1,5,,,,,,,,,,,,,"29,36,71",espn
+3,2026-01-28,00:30,Independiente Santa Fe,Deportivo Pereira,2,2,D,,,,19,7,9,3,21,10,8,1,,,,,4,2,1,1,71.6,28.4,5,3,0,3,1,7,453,184,395,127,24,7,7,2,,,,,,,,,,,,,"41,67",espn
+3,2026-01-28,02:30,Independiente Medellín,Deportes Tolima,2,2,D,,,,24,5,6,3,11,11,6,2,,,,,1,0,0,2,68.4,31.6,5,0,2,0,1,4,476,223,405,148,20,3,7,0,,,,,,,,,,,,,"26,31",espn
+3,2026-01-28,22:10,Alianza FC,Boyacá Chicó FC,1,1,D,,,,14,5,4,3,16,15,3,0,,,,,2,4,1,0,70.3,29.7,6,1,1,2,2,3,525,231,434,151,26,2,10,0,,,,,,,,,,,,,"47,50",espn
+3,2026-01-29,00:10,Jaguares de Córdoba,Internacional de Bogotá,2,3,A,,,,11,16,5,8,13,14,6,3,,,,,2,3,0,0,69.0,31.0,3,3,2,3,5,3,520,235,431,171,23,8,5,2,,,,,,,,,,,,,"8,21,53,61",espn
+3,2026-01-29,02:30,Deportivo Pasto,Millonarios,2,1,H,,,,17,13,6,4,9,9,2,4,,,,,3,1,0,1,68.8,31.2,5,3,1,2,3,4,541,242,479,155,25,13,6,2,,,,,,,,,,,,,30,espn
+3,2026-01-29,22:00,Águilas Doradas,Deportivo Cali,2,1,H,,,,17,11,2,5,10,13,8,7,,,,,3,2,0,1,52.3,47.7,4,2,2,1,4,0,315,293,241,215,25,19,8,3,,,,,,,,,,,,,"51,63,96",espn
+3,2026-01-30,02:20,América de Cali,Once Caldas,1,1,D,,,,21,4,8,2,15,9,4,1,,,,,2,5,1,0,59.9,40.1,4,0,10,4,2,7,447,300,377,212,15,8,5,1,,,,,,,,,,,,,9,espn
+3,2026-01-31,00:10,Boyacá Chicó FC,Independiente Santa Fe,0,1,A,,,,7,17,3,3,17,16,4,9,,,,,4,3,0,0,55.9,44.1,3,4,3,1,2,3,421,319,361,253,14,22,2,11,,,,,,,,,,,,,,espn
+3,2026-01-31,22:00,Cúcuta Deportivo,Fortaleza CEIF,1,1,D,,,,3,22,2,5,6,9,2,6,,,,,2,1,1,0,39.9,60.1,0,8,2,2,4,1,288,425,216,355,8,29,2,7,,,,,,,,,,,,,"12,86",espn
+3,2026-02-01,00:10,Once Caldas,Jaguares de Córdoba,1,1,D,,,,27,7,11,2,15,5,16,1,,,,,5,5,0,0,69.8,30.2,5,1,1,0,1,11,487,215,402,145,28,8,5,4,,,,,,,,,,,,,16,espn
+3,2026-02-01,20:00,Atlético Bucaramanga,Alianza FC,5,0,H,,,,7,11,7,3,18,11,2,4,,,,,3,2,0,0,52.3,47.7,0,2,1,2,3,2,459,410,393,346,6,13,2,3,,,,,,,,,,,,,"34,36,39,68",espn
+3,2026-02-01,22:10,Deportivo Cali,Deportivo Pasto,3,0,H,,,,15,6,7,2,29,8,2,1,,,,,6,3,0,2,48.0,52.0,2,1,1,2,2,3,386,414,323,343,6,6,2,3,,,,,,,,,,,,,"13,28,75",espn
+4,2026-02-02,00:20,Internacional de Bogotá,Deportes Tolima,0,0,D,,,,17,6,7,3,9,8,6,3,,,,,3,1,0,1,63.9,36.1,2,2,3,2,3,7,514,294,452,221,21,7,5,1,,,,,,,,,,,,,,espn
+4,2026-02-02,02:30,Llaneros FC,Águilas Doradas,1,1,D,,,,13,11,4,4,4,10,6,5,,,,,0,3,1,0,38.1,61.9,3,4,0,5,3,3,295,480,231,404,11,16,5,6,,,,,,,,,,,,,31,espn
+4,2026-02-02,21:00,Millonarios,Independiente Medellín,0,0,D,,,,12,12,3,3,10,13,3,5,,,,,5,3,1,0,50.7,49.3,2,2,0,2,3,3,211,212,159,151,13,9,4,4,,,,,,,,,,,,,,espn
+4,2026-02-03,02:30,Deportivo Pereira,Atlético Junior,2,3,A,,,,13,12,5,5,12,15,1,3,,,,,5,3,0,0,36.8,63.2,3,2,1,0,2,3,289,505,245,449,9,11,5,4,,,,,,,,,,,,,"44,79,84",espn
+4,2026-02-05,02:00,Atlético Nacional,América de Cali,2,1,H,,,,24,5,11,3,12,12,3,1,,,,,3,1,0,1,47.2,52.8,3,1,3,3,2,9,326,370,274,301,12,7,3,4,,,,,,,,,,,,,"13,15,61",espn
+4,2026-02-06,00:20,Deportivo Pasto,Atlético Bucaramanga,0,0,D,,,,9,6,0,2,8,16,1,3,,,,,4,3,0,0,47.8,52.2,1,1,1,5,2,0,333,371,262,286,14,15,3,3,,,,,,,,,,,,,,espn
+4,2026-02-07,00:20,Fortaleza CEIF,Independiente Santa Fe,1,1,D,,,,13,7,2,4,15,12,3,1,,,,,3,2,1,0,56.0,44.0,6,1,3,1,3,1,407,311,339,239,14,13,2,2,,,,,,,,,,,,,"80,93",espn
+4,2026-02-07,02:30,Independiente Medellín,Internacional de Bogotá,1,2,A,,,,20,7,5,3,12,25,9,3,,,,,1,5,0,0,64.2,35.8,4,2,1,0,1,4,425,241,353,178,26,8,5,2,,,,,,,,,,,,,"6,42,79",espn
+4,2026-02-07,20:00,Águilas Doradas,Cúcuta Deportivo,3,2,H,,,,22,14,5,5,11,13,6,3,,,,,2,2,0,1,43.1,56.9,6,4,1,2,3,2,286,389,210,305,21,19,12,2,,,,,,,,,,,,,"32,48",espn
+4,2026-02-07,22:10,Deportes Tolima,Llaneros FC,0,1,A,,,,13,7,5,3,9,9,6,4,,,,,2,2,0,0,64.3,35.7,2,2,2,3,2,5,515,285,428,206,19,9,2,4,,,,,,,,,,,,,61,espn
+4,2026-02-08,00:20,Deportivo Cali,Millonarios,0,0,D,,,,14,9,4,1,6,13,9,3,,,,,1,3,0,0,67.8,32.2,2,4,0,5,1,4,502,241,415,161,31,8,5,3,,,,,,,,,,,,,,espn
+4,2026-02-08,02:30,Atlético Junior,Boyacá Chicó FC,3,0,H,,,,20,5,9,1,17,10,8,1,,,,,1,0,0,1,61.1,38.9,4,3,4,0,1,6,513,329,412,243,9,3,1,1,,,,,,,,,,,,,"46,49,78",espn
+4,2026-02-08,22:10,Alianza FC,Once Caldas,1,1,D,,,,14,8,3,2,14,9,8,2,,,,,3,1,1,0,49.6,50.4,4,0,2,4,1,2,357,383,287,307,30,11,6,2,,,,,,,,,,,,,"58,87",espn
+5,2026-02-09,02:30,Jaguares de Córdoba,Deportivo Pereira,1,0,H,,,,5,11,3,3,11,13,1,3,,,,,3,3,0,0,48.5,51.5,1,3,4,1,3,2,436,456,370,391,8,16,3,5,,,,,,,,,,,,,,espn
+5,2026-02-10,00:20,Llaneros FC,Deportivo Pasto,0,1,A,,,,7,10,2,4,11,23,5,5,,,,,2,3,1,1,66.1,33.9,0,1,0,3,3,2,437,228,358,149,26,11,5,4,,,,,,,,,,,,,30,espn
+5,2026-02-10,22:00,Cúcuta Deportivo,Independiente Medellín,1,3,A,,,,9,15,3,9,8,18,4,2,,,,,1,4,1,0,45.7,54.3,2,2,3,1,6,2,389,473,325,405,17,13,4,4,,,,,,,,,,,,,"16,51,54,56",espn
+5,2026-02-11,00:30,Millonarios,Águilas Doradas,1,0,H,,,,9,5,4,3,13,10,6,3,,,,,5,5,0,0,52.8,47.2,1,0,2,2,3,3,324,290,245,221,21,17,2,3,,,,,,,,,,,,,56,espn
+5,2026-02-11,02:30,Atlético Bucaramanga,Deportes Tolima,0,0,D,,,,9,8,0,2,14,19,3,5,,,,,2,5,1,0,43.8,56.2,4,1,7,1,2,0,329,436,256,354,14,9,1,2,,,,,,,,,,,,,,espn
+5,2026-02-12,00:20,Once Caldas,Atlético Junior,2,1,H,,,,16,13,5,5,11,15,4,4,,,,,2,1,0,0,44.2,55.8,6,4,1,1,4,3,341,421,284,355,10,19,1,6,,,,,,,,,,,,,"6,18,35",espn
+5,2026-02-12,02:30,Internacional de Bogotá,Deportivo Cali,3,2,H,,,,11,24,5,8,13,12,2,5,,,,,5,2,0,0,44.4,55.6,0,7,1,2,6,2,328,407,266,344,7,11,5,3,,,,,,,,,,,,,"25,32,58,70,72",espn
+5,2026-02-12,22:10,Boyacá Chicó FC,Jaguares de Córdoba,5,0,H,,,,13,4,6,0,21,9,4,1,,,,,0,5,1,1,57.3,42.7,1,0,1,5,0,1,425,319,369,258,13,5,4,0,,,,,,,,,,,,,"6,9,58,80",espn
+5,2026-02-13,02:30,Atlético Nacional,Fortaleza CEIF,4,1,H,,,,17,10,9,2,13,11,3,2,,,,,2,1,0,1,54.6,45.4,2,2,6,3,1,4,397,327,347,270,9,9,3,2,,,,,,,,,,,,,"52,54,58,75",espn
+5,2026-02-14,00:30,Independiente Medellín,Deportivo Pereira,1,1,D,,,,23,9,5,5,6,9,4,0,,,,,1,1,1,0,57.8,42.2,7,1,0,1,4,4,486,367,428,309,27,9,4,0,,,,,,,,,,,,,"24,82",espn
+5,2026-02-14,02:00,América de Cali,Independiente Santa Fe,1,0,H,,,,19,12,6,4,12,12,1,6,,,,,5,3,0,0,60.6,39.4,6,1,3,0,4,5,468,299,393,217,16,16,4,3,,,,,,,,,,,,,76,espn
+5,2026-02-14,22:30,Millonarios,Llaneros FC,2,1,H,,,,16,8,7,4,17,10,7,4,,,,,4,5,0,0,37.2,62.8,2,2,2,2,3,4,244,427,176,366,18,19,3,5,,,,,,,,,,,,,,espn
+5,2026-02-15,00:30,Deportivo Cali,Atlético Nacional,1,0,H,,,,13,15,4,6,13,14,5,9,,,,,4,5,0,0,41.2,58.8,3,6,3,1,6,3,282,404,202,317,12,16,5,3,,,,,,,,,,,,,,espn
+5,2026-02-15,02:30,Deportivo Pasto,Internacional de Bogotá,1,1,D,,,,11,13,3,4,8,9,7,5,,,,,0,2,0,0,61.1,38.9,3,3,4,0,3,3,432,281,375,228,29,13,8,2,,,,,,,,,,,,,52,espn
+5,2026-02-15,22:20,Deportes Tolima,Once Caldas,2,1,H,,,,21,9,6,4,9,5,6,5,,,,,2,4,0,0,59.0,41.0,4,3,3,3,3,4,489,333,432,259,13,14,3,7,,,,,,,,,,,,,"60,80,87",espn
+6,2026-02-16,02:30,Fortaleza CEIF,Boyacá Chicó FC,2,1,H,,,,16,7,7,2,8,15,4,3,,,,,2,3,0,0,63.4,36.6,2,2,0,1,1,5,514,300,427,218,24,8,5,2,,,,,,,,,,,,,"2,20,88",espn
+6,2026-02-17,00:00,Jaguares de Córdoba,Independiente Santa Fe,3,1,H,,,,9,20,5,7,12,8,1,5,,,,,5,1,0,0,39.9,60.1,1,6,0,1,6,2,310,458,240,388,9,26,3,8,,,,,,,,,,,,,"21,46,88",espn
+6,2026-02-17,22:00,Alianza FC,Cúcuta Deportivo,1,1,D,,,,14,10,4,6,12,17,7,4,,,,,4,6,0,0,54.2,45.8,3,0,1,1,4,3,310,284,253,209,44,10,6,2,,,,,,,,,,,,,"13,19",espn
+6,2026-02-19,01:30,Atlético Junior,América de Cali,2,1,H,,,,17,14,5,4,12,16,4,2,,,,,6,6,0,0,51.9,48.1,7,2,0,1,3,3,415,392,344,312,16,7,3,2,,,,,,,,,,,,,"7,28,102",espn
+6,2026-02-20,00:20,Llaneros FC,Independiente Medellín,2,2,D,,,,14,9,6,3,11,13,12,5,,,,,2,5,0,0,58.2,41.8,3,4,1,1,1,4,340,252,255,175,34,16,7,4,,,,,,,,,,,,,"51,76,94,99",espn
+6,2026-02-21,00:20,Atlético Nacional,Alianza FC,3,0,H,,,,13,17,7,5,13,10,2,5,,,,,4,2,0,0,48.4,51.6,1,3,0,1,5,4,334,336,278,284,5,24,0,7,,,,,,,,,,,,,"9,33,56",espn
+6,2026-02-21,02:30,Deportivo Pereira,Deportivo Pasto,2,2,D,,,,11,22,5,7,17,10,1,6,,,,,2,3,1,0,41.7,58.3,0,4,1,1,5,4,317,423,234,346,9,27,2,12,,,,,,,,,,,,,"35,60,88,95",espn
+6,2026-02-21,20:00,Once Caldas,Fortaleza CEIF,4,2,H,,,,14,9,8,5,17,11,5,1,,,,,5,1,0,0,58.6,41.4,4,2,2,0,3,4,411,291,358,226,16,9,0,3,,,,,,,,,,,,,"10,17,57,75,86",espn
+6,2026-02-21,22:10,Atlético Bucaramanga,Deportivo Cali,0,0,D,,,,19,4,4,0,16,9,5,2,,,,,6,3,1,1,60.9,39.1,2,2,1,1,0,4,433,289,371,218,23,7,11,1,,,,,,,,,,,,,,espn
+6,2026-02-22,00:10,Boyacá Chicó FC,Águilas Doradas,0,1,A,,,,11,11,3,3,14,12,3,5,,,,,3,2,0,0,54.9,45.1,4,3,1,4,2,3,383,313,315,250,16,14,2,3,,,,,,,,,,,,,90,espn
+6,2026-02-22,02:30,Internacional de Bogotá,Millonarios,3,2,H,,,,13,19,5,4,12,10,5,2,,,,,4,4,0,0,50.7,49.3,3,4,1,2,2,2,353,348,308,285,19,17,4,9,,,,,,,,,,,,,"54,59,66,82",espn
+6,2026-02-22,22:00,Independiente Santa Fe,Atlético Junior,2,1,H,,,,12,11,5,5,13,4,4,1,,,,,2,1,1,0,43.4,56.6,1,1,3,0,4,3,325,433,251,351,13,10,5,0,,,,,,,,,,,,,"22,29",espn
+7,2026-02-23,02:30,América de Cali,Jaguares de Córdoba,3,0,H,,,,20,3,3,1,16,10,8,0,,,,,3,4,0,1,63.8,36.2,8,0,0,5,1,0,454,265,401,203,20,5,5,1,,,,,,,,,,,,,"27,92",espn
+7,2026-02-23,22:00,Cúcuta Deportivo,Deportes Tolima,3,2,H,,,,10,22,4,8,9,8,8,13,,,,,4,1,0,0,37.6,62.4,2,4,1,0,6,1,288,482,218,411,15,22,4,5,,,,,,,,,,,,,"28,38,57",espn
+7,2026-02-26,01:00,Independiente Santa Fe,Atlético Nacional,1,2,A,,,,12,12,4,4,15,11,3,5,,,,,3,2,0,0,39.6,60.4,0,2,2,1,3,3,225,351,151,266,11,11,4,3,,,,,,,,,,,,,"9,63,70",espn
+7,2026-02-27,01:30,Millonarios,Deportivo Pereira,5,1,H,,,,23,5,12,3,6,9,8,1,,,,,1,1,0,0,54.8,45.2,2,0,4,0,2,7,390,328,331,267,16,8,3,2,,,,,,,,,,,,,"29,43,45,59,70",espn
+7,2026-02-28,00:20,Jaguares de Córdoba,Atlético Junior,0,2,A,,,,18,9,3,3,11,22,15,0,,,,,4,4,0,0,55.9,44.1,5,3,2,1,1,3,379,325,312,264,38,3,7,1,,,,,,,,,,,,,"2,83",espn
+7,2026-02-28,02:30,Once Caldas,Boyacá Chicó FC,3,0,H,,,,20,13,10,3,16,5,8,1,,,,,2,4,0,0,62.3,37.7,5,5,4,1,3,7,435,272,373,205,24,5,5,2,,,,,,,,,,,,,92,espn
+7,2026-02-28,22:10,Alianza FC,América de Cali,0,3,A,,,,10,18,2,11,9,20,6,6,,,,,4,3,1,0,42.4,57.6,3,2,2,1,8,2,315,445,255,391,22,12,7,4,,,,,,,,,,,,,"19,37,55",espn
+7,2026-03-01,00:10,Deportivo Cali,Fortaleza CEIF,1,1,D,,,,13,13,2,3,20,10,6,5,,,,,1,4,0,0,42.8,57.2,6,4,1,0,2,1,308,412,224,333,7,12,1,4,,,,,,,,,,,,,"4,77",espn
+7,2026-03-01,02:30,Independiente Medellín,Atlético Bucaramanga,1,2,A,,,,23,6,13,3,10,9,12,2,,,,,4,2,0,0,58.4,41.6,6,1,0,3,1,12,396,284,316,212,21,9,7,0,,,,,,,,,,,,,"34,37,50",espn
+7,2026-03-01,20:00,Deportivo Pasto,Cúcuta Deportivo,3,2,H,,,,22,7,9,5,7,5,6,5,,,,,0,0,0,0,52.7,47.3,8,0,2,2,3,6,417,369,353,318,25,20,9,3,,,,,,,,,,,,,"30,72,81,94",espn
+7,2026-03-01,22:00,Águilas Doradas,Internacional de Bogotá,0,0,D,,,,12,10,5,4,13,14,4,6,,,,,4,2,0,0,52.2,47.8,3,3,3,0,4,4,346,314,251,217,15,15,3,2,,,,,,,,,,,,,,espn
+8,2026-03-02,02:30,Deportes Tolima,Atlético Nacional,1,0,H,,,,12,11,2,4,13,9,7,4,,,,,2,4,1,1,63.3,36.7,4,3,3,1,4,1,482,272,421,207,12,13,2,9,,,,,,,,,,,,,52,espn
+8,2026-03-05,00:10,Llaneros FC,Internacional de Bogotá,1,1,D,,,,8,6,2,1,12,13,7,3,,,,,2,1,1,0,53.5,46.5,4,3,3,6,0,1,382,330,286,247,19,16,7,2,,,,,,,,,,,,,51,espn
+8,2026-03-05,02:00,Fortaleza CEIF,Jaguares de Córdoba,2,1,H,,,,10,12,6,5,14,14,7,3,,,,,3,2,0,1,61.1,38.9,1,4,0,0,4,4,480,304,399,226,21,11,5,4,,,,,,,,,,,,,58,espn
+8,2026-03-06,02:20,Atlético Junior,Alianza FC,1,1,D,,,,18,11,7,3,10,12,12,4,,,,,3,5,0,0,66.1,33.9,4,3,0,3,2,6,429,219,327,144,30,16,5,6,,,,,,,,,,,,,63,espn
+8,2026-03-07,02:30,Deportivo Cali,Once Caldas,0,2,A,,,,16,12,3,6,15,9,12,2,,,,,2,5,2,0,58.9,41.1,7,3,3,2,4,3,431,316,361,243,34,6,12,4,,,,,,,,,,,,,"36,75",espn
+8,2026-03-07,22:00,Águilas Doradas,Atlético Nacional,1,2,A,,,,9,18,1,7,12,21,1,6,,,,,3,2,0,0,35.5,64.5,2,3,2,2,5,0,268,488,176,383,12,23,1,5,,,,,,,,,,,,,"53,54,74",espn
+9,2026-03-09,00:20,Millonarios,Cúcuta Deportivo,2,0,H,,,,21,4,5,2,12,14,5,1,,,,,2,5,0,0,52.0,48.0,5,2,2,2,2,3,359,335,292,258,18,10,6,1,,,,,,,,,,,,,"56,85",espn
+9,2026-03-09,22:00,Llaneros FC,Jaguares de Córdoba,2,0,H,,,,11,15,2,4,21,15,2,7,,,,,2,4,0,0,48.7,51.3,2,5,2,1,4,1,256,261,192,190,15,25,2,12,,,,,,,,,,,,,"6,70",espn
+9,2026-03-10,00:20,Atlético Bucaramanga,Deportivo Pereira,3,0,H,,,,20,5,5,1,11,12,8,1,,,,,2,4,0,0,61.9,38.1,7,0,0,1,1,2,434,264,361,199,22,10,5,4,,,,,,,,,,,,,"20,95",espn
+9,2026-03-10,02:30,Deportivo Pasto,América de Cali,2,0,H,,,,10,14,3,2,9,12,2,5,,,,,4,4,1,0,32.3,67.7,3,5,1,2,2,1,229,478,169,426,14,28,2,10,,,,,,,,,,,,,46,espn
+9,2026-03-11,02:30,Atlético Junior,Atlético Nacional,0,4,A,,,,4,16,2,6,12,10,3,4,,,,,0,0,1,0,32.5,67.5,0,4,1,10,2,2,225,490,165,430,13,11,4,0,,,,,,,,,,,,,"49,77,83,87",espn
+9,2026-03-13,00:20,Once Caldas,Deportivo Pasto,4,2,H,,,,12,21,7,5,11,11,2,7,,,,,1,3,0,1,49.6,50.4,2,6,3,2,3,3,413,403,347,351,7,19,4,5,,,,,,,,,,,,,"7,46,63,80,84",espn
+9,2026-03-14,00:20,Boyacá Chicó FC,Millonarios,2,1,H,,,,9,22,3,7,14,13,4,7,,,,,6,4,1,1,47.1,52.9,3,5,1,1,6,1,282,312,207,240,11,22,4,9,,,,,,,,,,,,,"26,51",espn
+9,2026-03-14,02:30,Atlético Nacional,Llaneros FC,2,0,H,,,,10,18,3,2,8,10,5,5,,,,,1,2,0,0,55.6,44.4,4,5,3,4,2,1,433,331,369,282,13,26,3,4,,,,,,,,,,,,,"2,72",espn
+9,2026-03-14,20:00,Internacional de Bogotá,Atlético Bucaramanga,0,0,D,,,,7,15,1,2,9,4,4,4,,,,,2,0,0,0,51.1,48.9,3,6,2,1,2,1,430,424,331,345,23,13,6,4,,,,,,,,,,,,,,espn
+9,2026-03-14,22:10,Cúcuta Deportivo,Deportivo Cali,0,2,A,,,,9,9,3,5,4,16,8,4,,,,,1,3,1,0,65.7,34.3,2,2,5,0,3,3,418,219,358,160,21,11,3,2,,,,,,,,,,,,,"48,79",espn
+9,2026-03-15,00:20,Jaguares de Córdoba,Independiente Medellín,1,2,A,,,,12,10,4,4,14,7,5,8,,,,,4,1,0,0,30.1,69.9,2,2,2,2,2,3,192,466,133,396,11,16,4,4,,,,,,,,,,,,,"38,60,71",espn
+9,2026-03-15,02:30,Independiente Santa Fe,Alianza FC,1,1,D,,,,8,7,4,1,7,6,7,4,,,,,2,2,0,0,55.1,44.9,3,2,2,2,0,3,419,336,352,262,20,19,2,3,,,,,,,,,,,,,"31,72",espn
+9,2026-03-15,21:30,Deportivo Pereira,Águilas Doradas,0,1,A,,,,7,14,3,2,11,12,2,1,,,,,2,1,0,0,55.8,44.2,1,4,4,1,1,3,413,334,318,243,17,8,2,4,,,,,,,,,,,,,53,espn
+9,2026-03-15,22:10,América de Cali,Deportes Tolima,1,1,D,,,,16,10,6,3,15,18,3,4,,,,,3,6,0,0,55.7,44.3,2,2,2,0,2,5,391,324,345,270,30,7,7,1,,,,,,,,,,,,,12,espn
+10,2026-03-16,02:30,Atlético Junior,Fortaleza CEIF,2,1,H,,,,15,10,7,3,15,8,5,4,,,,,3,4,0,0,54.4,45.6,2,4,2,6,2,5,350,292,277,229,12,11,6,0,,,,,,,,,,,,,"14,70",espn
+10,2026-03-17,22:10,Llaneros FC,Cúcuta Deportivo,2,2,D,,,,14,12,4,3,17,12,3,6,,,,,3,1,0,0,53.8,46.2,5,6,2,2,1,2,405,347,322,260,14,13,5,6,,,,,,,,,,,,,"19,23,50",espn
+10,2026-03-18,00:20,Internacional de Bogotá,Deportivo Pereira,2,2,D,,,,25,9,8,6,5,8,11,4,,,,,1,3,0,0,62.3,37.7,5,0,0,0,4,6,494,314,435,256,46,11,9,5,,,,,,,,,,,,,"47,51,61,90",espn
+10,2026-03-18,02:30,Millonarios,Atlético Nacional,3,0,H,,,,20,8,7,1,16,8,6,3,,,,,2,4,0,2,49.3,50.7,5,3,3,2,1,4,284,308,236,245,25,8,9,1,,,,,,,,,,,,,83,espn
+10,2026-03-18,22:10,Deportivo Pasto,Boyacá Chicó FC,2,0,H,,,,17,2,4,0,14,13,4,2,,,,,2,1,0,2,68.0,32.0,5,1,6,0,0,2,437,207,383,128,23,9,7,3,,,,,,,,,,,,,35,espn
+10,2026-03-19,00:20,Deportes Tolima,Fortaleza CEIF,2,0,H,,,,12,10,5,0,13,16,1,3,,,,,2,1,0,0,65.0,35.0,2,5,1,3,0,3,568,295,490,238,3,9,1,3,,,,,,,,,,,,,"33,53",espn
+10,2026-03-19,01:30,Atlético Bucaramanga,Once Caldas,1,1,D,,,,12,11,3,2,8,9,8,3,,,,,1,2,0,0,49.7,50.3,5,2,1,1,1,2,417,444,339,363,26,6,4,1,,,,,,,,,,,,,"27,42",espn
+10,2026-03-19,02:30,Deportivo Cali,Independiente Santa Fe,1,1,D,,,,20,9,7,3,14,8,8,11,,,,,4,4,0,0,48.9,51.1,8,3,0,2,2,6,341,367,253,280,31,19,7,4,,,,,,,,,,,,,31,espn
+10,2026-03-19,22:10,Alianza FC,Jaguares de Córdoba,1,0,H,,,,8,14,4,2,17,8,2,6,,,,,3,2,0,0,36.0,64.0,3,7,3,1,2,3,308,542,252,478,9,18,2,5,,,,,,,,,,,,,,espn
+10,2026-03-20,02:30,Independiente Medellín,Atlético Junior,2,0,H,,,,18,12,7,2,16,9,6,6,,,,,3,1,0,0,41.3,58.7,3,3,0,3,2,5,279,400,213,327,16,18,8,8,,,,,,,,,,,,,"5,24",espn
+10,2026-03-20,22:00,Águilas Doradas,América de Cali,0,1,A,,,,12,6,3,1,13,7,7,1,,,,,3,2,0,1,59.2,40.8,3,1,1,1,0,3,382,272,302,200,26,12,4,2,,,,,,,,,,,,,,espn
+10,2026-03-21,00:20,Once Caldas,Millonarios,1,4,A,,,,18,18,3,7,2,9,4,4,,,,,2,3,0,0,68.4,31.6,10,4,2,1,3,2,588,256,521,194,17,16,5,7,,,,,,,,,,,,,"48,59,75,82",espn
+10,2026-03-22,02:30,Atlético Nacional,Internacional de Bogotá,3,0,H,,,,22,11,8,1,8,12,6,4,,,,,3,2,0,1,71.1,28.9,7,3,2,1,1,5,455,178,364,112,13,10,6,3,,,,,,,,,,,,,31,espn
+10,2026-03-22,22:00,Alianza FC,Deportivo Cali,1,0,H,,,,7,7,4,1,13,16,2,6,,,,,2,1,0,0,39.5,60.5,1,1,6,0,1,3,293,446,222,350,15,21,2,3,,,,,,,,,,,,,,espn
+11,2026-03-23,00:20,Jaguares de Córdoba,Águilas Doradas,1,1,D,,,,15,11,2,3,16,18,5,3,,,,,2,2,1,1,47.9,52.1,7,4,3,2,1,1,331,369,278,313,20,20,4,6,,,,,,,,,,,,,87,espn
+11,2026-03-23,20:00,Boyacá Chicó FC,Deportes Tolima,1,1,D,,,,4,12,2,2,12,6,4,6,,,,,2,3,1,0,39.5,60.5,0,4,4,4,1,1,257,394,186,318,12,16,1,2,,,,,,,,,,,,,"39,92",espn
+11,2026-03-23,22:10,Independiente Santa Fe,Independiente Medellín,2,1,H,,,,18,13,7,3,17,7,5,6,,,,,3,3,0,2,58.7,41.3,4,2,1,2,2,5,335,213,274,151,12,26,6,9,,,,,,,,,,,,,"32,60,70",espn
+11,2026-03-24,00:00,Atlético Junior,Atlético Bucaramanga,2,0,H,,,,10,16,2,6,17,8,6,8,,,,,2,1,0,0,46.4,53.6,2,7,3,1,6,0,322,369,253,287,14,19,1,5,,,,,,,,,,,,,47,espn
+11,2026-03-24,21:30,Deportivo Pereira,Cúcuta Deportivo,2,2,D,,,,12,17,7,10,5,11,7,10,,,,,0,5,1,0,40.2,59.8,2,3,2,3,8,5,293,429,229,358,11,22,4,8,,,,,,,,,,,,,"3,90,92",espn
+11,2026-03-25,02:00,Fortaleza CEIF,Deportivo Pasto,1,2,A,,,,6,10,3,4,19,11,5,2,,,,,2,2,0,2,54.7,45.3,2,0,2,1,2,2,366,312,290,234,22,14,3,5,,,,,,,,,,,,,"18,27,83",espn
+11,2026-03-26,02:00,América de Cali,Llaneros FC,0,0,D,,,,27,8,4,0,7,10,12,2,,,,,0,0,1,0,64.2,35.8,6,3,2,0,0,4,470,268,393,184,29,9,10,1,,,,,,,,,,,,,,espn
+11,2026-03-27,22:00,Águilas Doradas,Alianza FC,1,0,H,,,,12,10,5,1,12,9,5,5,,,,,3,1,0,0,55.1,44.9,1,3,0,1,1,4,376,294,295,207,14,20,4,6,,,,,,,,,,,,,70,espn
+11,2026-03-28,00:10,Deportes Tolima,Jaguares de Córdoba,3,1,H,,,,25,17,9,6,11,3,5,4,,,,,3,1,0,0,62.0,38.0,11,2,3,2,5,5,494,299,405,220,13,12,4,6,,,,,,,,,,,,,"20,53,84,93",espn
+11,2026-03-28,02:10,Atlético Bucaramanga,Independiente Santa Fe,1,2,A,,,,14,9,5,5,14,19,3,5,,,,,4,3,0,1,60.4,39.6,2,2,0,1,3,4,443,290,359,191,22,14,4,2,,,,,,,,,,,,,"22,28,60",espn
+11,2026-03-28,22:00,Cúcuta Deportivo,Boyacá Chicó FC,1,0,H,,,,8,21,2,4,10,24,2,3,,,,,2,4,2,0,35.8,64.2,0,8,4,1,4,1,231,399,163,342,5,21,1,8,,,,,,,,,,,,,5,espn
+11,2026-03-29,00:20,Deportivo Pasto,Atlético Nacional,1,2,A,,,,15,11,1,7,10,12,7,3,,,,,3,6,0,0,49.8,50.2,3,1,1,2,4,0,311,336,249,260,26,6,3,3,,,,,,,,,,,,,"22,27,78",espn
+11,2026-03-29,02:20,Deportivo Cali,Deportivo Pereira,1,0,H,,,,16,7,6,2,12,9,5,1,,,,,1,2,0,0,49.8,50.2,3,2,1,1,2,5,435,444,369,364,13,7,3,1,,,,,,,,,,,,,39,espn
+11,2026-03-29,22:10,Internacional de Bogotá,Atlético Junior,0,1,A,,,,20,7,6,4,6,13,6,2,,,,,2,3,0,0,51.4,48.6,6,1,1,4,3,6,351,351,289,288,30,9,8,2,,,,,,,,,,,,,,espn
+12,2026-03-30,00:10,Independiente Medellín,América de Cali,2,1,H,,,,18,11,4,2,10,15,5,6,,,,,1,3,0,0,50.4,49.6,5,4,1,2,1,1,396,385,332,323,14,15,9,5,,,,,,,,,,,,,25,espn
+12,2026-03-30,16:00,Llaneros FC,Once Caldas,1,1,D,,,,15,8,7,2,12,9,8,1,,,,,4,3,0,0,53.9,46.1,1,1,3,1,1,6,366,324,309,246,23,8,5,1,,,,,,,,,,,,,"7,45",espn
+12,2026-03-31,02:20,Millonarios,Fortaleza CEIF,2,2,D,,,,19,10,4,5,9,11,14,2,,,,,5,5,0,1,49.8,50.2,7,1,2,0,3,2,318,357,261,297,46,11,11,2,,,,,,,,,,,,,"29,41",espn
+12,2026-04-01,00:30,Independiente Santa Fe,Llaneros FC,0,1,A,,,,11,7,3,4,13,10,12,4,,,,,3,5,1,0,51.6,48.4,2,0,4,2,3,3,325,321,248,232,32,12,7,7,,,,,,,,,,,,,,espn
+12,2026-04-01,02:00,Deportes Tolima,Águilas Doradas,4,1,H,,,,19,6,8,1,8,15,2,3,,,,,2,2,0,0,67.5,32.5,5,1,1,4,0,4,510,238,454,176,16,14,2,1,,,,,,,,,,,,,"27,43,49,70,72",espn
+12,2026-04-01,22:10,Alianza FC,Deportivo Pasto,0,0,D,,,,10,13,2,5,14,16,7,5,,,,,2,3,1,0,46.9,53.1,1,4,2,1,5,2,359,409,290,333,16,14,9,3,,,,,,,,,,,,,,espn
+12,2026-04-02,00:20,Jaguares de Córdoba,Millonarios,1,0,H,,,,13,13,4,7,12,7,2,5,,,,,2,2,0,0,36.9,63.1,3,2,1,1,7,3,292,479,213,397,4,26,2,6,,,,,,,,,,,,,50,espn
+12,2026-04-02,02:30,Atlético Nacional,Cúcuta Deportivo,0,0,D,,,,23,5,4,0,11,3,6,2,,,,,1,1,0,0,66.3,33.7,6,1,1,1,0,4,631,335,560,255,36,4,12,1,,,,,,,,,,,,,,espn
+12,2026-04-02,20:00,Boyacá Chicó FC,Deportivo Pereira,1,0,H,,,,23,5,6,0,15,13,8,0,,,,,4,5,0,0,55.4,44.6,5,0,0,2,0,5,373,314,315,232,23,7,6,1,,,,,,,,,,,,,76,espn
+12,2026-04-02,22:10,América de Cali,Atlético Bucaramanga,2,0,H,,,,16,12,5,5,10,11,2,4,,,,,5,3,0,0,54.7,45.3,1,1,2,0,5,3,528,422,444,335,5,16,1,5,,,,,,,,,,,,,"16,94",espn
+12,2026-04-03,00:20,Fortaleza CEIF,Internacional de Bogotá,1,1,D,,,,10,17,3,7,8,8,2,3,,,,,0,0,0,0,50.4,49.6,1,3,1,1,6,2,370,355,303,287,11,19,1,5,,,,,,,,,,,,,"3,9",espn
+12,2026-04-03,02:30,Once Caldas,Independiente Medellín,1,1,D,,,,13,16,1,3,8,9,3,5,,,,,3,3,0,0,54.4,45.6,5,6,2,3,2,0,402,338,336,273,16,13,4,3,,,,,,,,,,,,,"80,84",espn
+12,2026-04-04,02:30,Atlético Junior,Deportivo Cali,1,2,A,,,,13,14,4,4,8,18,11,4,,,,,3,6,0,0,69.2,30.8,4,2,3,3,2,3,419,179,345,120,18,13,4,7,,,,,,,,,,,,,"31,71,88",espn
+12,2026-04-05,01:30,Deportes Tolima,Independiente Santa Fe,2,2,D,,,,15,18,4,6,8,6,5,3,,,,,4,2,1,0,63.7,36.3,3,2,1,4,4,2,484,274,407,198,17,13,4,2,,,,,,,,,,,,,"5,19,40,74",espn
+12,2026-04-05,22:00,Cúcuta Deportivo,América de Cali,2,0,H,,,,6,18,5,4,11,13,5,4,,,,,3,5,0,0,36.7,63.3,0,7,0,1,4,3,293,507,230,449,10,14,3,4,,,,,,,,,,,,,"42,72",espn
+13,2026-04-06,21:30,Deportivo Pereira,Alianza FC,2,3,A,,,,15,11,6,5,10,13,5,5,,,,,2,3,0,0,59.0,41.0,3,1,0,2,2,4,366,246,303,192,16,20,5,4,,,,,,,,,,,,,"13,48,63,94",espn
+13,2026-04-07,02:10,Atlético Nacional,Jaguares de Córdoba,2,1,H,,,,20,10,6,1,6,6,4,2,,,,,2,3,0,0,50.6,49.4,4,5,5,1,0,4,445,437,379,372,11,2,4,2,,,,,,,,,,,,,"16,36",espn
+13,2026-04-07,22:00,Águilas Doradas,Atlético Bucaramanga,2,1,H,,,,5,17,3,3,9,16,1,6,,,,,4,2,0,0,41.9,58.1,0,7,2,4,2,1,261,351,167,268,11,36,4,8,,,,,,,,,,,,,"52,90",espn
+13,2026-04-10,21:30,Deportivo Pereira,Once Caldas,0,0,D,,,,17,14,4,7,9,5,5,8,,,,,4,1,0,1,32.9,67.1,0,2,1,0,7,4,243,505,171,438,13,17,5,4,,,,,,,,,,,,,,espn
+13,2026-04-11,02:05,Deportivo Pasto,Deportes Tolima,1,0,H,,,,2,9,1,2,10,17,1,4,,,,,1,2,0,0,54.0,46.0,1,3,10,1,1,0,311,263,237,173,9,14,0,2,,,,,,,,,,,,,33,espn
+13,2026-04-11,22:00,Águilas Doradas,Atlético Junior,0,3,A,,,,14,9,3,4,7,12,8,2,,,,,0,4,1,0,56.9,43.1,5,2,1,0,1,3,407,318,332,245,21,5,4,3,,,,,,,,,,,,,"2,45,88",espn
+13,2026-04-12,00:20,Atlético Bucaramanga,Boyacá Chicó FC,5,0,H,,,,14,7,6,0,14,9,3,6,,,,,3,5,0,0,52.1,47.9,0,2,7,2,0,2,329,306,258,203,15,12,6,4,,,,,,,,,,,,,"18,43,83,96",espn
+13,2026-04-12,02:20,Independiente Medellín,Atlético Nacional,2,3,A,,,,11,20,8,8,5,10,3,5,,,,,1,2,0,0,41.7,58.3,0,5,1,2,6,6,318,456,271,405,15,14,4,5,,,,,,,,,,,,,"3,10,26,93",espn
+13,2026-04-12,20:00,Millonarios,Independiente Santa Fe,1,1,D,,,,19,11,6,4,12,9,10,2,,,,,5,1,1,0,52.7,47.3,5,3,1,2,3,5,292,267,228,201,24,17,7,5,,,,,,,,,,,,,60,espn
+13,2026-04-12,22:10,Deportivo Cali,Llaneros FC,1,1,D,,,,23,7,3,5,13,10,6,5,,,,,2,5,0,1,69.1,30.9,7,2,1,1,4,2,472,214,360,129,36,12,12,3,,,,,,,,,,,,,"55,60",espn
+14,2026-04-13,02:30,Internacional de Bogotá,Alianza FC,2,1,H,,,,12,16,6,3,13,8,4,6,,,,,0,0,0,0,61.5,38.5,2,6,3,1,2,4,437,274,358,200,23,13,5,5,,,,,,,,,,,,,"38,63,78",espn
+14,2026-04-17,22:00,Boyacá Chicó FC,Deportivo Cali,1,0,H,,,,9,8,4,2,13,14,5,5,,,,,2,3,0,0,50.7,49.3,1,2,3,5,2,3,324,308,244,222,13,18,4,4,,,,,,,,,,,,,,espn
+14,2026-04-17,22:00,Jaguares de Córdoba,Deportivo Pasto,2,3,A,,,,19,11,9,5,14,12,4,2,,,,,3,6,0,0,48.1,51.9,3,2,3,1,1,7,356,387,297,323,18,15,5,3,,,,,,,,,,,,,"33,38,56",espn
+14,2026-04-18,00:10,Deportes Tolima,Deportivo Pereira,2,0,H,,,,21,6,6,2,11,6,8,3,,,,,0,0,0,0,65.3,34.7,5,3,1,3,2,4,599,315,537,246,11,8,3,2,,,,,,,,,,,,,"2,49",espn
+14,2026-04-19,00:20,Atlético Junior,Llaneros FC,2,0,H,,,,8,15,3,3,13,8,4,12,,,,,4,2,0,0,53.7,46.3,3,5,2,3,3,1,326,264,256,204,8,24,1,6,,,,,,,,,,,,,"38,42",espn
+14,2026-04-19,02:30,Fortaleza CEIF,Águilas Doradas,2,0,H,,,,19,5,4,2,12,8,5,2,,,,,3,1,0,1,65.1,34.9,5,2,0,0,2,3,568,305,509,237,21,10,4,3,,,,,,,,,,,,,"46,86",espn
+14,2026-04-19,20:00,Independiente Santa Fe,Cúcuta Deportivo,5,0,H,,,,13,12,5,4,7,8,1,6,,,,,2,0,0,0,38.5,61.5,1,1,1,1,4,0,300,474,236,413,6,17,1,3,,,,,,,,,,,,,"4,22,33,86",espn
+14,2026-04-19,22:10,Alianza FC,Independiente Medellín,0,1,A,,,,18,8,1,3,13,11,6,4,,,,,4,4,0,1,58.5,41.5,5,3,4,0,2,1,402,297,342,231,32,13,7,3,,,,,,,,,,,,,42,espn
+15,2026-04-20,00:20,Once Caldas,Internacional de Bogotá,2,1,H,,,,13,10,6,3,11,15,6,3,,,,,3,5,0,0,63.4,36.6,1,3,3,5,2,4,450,261,385,198,11,5,3,1,,,,,,,,,,,,,"41,48,68",espn
+15,2026-04-20,02:30,América de Cali,Millonarios,3,1,H,,,,14,12,5,4,7,6,4,2,,,,,3,2,0,0,54.9,45.1,2,2,0,3,3,2,505,406,432,339,12,17,5,3,,,,,,,,,,,,,"72,85",espn
+15,2026-04-21,02:30,Atlético Nacional,Atlético Bucaramanga,2,0,H,,,,20,15,9,4,9,5,6,4,,,,,2,1,0,0,54.1,45.9,4,2,0,1,4,6,469,400,414,337,23,15,6,2,,,,,,,,,,,,,"57,89",espn
+15,2026-04-22,00:20,Independiente Medellín,Boyacá Chicó FC,2,0,H,,,,10,3,4,2,13,21,3,3,,,,,3,2,0,0,68.6,31.4,1,1,1,5,2,3,551,254,491,194,22,9,6,0,,,,,,,,,,,,,"23,31",espn
+15,2026-04-23,00:00,Deportivo Pasto,Independiente Santa Fe,1,2,A,,,,14,16,5,8,13,10,5,2,,,,,4,0,0,0,51.1,48.9,1,2,2,0,5,4,355,352,308,289,20,12,5,1,,,,,,,,,,,,,"64,70,90",espn
+15,2026-04-23,02:30,Fortaleza CEIF,América de Cali,1,2,A,,,,16,11,3,3,11,9,5,1,,,,,3,4,1,2,62.2,37.8,3,3,2,0,1,2,438,278,388,218,34,8,7,2,,,,,,,,,,,,,"24,64",espn
+15,2026-04-24,02:00,Millonarios,Deportes Tolima,2,0,H,,,,13,9,6,3,12,10,6,2,,,,,3,3,0,0,41.2,58.8,4,2,3,1,3,4,299,444,237,365,18,8,5,1,,,,,,,,,,,,,"42,57",espn
+15,2026-04-24,22:00,Cúcuta Deportivo,Atlético Junior,1,1,D,,,,14,5,3,2,10,16,1,4,,,,,1,2,0,0,41.6,58.4,2,1,2,0,1,1,371,523,313,456,8,9,1,3,,,,,,,,,,,,,37,espn
+15,2026-04-25,00:10,Deportivo Cali,América de Cali,1,0,H,,,,14,4,4,2,16,13,6,1,,,,,1,2,0,0,51.3,48.7,3,0,1,0,2,3,381,384,313,319,27,2,9,1,,,,,,,,,,,,,88,espn
+15,2026-04-25,20:00,Atlético Bucaramanga,Jaguares de Córdoba,2,2,D,,,,14,7,6,4,9,4,5,0,,,,,2,2,0,0,49.1,50.9,3,2,3,0,2,4,383,412,334,346,25,12,8,3,,,,,,,,,,,,,"18,56,91",espn
+15,2026-04-25,22:00,Deportivo Pereira,Atlético Nacional,1,0,H,,,,13,10,4,0,10,10,5,3,,,,,5,2,0,1,46.2,53.8,3,2,3,2,0,3,342,396,271,326,12,18,2,6,,,,,,,,,,,,,13,espn
+15,2026-04-26,00:10,Llaneros FC,Alianza FC,0,0,D,,,,9,8,2,1,12,8,7,2,,,,,1,4,0,0,58.0,42.0,2,4,2,3,1,2,384,285,303,210,22,10,3,2,,,,,,,,,,,,,,espn
+15,2026-04-26,02:30,Independiente Medellín,Fortaleza CEIF,1,0,H,,,,14,4,3,1,8,16,6,4,,,,,1,2,0,0,53.3,46.7,6,1,1,4,1,2,375,333,311,257,26,12,5,3,,,,,,,,,,,,,86,espn
+15,2026-04-26,22:00,Águilas Doradas,Once Caldas,2,2,D,,,,14,10,5,5,18,16,4,1,,,,,5,5,0,0,50.0,50.0,3,1,1,2,3,4,339,358,266,284,23,3,5,0,,,,,,,,,,,,,"65,83",espn
+16,2026-04-27,02:20,Internacional de Bogotá,Boyacá Chicó FC,4,0,H,,,,9,13,7,3,11,8,2,8,,,,,1,3,1,0,37.2,62.8,0,6,2,2,3,3,256,418,183,354,5,28,1,5,,,,,,,,,,,,,"8,21,35,85",espn
+16,2026-05-01,00:00,Once Caldas,Atlético Nacional,1,0,H,,,,17,13,8,5,8,8,9,4,,,,,3,2,0,0,44.6,55.4,2,3,6,2,5,7,333,417,290,365,18,18,3,5,,,,,,,,,,,,,46,espn
+16,2026-05-02,20:00,Boyacá Chicó FC,Llaneros FC,3,0,H,,,,19,9,10,2,13,8,6,3,,,,,2,1,0,0,45.6,54.4,2,3,2,1,2,7,289,348,230,268,17,15,6,3,,,,,,,,,,,,,"8,47,51",espn
+16,2026-05-02,22:00,Jaguares de Córdoba,Cúcuta Deportivo,2,0,H,,,,13,6,5,2,14,7,6,4,,,,,5,1,0,0,51.5,48.5,2,1,0,1,2,3,373,355,323,303,22,17,4,2,,,,,,,,,,,,,"53,95",espn
+16,2026-05-03,21:30,Alianza FC,Millonarios,2,2,D,,,,7,15,4,9,16,8,3,8,,,,,6,3,1,0,44.4,55.6,1,2,3,1,7,2,311,385,238,281,15,21,4,4,,,,,,,,,,,,,"45,55,58",espn
+16,2026-05-03,21:30,Deportes Tolima,Deportivo Cali,1,1,D,,,,13,16,4,4,9,11,5,3,,,,,5,3,1,0,45.0,55.0,1,3,0,2,4,3,333,397,240,297,8,22,4,11,,,,,,,,,,,,,"12,53",espn
+16,2026-05-03,21:30,Fortaleza CEIF,Atlético Bucaramanga,2,1,H,,,,10,17,3,3,8,13,6,3,,,,,1,2,0,0,60.1,39.9,2,4,0,0,1,1,411,273,352,203,13,10,2,3,,,,,,,,,,,,,"78,93",espn
+16,2026-05-03,21:30,Independiente Medellín,Águilas Doradas,1,2,A,,,,21,10,7,4,10,7,10,2,,,,,3,3,1,0,70.4,29.6,4,2,0,2,2,6,463,202,409,141,41,4,7,1,,,,,,,,,,,,,94,espn
+16,2026-05-03,21:30,Independiente Santa Fe,Internacional de Bogotá,3,1,H,,,,14,18,7,4,6,8,4,1,,,,,3,3,0,0,52.7,47.3,0,8,1,1,3,4,338,306,266,231,16,11,7,2,,,,,,,,,,,,,"49,70,83",espn
+16,2026-05-03,23:45,América de Cali,Deportivo Pereira,1,0,H,,,,15,5,6,0,12,10,7,1,,,,,3,0,0,0,42.6,57.4,3,0,0,2,0,5,369,505,315,446,15,9,4,3,,,,,,,,,,,,,36,espn
+16,2026-05-03,23:45,Atlético Junior,Deportivo Pasto,4,3,H,,,,9,10,7,5,15,11,5,2,,,,,2,4,0,0,46.3,53.7,2,3,3,0,2,3,279,335,215,257,17,8,6,2,,,,,,,,,,,,,"17,54,56,63,70,82",espn
+17,2026-05-09,00:10,Deportes Tolima,Deportivo Pasto,1,0,H,,,,10,10,5,4,8,6,6,6,,,,,0,3,0,0,62.5,37.5,3,4,5,1,4,4,492,287,428,220,7,11,2,2,,,,,,,,,,,,,41,espn
+17,2026-05-09,22:00,Internacional de Bogotá,Atlético Nacional,1,2,A,,,,14,13,4,6,10,12,6,3,,,,,4,2,0,0,41.9,58.1,4,2,1,3,5,3,282,418,226,347,18,9,2,3,,,,,,,,,,,,,"29,34,68",espn
+17,2026-05-10,00:10,Once Caldas,Atlético Junior,0,1,A,,,,23,9,7,3,11,12,4,2,,,,,1,6,0,0,57.1,42.9,7,2,3,0,2,7,512,393,444,319,20,8,2,0,,,,,,,,,,,,,43,espn
+17,2026-05-10,02:20,América de Cali,Independiente Santa Fe,1,1,D,,,,12,12,5,5,11,5,3,2,,,,,1,1,0,0,65.8,34.2,0,1,2,3,4,4,497,268,423,187,31,10,8,4,,,,,,,,,,,,,7,espn
+18,2026-05-12,00:20,Atlético Nacional,Internacional de Bogotá,7,1,H,,,,22,16,15,6,13,3,9,3,,,,,0,1,0,0,59.5,40.5,3,6,1,0,5,8,499,338,438,288,19,10,8,2,,,,,,,,,,,,,"5,51,65,72,78,82",espn
+18,2026-05-13,00:00,Deportivo Pasto,Deportes Tolima,0,2,A,,,,7,12,1,4,8,10,9,2,,,,,0,2,1,0,49.3,50.7,2,1,3,2,2,1,409,449,347,378,32,2,5,1,,,,,,,,,,,,,"30,92",espn
+18,2026-05-13,02:30,Independiente Santa Fe,América de Cali,4,0,H,,,,13,10,6,3,10,6,2,2,,,,,3,2,0,0,45.7,54.3,0,0,2,5,3,2,367,427,289,365,10,20,2,3,,,,,,,,,,,,,"33,46,56,84",espn
+18,2026-05-14,02:15,Atlético Junior,Once Caldas,2,2,D,,,,9,20,5,7,15,9,5,11,,,,,6,3,1,0,52.2,47.8,1,9,1,2,6,3,370,330,296,260,14,19,3,2,,,,,,,,,,,,,"15,41,66,85",espn
+18,2026-05-16,00:00,Deportes Tolima,Atlético Nacional,0,1,A,,,,12,9,5,5,10,16,8,2,,,,,1,1,1,1,47.9,52.1,4,2,2,3,4,5,385,419,312,361,11,12,2,5,,,,,,,,,,,,,,espn
+18,2026-05-17,02:30,Independiente Santa Fe,Atlético Junior,1,1,D,,,,16,14,3,3,5,10,6,3,,,,,2,2,0,0,52.5,47.5,2,3,1,1,3,2,379,354,304,272,20,12,6,3,,,,,,,,,,,,,"37,85",espn
+19,2026-05-23,00:00,Atlético Nacional,Deportes Tolima,3,1,H,,,,23,14,7,3,15,9,7,4,,,,,1,1,0,0,42.3,57.7,7,4,1,2,2,4,265,377,204,317,16,8,4,3,,,,,,,,,,,,,"53,71,79",espn
+19,2026-05-24,02:30,Atlético Junior,Independiente Santa Fe,0,0,D,,,,24,4,6,2,14,12,7,3,,,,,2,4,0,0,68.3,31.7,8,1,0,0,2,6,490,237,413,152,29,6,8,1,,,,,,,,,,,,,,espn
+20,2026-06-03,01:30,Atlético Junior,Atlético Nacional,3,0,H,,,,21,9,8,3,13,13,6,3,,,,,3,5,0,0,41.9,58.1,7,1,1,1,3,5,278,388,222,329,8,10,0,3,,,,,,,,,,,,,"7,36,53",espn
+21,2026-06-08,23:00,Atlético Nacional,Atlético Junior,1,0,H,,,,35,11,4,3,6,9,13,5,,,,,3,4,1,1,68.5,31.5,14,5,1,1,3,3,407,197,327,123,35,7,12,1,,,,,,,,,,,,,56,espn
+22,2026-07-24,00:10,Llaneros FC,Deportivo Pereira,1,0,H,,,,21,9,11,2,12,17,6,3,,,,,3,2,0,1,45.6,54.4,2,1,2,0,2,10,324,397,265,321,21,17,11,1,,,,,,,,,,,,,54,espn
+22,2026-07-25,00:10,Millonarios,Atlético Bucaramanga,0,1,A,,,,19,9,4,2,9,6,8,5,,,,,3,0,0,0,56.2,43.8,6,2,2,2,1,4,461,364,390,275,30,15,9,3,,,,,,,,,,,,,89,espn
+22,2026-07-25,02:15,Deportivo Cali,Jaguares de Córdoba,2,0,H,,,,13,8,6,0,14,15,6,3,,,,,4,3,0,0,59.8,40.2,3,2,3,1,0,4,529,356,462,280,22,6,7,2,,,,,,,,,,,,,"71,75",espn
+22,2026-07-25,22:05,Independiente Medellín,Deportivo Pasto,3,2,H,,,,8,12,3,4,18,12,4,4,,,,,3,4,0,0,44.6,55.4,2,2,2,1,2,0,350,427,276,362,13,23,1,6,,,,,,,,,,,,,"36,44,65",espn
+22,2026-07-26,00:10,Alianza FC,Fortaleza CEIF,1,1,D,,,,13,5,4,2,14,17,5,3,,,,,2,2,0,0,56.4,43.6,2,1,2,1,1,3,427,353,362,275,42,6,8,1,,,,,,,,,,,,,"20,71",espn
+22,2026-07-26,02:15,Deportes Tolima,Atlético Junior,2,1,H,,,,10,14,4,3,14,8,1,7,,,,,1,3,0,0,40.1,59.9,2,5,1,3,2,2,420,621,363,549,5,17,1,5,,,,,,,,,,,,,"37,46",espn
+22,2026-07-26,20:00,Internacional de Bogotá,América de Cali,0,2,A,,,,13,7,6,4,9,10,8,1,,,,,4,1,0,0,44.9,55.1,3,2,1,2,2,6,366,473,303,402,19,3,6,2,,,,,,,,,,,,,62,espn
+22,2026-07-26,22:05,Águilas Doradas,Independiente Santa Fe,2,1,H,,,,17,10,9,5,10,12,2,1,,,,,4,2,0,0,55.9,44.1,1,4,2,1,4,7,464,361,376,260,9,10,3,2,,,,,,,,,,,,,"54,61,85",espn
+23,2026-07-27,02:15,Once Caldas,Cúcuta Deportivo,5,1,H,,,,16,25,8,6,15,3,7,10,,,,,2,1,0,0,42.2,57.8,2,5,1,0,5,3,351,476,286,419,12,20,4,6,,,,,,,,,,,,,"10,14,36,87,93",espn
+23,2026-07-31,02:00,Atlético Bucaramanga,Llaneros FC,1,1,D,,,,7,8,3,4,10,8,6,5,,,,,3,4,0,0,60.4,39.6,2,3,1,0,2,2,459,308,365,213,28,14,4,3,,,,,,,,,,,,,54,espn
+23,2026-08-01,00:10,Independiente Medellín,Deportivo Cali,1,0,H,,,,13,11,3,2,13,17,3,2,,,,,3,1,0,0,58.5,41.5,6,3,0,2,2,2,509,355,436,286,16,17,6,10,,,,,,,,,,,,,93,espn
+23,2026-08-01,02:00,Fortaleza CEIF,Deportivo Pereira,0,0,D,,,,20,6,9,1,10,10,9,0,,,,,2,2,0,0,59.3,40.7,4,4,0,3,1,9,483,334,430,263,24,9,6,2,,,,,,,,,,,,,,espn
+23,2026-08-01,20:00,Deportivo Pasto,Águilas Doradas,1,2,A,,,,9,18,3,9,9,12,3,5,,,,,1,3,1,0,43.8,56.2,4,3,0,4,7,2,405,523,343,460,11,15,3,4,,,,,,,,,,,,,"10,46,52",espn
+23,2026-08-01,22:05,Alianza FC,Deportes Tolima,1,2,A,,,,12,12,3,5,12,12,2,2,,,,,2,3,0,0,33.3,66.7,0,2,3,2,3,2,295,606,229,537,11,11,4,1,,,,,,,,,,,,,"37,93",espn
+23,2026-08-02,02:15,Atlético Junior,Millonarios,0,1,A,,,,7,17,1,3,11,15,2,7,,,,,3,3,0,0,56.1,43.9,3,7,3,1,2,1,495,373,425,307,12,21,1,4,,,,,,,,,,,,,91,espn
+23,2026-08-02,21:45,Jaguares de Córdoba,Atlético Nacional,0,3,A,,,,19,12,7,6,16,10,8,4,,,,,2,1,0,1,38.9,61.1,6,2,1,2,3,7,265,435,224,382,17,9,3,2,,,,,,,,,,,,,"7,19,32",espn
+23,2026-08-02,23:45,América de Cali,Boyacá Chicó FC,7,0,H,,,,17,4,10,2,16,6,9,2,,,,,2,1,0,0,61.9,38.1,2,2,1,2,2,3,551,344,475,258,16,4,7,0,,,,,,,,,,,,,"5,22,42,48,65,87,89",espn
+24,2026-08-03,02:00,Independiente Santa Fe,Once Caldas,2,2,D,,,,9,22,2,9,4,6,3,4,,,,,2,1,0,0,39.2,60.8,1,9,2,3,7,1,330,523,263,466,15,22,3,4,,,,,,,,,,,,,"4,54,63",espn
+24,2026-08-04,00:15,Deportes Tolima,Independiente Medellín,2,3,A,,,,22,14,11,5,7,10,9,2,,,,,2,2,0,1,66.2,33.8,4,4,1,0,2,9,528,267,453,194,22,11,6,0,,,,,,,,,,,,,"1,16,56,57,84",espn
+24,2026-08-04,02:00,Atlético Bucaramanga,Cúcuta Deportivo,1,1,D,,,,25,8,9,2,12,14,3,1,,,,,5,5,0,1,64.5,35.5,6,1,4,1,1,8,411,234,327,164,33,11,8,3,,,,,,,,,,,,,"13,15",espn
+24,2026-08-04,22:10,Llaneros FC,Fortaleza CEIF,3,1,H,,,,14,9,9,2,12,12,7,3,,,,,4,2,0,0,43.1,56.9,2,6,7,3,1,6,292,400,246,337,22,12,3,4,,,,,,,,,,,,,"3,18,35,93",espn
+24,2026-08-05,00:15,Internacional de Bogotá,Jaguares de Córdoba,1,0,H,,,,22,7,10,4,10,7,8,1,,,,,1,1,0,0,54.5,45.5,3,0,0,0,4,9,470,407,408,330,30,4,8,0,,,,,,,,,,,,,55,espn
+24,2026-08-05,02:20,Millonarios,Deportivo Pasto,2,0,H,,,,17,5,10,1,20,11,8,3,,,,,3,4,0,0,33.0,67.0,4,1,2,1,1,8,244,521,186,459,16,10,7,1,,,,,,,,,,,,,63,espn
+24,2026-08-06,02:30,Once Caldas,América de Cali,0,1,A,,,,13,17,5,5,8,9,3,5,,,,,2,4,1,0,46.9,53.1,3,4,1,2,4,5,425,467,359,405,12,19,4,11,,,,,,,,,,,,,,espn
+24,2026-08-08,00:25,Deportes Tolima,Internacional de Bogotá,2,1,H,,,,14,14,6,5,8,8,8,7,,,,,2,1,0,0,59.0,41.0,3,3,1,1,4,4,518,347,437,277,18,24,4,3,,,,,,,,,,,,,"12,51,61",espn
+24,2026-08-08,20:00,Independiente Santa Fe,Boyacá Chicó FC,2,0,H,,,,8,5,3,1,8,17,2,0,,,,,1,1,0,0,56.9,43.1,1,0,0,3,1,2,524,398,438,322,14,9,5,1,,,,,,,,,,,,,"54,76",espn
+24,2026-08-08,22:20,Fortaleza CEIF,Cúcuta Deportivo,2,0,H,,,,13,17,7,5,13,13,2,2,,,,,2,3,1,0,53.8,46.2,3,2,4,2,5,5,411,355,337,285,16,19,3,7,,,,,,,,,,,,,"38,71",espn
+24,2026-08-09,00:10,Jaguares de Córdoba,Once Caldas,1,1,D,,,,14,22,3,5,10,9,2,5,,,,,4,3,0,0,42.9,57.1,4,8,4,2,4,2,336,445,288,392,11,23,6,3,,,,,,,,,,,,,"70,73",espn
+24,2026-08-09,02:30,Deportivo Pasto,Deportivo Cali,0,2,A,,,,12,20,4,6,18,20,6,3,,,,,4,4,0,0,62.1,37.9,5,7,0,0,4,4,505,317,443,251,26,8,10,3,,,,,,,,,,,,,"33,65",espn
+24,2026-08-09,22:05,Alianza FC,Atlético Bucaramanga,2,3,A,,,,11,7,3,5,11,19,3,0,,,,,1,4,0,0,50.2,49.8,4,0,0,0,2,1,439,441,372,370,13,9,1,3,,,,,,,,,,,,,"5,28,81,90",espn
+25,2026-08-10,02:15,América de Cali,Atlético Nacional,1,0,H,,,,13,16,6,4,15,17,2,13,,,,,3,4,0,0,38.1,61.9,1,3,1,3,4,5,300,472,240,409,9,30,4,10,,,,,,,,,,,,,46,espn
+26,2026-08-19,00:00,Cúcuta Deportivo,Internacional de Bogotá,1,1,D,,,,14,11,7,5,9,17,3,7,,,,,3,4,1,1,48.6,51.4,4,1,2,1,4,6,349,365,281,305,18,18,5,4,,,,,,,,,,,,,"58,99",espn
+26,2026-08-19,22:00,Águilas Doradas,Llaneros FC,1,1,D,,,,15,8,3,2,6,18,5,3,,,,,0,3,0,0,72.4,27.6,7,3,0,1,1,2,499,187,405,101,15,11,2,1,,,,,,,,,,,,,"47,78",espn
+26,2026-08-21,22:05,Jaguares de Córdoba,Boyacá Chicó FC,1,0,H,,,,9,13,6,3,19,9,4,11,,,,,7,3,0,0,42.9,57.1,0,3,2,2,3,5,285,374,228,310,14,27,3,7,,,,,,,,,,,,,10,espn
+26,2026-08-22,00:10,Independiente Santa Fe,América de Cali,0,0,D,,,,18,4,4,0,10,9,8,2,,,,,1,3,0,0,45.0,55.0,5,3,0,0,0,4,252,327,207,283,24,9,3,3,,,,,,,,,,,,,,espn
+26,2026-08-22,01:30,Alianza FC,Deportivo Pereira,0,0,D,,,,20,10,5,5,20,17,4,3,,,,,4,1,0,0,53.7,46.3,4,2,0,1,4,5,402,352,340,293,17,12,4,2,,,,,,,,,,,,,,espn
+26,2026-08-22,21:30,Águilas Doradas,Millonarios,1,1,D,,,,9,9,2,5,13,15,6,3,,,,,6,4,0,0,59.4,40.6,3,3,2,2,4,2,404,270,310,173,9,11,3,1,,,,,,,,,,,,,"52,57",espn
+26,2026-08-22,22:05,Deportes Tolima,Atlético Bucaramanga,0,0,D,,,,14,7,3,1,13,18,6,1,,,,,3,4,0,0,58.5,41.5,6,2,1,1,1,3,475,332,395,261,17,13,4,2,,,,,,,,,,,,,,espn
+26,2026-08-23,00:10,Deportivo Cali,Internacional de Bogotá,2,2,D,,,,13,10,5,4,5,4,6,3,,,,,2,2,0,0,59.2,40.8,2,3,0,0,2,2,468,327,396,265,22,10,8,1,,,,,,,,,,,,,"35,43,62",espn
+26,2026-08-23,02:15,Independiente Medellín,Cúcuta Deportivo,0,1,A,,,,21,7,8,2,12,12,6,1,,,,,0,2,0,0,64.3,35.7,4,0,3,2,1,8,520,286,456,215,13,9,3,4,,,,,,,,,,,,,,espn
+26,2026-08-23,20:00,Fortaleza CEIF,Atlético Nacional,1,2,A,,,,10,18,5,6,14,13,4,7,,,,,2,3,0,0,34.5,65.5,0,4,6,2,4,4,215,410,157,349,11,19,5,7,,,,,,,,,,,,,89,espn
+26,2026-08-23,22:05,Deportivo Pasto,Llaneros FC,0,1,A,,,,5,9,0,1,19,9,5,5,,,,,4,3,2,1,50.8,49.2,0,3,2,5,0,0,306,302,230,225,23,19,4,4,,,,,,,,,,,,,62,espn
+27,2026-08-24,02:15,Atlético Junior,Once Caldas,1,1,D,,,,15,10,4,2,15,13,4,3,,,,,5,5,0,0,46.9,53.1,5,1,2,2,1,3,375,425,320,371,12,13,1,3,,,,,,,,,,,,,"79,88",espn
+27,2026-08-26,00:20,América de Cali,Atlético Junior,4,2,H,,,,19,14,9,5,6,10,4,2,,,,,3,1,1,1,54.8,45.2,6,1,2,2,3,5,501,410,412,338,15,10,4,2,,,,,,,,,,,,,"47,68,87",espn
+27,2026-08-26,02:00,Cúcuta Deportivo,Alianza FC,1,0,H,,,,10,12,3,3,18,15,3,5,,,,,5,6,0,0,54.8,45.2,1,3,1,3,3,2,404,315,328,256,9,21,1,4,,,,,,,,,,,,,63,espn
+27,2026-08-26,22:00,Boyacá Chicó FC,Fortaleza CEIF,0,0,D,,,,13,4,2,1,24,12,3,4,,,,,2,2,0,0,46.1,53.9,4,2,2,3,1,2,294,356,213,264,19,9,2,,,,,,,,,,,,,,,espn
+27,2026-08-27,00:10,Llaneros FC,Millonarios,0,2,A,,,,5,19,2,8,13,14,2,5,,,,,3,3,1,0,32.1,67.9,0,3,2,2,6,2,232,502,160,417,11,15,,4,,,,,,,,,,,,,"29,82",espn
+27,2026-08-27,02:30,Atlético Nacional,Deportivo Cali,2,1,H,,,,15,8,9,3,15,14,3,2,,,,,3,3,1,0,51.0,49.0,3,0,0,8,2,7,383,366,297,292,4,8,1,4,,,,,,,,,,,,,"18,64",espn
+27,2026-08-28,02:15,Internacional de Bogotá,Deportivo Pasto,1,1,D,,,,15,9,3,3,14,9,10,2,,,,,0,3,0,0,51.1,48.9,6,4,3,0,2,2,396,393,321,319,28,12,10,3,,,,,,,,,,,,,9,espn
+27,2026-08-29,00:30,Atlético Junior,Independiente Santa Fe,1,1,D,,,,19,14,4,4,15,13,6,5,,,,,2,2,0,0,56.9,43.1,5,6,1,1,3,3,425,326,351,247,27,17,9,6,,,,,,,,,,,,,66,espn
+27,2026-08-29,22:25,Jaguares de Córdoba,América de Cali,2,2,D,,,,6,20,3,8,10,12,3,13,,,,,3,3,0,0,34.8,65.2,2,6,1,2,5,1,288,518,219,461,9,48,3,11,,,,,,,,,,,,,"44,50,90",espn
+27,2026-08-30,00:15,Millonarios,Internacional de Bogotá,0,0,D,,,,14,10,6,2,9,13,7,5,,,,,3,3,0,0,61.5,38.5,4,5,1,3,2,6,454,281,391,219,19,14,5,6,,,,,,,,,,,,,,espn
+27,2026-08-30,02:30,Alianza FC,Atlético Nacional,1,5,A,,,,8,23,2,14,16,13,2,6,,,,,4,1,0,0,37.1,62.9,1,2,3,3,9,1,248,439,179,375,15,9,5,2,,,,,,,,,,,,,"5,19,24,34,79",espn
+27,2026-08-30,20:00,Águilas Doradas,Boyacá Chicó FC,2,2,D,,,,10,3,6,3,4,9,10,2,,,,,1,2,0,0,82.9,17.1,1,0,1,2,1,4,389,76,346,38,17,6,6,2,,,,,,,,,,,,,"44,63,84",espn
+27,2026-08-30,22:10,Independiente Medellín,Llaneros FC,2,1,H,,,,11,7,3,1,10,10,2,5,,,,,4,4,0,0,50.2,49.8,2,4,1,1,0,1,421,401,357,335,8,25,3,4,,,,,,,,,,,,,21,espn
+28,2026-08-31,00:00,Deportivo Pasto,Deportivo Pereira,1,2,A,,,,31,8,5,3,8,11,8,3,,,,,2,3,1,0,54.8,45.2,8,1,1,2,1,4,421,368,377,298,36,8,8,1,,,,,,,,,,,,,"5,21,41",espn
+28,2026-08-31,02:20,Deportivo Cali,Atlético Bucaramanga,1,1,D,,,,13,8,4,3,10,20,1,2,,,,,3,4,1,1,66.1,33.9,2,0,2,2,2,3,490,249,431,182,15,8,5,3,,,,,,,,,,,,,99,espn
+28,2026-09-01,02:05,Deportes Tolima,Cúcuta Deportivo,2,1,H,,,,15,5,6,2,11,8,6,2,,,,,4,2,1,0,54.6,45.4,2,1,4,3,1,4,461,373,388,298,13,17,6,1,,,,,,,,,,,,,"47,69,90",espn
+28,2026-09-02,02:00,Fortaleza CEIF,Once Caldas,1,2,A,,,,9,21,2,7,7,14,0,4,,,,,1,1,1,0,44.5,55.5,3,3,2,0,5,1,385,475,328,411,8,16,2,5,,,,,,,,,,,,,"27,41",espn
+28,2026-09-03,02:25,Independiente Santa Fe,Millonarios,3,2,H,,,,12,20,6,9,10,13,7,8,,,,,1,5,1,0,45.9,54.1,2,5,2,3,7,3,313,364,238,294,11,23,2,7,,,,,,,,,,,,,"6,47,50,71,73",espn
+28,2026-09-03,22:00,América de Cali,Alianza FC,3,0,H,,,,15,7,6,2,15,12,3,4,,,,,1,1,0,0,61.8,38.2,4,1,1,0,2,3,490,291,435,236,15,17,7,4,,,,,,,,,,,,,"48,63",espn
+28,2026-09-04,02:00,Deportivo Pereira,Independiente Medellín,0,3,A,,,,9,21,4,9,9,13,2,4,,,,,2,4,0,0,44.1,55.9,3,1,1,0,5,4,395,507,344,466,13,13,2,6,,,,,,,,,,,,,"48,52,81",espn
+28,2026-09-05,00:10,Cúcuta Deportivo,Deportivo Pasto,2,2,D,,,,13,8,5,4,16,14,2,5,,,,,4,3,1,2,37.8,62.2,3,0,5,1,2,3,270,448,212,388,15,24,2,4,,,,,,,,,,,,,"14,16,31",espn
+28,2026-09-05,00:25,Independiente Santa Fe,Fortaleza CEIF,2,2,D,,,,16,18,7,5,11,8,4,3,,,,,1,3,0,0,49.5,50.5,3,4,0,1,4,5,405,406,337,344,11,15,3,6,,,,,,,,,,,,,"17,23,77,91",espn
+28,2026-09-05,22:00,Boyacá Chicó FC,Once Caldas,2,0,H,,,,3,13,2,6,17,9,4,8,,,,,3,2,1,1,27.8,72.2,0,3,0,4,6,0,196,494,131,430,7,34,0,8,,,,,,,,,,,,,"2,45",espn
+28,2026-09-06,00:10,Deportivo Pereira,Millonarios,1,1,D,,,,9,11,2,7,13,12,2,3,,,,,2,1,0,0,48.0,52.0,2,2,0,2,6,0,455,498,366,417,11,12,6,4,,,,,,,,,,,,,"67,69",espn
+28,2026-09-06,02:30,Atlético Junior,Jaguares de Córdoba,3,3,D,,,,18,12,7,5,17,9,7,5,,,,,4,3,0,0,56.6,43.4,3,2,3,0,2,4,357,276,283,203,24,12,12,6,,,,,,,,,,,,,"6,62,77,90",espn
+28,2026-09-06,22:00,Internacional de Bogotá,Águilas Doradas,2,2,D,,,,10,16,4,3,20,8,4,12,,,,,7,2,0,1,38.0,62.0,6,4,5,1,1,2,300,491,233,422,14,18,2,4,,,,,,,,,,,,,"6,53,79",espn
+29,2026-09-07,00:00,Llaneros FC,Deportes Tolima,1,2,A,,,,15,17,2,8,13,10,4,8,,,,,2,1,0,0,46.8,53.2,4,2,4,2,6,1,306,356,237,283,24,22,11,6,,,,,,,,,,,,,"18,23",espn
+29,2026-09-11,00:15,Jaguares de Córdoba,Fortaleza CEIF,2,2,D,,,,18,8,6,2,13,15,5,7,,,,,3,2,0,0,61.0,39.0,3,3,1,1,0,4,420,271,365,206,30,11,7,2,,,,,,,,,,,,,"54,79,85",espn
+29,2026-09-11,02:00,Millonarios,Deportivo Cali,1,1,D,,,,20,11,7,5,15,13,7,3,,,,,5,5,0,0,53.5,46.5,8,1,2,4,4,6,404,360,318,291,25,13,8,3,,,,,,,,,,,,,60,espn
+29,2026-09-12,00:10,Boyacá Chicó FC,Independiente Medellín,2,1,H,,,,13,12,5,5,11,16,5,1,,,,,1,3,1,0,42.8,57.2,4,4,2,2,5,3,310,421,247,360,14,11,4,3,,,,,,,,,,,,,"8,27",espn
+29,2026-09-12,02:30,Independiente Santa Fe,Deportes Tolima,1,0,H,,,,13,9,4,2,11,9,5,5,,,,,3,2,0,0,44.2,55.8,4,1,3,1,2,3,405,513,337,446,16,18,2,4,,,,,,,,,,,,,61,espn
+29,2026-09-12,22:05,Internacional de Bogotá,Llaneros FC,3,2,H,,,,18,9,8,4,8,5,5,6,,,,,3,1,0,0,47.4,52.6,4,2,1,4,3,5,369,432,291,335,31,12,10,2,,,,,,,,,,,,,"12,16,32,41",espn
+29,2026-09-13,00:10,Once Caldas,Deportivo Cali,1,2,A,,,,28,12,9,6,16,8,5,0,,,,,2,3,0,0,62.5,37.5,7,3,2,0,4,8,504,307,421,233,19,6,6,1,,,,,,,,,,,,,"12,83",espn
+29,2026-09-13,02:20,Alianza FC,Atlético Junior,1,0,H,,,,12,19,4,5,14,12,4,6,,,,,4,4,1,0,27.7,72.3,2,8,2,0,5,3,182,471,118,394,9,26,3,6,,,,,,,,,,,,,4,espn
+29,2026-09-13,20:00,Deportivo Pereira,Atlético Bucaramanga,1,3,A,,,,10,12,3,7,18,5,4,2,,,,,1,2,0,0,54.9,45.1,2,5,2,3,4,2,485,404,392,319,10,8,2,3,,,,,,,,,,,,,"5,28,93",espn
+29,2026-09-13,22:05,Atlético Nacional,Águilas Doradas,2,0,H,,,,14,9,5,2,13,8,7,3,,,,,2,1,0,0,61.2,38.8,4,2,2,5,2,4,423,262,350,205,18,11,1,2,,,,,,,,,,,,,"68,83",espn
+30,2026-09-14,02:15,Cúcuta Deportivo,Millonarios,1,2,A,,,,16,16,8,8,9,10,7,5,,,,,1,1,0,0,47.9,52.1,1,1,1,4,6,7,324,359,238,273,20,14,5,4,,,,,,,,,,,,,"58,84",espn
+30,2026-09-15,02:00,América de Cali,Deportivo Pasto,0,1,A,,,,10,12,2,5,12,15,3,3,,,,,2,4,1,1,52.8,47.2,4,1,1,1,4,2,501,444,412,364,15,12,1,4,,,,,,,,,,,,,,espn
+30,2026-09-16,00:15,Once Caldas,Deportes Tolima,1,0,H,,,,13,19,5,4,15,10,3,6,,,,,2,4,0,0,35.5,64.5,7,5,1,2,4,4,314,567,242,492,10,20,1,2,,,,,,,,,,,,,8,espn
+30,2026-09-16,01:30,Boyacá Chicó FC,Alianza FC,1,2,A,,,,10,5,2,4,9,6,11,2,,,,,3,1,0,0,63.9,36.1,2,0,1,1,2,1,474,279,404,200,37,7,7,2,,,,,,,,,,,,,"10,30",espn
+30,2026-09-17,02:20,Internacional de Bogotá,Atlético Nacional,2,3,A,,,,6,19,4,8,18,10,3,9,,,,,2,1,0,0,27.1,72.9,1,3,5,1,5,2,221,604,143,532,9,23,3,5,,,,,,,,,,,,,"20,34,62,83",espn
+30,2026-09-18,01:00,Atlético Bucaramanga,Independiente Medellín,2,2,D,,,,8,16,3,5,13,16,1,8,,,,,2,3,1,0,31.2,68.8,3,3,1,2,3,1,215,471,146,409,12,31,2,9,,,,,,,,,,,,,"26,40,51",espn
+30,2026-09-18,22:00,Águilas Doradas,Deportivo Pereira,2,2,D,,,,12,11,6,7,8,12,7,5,,,,,3,6,0,0,55.3,44.7,3,2,0,0,5,4,277,214,214,145,14,20,3,5,,,,,,,,,,,,,"22,69,71",espn
+30,2026-09-19,00:10,Deportivo Cali,Cúcuta Deportivo,3,0,H,,,,17,5,7,2,10,9,5,1,,,,,2,2,0,0,52.3,47.7,4,0,4,0,2,3,459,424,396,344,18,10,9,1,,,,,,,,,,,,,"39,84",espn
+30,2026-09-19,20:00,Millonarios,Boyacá Chicó FC,3,0,H,,,,24,6,12,3,11,9,6,6,,,,,1,3,0,0,57.6,42.4,5,2,1,2,3,8,433,320,357,238,19,12,4,1,,,,,,,,,,,,,"29,71,94",espn
+30,2026-09-19,22:05,Alianza FC,Independiente Santa Fe,1,4,A,,,,16,9,2,7,4,7,6,6,,,,,3,2,0,0,49.8,50.2,3,0,0,1,3,1,419,436,350,357,29,15,8,2,,,,,,,,,,,,,"29,32,47,75,93",espn
+30,2026-09-20,00:10,Deportes Tolima,América de Cali,1,1,D,,,,28,5,8,1,10,4,9,2,,,,,1,4,1,1,67.1,32.9,5,0,3,3,0,7,583,293,520,211,33,5,6,1,,,,,,,,,,,,,22,espn
+30,2026-09-20,02:15,Deportivo Pasto,Once Caldas,1,0,H,,,,18,16,5,5,10,8,5,4,,,,,3,3,0,1,63.1,36.9,3,3,4,3,5,4,483,279,421,216,15,12,7,4,,,,,,,,,,,,,49,espn
+30,2026-09-20,20:00,Fortaleza CEIF,Atlético Junior,1,4,A,,,,8,8,2,6,15,20,2,1,,,,,3,1,1,0,41.0,59.0,5,1,1,0,2,1,319,469,274,431,11,10,2,3,,,,,,,,,,,,,"19,26,48,53,65",espn
+30,2026-09-20,22:05,Atlético Bucaramanga,Internacional de Bogotá,2,0,H,,,,14,15,4,4,10,8,2,11,,,,,3,2,0,0,42.9,57.1,1,3,1,3,4,2,369,477,283,391,10,25,4,5,,,,,,,,,,,,,95,espn
+31,2026-09-21,02:15,Llaneros FC,Atlético Nacional,2,0,H,,,,8,20,5,5,15,12,4,9,,,,,5,2,0,0,20.9,79.1,2,9,2,4,5,3,141,540,76,480,7,24,3,3,,,,,,,,,,,,,"15,34",espn
+31,2026-09-22,00:00,Independiente Medellín,Jaguares de Córdoba,2,1,H,,,,24,7,9,1,9,11,7,3,,,,,2,2,0,1,54.6,45.4,7,2,3,2,0,7,410,342,358,288,17,9,5,1,,,,,,,,,,,,,"25,32",espn
+31,2026-09-23,02:00,Independiente Santa Fe,Deportivo Cali,0,1,A,,,,19,9,5,4,11,9,9,3,,,,,2,2,1,0,55.0,45.0,3,0,1,0,3,5,470,395,405,334,29,13,5,2,,,,,,,,,,,,,38,espn
+31,2026-09-24,01:30,América de Cali,Águilas Doradas,1,0,H,,,,19,7,5,1,16,15,11,1,,,,,3,4,0,0,49.6,50.4,6,3,2,1,1,4,400,413,339,355,18,12,2,1,,,,,,,,,,,,,27,espn
+31,2026-09-25,00:10,Boyacá Chicó FC,Deportivo Pasto,3,0,H,,,,7,14,5,3,18,7,0,4,,,,,1,0,0,0,44.0,56.0,1,2,2,1,3,2,305,379,227,300,10,20,0,6,,,,,,,,,,,,,"68,70,86",espn
+31,2026-09-25,01:30,Atlético Nacional,Millonarios,1,1,D,,,,13,4,3,3,16,17,3,2,,,,,3,2,1,0,59.0,41.0,1,0,1,2,2,2,390,270,323,190,13,11,2,2,,,,,,,,,,,,,39,espn
+31,2026-09-26,00:15,Cúcuta Deportivo,Llaneros FC,2,1,H,,,,11,21,3,11,16,10,2,3,,,,,2,5,0,1,34.1,65.9,6,5,0,2,10,1,256,488,200,417,7,17,1,3,,,,,,,,,,,,,"6,48,57",espn
+31,2026-09-26,02:15,Once Caldas,Atlético Bucaramanga,1,3,A,,,,29,8,12,5,10,15,9,1,,,,,1,6,0,0,69.9,30.1,3,1,3,1,2,11,559,246,490,173,30,8,13,4,,,,,,,,,,,,,"2,12,59,61",espn
+31,2026-09-26,22:00,Deportivo Pereira,Internacional de Bogotá,0,0,D,,,,9,16,3,3,9,12,5,4,,,,,6,4,0,0,51.7,48.3,1,4,3,2,3,3,315,299,226,219,23,15,7,4,,,,,,,,,,,,,,espn
+31,2026-09-27,00:05,Fortaleza CEIF,Deportes Tolima,2,2,D,,,,14,7,6,1,16,15,8,0,,,,,5,6,1,0,56.9,43.1,2,0,2,1,0,4,447,350,380,272,23,3,3,1,,,,,,,,,,,,,"30,73",espn
+31,2026-09-27,02:20,Atlético Junior,Independiente Medellín,2,0,H,,,,21,9,9,4,18,10,2,6,,,,,1,3,0,1,64.5,35.5,4,3,4,1,4,8,460,251,407,187,24,11,10,2,,,,,,,,,,,,,"75,79",espn
+31,2026-09-27,22:00,Jaguares de Córdoba,Alianza FC,1,2,A,,,,15,16,6,8,6,9,7,6,,,,,4,2,0,0,57.5,42.5,4,2,3,0,6,5,469,362,404,298,33,13,7,5,,,,,,,,,,,,,"15,39,72",espn
+32,2026-09-28,02:10,Deportivo Cali,Águilas Doradas,2,0,H,,,,12,17,9,3,11,13,4,4,,,,,3,2,0,0,40.7,59.3,1,7,2,5,3,7,328,476,244,401,11,15,4,2,,,,,,,,,,,,,,espn
+32,2026-09-29,21:30,Deportivo Pereira,Independiente Santa Fe,1,2,A,,,,10,9,4,6,13,15,7,2,,,,,4,4,1,1,64.8,35.2,3,2,4,0,4,3,471,268,404,193,36,5,7,3,,,,,,,,,,,,,"5,50,60",espn
+32,2026-09-30,02:05,Independiente Medellín,Millonarios,2,2,D,,,,9,9,3,4,12,14,2,4,,,,,2,3,0,0,50.1,49.9,3,3,0,1,3,1,397,401,322,335,12,9,4,2,,,,,,,,,,,,,"24,45,53",espn
+32,2026-10-01,02:00,Atlético Nacional,Atlético Junior,3,1,H,,,,19,9,6,2,13,16,7,5,,,,,5,5,0,0,57.6,42.4,3,2,0,4,1,3,421,295,367,241,9,18,2,5,,,,,,,,,,,,,"8,17,24,71",espn
+32,2026-10-03,02:30,Deportivo Cali,Alianza FC,3,1,H,,,,8,13,4,4,10,14,3,5,,,,,4,5,1,0,62.4,37.6,0,1,2,1,3,1,507,307,443,236,22,13,4,4,,,,,,,,,,,,,61,espn
+32,2026-10-03,20:00,Águilas Doradas,Jaguares de Córdoba,2,0,H,,,,26,4,8,0,11,7,7,5,,,,,4,3,0,1,60.2,39.8,8,2,2,3,0,5,436,297,376,219,30,10,8,2,,,,,,,,,,,,,"90,97",espn
+32,2026-10-03,22:05,Deportes Tolima,Boyacá Chicó FC,0,0,D,,,,18,1,6,1,17,8,10,0,,,,,2,1,0,0,74.8,25.2,2,0,6,3,1,6,585,204,510,112,25,4,7,1,,,,,,,,,,,,,,espn
+32,2026-10-04,00:10,Atlético Bucaramanga,Atlético Junior,3,1,H,,,,12,24,4,8,8,7,2,7,,,,,2,1,1,0,41.7,58.3,2,4,1,1,7,2,360,484,295,405,7,25,1,8,,,,,,,,,,,,,"7,25,33,37",espn
+32,2026-10-04,20:00,Deportivo Pasto,Fortaleza CEIF,0,0,D,,,,5,12,0,6,19,13,3,1,,,,,3,1,0,0,49.8,50.2,1,3,3,0,6,0,384,398,314,328,12,6,3,2,,,,,,,,,,,,,,espn
+32,2026-10-04,22:05,Cúcuta Deportivo,Deportivo Pereira,4,0,H,,,,13,4,6,0,14,6,6,0,,,,,6,3,0,1,68.5,31.5,3,0,0,0,0,2,529,240,487,192,21,8,5,2,,,,,,,,,,,,,"25,32,74",espn
+32,2026-10-04,22:05,Internacional de Bogotá,Once Caldas,1,1,D,,,,18,7,3,5,19,8,1,5,,,,,1,2,0,0,42.8,57.2,6,1,1,5,4,2,336,477,296,417,27,12,7,2,,,,,,,,,,,,,"6,21",espn
+33,2026-10-05,02:15,Llaneros FC,América de Cali,1,2,A,,,,12,13,5,6,12,12,7,4,,,,,3,2,0,0,40.3,59.7,0,2,4,0,4,4,311,468,222,375,15,18,6,3,,,,,,,,,,,,,73,espn
+33,2026-10-06,01:00,Independiente Medellín,Independiente Santa Fe,0,1,A,,,,20,16,6,6,11,13,7,5,,,,,5,4,0,0,59.9,40.1,6,4,3,1,4,6,439,297,383,241,21,8,3,3,,,,,,,,,,,,,,espn
+33,2026-10-08,00:05,Atlético Nacional,Deportes Tolima,0,0,D,,,,14,16,6,8,12,11,2,6,,,,,0,2,0,0,59.6,40.4,3,2,4,1,8,6,460,311,405,243,10,11,0,4,,,,,,,,,,,,,,espn
+33,2026-10-09,00:00,Alianza FC,Águilas Doradas,2,2,D,,,,20,12,6,5,18,11,6,6,,,,,6,3,1,0,59.1,40.9,8,2,3,2,3,4,371,264,304,181,23,12,1,3,,,,,,,,,,,,,"48,90,99",espn
+33,2026-10-09,02:10,Fortaleza CEIF,Millonarios,1,1,D,,,,17,13,3,5,15,11,3,5,,,,,3,2,0,1,56.2,43.8,6,2,1,0,4,2,494,375,442,325,13,21,4,3,,,,,,,,,,,,,88,espn
+33,2026-10-10,00:10,Atlético Junior,Internacional de Bogotá,2,2,D,,,,19,18,4,4,13,7,6,7,,,,,2,1,0,0,52.2,47.8,7,9,2,0,2,2,382,355,326,288,23,16,3,4,,,,,,,,,,,,,"25,71,74",espn
+33,2026-10-10,02:10,Once Caldas,Llaneros FC,1,0,H,,,,15,10,4,5,14,11,5,4,,,,,2,3,0,1,60.0,40.0,4,1,3,2,5,3,460,295,409,242,12,18,4,6,,,,,,,,,,,,,68,espn
+33,2026-10-10,21:30,Deportivo Pereira,Deportivo Cali,0,0,D,,,,4,7,1,2,17,8,3,3,,,,,2,0,0,1,51.7,48.3,1,3,1,1,2,1,373,351,324,292,17,14,0,5,,,,,,,,,,,,,,espn
+33,2026-10-11,00:10,Boyacá Chicó FC,Cúcuta Deportivo,0,1,A,,,,15,7,1,4,14,5,11,1,,,,,3,2,0,0,64.5,35.5,3,0,4,5,3,1,386,221,289,130,25,7,2,0,,,,,,,,,,,,,70,espn
+33,2026-10-11,22:05,Jaguares de Córdoba,Deportes Tolima,3,2,H,,,,9,18,5,6,14,11,0,8,,,,,3,3,0,0,39.1,60.9,3,4,1,0,4,2,301,463,252,401,5,18,1,3,,,,,,,,,,,,,"40,67,77,93",espn
+34,2026-10-12,02:15,América de Cali,Independiente Medellín,1,2,A,,,,12,14,3,4,9,10,2,7,,,,,1,3,1,0,51.4,48.6,4,2,1,2,2,2,408,374,345,324,6,16,2,5,,,,,,,,,,,,,7,espn
+34,2026-10-13,00:30,Atlético Bucaramanga,Águilas Doradas,1,1,D,,,,14,11,4,2,15,10,3,6,,,,,5,3,0,0,36.4,63.6,7,4,1,0,1,3,299,532,220,448,15,19,1,2,,,,,,,,,,,,,"35,100",espn
+34,2026-10-14,22:30,Atlético Junior,Deportivo Pereira,1,1,D,,,,14,5,3,1,8,11,9,3,,,,,2,3,0,0,49.1,50.9,3,1,1,0,0,2,387,401,325,324,18,16,6,1,,,,,,,,,,,,,58,espn
+34,2026-10-17,00:00,Millonarios,Jaguares de Córdoba,4,1,H,,,,21,3,9,1,16,9,3,0,,,,,7,4,0,0,50.5,49.5,3,2,4,3,0,5,379,372,312,311,13,8,5,0,,,,,,,,,,,,,"34,40,70",espn
+34,2026-10-17,21:00,Boyacá Chicó FC,Atlético Nacional,1,4,A,,,,11,12,4,5,13,10,5,5,,,,,2,3,0,0,37.9,62.1,3,3,5,2,1,3,299,502,231,430,16,11,3,0,,,,,,,,,,,,,"16,50,83,85,91",espn
+34,2026-10-18,00:05,Llaneros FC,Independiente Santa Fe,1,0,H,,,,16,13,10,4,10,10,7,3,,,,,3,2,0,0,52.3,47.7,0,5,2,2,5,9,453,409,377,334,15,15,2,2,,,,,,,,,,,,,,espn
+34,2026-10-18,02:10,Independiente Medellín,Once Caldas,0,2,A,,,,9,11,3,5,18,5,2,3,,,,,3,3,0,0,51.0,49.0,2,1,1,2,3,3,376,370,303,288,11,5,2,0,,,,,,,,,,,,,"35,65",espn
+34,2026-10-18,20:00,Águilas Doradas,Deportes Tolima,2,1,H,,,,11,6,3,3,8,18,4,3,,,,,2,4,0,0,45.9,54.1,3,1,0,2,2,1,289,346,219,268,7,8,0,0,,,,,,,,,,,,,"14,24,94",espn
+34,2026-10-18,22:00,Atlético Bucaramanga,América de Cali,1,1,D,,,,8,14,2,4,8,15,2,8,,,,,1,2,1,0,32.5,67.5,2,3,2,0,3,1,259,535,184,466,9,23,1,4,,,,,,,,,,,,,"47,71",espn
+35,2026-10-19,02:10,Deportivo Cali,Atlético Junior,0,0,D,,,,26,8,9,2,10,6,7,1,,,,,0,2,0,1,53.7,46.3,5,3,0,0,2,9,406,368,332,276,31,4,4,1,,,,,,,,,,,,,,espn
+35,2026-10-20,00:15,Internacional de Bogotá,Fortaleza CEIF,2,1,H,,,,7,21,2,3,9,10,3,6,,,,,0,4,1,0,29.0,71.0,4,5,2,3,2,0,216,517,162,466,9,35,2,8,,,,,,,,,,,,,"13,74,80",espn
+35,2026-10-20,00:30,Cúcuta Deportivo,Atlético Nacional,1,0,H,,,,6,18,1,8,10,10,3,9,,,,,1,1,0,0,29.8,70.2,3,3,2,0,8,1,264,618,199,546,10,24,2,5,,,,,,,,,,,,,18,espn
+35,2026-10-20,02:05,Deportivo Pasto,Alianza FC,0,1,A,,,,12,6,3,1,9,19,4,1,,,,,0,3,0,1,70.6,29.4,3,2,2,0,0,3,622,257,528,186,21,11,2,2,,,,,,,,,,,,,39,espn
+35,2026-10-20,22:30,Deportivo Pereira,Boyacá Chicó FC,2,0,H,,,,14,9,5,4,12,12,2,7,,,,,2,5,0,2,55.9,44.1,3,0,5,1,4,3,432,338,364,255,12,15,3,3,,,,,,,,,,,,,40,espn
+35,2026-10-21,00:15,Llaneros FC,Deportivo Cali,0,3,A,,,,11,9,2,7,13,12,6,3,,,,,2,1,1,0,56.4,43.6,3,1,2,2,4,2,445,349,375,260,14,7,3,0,,,,,,,,,,,,,"11,63",espn
+35,2026-10-21,02:30,Millonarios,Once Caldas,1,1,D,,,,14,13,3,4,15,16,5,3,,,,,4,2,0,0,46.6,53.4,2,3,1,1,3,2,385,441,341,387,8,11,2,2,,,,,,,,,,,,,"68,89",espn
+35,2026-10-22,02:20,Independiente Santa Fe,Jaguares de Córdoba,2,1,H,,,,17,16,6,2,11,14,5,4,,,,,2,1,0,0,49.5,50.5,5,2,2,0,1,4,369,372,304,311,18,23,2,6,,,,,,,,,,,,,"5,81,92",espn
+35,2026-10-23,00:00,Boyacá Chicó FC,Atlético Bucaramanga,1,0,H,,,,14,7,5,2,15,9,3,3,,,,,3,1,0,0,49.5,50.5,2,0,4,3,2,4,351,364,270,277,9,8,2,1,,,,,,,,,,,,,64,espn
+35,2026-10-23,02:00,Atlético Nacional,Deportivo Pasto,3,0,H,,,,20,5,8,0,15,8,3,2,,,,,3,1,0,0,63.4,36.6,5,4,0,2,0,5,584,328,517,261,4,8,1,2,,,,,,,,,,,,,"13,52,90",espn
+35,2026-10-24,00:05,América de Cali,Cúcuta Deportivo,3,1,H,,,,15,12,7,4,12,8,6,4,,,,,2,0,0,1,57.9,42.1,0,3,4,1,3,4,469,337,416,279,12,16,3,4,,,,,,,,,,,,,"11,94",espn
+35,2026-10-24,02:10,Atlético Junior,Águilas Doradas,1,0,H,,,,12,7,4,1,16,11,4,7,,,,,3,2,0,0,35.3,64.7,3,0,3,2,1,3,244,453,182,372,11,17,1,3,,,,,,,,,,,,,45,espn
+35,2026-10-25,00:10,Atlético Nacional,Independiente Medellín,2,1,H,,,,8,13,5,3,11,15,3,9,,,,,1,3,0,0,59.1,40.9,1,7,2,4,2,3,421,282,351,220,9,14,1,0,,,,,,,,,,,,,"53,73",espn
+35,2026-10-25,02:15,Once Caldas,Deportivo Pereira,1,1,D,,,,27,8,12,2,6,6,12,0,,,,,4,3,1,1,63.5,36.5,4,3,3,2,1,11,542,320,494,270,31,8,9,0,,,,,,,,,,,,,90,espn
+35,2026-10-25,20:00,Fortaleza CEIF,Deportivo Cali,1,1,D,,,,15,11,3,3,11,4,6,2,,,,,2,2,1,0,50.2,49.8,5,1,2,1,2,2,425,416,364,358,16,20,1,5,,,,,,,,,,,,,"14,46",espn
+35,2026-10-25,22:05,Alianza FC,Internacional de Bogotá,1,0,H,,,,12,4,5,1,15,15,8,2,,,,,3,1,0,1,53.8,46.2,3,1,1,2,1,4,427,378,368,307,20,10,5,3,,,,,,,,,,,,,31,espn
+36,2026-10-26,00:00,Jaguares de Córdoba,Llaneros FC,1,0,H,,,,12,13,3,3,16,12,5,8,,,,,3,4,0,1,53.7,46.3,3,5,1,3,3,2,375,326,317,259,21,17,4,4,,,,,,,,,,,,,66,espn
+36,2026-10-26,02:15,Deportes Tolima,Deportivo Pasto,0,1,A,,,,19,11,5,2,10,10,10,1,,,,,5,4,0,0,72.0,28.0,5,2,2,0,1,5,547,222,447,130,30,4,7,2,,,,,,,,,,,,,33,espn
+36,2026-10-27,00:00,Cúcuta Deportivo,Águilas Doradas,0,2,A,,,,18,14,6,7,11,12,13,2,,,,,3,2,0,0,52.3,47.7,3,1,2,2,5,5,333,322,259,245,40,13,12,4,,,,,,,,,,,,,33,espn
+36,2026-10-27,02:05,Independiente Santa Fe,Atlético Bucaramanga,2,1,H,,,,19,11,6,4,8,9,4,3,,,,,3,1,0,1,46.4,53.6,6,3,0,3,3,4,393,456,316,377,12,17,4,3,,,,,,,,,,,,,"31,80,93",espn
+36,2026-10-28,00:00,Once Caldas,Alianza FC,1,0,H,,,,27,7,8,2,7,13,8,1,,,,,2,3,0,0,56.0,44.0,11,2,0,2,2,7,451,352,392,286,21,12,5,2,,,,,,,,,,,,,52,espn
+36,2026-10-28,02:05,Boyacá Chicó FC,Atlético Junior,1,1,D,,,,18,5,3,3,11,10,10,4,,,,,2,2,0,0,45.5,54.5,10,0,0,0,2,2,290,360,204,261,17,9,6,3,,,,,,,,,,,,,84,espn
+36,2026-10-29,00:30,América de Cali,Fortaleza CEIF,2,1,H,,,,17,15,7,8,11,11,3,3,,,,,0,1,0,0,56.4,43.6,3,4,0,2,7,5,546,420,481,368,19,14,6,3,,,,,,,,,,,,,"52,55,63",espn
+36,2026-10-29,02:05,Internacional de Bogotá,Independiente Medellín,3,1,H,,,,15,19,7,7,5,10,5,11,,,,,2,3,1,0,35.9,64.1,1,4,0,2,5,4,277,516,223,441,21,22,3,7,,,,,,,,,,,,,"24,67,73,92",espn
+36,2026-10-30,02:30,Atlético Nacional,Independiente Santa Fe,2,0,H,,,,6,6,2,1,11,11,1,3,,,,,3,4,0,0,64.2,35.8,2,2,4,3,1,1,689,364,606,291,6,19,2,3,,,,,,,,,,,,,"24,28",espn
+36,2026-10-30,22:00,Deportivo Pereira,Jaguares de Córdoba,1,0,H,,,,16,18,3,5,12,7,7,12,,,,,1,2,0,0,43.4,56.6,3,6,2,0,5,2,348,442,288,382,20,36,7,4,,,,,,,,,,,,,71,espn
+36,2026-10-31,00:00,Llaneros FC,Atlético Junior,3,2,H,,,,11,15,4,3,14,13,2,1,,,,,1,2,0,0,45.9,54.1,3,2,0,2,1,1,336,403,264,321,17,12,2,5,,,,,,,,,,,,,"17,50,73,80",espn
+36,2026-10-31,02:05,Atlético Bucaramanga,Deportivo Pasto,2,1,H,,,,21,13,7,5,13,11,2,3,,,,,3,4,0,0,64.0,36.0,5,4,3,1,4,6,505,282,414,208,14,8,4,1,,,,,,,,,,,,,"23,43,66",espn
+36,2026-11-01,00:10,Independiente Medellín,Alianza FC,2,1,H,,,,11,9,5,2,15,17,11,3,,,,,2,3,1,0,45.8,54.2,2,3,0,0,2,3,320,385,232,299,19,13,4,2,,,,,,,,,,,,,"37,45,87",espn
+36,2026-11-01,22:05,Deportivo Cali,Boyacá Chicó FC,2,0,H,,,,9,11,6,2,17,13,5,2,,,,,1,2,1,0,53.8,46.2,1,3,4,0,2,4,436,376,367,309,13,11,1,5,,,,,,,,,,,,,"32,79",espn
+37,2026-11-02,22:05,Águilas Doradas,Fortaleza CEIF,1,0,H,,,,11,7,3,0,11,6,3,0,,,,,2,3,0,0,57.4,42.6,4,2,1,4,0,2,471,350,380,273,12,7,3,1,,,,,,,,,,,,,78,espn
+37,2026-11-03,00:20,Deportivo Pasto,Jaguares de Córdoba,2,0,H,,,,21,8,6,4,14,10,9,0,,,,,6,1,0,0,48.5,51.5,8,1,0,3,4,4,374,422,314,357,29,7,9,2,,,,,,,,,,,,,"71,95",espn
+37,2026-11-03,02:15,Atlético Bucaramanga,Atlético Nacional,1,1,D,,,,14,13,4,7,10,17,7,2,,,,,4,6,0,0,45.2,54.8,1,3,6,5,6,3,323,415,257,342,26,7,6,1,,,,,,,,,,,,,"7,76",espn
+37,2026-11-03,21:30,Deportivo Pereira,Deportes Tolima,1,3,A,,,,13,14,4,5,11,9,7,2,,,,,2,3,0,0,54.2,45.8,5,1,2,2,2,3,526,453,452,383,20,9,5,2,,,,,,,,,,,,,"13,16,18,47",espn
+37,2026-11-04,00:30,Cúcuta Deportivo,Independiente Santa Fe,1,0,H,,,,9,15,3,6,20,15,2,6,,,,,1,2,0,0,38.3,61.7,1,2,2,0,6,2,301,485,225,409,9,18,4,6,,,,,,,,,,,,,62,espn
+37,2026-11-05,02:30,Millonarios,América de Cali,0,0,D,,,,26,4,8,2,4,16,7,4,,,,,1,3,0,0,56.3,43.7,6,1,2,1,2,8,511,415,439,320,39,10,9,3,,,,,,,,,,,,,,espn
+37,2026-11-06,00:00,Boyacá Chicó FC,Internacional de Bogotá,2,1,H,,,,10,12,4,5,11,14,7,11,,,,,2,2,0,0,52.0,48.0,1,1,1,5,5,2,302,264,247,218,12,30,3,8,,,,,,,,,,,,,"33,44,59",espn
+37,2026-11-07,00:10,Atlético Nacional,Deportivo Pereira,4,3,H,,,,25,11,8,5,11,12,9,1,,,,,4,4,0,0,73.1,26.9,7,1,2,1,2,5,614,230,558,177,26,7,4,1,,,,,,,,,,,,,"36,63,87,89,94",espn
+37,2026-11-07,02:00,Fortaleza CEIF,Independiente Medellín,0,3,A,,,,9,12,2,4,9,12,7,4,,,,,0,4,0,0,61.8,38.2,3,5,2,0,2,2,507,320,453,257,22,7,4,3,,,,,,,,,,,,,"56,88",espn
+37,2026-11-07,22:05,Once Caldas,Águilas Doradas,1,0,H,,,,21,9,7,1,11,16,8,6,,,,,3,4,0,0,52.1,47.9,4,4,3,3,1,6,331,314,270,255,22,13,7,1,,,,,,,,,,,,,,espn
+37,2026-11-08,00:10,Deportes Tolima,Millonarios,2,1,H,,,,11,12,2,4,23,13,3,3,,,,,5,4,1,0,45.4,54.6,6,2,2,1,3,0,337,396,252,321,9,22,4,7,,,,,,,,,,,,,"25,36",espn
+37,2026-11-08,20:00,Independiente Santa Fe,Deportivo Pasto,5,0,H,,,,17,10,8,2,7,10,3,3,,,,,0,2,0,0,60.3,39.7,3,2,1,2,2,3,403,268,318,188,14,7,7,3,,,,,,,,,,,,,"11,34,60,71",espn
+37,2026-11-08,22:05,Jaguares de Córdoba,Atlético Bucaramanga,0,4,A,,,,6,19,1,7,10,16,5,6,,,,,0,3,1,0,46.6,53.4,2,3,0,1,3,1,346,395,291,357,13,16,4,5,,,,,,,,,,,,,"12,14,76,79",espn
+38,2026-11-09,02:15,Alianza FC,Llaneros FC,1,2,A,,,,18,17,3,6,10,12,8,6,,,,,2,3,0,0,58.0,42.0,5,3,3,3,4,2,440,324,364,244,28,14,8,7,,,,,,,,,,,,,"16,37",espn
+38,2026-11-09,02:45,América de Cali,Deportivo Cali,0,0,D,,,,8,9,3,1,10,13,7,2,,,,,3,3,0,0,53.9,46.1,2,1,2,2,1,3,398,340,305,262,19,16,2,5,,,,,,,,,,,,,,espn
+38,2026-11-10,01:00,Atlético Junior,Cúcuta Deportivo,2,0,H,,,,18,14,5,5,11,4,6,3,,,,,4,2,0,0,50.9,49.1,4,2,1,0,5,3,436,430,370,351,18,13,7,3,,,,,,,,,,,,,50,espn
+38,2026-11-12,00:00,Deportivo Pasto,Atlético Junior,0,1,A,,,,16,13,5,4,12,10,6,6,,,,,1,4,0,1,38.6,61.4,4,5,0,4,3,5,291,464,243,388,13,17,2,5,,,,,,,,,,,,,60,espn
+38,2026-11-13,01:00,Llaneros FC,Boyacá Chicó FC,0,0,D,,,,10,10,4,2,8,9,10,4,,,,,2,2,0,0,61.5,38.5,1,1,4,3,2,4,514,327,428,259,30,11,7,2,,,,,,,,,,,,,,espn
+38,2026-11-14,02:30,Internacional de Bogotá,Independiente Santa Fe,0,2,A,,,,18,7,7,4,6,6,9,5,,,,,1,0,0,0,52.5,47.5,4,1,2,0,2,7,463,430,393,350,29,14,4,1,,,,,,,,,,,,,"30,63",espn
+38,2026-11-14,21:30,Atlético Bucaramanga,Fortaleza CEIF,1,0,H,,,,17,9,7,1,11,12,4,3,,,,,1,4,0,0,55.0,45.0,2,4,2,4,1,6,440,366,378,294,24,7,7,0,,,,,,,,,,,,,95,espn
+38,2026-11-14,21:30,Atlético Nacional,Once Caldas,1,1,D,,,,15,7,8,2,17,10,6,3,,,,,4,1,0,0,66.4,33.6,2,1,2,4,1,7,459,232,389,168,18,10,5,3,,,,,,,,,,,,,"14,32",espn
+38,2026-11-14,21:30,Cúcuta Deportivo,Jaguares de Córdoba,2,0,H,,,,17,12,10,4,17,9,10,6,,,,,3,2,0,0,42.8,57.2,5,6,1,2,4,7,299,416,238,358,25,15,8,2,,,,,,,,,,,,,36,espn
+38,2026-11-14,21:30,Deportivo Cali,Deportes Tolima,2,2,D,,,,23,14,8,3,8,8,7,3,,,,,5,2,0,1,59.8,40.2,5,4,2,0,1,6,430,284,350,203,17,11,8,3,,,,,,,,,,,,,"8,47,62",espn
+38,2026-11-14,21:30,Deportivo Pereira,América de Cali,0,2,A,,,,9,14,3,6,8,10,9,4,,,,,4,0,1,0,36.8,63.2,2,3,4,1,4,3,327,579,280,534,17,9,3,3,,,,,,,,,,,,,"27,60",espn
+38,2026-11-14,21:30,Millonarios,Alianza FC,2,0,H,,,,15,10,6,1,18,13,6,1,,,,,4,2,0,0,60.2,39.8,5,1,0,4,1,4,427,285,365,227,24,10,6,3,,,,,,,,,,,,,40,espn
+38,2026-11-14,21:30,Águilas Doradas,Independiente Medellín,0,1,A,,,,13,15,5,8,11,11,6,2,,,,,1,2,0,0,67.1,32.9,3,2,0,2,7,5,477,240,393,151,23,6,3,4,,,,,,,,,,,,,83,espn
+39,2026-11-20,00:35,Atlético Bucaramanga,América de Cali,2,2,D,,,,13,12,5,4,9,5,2,2,,,,,5,5,1,0,57.7,42.3,1,3,1,1,2,3,526,385,454,310,15,9,5,2,,,,,,,,,,,,,"8,18,33,38",espn
+39,2026-11-20,22:30,Independiente Medellín,Independiente Santa Fe,1,0,H,,,,7,5,3,1,9,11,6,3,,,,,3,2,0,0,64.4,35.6,1,2,3,2,1,2,456,247,397,187,17,12,4,2,,,,,,,,,,,,,72,espn
+39,2026-11-21,02:40,Deportivo Cali,Millonarios,0,0,D,,,,9,11,1,2,20,12,3,1,,,,,2,4,0,0,52.4,47.6,3,3,3,1,2,1,391,358,311,277,12,7,5,1,,,,,,,,,,,,,,espn
+39,2026-11-22,02:15,Once Caldas,Atlético Nacional,0,0,D,,,,12,7,1,1,10,12,7,3,,,,,0,4,0,1,48.9,51.1,3,1,5,0,1,1,371,394,300,326,17,10,2,2,,,,,,,,,,,,,,espn
+40,2026-11-24,00:20,Millonarios,Atlético Bucaramanga,4,1,H,,,,9,15,6,3,15,12,3,7,,,,,2,3,0,0,49.8,50.2,0,3,0,2,2,2,314,311,242,244,10,19,4,3,,,,,,,,,,,,,"14,19,49,70",espn
+40,2026-11-25,00:20,Independiente Santa Fe,Once Caldas,3,0,H,,,,9,10,6,1,7,8,7,6,,,,,3,1,0,0,40.6,59.4,0,2,0,0,1,3,336,483,277,418,11,22,5,5,,,,,,,,,,,,,"46,79",espn
+40,2026-11-25,02:30,América de Cali,Deportivo Cali,2,1,H,,,,10,19,4,6,9,10,6,7,,,,,3,3,0,0,55.4,44.6,4,6,1,1,5,2,486,382,423,317,18,21,7,6,,,,,,,,,,,,,51,espn
+40,2026-11-26,02:30,Atlético Nacional,Independiente Medellín,3,1,H,,,,28,4,12,2,11,12,7,2,,,,,4,6,0,1,66.4,33.6,6,1,0,3,1,9,555,279,500,213,18,6,10,0,,,,,,,,,,,,,"25,70",espn
+40,2026-11-27,00:35,Deportivo Cali,Atlético Bucaramanga,1,1,D,,,,12,18,3,7,16,11,6,6,,,,,4,4,0,0,52.2,47.8,1,4,3,0,6,2,377,358,301,259,35,20,10,8,,,,,,,,,,,,,51,espn
+40,2026-11-28,02:40,Millonarios,América de Cali,0,0,D,,,,13,6,1,4,17,10,3,1,,,,,5,5,1,2,50.0,50.0,3,0,1,2,3,1,440,454,382,367,24,8,8,1,,,,,,,,,,,,,,espn
+40,2026-11-29,00:30,Independiente Medellín,Once Caldas,1,0,H,,,,8,19,2,5,6,11,2,7,,,,,2,1,0,0,39.5,60.5,3,7,1,1,5,1,328,500,272,458,12,23,2,2,,,,,,,,,,,,,80,espn
+40,2026-11-29,01:30,Independiente Santa Fe,Atlético Nacional,1,1,D,,,,17,11,5,3,17,18,4,3,,,,,2,3,0,0,41.9,58.1,5,1,2,2,2,4,272,396,196,313,19,10,4,4,,,,,,,,,,,,,"44,60",espn
+41,2026-12-01,00:20,Atlético Bucaramanga,Deportivo Cali,4,1,H,,,,10,19,7,2,9,12,4,5,,,,,1,3,0,0,38.2,61.8,0,5,3,0,2,3,273,450,200,371,17,21,5,5,,,,,,,,,,,,,"38,53,81,92",espn
+41,2026-12-02,00:20,Once Caldas,Independiente Medellín,2,1,H,,,,22,16,8,6,9,6,7,7,,,,,2,1,0,0,47.0,53.0,6,3,5,1,5,6,382,424,321,358,14,23,2,3,,,,,,,,,,,,,"39,64,72",espn
+41,2026-12-02,02:30,América de Cali,Millonarios,0,1,A,,,,15,13,4,5,12,16,6,6,,,,,1,1,0,0,52.0,48.0,6,5,3,1,4,4,488,458,414,383,23,14,4,3,,,,,,,,,,,,,77,espn
+41,2026-12-03,02:30,Atlético Nacional,Independiente Santa Fe,1,1,D,,,,16,11,6,4,10,11,6,5,,,,,4,5,0,1,67.6,32.4,4,1,3,0,3,5,519,251,444,184,22,10,5,2,,,,,,,,,,,,,11,espn
+41,2026-12-06,00:30,Independiente Medellín,Atlético Nacional,2,0,H,,,,13,23,7,11,19,19,3,10,,,,,4,7,1,2,34.8,65.2,1,7,5,3,11,5,219,414,164,353,11,27,2,5,,,,,,,,,,,,,"23,65",espn
+41,2026-12-06,01:00,Atlético Bucaramanga,Millonarios,1,0,H,,,,14,14,5,3,18,7,3,8,,,,,5,2,1,0,40.2,59.8,4,5,2,1,3,4,279,415,207,331,16,20,2,6,,,,,,,,,,,,,50,espn
+41,2026-12-06,01:00,Deportivo Cali,América de Cali,2,2,D,,,,19,7,7,4,13,9,10,1,,,,,1,2,0,1,64.5,35.5,4,1,3,0,2,5,433,259,379,190,46,4,18,0,,,,,,,,,,,,,"8,12,54",espn
+42,2026-12-07,01:00,Once Caldas,Independiente Santa Fe,0,1,A,,,,19,17,6,7,12,10,4,5,,,,,0,0,0,0,65.8,34.2,4,1,2,2,6,6,491,250,415,186,24,18,6,5,,,,,,,,,,,,,39,espn
+42,2026-12-09,02:15,América de Cali,Atlético Bucaramanga,1,2,A,,,,16,12,6,6,14,16,4,2,,,,,2,5,1,0,64.6,35.4,4,3,1,3,4,5,423,234,346,174,23,8,4,1,,,,,,,,,,,,,"81,86",espn
+42,2026-12-09,02:15,Millonarios,Deportivo Cali,2,2,D,,,,22,10,5,2,11,13,8,1,,,,,1,3,0,0,55.6,44.4,9,1,1,1,0,3,398,330,303,252,28,9,7,3,,,,,,,,,,,,,"5,28,48,60",espn
+42,2026-12-10,01:30,Atlético Nacional,Once Caldas,2,2,D,,,,30,6,10,3,11,6,9,3,,,,,1,3,0,0,51.5,48.5,9,1,0,2,1,8,468,453,408,383,21,5,3,2,,,,,,,,,,,,,"52,57,73,94",espn
+42,2026-12-10,01:30,Independiente Santa Fe,Independiente Medellín,2,0,H,,,,14,9,6,4,24,7,9,3,,,,,4,1,0,0,48.2,51.8,4,2,0,3,4,4,346,373,258,296,13,14,2,1,,,,,,,,,,,,,"54,91",espn
+42,2026-12-13,00:30,Independiente Santa Fe,Atlético Bucaramanga,0,2,A,,,,14,11,3,5,9,9,3,5,,,,,2,5,0,0,61.9,38.1,5,2,1,4,3,3,437,268,349,181,18,12,6,2,,,,,,,,,,,,,67,espn
+43,2026-12-17,01:30,Atlético Bucaramanga,Independiente Santa Fe,1,3,A,,,,9,20,6,6,12,9,1,8,,,,,2,1,1,0,28.8,71.2,1,5,2,0,3,5,201,482,121,397,7,33,3,7,,,,,,,,,,,,,"44,48,73,79",espn

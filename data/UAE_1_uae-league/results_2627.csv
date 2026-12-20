@@ -1,72 +1,72 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-08-14,15:10,Al Nasr,Ittihad Kalba,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-14,17:45,Al Wahda,Ajman,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-15,15:10,Al Dhafra,Al Sharjah,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-15,17:45,Al Wasl,United FC,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-15,17:45,Khorfakkan,Shabab Al Ahli Dubai,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-16,15:10,Hatta,Al Jazira,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-16,17:45,Bani Yas,Al Ain,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-21,15:00,Ittihad Kalba,Al Wasl,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-21,17:35,Al Nasr,Al Wahda,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-22,15:00,Ajman,Hatta,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-22,15:00,Shabab Al Ahli Dubai,Al Dhafra,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-22,17:35,Al Ain,Khorfakkan,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-23,15:00,Bani Yas,United FC,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-23,17:35,Al Sharjah,Al Jazira,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-28,14:55,United FC,Ittihad Kalba,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-28,17:30,Al Wasl,Shabab Al Ahli Dubai,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-29,14:55,Al Jazira,Ajman,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-29,14:55,Khorfakkan,Al Dhafra,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-29,17:30,Al Ain,Al Nasr,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-30,14:55,Hatta,Al Sharjah,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-30,17:30,Al Wahda,Bani Yas,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-04,14:45,Ittihad Kalba,Al Ain,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-04,17:15,Al Wasl,Khorfakkan,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-05,14:45,Al Sharjah,United FC,4,3,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-05,14:45,Bani Yas,Hatta,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-05,17:15,Shabab Al Ahli Dubai,Al Jazira,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-06,14:45,Al Nasr,Ajman,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-06,17:15,Al Dhafra,Al Wahda,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-10,14:40,Al Jazira,Al Nasr,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-10,14:40,United FC,Shabab Al Ahli Dubai,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-10,17:15,Al Ain,Al Wasl,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-11,14:40,Hatta,Al Dhafra,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-11,14:40,Khorfakkan,Bani Yas,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-11,17:15,Ajman,Ittihad Kalba,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-09-11,17:15,Al Wahda,Al Sharjah,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-16,14:05,Al Dhafra,United FC,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-16,16:45,Bani Yas,Al Wasl,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-17,14:05,Al Nasr,Hatta,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-17,16:45,Shabab Al Ahli Dubai,Al Ain,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-18,14:05,Ittihad Kalba,Al Jazira,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-18,14:05,Khorfakkan,Al Wahda,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-10-18,16:45,Ajman,Al Sharjah,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-11-07,13:55,Al Dhafra,Ittihad Kalba,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-11-07,16:30,Al Sharjah,Shabab Al Ahli Dubai,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-11-07,16:30,Hatta,Khorfakkan,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-11-08,13:55,Al Jazira,Al Wasl,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-11-08,13:55,Al Nasr,United FC,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-11-08,16:30,Ajman,Bani Yas,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-11-08,16:30,Al Wahda,Al Ain,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-11-19,13:45,Al Wasl,Hatta,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-11-19,16:25,Al Ain,Al Dhafra,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-11-20,13:45,Ittihad Kalba,Al Sharjah,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-11-20,16:25,Shabab Al Ahli Dubai,Ajman,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-11-21,13:45,Bani Yas,Al Nasr,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-11-21,13:45,Khorfakkan,Al Jazira,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-11-21,16:25,United FC,Al Wahda,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-11-28,15:15,Al Wasl,Al Dhafra,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-03,13:45,Al Wahda,Al Wasl,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-03,16:25,Al Jazira,Al Ain,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-04,13:45,Ajman,United FC,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-04,16:25,Al Nasr,Shabab Al Ahli Dubai,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-05,13:45,Hatta,Ittihad Kalba,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-05,16:25,Al Dhafra,Bani Yas,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-05,16:25,Al Sharjah,Khorfakkan,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-12-12,13:45,Al Ain,Hatta,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-12-12,13:45,Bani Yas,Shabab Al Ahli Dubai,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-12-12,16:30,Al Wasl,Al Sharjah,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-12-13,13:45,Ittihad Kalba,Al Wahda,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-12-13,13:45,Khorfakkan,Ajman,4,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-12-13,16:30,Al Dhafra,Al Nasr,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-12-13,16:30,United FC,Al Jazira,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+1,2026-08-14,15:10,Al Nasr,Ittihad Kalba,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-14,17:45,Al Wahda,Ajman,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-15,15:10,Al Dhafra,Al Sharjah,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-15,17:45,Al Wasl,United FC,5,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-15,17:45,Khorfakkan,Shabab Al Ahli Dubai,1,5,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,15:10,Hatta,Al Jazira,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-08-16,17:45,Bani Yas,Al Ain,2,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-21,15:00,Ittihad Kalba,Al Wasl,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-21,17:35,Al Nasr,Al Wahda,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-22,15:00,Ajman,Hatta,4,3,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-22,15:00,Shabab Al Ahli Dubai,Al Dhafra,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-22,17:35,Al Ain,Khorfakkan,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,15:00,Bani Yas,United FC,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-23,17:35,Al Sharjah,Al Jazira,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-28,14:55,United FC,Ittihad Kalba,4,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-28,17:30,Al Wasl,Shabab Al Ahli Dubai,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-29,14:55,Al Jazira,Ajman,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-29,14:55,Khorfakkan,Al Dhafra,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-29,17:30,Al Ain,Al Nasr,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-30,14:55,Hatta,Al Sharjah,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-30,17:30,Al Wahda,Bani Yas,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-04,14:45,Ittihad Kalba,Al Ain,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-04,17:15,Al Wasl,Khorfakkan,5,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-05,14:45,Al Sharjah,United FC,4,3,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-05,14:45,Bani Yas,Hatta,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-05,17:15,Shabab Al Ahli Dubai,Al Jazira,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-06,14:45,Al Nasr,Ajman,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-09-06,17:15,Al Dhafra,Al Wahda,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-10,14:40,Al Jazira,Al Nasr,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-10,14:40,United FC,Shabab Al Ahli Dubai,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-10,17:15,Al Ain,Al Wasl,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-11,14:40,Hatta,Al Dhafra,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-11,14:40,Khorfakkan,Bani Yas,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-11,17:15,Ajman,Ittihad Kalba,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-09-11,17:15,Al Wahda,Al Sharjah,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-16,14:05,Al Dhafra,United FC,5,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-16,16:45,Bani Yas,Al Wasl,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-17,14:05,Al Nasr,Hatta,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-17,16:45,Shabab Al Ahli Dubai,Al Ain,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-18,14:05,Ittihad Kalba,Al Jazira,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-18,14:05,Khorfakkan,Al Wahda,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-10-18,16:45,Ajman,Al Sharjah,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-07,13:55,Al Dhafra,Ittihad Kalba,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-07,16:30,Al Sharjah,Shabab Al Ahli Dubai,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-07,16:30,Hatta,Khorfakkan,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,13:55,Al Jazira,Al Wasl,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,13:55,Al Nasr,United FC,4,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:30,Ajman,Bani Yas,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-11-08,16:30,Al Wahda,Al Ain,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-19,13:45,Al Wasl,Hatta,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-19,16:25,Al Ain,Al Dhafra,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-20,13:45,Ittihad Kalba,Al Sharjah,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-20,16:25,Shabab Al Ahli Dubai,Ajman,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-21,13:45,Bani Yas,Al Nasr,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-21,13:45,Khorfakkan,Al Jazira,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-11-21,16:25,United FC,Al Wahda,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-11-28,15:15,Al Wasl,Al Dhafra,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-03,13:45,Al Wahda,Al Wasl,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-03,16:25,Al Jazira,Al Ain,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-04,13:45,Ajman,United FC,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-04,16:25,Al Nasr,Shabab Al Ahli Dubai,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-05,13:45,Hatta,Ittihad Kalba,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-05,16:25,Al Dhafra,Bani Yas,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-05,16:25,Al Sharjah,Khorfakkan,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-12,13:45,Al Ain,Hatta,4,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-12,13:45,Bani Yas,Shabab Al Ahli Dubai,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-12,16:30,Al Wasl,Al Sharjah,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-12-13,13:45,Ittihad Kalba,Al Wahda,2,0,H,,,,9,17,6,6,,,10,4,4,1,6,3,3,1,,,43.0,57.0,2,5,3,1,6,4,343,434,257,375,9,25,1,7,0.89,1.46,1.1,0.64,0.31,1.29,1,0,4,11,15,21,,soccerway
+11,2026-12-13,13:45,Khorfakkan,Ajman,4,5,A,,,,14,21,7,9,,,5,7,2,3,3,4,3,1,,,41.0,59.0,5,7,1,0,5,3,298,423,226,364,13,24,4,6,2.15,2.37,2.86,2.94,1.28,0.63,4,3,9,13,35,34,,soccerway
+11,2026-12-13,16:30,Al Dhafra,Al Nasr,1,0,H,,,,11,24,4,3,,,1,12,1,4,0,8,0,5,,,36.0,64.0,2,7,0,0,3,3,314,539,227,458,7,40,0,7,0.88,2.06,0.82,0.94,0.5,1.49,2,4,6,19,12,46,,soccerway
+11,2026-12-13,16:30,United FC,Al Jazira,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

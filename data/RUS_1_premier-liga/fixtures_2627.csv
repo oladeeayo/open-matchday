@@ -1,105 +1,142 @@
 gw,date,time,home,away
+17,2027-02-27,11:00,Krylia Sovetov,Lokomotiv Moscow
 18,2027-02-27,11:00,Krylya Sovetov,Lokomotiv Moscow
-18,2027-02-27,13:15,FK Rostov,CSKA Moscow
+18,2027-02-27,13:15,Rostov,CSKA Moscow
 18,2027-02-27,15:45,Krasnodar,Spartak Moscow
-18,2027-02-27,18:00,Dynamo Makhachkala,Orenburg
-18,2027-02-28,13:00,Baltika,Rodina Moscow
-18,2027-02-28,15:15,Zenit,Fakel Voronezh
+18,2027-02-27,18:00,Dynamo Makhachkala,Gazovik Orenburg
+18,2027-02-28,13:00,FC Baltika Kaliningrad,Rodina Moscow
+18,2027-02-28,15:15,Zenit St Petersburg,Fakel Voronezh
+17,2027-02-28,17:45,Dinamo Moscow,Rubin Kazan
 18,2027-02-28,17:45,Dynamo Moscow,Rubin Kazan
+18,2027-03-01,17:45,Akhmat Grozny,Akron Tolyatti
 18,2027-03-01,17:45,Akhmat Grozny,Akron Togliatti
 19,2027-03-06,17:30,Dynamo Makhachkala,Fakel Voronezh
 19,2027-03-07,11:00,Akron Togliatti,Spartak Moscow
+18,2027-03-07,11:00,Akron Tolyatti,Spartak Moscow
+18,2027-03-07,13:15,Krasnodar,Krylia Sovetov
 19,2027-03-07,13:15,Krasnodar,Krylya Sovetov
 19,2027-03-07,15:45,Lokomotiv Moscow,CSKA Moscow
 19,2027-03-07,18:00,Akhmat Grozny,Rubin Kazan
+19,2027-03-08,12:00,Rodina Moscow,Dinamo Moscow
 19,2027-03-08,12:00,Rodina Moscow,Dynamo Moscow
-19,2027-03-08,14:30,Zenit,Orenburg
-19,2027-03-08,17:00,FK Rostov,Baltika
+19,2027-03-08,14:30,Zenit St Petersburg,Gazovik Orenburg
+19,2027-03-08,17:00,Rostov,FC Baltika Kaliningrad
 20,2027-03-12,17:00,Akron Togliatti,Dynamo Makhachkala
+19,2027-03-12,17:00,Akron Tolyatti,Dynamo Makhachkala
+19,2027-03-13,11:00,Gazovik Orenburg,Krylia Sovetov
 20,2027-03-13,11:00,Orenburg,Krylya Sovetov
 20,2027-03-13,13:15,Fakel Voronezh,CSKA Moscow
-20,2027-03-13,15:30,Rubin Kazan,FK Rostov
-20,2027-03-13,17:45,Baltika,Krasnodar
-20,2027-03-14,12:30,Rodina Moscow,Zenit
+20,2027-03-13,15:30,Rubin Kazan,Rostov
+20,2027-03-13,17:45,FC Baltika Kaliningrad,Krasnodar
+20,2027-03-14,12:30,Rodina Moscow,Zenit St Petersburg
+19,2027-03-14,15:00,Dinamo Moscow,Lokomotiv Moscow
 20,2027-03-14,15:00,Dynamo Moscow,Lokomotiv Moscow
 20,2027-03-14,17:30,Spartak Moscow,Akhmat Grozny
+20,2027-03-20,11:00,Krylia Sovetov,Akhmat Grozny
 21,2027-03-20,11:00,Krylya Sovetov,Akhmat Grozny
-21,2027-03-20,13:15,Dynamo Makhachkala,Baltika
+21,2027-03-20,13:15,Dynamo Makhachkala,FC Baltika Kaliningrad
 21,2027-03-20,15:30,Lokomotiv Moscow,Fakel Voronezh
-21,2027-03-20,17:45,FK Rostov,Rodina Moscow
+21,2027-03-20,17:45,Rostov,Rodina Moscow
 21,2027-03-21,12:00,Rubin Kazan,Spartak Moscow
-21,2027-03-21,14:30,CSKA Moscow,Orenburg
+21,2027-03-21,14:30,CSKA Moscow,Gazovik Orenburg
 21,2027-03-21,14:30,Zenit,Akron Togliatti
+20,2027-03-21,14:30,Zenit St Petersburg,Akron Tolyatti
+20,2027-03-21,17:30,Krasnodar,Dinamo Moscow
 21,2027-03-21,17:30,Krasnodar,Dynamo Moscow
-22,2027-04-03,16:00,Akhmat Grozny,Fakel Voronezh
 22,2027-04-03,16:00,Akron Togliatti,Lokomotiv Moscow
-22,2027-04-03,16:00,CSKA Moscow,Krasnodar
 22,2027-04-03,16:00,Dynamo Moscow,Baltika
-22,2027-04-03,16:00,FK Rostov,Zenit
-22,2027-04-03,16:00,Orenburg,Rubin Kazan
 22,2027-04-03,16:00,Rodina Moscow,Krylya Sovetov
-22,2027-04-03,16:00,Spartak Moscow,Dynamo Makhachkala
+22,2027-04-04,19:00,Akhmat Grozny,Fakel Voronezh
+21,2027-04-04,19:00,Akron Tolyatti,Lokomotiv Moscow
+22,2027-04-04,19:00,CSKA Moscow,Krasnodar
+21,2027-04-04,19:00,Dinamo Moscow,FC Baltika Kaliningrad
+22,2027-04-04,19:00,Gazovik Orenburg,Rubin Kazan
+21,2027-04-04,19:00,Rodina Moscow,Krylia Sovetov
+22,2027-04-04,19:00,Rostov,Zenit St Petersburg
+22,2027-04-04,19:00,Spartak Moscow,Dynamo Makhachkala
 23,2027-04-10,16:00,Akhmat Grozny,Dynamo Moscow
-23,2027-04-10,16:00,Baltika,CSKA Moscow
-23,2027-04-10,16:00,Dynamo Makhachkala,Rubin Kazan
 23,2027-04-10,16:00,Fakel Voronezh,Akron Togliatti
-23,2027-04-10,16:00,Krasnodar,Rodina Moscow
 23,2027-04-10,16:00,Krylya Sovetov,FK Rostov
-23,2027-04-10,16:00,Lokomotiv Moscow,Zenit
-23,2027-04-10,16:00,Orenburg,Spartak Moscow
+22,2027-04-11,19:00,Akhmat Grozny,Dinamo Moscow
+23,2027-04-11,19:00,Dynamo Makhachkala,Rubin Kazan
+23,2027-04-11,19:00,FC Baltika Kaliningrad,CSKA Moscow
+22,2027-04-11,19:00,Fakel Voronezh,Akron Tolyatti
+23,2027-04-11,19:00,Gazovik Orenburg,Spartak Moscow
+23,2027-04-11,19:00,Krasnodar,Rodina Moscow
+22,2027-04-11,19:00,Krylia Sovetov,Rostov
+23,2027-04-11,19:00,Lokomotiv Moscow,Zenit St Petersburg
 24,2027-04-17,16:00,Akron Togliatti,Krasnodar
 24,2027-04-17,16:00,Dynamo Moscow,Fakel Voronezh
-24,2027-04-17,16:00,FK Rostov,Akhmat Grozny
-24,2027-04-17,16:00,Lokomotiv Moscow,Orenburg
-24,2027-04-17,16:00,Rodina Moscow,Dynamo Makhachkala
-24,2027-04-17,16:00,Rubin Kazan,Baltika
-24,2027-04-17,16:00,Spartak Moscow,CSKA Moscow
 24,2027-04-17,16:00,Zenit,Krylya Sovetov
-25,2027-04-24,16:00,Akhmat Grozny,Zenit
+23,2027-04-18,19:00,Akron Tolyatti,Krasnodar
+23,2027-04-18,19:00,Dinamo Moscow,Fakel Voronezh
+24,2027-04-18,19:00,Lokomotiv Moscow,Gazovik Orenburg
+24,2027-04-18,19:00,Rodina Moscow,Dynamo Makhachkala
+24,2027-04-18,19:00,Rostov,Akhmat Grozny
+24,2027-04-18,19:00,Rubin Kazan,FC Baltika Kaliningrad
+24,2027-04-18,19:00,Spartak Moscow,CSKA Moscow
+23,2027-04-18,19:00,Zenit St Petersburg,Krylia Sovetov
 25,2027-04-24,16:00,Akron Togliatti,FK Rostov
 25,2027-04-24,16:00,Baltika,Krylya Sovetov
 25,2027-04-24,16:00,CSKA Moscow,Dynamo Moscow
-25,2027-04-24,16:00,Krasnodar,Dynamo Makhachkala
-25,2027-04-24,16:00,Orenburg,Fakel Voronezh
-25,2027-04-24,16:00,Rodina Moscow,Spartak Moscow
-25,2027-04-24,16:00,Rubin Kazan,Lokomotiv Moscow
-26,2027-05-01,16:00,Dynamo Makhachkala,Akhmat Grozny
+25,2027-04-25,19:00,Akhmat Grozny,Zenit St Petersburg
+24,2027-04-25,19:00,Akron Tolyatti,Rostov
+24,2027-04-25,19:00,CSKA Moscow,Dinamo Moscow
+24,2027-04-25,19:00,FC Baltika Kaliningrad,Krylia Sovetov
+25,2027-04-25,19:00,Gazovik Orenburg,Fakel Voronezh
+25,2027-04-25,19:00,Krasnodar,Dynamo Makhachkala
+25,2027-04-25,19:00,Rodina Moscow,Spartak Moscow
+25,2027-04-25,19:00,Rubin Kazan,Lokomotiv Moscow
 26,2027-05-01,16:00,Dynamo Moscow,Akron Togliatti
-26,2027-05-01,16:00,FK Rostov,Orenburg
-26,2027-05-01,16:00,Fakel Voronezh,Rubin Kazan
 26,2027-05-01,16:00,Krylya Sovetov,CSKA Moscow
-26,2027-05-01,16:00,Lokomotiv Moscow,Rodina Moscow
-26,2027-05-01,16:00,Spartak Moscow,Baltika
-26,2027-05-01,16:00,Zenit,Krasnodar
-27,2027-05-08,16:00,Baltika,Fakel Voronezh
+25,2027-05-02,19:00,Dinamo Moscow,Akron Tolyatti
+26,2027-05-02,19:00,Dynamo Makhachkala,Akhmat Grozny
+26,2027-05-02,19:00,Fakel Voronezh,Rubin Kazan
+25,2027-05-02,19:00,Krylia Sovetov,CSKA Moscow
+26,2027-05-02,19:00,Lokomotiv Moscow,Rodina Moscow
+26,2027-05-02,19:00,Rostov,Gazovik Orenburg
+26,2027-05-02,19:00,Spartak Moscow,FC Baltika Kaliningrad
+26,2027-05-02,19:00,Zenit St Petersburg,Krasnodar
 27,2027-05-08,16:00,CSKA Moscow,Akron Togliatti
-27,2027-05-08,16:00,Dynamo Makhachkala,Zenit
 27,2027-05-08,16:00,Dynamo Moscow,FK Rostov
-27,2027-05-08,16:00,Krasnodar,Orenburg
 27,2027-05-08,16:00,Krylya Sovetov,Rubin Kazan
-27,2027-05-08,16:00,Rodina Moscow,Akhmat Grozny
-27,2027-05-08,16:00,Spartak Moscow,Lokomotiv Moscow
-28,2027-05-15,16:00,Akhmat Grozny,Krasnodar
+26,2027-05-09,19:00,CSKA Moscow,Akron Tolyatti
+26,2027-05-09,19:00,Dinamo Moscow,Rostov
+27,2027-05-09,19:00,Dynamo Makhachkala,Zenit St Petersburg
+27,2027-05-09,19:00,FC Baltika Kaliningrad,Fakel Voronezh
+27,2027-05-09,19:00,Krasnodar,Gazovik Orenburg
+26,2027-05-09,19:00,Krylia Sovetov,Rubin Kazan
+27,2027-05-09,19:00,Rodina Moscow,Akhmat Grozny
+27,2027-05-09,19:00,Spartak Moscow,Lokomotiv Moscow
 28,2027-05-15,16:00,Akron Togliatti,Rodina Moscow
-28,2027-05-15,16:00,FK Rostov,Dynamo Makhachkala
 28,2027-05-15,16:00,Fakel Voronezh,Krylya Sovetov
-28,2027-05-15,16:00,Lokomotiv Moscow,Baltika
 28,2027-05-15,16:00,Orenburg,Dynamo Moscow
-28,2027-05-15,16:00,Rubin Kazan,CSKA Moscow
-28,2027-05-15,16:00,Zenit,Spartak Moscow
+28,2027-05-16,19:00,Akhmat Grozny,Krasnodar
+27,2027-05-16,19:00,Akron Tolyatti,Rodina Moscow
+27,2027-05-16,19:00,Fakel Voronezh,Krylia Sovetov
+27,2027-05-16,19:00,Gazovik Orenburg,Dinamo Moscow
+28,2027-05-16,19:00,Lokomotiv Moscow,FC Baltika Kaliningrad
+28,2027-05-16,19:00,Rostov,Dynamo Makhachkala
+28,2027-05-16,19:00,Rubin Kazan,CSKA Moscow
+28,2027-05-16,19:00,Zenit St Petersburg,Spartak Moscow
 29,2027-05-22,16:00,Akron Togliatti,Baltika
-29,2027-05-22,16:00,CSKA Moscow,Dynamo Makhachkala
 29,2027-05-22,16:00,Dynamo Moscow,Zenit
-29,2027-05-22,16:00,Fakel Voronezh,Krasnodar
-29,2027-05-22,16:00,Lokomotiv Moscow,FK Rostov
-29,2027-05-22,16:00,Orenburg,Akhmat Grozny
-29,2027-05-22,16:00,Rubin Kazan,Rodina Moscow
 29,2027-05-22,16:00,Spartak Moscow,Krylya Sovetov
-30,2027-05-29,16:00,Akhmat Grozny,CSKA Moscow
-30,2027-05-29,16:00,Baltika,Orenburg
+28,2027-05-23,19:00,Akron Tolyatti,FC Baltika Kaliningrad
+29,2027-05-23,19:00,CSKA Moscow,Dynamo Makhachkala
+28,2027-05-23,19:00,Dinamo Moscow,Zenit St Petersburg
+29,2027-05-23,19:00,Fakel Voronezh,Krasnodar
+29,2027-05-23,19:00,Gazovik Orenburg,Akhmat Grozny
+29,2027-05-23,19:00,Lokomotiv Moscow,Rostov
+29,2027-05-23,19:00,Rubin Kazan,Rodina Moscow
+28,2027-05-23,19:00,Spartak Moscow,Krylia Sovetov
 30,2027-05-29,16:00,Dynamo Makhachkala,Dynamo Moscow
-30,2027-05-29,16:00,FK Rostov,Spartak Moscow
-30,2027-05-29,16:00,Krasnodar,Lokomotiv Moscow
 30,2027-05-29,16:00,Krylya Sovetov,Akron Togliatti
-30,2027-05-29,16:00,Rodina Moscow,Fakel Voronezh
-30,2027-05-29,16:00,Zenit,Rubin Kazan
+30,2027-05-29,19:00,Akhmat Grozny,CSKA Moscow
+29,2027-05-29,19:00,Dynamo Makhachkala,Dinamo Moscow
+30,2027-05-29,19:00,FC Baltika Kaliningrad,Gazovik Orenburg
+30,2027-05-29,19:00,Krasnodar,Lokomotiv Moscow
+29,2027-05-29,19:00,Krylia Sovetov,Akron Tolyatti
+30,2027-05-29,19:00,Rodina Moscow,Fakel Voronezh
+30,2027-05-29,19:00,Rostov,Spartak Moscow
+30,2027-05-29,19:00,Zenit St Petersburg,Rubin Kazan

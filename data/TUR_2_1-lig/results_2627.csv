@@ -1,106 +1,106 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-9,2026-10-09,15:00,Bodrumspor,Keciorengucu,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-09,15:00,Sivasspor,Pendikspor,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-09,18:00,Umraniyespor,Sariyer,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-09,18:00,Vanspor FK,Bandirmaspor,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-10,11:30,Boluspor,Antalyaspor,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-10,14:00,Igdir FK,Batman Petrolspor,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-10,17:00,Istanbulspor AS,Erokspor,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-10,17:00,Kayserispor,Manisa FK,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-11,14:00,Karagumruk,Muglaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-11,17:00,Bursaspor,Mardin 1969,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-13,12:30,Bandirmaspor,Sivasspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-13,15:00,Sariyer,Bodrumspor,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-13,18:00,Pendikspor,Vanspor FK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-14,12:30,Batman Petrolspor,Istanbulspor AS,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-14,18:00,Antalyaspor,Kayserispor,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-14,18:00,Keciorengucu,Igdir FK,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-15,15:00,Mardin 1969,Karagumruk,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-15,18:00,Manisa FK,Erokspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-15,18:00,Muglaspor,Bursaspor,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-17,14:00,Sivasspor,Sariyer,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-17,17:00,Bodrumspor,Bandirmaspor,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-18,11:30,Igdir FK,Boluspor,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-18,14:00,Kayserispor,Batman Petrolspor,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-18,14:00,Vanspor FK,Umraniyespor,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-18,17:00,Istanbulspor AS,Antalyaspor,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-19,15:00,Karagumruk,Keciorengucu,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-19,15:00,Manisa FK,Muglaspor,3,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-19,18:00,Bursaspor,Pendikspor,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-19,18:00,Erokspor,Mardin 1969,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-23,18:00,Boluspor,Vanspor FK,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,11:30,Bandirmaspor,Igdir FK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,11:30,Umraniyespor,Sivasspor,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,14:00,Muglaspor,Istanbulspor AS,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-24,17:00,Sariyer,Karagumruk,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-25,11:30,Batman Petrolspor,Erokspor,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-25,11:30,Pendikspor,Kayserispor,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-25,14:00,Antalyaspor,Bodrumspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-25,17:00,Keciorengucu,Bursaspor,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-26,18:00,Mardin 1969,Manisa FK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-30,18:00,Erokspor,Keciorengucu,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,11:30,Vanspor FK,Sariyer,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,14:00,Bursaspor,Bandirmaspor,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,14:00,Karagumruk,Pendikspor,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-31,17:00,Manisa FK,Batman Petrolspor,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-01,11:30,Sivasspor,Boluspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-01,14:00,Igdir FK,Antalyaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-01,14:00,Istanbulspor AS,Mardin 1969,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-01,17:00,Bodrumspor,Umraniyespor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-11-02,18:00,Kayserispor,Muglaspor,6,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-06,18:00,Antalyaspor,Bursaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-06,18:00,Sariyer,Igdir FK,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-07,11:30,Keciorengucu,Manisa FK,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-07,11:30,Vanspor FK,Sivasspor,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-07,14:00,Muglaspor,Erokspor,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-07,17:00,Pendikspor,Istanbulspor AS,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-08,11:30,Bandirmaspor,Karagumruk,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-08,14:00,Boluspor,Bodrumspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-08,14:00,Umraniyespor,Kayserispor,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-08,17:00,Mardin 1969,Batman Petrolspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-20,18:00,Igdir FK,Umraniyespor,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,11:30,Istanbulspor AS,Keciorengucu,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,11:30,Mardin 1969,Bandirmaspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,14:00,Kayserispor,Sariyer,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-21,17:00,Karagumruk,Boluspor,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-22,11:30,Batman Petrolspor,Muglaspor,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-22,14:00,Erokspor,Antalyaspor,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-22,14:00,Manisa FK,Pendikspor,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-22,17:00,Bursaspor,Sivasspor,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-23,18:00,Bodrumspor,Vanspor FK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-27,18:00,Sariyer,Istanbulspor AS,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-27,18:00,Umraniyespor,Manisa FK,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-28,11:30,Bandirmaspor,Batman Petrolspor,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-28,11:30,Sivasspor,Bodrumspor,0,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-28,14:00,Vanspor FK,Bursaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-28,17:00,Muglaspor,Mardin 1969,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-29,11:30,Pendikspor,Igdir FK,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-29,14:00,Antalyaspor,Karagumruk,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-29,14:00,Boluspor,Erokspor,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-29,17:00,Keciorengucu,Kayserispor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-05,14:00,Manisa FK,Bandirmaspor,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-05,17:00,Istanbulspor AS,Umraniyespor,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-06,11:30,Batman Petrolspor,Keciorengucu,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-06,11:30,Kayserispor,Bodrumspor,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-06,14:00,Muglaspor,Antalyaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-06,17:00,Bursaspor,Boluspor,4,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-07,15:00,Igdir FK,Sivasspor,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-07,18:00,Erokspor,Pendikspor,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-07,18:00,Karagumruk,Vanspor FK,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-12-10,13:30,Umraniyespor,Boluspor,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-11,18:00,Antalyaspor,Manisa FK,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-12,11:30,Keciorengucu,Mardin 1969,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-12,11:30,Sivasspor,Karagumruk,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-12,14:00,Pendikspor,Muglaspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-12,17:00,Bodrumspor,Igdir FK,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-13,11:30,Bandirmaspor,Kayserispor,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-13,11:30,Boluspor,Istanbulspor AS,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-13,14:00,Umraniyespor,Batman Petrolspor,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-13,17:00,Sariyer,Bursaspor,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-12-14,18:00,Vanspor FK,Erokspor,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-17,15:00,Mardin 1969,Sariyer,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-18,18:00,Bursaspor,Umraniyespor,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-19,11:30,Batman Petrolspor,Antalyaspor,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-19,14:00,Erokspor,Bandirmaspor,8,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-19,14:00,Kayserispor,Boluspor,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-19,17:00,Karagumruk,Bodrumspor,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+9,2026-10-09,15:00,Bodrumspor,Keciorengucu,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-09,15:00,Sivasspor,Pendikspor,4,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-09,18:00,Umraniyespor,Sariyer,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-09,18:00,Vanspor FK,Bandirmaspor,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-10,11:30,Boluspor,Antalyaspor,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-10,14:00,Igdir FK,Batman Petrolspor,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-10,17:00,Istanbulspor AS,Erokspor,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-10,17:00,Kayserispor,Manisa FK,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-11,14:00,Karagumruk,Muglaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-10-11,17:00,Bursaspor,Mardin 1969,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-13,12:30,Bandirmaspor,Sivasspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-13,15:00,Sariyer,Bodrumspor,1,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-13,18:00,Pendikspor,Vanspor FK,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-14,12:30,Batman Petrolspor,Istanbulspor AS,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-14,18:00,Antalyaspor,Kayserispor,0,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-14,18:00,Keciorengucu,Igdir FK,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-15,15:00,Mardin 1969,Karagumruk,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-15,18:00,Manisa FK,Erokspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-15,18:00,Muglaspor,Bursaspor,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-17,14:00,Sivasspor,Sariyer,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-17,17:00,Bodrumspor,Bandirmaspor,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-18,11:30,Igdir FK,Boluspor,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-18,14:00,Kayserispor,Batman Petrolspor,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-18,14:00,Vanspor FK,Umraniyespor,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-18,17:00,Istanbulspor AS,Antalyaspor,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-19,15:00,Karagumruk,Keciorengucu,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-19,15:00,Manisa FK,Muglaspor,3,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-19,18:00,Bursaspor,Pendikspor,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-19,18:00,Erokspor,Mardin 1969,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-23,18:00,Boluspor,Vanspor FK,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,11:30,Bandirmaspor,Igdir FK,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,11:30,Umraniyespor,Sivasspor,4,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,14:00,Muglaspor,Istanbulspor AS,5,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-24,17:00,Sariyer,Karagumruk,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-25,11:30,Batman Petrolspor,Erokspor,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-25,11:30,Pendikspor,Kayserispor,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-25,14:00,Antalyaspor,Bodrumspor,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-25,17:00,Keciorengucu,Bursaspor,2,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-26,18:00,Mardin 1969,Manisa FK,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-30,18:00,Erokspor,Keciorengucu,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,11:30,Vanspor FK,Sariyer,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,14:00,Bursaspor,Bandirmaspor,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,14:00,Karagumruk,Pendikspor,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-31,17:00,Manisa FK,Batman Petrolspor,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-01,11:30,Sivasspor,Boluspor,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-01,14:00,Igdir FK,Antalyaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-01,14:00,Istanbulspor AS,Mardin 1969,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-01,17:00,Bodrumspor,Umraniyespor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-11-02,18:00,Kayserispor,Muglaspor,6,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-06,18:00,Antalyaspor,Bursaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-06,18:00,Sariyer,Igdir FK,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-07,11:30,Keciorengucu,Manisa FK,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-07,11:30,Vanspor FK,Sivasspor,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-07,14:00,Muglaspor,Erokspor,0,5,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-07,17:00,Pendikspor,Istanbulspor AS,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-08,11:30,Bandirmaspor,Karagumruk,0,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-08,14:00,Boluspor,Bodrumspor,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-08,14:00,Umraniyespor,Kayserispor,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-08,17:00,Mardin 1969,Batman Petrolspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-20,18:00,Igdir FK,Umraniyespor,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,11:30,Istanbulspor AS,Keciorengucu,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,11:30,Mardin 1969,Bandirmaspor,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,14:00,Kayserispor,Sariyer,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-21,17:00,Karagumruk,Boluspor,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-22,11:30,Batman Petrolspor,Muglaspor,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-22,14:00,Erokspor,Antalyaspor,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-22,14:00,Manisa FK,Pendikspor,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-22,17:00,Bursaspor,Sivasspor,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-23,18:00,Bodrumspor,Vanspor FK,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-27,18:00,Sariyer,Istanbulspor AS,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-27,18:00,Umraniyespor,Manisa FK,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,11:30,Bandirmaspor,Batman Petrolspor,1,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,11:30,Sivasspor,Bodrumspor,0,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,14:00,Vanspor FK,Bursaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-28,17:00,Muglaspor,Mardin 1969,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-29,11:30,Pendikspor,Igdir FK,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-29,14:00,Antalyaspor,Karagumruk,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-29,14:00,Boluspor,Erokspor,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-29,17:00,Keciorengucu,Kayserispor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,14:00,Manisa FK,Bandirmaspor,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-05,17:00,Istanbulspor AS,Umraniyespor,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-06,11:30,Batman Petrolspor,Keciorengucu,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-06,11:30,Kayserispor,Bodrumspor,2,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-06,14:00,Muglaspor,Antalyaspor,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-06,17:00,Bursaspor,Boluspor,4,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-07,15:00,Igdir FK,Sivasspor,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-07,18:00,Erokspor,Pendikspor,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-07,18:00,Karagumruk,Vanspor FK,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-12-10,13:30,Umraniyespor,Boluspor,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-11,18:00,Antalyaspor,Manisa FK,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,11:30,Keciorengucu,Mardin 1969,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,11:30,Sivasspor,Karagumruk,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,14:00,Pendikspor,Muglaspor,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-12,17:00,Bodrumspor,Igdir FK,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-13,11:30,Bandirmaspor,Kayserispor,2,4,A,,,,10,16,4,7,,,2,1,0,1,2,0,4,2,1,0,30.0,70.0,1,3,2,3,4,2,295,693,225,622,10,9,2,3,0.6,2.04,0.69,1.51,0.85,1.28,2,3,3,6,11,17,,soccerway
+18,2026-12-13,11:30,Boluspor,Istanbulspor AS,1,2,A,,,,5,14,1,6,,,1,4,0,3,1,1,0,3,1,0,37.0,63.0,1,3,2,6,4,0,344,566,236,484,6,42,4,15,0.98,1.12,0.73,1.7,0.75,1.77,1,4,5,8,12,31,,soccerway
+18,2026-12-13,14:00,Umraniyespor,Batman Petrolspor,2,0,H,,,,22,8,7,5,,,9,0,6,0,3,0,1,1,0,1,58.0,42.0,5,1,2,2,4,4,516,389,450,302,30,5,3,1,1.25,0.58,0.85,0.29,1.05,0.37,0,0,10,4,35,6,,soccerway
+18,2026-12-13,17:00,Sariyer,Bursaspor,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-14,18:00,Vanspor FK,Erokspor,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-17,15:00,Mardin 1969,Sariyer,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-18,18:00,Bursaspor,Umraniyespor,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-19,11:30,Batman Petrolspor,Antalyaspor,3,2,H,,,,16,10,6,3,,,6,5,3,3,3,2,2,4,,,53.0,47.0,1,1,2,1,1,3,362,321,277,223,20,17,7,3,1.38,1.34,1.23,1.63,1.31,0.42,2,2,12,4,29,11,,soccerway
+19,2026-12-19,14:00,Erokspor,Bandirmaspor,8,1,H,,,,20,6,11,3,,,4,1,1,0,3,1,0,1,,,67.0,33.0,5,2,1,3,2,3,628,313,582,261,14,4,3,0,3.66,0.25,4.78,0.23,2.39,0.11,6,0,14,1,39,4,,soccerway
+19,2026-12-19,14:00,Kayserispor,Boluspor,1,1,D,,,,23,10,10,2,,,3,4,2,2,1,2,5,2,,,66.0,34.0,6,3,4,2,1,9,622,312,539,233,26,12,6,2,1.66,1.63,1.9,1.13,2.05,0.42,3,1,11,5,32,10,,soccerway
+19,2026-12-19,17:00,Karagumruk,Bodrumspor,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

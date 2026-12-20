@@ -1,0 +1,803 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-01-22,Banfield,Huracán,84,0,1,Jordy Caicedo,A,Eric Ramírez,Goal
+1,2026-01-23,Independiente,Estudiantes de La Plata,45,1,0,Luciano Cabral,H,Gabriel Ávalos,Goal
+1,2026-01-23,Independiente,Estudiantes de La Plata,46,1,1,Fabricio Pérez,A,Cristian Medina,Goal
+1,2026-01-23,Instituto (Córdoba),Vélez Sarsfield,91,0,1,Tobías Andrada,A,Matías Arias,Goal
+1,2026-01-23,San Lorenzo,Lanús,24,0,1,Rodrigo Castillo,A,Tomás Guidara,Goal
+1,2026-01-23,San Lorenzo,Lanús,53,1,1,Alexis Cuello,H,,Penalty - Scored
+1,2026-01-23,San Lorenzo,Lanús,73,1,2,Marcelino Moreno,A,Ramiro Carrera,Goal
+1,2026-01-23,San Lorenzo,Lanús,86,2,2,Alexis Cuello,H,Diego Herazo,Goal
+1,2026-01-24,Independiente Rivadavia,Atlético Tucumán,9,1,0,Matías Fernández,H,,Goal
+1,2026-01-24,Independiente Rivadavia,Atlético Tucumán,41,1,1,Leandro Díaz,A,,Penalty - Scored
+1,2026-01-24,Talleres (Córdoba),Newell's Old Boys,86,1,0,Valentin Depietri,H,Bruno Barticciotto,Goal
+1,2026-01-24,Talleres (Córdoba),Newell's Old Boys,90,1,1,Walter Núñez,A,,Goal
+1,2026-01-24,Gimnasia La Plata,Racing Club,10,1,0,Nicolas Schelotto,H,,Goal
+1,2026-01-24,Gimnasia La Plata,Racing Club,49,2,0,Franco Torres,H,Manuel Panaro,Goal
+1,2026-01-25,Rosario Central,Belgrano (Córdoba),48,1,0,Ángel Di María,H,,Penalty - Scored
+1,2026-01-25,Rosario Central,Belgrano (Córdoba),88,1,1,Facundo Mallo,A,,Own Goal
+1,2026-01-25,Rosario Central,Belgrano (Córdoba),89,1,2,Lautaro Gutierrez,A,Lucas Passerini,Goal
+2,2026-01-26,Tigre,Estudiantes de Río Cuarto,53,1,0,Alan Barrionuevo,H,,Goal
+2,2026-01-26,Tigre,Estudiantes de Río Cuarto,65,2,0,Jalil Elías,H,,Goal
+2,2026-01-26,Platense,Instituto (Córdoba),29,1,0,Franco Zapiola,H,,Goal
+2,2026-01-26,Platense,Instituto (Córdoba),73,1,1,Alex Luna,A,Luca Rafaelli,Goal
+2,2026-01-27,Gimnasia (Mendoza),San Lorenzo,70,0,1,Diego Herazo,A,Alexis Cuello,Goal
+2,2026-01-27,Huracán,Independiente Rivadavia,39,1,0,Jordy Caicedo,H,Oscar Cortés,Goal
+2,2026-01-27,Vélez Sarsfield,Talleres (Córdoba),79,1,0,Joaquín García,H,,Goal
+2,2026-01-28,River Plate,Gimnasia La Plata,50,1,0,Juan Fernando Quintero,H,Facundo Colidio,Goal
+2,2026-01-28,Racing Club,Rosario Central,24,0,1,Ángel Di María,A,Vicente Pizarro,Goal
+2,2026-01-28,Racing Club,Rosario Central,35,0,2,Alejo Veliz,A,Jáminton Campaz,Goal
+2,2026-01-29,Estudiantes de La Plata,Boca Juniors,28,1,0,Santiago Núñez,H,Gastón Benedetti,Goal
+2,2026-01-29,Estudiantes de La Plata,Boca Juniors,81,1,1,Exequiel Zeballos,A,Gonzalo Gelini,Goal
+2,2026-01-29,Deportivo Riestra,Defensa y Justicia,29,0,1,Rubén Botta,A,Aaron Molinas,Goal
+2,2026-01-29,Belgrano (Córdoba),Tigre,62,0,1,José Romero,A,,Goal
+2,2026-01-29,Belgrano (Córdoba),Tigre,83,1,1,Lautaro Gutierrez,H,Nicolás Fernández,Goal
+2,2026-01-29,Lanús,Unión (Santa Fe),48,1,0,Ramiro Carrera,H,Rodrigo Castillo,Goal
+2,2026-01-29,Lanús,Unión (Santa Fe),56,2,0,Marcelino Moreno,H,Eduardo Salvio,Goal
+2,2026-01-29,Lanús,Unión (Santa Fe),66,2,1,Cristian Tarragona,A,Julián Palacios,Goal
+2,2026-01-30,Sarmiento (Junín),Banfield,51,1,0,Diego Churín,H,,Penalty - Scored
+2,2026-01-31,San Lorenzo,Central Córdoba (Santiago del Estero),55,1,0,Gregorio Rodríguez,H,Alexis Cuello,Goal
+2,2026-01-31,Independiente,Vélez Sarsfield,32,1,0,Jano Gordon,H,,Own Goal
+2,2026-02-01,Atlético Tucumán,Huracán,51,1,0,Leandro Díaz,H,,Penalty - Scored
+2,2026-02-01,Atlético Tucumán,Huracán,66,1,1,Jordy Caicedo,A,,Penalty - Scored
+2,2026-02-01,Talleres (Córdoba),Platense,21,0,1,Ignacio Vázquez,A,,Penalty - Scored
+2,2026-02-01,Talleres (Córdoba),Platense,51,1,1,Ignacio Vázquez,H,,Own Goal
+2,2026-02-01,Talleres (Córdoba),Platense,83,1,2,Gabriel Báez,A,,Own Goal
+2,2026-02-01,Barracas Central,Deportivo Riestra,104,1,0,Rodrigo Insúa,H,,Penalty - Scored
+2,2026-02-01,Boca Juniors,Newell's Old Boys,40,1,0,Lautaro Blanco,H,Exequiel Zeballos,Goal
+2,2026-02-01,Boca Juniors,Newell's Old Boys,56,2,0,Leandro Paredes,H,,Penalty - Scored
+3,2026-02-02,Gimnasia La Plata,Aldosivi,41,0,1,Federico Acevedo,A,,Penalty - Scored
+3,2026-02-02,Gimnasia La Plata,Aldosivi,85,1,1,Marcelo Torres,H,,Penalty - Scored
+3,2026-02-02,Tigre,Racing Club,49,1,0,José Romero,H,Ignacio Russo,Goal
+3,2026-02-02,Tigre,Racing Club,80,1,1,Gabriel Rojas,A,,Goal
+3,2026-02-02,Tigre,Racing Club,85,2,1,Ignacio Russo,H,Alan Barrionuevo,Goal
+3,2026-02-02,Tigre,Racing Club,89,3,1,Gonzalo Martínez,H,,Goal
+3,2026-02-03,Unión (Santa Fe),Gimnasia (Mendoza),41,1,0,Luciano Paredes,H,,Own Goal
+3,2026-02-03,Unión (Santa Fe),Gimnasia (Mendoza),78,2,0,Marcelo Estigarribia,H,,Penalty - Scored
+3,2026-02-03,Banfield,Estudiantes de Río Cuarto,14,0,1,Martín Garnerone,A,,Goal
+3,2026-02-03,Banfield,Estudiantes de Río Cuarto,57,1,1,Lautaro Gómez,H,Mauro Méndez,Goal
+3,2026-02-04,Independiente Rivadavia,Sarmiento (Junín),21,1,0,Fabrizio Sartori Prieto,H,,Goal
+3,2026-02-04,Independiente Rivadavia,Sarmiento (Junín),69,1,1,Junior Marabel,A,Jhon Rentería,Goal
+3,2026-02-04,Instituto (Córdoba),Lanús,25,1,0,Franco Jara,H,,Penalty - Scored
+3,2026-02-04,Instituto (Córdoba),Lanús,54,1,1,Sasha Marcich,A,Rodrigo Castillo,Goal
+3,2026-02-04,Instituto (Córdoba),Lanús,71,1,2,Marcelino Moreno,A,Rodrigo Castillo,Goal
+3,2026-02-07,River Plate,Tigre,6,0,1,Tiago Serrago,A,José Romero,Goal
+3,2026-02-07,River Plate,Tigre,16,0,2,José Romero,A,Ignacio Russo,Goal
+3,2026-02-07,River Plate,Tigre,49,0,3,Ignacio Russo,A,,Goal
+3,2026-02-07,River Plate,Tigre,68,0,4,Ignacio Russo,A,José Romero,Goal
+3,2026-02-07,Aldosivi,Rosario Central,87,1,0,Nicolás Cordero,H,Nicolás Zalazar,Goal
+3,2026-02-07,Racing Club,Argentinos Juniors,44,1,0,Santiago Solari,H,Baltasar Rodríguez,Goal
+3,2026-02-07,Racing Club,Argentinos Juniors,47,1,1,Erik Godoy,A,,Goal
+3,2026-02-08,Belgrano (Córdoba),Banfield,54,1,0,Lucas Zelarayán,H,Emiliano Rigoni,Goal
+3,2026-02-08,Newell's Old Boys,Defensa y Justicia,31,0,1,Juan Miritello,A,Ayrton Portillo,Goal
+3,2026-02-08,Newell's Old Boys,Defensa y Justicia,63,0,2,Ayrton Portillo,A,Juan Gutiérrez,Goal
+3,2026-02-08,Newell's Old Boys,Defensa y Justicia,97,1,2,Oscar Salómon,H,,Goal
+3,2026-02-08,Sarmiento (Junín),Atlético Tucumán,36,1,0,Diego Churín,H,Junior Marabel,Goal
+3,2026-02-08,Sarmiento (Junín),Atlético Tucumán,71,1,1,Maxi Villa,A,Leandro Díaz,Goal
+4,2026-02-09,Gimnasia (Mendoza),Instituto (Córdoba),73,1,0,Facundo Lencioni,H,Santiago Rodríguez,Goal
+4,2026-02-09,Vélez Sarsfield,Boca Juniors,66,1,0,Matías Pellegrini,H,Diego Valdés,Goal
+4,2026-02-09,Vélez Sarsfield,Boca Juniors,90,1,1,Iker Zufiaurre,A,Leandro Paredes,Goal
+4,2026-02-09,Lanús,Talleres (Córdoba),93,1,0,Dylan Aquino,H,Lucas Besozzi,Goal
+4,2026-02-10,Estudiantes de Río Cuarto,Independiente Rivadavia,69,0,1,Juan Antonini,A,,Own Goal
+4,2026-02-12,Tigre,Aldosivi,12,1,0,José Romero,H,Alan Barrionuevo,Goal
+4,2026-02-13,Independiente,Lanús,57,1,0,Matías Abaldo,H,Víctor Malcorra,Goal
+4,2026-02-13,Argentinos Juniors,River Plate,35,1,0,Hernan Lopez,H,Emiliano Viveros,Goal
+4,2026-02-14,Defensa y Justicia,Vélez Sarsfield,14,1,0,Juan Gutiérrez,H,Aaron Molinas,Goal
+4,2026-02-14,Banfield,Racing Club,27,0,1,Marco Di Cesare,A,,Goal
+4,2026-02-14,Banfield,Racing Club,46,0,2,Adrián Martínez,A,,Penalty - Scored
+4,2026-02-14,Talleres (Córdoba),Gimnasia (Mendoza),44,0,1,Agustín Módica,A,Facundo Lencioni,Goal
+4,2026-02-14,Talleres (Córdoba),Gimnasia (Mendoza),67,1,1,Valentín Dávila,H,Ronaldo Martínez,Goal
+4,2026-02-15,Atlético Tucumán,Estudiantes de Río Cuarto,30,1,0,Renzo Tesuri,H,,Goal
+4,2026-02-15,Atlético Tucumán,Estudiantes de Río Cuarto,38,2,0,Leandro Díaz,H,,Penalty - Scored
+4,2026-02-15,Atlético Tucumán,Estudiantes de Río Cuarto,83,3,0,Leandro Díaz,H,Kevin Ortíz,Goal
+4,2026-02-15,Atlético Tucumán,Estudiantes de Río Cuarto,89,4,0,Nicolás Laméndola,H,Gabriel Compagnucci,Goal
+5,2026-02-16,Instituto (Córdoba),Central Córdoba (Santiago del Estero),31,1,0,Alex Luna,H,,Penalty - Scored
+5,2026-02-16,Rosario Central,Barracas Central,90,1,0,Ángel Di María,H,,Goal
+5,2026-02-16,Deportivo Riestra,Newell's Old Boys,35,1,0,Nicolás Benegas,H,,Goal
+5,2026-02-16,Deportivo Riestra,Newell's Old Boys,88,1,1,Juan Ramírez,A,,Penalty - Scored
+5,2026-02-20,Instituto (Córdoba),Atlético Tucumán,35,1,0,Alex Luna,H,,Penalty - Scored
+5,2026-02-20,Instituto (Córdoba),Atlético Tucumán,46,1,1,Carlos Abeldano,A,Renzo Tesuri,Goal
+5,2026-02-20,Instituto (Córdoba),Atlético Tucumán,92,2,1,Giuliano Cerato,H,Jeremías Lázaro,Goal
+5,2026-02-20,Defensa y Justicia,Belgrano (Córdoba),54,0,1,Lucas Zelarayán,A,Nicolás Fernández,Goal
+5,2026-02-20,Defensa y Justicia,Belgrano (Córdoba),96,1,1,Aaron Molinas,H,,Penalty - Scored
+5,2026-02-21,Gimnasia (Mendoza),Gimnasia La Plata,28,0,1,Marcelo Torres,A,Alexis Steimbach,Goal
+5,2026-02-21,Independiente Rivadavia,Independiente,52,0,1,Matías Abaldo,A,Facundo Zabala,Goal
+5,2026-02-21,Independiente Rivadavia,Independiente,74,1,1,Fabrizio Sartori Prieto,H,Rodrigo Atencio,Goal
+5,2026-02-21,Platense,Barracas Central,86,1,0,Augusto Lotti,H,Nicolas Retamar,Goal
+5,2026-02-21,Banfield,Newell's Old Boys,67,1,0,Mauro Méndez,H,David Salazar,Goal
+5,2026-02-22,San Lorenzo,Estudiantes de Río Cuarto,1,1,0,Luciano Vietto,H,Mathías De Ritis,Goal
+5,2026-02-22,San Lorenzo,Estudiantes de Río Cuarto,85,2,0,Alexis Cuello,H,Facundo Gulli,Goal
+5,2026-02-22,Vélez Sarsfield,River Plate,6,1,0,Manuel Lanzini,H,Matías Pellegrini,Goal
+6,2026-02-24,San Lorenzo,Instituto (Córdoba),38,0,1,Diego Sosa,A,Juan Mendez,Goal
+6,2026-02-24,San Lorenzo,Instituto (Córdoba),86,1,1,Luciano Vietto,H,,Goal
+6,2026-02-24,Central Córdoba (Santiago del Estero),Talleres (Córdoba),62,1,0,Diego Barrera,H,Horacio Tijanovich,Goal
+6,2026-02-25,Belgrano (Córdoba),Atlético Tucumán,38,1,0,Emiliano Rigoni,H,,Goal
+6,2026-02-25,Belgrano (Córdoba),Atlético Tucumán,77,2,0,Julián Mavilla,H,Lucas Passerini,Goal
+6,2026-02-25,Belgrano (Córdoba),Atlético Tucumán,89,2,1,Martín Benítez,A,,Penalty - Scored
+6,2026-02-25,Gimnasia (Mendoza),Independiente,42,0,1,Víctor Malcorra,A,,Goal
+6,2026-02-25,Barracas Central,Tigre,22,0,1,Ignacio Russo,A,Jabes Saralegui,Goal
+6,2026-02-25,Gimnasia La Plata,Rosario Central,4,1,0,Ignacio Fernández,H,,Goal
+6,2026-02-25,Gimnasia La Plata,Rosario Central,52,1,1,Enzo Giménez,A,Julián Fernández,Goal
+6,2026-02-25,Newell's Old Boys,Estudiantes de La Plata,52,0,1,Tiago Palacios,A,Adolfo Gaich,Goal
+6,2026-02-26,Racing Club,Independiente Rivadavia,53,0,1,Matías Fernández,A,Gonzalo Rios,Goal
+6,2026-02-26,Sarmiento (Junín),Unión (Santa Fe),10,0,1,Julián Palacios,A,Rafael Profini,Goal
+6,2026-02-26,Sarmiento (Junín),Unión (Santa Fe),13,0,2,Braian Cuello,A,Rafael Profini,Goal
+6,2026-02-26,Sarmiento (Junín),Unión (Santa Fe),49,0,3,Cristian Tarragona,A,Rafael Profini,Goal
+6,2026-02-26,Sarmiento (Junín),Unión (Santa Fe),56,1,3,Junior Marabel,H,Julian Contrera,Goal
+6,2026-02-26,Estudiantes de Río Cuarto,Huracán,94,1,0,Gabriel Alanís,H,Siro Rosané,Goal
+6,2026-02-26,River Plate,Banfield,46,1,0,Sebastián Driussi,H,,Goal
+6,2026-02-26,River Plate,Banfield,58,2,0,Joaquin Freitas,H,Tomás Galván,Goal
+6,2026-02-28,Independiente,Central Córdoba (Santiago del Estero),95,1,0,Iván Marcone,H,Víctor Malcorra,Goal
+6,2026-02-28,Boca Juniors,Gimnasia (Mendoza),41,1,0,Miguel Merentiel,H,Adam Bareiro,Goal
+6,2026-03-01,Newell's Old Boys,Rosario Central,81,0,1,Enzo Copetti,A,,Goal
+6,2026-03-01,Instituto (Córdoba),Unión (Santa Fe),48,1,0,Luca Rafaelli,H,,Goal
+6,2026-03-01,Instituto (Córdoba),Unión (Santa Fe),55,1,1,Mateo Del Blanco,A,Julián Palacios,Goal
+7,2026-03-02,Tigre,Gimnasia La Plata,38,0,1,Marcelo Torres,A,Ignacio Fernández,Goal
+7,2026-03-02,Estudiantes de La Plata,Vélez Sarsfield,58,0,1,Florián Monzón,A,Lisandro Magallán,Goal
+7,2026-03-03,Sarmiento (Junín),Estudiantes de Río Cuarto,11,1,0,Junior Marabel,H,,Penalty - Scored
+7,2026-03-03,Huracán,Belgrano (Córdoba),14,1,0,Thaiel Peralta,H,Ignacio Campo,Goal
+7,2026-03-03,Huracán,Belgrano (Córdoba),21,2,0,Oscar Cortés,H,,Goal
+7,2026-03-03,Huracán,Belgrano (Córdoba),57,3,0,Thaiel Peralta,H,Oscar Cortés,Goal
+7,2026-03-03,Huracán,Belgrano (Córdoba),67,3,1,Franco Vázquez,A,Lucas Passerini,Goal
+7,2026-03-04,Atlético Tucumán,Racing Club,35,0,1,Duván Vergara,A,Damián Pizarro,Goal
+7,2026-03-04,Atlético Tucumán,Racing Club,81,0,2,Duván Vergara,A,Bruno Zuculini,Goal
+7,2026-03-04,Atlético Tucumán,Racing Club,95,0,3,Santiago Solari,A,Tomás Conechny,Goal
+7,2026-03-05,Lanús,Boca Juniors,64,0,1,Miguel Merentiel,A,Leandro Paredes,Goal
+8,2026-03-10,Independiente,Unión (Santa Fe),14,0,1,Cristian Tarragona,A,,Penalty - Scored
+8,2026-03-10,Independiente,Unión (Santa Fe),20,0,2,Braian Cuello,A,,Goal
+8,2026-03-10,Independiente,Unión (Santa Fe),39,0,3,Mateo Del Blanco,A,Rafael Profini,Goal
+8,2026-03-10,Independiente,Unión (Santa Fe),46,1,3,Ignacio Pussetto,H,Gabriel Ávalos,Goal
+8,2026-03-10,Independiente,Unión (Santa Fe),49,2,3,Gabriel Ávalos,H,,Penalty - Scored
+8,2026-03-10,Tigre,Vélez Sarsfield,27,1,0,José Romero,H,Federico Álvarez,Goal
+8,2026-03-10,Tigre,Vélez Sarsfield,68,1,1,Braian Romero,A,,Penalty - Scored
+8,2026-03-11,Newell's Old Boys,Platense,83,0,1,Augusto Lotti,A,,Goal
+8,2026-03-11,Banfield,Gimnasia La Plata,19,0,1,Manuel Panaro,A,Augusto Max,Goal
+8,2026-03-11,Banfield,Gimnasia La Plata,35,0,2,Nicolas Schelotto,A,Marcelo Torres,Goal
+8,2026-03-11,Banfield,Gimnasia La Plata,77,1,2,Santiago López Garcia,H,Bruno Sepúlveda,Goal
+8,2026-03-11,Boca Juniors,San Lorenzo,55,1,0,Santiago Ascacibar,H,Milton Delgado,Goal
+8,2026-03-11,Boca Juniors,San Lorenzo,65,1,1,Gregorio Rodríguez,A,Mathías De Ritis,Goal
+8,2026-03-12,Independiente Rivadavia,Barracas Central,34,0,1,Javier Morales,A,Nicolás De Martini,Goal
+8,2026-03-12,Independiente Rivadavia,Barracas Central,44,0,2,Jhonatan Candia,A,Tomás Porra,Goal
+8,2026-03-12,Defensa y Justicia,Central Córdoba (Santiago del Estero),58,1,0,Elías Pereyra,H,,Goal
+8,2026-03-12,Defensa y Justicia,Central Córdoba (Santiago del Estero),78,1,1,Michael Santos,A,,Penalty - Scored
+8,2026-03-12,Talleres (Córdoba),Instituto (Córdoba),93,1,0,Rick,H,Diego Ortegoza,Goal
+8,2026-03-13,Huracán,River Plate,47,1,0,Jordy Caicedo,H,,Penalty - Scored
+8,2026-03-13,Huracán,River Plate,85,1,1,Gonzalo Montiel,A,,Penalty - Scored
+8,2026-03-14,Platense,Vélez Sarsfield,8,0,1,Florián Monzón,A,Dilan Godoy,Goal
+8,2026-03-14,Platense,Vélez Sarsfield,49,0,2,Lucas Robertone,A,Dilan Godoy,Goal
+8,2026-03-15,Rosario Central,Banfield,35,0,1,Mauro Méndez,A,Luis Abraham,Goal
+8,2026-03-15,Rosario Central,Banfield,64,1,1,Santiago López Garcia,H,,Own Goal
+8,2026-03-15,Gimnasia La Plata,Independiente Rivadavia,28,1,0,Marcelo Torres,H,Ignacio Fernández,Goal
+8,2026-03-15,Gimnasia La Plata,Independiente Rivadavia,94,1,1,Enzo Martínez,A,,Own Goal
+8,2026-03-15,River Plate,Sarmiento (Junín),41,1,0,Sebastián Driussi,H,,Goal
+8,2026-03-15,River Plate,Sarmiento (Junín),71,2,0,Ian Subiabre,H,Aníbal Moreno,Goal
+9,2026-03-16,Racing Club,Estudiantes de Río Cuarto,55,1,0,Adrián Martínez,H,Santiago Solari,Goal
+9,2026-03-16,Racing Club,Estudiantes de Río Cuarto,93,2,0,Adrián Martínez,H,Adrián Fernández,Goal
+9,2026-03-16,Unión (Santa Fe),Boca Juniors,41,1,0,Julián Palacios,H,Rafael Profini,Goal
+9,2026-03-16,Unión (Santa Fe),Boca Juniors,57,1,1,Miguel Merentiel,A,,Goal
+9,2026-03-16,Barracas Central,Atlético Tucumán,70,0,1,Nicolás De Martini,A,,Own Goal
+9,2026-03-16,Barracas Central,Atlético Tucumán,71,1,1,Lucas Gamba,H,Facundo Bruera,Goal
+9,2026-03-16,San Lorenzo,Defensa y Justicia,2,0,1,Elías Pereyra,A,Rubén Botta,Goal
+9,2026-03-16,San Lorenzo,Defensa y Justicia,64,0,2,Aaron Molinas,A,,Penalty - Scored
+9,2026-03-16,San Lorenzo,Defensa y Justicia,75,0,3,Agustin Hausch,A,,Goal
+9,2026-03-16,San Lorenzo,Defensa y Justicia,92,0,4,David Barbona,A,,Goal
+9,2026-03-17,Instituto (Córdoba),Independiente,13,0,1,Matías Abaldo,A,,Goal
+9,2026-03-17,Instituto (Córdoba),Independiente,14,1,1,Alex Luna,H,Franco Jara,Goal
+9,2026-03-17,Instituto (Córdoba),Independiente,34,2,1,Giuliano Cerato,H,,Goal
+9,2026-03-17,Lanús,Newell's Old Boys,16,1,0,Walter Bou,H,,Penalty - Scored
+9,2026-03-17,Lanús,Newell's Old Boys,37,2,0,Dylan Aquino,H,Agustín Cardozo,Goal
+9,2026-03-17,Lanús,Newell's Old Boys,40,3,0,Dylan Aquino,H,Ramiro Carrera,Goal
+9,2026-03-17,Lanús,Newell's Old Boys,54,4,0,Dylan Aquino,H,Ramiro Carrera,Goal
+9,2026-03-17,Lanús,Newell's Old Boys,55,5,0,Eduardo Salvio,H,Dylan Aquino,Goal
+9,2026-03-18,Central Córdoba (Santiago del Estero),Deportivo Riestra,48,1,0,Ezequiel Naya,H,,Goal
+9,2026-03-18,Gimnasia (Mendoza),Estudiantes de La Plata,47,1,0,Agustín Módica,H,Franco Saavedra,Goal
+9,2026-03-18,Gimnasia (Mendoza),Estudiantes de La Plata,60,1,1,Tiago Palacios,A,Ezequiel Piovi,Goal
+9,2026-03-18,Gimnasia (Mendoza),Estudiantes de La Plata,66,1,2,Tiago Palacios,A,Guido Carrillo,Goal
+9,2026-03-21,Independiente,Talleres (Córdoba),58,1,0,Gabriel Ávalos,H,,Goal
+9,2026-03-21,Independiente,Talleres (Córdoba),81,1,1,Valentín Dávila,A,Diego Valoyes,Goal
+9,2026-03-21,Defensa y Justicia,Unión (Santa Fe),79,1,0,Juan Gutiérrez,H,,Goal
+9,2026-03-22,Boca Juniors,Instituto (Córdoba),51,1,0,Tomás Aranda,H,Miguel Merentiel,Goal
+9,2026-03-22,Boca Juniors,Instituto (Córdoba),56,2,0,Adam Bareiro,H,,Goal
+9,2026-03-22,Belgrano (Córdoba),Racing Club,30,0,1,Adrián Fernández,A,Tomás Conechny,Goal
+9,2026-03-22,Belgrano (Córdoba),Racing Club,54,1,1,Lucas Zelarayán,H,Nicolás Fernández,Goal
+9,2026-03-22,Sarmiento (Junín),Aldosivi,45,1,0,Cristian Zabala,H,Jonathan Gómez,Goal
+9,2026-03-22,Sarmiento (Junín),Aldosivi,86,2,0,Junior Marabel,H,,Penalty - Scored
+9,2026-03-22,Estudiantes de Río Cuarto,River Plate,70,0,1,Gonzalo Montiel,A,,Penalty - Scored
+9,2026-03-22,Estudiantes de Río Cuarto,River Plate,100,0,2,Maximiliano Salas,A,Juan Fernando Quintero,Goal
+10,2026-03-23,Argentinos Juniors,Platense,104,1,0,Alan Lescano,H,,Penalty - Scored
+10,2026-03-23,Independiente Rivadavia,Rosario Central,16,1,0,Luciano Gómez,H,,Goal
+10,2026-03-23,Independiente Rivadavia,Rosario Central,29,2,0,Alex Arce,H,,Goal
+10,2026-03-23,Estudiantes de La Plata,Central Córdoba (Santiago del Estero),70,1,0,Mikel Amondarain,H,Tiago Palacios,Goal
+10,2026-03-25,Deportivo Riestra,San Lorenzo,31,1,0,Antony Alonso,H,,Goal
+10,2026-03-27,Argentinos Juniors,Lanús,53,1,0,Hernan Lopez,H,,Goal
+10,2026-03-27,Argentinos Juniors,Lanús,61,2,0,Nicolás Oroz,H,,Penalty - Scored
+11,2026-03-31,Aldosivi,Argentinos Juniors,29,0,1,Iván Morales,A,Nicolás Oroz,Goal
+11,2026-03-31,Aldosivi,Argentinos Juniors,37,0,2,Román Riquelme,A,Hernan Lopez,Goal
+11,2026-04-02,Talleres (Córdoba),Boca Juniors,71,0,1,Adam Bareiro,A,Miguel Merentiel,Goal
+11,2026-04-02,Barracas Central,Sarmiento (Junín),40,0,1,Carlos Villalba,A,Junior Marabel,Goal
+11,2026-04-02,Barracas Central,Sarmiento (Junín),69,1,1,Rodrigo Insúa,H,,Penalty - Scored
+11,2026-04-02,Tigre,Independiente Rivadavia,83,0,1,Leonel Bucca,A,Sebastián Villa,Goal
+11,2026-04-03,Gimnasia (Mendoza),Vélez Sarsfield,3,0,1,Florián Monzón,A,Elias Gomez,Goal
+11,2026-04-03,Gimnasia (Mendoza),Vélez Sarsfield,11,0,2,Manuel Lanzini,A,Diego Valdés,Goal
+11,2026-04-03,Gimnasia (Mendoza),Vélez Sarsfield,91,1,2,Emanuel Mammana,H,,Own Goal
+11,2026-04-03,Unión (Santa Fe),Deportivo Riestra,21,1,0,Marcelo Estigarribia,H,,Penalty - Scored
+11,2026-04-03,Unión (Santa Fe),Deportivo Riestra,95,2,0,Cristian Tarragona,H,Marcelo Estigarribia,Goal
+11,2026-04-03,San Lorenzo,Estudiantes de La Plata,11,1,0,Carlos Insaurralde,H,Nahuel Barrios,Goal
+11,2026-04-04,Independiente,Racing Club,81,1,0,Gabriel Ávalos,H,Santiago Montiel,Goal
+11,2026-04-05,Central Córdoba (Santiago del Estero),Newell's Old Boys,10,0,1,Franco García,A,,Goal
+11,2026-04-05,Central Córdoba (Santiago del Estero),Newell's Old Boys,64,1,1,Diego Barrera,H,Michael Santos,Goal
+11,2026-04-05,Central Córdoba (Santiago del Estero),Newell's Old Boys,95,1,2,Francisco Scarpeccio,A,Luciano Herrera,Goal
+11,2026-04-05,Rosario Central,Atlético Tucumán,38,0,1,Leandro Díaz,A,,Goal
+11,2026-04-05,Rosario Central,Atlético Tucumán,75,1,1,Alejo Veliz,H,Jáminton Campaz,Goal
+11,2026-04-05,Gimnasia La Plata,Huracán,17,0,1,Ignacio Campo,A,Emmanuel Ojeda,Goal
+11,2026-04-05,Gimnasia La Plata,Huracán,66,0,2,Lucas Blondel,A,Oscar Cortés,Goal
+11,2026-04-05,Gimnasia La Plata,Huracán,84,0,3,Jordy Caicedo,A,,Goal
+11,2026-04-05,River Plate,Belgrano (Córdoba),36,1,0,Tomás Galván,H,,Goal
+11,2026-04-05,River Plate,Belgrano (Córdoba),83,2,0,Tomás Galván,H,Aníbal Moreno,Goal
+12,2026-04-06,Argentinos Juniors,Banfield,14,1,0,Nicolás Oroz,H,Hernan Lopez,Goal
+12,2026-04-06,Argentinos Juniors,Banfield,20,2,0,Emiliano Viveros,H,,Goal
+12,2026-04-06,Argentinos Juniors,Banfield,27,2,1,David Salazar,A,Mauro Méndez,Goal
+12,2026-04-06,Argentinos Juniors,Banfield,47,2,2,Mauro Méndez,A,Tomás Adoryan,Goal
+12,2026-04-06,Argentinos Juniors,Banfield,71,3,2,Alan Lescano,H,,Goal
+12,2026-04-07,Instituto (Córdoba),Defensa y Justicia,25,1,0,Nicolás Guerra,H,Jonathan Galván,Goal
+12,2026-04-07,Instituto (Córdoba),Defensa y Justicia,83,2,0,Matias Tissera,H,Gustavo Abregú,Goal
+12,2026-04-11,Belgrano (Córdoba),Aldosivi,28,1,0,Lucas Zelarayán,H,Nicolás Fernández,Goal
+12,2026-04-11,Deportivo Riestra,Instituto (Córdoba),59,0,1,Alex Luna,A,Diego Sosa,Goal
+12,2026-04-11,Independiente Rivadavia,Argentinos Juniors,48,0,1,Sebastián Prieto,A,Iván Morales,Goal
+12,2026-04-11,Estudiantes de La Plata,Unión (Santa Fe),59,1,0,Fabricio Pérez,H,Brian Aguirre,Goal
+12,2026-04-11,Estudiantes de La Plata,Unión (Santa Fe),93,2,0,Mikel Amondarain,H,,Goal
+12,2026-04-11,Boca Juniors,Independiente,9,0,1,Matías Abaldo,A,Gabriel Ávalos,Goal
+12,2026-04-11,Boca Juniors,Independiente,56,1,1,Milton Gimenez,H,,Penalty - Scored
+12,2026-04-12,Racing Club,River Plate,33,0,1,Facundo Colidio,A,Marcos Acuña,Goal
+12,2026-04-12,Racing Club,River Plate,92,0,2,Sebastián Driussi,A,Juan Meza,Goal
+12,2026-04-12,Estudiantes de Río Cuarto,Barracas Central,30,0,1,Damián Martínez,A,Tomás Porra,Goal
+12,2026-04-12,Estudiantes de Río Cuarto,Barracas Central,43,1,1,Facundo Cobos,H,Raúl Lozano,Goal
+12,2026-04-12,Platense,Gimnasia (Mendoza),14,1,0,Tomás Nasif,H,Nicolas Retamar,Goal
+12,2026-04-12,Huracán,Rosario Central,2,0,1,Enzo Copetti,A,Enzo Giménez,Goal
+12,2026-04-12,Huracán,Rosario Central,48,1,1,Jordy Caicedo,H,,Penalty - Scored
+12,2026-04-12,Huracán,Rosario Central,85,2,1,Juan Bisanz,H,,Goal
+12,2026-04-12,Huracán,Rosario Central,90,3,1,Hugo Nervo,H,Juan Bisanz,Goal
+13,2026-04-13,Defensa y Justicia,Talleres (Córdoba),15,0,1,Alexandro Maidana,A,,Goal
+13,2026-04-13,Defensa y Justicia,Talleres (Córdoba),61,0,2,Alexandro Maidana,A,Franco Cristaldo,Goal
+13,2026-04-13,Defensa y Justicia,Talleres (Córdoba),79,1,2,Ayrton Portillo,H,,Goal
+13,2026-04-13,Sarmiento (Junín),Gimnasia La Plata,50,1,0,Pablo Magnin,H,Santiago Salle,Goal
+13,2026-04-13,Sarmiento (Junín),Gimnasia La Plata,91,1,1,Franco Torres,A,Alexis Steimbach,Goal
+13,2026-04-14,Vélez Sarsfield,Central Córdoba (Santiago del Estero),10,1,0,Joaquín García,H,Matías Pellegrini,Goal
+13,2026-04-17,Unión (Santa Fe),Newell's Old Boys,13,0,1,Matias Mansilla,A,,Own Goal
+13,2026-04-17,Unión (Santa Fe),Newell's Old Boys,38,0,2,Jeronimo Russo,A,,Goal
+13,2026-04-17,Unión (Santa Fe),Newell's Old Boys,76,0,3,Juan Ramírez,A,,Goal
+13,2026-04-17,Unión (Santa Fe),Newell's Old Boys,87,1,3,Lucas Menossi,H,,Goal
+13,2026-04-18,Gimnasia La Plata,Estudiantes de Río Cuarto,40,1,0,Marcelo Torres,H,,Penalty - Scored
+13,2026-04-18,Instituto (Córdoba),Estudiantes de La Plata,51,0,1,Brian Aguirre,A,Gastón Benedetti,Goal
+13,2026-04-18,Independiente,Defensa y Justicia,8,0,1,Aaron Molinas,A,,Penalty - Scored
+13,2026-04-18,Independiente,Defensa y Justicia,15,1,1,Gabriel Ávalos,H,,Penalty - Scored
+13,2026-04-18,Independiente,Defensa y Justicia,29,2,1,Maximiliano Gutiérrez,H,Gabriel Ávalos,Goal
+13,2026-04-18,Independiente,Defensa y Justicia,93,3,1,Lautaro Millán,H,Felipe Tempone,Goal
+13,2026-04-19,Rosario Central,Sarmiento (Junín),42,1,0,Alejo Veliz,H,Guillermo Fernández,Goal
+13,2026-04-19,Rosario Central,Sarmiento (Junín),77,1,1,Jonathan Gómez,A,Junior Marabel,Goal
+13,2026-04-19,Rosario Central,Sarmiento (Junín),101,2,1,Vicente Pizarro,H,,Goal
+13,2026-04-19,Aldosivi,Racing Club,43,1,0,Felipe Anso,H,Lucas Rodríguez,Goal
+13,2026-04-19,Aldosivi,Racing Club,83,1,1,Matías Zaracho,A,,Goal
+13,2026-04-19,River Plate,Boca Juniors,51,0,1,Leandro Paredes,A,,Penalty - Scored
+14,2026-04-20,Central Córdoba (Santiago del Estero),Platense,35,1,0,Fernando Martínez,H,Michael Santos,Goal
+14,2026-04-20,Central Córdoba (Santiago del Estero),Platense,50,2,0,Ezequiel Naya,H,,Goal
+14,2026-04-20,Central Córdoba (Santiago del Estero),Platense,71,2,1,Nicolas Retamar,A,,Goal
+14,2026-04-20,Central Córdoba (Santiago del Estero),Platense,76,3,1,Diego Barrera,H,Horacio Tijanovich,Goal
+14,2026-04-20,Central Córdoba (Santiago del Estero),Platense,87,3,2,Bautista Merlini,A,Tomás Nasif,Goal
+14,2026-04-21,Gimnasia (Mendoza),Lanús,54,1,0,Agustín Módica,H,Facundo Lencioni,Goal
+14,2026-04-21,Tigre,Huracán,48,1,0,Gonzalo Martínez,H,Ignacio Russo,Goal
+14,2026-04-23,Defensa y Justicia,Boca Juniors,22,0,1,Milton Gimenez,A,Alan Velasco,Goal
+14,2026-04-23,Defensa y Justicia,Boca Juniors,77,0,2,Alan Velasco,A,Exequiel Zeballos,Goal
+14,2026-04-23,Defensa y Justicia,Boca Juniors,81,0,3,Adam Bareiro,A,Tomás Aranda,Goal
+14,2026-04-23,Defensa y Justicia,Boca Juniors,92,0,4,Miguel Merentiel,A,Tomás Aranda,Goal
+14,2026-04-24,Deportivo Riestra,Independiente,13,1,0,Mariano Bracamonte,H,,Goal
+14,2026-04-24,Estudiantes de Río Cuarto,Rosario Central,55,0,1,Julián Fernández,A,Ángel Di María,Goal
+14,2026-04-25,Sarmiento (Junín),Tigre,10,1,0,Nicolás Pasquini,H,,Goal
+14,2026-04-26,Atlético Tucumán,Banfield,89,0,1,Neyder Moreno,A,Luis Abraham,Goal
+14,2026-04-26,River Plate,Aldosivi,39,1,0,Giuliano Galoppo,H,,Goal
+14,2026-04-26,River Plate,Aldosivi,83,2,0,Facundo Colidio,H,,Goal
+14,2026-04-26,River Plate,Aldosivi,96,3,0,Kendry Páez,H,Joaquin Freitas,Goal
+14,2026-04-26,Independiente Rivadavia,Gimnasia (Mendoza),50,1,0,Fabrizio Sartori Prieto,H,Sebastián Villa,Goal
+14,2026-04-26,Independiente Rivadavia,Gimnasia (Mendoza),83,2,0,Leonel Bucca,H,Luciano Gómez,Goal
+14,2026-04-26,Belgrano (Córdoba),Gimnasia La Plata,41,0,1,Nicolas Schelotto,A,Alexis Steimbach,Goal
+14,2026-04-26,Newell's Old Boys,Instituto (Córdoba),61,0,1,Saúl Salcedo,A,,Own Goal
+14,2026-04-26,Newell's Old Boys,Instituto (Córdoba),80,1,1,Juan Ramírez,H,Jerónimo Mattar,Goal
+15,2026-04-27,Vélez Sarsfield,Unión (Santa Fe),11,1,0,Florián Monzón,H,Diego Valdés,Goal
+15,2026-04-27,Vélez Sarsfield,Unión (Santa Fe),16,1,1,Julián Palacios,A,Nicolás Palavecino,Goal
+15,2026-04-27,Vélez Sarsfield,Unión (Santa Fe),46,2,1,Florián Monzón,H,,Penalty - Scored
+15,2026-04-28,Huracán,Argentinos Juniors,13,1,0,Facundo Waller,H,Oscar Cortés,Goal
+15,2026-04-28,Huracán,Argentinos Juniors,65,1,1,Iván Morales,A,Facundo Jainikoski,Goal
+15,2026-05-02,Barracas Central,Banfield,16,1,0,Facundo Sanguinetti,H,,Own Goal
+15,2026-05-02,Barracas Central,Banfield,91,1,1,Santiago López Garcia,A,Santiago Daniele,Goal
+15,2026-05-02,Central Córdoba (Santiago del Estero),Boca Juniors,43,0,1,Alan Velasco,A,William Alarcón,Goal
+15,2026-05-02,Central Córdoba (Santiago del Estero),Boca Juniors,45,0,2,Milton Gimenez,A,Exequiel Zeballos,Goal
+15,2026-05-02,Central Córdoba (Santiago del Estero),Boca Juniors,56,1,2,Michael Santos,H,Alejandro Maciel,Goal
+15,2026-05-02,San Lorenzo,Independiente,16,0,1,Matías Abaldo,A,Maximiliano Gutiérrez,Goal
+15,2026-05-02,San Lorenzo,Independiente,54,0,2,Maximiliano Gutiérrez,A,Matías Abaldo,Goal
+15,2026-05-02,San Lorenzo,Independiente,72,1,2,Ezequiel Herrera,H,,Goal
+15,2026-05-02,Unión (Santa Fe),Talleres (Córdoba),18,0,1,Rick,A,,Goal
+15,2026-05-02,Unión (Santa Fe),Talleres (Córdoba),95,1,1,Cristian Tarragona,H,Lautaro Vargas,Goal
+15,2026-05-03,Platense,Estudiantes de La Plata,70,0,1,Alexis Castro,A,Edwin Cetre,Goal
+15,2026-05-03,Platense,Estudiantes de La Plata,78,0,2,Lucas Alario,A,Santiago Núñez,Goal
+15,2026-05-03,Aldosivi,Independiente Rivadavia,8,0,1,Leonel Bucca,A,Juan Manuel Elordi,Goal
+15,2026-05-03,Belgrano (Córdoba),Sarmiento (Junín),36,1,0,Francisco Gonzalez Metilli,H,Lucas Passerini,Goal
+15,2026-05-03,Belgrano (Córdoba),Sarmiento (Junín),43,2,0,Lucas Suarez,H,,Own Goal
+15,2026-05-03,Belgrano (Córdoba),Sarmiento (Junín),55,3,0,Ramiro Hernandes,H,Adrián Sánchez,Goal
+15,2026-05-03,Belgrano (Córdoba),Sarmiento (Junín),86,4,0,Ramiro Tulián,H,,Goal
+15,2026-05-03,Gimnasia La Plata,Argentinos Juniors,13,1,0,Marcelo Torres,H,Agustín Auzmendi,Goal
+15,2026-05-03,Gimnasia La Plata,Argentinos Juniors,59,2,0,Ignacio Fernández,H,Agustín Auzmendi,Goal
+15,2026-05-03,Rosario Central,Tigre,81,0,1,José Romero,A,,Goal
+15,2026-05-03,River Plate,Atlético Tucumán,19,0,1,Renzo Tesuri,A,Maxi Villa,Goal
+16,2026-05-04,Gimnasia (Mendoza),Defensa y Justicia,12,0,1,Ayrton Portillo,A,Juan Gutiérrez,Goal
+16,2026-05-04,Gimnasia (Mendoza),Defensa y Justicia,30,1,1,Ezequiel Muñoz,H,,Goal
+16,2026-05-04,Gimnasia (Mendoza),Defensa y Justicia,73,2,1,Luciano Cingolani,H,Ignacio Charparin,Goal
+16,2026-05-04,Vélez Sarsfield,Newell's Old Boys,60,0,1,Juan Ramírez,A,Walter Mazzantti,Goal
+16,2026-05-05,Estudiantes de Río Cuarto,Instituto (Córdoba),18,0,1,Jeremías Lázaro,A,Gastón Lodico,Goal
+16,2026-05-05,Estudiantes de Río Cuarto,Instituto (Córdoba),63,0,2,Jhon Córdoba,A,Jeremías Lázaro,Goal
+16,2026-05-09,Talleres (Córdoba),Belgrano (Córdoba),48,0,1,Francisco Gonzalez Metilli,A,Lucas Passerini,Goal
+16,2026-05-09,Boca Juniors,Huracán,5,0,1,Leonardo Gil,A,,Goal
+16,2026-05-09,Boca Juniors,Huracán,87,1,1,Milton Gimenez,H,,Goal
+16,2026-05-09,Boca Juniors,Huracán,94,1,2,Óscar Romero,A,,Penalty - Scored
+16,2026-05-09,Boca Juniors,Huracán,103,1,3,Óscar Romero,A,,Penalty - Scored
+16,2026-05-10,Independiente Rivadavia,Unión (Santa Fe),49,0,1,Cristian Tarragona,A,Mateo Del Blanco,Goal
+16,2026-05-10,Independiente Rivadavia,Unión (Santa Fe),70,1,1,Fabrizio Sartori Prieto,H,,Goal
+16,2026-05-10,Argentinos Juniors,Lanús,96,1,0,Alan Lescano,H,Román Riquelme,Goal
+16,2026-05-10,Rosario Central,Independiente,36,0,1,Gabriel Ávalos,A,Maximiliano Gutiérrez,Goal
+16,2026-05-10,Rosario Central,Independiente,47,1,1,Ángel Di María,H,Franco Ibarra,Goal
+16,2026-05-10,Rosario Central,Independiente,84,2,1,Giovanni Cantizano,H,Emanuel Coronel,Goal
+16,2026-05-10,Rosario Central,Independiente,92,3,1,Elías Verón,H,Giovanni Cantizano,Goal
+16,2026-05-10,River Plate,San Lorenzo,121,1,0,Juan Fernando Quintero,H,Aníbal Moreno,Goal
+17,2026-05-11,Vélez Sarsfield,Gimnasia La Plata,13,0,1,Marcelo Torres,A,,Penalty - Scored
+17,2026-05-12,Belgrano (Córdoba),Unión (Santa Fe),96,1,0,Ramiro Hernandes,H,Franco Vázquez,Goal
+17,2026-05-13,Rosario Central,Racing Club,41,0,1,Matías Zaracho,A,Adrián Martínez,Goal
+17,2026-05-13,Rosario Central,Racing Club,106,1,1,Enzo Copetti,H,,Goal
+17,2026-05-16,River Plate,Rosario Central,62,1,0,Facundo Colidio,H,,Penalty - Scored
+17,2026-05-17,Argentinos Juniors,Belgrano (Córdoba),7,1,0,Facundo Jainikoski,H,,Goal
+17,2026-05-17,Argentinos Juniors,Belgrano (Córdoba),94,1,1,Nicolás Fernández,A,Lucas Passerini,Goal
+18,2026-05-24,River Plate,Belgrano (Córdoba),18,1,0,Facundo Colidio,H,Tomás Galván,Goal
+18,2026-05-24,River Plate,Belgrano (Córdoba),59,2,0,Tomás Galván,H,Facundo Colidio,Goal
+18,2026-05-24,River Plate,Belgrano (Córdoba),85,2,1,Nicolás Fernández,A,,Penalty - Scored
+18,2026-05-24,River Plate,Belgrano (Córdoba),88,2,2,Nicolás Fernández,A,Franco Vázquez,Goal
+19,2026-07-23,Belgrano (Córdoba),Rosario Central,36,1,0,Nicolás Fernández,H,Franco Vázquez,Goal
+19,2026-07-23,Belgrano (Córdoba),Rosario Central,77,1,1,Julián Fernández,A,Gastón Ávila,Goal
+19,2026-07-23,Belgrano (Córdoba),Rosario Central,88,2,1,Francisco Gonzalez Metilli,H,Ramiro Hernandes,Goal
+19,2026-07-23,Sarmiento (Junín),Argentinos Juniors,30,1,0,Junior Marabel,H,Pablo Magnin,Goal
+19,2026-07-23,Sarmiento (Junín),Argentinos Juniors,48,1,1,Alan Lescano,A,Tomás Molina,Goal
+19,2026-07-23,Sarmiento (Junín),Argentinos Juniors,58,1,2,Sebastián Prieto,A,,Goal
+19,2026-07-23,Sarmiento (Junín),Argentinos Juniors,90,1,3,Diego Porcel,A,Hernan Lopez,Goal
+19,2026-07-24,Defensa y Justicia,Aldosivi,16,0,1,Nicolás Cordero,A,Tomás Fernandez,Goal
+19,2026-07-24,Racing Club,Gimnasia La Plata,6,1,0,Matko Miljevic,H,Santiago Solari,Goal
+19,2026-07-24,Racing Club,Gimnasia La Plata,32,1,1,Bautista Barros Schelotto,A,,Goal
+19,2026-07-24,Vélez Sarsfield,Instituto (Córdoba),46,1,0,Manuel Lanzini,H,Tobías Andrada,Goal
+19,2026-07-25,Huracán,Banfield,65,1,0,Jordy Caicedo,H,Leonardo Gil,Goal
+19,2026-07-25,Platense,Unión (Santa Fe),24,1,0,Tomás Fagioli,H,,Own Goal
+19,2026-07-25,Platense,Unión (Santa Fe),79,1,1,Cristian Tarragona,A,,Penalty - Scored
+19,2026-07-25,Newell's Old Boys,Talleres (Córdoba),55,1,0,Matías Cóccaro,H,,Penalty - Scored
+19,2026-07-25,River Plate,Barracas Central,22,0,1,Javier Morales,A,,Goal
+19,2026-07-26,Lanús,San Lorenzo,65,1,0,Yoshan Valois,H,Dylan Aquino,Goal
+19,2026-07-26,Estudiantes de La Plata,Independiente,76,0,1,Gabriel Ávalos,A,Santiago Montiel,Goal
+19,2026-07-26,Estudiantes de La Plata,Independiente,82,0,2,Santiago Montiel,A,,Goal
+19,2026-07-26,Deportivo Riestra,Boca Juniors,38,1,0,Alexander Díaz,H,,Goal
+20,2026-07-28,Banfield,Sarmiento (Junín),53,1,0,Tiziano Perrota,H,David Salazar,Goal
+20,2026-07-28,Banfield,Sarmiento (Junín),59,2,0,Tiziano Perrota,H,Tomás Adoryan,Goal
+20,2026-07-28,Banfield,Sarmiento (Junín),82,3,0,Bruno Sepúlveda,H,,Penalty - Scored
+20,2026-07-28,Banfield,Sarmiento (Junín),84,3,1,Jonathan Herrera,A,,Goal
+20,2026-07-28,Banfield,Sarmiento (Junín),86,3,2,Junior Marabel,A,,Goal
+20,2026-07-28,San Lorenzo,Gimnasia (Mendoza),86,1,0,Rodrigo Auzmendi,H,Gregorio Rodríguez,Goal
+20,2026-07-29,Argentinos Juniors,Estudiantes de Río Cuarto,30,1,0,Gastón Verón,H,,Goal
+20,2026-07-29,Argentinos Juniors,Estudiantes de Río Cuarto,70,2,0,Matías Giménez,H,Tomás Molina,Goal
+20,2026-07-29,Argentinos Juniors,Estudiantes de Río Cuarto,88,3,0,Hernan Lopez,H,,Goal
+20,2026-07-29,Barracas Central,Aldosivi,40,1,0,Tomás Porra,H,Iván Tapia,Goal
+20,2026-07-29,Defensa y Justicia,Deportivo Riestra,23,1,0,Juan Gutiérrez,H,,Goal
+20,2026-07-29,Defensa y Justicia,Deportivo Riestra,37,2,0,David Barbona,H,,Goal
+20,2026-07-30,Instituto (Córdoba),Platense,13,1,0,Giuliano Cerato,H,Diego Sosa,Goal
+20,2026-07-30,Instituto (Córdoba),Platense,55,2,0,Matias Tissera,H,,Goal
+20,2026-07-30,Instituto (Córdoba),Platense,94,2,1,Héctor Bobadilla,A,Juan Gauto,Goal
+20,2026-07-30,Independiente Rivadavia,Huracán,22,1,0,Alex Arce,H,Matías Fernández,Goal
+20,2026-07-30,Independiente Rivadavia,Huracán,46,2,0,José Florentín,H,Matías Fernández,Goal
+20,2026-07-30,Independiente Rivadavia,Huracán,47,2,1,Oscar Cortés,A,Cesar Ibañez,Goal
+20,2026-07-30,Talleres (Córdoba),Vélez Sarsfield,90,0,1,Diego Valdés,A,Thiago Aguirre,Goal
+20,2026-07-31,Central Córdoba (Santiago del Estero),Atlético Tucumán,63,0,1,Leandro Díaz,A,Ramiro Ruiz Rodriguez,Goal
+20,2026-07-31,Central Córdoba (Santiago del Estero),Atlético Tucumán,92,0,2,Leandro Díaz,A,Luis Ingolotti,Goal
+20,2026-07-31,Independiente,Newell's Old Boys,41,1,0,Santiago Montiel,H,,Goal
+20,2026-08-01,Racing Club,Tigre,19,0,1,Gonzalo Martínez,A,,Goal
+20,2026-08-01,Racing Club,Tigre,26,0,2,Hector Garay,A,,Goal
+20,2026-08-01,Racing Club,Tigre,51,0,3,Ignacio Russo,A,Gonzalo Martínez,Goal
+20,2026-08-01,Racing Club,Tigre,65,1,3,Duván Vergara,H,Matías Kranevitter,Goal
+20,2026-08-01,Gimnasia (Mendoza),Unión (Santa Fe),50,1,0,Agustín Módica,H,,Penalty - Scored
+20,2026-08-01,Gimnasia (Mendoza),Unión (Santa Fe),50,2,0,Agustín Módica,H,Facundo Lencioni,Goal
+20,2026-08-01,Estudiantes de La Plata,Defensa y Justicia,16,1,0,Ezequiel Piovi,H,Tiago Palacios,Goal
+20,2026-08-01,Estudiantes de La Plata,Defensa y Justicia,36,2,0,Tomas Palacios,H,Guido Carrillo,Goal
+20,2026-08-02,Aldosivi,Gimnasia La Plata,66,0,1,Agustin Colazo,A,Alexis Steimbach,Goal
+20,2026-08-02,Deportivo Riestra,Barracas Central,72,0,1,Gonzalo Maroni,A,Tomás Porra,Goal
+20,2026-08-02,Newell's Old Boys,Boca Juniors,50,1,0,Matías Cóccaro,H,Facundo Gauch,Goal
+20,2026-08-02,Newell's Old Boys,Boca Juniors,59,2,0,Luca Regiardo,H,Lautaro Rios,Goal
+20,2026-08-02,Newell's Old Boys,Boca Juniors,81,2,1,Alan Velasco,A,Tomás Aranda,Goal
+20,2026-08-02,River Plate,Rosario Central,27,0,1,Nicolás Otamendi,A,,Own Goal
+21,2026-08-03,Sarmiento (Junín),Independiente Rivadavia,31,0,1,Matías Fernández,A,,Goal
+21,2026-08-03,Sarmiento (Junín),Independiente Rivadavia,37,1,1,Julián Mavilla,H,,Goal
+21,2026-08-03,Platense,Talleres (Córdoba),43,0,1,Rick,A,,Goal
+21,2026-08-03,Platense,Talleres (Córdoba),69,0,2,Valentin Depietri,A,Rick,Goal
+21,2026-08-03,Platense,Talleres (Córdoba),74,0,3,Rick,A,Valentin Depietri,Goal
+21,2026-08-03,Platense,Talleres (Córdoba),77,0,4,Franco Cristaldo,A,Alejandro Galarza,Goal
+21,2026-08-05,Boca Juniors,Estudiantes de La Plata,46,1,0,Santiago Ascacibar,H,Lautaro Blanco,Goal
+21,2026-08-06,Unión (Santa Fe),Lanús,53,1,0,Lucas Menossi,H,,Goal
+21,2026-08-06,Unión (Santa Fe),Lanús,73,1,1,Felipe Peña,A,Gonzalo Pérez,Goal
+21,2026-08-06,Unión (Santa Fe),Lanús,76,2,1,Joaquín Mosqueira,H,Cristian Tarragona,Goal
+21,2026-08-07,Rosario Central,Aldosivi,61,1,0,Nicolás Zalazar,H,,Own Goal
+21,2026-08-07,Rosario Central,Aldosivi,80,2,0,Jáminton Campaz,H,,Goal
+21,2026-08-08,Independiente Rivadavia,Estudiantes de Río Cuarto,71,1,0,Alex Arce,H,,Penalty - Scored
+21,2026-08-08,Independiente Rivadavia,Estudiantes de Río Cuarto,80,2,0,Alex Arce,H,Matías Fernández,Goal
+21,2026-08-08,Independiente Rivadavia,Estudiantes de Río Cuarto,88,2,1,Gabriel Alanís,A,,Goal
+21,2026-08-08,Atlético Tucumán,Sarmiento (Junín),69,0,1,Junior Marabel,A,,Penalty - Scored
+21,2026-08-08,Atlético Tucumán,Sarmiento (Junín),71,0,2,Julián Mavilla,A,,Goal
+21,2026-08-08,Deportivo Riestra,Estudiantes de La Plata,12,1,0,Milton Céliz,H,,Penalty - Scored
+21,2026-08-08,Deportivo Riestra,Estudiantes de La Plata,73,2,0,Antony Alonso,H,Nicólas Watson,Goal
+21,2026-08-08,Tigre,River Plate,78,1,0,Ignacio Russo,H,Jabes Saralegui,Goal
+21,2026-08-08,Boca Juniors,Vélez Sarsfield,39,1,0,Santiago Ascacibar,H,,Goal
+21,2026-08-09,Argentinos Juniors,Racing Club,9,1,0,Tomás Molina,H,,Goal
+21,2026-08-09,Argentinos Juniors,Racing Club,28,1,1,Ezequiel Cannavo,A,Alejandro Tello,Goal
+21,2026-08-09,Argentinos Juniors,Racing Club,77,2,1,Hernan Lopez,H,,Goal
+21,2026-08-09,Independiente,Platense,65,0,1,Guido Mainero,A,,Goal
+21,2026-08-09,Instituto (Córdoba),Gimnasia (Mendoza),80,1,0,Alex Luna,H,Jeremías Lázaro,Goal
+21,2026-08-09,San Lorenzo,Huracán,47,0,1,Jordy Caicedo,A,,Goal
+21,2026-08-09,San Lorenzo,Huracán,57,0,2,Jordy Caicedo,A,Facundo Kalinger,Goal
+21,2026-08-09,Defensa y Justicia,Newell's Old Boys,32,1,0,Fernando Román,H,César Pérez,Goal
+21,2026-08-09,Defensa y Justicia,Newell's Old Boys,68,2,0,Tomás Pérez,H,Valentín Loza,Goal
+21,2026-08-09,Gimnasia La Plata,Barracas Central,92,1,0,Franco Torres,H,Alexis Steimbach,Goal
+22,2026-08-10,Banfield,Belgrano (Córdoba),48,0,1,Lucas Passerini,A,,Goal
+22,2026-08-11,Unión (Santa Fe),Central Córdoba (Santiago del Estero),17,1,0,Lucas Menossi,H,Julián Palacios,Goal
+22,2026-08-11,Unión (Santa Fe),Central Córdoba (Santiago del Estero),51,1,1,Michael Santos,A,,Goal
+22,2026-08-12,Talleres (Córdoba),Lanús,74,0,1,Dylan Aquino,A,Yoshan Valois,Goal
+22,2026-08-12,Talleres (Córdoba),Lanús,87,0,2,Yoshan Valois,A,Matias Sepulveda,Goal
+22,2026-08-15,Estudiantes de La Plata,Gimnasia La Plata,60,1,0,Tiago Palacios,H,Adolfo Gaich,Goal
+22,2026-08-15,Estudiantes de La Plata,Gimnasia La Plata,70,2,0,Joaquín Tobio Burgos,H,Joaquín Correa,Goal
+22,2026-08-15,Estudiantes de La Plata,Gimnasia La Plata,84,3,0,Alexis Castro,H,Eric Meza,Goal
+22,2026-08-15,Belgrano (Córdoba),Independiente Rivadavia,42,1,0,Tomás Bottari,H,,Own Goal
+22,2026-08-15,Newell's Old Boys,Deportivo Riestra,67,1,0,Facundo Gauch,H,Martín Ortega,Goal
+22,2026-08-15,Newell's Old Boys,Deportivo Riestra,85,2,0,Walter Mazzantti,H,Facundo Gauch,Goal
+22,2026-08-16,Barracas Central,Rosario Central,39,0,1,Alan Rodríguez,A,Sebastian Zaracho,Goal
+22,2026-08-16,Central Córdoba (Santiago del Estero),Instituto (Córdoba),89,0,1,Facundo Suárez,A,,Goal
+22,2026-08-16,Platense,Boca Juniors,53,1,0,Nicolas Retamar,H,,Goal
+22,2026-08-16,Platense,Boca Juniors,80,1,1,Miguel Merentiel,A,Santiago Ascacibar,Goal
+22,2026-08-16,Sarmiento (Junín),Huracán,30,1,0,Junior Marabel,H,,Goal
+22,2026-08-16,River Plate,Argentinos Juniors,37,1,0,Gonzalo Montiel,H,,Goal
+22,2026-08-16,River Plate,Argentinos Juniors,89,2,0,Ángel Correa,H,,Penalty - Scored
+23,2026-08-17,Lanús,Independiente,37,0,1,Lautaro Millán,A,Santiago Montiel,Goal
+23,2026-08-17,Lanús,Independiente,47,0,2,Lautaro Millán,A,,Goal
+23,2026-08-17,Lanús,Independiente,50,1,2,Allan Wlk,H,Ramiro Carrera,Goal
+23,2026-08-17,Lanús,Independiente,94,1,3,Maximiliano Gutiérrez,A,Matías Abaldo,Goal
+23,2026-08-17,Vélez Sarsfield,Defensa y Justicia,4,1,0,Manuel Lanzini,H,Matías Pellegrini,Goal
+23,2026-08-18,Gimnasia (Mendoza),Talleres (Córdoba),9,1,0,Agustín Módica,H,,Penalty - Scored
+23,2026-08-18,Gimnasia (Mendoza),Talleres (Córdoba),20,2,0,Agustín Módica,H,Tomas O'Connor,Goal
+23,2026-08-18,Gimnasia (Mendoza),Talleres (Córdoba),51,3,0,Luciano Cingolani,H,Agustín Módica,Goal
+23,2026-08-21,Aldosivi,Unión (Santa Fe),51,0,1,Lucas Menossi,A,Marcelo Estigarribia,Goal
+23,2026-08-21,Aldosivi,Unión (Santa Fe),64,0,2,Cristian Tarragona,A,Mauro Luna Diale,Goal
+23,2026-08-22,Gimnasia La Plata,Gimnasia (Mendoza),17,0,1,Agustín Módica,A,Tomas O'Connor,Goal
+23,2026-08-22,Gimnasia La Plata,Gimnasia (Mendoza),39,0,2,Agustín Módica,A,,Goal
+23,2026-08-22,Gimnasia La Plata,Gimnasia (Mendoza),46,1,2,Agustín Auzmendi,H,Bautista Barros Schelotto,Goal
+23,2026-08-22,Gimnasia La Plata,Gimnasia (Mendoza),62,2,2,Maximiliano Zalazar,H,Lucas Janson,Goal
+23,2026-08-22,Gimnasia La Plata,Gimnasia (Mendoza),76,2,3,Agustín Módica,A,Esteban Fernández,Goal
+23,2026-08-23,Newell's Old Boys,Banfield,77,1,0,Matías Cóccaro,H,Facundo Gauch,Goal
+23,2026-08-23,Newell's Old Boys,Banfield,98,1,1,Bruno Sepúlveda,A,,Penalty - Scored
+23,2026-08-23,Barracas Central,Platense,23,1,0,Iván Tapia,H,,Penalty - Scored
+23,2026-08-23,Barracas Central,Platense,59,1,1,Nicolas Retamar,A,Franco Zapiola,Goal
+23,2026-08-23,Barracas Central,Platense,90,1,2,Luciano Giménez,A,Bautista Merlini,Goal
+23,2026-08-23,Sarmiento (Junín),Estudiantes de La Plata,18,1,0,Mauricio Martínez,H,Julián Mavilla,Goal
+23,2026-08-23,Sarmiento (Junín),Estudiantes de La Plata,80,2,0,Gastón González,H,Junior Marabel,Goal
+23,2026-08-23,Belgrano (Córdoba),Defensa y Justicia,12,0,1,César Pérez,A,Juan Gutiérrez,Goal
+23,2026-08-23,Belgrano (Córdoba),Defensa y Justicia,47,0,2,Damián Fernández,A,Leandro Miguel Fernandez,Goal
+23,2026-08-23,Belgrano (Córdoba),Defensa y Justicia,59,1,2,Ramiro Hernandes,H,Lucas Passerini,Goal
+23,2026-08-23,River Plate,Vélez Sarsfield,11,1,0,Ángel Correa,H,Lucas Martínez Quarta,Goal
+23,2026-08-23,River Plate,Vélez Sarsfield,43,2,0,Thiago Silvero,H,,Own Goal
+23,2026-08-23,River Plate,Vélez Sarsfield,61,2,1,Diego Valdés,A,Matías Pellegrini,Goal
+24,2026-08-24,Racing Club,Boca Juniors,9,1,0,Marcos Rojo,H,,Penalty - Scored
+24,2026-08-24,Racing Club,Boca Juniors,28,1,1,Miguel Merentiel,A,Leonel Flores,Goal
+24,2026-08-24,Tigre,Central Córdoba (Santiago del Estero),5,1,0,Mauro Méndez,H,Juan Villalba,Goal
+24,2026-08-24,Tigre,Central Córdoba (Santiago del Estero),58,1,1,Michael Santos,A,,Penalty - Scored
+24,2026-08-25,Talleres (Córdoba),Rosario Central,21,1,0,Agustín Álvarez Martínez,H,,Penalty - Scored
+24,2026-08-25,Talleres (Córdoba),Rosario Central,47,2,0,Valentin Depietri,H,Timoteo Chamorro,Goal
+24,2026-08-25,Talleres (Córdoba),Rosario Central,55,2,1,Ángel Di María,A,,Penalty - Scored
+24,2026-08-25,Talleres (Córdoba),Rosario Central,63,2,2,Ángel Di María,A,Franco Ibarra,Goal
+24,2026-08-28,Unión (Santa Fe),Sarmiento (Junín),18,1,0,Cristian Tarragona,H,Emilio Giaccone,Goal
+24,2026-08-28,Unión (Santa Fe),Sarmiento (Junín),61,2,0,Cristian Tarragona,H,Víctor Malcorra,Goal
+24,2026-08-28,Unión (Santa Fe),Sarmiento (Junín),74,3,0,Víctor Malcorra,H,Lucas Santiago,Goal
+24,2026-08-28,Unión (Santa Fe),Sarmiento (Junín),79,3,1,Julián Mavilla,A,,Goal
+24,2026-08-28,Unión (Santa Fe),Sarmiento (Junín),84,4,1,Eric Ramírez,H,,Goal
+24,2026-08-29,Boca Juniors,Lanús,93,1,0,Tomás Belmonte,H,Santiago Ascacibar,Goal
+24,2026-08-29,Deportivo Riestra,Vélez Sarsfield,76,0,1,Facundo Miño,A,,Own Goal
+24,2026-08-29,Rosario Central,Gimnasia La Plata,59,0,1,Jeremias Ledesma,A,,Own Goal
+24,2026-08-29,Rosario Central,Gimnasia La Plata,86,1,1,Jáminton Campaz,H,Tomas Badaloni,Goal
+24,2026-08-29,Rosario Central,Gimnasia La Plata,88,1,2,Ignacio Miramon,A,,Goal
+24,2026-08-29,Huracán,Estudiantes de Río Cuarto,3,1,0,Ignacio Pussetto,H,,Penalty - Scored
+24,2026-08-29,Huracán,Estudiantes de Río Cuarto,18,1,1,Ibrahim Hesar,A,,Penalty - Scored
+24,2026-08-30,Banfield,River Plate,32,0,1,Sebastián Driussi,A,Ángel Correa,Goal
+24,2026-08-30,Banfield,River Plate,41,0,2,Thiago Almada,A,,Penalty - Scored
+24,2026-08-30,Banfield,River Plate,69,0,3,Ángel Correa,A,Tomás Galván,Goal
+24,2026-08-30,Banfield,River Plate,84,1,3,Bruno Sepúlveda,H,Lisandro Piñero,Goal
+24,2026-08-30,Argentinos Juniors,Aldosivi,9,0,1,Andrés Vombergar,A,Rodrigo González,Goal
+24,2026-08-30,Independiente,Gimnasia (Mendoza),42,0,1,Esteban Fernández,A,Facundo Lencioni,Goal
+24,2026-08-30,Independiente,Gimnasia (Mendoza),53,0,2,Facundo Lencioni,A,Esteban Fernández,Goal
+24,2026-08-30,Independiente,Gimnasia (Mendoza),60,0,3,Facundo Lencioni,A,Esteban Fernández,Goal
+25,2026-08-31,Independiente Rivadavia,Racing Club,20,0,1,Matko Miljevic,A,Matías Zaracho,Goal
+25,2026-08-31,Independiente Rivadavia,Racing Club,39,1,1,Gonzalo Rios,H,,Goal
+25,2026-08-31,Independiente Rivadavia,Racing Club,70,2,1,Fabrizio Sartori Prieto,H,,Goal
+25,2026-08-31,Independiente Rivadavia,Racing Club,92,3,1,Alex Arce,H,,Goal
+25,2026-08-31,Defensa y Justicia,Platense,75,1,0,Héctor Martínez,H,David Barbona,Goal
+25,2026-09-04,Estudiantes de Río Cuarto,Sarmiento (Junín),6,0,1,Gonzalo Maffini,A,,Own Goal
+25,2026-09-04,Estudiantes de Río Cuarto,Sarmiento (Junín),71,0,2,Junior Marabel,A,,Penalty - Scored
+25,2026-09-04,Belgrano (Córdoba),Huracán,61,1,0,Nicolás Fernández,H,Ramiro Hernandes,Goal
+25,2026-09-05,Aldosivi,Banfield,34,1,0,Renzo Malanca,H,,Own Goal
+25,2026-09-05,Aldosivi,Banfield,51,1,1,Matías Hernández,A,,Penalty - Scored
+25,2026-09-05,Gimnasia La Plata,Tigre,50,0,1,Ignacio Russo,A,,Goal
+25,2026-09-05,Gimnasia La Plata,Tigre,67,1,1,Agustín Auzmendi,H,,Penalty - Scored
+25,2026-09-05,Gimnasia (Mendoza),Boca Juniors,17,0,1,Alan Velasco,A,Tomás Belmonte,Goal
+25,2026-09-05,Gimnasia (Mendoza),Boca Juniors,19,1,1,Ignacio Charparin,H,Fermín Antonini,Goal
+25,2026-09-05,Gimnasia (Mendoza),Boca Juniors,38,1,2,Kevin Zenón,A,Dylan Gorosito,Goal
+25,2026-09-05,Gimnasia (Mendoza),Boca Juniors,93,2,2,Esteban Fernández,H,,Goal
+25,2026-09-06,Vélez Sarsfield,Estudiantes de La Plata,40,1,0,Ronaldo Martínez,H,Thiago Silvero,Goal
+25,2026-09-06,Rosario Central,Newell's Old Boys,93,0,1,Matías Cóccaro,A,Juan Ramírez,Goal
+25,2026-09-06,Lanús,Defensa y Justicia,90,1,0,Carlos Izquierdoz,H,,Goal
+25,2026-09-06,River Plate,Independiente Rivadavia,30,1,0,Gonzalo Montiel,H,,Penalty - Scored
+25,2026-09-06,River Plate,Independiente Rivadavia,54,2,0,Tomás Galván,H,,Goal
+25,2026-09-06,River Plate,Independiente Rivadavia,80,3,0,Tomás Galván,H,Lucas Beltrán,Goal
+26,2026-09-07,Racing Club,Atlético Tucumán,24,0,1,Lautaro Godoy,A,Nicolás Laméndola,Goal
+26,2026-09-07,Racing Club,Atlético Tucumán,71,1,1,Leonel Pérez,H,Marcos Rojo,Goal
+26,2026-09-07,Racing Club,Atlético Tucumán,93,1,2,Ramiro Ruiz Rodriguez,A,Gabriel Compagnucci,Goal
+26,2026-09-08,Unión (Santa Fe),Instituto (Córdoba),74,1,0,Misael Aguirre,H,Lucas Menossi,Goal
+26,2026-09-11,Newell's Old Boys,Vélez Sarsfield,27,0,1,Ronaldo Martínez,A,Elias Gomez,Goal
+26,2026-09-11,Defensa y Justicia,Gimnasia (Mendoza),57,1,0,David Barbona,H,César Pérez,Goal
+26,2026-09-12,Talleres (Córdoba),Unión (Santa Fe),39,1,0,Agustín Álvarez Martínez,H,Federico Fattori,Goal
+26,2026-09-12,Talleres (Córdoba),Unión (Santa Fe),75,2,0,Valentin Depietri,H,Agustín Álvarez Martínez,Goal
+26,2026-09-12,Boca Juniors,Central Córdoba (Santiago del Estero),5,1,0,Ángel Romero,H,Enner Valencia,Goal
+26,2026-09-12,Boca Juniors,Central Córdoba (Santiago del Estero),11,2,0,Enner Valencia,H,Dylan Gorosito,Goal
+26,2026-09-12,Boca Juniors,Central Córdoba (Santiago del Estero),56,3,0,Ángel Romero,H,Carlos Palacios,Goal
+26,2026-09-12,Boca Juniors,Central Córdoba (Santiago del Estero),90,3,1,Martín Francisco Cuitiño,A,Fernando Martínez,Goal
+26,2026-09-12,Estudiantes de La Plata,Platense,19,1,0,Adolfo Gaich,H,Edwin Cetre,Goal
+26,2026-09-12,Estudiantes de La Plata,Platense,24,1,1,Guido Mainero,A,Maximiliano Amarfil,Goal
+26,2026-09-12,Estudiantes de La Plata,Platense,91,2,1,Guido Carrillo,H,,Goal
+26,2026-09-12,Independiente Rivadavia,Aldosivi,10,1,0,Gonzalo Rios,H,Alex Arce,Goal
+26,2026-09-12,Independiente Rivadavia,Aldosivi,13,1,1,Tomás Fernandez,A,Nicolás Gaitán,Goal
+26,2026-09-12,Independiente Rivadavia,Aldosivi,48,2,1,Alex Arce,H,,Penalty - Scored
+26,2026-09-12,Independiente Rivadavia,Aldosivi,75,3,1,Alex Arce,H,Matías Fernández,Goal
+26,2026-09-12,Independiente Rivadavia,Aldosivi,92,3,2,Joaquin Pombo,A,,Goal
+26,2026-09-12,Atlético Tucumán,River Plate,22,0,1,Tobías Andrada,A,Gonzalo Montiel,Goal
+26,2026-09-12,Atlético Tucumán,River Plate,91,0,2,Thiago Almada,A,Lucas Beltrán,Goal
+26,2026-09-13,Sarmiento (Junín),Belgrano (Córdoba),33,1,0,Junior Marabel,H,,Goal
+26,2026-09-13,Sarmiento (Junín),Belgrano (Córdoba),100,1,1,Lucas Passerini,A,,Penalty - Scored
+26,2026-09-13,Tigre,Rosario Central,60,0,1,Ángel Di María,A,,Penalty - Scored
+26,2026-09-13,Argentinos Juniors,Gimnasia La Plata,26,0,1,Agustín Auzmendi,A,Ignacio Fernández,Goal
+26,2026-09-13,Argentinos Juniors,Gimnasia La Plata,74,1,1,Gastón Verón,H,Tomás Molina,Goal
+26,2026-09-13,Independiente,San Lorenzo,51,0,1,Facundo Farías,A,Danilo Arboleda,Goal
+27,2026-09-14,Huracán,Racing Club,53,1,0,Facundo Waller,H,Lucas Blondel,Goal
+27,2026-09-14,Huracán,Racing Club,59,1,1,Diego Ortegoza,A,,Goal
+27,2026-09-14,Banfield,Barracas Central,48,1,0,Lautaro Gómez,H,Santiago López Garcia,Goal
+27,2026-09-14,Banfield,Barracas Central,62,1,1,Iván Tapia,A,,Penalty - Scored
+27,2026-09-14,Deportivo Riestra,Lanús,11,0,1,Allan Wlk,A,Eduardo Salvio,Goal
+27,2026-09-14,Deportivo Riestra,Lanús,69,0,2,Allan Wlk,A,Eduardo Salvio,Goal
+27,2026-09-15,Instituto (Córdoba),Estudiantes de Río Cuarto,73,1,0,Leonel Mosevich,H,Gustavo Abregú,Goal
+27,2026-09-15,Instituto (Córdoba),Estudiantes de Río Cuarto,75,1,1,Marcos Ledesma,A,,Own Goal
+27,2026-09-18,Central Córdoba (Santiago del Estero),Defensa y Justicia,36,0,1,Jeremías Lucco,A,David Barbona,Goal
+27,2026-09-18,Central Córdoba (Santiago del Estero),Defensa y Justicia,53,0,2,Leandro Miguel Fernandez,A,César Pérez,Goal
+27,2026-09-18,Central Córdoba (Santiago del Estero),Defensa y Justicia,71,1,2,Marco Iacobellis,H,Leonardo Sequeira,Goal
+27,2026-09-18,Central Córdoba (Santiago del Estero),Defensa y Justicia,96,2,2,Leonardo Sequeira,H,,Penalty - Scored
+27,2026-09-19,Racing Club,Sarmiento (Junín),23,1,0,Gonzalo Escudero,H,Diego Ortegoza,Goal
+27,2026-09-19,Racing Club,Sarmiento (Junín),80,2,0,Ignacio Agustin Rodríguez,H,,Goal
+27,2026-09-19,Gimnasia La Plata,Banfield,38,0,1,Lautaro Gómez,A,Adrián Balboa,Goal
+27,2026-09-19,Gimnasia La Plata,Banfield,62,1,1,Pedro Silva Torrejón,H,Agustín Auzmendi,Goal
+27,2026-09-19,Gimnasia La Plata,Banfield,90,1,2,David Salazar,A,Renzo Malanca,Goal
+27,2026-09-19,Unión (Santa Fe),Independiente,49,1,0,Marcelo Estigarribia,H,Joaquín Mosqueira,Goal
+27,2026-09-19,Unión (Santa Fe),Independiente,57,1,1,Maximiliano Meza,A,Matías Abaldo,Goal
+27,2026-09-19,River Plate,Huracán,65,1,0,Tomás Galván,H,Ángel Correa,Goal
+27,2026-09-19,River Plate,Huracán,80,1,1,Lucas Blondel,A,Oscar Cortés,Goal
+27,2026-09-20,Instituto (Córdoba),Talleres (Córdoba),80,1,0,Ezequiel Unsain,H,,Own Goal
+27,2026-09-20,San Lorenzo,Boca Juniors,57,0,1,Leandro Lozano,A,Leonel Flores,Goal
+27,2026-09-20,San Lorenzo,Boca Juniors,72,0,2,Miguel Merentiel,A,Lautaro Blanco,Goal
+27,2026-09-20,Platense,Newell's Old Boys,18,0,1,Santiago Solari,A,,Goal
+27,2026-09-20,Belgrano (Córdoba),Estudiantes de Río Cuarto,74,0,1,Martín Garnerone,A,,Goal
+27,2026-09-20,Belgrano (Córdoba),Estudiantes de Río Cuarto,82,1,1,Lautaro Gutierrez,H,Francisco Gonzalez Metilli,Goal
+28,2026-09-21,Vélez Sarsfield,Tigre,14,1,0,Ronaldo Martínez,H,Matías Pellegrini,Goal
+28,2026-09-21,Vélez Sarsfield,Tigre,57,1,1,Ignacio Russo,A,Jabes Saralegui,Goal
+28,2026-09-21,Vélez Sarsfield,Tigre,67,2,1,Juan Policella,H,Joaquín García,Goal
+28,2026-09-21,Vélez Sarsfield,Tigre,87,2,2,Jerónimo Domina,A,,Goal
+28,2026-09-21,Aldosivi,Atlético Tucumán,56,1,0,Tomás Fernandez,H,Santiago Moyano,Goal
+28,2026-09-22,Lanús,Estudiantes de La Plata,60,1,0,Eduardo Salvio,H,,Penalty - Scored
+28,2026-09-22,Lanús,Estudiantes de La Plata,84,1,1,Leandro González Pírez,A,,Goal
+29,2026-10-02,Independiente,Instituto (Córdoba),16,0,1,Jeremías Lázaro,A,Matias Tissera,Goal
+29,2026-10-02,Independiente,Instituto (Córdoba),22,1,1,Maximiliano Meza,H,Santiago Montiel,Goal
+29,2026-10-02,Independiente,Instituto (Córdoba),51,1,2,Hernán De La Fuente,A,,Goal
+29,2026-10-02,Independiente,Instituto (Córdoba),65,1,3,Matías Gallardo,A,,Goal
+29,2026-10-02,Independiente,Instituto (Córdoba),80,1,4,Alex Luna,A,Jeremías Lázaro,Goal
+29,2026-10-03,Boca Juniors,Unión (Santa Fe),83,1,0,Leonel Flores,H,,Goal
+29,2026-10-03,Boca Juniors,Unión (Santa Fe),92,2,0,Leonel Flores,H,Enner Valencia,Goal
+29,2026-10-03,Independiente Rivadavia,Gimnasia La Plata,5,1,0,Juan Manuel Elordi,H,Maximiliano Salas,Goal
+29,2026-10-03,Independiente Rivadavia,Gimnasia La Plata,86,1,1,Agustin Colazo,A,Marcelo Torres,Goal
+29,2026-10-03,Defensa y Justicia,San Lorenzo,11,1,0,Jeremías Lucco,H,Maximiliano Porcel,Goal
+29,2026-10-03,Defensa y Justicia,San Lorenzo,48,2,0,David Barbona,H,Maximiliano Porcel,Goal
+29,2026-10-03,Atlético Tucumán,Barracas Central,34,1,0,Nicolás Laméndola,H,Leonel Di Plácido,Goal
+29,2026-10-03,Atlético Tucumán,Barracas Central,58,1,1,Enzo Taborda,A,Tomas Lavezzi,Goal
+29,2026-10-03,Atlético Tucumán,Barracas Central,75,1,2,Nicolás Orsini,A,Nicolás De Martini,Goal
+29,2026-10-04,Huracán,Aldosivi,36,1,0,Leandro Lescano,H,Juan Bisanz,Goal
+29,2026-10-04,Talleres (Córdoba),Belgrano (Córdoba),86,0,1,Ramiro Hernandes,A,Nicolás Fernández,Goal
+29,2026-10-04,Argentinos Juniors,Tigre,6,1,0,Facundo Gutiérrez,H,Matías Giménez,Goal
+29,2026-10-04,Argentinos Juniors,Tigre,57,1,1,Jerónimo Domina,A,Jabes Saralegui,Goal
+30,2026-10-05,Estudiantes de Río Cuarto,Racing Club,10,0,1,Tomás Conechny,A,Diego Ortegoza,Goal
+30,2026-10-05,Estudiantes de Río Cuarto,Racing Club,38,0,2,Adrián Martínez,A,,Goal
+30,2026-10-05,Deportivo Riestra,Central Córdoba (Santiago del Estero),38,0,1,Michael Santos,A,Fernando Martínez,Goal
+30,2026-10-05,Estudiantes de La Plata,Gimnasia (Mendoza),83,1,0,Edwin Cetre,H,,Penalty - Scored
+30,2026-10-05,Estudiantes de La Plata,Gimnasia (Mendoza),90,2,0,Fabricio Pérez,H,,Goal
+30,2026-10-05,Vélez Sarsfield,Platense,5,1,0,Ronaldo Martínez,H,,Goal
+30,2026-10-05,Vélez Sarsfield,Platense,7,1,1,Bautista Merlini,A,,Goal
+30,2026-10-05,Vélez Sarsfield,Platense,54,2,1,Ronaldo Martínez,H,Simon Escobar,Goal
+30,2026-10-05,Vélez Sarsfield,Platense,88,2,2,Franco Zapiola,A,Agustín Lagos,Goal
+30,2026-10-06,Banfield,Rosario Central,41,1,0,Tomás Adoryan,H,David Salazar,Goal
+30,2026-10-06,Banfield,Rosario Central,80,1,1,Giovanni Cantizano,A,Franco Ibarra,Goal
+30,2026-10-09,Aldosivi,Sarmiento (Junín),18,0,1,Junior Marabel,A,Jhon Rentería,Goal
+30,2026-10-09,Aldosivi,Sarmiento (Junín),86,0,2,Julián Mavilla,A,Jonathan Herrera,Goal
+30,2026-10-09,Aldosivi,Sarmiento (Junín),89,0,3,Jonathan Herrera,A,Thyago Ayala,Goal
+30,2026-10-09,Gimnasia La Plata,Atlético Tucumán,83,0,1,Lautaro Godoy,A,Ramiro Ruiz Rodriguez,Goal
+30,2026-10-09,Gimnasia La Plata,Atlético Tucumán,95,1,1,Marcelo Torres,H,,Penalty - Scored
+30,2026-10-09,Instituto (Córdoba),Boca Juniors,14,1,0,Fernando Alarcón,H,,Goal
+30,2026-10-09,Instituto (Córdoba),Boca Juniors,23,1,1,Enner Valencia,A,,Goal
+30,2026-10-09,Instituto (Córdoba),Boca Juniors,56,1,2,Miguel Merentiel,A,Lautaro Blanco,Goal
+30,2026-10-10,Unión (Santa Fe),Defensa y Justicia,43,0,1,Juan Gutiérrez,A,David Barbona,Goal
+30,2026-10-10,Barracas Central,Huracán,9,1,0,Norberto Briasco,H,Kevin Jappert,Goal
+30,2026-10-10,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,22,0,1,Miguel Monsalve,A,Fabricio Pérez,Goal
+30,2026-10-10,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,38,1,1,Michael Santos,H,Marco Iacobellis,Goal
+30,2026-10-10,Central Córdoba (Santiago del Estero),Estudiantes de La Plata,50,1,2,Edwin Cetre,A,,Penalty - Scored
+30,2026-10-10,Tigre,Banfield,6,0,1,Adrián Balboa,A,,Goal
+30,2026-10-10,Tigre,Banfield,10,1,1,Jerónimo Domina,H,Santiago López,Goal
+30,2026-10-10,Tigre,Banfield,36,1,2,Tomás Adoryan,A,Santiago Esquivel,Goal
+30,2026-10-11,River Plate,Estudiantes de Río Cuarto,6,1,0,Marcos Acuña,H,,Goal
+30,2026-10-11,San Lorenzo,Deportivo Riestra,67,1,0,Teo Rodríguez,H,Rodrigo Auzmendi,Goal
+30,2026-10-11,Platense,Argentinos Juniors,11,0,1,Diego Porcel,A,,Goal
+30,2026-10-11,Platense,Argentinos Juniors,70,1,1,Franco Zapiola,H,,Penalty - Scored
+30,2026-10-11,Rosario Central,Independiente Rivadavia,11,1,0,Ángel Di María,H,,Penalty - Scored
+30,2026-10-11,Rosario Central,Independiente Rivadavia,57,2,0,Ángel Di María,H,Vicente Pizarro,Goal
+30,2026-10-11,Rosario Central,Independiente Rivadavia,69,3,0,Enzo Copetti,H,Agustín Sández,Goal
+30,2026-10-11,Rosario Central,Independiente Rivadavia,74,4,0,Marco Ruben,H,Ignacio Ovando,Goal
+30,2026-10-11,Racing Club,Belgrano (Córdoba),41,0,1,Lucas Zelarayán,A,Lucas Passerini,Goal
+30,2026-10-11,Racing Club,Belgrano (Córdoba),95,0,2,Franco Vázquez,A,Lucas Zelarayán,Goal
+31,2026-10-12,Lanús,Vélez Sarsfield,59,1,0,Sasha Marcich,H,Lucas Besozzi,Goal
+31,2026-10-12,Lanús,Vélez Sarsfield,95,2,0,Tomás Marchiori,H,,Own Goal
+31,2026-10-12,Gimnasia (Mendoza),Newell's Old Boys,58,1,0,Agustín Módica,H,Matias Vargas,Goal
+31,2026-10-14,Sarmiento (Junín),River Plate,15,1,0,Julian Contrera,H,Junior Marabel,Goal
+31,2026-10-14,Sarmiento (Junín),River Plate,71,1,1,Gonzalo Montiel,A,Thiago Almada,Goal
+31,2026-10-15,Huracán,Gimnasia La Plata,83,1,0,Jordy Caicedo,H,,Penalty - Scored
+31,2026-10-16,Defensa y Justicia,Instituto (Córdoba),23,0,1,Jeremías Lázaro,A,,Goal
+31,2026-10-17,Atlético Tucumán,Rosario Central,3,0,1,Gastón Ávila,A,Ángel Di María,Goal
+31,2026-10-17,Atlético Tucumán,Rosario Central,6,0,2,Gastón Ávila,A,Giovanni Cantizano,Goal
+31,2026-10-17,Atlético Tucumán,Rosario Central,42,1,2,Ramiro Ruiz Rodriguez,H,Leandro Díaz,Goal
+31,2026-10-17,Atlético Tucumán,Rosario Central,80,1,3,Julián Fernández,A,Alan Rodríguez,Goal
+31,2026-10-17,Boca Juniors,Talleres (Córdoba),11,0,1,Alejandro Galarza,A,Rick,Goal
+31,2026-10-17,Boca Juniors,Talleres (Córdoba),18,1,1,Miguel Merentiel,H,Lautaro Blanco,Goal
+31,2026-10-17,Boca Juniors,Talleres (Córdoba),49,2,1,Leonel Flores,H,Milton Delgado,Goal
+31,2026-10-17,Banfield,Argentinos Juniors,66,0,1,Matías Giménez,A,Gastón Verón,Goal
+31,2026-10-17,Independiente Rivadavia,Tigre,20,1,0,Matías Fernández,H,Juan Manuel Elordi,Goal
+31,2026-10-17,Independiente Rivadavia,Tigre,52,2,0,José Florentín,H,,Goal
+31,2026-10-17,Independiente Rivadavia,Tigre,92,2,1,Manuel Fernández,A,Federico Álvarez,Goal
+31,2026-10-17,Platense,Lanús,29,0,1,Allan Wlk,A,Sasha Marcich,Goal
+31,2026-10-18,Belgrano (Córdoba),River Plate,48,0,1,Tomás Galván,A,Gonzalo Montiel,Goal
+31,2026-10-18,Belgrano (Córdoba),River Plate,49,0,2,Ángel Correa,A,Lucas Beltrán,Goal
+31,2026-10-18,Belgrano (Córdoba),River Plate,72,0,3,Thiago Almada,A,Tomás Galván,Goal
+31,2026-10-18,Racing Club,Independiente,29,1,0,Matías Zaracho,H,,Goal
+31,2026-10-18,Racing Club,Independiente,65,1,1,Maximiliano Meza,A,,Penalty - Scored
+31,2026-10-18,Estudiantes de La Plata,San Lorenzo,14,1,0,Edwin Cetre,H,,Penalty - Scored
+31,2026-10-18,Estudiantes de La Plata,San Lorenzo,95,1,1,Facundo Gulli,A,Enzo Alan Salas,Goal
+31,2026-10-18,Estudiantes de Río Cuarto,Aldosivi,68,0,1,Andrés Vombergar,A,,Goal
+31,2026-10-18,Estudiantes de Río Cuarto,Aldosivi,85,1,1,Ibrahim Hesar,H,,Goal
+31,2026-10-18,Estudiantes de Río Cuarto,Aldosivi,87,2,1,Gabriel Alanís,H,Siro Rosané,Goal
+32,2026-10-19,Newell's Old Boys,Central Córdoba (Santiago del Estero),31,1,0,Jerónimo Mattar,H,,Goal
+32,2026-10-19,Newell's Old Boys,Central Córdoba (Santiago del Estero),69,2,0,Santiago Solari,H,,Goal
+32,2026-10-19,Sarmiento (Junín),Barracas Central,14,1,0,Jhon Rentería,H,Cristian Zabala,Goal
+32,2026-10-19,Sarmiento (Junín),Barracas Central,78,1,1,Rodrigo Insúa,A,,Penalty - Scored
+32,2026-10-23,Gimnasia La Plata,Sarmiento (Junín),13,1,0,Ignacio Fernández,H,,Goal
+32,2026-10-23,Gimnasia La Plata,Sarmiento (Junín),74,2,0,Franco Torres,H,,Goal
+32,2026-10-23,Gimnasia (Mendoza),Platense,10,1,0,Agustín Módica,H,,Goal
+32,2026-10-23,Gimnasia (Mendoza),Platense,79,1,1,Juan Gauto,A,Guido Mainero,Goal
+32,2026-10-24,Talleres (Córdoba),Defensa y Justicia,32,1,0,Agustín Álvarez Martínez,H,,Goal
+32,2026-10-24,Talleres (Córdoba),Defensa y Justicia,47,1,1,Leandro Miguel Fernandez,A,Juan Gutiérrez,Goal
+32,2026-10-24,Talleres (Córdoba),Defensa y Justicia,88,1,2,Juan Gutiérrez,A,Valentín Loza,Goal
+32,2026-10-25,Rosario Central,Huracán,84,1,0,Ángel Di María,H,Franco Ibarra,Goal
+33,2026-10-26,Barracas Central,Estudiantes de Río Cuarto,44,0,1,Ibrahim Hesar,A,,Goal
+33,2026-10-26,Barracas Central,Estudiantes de Río Cuarto,66,1,1,Enzo Taborda,H,Tomás Porra,Goal
+33,2026-10-26,Barracas Central,Estudiantes de Río Cuarto,74,2,1,Rafael Barrios,H,Gastón Campi,Goal
+33,2026-10-26,Central Córdoba (Santiago del Estero),Vélez Sarsfield,7,0,1,Matías Pellegrini,A,Ronaldo Martínez,Goal
+33,2026-10-26,Central Córdoba (Santiago del Estero),Vélez Sarsfield,21,0,2,Ronaldo Martínez,A,,Goal
+33,2026-10-26,Central Córdoba (Santiago del Estero),Vélez Sarsfield,58,0,3,Ronaldo Martínez,A,Juan Policella,Goal
+33,2026-10-26,Central Córdoba (Santiago del Estero),Vélez Sarsfield,61,0,4,Lucas Robertone,A,,Goal
+33,2026-10-26,Central Córdoba (Santiago del Estero),Vélez Sarsfield,83,0,5,Ronaldo Martínez,A,,Penalty - Scored
+33,2026-10-26,Unión (Santa Fe),Estudiantes de La Plata,40,0,1,Lucas Santiago,A,,Own Goal
+33,2026-10-26,Unión (Santa Fe),Estudiantes de La Plata,51,1,1,Cristian Tarragona,H,Juan Pintado,Goal
+33,2026-10-26,Unión (Santa Fe),Estudiantes de La Plata,64,2,1,Marcelo Estigarribia,H,,Goal
+33,2026-10-26,Unión (Santa Fe),Estudiantes de La Plata,96,3,1,Eric Ramírez,H,Cristian Tarragona,Goal
+33,2026-10-27,Instituto (Córdoba),Deportivo Riestra,84,1,0,Jeremías Lázaro,H,,Penalty - Scored
+33,2026-10-27,Argentinos Juniors,Independiente Rivadavia,67,1,0,Sebastián Prieto,H,Gastón Verón,Goal
+33,2026-10-30,Estudiantes de Río Cuarto,Gimnasia La Plata,40,0,1,Ignacio Fernández,A,Agustín Auzmendi,Goal
+33,2026-10-30,Estudiantes de Río Cuarto,Gimnasia La Plata,54,1,1,Gabriel Alanís,H,Ibrahim Hesar,Goal
+33,2026-10-30,Huracán,Tigre,48,0,1,Jerónimo Domina,A,Gonzalo Martínez,Goal
+33,2026-10-30,Huracán,Tigre,97,0,2,Tiago Serrago,A,Hector Garay,Goal
+33,2026-10-31,Racing Club,Aldosivi,24,1,0,Adrián Martínez,H,Tomás Conechny,Goal
+33,2026-10-31,Racing Club,Aldosivi,60,2,0,Ignacio Agustin Rodríguez,H,,Penalty - Scored
+33,2026-10-31,Sarmiento (Junín),Rosario Central,5,1,0,Manuel Garcia,H,Julián Mavilla,Goal
+33,2026-10-31,Sarmiento (Junín),Rosario Central,29,1,1,Gastón Ávila,A,Enzo Copetti,Goal
+33,2026-10-31,Sarmiento (Junín),Rosario Central,95,1,2,Gastón Ávila,A,Ignacio Ovando,Goal
+33,2026-10-31,Deportivo Riestra,Talleres (Córdoba),25,0,1,Valentín Fascendini,A,Alejandro Galarza,Goal
+33,2026-10-31,Deportivo Riestra,Talleres (Córdoba),68,0,2,Mateo Caceres,A,,Goal
+33,2026-10-31,Deportivo Riestra,Talleres (Córdoba),73,0,3,Agustín Álvarez Martínez,A,,Goal
+33,2026-10-31,Vélez Sarsfield,San Lorenzo,22,1,0,Juan Policella,H,Matías Pellegrini,Goal
+33,2026-10-31,Vélez Sarsfield,San Lorenzo,25,2,0,Matías Pellegrini,H,,Goal
+33,2026-10-31,Vélez Sarsfield,San Lorenzo,46,2,1,Alexis Cuello,A,Rodrigo Auzmendi,Goal
+33,2026-10-31,Vélez Sarsfield,San Lorenzo,81,2,2,Rodrigo Auzmendi,A,,Goal
+33,2026-11-01,Lanús,Gimnasia (Mendoza),72,0,1,Raúl Loaiza,A,,Own Goal
+33,2026-11-01,Estudiantes de La Plata,Instituto (Córdoba),3,0,1,Facundo Suárez,A,,Goal
+33,2026-11-01,Estudiantes de La Plata,Instituto (Córdoba),52,0,2,Jhon Córdoba,A,Alex Luna,Goal
+33,2026-11-01,Belgrano (Córdoba),Barracas Central,27,1,0,Lucas Passerini,H,Emiliano Rigoni,Goal
+33,2026-11-01,Belgrano (Córdoba),Barracas Central,48,2,0,Lucas Passerini,H,Lucas Zelarayán,Goal
+33,2026-11-01,Belgrano (Córdoba),Barracas Central,80,2,1,Esteban Rolón,A,,Goal
+33,2026-11-01,Newell's Old Boys,Unión (Santa Fe),76,1,0,Ignacio Isla,H,,Own Goal
+34,2026-11-02,Defensa y Justicia,Independiente,38,1,0,Leandro Miguel Fernandez,H,David Barbona,Goal
+34,2026-11-02,Defensa y Justicia,Independiente,44,1,1,Maximiliano Meza,A,,Penalty - Scored
+34,2026-11-02,Platense,Central Córdoba (Santiago del Estero),58,1,0,Guido Mainero,H,Nicolas Retamar,Goal
+34,2026-11-03,Atlético Tucumán,Argentinos Juniors,30,0,1,Matías Giménez,A,Franco Paredes,Goal
+34,2026-11-03,Atlético Tucumán,Argentinos Juniors,43,0,2,Clever Ferreira,A,,Own Goal
+34,2026-11-03,Atlético Tucumán,Argentinos Juniors,86,1,2,Pedro Canelo,H,,Penalty - Scored
+34,2026-11-03,Independiente Rivadavia,Banfield,15,1,0,José Florentín,H,Leonel Bucca,Goal
+34,2026-11-03,Independiente Rivadavia,Banfield,45,2,0,Santiago Daniele,H,,Own Goal
+34,2026-11-05,Aldosivi,River Plate,76,0,1,Lucas Beltrán,A,,Penalty - Scored
+34,2026-11-05,Aldosivi,River Plate,91,0,2,Ángel Correa,A,Francisco Ortega,Goal
+34,2026-11-05,Gimnasia La Plata,Belgrano (Córdoba),27,1,0,Agustín Auzmendi,H,Matías Melluso,Goal
+34,2026-11-05,Gimnasia La Plata,Belgrano (Córdoba),46,1,1,Alcides Benítez,A,,Goal
+34,2026-11-06,Barracas Central,Racing Club,43,1,0,Nicolás Orsini,H,Rodrigo Bogarín,Goal
+34,2026-11-06,Barracas Central,Racing Club,77,2,0,Norberto Briasco,H,,Goal
+34,2026-11-06,Independiente,Deportivo Riestra,11,1,0,Mateo Pérez,H,Josias Palais,Goal
+34,2026-11-06,Independiente,Deportivo Riestra,86,1,1,Alexander Díaz,A,Tomás González,Goal
+34,2026-11-06,Unión (Santa Fe),Vélez Sarsfield,12,1,0,Cristian Tarragona,H,,Penalty - Scored
+34,2026-11-06,Unión (Santa Fe),Vélez Sarsfield,28,2,0,Cristian Tarragona,H,Marcelo Estigarribia,Goal
+34,2026-11-07,Banfield,Atlético Tucumán,15,0,1,Juan Rodríguez,A,Lautaro Godoy,Goal
+34,2026-11-07,Banfield,Atlético Tucumán,58,1,1,Alexander Machado,H,Tomás Adoryan,Goal
+34,2026-11-07,Tigre,Sarmiento (Junín),70,1,0,Santiago López,H,Jabes Saralegui,Goal
+34,2026-11-07,Gimnasia (Mendoza),Independiente Rivadavia,95,0,1,Luis Díaz,A,,Goal
+34,2026-11-07,Talleres (Córdoba),Estudiantes de La Plata,38,0,1,Román Riquelme,A,,Own Goal
+34,2026-11-07,Argentinos Juniors,Huracán,8,0,1,Oscar Cortés,A,Facundo Kalinger,Goal
+34,2026-11-07,Argentinos Juniors,Huracán,31,0,2,Bruno Barticciotto,A,Facundo Kalinger,Goal
+34,2026-11-07,Rosario Central,Estudiantes de Río Cuarto,44,1,0,Julián Fernández,H,Gastón Ávila,Goal
+34,2026-11-08,Instituto (Córdoba),Newell's Old Boys,7,1,0,Facundo Suárez,H,Jhon Córdoba,Goal
+34,2026-11-08,Instituto (Córdoba),Newell's Old Boys,66,1,1,Walter Núñez,A,Jerónimo Mattar,Goal
+34,2026-11-08,Instituto (Córdoba),Newell's Old Boys,79,1,2,Walter Mazzantti,A,Francisco Scarpeccio,Goal
+34,2026-11-08,Central Córdoba (Santiago del Estero),Lanús,31,1,0,Tomás Guidara,H,,Own Goal
+34,2026-11-08,Central Córdoba (Santiago del Estero),Lanús,41,1,1,Eduardo Salvio,A,Marcelino Moreno,Goal
+35,2026-11-20,Vélez Sarsfield,Belgrano (Córdoba),11,0,1,Ramiro Hernandes,A,,Goal
+35,2026-11-20,Vélez Sarsfield,Belgrano (Córdoba),59,1,1,Ronaldo Martínez,H,Diego Valdés,Goal
+35,2026-11-20,Vélez Sarsfield,Belgrano (Córdoba),100,1,2,Nicolás Fernández,A,,Goal
+35,2026-11-20,Vélez Sarsfield,Belgrano (Córdoba),110,2,2,Dilan Godoy,H,Ronaldo Martínez,Goal
+35,2026-11-21,Argentinos Juniors,Independiente,40,0,1,Maximiliano Meza,A,Josias Palais,Goal
+35,2026-11-21,Argentinos Juniors,Independiente,75,0,2,Maximiliano Meza,A,,Penalty - Scored
+35,2026-11-22,Rosario Central,Gimnasia (Mendoza),6,1,0,Jáminton Campaz,H,Juan Giménez,Goal
+35,2026-11-22,Rosario Central,Gimnasia (Mendoza),8,2,0,Enzo Copetti,H,Jáminton Campaz,Goal
+35,2026-11-22,Rosario Central,Gimnasia (Mendoza),40,3,0,Lautaro Carrera,H,,Own Goal
+35,2026-11-22,Rosario Central,Gimnasia (Mendoza),91,3,1,Facundo Lencioni,A,,Goal
+35,2026-11-22,River Plate,Lanús,15,1,0,Thiago Almada,H,,Penalty - Scored
+35,2026-11-22,River Plate,Lanús,32,1,1,Ramiro Carrera,A,Agustín Medina,Goal
+35,2026-11-22,River Plate,Lanús,69,2,1,Tobías Andrada,H,,Goal
+35,2026-11-22,River Plate,Lanús,89,3,1,Thiago Almada,H,Tobías Andrada,Goal
+36,2026-11-23,Instituto (Córdoba),Huracán,1,1,0,Alex Luna,H,,Goal
+36,2026-11-23,Instituto (Córdoba),Huracán,20,2,0,Facundo Suárez,H,Jeremías Lázaro,Goal
+36,2026-11-23,Gimnasia La Plata,Newell's Old Boys,18,1,0,Ignacio Fernández,H,Lucas Janson,Goal
+36,2026-11-23,Gimnasia La Plata,Newell's Old Boys,55,1,1,Walter Mazzantti,A,,Penalty - Scored
+36,2026-11-23,Gimnasia La Plata,Newell's Old Boys,73,2,1,Ignacio Miramon,H,Jeremias Merlo,Goal
+36,2026-11-23,Gimnasia La Plata,Newell's Old Boys,80,2,2,Walter Mazzantti,A,,Penalty - Scored
+36,2026-11-23,Gimnasia La Plata,Newell's Old Boys,99,3,2,Franco Escobar,H,,Own Goal
+36,2026-11-23,Gimnasia La Plata,Newell's Old Boys,113,4,2,Matías Melluso,H,Facundo Di Biasi,Goal
+36,2026-11-26,Boca Juniors,Independiente Rivadavia,18,1,0,Leandro Paredes,H,,Penalty - Scored
+36,2026-11-28,Vélez Sarsfield,Independiente,92,0,1,Sebastian Valdez,A,,Goal
+36,2026-11-29,Instituto (Córdoba),River Plate,13,0,1,Gonzalo Montiel,A,,Goal
+36,2026-11-29,Rosario Central,Barracas Central,35,1,0,Agustín Sández,H,Jáminton Campaz,Goal
+36,2026-11-29,Rosario Central,Barracas Central,89,1,1,Iván Tapia,A,,Goal
+37,2026-12-06,River Plate,Independiente,14,1,0,Sebastián Driussi,H,Marcos Acuña,Goal
+37,2026-12-06,River Plate,Independiente,30,2,0,Ángel Correa,H,Tobías Andrada,Goal
+37,2026-12-06,River Plate,Independiente,49,3,0,Ángel Correa,H,Tomás Galván,Goal
+37,2026-12-06,River Plate,Independiente,51,3,1,Santiago Montiel,A,Josias Palais,Goal
+37,2026-12-06,River Plate,Independiente,61,4,1,Ángel Correa,H,Gonzalo Montiel,Goal
+37,2026-12-06,River Plate,Independiente,64,5,1,Ángel Correa,H,Tomás Galván,Goal
+38,2026-12-07,Rosario Central,Boca Juniors,11,1,0,Ángel Di María,H,,Penalty - Scored
+38,2026-12-07,Rosario Central,Boca Juniors,50,2,0,Vicente Pizarro,H,,Goal

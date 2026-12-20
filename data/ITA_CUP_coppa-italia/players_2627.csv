@@ -1,0 +1,925 @@
+gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assists,shots,sot,fouls_committed,fouls_suffered,yellow,red,own_goals,saves,goals_conceded,shots_faced
+1,2026-08-14,Parma,Catania,Parma,H,290792,Edoardo Corvi,G,1,90,0,0,0,0,0,0,0,0,0,2,0,0
+1,2026-08-14,Parma,Catania,Parma,H,332081,Alessandro Circati,CD-L,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,366526,Mariano Troilo,CD-R,1,90,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,261274,Emanuele Valeri,LB,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,272694,Enrico Del Prato,RB,1,90,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,339198,Christian Ordoñez,CM,1,90,0,0,0,0,3,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,371539,Abdou-Salam Konate,LM,1,66,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,276653,Adrián Bernabé,RM,1,66,0,0,2,2,2,3,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,287430,El Bilal Toure,F,1,35,0,1,1,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,413818,Simone Lontani,LF,1,19,2,0,4,3,2,2,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,396009,Sascha Britschgi,RF,1,83,0,0,1,1,2,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,310860,Matija Frigan,SUB,0,23,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,308939,Franco Carboni,SUB,0,7,0,0,0,0,2,0,1,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,297751,Oliver Sørensen,SUB,0,24,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,316609,Mandela Keita,SUB,0,24,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Parma,H,194718,Ousmane Diallo,SUB,0,13,0,0,0,0,1,2,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Catania,A,297785,Filippo Rinaldi,G,1,90,0,0,0,0,0,0,0,0,0,6,2,0
+1,2026-08-14,Parma,Catania,Catania,A,3099474,Andrea Allegretto,CD-L,1,82,0,0,1,1,0,0,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,225219,Mario Ierardi,CD-R,1,90,0,0,2,0,0,0,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,164096,Daniele Donnarumma,LB,1,45,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,291580,Gabriele Pagliai,RB,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,251551,Alessandro Quaini,CM,1,33,0,0,0,0,1,1,1,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,343896,Kaleb Castillo,LM,1,90,0,0,0,0,1,3,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,308298,Andrea Corbari,RM,1,45,0,0,0,0,0,1,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,379224,Leonardi Simone,F,1,47,0,0,1,1,1,2,1,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,260186,Emmanuele Pio Cicerelli,LF,1,90,0,0,1,0,3,3,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,323146,Giovanni Bruzzaniti,RF,1,90,0,0,1,0,2,1,0,0,0,0,2,0
+1,2026-08-14,Parma,Catania,Catania,A,158469,Marco Perrotta,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Catania,A,99489,Salvatore Caturano,SUB,0,27,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Catania,A,386283,Alessandro Raimo,SUB,0,45,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Catania,A,125027,Francesco Di Tacchio,SUB,0,27,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-08-14,Parma,Catania,Catania,A,387017,Michael Liguori,SUB,0,45,0,0,0,0,0,3,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,278987,Elia Caprile,G,1,90,0,0,0,0,0,1,0,0,0,3,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,361506,Juan Rodríguez,CD-L,1,90,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,186437,Alessandro Deiola,CD-R,1,23,1,0,2,1,0,2,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,322913,Adam Obert,LB,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,332684,Zé Pedro,RB,1,90,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,407931,Yael Trepy,AM,1,54,0,0,2,0,2,1,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,202332,Harry Winks,LM,1,81,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,6729,Alessandro Romano,RM,1,90,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,418819,Paul Mendy,F,1,45,0,0,3,0,2,1,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,333938,Jacopo Fazzini,AM-L,1,67,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,272745,Michel Adopo,AM-R,1,90,0,0,1,0,2,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,290545,Daniel Maldini,SUB,0,36,0,0,1,0,2,1,1,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,346596,Raphael Kofler,SUB,0,36,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,286948,Gennaro Borrelli,SUB,0,45,0,0,3,1,3,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,107960,Matteo Prati,SUB,0,9,0,0,1,0,1,0,1,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Cagliari,H,285937,Mattia Felici,SUB,0,23,0,0,1,1,1,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,362555,Alessandro Nunziante,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,208379,Julián Illanes,CD-L,1,90,0,0,1,0,3,3,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,3099515,Matteo Gilli,CD-R,1,52,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,293416,Samuele Righetti,LB,1,16,0,0,1,0,1,2,1,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,363050,Alessandro Renzi,RB,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,307863,Luca Chierico,CM,1,60,0,0,2,1,0,0,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,133688,Artur Ionita,LM,1,90,0,0,2,0,1,0,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,380983,Mattia Sala,RM,1,74,0,0,2,1,0,3,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,346532,Muhamed Djamanca,F,1,90,0,0,2,0,2,0,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,307958,Camillo Tavernelli,LF,1,90,0,0,2,0,0,2,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,366228,Alessandro Arena,RF,1,74,0,0,2,0,0,0,0,0,0,0,1,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,251367,Shaka Mawuli,SUB,0,16,0,0,2,1,0,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,291332,Andrea Cagnano,SUB,0,30,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,201339,Mauro Coppolaro,SUB,0,38,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,3125450,Gianmarco Cipriani,SUB,0,16,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Cagliari,Arezzo,Arezzo,A,388695,Gennaro Iaccarino,SUB,0,30,0,0,0,0,1,0,1,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,250460,Demba Thiam,G,1,90,0,0,0,0,0,0,0,0,0,1,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,250672,Filippo Delli Carri,CD,1,90,0,0,1,0,0,2,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,301278,Andrea Carboni,CD-L,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,390673,Eddy Kouadio,CD-R,1,90,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,416515,Mathis Mout,CM-L,1,85,0,0,2,0,0,1,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,376261,Manga Foe Ondoa,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,259871,Ricardo Mangas,LM,1,70,0,0,1,0,1,2,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,248440,Samuele Birindelli,RM,1,81,0,0,1,0,3,4,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,384482,Gustavo Varela,F,1,22,2,0,3,2,2,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,238885,Patrick Cutrone,CF-L,1,90,0,2,8,1,1,2,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,325554,Omari Forson,CF-R,1,51,1,0,3,1,2,2,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,367635,Lorenzo Lucchesi,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,272892,Andrea Colpani,SUB,0,20,0,0,2,1,0,1,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,181098,Andrea Petagna,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,308288,Nicolas Galazzi,SUB,0,5,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,Monza,H,355859,Adam Bakoune,SUB,0,20,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,178725,Dimitris Sounas,,0,31,0,0,0,0,1,0,1,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,291598,Luca Pandolfi,,0,35,0,0,2,2,0,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,387441,Luca Di Maggio,,0,31,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,214765,Andrea Favilli,,0,35,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,278809,Michael Venturi,,0,17,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,367167,Tomasso Martinelli,G,1,90,0,0,0,0,0,0,0,0,0,2,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,238975,Lorenco Simic,CD-L,1,73,0,0,0,0,0,1,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,165490,Armando Izzo,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,366967,Brando Moruzzi,LB,1,90,0,0,0,0,4,2,1,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,175254,Tommaso Cancellotti,RB,1,90,0,0,0,0,1,1,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,184744,Tommaso Biasci,M,1,55,0,0,0,0,1,0,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,277463,Luca Palmiero,CM,1,59,0,0,0,0,2,2,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,363870,Raffaele Russo,AM,1,90,0,0,1,0,1,1,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,346839,Michele Besaggio,LM,1,90,0,0,0,0,2,2,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,303938,Martin Palumbo,RM,1,59,0,0,0,0,0,0,0,0,0,0,3,0
+1,2026-08-14,Monza,US Avellino,US Avellino,A,326599,Daniel Fila,CF-R,1,55,0,0,2,0,2,0,0,0,0,0,3,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,108482,David de Gea,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,262481,Luca Ranieri,CD-L,1,90,1,0,2,1,0,1,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,310216,Radu Dragusin,CD-R,1,48,0,1,1,0,1,0,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,401558,Víctor Valdepeñas,LB,1,90,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,139008,Joao Victor,RB,1,35,0,1,1,1,0,0,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,276254,Nicolò Fagioli,CM,1,58,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,276237,Marco Brescianini,CM-L,1,90,0,1,1,0,0,1,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,360061,Cher Ndour,CM-R,1,90,1,0,3,2,2,0,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,248633,Moise Kean,F,1,90,1,0,2,2,1,1,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,356213,Arthur Atta,CF-L,1,65,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,224044,Albert Gudmundsson,CF-R,1,2,1,0,2,1,0,1,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,168453,Dodô,SUB,0,45,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,422953,Federico Croci,SUB,0,25,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,255650,Marin Pongracic,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,386989,Christ Inao Oulaï,SUB,0,32,0,0,0,0,2,1,1,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Fiorentina,H,376473,Franco Mastantuono,SUB,0,32,0,0,1,0,0,2,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,180714,Gianmarco Vannucchi,G,1,90,0,0,0,0,0,0,0,0,0,3,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,132063,Luca Caldirola,CD-L,1,90,0,0,0,0,1,0,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,165468,Stefano Scognamillo,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,276253,Pietro Beruatto,LB,1,90,0,1,3,0,1,0,1,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,234425,Leonardo Sernicola,RB,1,77,0,0,0,0,1,0,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,325013,Angelo Talia,AM,1,56,0,0,0,0,1,1,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,333742,Antonio Prisco,LM,1,55,0,0,0,0,0,0,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,153307,Mattia Maita,RM,1,90,0,0,1,0,1,0,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,222658,Francesco Salvemini,F,1,77,0,0,2,0,2,1,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,3099475,Marco Giugliano,AM-L,1,56,0,0,0,0,0,1,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,308300,Davide Lamesta,AM-R,1,90,1,0,4,3,0,1,0,0,0,0,4,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,142164,Simone Verdi,SUB,0,35,0,0,2,1,0,0,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,269096,Christian Kouan,SUB,0,34,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,3099459,Guglielmo Mignani,SUB,0,13,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,323727,Edoardo Pierozzi,SUB,0,13,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-14,Fiorentina,Benevento,Benevento,A,233087,David Okereke,SUB,0,34,0,0,1,0,2,2,0,0,0,0,0,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,151665,Mirko Pigliacelli,G,1,90,0,0,0,0,0,0,0,0,0,1,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,250576,Matias Antonini Lui,CD,1,90,0,0,0,0,3,0,1,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,409112,Bruno Verrengia,CD-L,1,73,0,0,1,0,2,1,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,288353,Marco Ruggero,CD-R,1,81,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,211773,Jacopo Petriccione,CM-L,1,90,0,0,2,1,2,2,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,236039,Nicola Mosti,CM-R,1,90,0,0,2,0,0,2,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,132070,Marco D'Alessandro,LM,1,27,0,1,0,0,0,0,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,250668,Antonio Candela,RM,1,90,0,0,0,0,2,0,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,139418,Pietro Iemmello,F,1,53,1,0,2,2,1,2,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,380081,Gabriele Alesi,CF-L,1,90,0,0,2,0,1,2,1,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,340684,Simone Pafundi,CF-R,1,27,1,0,3,1,1,3,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,345860,Emile Dorval,SUB,0,28,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,402967,Gabriel Arditi,SUB,0,9,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,367378,Ruggero Frosinini,SUB,0,17,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,279952,Nicoló Buso,SUB,0,17,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Catanzaro,H,405250,Ervin Bashi,SUB,0,9,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,245632,Alessandro Plizzari,G,1,90,0,0,0,0,0,0,0,0,0,2,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,366342,Giacomo Stabile,CD,1,90,0,0,0,0,2,1,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,353091,Davide Veroli,CD-L,1,90,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,333671,Riccardo Stivanello,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,307970,Bjarki Steinn Bjarkason,LB,1,68,0,0,0,0,0,1,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,386301,Federico Davi,RB,1,40,0,0,0,0,1,0,1,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,322104,Niklas Pyyhtia,CM,1,90,1,0,2,1,0,1,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,307194,Simone Tronchin,CM-L,1,90,0,1,2,0,2,1,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,318629,Vasco Lopes,CM-R,1,90,0,0,2,0,3,3,1,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,309562,Aljosa Vasic,CF-L,1,80,0,0,1,0,3,1,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,325051,Rares Burnete,CF-R,1,68,0,0,1,1,0,3,0,0,0,0,2,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,192571,Daniele Casiraghi,SUB,0,10,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,189796,Salvatore Molina,SUB,0,45,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,210066,Simone Davi,SUB,0,22,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Catanzaro,Sudtirol,Sudtirol,A,365226,Kenny Mixtur,SUB,0,22,1,0,2,1,0,1,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,295476,Maduka Okoye,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,384519,Matteo Palma,CD,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,261066,Oumar Solet,CD-L,1,90,0,1,2,0,1,1,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,342837,James Abankwah,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,276267,Jakub Piotrowski,CM-L,1,90,0,0,1,0,2,1,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,237055,Jesper Karlström,CM-R,1,32,0,0,0,0,1,2,1,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,193919,Hassane Kamara,LM,1,83,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,221436,Mërgim Vojvoda,RM,1,90,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,233654,Keinan Davis,F,1,35,1,0,2,1,1,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,270817,Jurgen Ekkelenkamp,CF-L,1,83,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,251388,Nicolò Zaniolo,CF-R,1,53,0,0,4,1,2,3,1,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,360207,Juan David Arizala,SUB,0,7,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,347009,Lennon Miller,SUB,0,17,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,257211,Adam Buksa,SUB,0,27,0,0,0,0,2,1,1,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,362376,Unai Gómez,SUB,0,7,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Udinese,H,377170,Idrissa Gueye,SUB,0,27,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Padova,A,291578,Alessandro Sorrentino,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,231422,Filippo Sgarbi,CD,1,80,0,0,0,0,1,2,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,288351,Christian Pastina,CD-L,1,63,0,0,1,0,1,0,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,346142,Alessandro Dellavalle,CD-R,1,90,0,0,1,0,1,2,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,387018,Pietro Fusi,CM-L,1,90,0,0,2,0,4,1,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,251733,Marco Pompetti,CM-R,1,63,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,300982,Emanuele Zuelli,AM,1,90,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,241718,Luca Zanimacchia,LM,1,90,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,241354,Lorenzo Carissoni,RM,1,90,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,156792,Gianluca Caprari,CF-L,1,70,0,0,0,0,3,2,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,207819,Kevin Lasagna,CF-R,1,45,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-15,Udinese,Padova,Padova,A,387835,Matteo Cocchi,SUB,0,10,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Padova,A,195998,Francesco Di Mariano,SUB,0,27,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Padova,A,213122,Mattia Bortolussi,SUB,0,45,0,0,3,0,0,2,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Padova,A,366443,Kevin Varas Marcillo,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Udinese,Padova,Padova,A,287986,Matteo Lovato,SUB,0,27,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Venezia,Modena,Venezia,H,289560,Filip Stankovic,G,1,90,0,0,0,0,0,0,0,0,0,2,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,328300,Redouane Halhal,CD-L,1,90,0,0,1,0,2,0,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,286128,Armel Bella-Kotchap,CD-R,1,90,0,0,1,1,2,1,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,181192,Ridgeciano Haps,LB,1,58,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,345152,Joel Schingtienne,RB,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,263705,Gianluca Busio,CM-L,1,90,0,0,3,3,0,1,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,276636,Enrique Perez,CM-R,1,74,0,0,4,2,3,0,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,275015,Simon Sohm,LM,1,58,0,0,1,0,0,1,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,346916,Antoine Hainaut,RM,1,74,0,0,1,0,1,1,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,265926,John Yeboah,CF-L,1,83,1,0,5,1,0,2,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,288472,Akor Adams,CF-R,1,90,2,1,6,3,2,0,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Venezia,H,275983,Thierry Correia,SUB,0,32,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Venezia,Modena,Venezia,H,342763,Albion Rrahmani,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Venezia,Modena,Venezia,H,297233,Simone Panada,SUB,0,32,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-15,Venezia,Modena,Venezia,H,361838,Lamine Dabo,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Venezia,Modena,Venezia,H,345713,Richie Sagrado,SUB,0,16,0,0,1,0,1,0,1,0,0,0,0,0
+1,2026-08-15,Venezia,Modena,Modena,A,129881,Leandro Chichizola,G,1,90,0,0,0,0,0,1,0,0,0,6,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,346826,Bryant Nieling,CD-L,1,90,0,0,0,0,1,0,0,0,0,0,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,330422,Folly Nador,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,188930,Francesco Zampano,LB,1,90,0,0,1,0,0,2,0,0,0,0,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,366433,Daniel Tonoli,RB,1,90,0,0,1,0,1,0,1,0,0,0,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,156228,Gastón Brugman,CM-L,1,68,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Venezia,Modena,Modena,A,263700,Simone Santoro,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,292236,Guiseppe Caso,LM,1,39,0,1,1,0,1,0,0,0,0,0,1,0
+1,2026-08-15,Venezia,Modena,Modena,A,357340,Antonio Imputato,RM,1,17,0,1,0,0,0,1,0,0,0,0,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,331279,Giuseppe Ambrosino,CF-L,1,17,2,0,3,2,1,2,0,0,0,0,1,0
+1,2026-08-15,Venezia,Modena,Modena,A,303814,Giacomo Olzer,CF-R,1,90,0,0,3,2,2,2,1,0,0,0,3,0
+1,2026-08-15,Venezia,Modena,Modena,A,304439,Stenio Zanetti Toledo,SUB,0,16,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Modena,A,251776,Alessandro Bianco,SUB,0,22,0,0,1,0,1,1,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Modena,A,296162,Pedro Mendes,SUB,0,16,0,0,1,0,0,0,0,0,0,0,2,0
+1,2026-08-15,Venezia,Modena,Modena,A,336352,Daniele Montevago,SUB,0,4,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,368006,Diego Mascardi,G,1,90,0,0,0,0,0,0,0,0,0,3,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,274258,Saúl Coco,CD,1,90,0,0,0,0,1,2,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,231697,Eray Cömert,CD-L,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,367168,Pietro Comuzzo,CD-R,1,68,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,305589,Kian Fitz-Jim,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,338266,Gvidas Gineitis,CM-R,1,90,0,0,1,0,2,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,403148,Alessio Cacciamani,LM,1,90,0,0,1,0,2,2,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,129285,Marcus Holmgren Pedersen,RM,1,68,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,189974,Giovanni Simeone,F,1,9,1,0,5,2,0,3,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,336394,Cesare Casadei,CF-L,1,90,0,0,2,1,3,1,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,206378,Nikola Vlasic,CF-R,1,90,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,239120,Adrian Ismajli,SUB,0,22,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,277865,Zakaria Aboukhlal,SUB,0,22,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,245538,Sandro Kulenovic,SUB,0,12,0,0,0,0,2,1,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,152044,Cristiano Biraghi,SUB,0,1,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Torino,H,403824,Andrea Luongo,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,310963,Giovanni Garofani,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,387879,Filippo Oliana,CD,1,90,0,0,0,0,3,0,0,1,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,403083,Lorenzo Romani,CD-L,1,90,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,359648,Fabio Ruggeri,CD-R,1,90,0,0,0,0,3,1,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,411462,Yanis Khafi,CM-L,1,90,0,0,1,0,1,0,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,388551,Gabriele Parlanti,CM-R,1,76,0,0,1,1,0,4,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,394995,Tommaso Rubino,AM,1,76,0,0,3,1,0,0,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,355999,Jonas Rouhi,LM,1,64,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,181286,Niccolò Belloni,RM,1,90,0,0,0,0,3,2,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,346625,Fabio Abiuso,CF-L,1,64,0,0,1,0,1,1,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,337127,Moustapha Cissé,CF-R,1,82,0,0,2,1,2,0,0,0,0,0,1,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,3128684,Giulio Baroncelli,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,355412,Tommaso Guercio,SUB,0,26,0,0,0,0,0,3,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,325173,Giacomo Marconi,SUB,0,26,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,408244,Pietro Pinelli,SUB,0,14,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-15,Torino,Carrarese,Carrarese,A,208525,Mattia Finotto,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,325056,Lorenzo Palmisani,G,1,90,0,0,0,0,0,1,0,0,0,6,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,177652,Kevin Akpoguma,CD-L,1,67,0,0,0,0,2,0,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,352751,Gabriele Calvani,CD-R,1,90,0,0,2,0,1,2,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,300001,Ilario Monterisi,LB,1,90,0,0,2,0,4,0,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,315213,Anthony Oyono,RB,1,90,0,0,1,0,1,1,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,388779,Matteo Cichella,CM,1,29,1,0,3,2,4,0,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,238296,Romano Schmid,LM,1,45,0,0,0,0,1,0,1,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,236038,Giacomo Calo,RM,1,77,0,0,4,1,2,2,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,319265,Antonio Raimondo,F,1,90,1,1,3,1,0,1,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,360714,Giorgi Kvernadze,LF,1,90,2,1,2,2,3,1,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,356536,Farès Ghedjemis,RF,1,20,0,1,2,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,324433,Anouar El Azzouzi,SUB,0,13,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,252447,Alessio Zerbin,SUB,0,45,0,0,2,1,0,0,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,346974,Gabriele Bracaglia,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,346840,Patrizio Masini,SUB,0,23,0,0,1,0,1,1,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Frosinone,H,307971,Ilias Koutsoupias,SUB,0,34,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,307198,Pietro Boer,G,1,90,0,0,0,0,0,0,0,0,0,2,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,263790,Marco Bellich,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,323202,Matteo Baldi,CD-R,1,90,0,0,1,0,1,0,1,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,3111590,Giulio Scuderi,LB,1,37,0,0,1,0,2,1,1,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,323135,Manuel Ricciardi,RB,1,90,0,0,2,0,0,2,0,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,255856,Davide Buglio,CM,1,90,0,0,1,0,2,1,0,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,304075,Christian Pierobon,LM,1,90,0,0,1,1,0,4,0,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,286990,Thomas Battistella,RM,1,67,0,0,3,1,0,6,0,0,0,0,3,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,235809,Leonardo Candellone,F,1,48,1,0,3,2,3,2,0,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,291565,Kevin Piscopo,LF,1,28,0,0,3,1,1,0,1,0,0,0,3,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,367736,Nicola Patanè,RF,1,48,0,1,1,1,0,0,0,0,0,0,4,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,333380,Justin Kumi,SUB,0,23,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,323747,Tommaso Maggioni,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,308212,Luigi Caccavo,SUB,0,13,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,287173,Terrence Douglas,SUB,0,13,0,0,0,0,0,3,0,0,0,0,0,0
+1,2026-08-16,Frosinone,Juve Stabia,Juve Stabia,A,369003,Saná Fernandes,SUB,0,23,0,0,1,1,1,0,0,1,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,205653,Justin Bijlow,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,350205,Sebastian Otoa,CD,1,45,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,259975,Johan Vásquez,CD-L,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,364761,Alessandro Marcandalli,CD-R,1,90,1,0,1,1,0,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,324256,Mikael Ellertsson,CM-L,1,78,0,0,2,1,0,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,270884,Morten Frendrup,CM-R,1,90,0,1,0,0,2,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,309518,Tommaso Baldanzi,AM,1,45,1,0,7,2,2,3,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,306935,Mario Mitaj,LM,1,42,0,1,2,1,0,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,311173,Brooke Norton-Cuffy,RM,1,90,0,1,2,1,0,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,403234,Vitinha,CF-L,1,90,0,0,4,1,2,1,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,297220,Lorenzo Colombo,CF-R,1,61,1,0,3,2,1,2,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,329489,Elias Havel,SUB,0,24,1,0,2,1,1,1,0,0,0,0,0,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,281736,Leo Østigard,SUB,0,45,0,0,0,0,1,0,1,0,0,0,0,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,418840,Samuel Wiafe,SUB,0,12,0,1,1,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,386505,David Puczka,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Genoa,Ascoli,Genoa,H,222446,Djibril Sow,SUB,0,45,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,307715,Samuele Vitale,G,1,90,0,0,0,0,0,0,0,0,0,5,4,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,291037,Nicholas Rizzo,CD-L,1,90,0,0,0,0,4,2,0,0,0,0,4,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,206307,Marcos Curado,CD-R,1,90,0,0,0,0,1,1,1,0,0,0,4,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,308060,Abdoul Guiebre,LB,1,90,0,0,1,0,0,1,0,0,0,0,4,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,309581,Tommaso Milanese,RB,1,75,0,0,0,0,0,1,0,0,0,0,3,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,389461,Sergiu Perciun,AM,1,90,0,0,0,0,2,1,0,0,0,0,4,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,236040,Samuele Damiani,LM,1,75,0,0,0,0,0,1,0,0,0,0,3,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,293415,Giovanni Corradini,RM,1,57,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,262479,Gabriele Gori,F,1,57,0,0,0,0,0,2,0,0,0,0,2,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,365694,Simone D'Uffizi,AM-L,1,25,0,1,2,0,0,0,0,0,0,0,4,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,345161,Andrea Silipo,AM-R,1,90,1,0,1,1,0,1,0,0,0,0,4,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,14248,Antonio Russo,SUB,0,15,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,209870,Gennaro Acampora,SUB,0,33,0,0,1,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,245920,Don Bolsius,SUB,0,9,0,0,2,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,329737,Andrea Oliveri,SUB,0,15,0,0,2,1,0,0,0,0,0,0,1,0
+1,2026-08-16,Genoa,Ascoli,Ascoli,A,3099476,Mohammed Amine Chakir,SUB,0,33,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,151649,Nicola Leali,G,1,90,0,0,0,0,0,0,0,0,0,2,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,331416,Andrias Edmundsson,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,341268,Tobias Slotsager,CD-R,1,90,0,0,1,0,1,1,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,276582,Domagoj Bradaric,LB,1,36,0,1,0,0,0,1,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,296613,Daniel Oyegoke,RB,1,90,0,0,0,0,1,2,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,268961,Abdou Harroui,AM,1,65,0,0,3,1,1,2,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,218082,Grigoris Kastanos,LM,1,90,0,0,1,0,2,3,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,259820,Antoine Bernede,RM,1,90,0,0,2,0,0,1,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,303752,Amin Sarr,F,1,36,1,0,3,2,1,1,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,330211,Dailon Livramento,AM-L,1,65,0,0,2,0,2,0,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,304279,Mattia Compagnon,AM-R,1,20,1,0,2,1,1,5,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,271140,Samuele Mulattieri,SUB,0,25,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,341445,Kacper Sezonienko,SUB,0,25,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,3099678,Leorat Bega,SUB,0,25,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,3105903,Salvatore Cerbone,SUB,0,3,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Hellas Verona,H,3129110,Noe Mael Tagne,SUB,0,9,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,303355,Federico Del Frate,G,1,90,0,0,0,0,0,0,0,0,0,2,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,198829,Andrea Tiritiello,CD,1,90,0,0,1,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,417375,Mattia Alborghetti,CD-L,1,90,0,0,1,0,5,0,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,155909,Luca Parodi,CD-R,1,78,0,0,1,0,1,2,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,3127967,Tommaso Annoni,CM-L,1,58,0,0,0,0,2,2,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,406445,Andrea Franzoni,CM-R,1,90,1,1,2,1,1,0,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,297217,Niccolò Squizzato,AM,1,43,0,0,1,0,1,0,1,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,366988,Stefano Di Mario,LM,1,44,0,0,0,0,1,2,1,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,250879,Francesco Mezzoni,RM,1,90,0,0,1,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,289069,Bernat Guiu,CF-L,1,90,1,0,3,2,3,1,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,185734,Francesco Forte,CF-R,1,78,0,0,3,1,0,0,0,0,0,0,2,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,418603,Mattia Tirelli,SUB,0,19,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,261400,Leonardo Benedetti,SUB,0,32,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,346549,Giacomo Corona,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,265782,Nicolás Previtali,SUB,0,12,0,0,0,0,1,0,1,0,0,0,0,0
+1,2026-08-16,Hellas Verona,Virtus Entella,Virtus Entella,A,286422,Lucas Felippe Martello Nascimento,SUB,0,31,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,265140,Christos Mandas,G,1,90,0,0,0,0,0,0,0,0,0,5,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,333311,Oliver Provstgaard,CD-L,1,90,0,0,1,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,233622,Danilho Doekhi,CD-R,1,90,0,0,1,0,3,0,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,218439,Alfonso Pedraza,LB,1,64,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,218105,Adam Marusic,RB,1,90,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,285969,Nicolò Rovella,CM,1,25,0,0,1,0,2,0,1,0,0,0,1,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,282228,Kenneth Taylor,LM,1,90,0,0,4,1,0,1,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,295515,Fisayo Dele-Bashiru,RM,1,56,0,0,3,1,1,1,1,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,282381,Boulaye Dia,F,1,71,0,0,1,1,0,2,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,204669,Mattia Zaccagni,LF,1,90,0,0,1,0,1,3,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,308944,Matteo Cancellieri,RF,1,79,0,0,7,0,2,2,1,0,0,0,1,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,251144,Luca Pellegrini,SUB,0,26,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,250850,Davide Frattesi,SUB,0,19,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,345323,Reda Belahyane,SUB,0,11,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,342136,Petar Ratkov,SUB,0,19,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-16,Lazio,Mantova,Lazio,H,323113,Tijjani Noslin,SUB,0,11,0,0,2,0,0,1,0,0,0,0,1,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,138836,Francesco Bardi,G,1,90,0,0,0,0,1,0,0,0,0,3,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,282649,Stefano Cella,CD,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,387007,Alessio Castellini,CD-L,1,90,0,0,1,0,1,1,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,364410,Bodin Tomasevic,CD-R,1,21,0,0,0,0,3,0,1,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,362896,Lorenzo Ignacchiti,CM-L,1,74,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,285718,Simone Trimboli,CM-R,1,90,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,379808,Fahem Benaissa-Yahia,LM,1,85,0,0,2,1,2,1,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,367744,Jonathan Silva,RM,1,56,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,192461,Ettore Gliozzi,F,1,90,0,0,2,1,0,3,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,323137,Francesco Ruocco,CF-L,1,90,1,0,4,3,1,2,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,322795,Rares Ilie,CF-R,1,56,0,0,1,1,0,1,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,277182,Andrea Meroni,SUB,0,34,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,405772,Jean-Pierre Mboyo,SUB,0,16,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,357236,Davide Bragantini,SUB,0,34,0,1,0,0,0,1,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,309596,David Wieser,SUB,0,5,0,1,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Lazio,Mantova,Mantova,A,3105904,Ismael Cajazzo,SUB,0,34,1,0,1,1,1,1,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,228326,Adrian Semper,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,267942,Simone Canestrelli,CD-L,1,90,0,0,0,0,3,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,144600,Antonio Caracciolo,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,256212,Mehdi Léris,LB,1,90,0,1,0,0,0,1,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,277459,Simone Zanon,RB,1,90,0,0,1,0,0,2,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,297231,Giuseppe Leone,CM,1,90,0,0,1,0,1,1,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,340184,Isak Vural,LM,1,69,0,0,2,1,1,3,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,324253,Gabriele Piccinini,RM,1,69,0,0,1,1,1,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,207874,Stefano Moreo,F,1,69,0,0,0,0,0,2,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,260237,Matteo Tramoni,LF,1,75,0,0,3,2,1,1,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,388857,Tommaso Marras,RF,1,90,1,0,2,1,0,2,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,357855,Emanuele Rao,SUB,0,15,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,366395,Henrik Meister,SUB,0,21,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,356226,Ichem Ferrah,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,320555,Felipe Loyola,SUB,0,21,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Pisa,H,291045,Tomás Esteves,SUB,0,21,0,0,1,0,1,1,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,352547,Jacopo Seghetti,G,1,90,0,0,0,0,0,0,0,0,0,4,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,266815,Marco Curto,CD,1,90,0,0,1,0,1,1,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,388610,Lorenzo Tosto,CD-L,1,69,0,0,0,0,2,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,222689,Luca Magnino,CD-R,1,90,0,0,0,0,2,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,325178,Gerard Yepes,CM-L,1,90,0,0,1,0,1,1,1,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,422954,Edoardo Biondini,CM-R,1,22,0,0,0,0,3,2,1,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,236587,Joseph Ceesay,LM,1,77,0,0,1,0,1,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,3129536,Matteo Egan,RM,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,9435,Salvatore Monaco,F,1,59,0,0,2,2,1,2,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,331072,Filippo Distefano,CF-L,1,68,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,364758,Edoardo Saporiti,CF-R,1,90,1,0,3,1,0,0,0,0,0,0,1,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,291591,Cristian Cauz,SUB,0,21,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,388611,Bohdan Popov,SUB,0,22,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,366978,Steven Shpendi,SUB,0,45,0,0,0,0,1,2,0,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,347464,Gabriele Indragoli,SUB,0,31,0,0,0,0,2,0,1,0,0,0,0,0
+1,2026-08-17,Pisa,Empoli,Empoli,A,146252,Simone Romagnoli,SUB,0,13,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,259838,Arijanet Muric,G,1,90,0,0,0,0,0,0,0,0,0,5,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,415197,Tommaso Macchioni,CD-L,1,82,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,291729,Cas Odenthal,CD-R,1,90,0,0,2,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,290418,Josh Doig,LB,1,90,0,1,0,0,0,1,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,412248,Simone Cinquegrano,RB,1,13,0,1,1,0,1,2,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,135743,Nemanja Matic,CM,1,66,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,384170,Darryl Bakola,LM,1,90,0,1,3,2,0,2,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,344917,Vasilije Adzic,RM,1,47,1,0,2,1,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,283375,Kieron Bowie,F,1,66,0,0,3,2,2,1,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,272719,Armand Laurienté,LF,1,90,0,0,5,1,1,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,330259,Cristian Volpato,RF,1,90,1,0,1,1,1,2,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,288788,Andrea Ghion,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,3101737,Alessandro Di Bitonto,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,331231,Benjamín Domínguez,SUB,0,24,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,347408,Luca Lipani,SUB,0,18,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Sassuolo,H,330043,Filippo Missori,SUB,0,8,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,366975,Alessandro Siano,G,1,90,0,0,0,0,0,0,0,0,0,5,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,231599,Massimiliano Mangraviti,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,346521,Matteo Piacentini,CD-R,1,6,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,367333,Antonio David,LB,1,90,0,0,0,0,3,1,1,0,0,0,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,263513,Andrea Ciofi,RB,1,90,0,0,1,1,1,0,0,0,0,0,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,362865,Riccardo Pagano,CM,1,68,0,0,1,1,1,0,0,0,0,0,2,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,363636,Matteo Guidi,LM,1,68,0,0,2,0,1,1,0,0,0,0,2,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,210113,Dimitri Bisoli,RM,1,90,0,0,1,0,0,0,0,0,0,0,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,323973,Cristian Shpendi,F,1,83,0,0,0,0,0,0,0,0,0,0,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,384060,Maat Caprini,LF,1,45,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,3111586,Xavello Djave Lyam Druiventak,RF,1,90,0,0,1,1,2,0,0,0,0,0,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,336718,Mihajlo Ilic,SUB,0,84,0,0,0,0,2,3,0,0,0,0,3,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,323982,Matteo Francesconi,SUB,0,22,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,308149,Luca Schirone,SUB,0,22,0,0,0,0,1,0,1,0,0,0,1,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,386296,Antonio Fiori,SUB,0,45,0,0,2,1,0,1,0,0,0,0,1,0
+1,2026-08-17,Sassuolo,Cesena,Cesena,A,386271,Alessandro Debenedetti,SUB,0,7,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,180863,Andrea Fulignati,G,1,90,0,0,0,0,0,0,0,0,0,3,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,192573,Sebastiano Luperto,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,163990,Matteo Bianchetti,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,224249,Giuseppe Pezzella,LB,1,90,0,0,0,0,3,2,1,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,278779,Alessandro Vogliacco,RB,1,62,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,197062,Federico Bonazzoli,AM,1,62,0,0,1,0,1,2,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,215682,Simone Pontisso,LM,1,82,0,0,1,0,1,2,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,207884,Fabio Gerli,RM,1,90,0,0,0,0,2,2,1,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,386272,David Stuckler,F,1,23,1,0,2,1,4,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,197345,Jari Vandeputte,AM-L,1,90,0,0,1,0,1,0,1,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,277475,Michele Collocolo,AM-R,1,23,0,1,0,0,1,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,154423,Manuel De Luca,SUB,0,36,0,0,1,1,2,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,323983,Tommaso Berti,SUB,0,28,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,386293,Francesco Folino,SUB,0,28,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,388553,Dachi Lordkipanidze,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Cremonese,H,340706,Marco Nasti,SUB,0,8,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,238403,Peter Vindahl Jensen,G,1,90,0,0,0,0,0,0,0,0,0,1,2,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,299990,Mattia Viti,CD-L,1,85,0,0,0,0,0,3,0,0,0,0,1,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,221715,Stefan Gartenmann,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,2,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,231847,Manuel Cicconi,LB,1,90,0,0,0,0,0,2,0,0,0,0,2,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,276252,Alessandro Di Pardo,RB,1,90,0,0,0,0,0,2,0,0,0,0,2,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,272510,Salvatore Esposito,CM,1,90,0,0,2,1,1,3,0,0,0,0,2,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,192254,Alessandro Bellemo,LM,1,90,0,0,0,0,2,2,0,0,0,0,2,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,107568,Liam Henderson,RM,1,90,0,0,1,0,3,1,1,0,0,0,2,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,223138,Tobias Lauritsen,F,1,61,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,409635,Giuseppe Forte,LF,1,61,0,0,1,1,0,0,0,0,0,0,1,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,259453,Danel Sinani,RF,1,85,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,194752,Gennaro Tutino,SUB,0,29,0,0,1,1,1,1,0,0,0,0,1,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,409634,Lorenzo Paratici,SUB,0,5,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,186302,Alex Ferrari,SUB,0,5,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-17,Cremonese,Sampdoria,Sampdoria,A,304618,Bjorn Meijer,SUB,0,29,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,170397,Jesse Joronen,G,1,5,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,192535,Pietro Ceccaroni,CD-L,1,90,0,0,1,1,0,1,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,317674,Patryk Peda,CD-R,1,90,0,1,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,260197,Tommaso Augello,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,346722,Niccolò Pierozzi,RB,1,90,0,0,1,0,1,2,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,207843,Antonio Palumbo,AM,1,20,0,0,0,0,3,1,1,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,273255,Filippo Ranocchia,LM,1,77,0,0,1,0,3,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,278523,Jacopo Segre,RM,1,90,0,0,2,1,2,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,175176,Joel Pohjanpalo,F,1,42,1,0,2,1,0,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,252291,Dennis Johnsen,AM-L,1,42,0,1,2,1,0,1,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,388801,Dominic Vavassori,AM-R,1,90,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,255247,Gabriel Strefezza,SUB,0,28,0,0,2,0,2,1,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,223645,Nahuel Estévez,SUB,0,13,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,198980,Hernani,SUB,0,45,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,388385,Mattia Fortin,SUB,0,85,0,0,0,0,0,0,0,0,0,3,0,0
+1,2026-08-17,Palermo,Lecce,Palermo,H,305693,Jeremy Le Douaron,SUB,0,45,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,177812,Wladimiro Falcone,G,1,90,0,0,0,0,0,0,0,0,0,3,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,379865,Tiago Gabriel,CD-L,1,90,0,0,1,0,0,2,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,318604,Kialonda Gaspar,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,277441,Antonino Gallo,LB,1,90,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,344844,Danilo Veiga,RB,1,90,0,0,1,0,0,1,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,223947,Lassana Coulibaly,AM,1,35,0,0,1,0,2,1,1,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,334793,Oumar Ngom,LM,1,74,0,0,0,0,3,2,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,241405,Youssef Maleh,RM,1,45,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,259744,Willem Geubbels,F,1,84,0,0,7,2,0,0,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,286582,Konan N’Dri,AM-L,1,90,0,0,3,1,1,4,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,288429,Santiago Pierotti,AM-R,1,74,0,0,1,0,0,0,0,0,0,0,2,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,223292,Mohamed Kaba,SUB,0,2,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,374812,Olaf Gorter,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,3099569,Hjalte Morel Lærke,SUB,0,16,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,3123406,Francisco Esteban Sánchez,SUB,0,6,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-08-17,Palermo,Lecce,Lecce,A,304512,Nikola Stulic,SUB,0,45,0,0,3,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Parma,H,366510,Giovanni Daffara,G,1,90,0,0,0,0,0,0,0,0,0,4,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,281590,Lautaro Valenti,CD-L,1,90,0,0,1,0,2,1,1,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,417783,Dominik Drobnic,CD-R,1,90,0,0,0,0,2,0,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,308939,Franco Carboni,LB,1,78,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,396009,Sascha Britschgi,RB,1,90,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,339198,Christian Ordoñez,CM,1,90,0,0,0,0,0,1,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,323118,Giovanni Fabbian,LM,1,90,0,0,1,1,0,0,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,371539,Abdou-Salam Konate,RM,1,45,0,0,0,0,1,0,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,361749,Nesta Elphege,F,1,45,0,0,1,1,0,0,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,310860,Matija Frigan,LF,1,63,0,0,2,0,1,0,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,194718,Ousmane Diallo,RF,1,45,0,0,0,0,1,1,0,0,0,0,2,0
+1,2026-09-01,Parma,Cremonese,Parma,H,261274,Emanuele Valeri,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Parma,H,253569,Pontus Almqvist,SUB,0,27,0,0,1,0,0,2,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Parma,H,316609,Mandela Keita,SUB,0,45,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Parma,H,301980,José Romero,SUB,0,45,0,0,2,0,1,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Parma,H,287430,El Bilal Toure,SUB,0,45,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,340138,Federico Agazzi,G,1,90,0,0,0,0,0,1,0,0,0,2,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,384367,Fellipe Jack,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,209869,Alberto Grassi,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,369882,Yuri Rocchetti,LB,1,45,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,278779,Alessandro Vogliacco,RB,1,78,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,323983,Tommaso Berti,AM,1,41,0,1,0,0,0,1,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,215682,Simone Pontisso,LM,1,90,0,0,2,0,0,1,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,421697,Simone Lottici Tessadri,RM,1,90,1,0,1,1,1,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,340706,Marco Nasti,F,1,5,0,1,1,0,0,2,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,272618,Salvatore Elia,AM-L,1,45,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,388139,Adin Licina,AM-R,1,90,1,0,5,3,2,0,1,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,163990,Matteo Bianchetti,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,197345,Jari Vandeputte,SUB,0,45,0,0,1,1,2,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,116477,Milan Djuric,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,192573,Sebastiano Luperto,SUB,0,45,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-01,Parma,Cremonese,Cremonese,A,154423,Manuel De Luca,SUB,0,20,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Torino,H,252406,Lucas Perri,G,1,90,0,0,0,0,0,0,0,0,0,7,1,0
+1,2026-09-01,Torino,Monza,Torino,H,239120,Adrian Ismajli,CD,1,79,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,367168,Pietro Comuzzo,CD-L,1,90,0,0,1,0,1,0,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,274258,Saúl Coco,CD-R,1,90,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,403148,Alessio Cacciamani,LB,1,64,0,0,2,0,0,2,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,384300,Niccolò Fortini,RB,1,90,0,0,0,0,0,2,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,403824,Andrea Luongo,CM,1,64,0,0,2,0,0,0,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,338266,Gvidas Gineitis,CM-L,1,90,0,0,2,0,4,1,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,297786,Gaetano Oristanio,CM-R,1,56,0,0,1,0,5,0,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,245538,Sandro Kulenovic,CF-L,1,38,0,0,1,0,2,0,1,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,189974,Giovanni Simeone,CF-R,1,90,0,0,3,0,2,3,0,0,0,0,1,0
+1,2026-09-01,Torino,Monza,Torino,H,277865,Zakaria Aboukhlal,SUB,0,26,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Torino,H,193644,Duván Zapata,SUB,0,34,0,0,2,0,3,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Torino,H,206378,Nikola Vlasic,SUB,0,34,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Torino,H,213725,Ché Adams,SUB,0,11,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Torino,H,282642,Faustino Anjorin,SUB,0,26,0,0,1,0,1,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,250460,Demba Thiam,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,367635,Lorenzo Lucchesi,CD,1,90,0,0,0,0,2,3,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,412249,Yvan Maye,CD-L,1,76,0,0,2,1,0,5,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,390673,Eddy Kouadio,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,252385,Michael Folorunsho,CM-L,1,90,0,0,1,0,1,3,1,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,362776,Ebenezer Akinsanmiro,CM-R,1,90,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,259871,Ricardo Mangas,LM,1,90,0,0,4,2,2,1,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,355859,Adam Bakoune,RM,1,90,0,0,1,0,4,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,235453,Dany Mota,F,1,48,1,0,3,1,0,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,355359,Jay Robinson,CF-L,1,76,0,0,2,0,1,2,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,325554,Omari Forson,CF-R,1,70,0,0,1,0,0,1,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,272892,Andrea Colpani,SUB,0,20,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,248440,Samuele Birindelli,SUB,0,14,0,0,1,1,0,1,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,238885,Patrick Cutrone,SUB,0,20,0,0,2,2,0,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,234951,Idrissa Touré,SUB,0,1,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-01,Torino,Monza,Monza,A,364223,Jan Ziólkowski,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,261399,Stefano Turati,G,1,90,0,0,0,0,0,0,1,0,0,6,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,310140,Fedde Leysen,CD-L,1,90,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,291729,Cas Odenthal,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,304217,Rafael Obrador,LB,1,55,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,412248,Simone Cinquegrano,RB,1,90,0,0,1,1,4,3,1,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,284212,Kristian Thorstvedt,AM,1,90,0,0,2,0,2,2,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,347408,Luca Lipani,LM,1,65,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,288788,Andrea Ghion,RM,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,283375,Kieron Bowie,F,1,80,0,0,1,0,0,5,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,331231,Benjamín Domínguez,AM-L,1,36,1,0,3,2,0,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,330259,Cristian Volpato,AM-R,1,55,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,173817,Domenico Berardi,SUB,0,35,0,0,0,0,2,3,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,292199,Ignace van der Brempt,SUB,0,35,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,272719,Armand Laurienté,SUB,0,35,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,384170,Darryl Bakola,SUB,0,10,0,0,0,0,0,3,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Sassuolo,H,286929,Sebastiano Esposito,SUB,0,25,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,323108,Sebastiano Desplanches,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,318394,Wisdom Amey,CD-L,1,90,0,0,0,0,3,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,177652,Kevin Akpoguma,CD-R,1,60,0,0,1,0,3,0,1,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,260005,Aleksa Terzic,LB,1,47,1,0,1,1,1,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,334986,Enzo Tchato,RB,1,90,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,219304,Florian Grillitsch,CM,1,45,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,324433,Anouar El Azzouzi,LM,1,80,0,0,3,1,1,1,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,364685,Luis Hasa,RM,1,90,0,1,1,1,1,5,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,335061,Daniel Birligea,F,1,63,0,0,3,2,0,0,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,252447,Alessio Zerbin,LF,1,90,0,0,2,0,4,1,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,347409,Seydou Fini,RF,1,90,0,0,1,0,0,4,0,0,0,0,1,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,368011,Omar Fayed,SUB,0,28,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,306390,Tomas Bobcek,SUB,0,27,0,0,2,1,0,0,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,333598,Giorgio Cittadini,SUB,0,28,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,346840,Patrizio Masini,SUB,0,10,0,0,0,0,2,0,1,0,0,0,0,0
+1,2026-09-02,Sassuolo,Frosinone,Frosinone,A,388779,Matteo Cichella,SUB,0,45,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,258424,Bartosz Mrozek,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,150081,Christian Kabasele,CD,1,85,0,0,1,0,2,0,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,261066,Oumar Solet,CD-L,1,90,0,0,0,0,1,2,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,319437,Nicolò Bertola,CD-R,1,11,0,0,0,0,1,0,1,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,347009,Lennon Miller,CM-L,1,90,0,0,1,1,4,2,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,237055,Jesper Karlström,CM-R,1,90,0,0,2,1,1,0,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,360207,Juan David Arizala,LM,1,90,0,0,1,0,2,1,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,221436,Mërgim Vojvoda,RM,1,34,0,1,1,0,0,0,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,233654,Keinan Davis,F,1,53,0,1,2,1,2,0,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,263508,Bayo Youssouf,CF-L,1,90,2,0,3,2,0,1,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,362376,Unai Gómez,CF-R,1,72,0,0,2,2,2,1,0,0,0,0,1,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,193919,Hassane Kamara,SUB,0,18,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,377170,Idrissa Gueye,SUB,0,30,0,0,2,0,0,0,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,242601,Enzo Ebosse,SUB,0,5,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,306579,Oier Zarraga,SUB,0,18,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Udinese,H,342837,James Abankwah,SUB,0,45,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,184737,Lorenzo Montipò,G,1,90,0,0,0,0,0,0,0,0,0,6,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,286128,Armel Bella-Kotchap,CD,1,90,0,0,0,0,0,2,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,328300,Redouane Halhal,CD-L,1,90,0,0,0,0,1,1,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,414161,Ale Gomes,CD-R,1,72,0,0,0,0,1,2,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,275227,Thorir Johann Helgason,CM-L,1,72,0,0,0,0,3,0,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,275015,Simon Sohm,CM-R,1,90,0,0,1,1,0,2,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,366972,Matteo Dagasso,AM,1,83,0,0,1,0,1,1,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,345713,Richie Sagrado,LM,1,90,1,0,1,1,0,2,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,275983,Thierry Correia,RM,1,90,0,0,1,0,1,3,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,342763,Albion Rrahmani,CF-L,1,74,0,0,2,0,0,2,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,259357,Lion Lauberbach,CF-R,1,82,0,0,3,2,0,1,0,0,0,0,2,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,405754,Kornel Lisman,SUB,0,16,0,0,0,0,1,1,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,297233,Simone Panada,SUB,0,7,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,181192,Ridgeciano Haps,SUB,0,18,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,361838,Lamine Dabo,SUB,0,18,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-09-02,Udinese,Venezia,Venezia,A,288472,Akor Adams,SUB,0,8,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,388385,Mattia Fortin,G,1,90,0,0,0,0,0,0,0,0,0,6,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,177870,Federico Barba,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,199989,Giangiacomo Magnani,CD-R,1,61,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,223645,Nahuel Estévez,DM,1,90,0,0,1,1,4,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,355860,Andrea Bozzolan,LB,1,90,0,0,0,0,0,1,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,307957,Tommaso Cassandro,RB,1,90,0,0,0,0,1,1,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,265922,Claudio Gomes,CM-L,1,9,0,1,1,1,0,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,207843,Antonio Palumbo,CM-R,1,51,1,0,2,1,0,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,388801,Dominic Vavassori,LM,1,90,0,1,2,2,2,3,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,255247,Gabriel Strefezza,RM,1,9,1,0,2,1,1,2,0,0,0,0,0,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,323143,Alessandro Gabrielloni,F,1,59,0,0,0,0,1,2,1,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,252291,Dennis Johnsen,SUB,0,45,1,1,1,1,0,1,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,278523,Jacopo Segre,SUB,0,17,0,1,0,0,0,0,0,0,0,0,0,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,175176,Joel Pohjanpalo,SUB,0,29,2,0,2,2,0,0,0,0,0,0,0,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,317674,Patryk Peda,SUB,0,29,0,0,0,0,0,2,0,0,0,0,0,0
+1,2026-09-03,Palermo,Mantova,Palermo,H,198980,Hernani,SUB,0,29,0,0,2,0,0,1,0,0,0,0,0,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,138836,Francesco Bardi,G,1,90,0,0,0,0,0,0,0,0,0,4,5,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,282649,Stefano Cella,CD,1,90,0,0,1,1,1,1,0,0,0,0,5,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,387007,Alessio Castellini,CD-L,1,90,0,0,1,1,1,1,0,0,0,0,5,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,363070,Tommaso Del Lungo,CD-R,1,77,0,0,2,1,1,0,0,0,0,0,3,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,362896,Lorenzo Ignacchiti,CM-L,1,90,0,0,1,1,0,0,0,0,0,0,5,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,285718,Simone Trimboli,CM-R,1,14,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,379808,Fahem Benaissa-Yahia,LM,1,90,0,0,0,0,3,1,0,0,0,0,5,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,3105904,Ismael Cajazzo,RM,1,45,0,0,0,0,2,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,192461,Ettore Gliozzi,F,1,60,0,0,3,1,0,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,322795,Rares Ilie,CF-L,1,90,0,1,1,0,2,2,1,0,0,0,5,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,377848,Federico Chinetti,CF-R,1,45,0,0,1,0,0,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,322245,Vanja Vlahovic,SUB,0,30,0,0,0,0,2,0,0,0,0,0,3,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,323137,Francesco Ruocco,SUB,0,45,1,0,1,1,2,0,1,0,0,0,3,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,367744,Jonathan Silva,SUB,0,45,0,0,0,0,0,0,0,0,0,0,3,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,364410,Bodin Tomasevic,SUB,0,13,0,0,1,1,0,0,0,0,0,0,2,0
+1,2026-09-03,Palermo,Mantova,Mantova,A,365697,Rachid Kouda,SUB,0,76,1,0,1,1,0,3,0,0,0,0,4,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,224187,Boris Radunovic,G,1,90,0,0,0,0,0,1,0,0,0,3,2,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,361506,Juan Rodríguez,CD-L,1,90,0,0,3,1,0,3,0,0,0,0,2,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,346596,Raphael Kofler,CD-R,1,90,0,0,1,1,0,1,0,0,0,0,2,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,303910,Giuseppe Aurelio,LB,1,45,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,307860,Riccardo Ciervo,RB,1,90,0,0,1,0,0,1,0,0,0,0,2,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,333938,Jacopo Fazzini,AM,1,63,0,0,3,0,1,3,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,202332,Harry Winks,LM,1,84,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,407930,Joseph Liteta,RM,1,45,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,418819,Paul Mendy,F,1,90,1,0,1,1,1,0,0,0,0,0,2,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,324705,Alieu Fadera,AM-L,1,90,0,1,0,0,2,4,0,0,0,0,2,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,285937,Mattia Felici,AM-R,1,63,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,6729,Alessandro Romano,SUB,0,45,0,0,1,1,2,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,322913,Adam Obert,SUB,0,45,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,290545,Daniel Maldini,SUB,0,27,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,272745,Michel Adopo,SUB,0,27,0,0,1,0,1,0,1,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Cagliari,H,186437,Alessandro Deiola,SUB,0,6,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,186232,Simone Perilli,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,331416,Andrias Edmundsson,CD-L,1,90,0,0,1,1,0,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,288912,Seid Korac,CD-R,1,90,0,0,0,0,2,1,1,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,389432,Davide De Battisti,LB,1,68,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,374070,Nicolò Calabrese,RB,1,90,0,0,0,0,2,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,268961,Abdou Harroui,AM,1,23,1,0,2,2,1,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,218082,Grigoris Kastanos,LM,1,58,0,0,2,0,2,0,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,256106,Nunzio Lella,RM,1,64,0,0,1,1,1,1,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,341445,Kacper Sezonienko,F,1,90,0,0,1,0,2,1,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,303752,Amin Sarr,AM-L,1,45,0,0,1,0,1,0,0,0,0,0,0,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,330211,Dailon Livramento,AM-R,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,307969,Edoardo Iannoni,SUB,0,32,0,0,0,0,1,2,1,0,0,0,0,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,259820,Antoine Bernede,SUB,0,32,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,408181,Andréa Leborgne,SUB,0,26,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,275943,Gabriele Zappa,SUB,0,22,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-09-03,Cagliari,Hellas Verona,Hellas Verona,A,271140,Samuele Mulattieri,SUB,0,45,1,0,1,1,2,0,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,341773,Franz Stolz,G,1,90,0,0,0,0,0,0,0,0,0,2,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,350205,Sebastian Otoa,CD,1,80,0,0,1,0,1,1,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,386505,David Puczka,CD-L,1,90,0,1,0,0,0,1,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,364761,Alessandro Marcandalli,CD-R,1,90,0,0,2,0,4,1,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,358445,Alexsandro Amorim,CM-L,1,90,0,0,2,1,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,418840,Samuel Wiafe,CM-R,1,90,0,0,4,1,2,1,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,306935,Mario Mitaj,LM,1,61,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,279786,Cody Drameh,RM,1,61,0,0,1,1,1,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,403234,Vitinha,F,1,90,0,0,4,0,1,1,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,406191,Ethan Meichtry,CF-L,1,81,0,0,2,0,1,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,309518,Tommaso Baldanzi,CF-R,1,68,0,0,4,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,261054,Junior Messias,SUB,0,22,0,0,2,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,297220,Lorenzo Colombo,SUB,0,29,0,0,2,1,0,1,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,130036,Stephan El Shaarawy,SUB,0,29,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,257058,Hamed Traoré,SUB,0,9,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Genoa,H,259975,Johan Vásquez,SUB,0,10,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,245632,Alessandro Plizzari,G,1,90,0,0,0,0,0,1,0,0,0,5,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,357410,Andrea Giorgini,CD,1,45,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,353091,Davide Veroli,CD-L,1,82,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,416520,Mattia Pellini,CD-R,1,73,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,388707,Dhirar Brik,CM-L,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,277452,Fabian Tait,CM-R,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,210066,Simone Davi,LM,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,386301,Federico Davi,RM,1,90,0,0,1,1,0,0,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,365226,Kenny Mixtur,F,1,73,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,387439,Lorenzo Anghelè,CF-L,1,61,0,0,1,0,1,4,0,0,0,0,0,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,325051,Rares Burnete,CF-R,1,90,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,366342,Giacomo Stabile,SUB,0,45,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,307970,Bjarki Steinn Bjarkason,SUB,0,8,0,0,1,1,0,0,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,340139,Okoro Obinna,SUB,0,17,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,189796,Salvatore Molina,SUB,0,17,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-09-15,Genoa,Sudtirol,Sudtirol,A,365837,Kevin Zeroli,SUB,0,29,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,108482,David de Gea,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,255650,Marin Pongracic,CD-L,1,90,0,0,1,0,3,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,310216,Radu Dragusin,CD-R,1,45,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,401558,Víctor Valdepeñas,LB,1,55,0,0,0,0,2,2,1,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,139008,Joao Victor,RB,1,90,0,0,1,0,1,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,386989,Christ Inao Oulaï,CM,1,90,0,0,0,0,2,2,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,276237,Marco Brescianini,LM,1,60,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,360061,Cher Ndour,RM,1,90,0,0,1,0,2,1,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,312757,Mateo Pellegrino,F,1,40,1,0,4,3,0,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,297784,Wilfried Gnonto,LF,1,90,1,0,1,1,3,1,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,376473,Franco Mastantuono,RF,1,6,0,0,2,1,2,3,1,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,364156,Viery,SUB,0,45,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,289511,Beto,SUB,0,7,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,367743,Alieu Njie,SUB,0,30,0,1,1,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,367861,Álex Jiménez,SUB,0,18,0,1,0,0,0,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Fiorentina,H,262591,Pedro Gonçalves,SUB,0,30,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,181784,Simone Scuffet,G,1,90,0,0,0,0,0,0,0,0,0,4,3,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,144600,Antonio Caracciolo,CD,1,90,0,0,0,0,0,0,0,0,0,0,3,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,267942,Simone Canestrelli,CD-L,1,90,0,0,0,0,3,2,1,0,0,0,3,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,387353,Andrea Primasso,CD-R,1,64,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,320555,Felipe Loyola,CM-L,1,90,0,0,1,0,1,1,1,0,0,0,3,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,324253,Gabriele Piccinini,CM-R,1,90,0,0,1,0,0,2,0,0,0,0,3,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,256212,Mehdi Léris,LM,1,75,0,0,1,0,0,1,0,0,0,0,2,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,277459,Simone Zanon,RM,1,59,0,0,0,0,2,2,0,0,0,0,1,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,346590,Filippo Pittarello,F,1,59,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,357855,Emanuele Rao,CF-L,1,59,0,0,2,0,1,2,0,0,0,0,1,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,356226,Ichem Ferrah,CF-R,1,90,0,0,0,0,2,2,0,0,0,0,3,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,207874,Stefano Moreo,SUB,0,31,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,324765,Samuele Angori,SUB,0,31,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,181098,Andrea Petagna,SUB,0,31,0,0,0,0,0,3,0,0,0,0,2,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,390613,Daniel Denoon,SUB,0,15,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-09-15,Fiorentina,Pisa,Pisa,A,154425,Francesco Coppola,SUB,0,26,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,181836,Ivan Provedel,G,1,90,0,0,0,0,0,0,0,0,0,3,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,157974,John Stones,CD,1,90,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,266660,Yann Bisseck,CD-L,1,90,0,0,1,0,1,2,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,215378,Benjamin Pavard,CD-R,1,90,1,0,2,1,2,1,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,177782,Piotr Zielinski,CM-L,1,70,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,147625,Henrikh Mkhitaryan,CM-R,1,90,0,1,1,0,1,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,240109,Aleksandar Stankovic,AM,1,78,0,0,2,0,1,2,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,319167,Andy Diouf,LM,1,70,0,0,0,0,2,1,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,267711,Djed Spence,RM,1,90,0,0,2,0,0,4,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,219713,Lautaro Martínez,CF-L,1,70,0,0,2,0,2,1,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,362674,Pio Esposito,CF-R,1,90,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,286369,Luis Henrique,SUB,0,20,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,190257,Curtis Jones,SUB,0,20,0,0,1,1,1,1,1,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,341494,Petar Sucic,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Internazionale,H,217331,Marcus Thuram,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,341773,Franz Stolz,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,259975,Johan Vásquez,CD-L,1,90,0,0,1,0,3,0,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,364761,Alessandro Marcandalli,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,389431,Lorenzo Venturino,LB,1,59,0,0,0,0,2,0,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,212476,Kingsley Ehizibue,RB,1,90,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,222446,Djibril Sow,CM-L,1,71,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,270884,Morten Frendrup,CM-R,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,130036,Stephan El Shaarawy,LM,1,70,0,0,3,0,0,1,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,324256,Mikael Ellertsson,RM,1,59,0,0,0,0,1,3,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,275444,Milutin Osmajic,CF-L,1,90,0,0,2,0,0,1,0,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,403234,Vitinha,CF-R,1,62,0,0,2,1,5,1,1,0,0,0,1,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,261054,Junior Messias,SUB,0,20,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,386505,David Puczka,SUB,0,31,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,257058,Hamed Traoré,SUB,0,19,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,406191,Ethan Meichtry,SUB,0,31,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-12-01,Internazionale,Genoa,Genoa,A,329489,Elias Havel,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Como,H,108662,Robert Sánchez,G,1,90,0,0,0,0,0,0,0,0,0,3,2,0
+1,2026-12-02,Como,Cremonese,Como,H,175887,Marc-Oliver Kempf,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,252372,Alberto Dossena,CD-R,1,90,0,0,0,0,0,2,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,317233,Kaiki,LB,1,90,0,0,3,1,1,2,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,323273,Ivan Smolcic,RB,1,90,0,0,1,0,0,0,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,387723,Mattia Liberali,AM,1,90,0,0,6,0,0,1,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,276822,Samuele Ricci,LM,1,69,0,0,2,0,1,1,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Como,H,380970,Adrian Lahdo,RM,1,83,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-12-02,Como,Cremonese,Como,H,364742,Assane Diao,F,1,69,0,0,2,1,2,2,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Como,H,265912,Maxence Caqueret,AM-L,1,68,0,0,1,0,1,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Como,H,337858,Jayden Addai,AM-R,1,68,0,0,1,0,1,3,1,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Como,H,291285,Lucas Da Cunha,SUB,0,21,0,0,1,0,0,0,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,262071,Tasos Douvikas,SUB,0,21,0,0,2,0,0,0,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,337970,Nico Paz,SUB,0,22,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Como,H,380318,Jacobo Ramón,SUB,0,7,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-12-02,Como,Cremonese,Como,H,309241,Máximo Perrone,SUB,0,21,0,0,1,1,0,0,0,0,0,0,2,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,340138,Federico Agazzi,G,1,90,0,0,0,0,0,1,0,0,0,3,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,384367,Fellipe Jack,CD-L,1,90,1,0,1,1,1,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,324225,Federico Baschirotto,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,369882,Yuri Rocchetti,LB,1,45,0,0,0,0,2,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,297783,Tommaso Barbieri,RB,1,90,0,0,0,0,2,2,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,421697,Simone Lottici Tessadri,AM,1,90,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,215682,Simone Pontisso,LM,1,45,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,388553,Dachi Lordkipanidze,RM,1,24,0,0,0,0,1,0,1,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,154423,Manuel De Luca,F,1,90,0,0,1,1,3,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,3144056,Gabriel Herzuah,AM-L,1,84,0,0,2,0,1,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,412139,Adrian Lickunas,AM-R,1,63,0,0,1,0,1,2,1,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,386272,David Stuckler,SUB,0,45,0,1,3,2,2,1,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,207884,Fabio Gerli,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,163990,Matteo Bianchetti,SUB,0,45,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,340706,Marco Nasti,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-02,Como,Cremonese,Cremonese,A,323983,Tommaso Berti,SUB,0,45,1,0,2,1,0,0,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,204082,Guglielmo Vicario,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,227697,Jhon Lucumí,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,323147,Federico Gatti,CD-R,1,90,0,0,0,0,0,2,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,24412,Juan Cabal,LB,1,21,0,0,0,0,2,0,0,0,1,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,290129,Pierre Kalulu,RB,1,90,0,0,1,0,3,0,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,258968,Teun Koopmeiners,CM-L,1,90,0,0,1,0,0,2,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,320074,Douglas Luiz,CM-R,1,11,1,0,2,2,0,0,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,206153,Jérémie Boga,LM,1,11,0,1,0,0,0,0,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,256715,Weston McKennie,RM,1,90,0,0,1,0,1,0,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,388606,Jeff Ekhator,CF-L,1,45,0,0,0,0,2,1,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,252971,Randal Kolo Muani,CF-R,1,43,1,0,2,2,1,2,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,391034,Kerim Alajbegovic,SUB,0,18,0,0,2,0,0,1,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,308029,Andrea Cambiaso,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,179359,Arkadiusz Milik,SUB,0,2,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,260300,Edon Zhegrova,SUB,0,45,0,0,3,1,1,2,1,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Juventus,H,271873,Zeki Çelik,SUB,0,30,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,261399,Stefano Turati,G,1,38,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,291729,Cas Odenthal,CD,1,90,0,0,2,1,3,0,1,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,287677,Fali Candé,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,292199,Ignace van der Brempt,CD-R,1,90,0,0,0,0,2,2,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,347408,Luca Lipani,CM-L,1,80,0,0,1,0,0,1,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,347018,Sulemana,CM-R,1,59,0,0,1,0,1,0,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,304217,Rafael Obrador,LM,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,412248,Simone Cinquegrano,RM,1,90,0,0,1,0,0,1,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,283375,Kieron Bowie,F,1,59,0,0,4,2,3,0,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,331231,Benjamín Domínguez,CF-L,1,80,0,0,3,0,0,3,0,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,286929,Sebastiano Esposito,CF-R,1,90,0,0,3,0,3,1,1,0,0,0,2,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,384170,Darryl Bakola,SUB,0,31,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,233088,Nicholas Pierini,SUB,0,10,0,0,0,0,0,1,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,288788,Andrea Ghion,SUB,0,10,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,259838,Arijanet Muric,SUB,0,52,0,0,0,0,0,0,0,0,0,3,1,0
+1,2026-12-03,Juventus,Sassuolo,Sassuolo,A,303980,Laurs Skjellerup,SUB,0,31,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,179358,Lukasz Skorupski,G,1,90,0,0,0,0,0,0,0,0,0,5,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,250707,Nicoló Casale,CD,1,90,0,0,0,0,2,2,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,304222,Arthur Theate,CD-L,1,76,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,272867,Torbjørn Heggem,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,276654,Tommaso Pobega,CM-L,1,90,0,0,2,0,2,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,228333,Nikola Moro,CM-R,1,76,0,0,1,0,2,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,91873,Matteo Darmian,LM,1,90,0,0,0,0,1,1,1,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,291560,Nadir Zortea,RM,1,90,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,285438,Roberto Piccoli,F,1,40,0,0,1,0,3,2,1,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,355997,Samuel Mbangula,CF-L,1,90,1,0,2,2,0,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,180956,Federico Bernardeschi,CF-R,1,35,0,1,2,0,0,3,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,234426,Riccardo Orsolini,SUB,0,26,0,0,1,0,2,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,287790,Nicolò Cambiaghi,SUB,0,14,0,0,2,2,1,0,1,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,238407,Jens Odgaard,SUB,0,20,0,0,2,0,0,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,226211,Artem Dovbyk,SUB,0,6,0,0,1,1,0,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Bologna,H,320947,Oussama El Azzouzi,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,388385,Mattia Fortin,G,1,90,0,0,0,0,0,0,0,0,0,5,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,177870,Federico Barba,CD,1,66,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,192535,Pietro Ceccaroni,CD-L,1,90,0,0,0,0,3,0,1,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,317674,Patryk Peda,CD-R,1,90,0,0,2,1,2,0,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,265922,Claudio Gomes,CM-L,1,62,0,1,0,0,0,4,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,278523,Jacopo Segre,CM-R,1,90,0,0,2,2,2,0,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,355860,Andrea Bozzolan,LM,1,66,0,0,0,0,0,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,307957,Tommaso Cassandro,RM,1,90,0,0,2,0,1,1,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,323143,Alessandro Gabrielloni,F,1,62,1,0,2,1,2,4,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,201366,Emmanuel Gyasi,CF-L,1,90,0,0,1,0,2,0,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,198980,Hernani,CF-R,1,71,0,0,1,0,1,0,0,0,0,0,1,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,199989,Giangiacomo Magnani,SUB,0,9,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,388801,Dominic Vavassori,SUB,0,24,0,0,1,1,0,1,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,175176,Joel Pohjanpalo,SUB,0,9,0,0,1,0,0,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,273255,Filippo Ranocchia,SUB,0,19,0,0,2,1,0,0,0,0,0,0,0,0
+1,2026-12-15,Bologna,Palermo,Palermo,A,260197,Tommaso Augello,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,219531,Vanja Milinkovic-Savic,G,1,90,0,0,0,0,0,0,0,0,0,5,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,297360,Rafa Marín,CD,1,90,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,282585,Benoît Badiashile,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,367690,Luca Marianucci,CD-R,1,45,0,0,1,1,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,188412,Stanislav Lobotka,CM-L,1,90,0,0,0,0,2,1,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,215721,Frank Anguissa,CM-R,1,81,0,0,0,0,1,1,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,148974,Leonardo Spinazzola,LM,1,58,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,155904,Giovanni Di Lorenzo,RM,1,90,0,0,1,0,0,1,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,282564,Lorenzo Lucca,F,1,45,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,319697,Alisson Santos,CF-L,1,90,0,0,7,3,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,339953,Giovane,CF-R,1,44,0,0,1,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,346622,Costantino Favasuli,SUB,0,32,1,0,2,1,0,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,188306,Matteo Politano,SUB,0,46,0,0,2,1,1,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,274217,Billy Gilmour,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,255850,Scott McTominay,SUB,0,45,0,0,3,0,1,1,0,1,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Napoli,H,309273,Rasmus Højlund,SUB,0,45,0,0,3,1,0,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,108482,David de Gea,G,1,90,0,0,0,0,0,0,0,0,0,6,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,364156,Viery,CD-L,1,90,0,0,0,0,0,1,0,1,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,310216,Radu Dragusin,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,367861,Álex Jiménez,LB,1,90,0,0,5,1,0,2,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,168453,Dodô,RB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,276254,Nicolò Fagioli,CM,1,76,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,356213,Arthur Atta,LM,1,64,0,0,1,0,1,1,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,276237,Marco Brescianini,RM,1,90,0,0,2,1,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,289511,Beto,F,1,24,0,1,3,2,0,0,1,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,367743,Alieu Njie,LF,1,24,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,297784,Wilfried Gnonto,RF,1,90,0,0,4,1,2,1,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,360061,Cher Ndour,SUB,0,26,0,0,0,0,1,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,139008,Joao Victor,SUB,0,45,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,312757,Mateo Pellegrino,SUB,0,14,0,0,2,0,0,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,386989,Christ Inao Oulaï,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-12-16,Napoli,Fiorentina,Fiorentina,A,262591,Pedro Gonçalves,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0

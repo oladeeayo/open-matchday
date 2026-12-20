@@ -16,14 +16,14 @@ after changing the registry (do not hand-edit).
 | `UEFA_1_europa-league` | UEFA Europa League | UEFA | fixturedownload + ESPN + Soccerway | ✅ | full season |
 | `UEFA_1_conference-league` | UEFA Conference League | UEFA | fixturedownload + ESPN + Soccerway | ✅ | full season |
 | `ENG_CUP_efl-cup` | EFL Cup (Carabao Cup) | England | ESPN | ❌ | current round |
-| `ENG_CUP_fa-cup` | FA Cup | England | Soccerway | ❌ | schedule page |
+| `ENG_CUP_fa-cup` | FA Cup | England | ESPN + Soccerway | ❌ | current round |
 | `ESP_CUP_copa-del-rey` | Copa del Rey | Spain | ESPN + Soccerway | ❌ | current round |
 | `ITA_CUP_coppa-italia` | Coppa Italia | Italy | ESPN + Soccerway | ❌ | current round |
 | `GER_CUP_dfb-pokal` | DFB-Pokal | Germany | ESPN + Soccerway | ❌ | current round |
 | `NED_CUP_knvb-beker` | KNVB Beker | Netherlands | ESPN + Soccerway | ❌ | current round |
 | `POR_CUP_taca-de-portugal` | Taça de Portugal | Portugal | Soccerway | ❌ | schedule page |
-| `SCO_CUP_scottish-cup` | Scottish Cup | Scotland | Soccerway | ❌ | schedule page |
-| `SCO_CUP_league-cup` | Scottish League Cup | Scotland | Soccerway | ❌ | schedule page |
+| `SCO_CUP_scottish-cup` | Scottish Cup | Scotland | ESPN + Soccerway | ❌ | current round |
+| `SCO_CUP_league-cup` | Scottish League Cup | Scotland | ESPN + Soccerway | ❌ | current round |
 | `AUT_CUP_ofb-cup` | OFB Cup | Austria | Soccerway | ❌ | schedule page |
 | `SUI_CUP_swiss-cup` | Swiss Cup | Switzerland | Soccerway | ❌ | schedule page |
 | `FRA_CUP_coupe-de-france` | Coupe de France | France | Soccerway | ❌ | schedule page |
@@ -46,20 +46,20 @@ after changing the registry (do not hand-edit).
 | `BEL_1_pro-league` | Belgian Pro League | Belgium | ESPN + fd.co.uk | ❌ | current round |
 | `TUR_1_super-lig` | Süper Lig | Turkey | fixturedownload + ESPN + fd.co.uk | ❌ | full season |
 | `GRE_1_super-league` | Super League Greece | Greece | ESPN + fd.co.uk | ❌ | current round |
-| `SUI_1_super-league` | Swiss Super League | Switzerland | Soccerway | ❌ | schedule page |
-| `AUT_1_bundesliga` | Austrian Bundesliga | Austria | Soccerway | ❌ | schedule page |
-| `DEN_1_superliga` | Danish Superliga | Denmark | Soccerway | ❌ | schedule page |
-| `SWE_1_allsvenskan` | Allsvenskan | Sweden | Soccerway | ❌ | schedule page |
-| `NOR_1_eliteserien` | Eliteserien | Norway | Soccerway | ❌ | schedule page |
-| `ROU_1_liga-1` | Liga I | Romania | Soccerway | ❌ | schedule page |
-| `RUS_1_premier-liga` | Russian Premier Liga | Russia | Soccerway | ❌ | schedule page |
+| `SUI_1_super-league` | Swiss Super League | Switzerland | ESPN + Soccerway | ❌ | current round |
+| `AUT_1_bundesliga` | Austrian Bundesliga | Austria | ESPN + Soccerway | ❌ | current round |
+| `DEN_1_superliga` | Danish Superliga | Denmark | ESPN + Soccerway | ❌ | current round |
+| `SWE_1_allsvenskan` | Allsvenskan | Sweden | ESPN + Soccerway | ❌ | current round |
+| `NOR_1_eliteserien` | Eliteserien | Norway | ESPN + Soccerway | ❌ | current round |
+| `ROU_1_liga-1` | Liga I | Romania | ESPN + Soccerway | ❌ | current round |
+| `RUS_1_premier-liga` | Russian Premier Liga | Russia | ESPN + Soccerway | ❌ | current round |
 | `IRE_2_first-division` | League of Ireland First Division | Ireland | Soccerway | ❌ | schedule page |
 | `IRE_3_national-league` | League of Ireland National League | Ireland | Soccerway | ❌ | schedule page |
 | `POL_1_ekstraklasa` | Ekstraklasa | Poland | Soccerway | ❌ | schedule page |
 | `POL_2_division-1` | I Liga | Poland | Soccerway | ❌ | schedule page |
 | `POL_3_division-2` | II Liga | Poland | Soccerway | ❌ | schedule page |
 | `BEL_U21_pro-league` | Pro League U21 | Belgium | Soccerway | ❌ | schedule page |
-| `WAL_1_cymru-premier` | Cymru Premier | Wales | Soccerway | ❌ | schedule page |
+| `WAL_1_cymru-premier` | Cymru Premier | Wales | ESPN + Soccerway | ❌ | current round |
 | `WAL_2_cymru-north` | Cymru North | Wales | Soccerway | ❌ | schedule page |
 | `WAL_3_cymru-south` | Cymru South | Wales | Soccerway | ❌ | schedule page |
 | `CRO_1_hnl` | HNL | Croatia | Soccerway | ❌ | schedule page |
@@ -139,7 +139,7 @@ after changing the registry (do not hand-edit).
 | `GRE_3_gamma-ethniki-group-10` | Gamma Ethniki Group 10 | Greece | Soccerway | ❌ | schedule page |
 | `NGA_1_npfl` | Nigeria Premier League | Nigeria | Soccerway | ❌ | schedule page |
 | `GHA_1_premier-league` | Ghana Premier League | Ghana | Soccerway | ❌ | schedule page |
-| `PER_1_liga-1` | Liga 1 | Peru | Soccerway | ❌ | schedule page |
+| `PER_1_liga-1` | Liga 1 | Peru | ESPN + Soccerway | ❌ | current round |
 | `UAE_1_uae-league` | UAE Pro League | United Arab Emirates | Soccerway | ❌ | schedule page |
 | `IRQ_1_stars-league` | Iraq Stars League | Iraq | Soccerway | ❌ | schedule page |
 | `JOR_1_premier-league` | Jordan Premier League | Jordan | Soccerway | ❌ | schedule page |
@@ -149,11 +149,11 @@ after changing the registry (do not hand-edit).
 | `BIH_1_wwin-liga` | WWin Liga BiH | Bosnia and Herzegovina | Soccerway | ❌ | schedule page |
 | `CRC_1_primera-division` | Primera División | Costa Rica | Soccerway | ❌ | schedule page |
 | `JAM_1_premier-league` | Jamaica Premier League | Jamaica | Soccerway | ❌ | schedule page |
-| `ECU_1_liga-pro` | LigaPro Serie A | Ecuador | Soccerway | ❌ | schedule page |
+| `ECU_1_liga-pro` | LigaPro Serie A | Ecuador | ESPN + Soccerway | ❌ | current round |
 | `ALB_1_abissnet-superiore` | Abissnet Superiore | Albania | Soccerway | ❌ | schedule page |
 | `ITA_3_serie-c-group-c` | Serie C Group C | Italy | Soccerway | ❌ | schedule page |
 | `POR_3_liga-3` | Liga 3 | Portugal | Soccerway | ❌ | schedule page |
-| `UEFA_CUP_nations-league` | UEFA Nations League | UEFA | Soccerway | ❌ | schedule page |
+| `UEFA_CUP_nations-league` | UEFA Nations League | UEFA | ESPN + Soccerway | ❌ | current round |
 
 ## Goal-minute availability
 

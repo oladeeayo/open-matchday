@@ -1,0 +1,613 @@
+gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
+1,2026-08-14,Wolverhampton Wanderers,Blackburn Rovers,18,1,0,Marshall Munetsi,H,Fernando López,Goal
+1,2026-08-14,Wolverhampton Wanderers,Blackburn Rovers,48,1,1,Andri Gudjohnsen,A,Oladapo Afolayan,Goal
+1,2026-08-14,Wolverhampton Wanderers,Blackburn Rovers,93,2,1,Raúl Jiménez,H,,Penalty - Scored
+1,2026-08-15,Bolton Wanderers,Preston North End,14,1,0,Sam Dalby,H,,Goal
+1,2026-08-15,Bolton Wanderers,Preston North End,25,2,0,Thierry Gale,H,John Mcatee,Goal
+1,2026-08-15,Bristol City,Millwall,41,0,1,Josh Coburn,A,,Goal
+1,2026-08-15,Charlton Athletic,Derby County,23,0,1,Sammie Szmodics,A,Carlton Morris,Goal
+1,2026-08-15,Charlton Athletic,Derby County,80,1,1,Tyreece Campbell,H,,Goal
+1,2026-08-15,Middlesbrough,Lincoln City,12,0,1,Adam Reach,A,Tendayi Darikwa,Goal
+1,2026-08-15,Middlesbrough,Lincoln City,62,1,1,Will Lankshear,H,,Goal
+1,2026-08-15,Middlesbrough,Lincoln City,91,2,1,Will Lankshear,H,Riley McGree,Goal
+1,2026-08-15,Norwich City,West Bromwich Albion,87,0,1,Jimmy Morgan,A,Max O'Leary,Goal
+1,2026-08-15,Portsmouth,Queens Park Rangers,15,1,0,Terry Devlin,H,Ebrima Adams,Goal
+1,2026-08-15,Portsmouth,Queens Park Rangers,33,1,1,Ilias Chair,A,Harvey Vale,Goal
+1,2026-08-15,Portsmouth,Queens Park Rangers,40,1,2,Koki Saito,A,Ilias Chair,Goal
+1,2026-08-15,Portsmouth,Queens Park Rangers,47,1,3,Ilias Chair,A,Amadou Salif Mbengue,Goal
+1,2026-08-15,Stoke City,Swansea City,10,1,0,Eric Bocat,H,Tomás Rigo,Goal
+1,2026-08-15,Stoke City,Swansea City,22,1,1,Joseph Opoku,A,Zan Vipotnik,Goal
+1,2026-08-15,Stoke City,Swansea City,66,1,2,Adam Idah,A,Josh Tymon,Goal
+1,2026-08-16,Watford,Southampton,12,1,0,Iker Bravo,H,,Goal
+1,2026-08-16,Watford,Southampton,29,2,0,Amin Nabizada,H,,Goal
+1,2026-08-16,Watford,Southampton,56,2,1,Cyle Larin,A,Cameron Bragg,Goal
+1,2026-08-16,Burnley,West Ham United,72,0,1,Manor Solomon,A,,Goal
+1,2026-08-16,Burnley,West Ham United,83,1,1,Zian Flemming,H,,Penalty - Scored
+1,2026-08-16,Burnley,West Ham United,92,2,1,Zian Flemming,H,Max Alleyne,Goal
+1,2026-08-17,Cardiff City,Wrexham,3,0,1,Kieffer Moore,A,Danny Imray,Goal
+2,2026-08-22,Birmingham City,Bristol City,33,0,1,Scott Twine,A,,Goal
+2,2026-08-22,Birmingham City,Bristol City,42,1,1,Sam Tickle,H,,Own Goal
+2,2026-08-22,Birmingham City,Bristol City,85,1,2,Dominic Ballard,A,Rio Cardines,Goal
+2,2026-08-22,Birmingham City,Bristol City,95,2,2,Demarai Gray,H,,Penalty - Scored
+2,2026-08-22,Lincoln City,Portsmouth,7,0,1,Ryan Kavuma-Mcqueen,A,Abu Kamara,Goal
+2,2026-08-22,Lincoln City,Portsmouth,32,1,1,Recco Hackett-Fairchild,H,,Penalty - Scored
+2,2026-08-22,Lincoln City,Portsmouth,69,1,2,Ebrima Adams,A,,Goal
+2,2026-08-22,Millwall,Norwich City,18,1,0,Taïryk Arconte,H,,Goal
+2,2026-08-22,Millwall,Norwich City,58,2,0,Taïryk Arconte,H,Jake Cooper,Goal
+2,2026-08-22,Millwall,Norwich City,84,3,0,Luke Cundle,H,Camiel Neghli,Goal
+2,2026-08-22,Blackburn Rovers,Middlesbrough,12,0,1,Jeremy Sarmiento,A,Morgan Whittaker,Goal
+2,2026-08-22,Derby County,Cardiff City,19,0,1,Cian Ashford,A,Ronan Kpakio,Goal
+2,2026-08-22,Derby County,Cardiff City,26,1,1,Carlton Morris,H,Bobby Clark,Goal
+2,2026-08-22,Derby County,Cardiff City,39,1,2,Yousef Salech,A,Rubin Colwill,Goal
+2,2026-08-22,Derby County,Cardiff City,49,2,2,Bobby Clark,H,,Goal
+2,2026-08-22,Preston North End,Wolverhampton Wanderers,8,0,1,Fernando López,A,André,Goal
+2,2026-08-22,Preston North End,Wolverhampton Wanderers,71,0,2,Adam Armstrong,A,Raúl Jiménez,Goal
+2,2026-08-22,Preston North End,Wolverhampton Wanderers,82,0,3,Fernando López,A,Tommy Doyle,Goal
+2,2026-08-22,Preston North End,Wolverhampton Wanderers,91,1,3,Jordan Thompson,H,Delano Burgzorg,Goal
+2,2026-08-22,Southampton,Stoke City,8,1,0,Cyle Larin,H,Flynn Downes,Goal
+2,2026-08-22,Southampton,Stoke City,26,1,1,Ethan Galbraith,A,Sam Gallagher,Goal
+2,2026-08-22,Southampton,Stoke City,89,2,1,Divin Mubama,H,Finn Azaz,Goal
+2,2026-08-22,Southampton,Stoke City,94,3,1,Ryan Manning,H,,Penalty - Scored
+2,2026-08-22,West Ham United,Charlton Athletic,7,0,1,Lloyd Jones,A,Sonny Carey,Goal
+2,2026-08-22,West Ham United,Charlton Athletic,56,0,2,Tyreece Campbell,A,,Goal
+2,2026-08-22,Wrexham,Watford,22,1,0,Danny Imray,H,,Goal
+2,2026-08-23,West Bromwich Albion,Burnley,8,0,1,Callum Styles,A,,Own Goal
+2,2026-08-23,West Bromwich Albion,Burnley,18,1,1,Harry Whitwell,H,Jimmy Morgan,Goal
+2,2026-08-23,West Bromwich Albion,Burnley,46,2,1,Isaac Price,H,,Goal
+2,2026-08-23,West Bromwich Albion,Burnley,65,3,1,Isaac Price,H,,Penalty - Scored
+3,2026-08-28,Wrexham,Birmingham City,54,1,0,Callum Doyle,H,Lewis O'Brien,Goal
+3,2026-08-29,Derby County,Swansea City,2,0,1,Joseph Opoku,A,Eom Ji-Sung,Goal
+3,2026-08-29,Derby County,Swansea City,44,0,2,Eom Ji-Sung,A,,Goal
+3,2026-08-29,Derby County,Swansea City,91,0,3,Ronald,A,Stephen Eustáquio,Goal
+3,2026-08-29,Middlesbrough,West Bromwich Albion,73,1,0,Will Lankshear,H,,Goal
+3,2026-08-29,Middlesbrough,West Bromwich Albion,87,2,0,Alfie Jones,H,Luke Ayling,Goal
+3,2026-08-29,Wolverhampton Wanderers,Stoke City,2,0,1,Sam Gallagher,A,,Goal
+3,2026-08-29,Wolverhampton Wanderers,Stoke City,19,1,1,Rodrigo Gomes,H,,Goal
+3,2026-08-29,Wolverhampton Wanderers,Stoke City,22,2,1,Rodrigo Gomes,H,,Goal
+3,2026-08-29,Wolverhampton Wanderers,Stoke City,55,3,1,Raúl Jiménez,H,,Penalty - Scored
+3,2026-08-29,Wolverhampton Wanderers,Stoke City,84,4,1,Jordan James,H,Fernando López,Goal
+3,2026-08-29,Blackburn Rovers,Queens Park Rangers,49,1,0,Ryoya Morishita,H,Andri Gudjohnsen,Goal
+3,2026-08-29,Blackburn Rovers,Queens Park Rangers,51,1,1,Paul Smyth,A,Rumarn Burrell,Goal
+3,2026-08-29,Bristol City,Portsmouth,31,1,0,Lorent Tolaj,H,Jed Wallace,Goal
+3,2026-08-29,Bristol City,Portsmouth,95,1,1,Marko Milovanovic,A,,Penalty - Scored
+3,2026-08-29,Cardiff City,Sheffield United,2,1,0,Jack Moylan,H,Cian Ashford,Goal
+3,2026-08-29,Cardiff City,Sheffield United,4,1,1,Thomas Cannon,A,,Penalty - Scored
+3,2026-08-29,Cardiff City,Sheffield United,7,1,2,Callum O'Hare,A,Patrick Bamford,Goal
+3,2026-08-29,Cardiff City,Sheffield United,38,2,2,Cian Ashford,H,,Goal
+3,2026-08-29,Charlton Athletic,Preston North End,56,1,0,Karlan Grant,H,Millenic Alli,Goal
+3,2026-08-29,Norwich City,Burnley,2,1,0,Mohamed Toure,H,José Córdoba,Goal
+3,2026-08-29,Norwich City,Burnley,5,2,0,Andre Brooks,H,Anthony Musaba,Goal
+3,2026-08-29,Norwich City,Burnley,21,3,0,Mohamed Toure,H,,Goal
+3,2026-08-29,Norwich City,Burnley,27,3,1,Josh Laurent,A,Jacob Bruun Larsen,Goal
+3,2026-08-29,Norwich City,Burnley,67,4,1,Andre Brooks,H,Jack Stacey,Goal
+3,2026-08-29,Southampton,Millwall,15,0,1,Mark Sykes,A,,Goal
+3,2026-08-29,Southampton,Millwall,38,1,1,Finn Azaz,H,Léo Scienza,Goal
+3,2026-08-29,Southampton,Millwall,55,2,1,Léo Scienza,H,,Penalty - Scored
+3,2026-08-29,Southampton,Millwall,62,3,1,Cyle Larin,H,Finn Azaz,Goal
+3,2026-08-29,Southampton,Millwall,86,4,1,Tom Fellows,H,,Goal
+3,2026-08-29,Watford,West Ham United,19,1,0,Amin Nabizada,H,,Goal
+3,2026-08-29,Watford,West Ham United,27,1,1,Matthew Pollock,A,,Own Goal
+4,2026-09-01,Portsmouth,Derby County,16,0,1,Sammie Szmodics,A,Bobby Clark,Goal
+4,2026-09-01,Portsmouth,Derby County,62,0,2,Lars Jorgen Salvesen,A,Oscar Fraulo,Goal
+4,2026-09-01,Preston North End,Bristol City,4,0,1,Scott Twine,A,Lorent Tolaj,Goal
+4,2026-09-01,Preston North End,Bristol City,51,1,1,Caleb Wiley,H,,Goal
+4,2026-09-01,Preston North End,Bristol City,86,1,2,Dominic Ballard,A,,Goal
+4,2026-09-01,Sheffield United,Bolton Wanderers,1,0,1,Xavier Simons,A,,Goal
+4,2026-09-01,Sheffield United,Bolton Wanderers,68,1,1,Patrick Bamford,H,Sam McCallum,Goal
+4,2026-09-01,Sheffield United,Bolton Wanderers,93,2,1,Romelle Donovan,H,Kalvin Phillips,Goal
+4,2026-09-01,Swansea City,Watford,8,1,0,Eom Ji-Sung,H,Adam Idah,Goal
+4,2026-09-01,Swansea City,Watford,29,2,0,Adam Idah,H,Eom Ji-Sung,Goal
+4,2026-09-01,West Ham United,Wolverhampton Wanderers,33,1,0,Divine Mukasa,H,Arne Engels,Goal
+4,2026-09-01,West Ham United,Wolverhampton Wanderers,42,2,0,Jarrod Bowen,H,,Penalty - Scored
+4,2026-09-01,West Ham United,Wolverhampton Wanderers,44,2,1,Marshall Munetsi,A,,Goal
+4,2026-09-01,West Ham United,Wolverhampton Wanderers,53,3,1,Divine Mukasa,H,Jarrod Bowen,Goal
+4,2026-09-01,West Ham United,Wolverhampton Wanderers,64,4,1,Konstantinos Mavropanos,H,,Goal
+4,2026-09-01,West Ham United,Wolverhampton Wanderers,69,4,2,Konstantinos Mavropanos,A,,Own Goal
+4,2026-09-01,Stoke City,Norwich City,13,1,0,Ethan Galbraith,H,,Goal
+4,2026-09-02,Millwall,Wrexham,28,0,1,Zak Sturge,A,,Own Goal
+4,2026-09-02,Millwall,Wrexham,52,0,2,Kieffer Moore,A,Josh Windass,Goal
+4,2026-09-02,Millwall,Wrexham,69,0,3,Jacques Ekomie,A,Danny Imray,Goal
+4,2026-09-02,Queens Park Rangers,Cardiff City,36,1,0,Rumarn Burrell,H,,Goal
+4,2026-09-02,Queens Park Rangers,Cardiff City,53,2,0,Rumarn Burrell,H,Ronnie Edwards,Goal
+4,2026-09-02,Queens Park Rangers,Cardiff City,74,2,1,Perry Ng,A,Ollie Tanner,Goal
+4,2026-09-02,West Bromwich Albion,Charlton Athletic,59,1,0,Callum Styles,H,,Goal
+4,2026-09-02,West Bromwich Albion,Charlton Athletic,69,1,1,Tyreece Campbell,A,,Goal
+4,2026-09-02,Burnley,Middlesbrough,23,0,1,Aidan Morris,A,Sebastian Berhalter,Goal
+4,2026-09-02,Burnley,Middlesbrough,54,1,1,Ugo Raghouber,H,Zeki Amdouni,Goal
+5,2026-09-05,Lincoln City,Southampton,44,0,1,Welington,A,James Ward-Prowse,Goal
+5,2026-09-05,Preston North End,Blackburn Rovers,9,1,0,Callum Lang,H,Delano Burgzorg,Goal
+5,2026-09-05,Preston North End,Blackburn Rovers,51,1,1,Stanley Mills,A,,Own Goal
+5,2026-09-05,Stoke City,Charlton Athletic,15,1,0,Justin Devenny,H,,Penalty - Scored
+5,2026-09-05,Stoke City,Charlton Athletic,22,2,0,Ethan Galbraith,H,,Goal
+5,2026-09-05,Stoke City,Charlton Athletic,40,3,0,Justin Devenny,H,Eric Bocat,Goal
+5,2026-09-05,Burnley,Bristol City,56,1,0,Aaron Ramsey,H,Reo Hatate,Goal
+5,2026-09-05,Burnley,Bristol City,91,1,1,Yu Hirakawa,A,,Goal
+5,2026-09-05,Millwall,Bolton Wanderers,83,1,0,Lyndon Dykes,H,Zak Lovelace,Goal
+5,2026-09-05,Millwall,Bolton Wanderers,88,2,0,Lyndon Dykes,H,Zak Sturge,Goal
+5,2026-09-05,Millwall,Bolton Wanderers,92,3,0,Camiel Neghli,H,,Goal
+5,2026-09-05,Portsmouth,Cardiff City,52,1,0,Marko Milovanovic,H,Adrian Segecic,Goal
+5,2026-09-05,Queens Park Rangers,Middlesbrough,20,0,1,Will Lankshear,A,Callum Brittain,Goal
+5,2026-09-05,Sheffield United,Norwich City,8,0,1,Anthony Musaba,A,Pelle Mattsson,Goal
+5,2026-09-05,Sheffield United,Norwich City,23,1,1,Patrick Bamford,H,Tyrese Campbell,Goal
+5,2026-09-05,Sheffield United,Norwich City,44,1,2,Mohamed Toure,A,Anis Slimane,Goal
+5,2026-09-05,Sheffield United,Norwich City,62,1,3,Mathias Kvistgaarden,A,,Goal
+5,2026-09-05,West Bromwich Albion,Watford,36,1,0,Jimmy Morgan,H,Harry Whitwell,Goal
+5,2026-09-05,West Ham United,Derby County,6,1,0,Joël Piroe,H,Valentín Castellanos,Goal
+5,2026-09-05,West Ham United,Derby County,87,2,0,Edvin Austbø,H,,Goal
+5,2026-09-05,West Ham United,Derby County,95,3,0,Mohamadou Kanté,H,Edvin Austbø,Goal
+5,2026-09-06,Birmingham City,Wolverhampton Wanderers,3,0,1,Fernando López,A,Rodrigo Gomes,Goal
+5,2026-09-06,Birmingham City,Wolverhampton Wanderers,36,1,1,Jackson Tchatchoua,H,,Own Goal
+6,2026-09-08,Blackburn Rovers,Sheffield United,20,1,0,Kristi Montgomery,H,,Goal
+6,2026-09-08,Blackburn Rovers,Sheffield United,35,1,1,Thomas Cannon,A,Sydie Peck,Goal
+6,2026-09-08,Cardiff City,Stoke City,22,0,1,Ben Johnson,A,Róbert Bozeník,Goal
+6,2026-09-08,Southampton,Swansea City,9,1,0,Finn Azaz,H,Flynn Downes,Goal
+6,2026-09-08,Southampton,Swansea City,33,2,0,Cyle Larin,H,James Bree,Goal
+6,2026-09-08,Southampton,Swansea City,52,2,1,Zan Vipotnik,A,,Penalty - Scored
+6,2026-09-08,Southampton,Swansea City,78,3,1,Léo Scienza,H,Kuryu Matsuki,Goal
+6,2026-09-08,Watford,Preston North End,5,0,1,Callum Lang,A,,Goal
+6,2026-09-08,Watford,Preston North End,69,1,1,Edo Kayembe,H,,Goal
+6,2026-09-08,Wrexham,Burnley,26,0,1,Zeki Amdouni,A,Largie Ramazani,Goal
+6,2026-09-08,Bolton Wanderers,West Ham United,13,0,1,Jarrod Bowen,A,,Goal
+6,2026-09-08,Bolton Wanderers,West Ham United,18,1,1,Ethan Erhahon,H,,Goal
+6,2026-09-08,Bolton Wanderers,West Ham United,27,2,1,Ruben Rodrigues,H,,Penalty - Scored
+6,2026-09-08,Bolton Wanderers,West Ham United,77,2,2,Jarrod Bowen,A,Joël Veltman,Goal
+6,2026-09-09,Derby County,West Bromwich Albion,16,0,1,Aune Heggebo,A,Jimmy Morgan,Goal
+6,2026-09-09,Norwich City,Birmingham City,28,1,0,Oscar Schwartau,H,Mathias Kvistgaarden,Goal
+6,2026-09-09,Norwich City,Birmingham City,39,2,0,Pape Diallo,H,Andre Brooks,Goal
+6,2026-09-09,Norwich City,Birmingham City,64,2,1,Carlos Vicente,A,Liam Millar,Goal
+7,2026-09-11,West Ham United,Wrexham,28,1,0,Jarrod Bowen,H,Morato,Goal
+7,2026-09-11,West Ham United,Wrexham,37,2,0,Joël Piroe,H,Valentín Castellanos,Goal
+7,2026-09-11,West Ham United,Wrexham,63,3,0,Valentín Castellanos,H,Kyle Walker-Peters,Goal
+7,2026-09-11,West Ham United,Wrexham,76,4,0,Mohamadou Kanté,H,Manor Solomon,Goal
+7,2026-09-11,West Ham United,Wrexham,82,5,0,Manor Solomon,H,Kyle Walker-Peters,Goal
+7,2026-09-12,Derby County,Birmingham City,40,1,0,Bobby Clark,H,Sammie Szmodics,Goal
+7,2026-09-12,West Bromwich Albion,Queens Park Rangers,38,0,1,Chris Mepham,A,,Own Goal
+7,2026-09-12,West Bromwich Albion,Queens Park Rangers,41,1,1,Callum Styles,H,Felix Horn Myhre,Goal
+7,2026-09-12,Blackburn Rovers,Millwall,41,1,0,Oladapo Afolayan,H,Sam Morsy,Goal
+7,2026-09-12,Blackburn Rovers,Millwall,51,1,1,Lyndon Dykes,A,,Penalty - Scored
+7,2026-09-12,Blackburn Rovers,Millwall,58,2,1,Oladapo Afolayan,H,Tom Atcheson,Goal
+7,2026-09-12,Blackburn Rovers,Millwall,93,3,1,Andri Gudjohnsen,H,Jayden Fevrier,Goal
+7,2026-09-12,Middlesbrough,Norwich City,1,0,1,Mohamed Toure,A,,Goal
+7,2026-09-12,Middlesbrough,Norwich City,4,1,1,Sebastian Berhalter,H,Tommy Conway,Goal
+7,2026-09-12,Middlesbrough,Norwich City,7,2,1,Amario Cozier-Duberry,H,Tommy Conway,Goal
+7,2026-09-12,Middlesbrough,Norwich City,36,3,1,Sebastian Berhalter,H,,Goal
+7,2026-09-12,Middlesbrough,Norwich City,70,3,2,Jovon Makama,A,Jacob Wright,Goal
+7,2026-09-12,Middlesbrough,Norwich City,75,3,3,Jacob Wright,A,Paris Maghoma,Goal
+7,2026-09-12,Middlesbrough,Norwich City,91,4,3,Ashley Phillips,H,,Goal
+7,2026-09-12,Southampton,Bristol City,38,1,0,Cyle Larin,H,Finn Azaz,Goal
+7,2026-09-12,Southampton,Bristol City,61,2,0,Cyle Larin,H,,Goal
+7,2026-09-12,Southampton,Bristol City,66,2,1,Lorent Tolaj,A,Rio Cardines,Goal
+7,2026-09-12,Southampton,Bristol City,82,3,1,Kuryu Matsuki,H,Finn Azaz,Goal
+7,2026-09-12,Southampton,Bristol City,85,4,1,Finn Azaz,H,Divin Mubama,Goal
+7,2026-09-12,Swansea City,Burnley,13,1,0,Adam Idah,H,,Goal
+7,2026-09-12,Swansea City,Burnley,33,2,0,Moussa Yeo,H,Elijah Just,Goal
+7,2026-09-12,Swansea City,Burnley,58,2,1,Largie Ramazani,A,Igor Julio,Goal
+7,2026-09-12,Swansea City,Burnley,68,3,1,Zan Vipotnik,H,Ronald,Goal
+7,2026-09-12,Watford,Stoke City,49,0,1,Jack McGlynn,A,,Goal
+7,2026-09-12,Watford,Stoke City,57,0,2,Eric Bocat,A,Lamine Cisse,Goal
+7,2026-09-12,Watford,Stoke City,91,1,2,Amin Nabizada,H,Edo Kayembe,Goal
+7,2026-09-13,Sheffield United,Wolverhampton Wanderers,90,0,1,Raúl Jiménez,A,Tommy Doyle,Goal
+6,2026-09-15,Bristol City,Lincoln City,53,0,1,Freddie Draper,A,Ben House,Goal
+6,2026-09-15,Middlesbrough,Millwall,11,0,1,Taïryk Arconte,A,Camiel Neghli,Goal
+6,2026-09-15,Middlesbrough,Millwall,36,0,2,Lyndon Dykes,A,Caleb Taylor,Goal
+6,2026-09-15,Middlesbrough,Millwall,50,1,2,Amario Cozier-Duberry,H,,Goal
+8,2026-09-19,Cardiff City,Charlton Athletic,8,1,0,Jack Moylan,H,Yousef Salech,Goal
+8,2026-09-19,Cardiff City,Charlton Athletic,24,2,0,Yousef Salech,H,Jack Moylan,Goal
+8,2026-09-19,Cardiff City,Charlton Athletic,29,2,1,Tyreece Campbell,A,Tyler Bindon,Goal
+8,2026-09-19,Cardiff City,Charlton Athletic,61,3,1,Jack Moylan,H,Ollie Tanner,Goal
+8,2026-09-19,Millwall,West Ham United,16,1,0,Caleb Taylor,H,,Goal
+8,2026-09-19,Millwall,West Ham United,48,2,0,Camiel Neghli,H,Lyndon Dykes,Goal
+8,2026-09-19,Millwall,West Ham United,74,2,1,Mohamadou Kanté,A,Pablo,Goal
+8,2026-09-19,Stoke City,Sheffield United,78,1,0,Jack McGlynn,H,Junior Tchamadeu,Goal
+8,2026-09-19,Birmingham City,Middlesbrough,45,0,1,Max Arfsten,A,Amario Cozier-Duberry,Goal
+8,2026-09-19,Birmingham City,Middlesbrough,55,1,1,Liam Millar,H,Jhon Solis,Goal
+8,2026-09-19,Birmingham City,Middlesbrough,59,2,1,Riley McGree,H,,Own Goal
+8,2026-09-19,Birmingham City,Middlesbrough,88,2,2,Adilson Malanda,A,,Goal
+8,2026-09-19,Burnley,Derby County,93,0,1,Mohammed Fuseini,A,Rhian Brewster,Goal
+8,2026-09-19,Lincoln City,Swansea City,39,1,0,Recco Hackett-Fairchild,H,,Penalty - Scored
+8,2026-09-19,Lincoln City,Swansea City,47,1,1,Moussa Yeo,A,Melker Widell,Goal
+8,2026-09-19,Lincoln City,Swansea City,51,1,2,Stephen Eustáquio,A,Filip Lissah,Goal
+8,2026-09-19,Portsmouth,Blackburn Rovers,4,1,0,Zak Swanson,H,,Goal
+8,2026-09-19,Portsmouth,Blackburn Rovers,11,1,1,Oladapo Afolayan,A,Harry Pickering,Goal
+8,2026-09-19,Portsmouth,Blackburn Rovers,56,1,2,Ryoya Morishita,A,Oladapo Afolayan,Goal
+8,2026-09-19,Portsmouth,Blackburn Rovers,74,2,2,Colby Bishop,H,Ryan Kavuma-Mcqueen,Goal
+8,2026-09-19,Queens Park Rangers,Preston North End,1,0,1,Johnny Kenny,A,Stanley Mills,Goal
+8,2026-09-19,Queens Park Rangers,Preston North End,26,0,2,Johnny Kenny,A,,Goal
+8,2026-09-19,Queens Park Rangers,Preston North End,66,1,2,Kwame Poku,H,,Goal
+8,2026-09-19,Queens Park Rangers,Preston North End,90,2,2,Paul Smyth,H,,Goal
+8,2026-09-19,Wrexham,Southampton,50,0,1,James Ward-Prowse,A,Samuel Edozie,Goal
+8,2026-09-19,Wrexham,Southampton,89,1,1,Keven Schlotterbeck,H,,Own Goal
+8,2026-09-20,Wolverhampton Wanderers,West Bromwich Albion,50,1,0,Fernando López,H,,Goal
+8,2026-09-20,Norwich City,Bolton Wanderers,5,1,0,Mohamed Toure,H,Andre Brooks,Goal
+8,2026-09-20,Norwich City,Bolton Wanderers,8,1,1,Thierry Gale,A,Ruben Rodrigues,Goal
+8,2026-09-20,Norwich City,Bolton Wanderers,42,1,2,Gaizka Larrazabal,A,Max Conway,Goal
+8,2026-09-20,Norwich City,Bolton Wanderers,47,1,3,Sam Dalby,A,Kyliane Dong,Goal
+8,2026-09-20,Norwich City,Bolton Wanderers,61,2,3,Jack Stacey,H,Paris Maghoma,Goal
+8,2026-09-20,Norwich City,Bolton Wanderers,72,2,4,Atsuki Ito,A,Samuel Iling-Junior,Goal
+9,2026-10-09,West Ham United,Queens Park Rangers,18,0,1,Nicolas Madsen,A,,Penalty - Scored
+9,2026-10-09,West Ham United,Queens Park Rangers,70,1,1,Jarrod Bowen,H,,Goal
+9,2026-10-10,Charlton Athletic,Bristol City,8,1,0,Karlan Grant,H,Tyreece Campbell,Goal
+9,2026-10-10,Charlton Athletic,Bristol City,27,1,1,Scott Twine,A,,Penalty - Scored
+9,2026-10-10,Swansea City,Norwich City,28,0,1,Jacob Wright,A,Oscar Schwartau,Goal
+9,2026-10-10,Swansea City,Norwich City,49,1,1,Moussa Yeo,H,Josh Tymon,Goal
+9,2026-10-10,West Bromwich Albion,Birmingham City,41,0,1,August Priske,A,,Penalty - Scored
+9,2026-10-10,Blackburn Rovers,Cardiff City,28,1,0,Andri Gudjohnsen,H,,Goal
+9,2026-10-10,Blackburn Rovers,Cardiff City,38,2,0,Todd Cantwell,H,Ryoya Morishita,Goal
+9,2026-10-10,Blackburn Rovers,Cardiff City,53,2,1,Callum Robinson,A,Jack Moylan,Goal
+9,2026-10-10,Bolton Wanderers,Stoke City,49,0,1,Lamine Cisse,A,Ethan Galbraith,Goal
+9,2026-10-10,Bolton Wanderers,Stoke City,92,1,1,Thelonius Bair,H,Gaizka Larrazabal,Goal
+9,2026-10-10,Derby County,Wrexham,9,1,0,Sammie Szmodics,H,Mohammed Fuseini,Goal
+9,2026-10-10,Derby County,Wrexham,88,1,1,Oliver Rathbone,A,Kieffer Moore,Goal
+9,2026-10-10,Preston North End,Millwall,79,0,1,Camiel Neghli,A,Luke Cundle,Goal
+9,2026-10-10,Sheffield United,Lincoln City,43,1,0,Patrick Bamford,H,Sam McCallum,Goal
+9,2026-10-10,Sheffield United,Lincoln City,52,2,0,Tahith Chong,H,Joe Rothwell,Goal
+9,2026-10-10,Watford,Burnley,13,0,1,Jacob Bruun Larsen,A,Reo Hatate,Goal
+9,2026-10-10,Watford,Burnley,19,0,2,Zeki Amdouni,A,,Goal
+9,2026-10-10,Watford,Burnley,25,0,3,Reo Hatate,A,Lucas Pires,Goal
+10,2026-10-13,Bristol City,Blackburn Rovers,38,0,1,Oladapo Afolayan,A,Sean McLoughlin,Goal
+10,2026-10-13,Burnley,Charlton Athletic,36,1,0,Jacob Bruun Larsen,H,Josh Laurent,Goal
+10,2026-10-13,Burnley,Charlton Athletic,50,1,1,Kayne Ramsay,A,Lloyd Jones,Goal
+10,2026-10-13,Burnley,Charlton Athletic,57,2,1,Largie Ramazani,H,Igor Julio,Goal
+10,2026-10-13,Burnley,Charlton Athletic,96,2,2,Ivan Mesik,A,Harvey Knibbs,Goal
+10,2026-10-13,Cardiff City,Watford,11,1,0,Jack Moylan,H,,Penalty - Scored
+10,2026-10-13,Cardiff City,Watford,35,2,0,Jack Moylan,H,Cian Ashford,Goal
+10,2026-10-13,Cardiff City,Watford,41,3,0,Matthew Pollock,H,,Own Goal
+10,2026-10-13,Cardiff City,Watford,50,4,0,Ollie Tanner,H,Perry Ng,Goal
+10,2026-10-13,Cardiff City,Watford,85,5,0,Callum Robinson,H,David Turnbull,Goal
+10,2026-10-13,Wolverhampton Wanderers,Bolton Wanderers,28,0,1,Atsuki Ito,A,,Goal
+10,2026-10-13,Wolverhampton Wanderers,Bolton Wanderers,50,1,1,Jean-Ricner Bellegarde,H,Ladislav Krejcí,Goal
+10,2026-10-13,Wolverhampton Wanderers,Bolton Wanderers,72,1,2,Sam Dalby,A,Gaizka Larrazabal,Goal
+10,2026-10-13,Wrexham,West Bromwich Albion,64,1,0,Kieffer Moore,H,Oliver Rathbone,Goal
+10,2026-10-13,Wrexham,West Bromwich Albion,79,1,1,Isaac Price,A,,Goal
+10,2026-10-13,Wrexham,West Bromwich Albion,84,1,2,Aune Heggebo,A,Isaac Price,Goal
+10,2026-10-13,Birmingham City,Preston North End,34,1,0,Liam Millar,H,Patrick Roberts,Goal
+10,2026-10-13,Birmingham City,Preston North End,47,2,0,August Priske,H,Alex Cochrane,Goal
+10,2026-10-13,Birmingham City,Preston North End,49,3,0,August Priske,H,Jay Stansfield,Goal
+10,2026-10-13,Birmingham City,Preston North End,76,4,0,Demarai Gray,H,Max Bird,Goal
+10,2026-10-13,Stoke City,Middlesbrough,48,0,1,Callum Brittain,A,Amario Cozier-Duberry,Goal
+10,2026-10-13,Stoke City,Middlesbrough,50,1,1,Neto Borges,H,,Own Goal
+10,2026-10-13,Stoke City,Middlesbrough,73,1,2,Will Lankshear,A,,Goal
+10,2026-10-13,Stoke City,Middlesbrough,85,2,2,Róbert Bozeník,H,George Hirst,Goal
+10,2026-10-13,Stoke City,Middlesbrough,91,2,3,Neto Borges,A,,Goal
+10,2026-10-14,Norwich City,Southampton,54,0,1,Kuryu Matsuki,A,,Goal
+10,2026-10-14,Portsmouth,Sheffield United,41,1,0,Zak Swanson,H,,Goal
+10,2026-10-14,Portsmouth,Sheffield United,54,2,0,Adrian Segecic,H,Ryan Kavuma-Mcqueen,Goal
+10,2026-10-14,Portsmouth,Sheffield United,59,2,1,Japhet Tanganga,A,Tahith Chong,Goal
+10,2026-10-14,Queens Park Rangers,Derby County,18,1,0,Alfie Lloyd,H,Boy Kemper,Goal
+10,2026-10-14,Queens Park Rangers,Derby County,22,2,0,Nicolas Madsen,H,,Penalty - Scored
+10,2026-10-14,Queens Park Rangers,Derby County,45,3,0,Harvey Vale,H,,Goal
+10,2026-10-14,Queens Park Rangers,Derby County,68,4,0,Paul Smyth,H,Nicolas Madsen,Goal
+10,2026-10-14,Queens Park Rangers,Derby County,100,4,1,Lars Jorgen Salvesen,A,,Goal
+10,2026-10-14,Lincoln City,West Ham United,48,0,1,Edvin Austbø,A,Joël Piroe,Goal
+10,2026-10-14,Lincoln City,West Ham United,50,0,2,Jarrod Bowen,A,Arne Engels,Goal
+10,2026-10-14,Lincoln City,West Ham United,79,0,3,Tomás Soucek,A,Jarrod Bowen,Goal
+10,2026-10-14,Lincoln City,West Ham United,89,0,4,Tomás Soucek,A,,Goal
+11,2026-10-16,Burnley,Wolverhampton Wanderers,20,1,0,Jamie Vardy,H,Jacob Bruun Larsen,Goal
+11,2026-10-16,Burnley,Wolverhampton Wanderers,39,1,1,Fernando López,A,Sean Neave,Goal
+11,2026-10-16,Burnley,Wolverhampton Wanderers,72,1,2,Tawanda Chirewa,A,Mateus Mané,Goal
+11,2026-10-17,Middlesbrough,Cardiff City,22,0,1,Jack Moylan,A,Ollie Tanner,Goal
+11,2026-10-17,Middlesbrough,Cardiff City,46,0,2,Ollie Tanner,A,Jack Moylan,Goal
+11,2026-10-17,Middlesbrough,Cardiff City,58,1,2,Tommy Conway,H,Callum Brittain,Goal
+11,2026-10-17,Middlesbrough,Cardiff City,61,2,2,Will Lankshear,H,Amario Cozier-Duberry,Goal
+11,2026-10-17,Millwall,Lincoln City,1,0,1,Andrei Coubis,A,,Goal
+11,2026-10-17,Millwall,Lincoln City,33,0,2,Robert Street,A,Sonny Bradley,Goal
+11,2026-10-17,Millwall,Lincoln City,63,1,2,Kyrell Lisbie,H,,Goal
+11,2026-10-17,Millwall,Lincoln City,82,2,2,Jake Cooper,H,,Goal
+11,2026-10-17,Watford,Charlton Athletic,58,1,0,Luca Kjerrumgaard,H,,Goal
+11,2026-10-17,Watford,Charlton Athletic,94,2,0,Jordan Zemura,H,Rocco Vata,Goal
+11,2026-10-17,Birmingham City,Queens Park Rangers,27,1,0,Liam Millar,H,Tomoki Iwata,Goal
+11,2026-10-17,Birmingham City,Queens Park Rangers,49,2,0,Liam Millar,H,Tomoki Iwata,Goal
+11,2026-10-17,Birmingham City,Queens Park Rangers,91,3,0,Demarai Gray,H,Luis Vázquez,Goal
+11,2026-10-17,Norwich City,Portsmouth,51,0,1,Marko Milovanovic,A,,Penalty - Scored
+11,2026-10-17,Swansea City,West Ham United,34,0,1,Divine Mukasa,A,Mohamadou Kanté,Goal
+11,2026-10-17,West Bromwich Albion,Blackburn Rovers,6,0,1,Andri Gudjohnsen,A,Kristi Montgomery,Goal
+11,2026-10-17,West Bromwich Albion,Blackburn Rovers,12,0,2,Andri Gudjohnsen,A,,Goal
+11,2026-10-17,West Bromwich Albion,Blackburn Rovers,19,1,2,Barney Stewart,H,,Goal
+11,2026-10-17,West Bromwich Albion,Blackburn Rovers,72,2,2,Isaac Price,H,,Penalty - Scored
+11,2026-10-17,Wrexham,Preston North End,36,0,1,Alfie Devine,A,,Goal
+11,2026-10-17,Wrexham,Preston North End,42,1,1,Benjamin Whiteman,H,,Goal
+11,2026-10-17,Wrexham,Preston North End,63,2,1,Kieffer Moore,H,Joe Worrall,Goal
+6,2026-10-20,Wolverhampton Wanderers,Portsmouth,62,1,0,Jordan James,H,Fernando López,Goal
+6,2026-10-20,Wolverhampton Wanderers,Portsmouth,86,1,1,Terry Devlin,A,,Goal
+12,2026-10-23,Bolton Wanderers,Middlesbrough,13,0,1,Aidan Morris,A,Amario Cozier-Duberry,Goal
+12,2026-10-23,Bolton Wanderers,Middlesbrough,31,0,2,Will Lankshear,A,Tommy Conway,Goal
+12,2026-10-23,Bolton Wanderers,Middlesbrough,39,0,3,Lewis Brunt,A,,Own Goal
+12,2026-10-23,Bolton Wanderers,Middlesbrough,47,1,3,Thelonius Bair,H,Gaizka Larrazabal,Goal
+12,2026-10-23,Bolton Wanderers,Middlesbrough,73,1,4,Amario Cozier-Duberry,A,Riley McGree,Goal
+12,2026-10-23,Bolton Wanderers,Middlesbrough,78,1,5,Will Lankshear,A,Riley McGree,Goal
+12,2026-10-24,Charlton Athletic,Norwich City,10,1,0,Charlie Kelman,H,Joe Rankin-Costello,Goal
+12,2026-10-24,Charlton Athletic,Norwich City,35,1,1,Paris Maghoma,A,Mathias Kvistgaarden,Goal
+12,2026-10-24,Charlton Athletic,Norwich City,76,1,2,Ivan Mesik,A,,Own Goal
+12,2026-10-24,Portsmouth,Millwall,6,0,1,Jenson Metcalfe,A,,Goal
+12,2026-10-24,Portsmouth,Millwall,16,1,1,Lyndon Dykes,H,,Own Goal
+12,2026-10-24,Portsmouth,Millwall,82,2,1,Thomas Waddingham,H,,Goal
+12,2026-10-24,Sheffield United,Derby County,37,0,1,Bobby Clark,A,,Goal
+12,2026-10-24,Blackburn Rovers,Wrexham,44,1,0,Andri Gudjohnsen,H,,Goal
+12,2026-10-24,Blackburn Rovers,Wrexham,79,2,0,Andri Gudjohnsen,H,Todd Cantwell,Goal
+12,2026-10-24,Cardiff City,Birmingham City,31,1,0,Yousef Salech,H,Ollie Tanner,Goal
+12,2026-10-24,Lincoln City,Burnley,39,0,1,Andreas Hountondji,A,Lucas Pires,Goal
+12,2026-10-24,Lincoln City,Burnley,48,1,1,Ben House,H,Andrei Coubis,Goal
+12,2026-10-24,Lincoln City,Burnley,49,2,1,Mikkel Ladefoged,H,,Goal
+12,2026-10-24,Lincoln City,Burnley,57,3,1,Dom Jefferies,H,,Goal
+12,2026-10-24,Preston North End,West Bromwich Albion,78,1,0,Andrew Hughes,H,Leo Leroy,Goal
+12,2026-10-24,Preston North End,West Bromwich Albion,82,1,1,Aune Heggebo,A,,Goal
+12,2026-10-24,Queens Park Rangers,Swansea City,2,1,0,Richard Kone,H,Paul Smyth,Goal
+12,2026-10-24,Queens Park Rangers,Swansea City,15,2,0,Richard Kone,H,,Penalty - Scored
+12,2026-10-24,Queens Park Rangers,Swansea City,86,3,0,Jimmy Dunne,H,Richard Kone,Goal
+12,2026-10-24,West Ham United,Southampton,2,0,1,Kuryu Matsuki,A,,Goal
+12,2026-10-24,West Ham United,Southampton,11,0,2,James Bree,A,,Goal
+12,2026-10-24,West Ham United,Southampton,24,1,2,Kyle Walker-Peters,H,Divine Mukasa,Goal
+12,2026-10-24,West Ham United,Southampton,34,1,3,Lewis Dobbin,A,,Goal
+12,2026-10-24,West Ham United,Southampton,93,2,3,Tomás Soucek,H,Valentín Castellanos,Goal
+12,2026-10-24,Wolverhampton Wanderers,Watford,35,1,0,Adam Armstrong,H,,Goal
+13,2026-10-30,Sheffield United,Wrexham,30,1,0,Ben Brereton Díaz,H,,Goal
+13,2026-10-31,Lincoln City,Birmingham City,16,0,1,August Priske,A,,Goal
+13,2026-10-31,Lincoln City,Birmingham City,60,0,2,August Priske,A,Christoph Klarer,Goal
+13,2026-10-31,Lincoln City,Birmingham City,63,1,2,Tom Bayliss,H,Mikkel Ladefoged,Goal
+13,2026-10-31,Lincoln City,Birmingham City,73,1,3,Alex Cochrane,A,Ryan Allsop,Goal
+13,2026-10-31,Norwich City,Watford,10,0,1,Myron Boadu,A,Iker Bravo,Goal
+13,2026-10-31,Norwich City,Watford,27,0,2,Myron Boadu,A,Matthew Pollock,Goal
+13,2026-10-31,Norwich City,Watford,53,1,2,Benjamin Chrisene,H,,Goal
+13,2026-10-31,Norwich City,Watford,62,2,2,Anthony Musaba,H,Mathias Kvistgaarden,Goal
+13,2026-10-31,Norwich City,Watford,71,3,2,Paris Maghoma,H,Mathias Kvistgaarden,Goal
+13,2026-10-31,Stoke City,Preston North End,53,1,0,Jack McGlynn,H,Ethan Galbraith,Goal
+13,2026-10-31,Bolton Wanderers,Bristol City,13,0,1,Dominic Ballard,A,Jason Knight,Goal
+13,2026-10-31,Bolton Wanderers,Bristol City,16,1,1,Josh Sheehan,H,Thierry Gale,Goal
+13,2026-10-31,Bolton Wanderers,Bristol City,57,2,1,Sam Dalby,H,Atsuki Ito,Goal
+13,2026-10-31,Bolton Wanderers,Bristol City,84,2,2,Sam Bell,A,Cameron Pring,Goal
+13,2026-10-31,Bolton Wanderers,Bristol City,93,2,3,Scott Twine,A,Jed Wallace,Goal
+13,2026-10-31,Middlesbrough,Charlton Athletic,12,1,0,Sebastian Berhalter,H,Amario Cozier-Duberry,Goal
+13,2026-10-31,Middlesbrough,Charlton Athletic,44,2,0,Will Lankshear,H,Sebastian Berhalter,Goal
+13,2026-10-31,Middlesbrough,Charlton Athletic,82,3,0,Will Lankshear,H,,Goal
+13,2026-10-31,Millwall,Derby County,3,1,0,Kyrell Lisbie,H,Lyndon Dykes,Goal
+13,2026-10-31,Millwall,Derby County,10,2,0,Kyrell Lisbie,H,Caleb Taylor,Goal
+13,2026-10-31,Millwall,Derby County,17,3,0,Luke Cundle,H,Camiel Neghli,Goal
+13,2026-10-31,Millwall,Derby County,84,4,0,Jake Cooper,H,Mihailo Ivanovic,Goal
+13,2026-10-31,Southampton,Queens Park Rangers,11,1,0,Kuryu Matsuki,H,,Goal
+13,2026-10-31,Southampton,Queens Park Rangers,55,2,0,Cameron Bragg,H,Ryan Manning,Goal
+13,2026-10-31,Southampton,Queens Park Rangers,68,2,1,Richard Kone,A,Karamoko Dembele,Goal
+13,2026-10-31,Southampton,Queens Park Rangers,95,3,1,Welington,H,,Goal
+13,2026-10-31,Swansea City,Blackburn Rovers,11,1,0,Stephen Eustáquio,H,Joseph Opoku,Goal
+13,2026-10-31,Swansea City,Blackburn Rovers,32,2,0,Joseph Opoku,H,,Goal
+13,2026-10-31,Swansea City,Blackburn Rovers,36,3,0,Filip Lissah,H,Stephen Welsh,Goal
+13,2026-10-31,Swansea City,Blackburn Rovers,59,4,0,Ross Stewart,H,Eom Ji-Sung,Goal
+13,2026-10-31,West Ham United,West Bromwich Albion,20,0,1,Felix Horn Myhre,A,Jimmy Morgan,Goal
+13,2026-10-31,West Ham United,West Bromwich Albion,29,1,1,Jarrod Bowen,H,Mohamadou Kanté,Goal
+13,2026-10-31,West Ham United,West Bromwich Albion,48,1,2,Jimmy Morgan,A,Felix Horn Myhre,Goal
+14,2026-11-03,Blackburn Rovers,Stoke City,68,0,1,Moussa Baradji,A,,Own Goal
+14,2026-11-03,Blackburn Rovers,Stoke City,87,1,1,Andri Gudjohnsen,H,,Goal
+14,2026-11-03,Charlton Athletic,Bolton Wanderers,18,0,1,Sam Dalby,A,,Goal
+14,2026-11-03,Derby County,Norwich City,8,0,1,Anthony Musaba,A,,Goal
+14,2026-11-03,Derby County,Norwich City,27,0,2,Paris Maghoma,A,Jack Stacey,Goal
+14,2026-11-03,Derby County,Norwich City,44,0,3,Darlin Yongwa,A,,Goal
+14,2026-11-03,Derby County,Norwich City,66,0,4,Jovon Makama,A,,Goal
+14,2026-11-03,Portsmouth,Swansea City,36,1,0,Terry Devlin,H,Odin Bailey,Goal
+14,2026-11-03,Portsmouth,Swansea City,85,1,1,Zan Vipotnik,A,,Penalty - Scored
+14,2026-11-03,Portsmouth,Swansea City,92,2,1,Terry Devlin,H,,Goal
+14,2026-11-03,Portsmouth,Swansea City,98,3,1,Thomas Waddingham,H,,Goal
+14,2026-11-03,Preston North End,Sheffield United,2,1,0,Leo Leroy,H,Andrija Vukcevic,Goal
+14,2026-11-03,Preston North End,Sheffield United,27,1,1,Sydie Peck,A,Harrison Burrows,Goal
+14,2026-11-03,Preston North End,Sheffield United,37,1,2,Sydie Peck,A,Ben Brereton Díaz,Goal
+14,2026-11-03,Preston North End,Sheffield United,46,1,3,Sydie Peck,A,Romelle Donovan,Goal
+14,2026-11-03,Preston North End,Sheffield United,76,2,3,Callum Lang,H,Alfie Devine,Goal
+14,2026-11-03,Queens Park Rangers,Burnley,38,0,1,Largie Ramazani,A,Jamie Vardy,Goal
+14,2026-11-03,Queens Park Rangers,Burnley,65,1,1,Jonathan Varane,H,Ilias Chair,Goal
+14,2026-11-03,Watford,Lincoln City,46,1,0,Stephy Mavididi,H,Myron Boadu,Goal
+14,2026-11-03,Birmingham City,Millwall,1,1,0,Alex Cochrane,H,,Goal
+14,2026-11-03,Birmingham City,Millwall,16,2,0,Max Bird,H,Jhon Solis,Goal
+14,2026-11-03,Birmingham City,Millwall,29,3,0,Jay Stansfield,H,Max Bird,Goal
+14,2026-11-03,West Bromwich Albion,Southampton,22,1,0,Isaac Price,H,,Penalty - Scored
+14,2026-11-03,West Bromwich Albion,Southampton,53,1,1,Samuel Edozie,A,,Goal
+14,2026-11-04,Cardiff City,West Ham United,11,1,0,Jack Moylan,H,Alex Robertson,Goal
+14,2026-11-04,Cardiff City,West Ham United,37,2,0,Jack Moylan,H,,Penalty - Scored
+14,2026-11-04,Cardiff City,West Ham United,58,2,1,Divine Mukasa,A,Jarrod Bowen,Goal
+14,2026-11-04,Cardiff City,West Ham United,65,2,2,Arne Engels,A,Joël Piroe,Goal
+14,2026-11-04,Wrexham,Middlesbrough,70,1,0,George Thomason,H,Kieffer Moore,Goal
+14,2026-11-04,Bristol City,Wolverhampton Wanderers,82,0,1,Sean Neave,A,,Goal
+15,2026-11-06,Derby County,Bolton Wanderers,42,0,1,Ruben Rodrigues,A,Gaizka Larrazabal,Goal
+15,2026-11-06,Derby County,Bolton Wanderers,46,1,1,Ryan Nyambe,H,Mohammed Fuseini,Goal
+15,2026-11-06,Derby County,Bolton Wanderers,94,2,1,Rhian Brewster,H,,Goal
+15,2026-11-07,Bristol City,Norwich City,22,0,1,Paris Maghoma,A,Sam Field,Goal
+15,2026-11-07,Bristol City,Norwich City,56,0,2,Andre Brooks,A,,Goal
+15,2026-11-07,Bristol City,Norwich City,70,0,3,Jovon Makama,A,Anthony Musaba,Goal
+15,2026-11-07,Bristol City,Norwich City,80,0,4,Mathias Kvistgaarden,A,,Penalty - Scored
+15,2026-11-07,Portsmouth,Stoke City,6,1,0,Tyrese Shade,H,,Goal
+15,2026-11-07,Portsmouth,Stoke City,59,1,1,Jack McGlynn,A,Luca Bombino,Goal
+15,2026-11-07,Wrexham,Wolverhampton Wanderers,25,0,1,Adam Armstrong,A,Nasser Djiga,Goal
+15,2026-11-07,Birmingham City,Swansea City,29,1,0,Jay Stansfield,H,Max Bird,Goal
+15,2026-11-07,Birmingham City,Swansea City,65,1,1,Christoph Klarer,A,,Own Goal
+15,2026-11-07,Blackburn Rovers,West Ham United,71,1,0,Oladapo Afolayan,H,Yuki Ohashi,Goal
+15,2026-11-07,Blackburn Rovers,West Ham United,82,1,1,Joël Piroe,A,Valentín Castellanos,Goal
+15,2026-11-07,Cardiff City,Burnley,15,0,1,Andreas Hountondji,A,Lucas Pires,Goal
+15,2026-11-07,Cardiff City,Burnley,25,0,2,Marcus Edwards,A,Jaydon Banel,Goal
+15,2026-11-07,Cardiff City,Burnley,40,1,2,Ollie Tanner,H,Rubin Colwill,Goal
+15,2026-11-07,Cardiff City,Burnley,55,1,3,Largie Ramazani,A,,Goal
+15,2026-11-07,Cardiff City,Burnley,62,1,4,Alex Robertson,A,,Own Goal
+15,2026-11-07,Cardiff City,Burnley,65,2,4,Yousef Salech,H,Cian Ashford,Goal
+15,2026-11-07,Cardiff City,Burnley,75,3,4,Jack Moylan,H,,Penalty - Scored
+15,2026-11-07,Cardiff City,Burnley,94,4,4,Alex Robertson,H,Chris Willock,Goal
+15,2026-11-07,Charlton Athletic,Sheffield United,12,1,0,Millenic Alli,H,Dan McNamara,Goal
+15,2026-11-07,Queens Park Rangers,Lincoln City,29,0,1,Dom Jefferies,A,Freddie Draper,Goal
+15,2026-11-07,Queens Park Rangers,Lincoln City,80,1,1,Glen Kamara,H,Ilias Chair,Goal
+15,2026-11-07,West Bromwich Albion,Millwall,50,1,0,Isaac Price,H,Jayson Molumby,Goal
+15,2026-11-07,West Bromwich Albion,Millwall,78,2,0,Jayson Molumby,H,,Goal
+15,2026-11-07,West Bromwich Albion,Millwall,89,3,0,Felix Horn Myhre,H,Isaac Price,Goal
+16,2026-11-21,Millwall,Queens Park Rangers,46,0,1,Nicolas Madsen,A,,Goal
+16,2026-11-21,Norwich City,Cardiff City,48,0,1,Yousef Salech,A,Alex Robertson,Goal
+16,2026-11-21,Norwich City,Cardiff City,62,1,1,Paris Maghoma,H,Anthony Musaba,Goal
+16,2026-11-21,Norwich City,Cardiff City,68,2,1,Mathias Kvistgaarden,H,,Goal
+16,2026-11-21,Southampton,Derby County,95,1,0,Divin Mubama,H,Lewis Dobbin,Goal
+16,2026-11-21,Bolton Wanderers,Portsmouth,12,1,0,Sam Dalby,H,Max Conway,Goal
+16,2026-11-21,Lincoln City,Wrexham,82,0,1,George Thomason,A,,Goal
+16,2026-11-21,Middlesbrough,Bristol City,54,1,0,David Strelec,H,Amario Cozier-Duberry,Goal
+16,2026-11-21,Sheffield United,Watford,5,1,0,Ben Brereton Díaz,H,Romelle Donovan,Goal
+16,2026-11-21,Sheffield United,Watford,8,2,0,Ben Brereton Díaz,H,,Penalty - Scored
+16,2026-11-21,Sheffield United,Watford,84,3,0,Sydie Peck,H,Patrick Bamford,Goal
+16,2026-11-21,Stoke City,Birmingham City,48,1,0,George Hirst,H,Djibril Soumaré,Goal
+16,2026-11-21,Swansea City,West Bromwich Albion,7,0,1,Isaac Price,A,Kareem Tunde,Goal
+16,2026-11-21,Swansea City,West Bromwich Albion,38,0,2,Rabby Nzingoula,A,,Goal
+16,2026-11-21,Swansea City,West Bromwich Albion,49,1,2,Elijah Just,H,Eom Ji-Sung,Goal
+16,2026-11-21,West Ham United,Preston North End,18,0,1,Liam Lindsay,A,,Goal
+16,2026-11-21,Wolverhampton Wanderers,Charlton Athletic,51,1,0,Adam Armstrong,H,Mateus Mané,Goal
+16,2026-11-21,Wolverhampton Wanderers,Charlton Athletic,54,2,0,Rafiki Said,H,Mateus Mané,Goal
+16,2026-11-21,Wolverhampton Wanderers,Charlton Athletic,82,2,1,Matthew Godden,A,,Goal
+16,2026-11-22,Burnley,Blackburn Rovers,27,1,0,Largie Ramazani,H,Kyle Walker,Goal
+16,2026-11-22,Burnley,Blackburn Rovers,31,1,1,Andri Gudjohnsen,A,Sean McLoughlin,Goal
+16,2026-11-22,Burnley,Blackburn Rovers,51,2,1,Jaydon Banel,H,Igor Julio,Goal
+16,2026-11-22,Burnley,Blackburn Rovers,74,2,2,Todd Cantwell,A,,Penalty - Scored
+17,2026-11-24,Bristol City,Wrexham,7,0,1,Joe Worrall,A,Benjamin Whiteman,Goal
+17,2026-11-24,Bristol City,Wrexham,51,1,1,Cameron Pring,H,,Goal
+17,2026-11-24,Cardiff City,Preston North End,27,0,1,Thierry Small,A,Stanley Mills,Goal
+17,2026-11-24,Cardiff City,Preston North End,32,0,2,Alfie Devine,A,Andy Moran,Goal
+17,2026-11-24,Cardiff City,Preston North End,63,0,3,Andy Moran,A,,Goal
+17,2026-11-24,Charlton Athletic,Lincoln City,8,1,0,Joe Rankin-Costello,H,,Goal
+17,2026-11-24,Charlton Athletic,Lincoln City,13,2,0,Ivan Mesik,H,,Goal
+17,2026-11-24,Charlton Athletic,Lincoln City,48,3,0,Tyreece Campbell,H,,Goal
+17,2026-11-24,Charlton Athletic,Lincoln City,94,4,0,Miles Leaburn,H,Joshua Edwards,Goal
+17,2026-11-24,Middlesbrough,Swansea City,9,1,0,Myles Peart-Harris,H,Neto Borges,Goal
+17,2026-11-24,Middlesbrough,Swansea City,22,1,1,Joseph Opoku,A,,Goal
+17,2026-11-24,Middlesbrough,Swansea City,54,2,1,Will Lankshear,H,Myles Peart-Harris,Goal
+17,2026-11-24,Norwich City,Queens Park Rangers,41,0,1,Harvey Vale,A,Kealey Adamson,Goal
+17,2026-11-24,Norwich City,Queens Park Rangers,48,1,1,Anthony Musaba,H,Mathias Kvistgaarden,Goal
+17,2026-11-24,Portsmouth,West Ham United,31,1,0,Odin Bailey,H,,Goal
+17,2026-11-24,Sheffield United,Southampton,10,0,1,Lewis Dobbin,A,,Goal
+17,2026-11-24,Sheffield United,Southampton,90,1,1,Sydie Peck,H,Jordan Ayew,Goal
+17,2026-11-24,Wolverhampton Wanderers,Derby County,29,1,0,Adam Armstrong,H,,Goal
+17,2026-11-24,Wolverhampton Wanderers,Derby County,74,2,0,Mateus Mané,H,Rodrigo Gomes,Goal
+17,2026-11-25,Bolton Wanderers,West Bromwich Albion,21,0,1,Aune Heggebo,A,Callum Styles,Goal
+17,2026-11-25,Bolton Wanderers,West Bromwich Albion,63,1,1,Ruben Rodrigues,H,,Penalty - Scored
+17,2026-11-25,Bolton Wanderers,West Bromwich Albion,75,1,2,Felix Horn Myhre,A,,Goal
+17,2026-11-25,Bolton Wanderers,West Bromwich Albion,83,1,3,Aune Heggebo,A,,Penalty - Scored
+17,2026-11-25,Burnley,Birmingham City,7,0,1,August Priske,A,Jay Stansfield,Goal
+17,2026-11-25,Burnley,Birmingham City,52,0,2,Jaydon Banel,A,,Own Goal
+17,2026-11-25,Watford,Blackburn Rovers,57,0,1,Todd Cantwell,A,,Penalty - Scored
+17,2026-11-25,Stoke City,Millwall,13,1,0,George Hirst,H,Jack McGlynn,Goal
+17,2026-11-25,Stoke City,Millwall,40,2,0,George Hirst,H,Million Manhoef,Goal
+17,2026-11-25,Stoke City,Millwall,81,2,1,Mark Sykes,A,Jake Cooper,Goal
+18,2026-11-27,Southampton,Middlesbrough,59,1,0,Ryan Manning,H,James Bree,Goal
+18,2026-11-27,Southampton,Middlesbrough,79,2,0,Finn Azaz,H,,Goal
+18,2026-11-28,Blackburn Rovers,Charlton Athletic,77,1,0,Kristi Montgomery,H,Todd Cantwell,Goal
+18,2026-11-28,Preston North End,Norwich City,74,1,0,Delano Burgzorg,H,,Penalty - Scored
+18,2026-11-28,Birmingham City,Bolton Wanderers,43,0,1,Samuel Iling-Junior,A,Josh Sheehan,Goal
+18,2026-11-28,Birmingham City,Bolton Wanderers,51,0,2,Ruben Rodrigues,A,Gaizka Larrazabal,Goal
+18,2026-11-28,Birmingham City,Bolton Wanderers,56,1,2,August Priske,H,Christoph Klarer,Goal
+18,2026-11-28,Birmingham City,Bolton Wanderers,84,1,3,Atsuki Ito,A,,Goal
+18,2026-11-28,Birmingham City,Bolton Wanderers,94,1,4,Ethan Laird,A,,Own Goal
+18,2026-11-28,Millwall,Burnley,59,0,1,Jaydon Banel,A,Reo Hatate,Goal
+18,2026-11-28,Queens Park Rangers,Sheffield United,2,0,1,Patrick Bamford,A,Harrison Burrows,Goal
+18,2026-11-28,Queens Park Rangers,Sheffield United,69,1,1,Rumarn Burrell,H,Tariq Lamptey,Goal
+18,2026-11-28,West Bromwich Albion,Bristol City,79,1,0,Jimmy Morgan,H,,Goal
+18,2026-11-29,Swansea City,Cardiff City,15,1,0,Joseph Opoku,H,Ross Stewart,Goal
+18,2026-11-29,Swansea City,Cardiff City,57,2,0,Ben Cabango,H,Filip Lissah,Goal
+18,2026-11-29,Swansea City,Cardiff City,69,3,0,Zan Vipotnik,H,Jay Fulton,Goal
+19,2026-12-04,Sheffield United,West Ham United,12,1,0,Patrick Bamford,H,Ben Brereton Díaz,Goal
+19,2026-12-04,Sheffield United,West Ham United,55,1,1,Tomás Soucek,A,Arne Engels,Goal
+19,2026-12-05,Bolton Wanderers,Blackburn Rovers,25,1,0,Samuel Iling-Junior,H,Gaizka Larrazabal,Goal
+19,2026-12-05,Bolton Wanderers,Blackburn Rovers,28,2,0,Ruben Rodrigues,H,,Goal
+19,2026-12-05,Bolton Wanderers,Blackburn Rovers,53,2,1,Todd Cantwell,A,,Goal
+19,2026-12-05,Bristol City,Swansea City,17,1,0,Jed Wallace,H,Scott Twine,Goal
+19,2026-12-05,Bristol City,Swansea City,39,1,1,Melker Widell,A,Joseph Opoku,Goal
+19,2026-12-05,Bristol City,Swansea City,49,1,2,Zan Vipotnik,A,Joseph Opoku,Goal
+19,2026-12-05,Bristol City,Swansea City,62,2,2,Rio Cardines,H,Dominic Ballard,Goal
+19,2026-12-05,Bristol City,Swansea City,64,2,3,Eom Ji-Sung,A,Josh Tymon,Goal
+19,2026-12-05,Middlesbrough,Derby County,3,0,1,Rhian Brewster,A,Bobby Clark,Goal
+19,2026-12-05,Middlesbrough,Derby County,88,1,1,Will Lankshear,H,,Goal
+19,2026-12-05,Watford,Millwall,16,1,0,Edoardo Bove,H,Iker Bravo,Goal
+19,2026-12-05,Watford,Millwall,65,1,1,Josh Coburn,A,,Penalty - Scored
+19,2026-12-05,Cardiff City,Lincoln City,11,1,0,Jack Moylan,H,Rubin Colwill,Goal
+19,2026-12-05,Cardiff City,Lincoln City,40,2,0,Jack Moylan,H,Cian Ashford,Goal
+19,2026-12-05,Cardiff City,Lincoln City,43,3,0,Rubin Colwill,H,,Goal
+19,2026-12-05,Cardiff City,Lincoln City,60,3,1,Recco Hackett-Fairchild,A,,Goal
+19,2026-12-05,Charlton Athletic,Birmingham City,31,0,1,Ethan Laird,A,Alex Cochrane,Goal
+19,2026-12-05,Charlton Athletic,Birmingham City,37,1,1,Karlan Grant,H,Oliver Skipp,Goal
+19,2026-12-05,Norwich City,Wrexham,61,0,1,Lewis O'Brien,A,Kieffer Moore,Goal
+19,2026-12-05,Portsmouth,West Bromwich Albion,91,0,1,Michael Johnston,A,Jimmy Morgan,Goal
+19,2026-12-05,Stoke City,Queens Park Rangers,22,1,0,George Hirst,H,,Goal
+19,2026-12-05,Wolverhampton Wanderers,Southampton,15,1,0,Jack Stephens,H,,Own Goal
+19,2026-12-05,Wolverhampton Wanderers,Southampton,24,2,0,Mateus Mané,H,Adam Armstrong,Goal
+19,2026-12-05,Wolverhampton Wanderers,Southampton,46,3,0,Adam Armstrong,H,Tommy Doyle,Goal
+19,2026-12-05,Wolverhampton Wanderers,Southampton,54,4,0,Fernando López,H,André,Goal
+19,2026-12-05,Wolverhampton Wanderers,Southampton,90,4,1,Finn Azaz,A,,Goal
+19,2026-12-06,Burnley,Preston North End,17,1,0,Reo Hatate,H,Lucas Pires,Goal
+19,2026-12-06,Burnley,Preston North End,66,1,1,Alfie Devine,A,,Penalty - Scored
+20,2026-12-08,Blackburn Rovers,Norwich City,50,0,1,Kenny McLean,A,Benjamin Chrisene,Goal
+20,2026-12-08,Blackburn Rovers,Norwich City,70,1,1,Yuki Ohashi,H,,Goal
+20,2026-12-08,Blackburn Rovers,Norwich City,72,2,1,Moussa Baradji,H,,Goal
+20,2026-12-08,Millwall,Sheffield United,11,1,0,Luke Cundle,H,Romain Esse,Goal
+20,2026-12-08,Millwall,Sheffield United,72,2,0,Mathis Servais,H,Mark Sykes,Goal
+20,2026-12-08,Millwall,Sheffield United,84,2,1,Oliver Arblaster,A,Harrison Burrows,Goal
+20,2026-12-08,Swansea City,Bolton Wanderers,26,0,1,Gaizka Larrazabal,A,Thelonius Bair,Goal
+20,2026-12-08,Swansea City,Bolton Wanderers,79,0,2,Ryan Hardie,A,Xavier Simons,Goal
+20,2026-12-08,Swansea City,Bolton Wanderers,88,1,2,Ross Stewart,H,,Penalty - Scored
+20,2026-12-08,West Bromwich Albion,Cardiff City,18,1,0,Aune Heggebo,H,,Goal
+20,2026-12-08,West Bromwich Albion,Cardiff City,57,1,1,Jack Moylan,A,Yousef Salech,Goal
+20,2026-12-08,Wrexham,Charlton Athletic,61,1,0,George Thomason,H,George Dobson,Goal
+20,2026-12-08,Birmingham City,Watford,5,1,0,August Priske,H,Max Bird,Goal
+20,2026-12-08,Birmingham City,Watford,42,2,0,Max Bird,H,Patrick Roberts,Goal
+20,2026-12-08,Birmingham City,Watford,53,2,1,Iker Bravo,A,Kwadwo Baah,Goal
+20,2026-12-08,Birmingham City,Watford,62,2,2,Edo Kayembe,A,,Goal
+20,2026-12-08,Birmingham City,Watford,71,3,2,Liam Millar,H,,Goal
+20,2026-12-08,Birmingham City,Watford,79,3,3,Luca Kjerrumgaard,A,,Goal
+20,2026-12-09,Derby County,Bristol City,19,1,0,Oscar Fraulo,H,Dion Sanderson,Goal
+20,2026-12-09,Derby County,Bristol City,64,2,0,Bobby Clark,H,Joe Ward,Goal
+20,2026-12-09,Derby County,Bristol City,88,3,0,Sammie Szmodics,H,Oscar Fraulo,Goal
+20,2026-12-09,Preston North End,Portsmouth,84,0,1,Ryan Kavuma-Mcqueen,A,Odin Bailey,Goal
+20,2026-12-09,Southampton,Burnley,63,1,0,Lewis Dobbin,H,,Goal
+21,2026-12-11,Bolton Wanderers,Wrexham,39,1,0,Samuel Iling-Junior,H,Thelonius Bair,Goal
+21,2026-12-12,Preston North End,Middlesbrough,24,0,1,Leo Castledine,A,Callum Brittain,Goal
+21,2026-12-12,Preston North End,Middlesbrough,52,0,2,Amario Cozier-Duberry,A,Tommy Conway,Goal
+21,2026-12-12,Preston North End,Middlesbrough,59,1,2,Thierry Small,H,Alfie Devine,Goal
+21,2026-12-12,Preston North End,Middlesbrough,80,1,3,Ashley Phillips,A,Amario Cozier-Duberry,Goal
+21,2026-12-12,Queens Park Rangers,Watford,4,1,0,Ilias Chair,H,Karamoko Dembele,Goal
+21,2026-12-12,Queens Park Rangers,Watford,32,2,0,Ilias Chair,H,Kealey Adamson,Goal
+21,2026-12-12,Queens Park Rangers,Watford,49,2,1,Luca Kjerrumgaard,A,,Goal
+21,2026-12-12,Queens Park Rangers,Watford,67,2,2,Edoardo Bove,A,,Goal
+21,2026-12-12,Queens Park Rangers,Watford,91,3,2,Harvey Vale,H,Ilias Chair,Goal
+21,2026-12-12,Stoke City,West Bromwich Albion,15,1,0,Ethan Galbraith,H,Luca Bombino,Goal
+21,2026-12-12,Blackburn Rovers,Derby County,56,0,1,Sammie Szmodics,A,Bobby Clark,Goal
+21,2026-12-12,Cardiff City,Southampton,49,1,0,Jack Moylan,H,,Penalty - Scored
+21,2026-12-12,Cardiff City,Southampton,66,2,0,Chris Willock,H,Calum Scanlon,Goal
+21,2026-12-12,Cardiff City,Southampton,70,3,0,Jack Moylan,H,Cian Ashford,Goal
+21,2026-12-12,Cardiff City,Southampton,74,3,1,Cyle Larin,A,,Goal
+21,2026-12-12,Cardiff City,Southampton,91,4,1,Yousef Salech,H,Ollie Tanner,Goal
+21,2026-12-12,Charlton Athletic,Swansea City,40,1,0,Karlan Grant,H,Matthew Godden,Goal
+21,2026-12-12,Charlton Athletic,Swansea City,68,1,1,Eom Ji-Sung,A,Marko Stamenic,Goal
+21,2026-12-12,Portsmouth,Birmingham City,85,0,1,Zak Swanson,A,,Own Goal
+21,2026-12-12,Sheffield United,Burnley,22,1,0,Ben Brereton Díaz,H,Oliver Arblaster,Goal
+21,2026-12-12,Wolverhampton Wanderers,Millwall,56,1,0,Fernando López,H,,Goal
+21,2026-12-13,Lincoln City,Norwich City,10,1,0,Freddie Draper,H,Adam Reach,Goal
+21,2026-12-13,Lincoln City,Norwich City,37,2,0,Recco Hackett-Fairchild,H,,Goal
+21,2026-12-13,Lincoln City,Norwich City,64,2,1,Anthony Musaba,A,Mathias Kvistgaarden,Goal
+22,2026-12-18,West Bromwich Albion,Sheffield United,52,1,0,Rabby Nzingoula,H,Felix Horn Myhre,Goal
+22,2026-12-19,Birmingham City,West Ham United,51,0,1,Joshua Ajala,A,,Goal
+22,2026-12-19,Bristol City,Cardiff City,13,0,1,Rubin Colwill,A,,Goal
+22,2026-12-19,Bristol City,Cardiff City,47,1,1,Dominic Ballard,H,Tomi Horvat,Goal
+22,2026-12-19,Bristol City,Cardiff City,55,1,2,Jack Moylan,A,Cian Ashford,Goal
+22,2026-12-19,Bristol City,Cardiff City,60,1,3,David Turnbull,A,Chris Willock,Goal
+22,2026-12-19,Bristol City,Cardiff City,79,1,4,Yousef Salech,A,,Goal
+22,2026-12-19,Millwall,Charlton Athletic,2,0,1,Matthew Godden,A,,Goal
+22,2026-12-19,Millwall,Charlton Athletic,21,1,1,Jake Cooper,H,Caleb Taylor,Goal
+22,2026-12-19,Swansea City,Preston North End,32,1,0,Eom Ji-Sung,H,Elijah Just,Goal
+22,2026-12-19,Swansea City,Preston North End,54,1,1,Alfie Devine,A,Andy Moran,Goal
+22,2026-12-19,Watford,Bolton Wanderers,7,1,0,Myron Boadu,H,,Goal
+22,2026-12-19,Watford,Bolton Wanderers,17,2,0,Iker Bravo,H,Kwadwo Baah,Goal
+22,2026-12-19,Watford,Bolton Wanderers,36,3,0,Iker Bravo,H,Edo Kayembe,Goal
+22,2026-12-19,Watford,Bolton Wanderers,41,3,1,Ruben Rodrigues,A,Gaizka Larrazabal,Goal
+22,2026-12-19,Watford,Bolton Wanderers,56,3,2,Luca Stephenson,A,Ruben Rodrigues,Goal
+22,2026-12-19,Burnley,Stoke City,32,0,1,Bosun Lawal,A,,Goal
+22,2026-12-19,Burnley,Stoke City,50,1,1,Viktor Johansson,H,,Own Goal
+22,2026-12-19,Burnley,Stoke City,58,2,1,Lucas Pires,H,Anel Ahmedhodzic,Goal
+22,2026-12-19,Burnley,Stoke City,65,2,2,Bosun Lawal,A,Ethan Galbraith,Goal
+22,2026-12-19,Burnley,Stoke City,83,3,2,Largie Ramazani,H,Josh Cullen,Goal
+22,2026-12-19,Derby County,Lincoln City,64,0,1,Recco Hackett-Fairchild,A,,Goal
+22,2026-12-19,Middlesbrough,Portsmouth,55,1,0,Tommy Conway,H,Sebastian Berhalter,Goal
+22,2026-12-19,Norwich City,Wolverhampton Wanderers,3,0,1,Rodrigo Gomes,A,,Goal
+22,2026-12-19,Norwich City,Wolverhampton Wanderers,39,1,1,Andre Brooks,H,Jacob Wright,Goal
+22,2026-12-19,Norwich City,Wolverhampton Wanderers,51,2,1,Jacob Wright,H,José Córdoba,Goal
+22,2026-12-19,Norwich City,Wolverhampton Wanderers,78,3,1,Mathias Kvistgaarden,H,,Goal
+22,2026-12-19,Southampton,Blackburn Rovers,11,0,1,Gady Beyuku,A,Yuki Ohashi,Goal
+22,2026-12-19,Southampton,Blackburn Rovers,63,0,2,Todd Cantwell,A,Moussa Baradji,Goal
+22,2026-12-19,Southampton,Blackburn Rovers,68,1,2,Cyle Larin,H,,Penalty - Scored
+22,2026-12-19,Wrexham,Queens Park Rangers,60,1,0,Issa Kaboré,H,,Goal
+22,2026-12-19,Wrexham,Queens Park Rangers,65,2,0,Kieffer Moore,H,Callum Doyle,Goal
+22,2026-12-19,Wrexham,Queens Park Rangers,82,2,1,Ilias Chair,A,Richard Kone,Goal

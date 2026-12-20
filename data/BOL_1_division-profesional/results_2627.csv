@@ -1,265 +1,265 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-04-03,00:30,Blooming,Guabirá,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-04-03,20:00,Bolívar,Real Oruro,5,2,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-04-03,22:15,Independiente Petrolero,Nacional Potosí,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-04-04,00:30,San Antonio Bulo Bulo,Oriente Petrolero,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-04-04,20:00,Always Ready,Real Tomayapo,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-04-04,22:15,Real Potosí,Aurora,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-04-05,20:00,GV San José,ABB,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-04-05,22:15,Universitario de Vinto,The Strongest,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-04-11,00:30,Aurora,Always Ready,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-04-11,01:00,Guabirá,Independiente Petrolero,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-04-11,20:00,ABB,Bolívar,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-04-11,22:15,Nacional Potosí,Universitario de Vinto,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-04-12,00:30,Oriente Petrolero,GV San José,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-04-12,20:00,Real Oruro,Blooming,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-04-12,22:15,The Strongest,San Antonio Bulo Bulo,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-04-14,01:00,Real Tomayapo,Real Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-21,20:00,Universitario de Vinto,ABB,5,2,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-21,23:00,GV San José,Aurora,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-22,01:00,Bolívar,Independiente Petrolero,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-22,20:00,Always Ready,Oriente Petrolero,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-22,23:00,Real Potosí,Guabirá,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-23,01:00,Blooming,Nacional Potosí,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-23,20:00,San Antonio Bulo Bulo,Real Oruro,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-24,01:00,Real Tomayapo,The Strongest,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-25,00:30,Guabirá,Always Ready,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-25,01:00,Independiente Petrolero,Universitario de Vinto,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-25,20:00,Nacional Potosí,GV San José,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-25,22:15,ABB,Blooming,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-26,00:30,Oriente Petrolero,Real Potosí,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-26,20:00,Real Oruro,The Strongest,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-04-26,22:15,Bolívar,Real Tomayapo,6,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-28,01:00,Aurora,San Antonio Bulo Bulo,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-05-01,20:00,San Antonio Bulo Bulo,Independiente Petrolero,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-05-01,22:15,Real Potosí,Real Oruro,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-05-02,00:30,Oriente Petrolero,Real Tomayapo,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-05-02,20:00,Always Ready,Nacional Potosí,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-05-02,22:15,Aurora,Guabirá,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-05-03,20:00,GV San José,Bolívar,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-05-03,22:15,The Strongest,ABB,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-05-05,01:00,Universitario de Vinto,Blooming,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-05-09,00:30,Real Tomayapo,San Antonio Bulo Bulo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-05-09,22:15,Guabirá,GV San José,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-05-10,00:30,Blooming,Bolívar,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-05-10,20:00,Independiente Petrolero,Always Ready,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-05-10,22:15,The Strongest,Real Potosí,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-11,20:00,ABB,Oriente Petrolero,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-12,20:00,San Antonio Bulo Bulo,Universitario de Vinto,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-13,01:00,Aurora,Real Oruro,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-13,23:00,Independiente Petrolero,Blooming,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-14,01:00,Bolívar,Nacional Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-14,20:00,Always Ready,The Strongest,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-15,01:00,Oriente Petrolero,Guabirá,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-16,01:00,Real Tomayapo,Aurora,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-16,20:00,Universitario de Vinto,Bolívar,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-05-17,00:30,Guabirá,Nacional Potosí,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-05-29,20:00,San Antonio Bulo Bulo,Guabirá,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-05-30,20:00,ABB,Always Ready,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-05-31,21:00,Oriente Petrolero,Blooming,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-06-02,01:00,Universitario de Vinto,Aurora,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-07,00:30,GV San José,Real Tomayapo,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-08,23:00,Real Oruro,Universitario de Vinto,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-09,01:00,Real Potosí,ABB,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-10,01:00,Nacional Potosí,Aurora,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-11,20:00,Real Oruro,GV San José,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-12,00:30,Real Tomayapo,Independiente Petrolero,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-12,20:00,Real Potosí,Nacional Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-07-12,22:15,The Strongest,Bolívar,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-14,23:00,Real Oruro,Always Ready,0,6,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-15,01:00,Blooming,GV San José,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-15,23:00,Real Potosí,San Antonio Bulo Bulo,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-16,01:00,The Strongest,Oriente Petrolero,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-16,20:00,ABB,Independiente Petrolero,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-18,01:00,Bolívar,Guabirá,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-18,20:00,Always Ready,Universitario de Vinto,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-19,01:30,Aurora,Oriente Petrolero,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-07-19,16:00,GV San José,The Strongest,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-20,00:00,Nacional Potosí,Real Oruro,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-20,01:30,Blooming,Real Tomayapo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-20,20:00,San Antonio Bulo Bulo,ABB,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-21,00:00,Independiente Petrolero,Real Potosí,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-24,00:00,Aurora,ABB,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-25,00:30,Independiente Petrolero,Oriente Petrolero,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-25,20:00,Always Ready,San Antonio Bulo Bulo,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-25,22:15,Guabirá,Real Oruro,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-26,00:30,Nacional Potosí,Real Tomayapo,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-26,20:00,Blooming,The Strongest,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-07-26,22:15,Bolívar,Real Potosí,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-07-27,20:00,GV San José,Universitario de Vinto,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-07-31,00:00,Real Tomayapo,ABB,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-07-31,20:00,Universitario de Vinto,Guabirá,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-07-31,22:30,The Strongest,Aurora,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-08-01,20:00,Real Oruro,Independiente Petrolero,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-08-01,22:15,San Antonio Bulo Bulo,Blooming,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-08-02,00:30,Oriente Petrolero,Nacional Potosí,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-08-02,20:00,Real Potosí,GV San José,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-08-02,22:15,Always Ready,Bolívar,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-04,20:00,ABB,Real Oruro,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-04,23:00,Independiente Petrolero,Aurora,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-05,01:00,Guabirá,Real Tomayapo,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-05,20:00,GV San José,San Antonio Bulo Bulo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-05,23:00,Nacional Potosí,The Strongest,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-06,00:30,Blooming,Always Ready,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-06,01:00,Bolívar,Oriente Petrolero,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-06,20:00,Universitario de Vinto,Real Potosí,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-07,00:30,Real Tomayapo,Real Oruro,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-07,22:15,ABB,Guabirá,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-08,00:30,Aurora,Bolívar,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-08,20:00,San Antonio Bulo Bulo,Nacional Potosí,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-08,22:15,The Strongest,Independiente Petrolero,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-09,00:30,Oriente Petrolero,Universitario de Vinto,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-09,20:00,GV San José,Always Ready,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-08-09,22:15,Real Potosí,Blooming,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-08-14,20:00,Universitario de Vinto,Real Tomayapo,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-08-15,00:30,Blooming,Aurora,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-08-15,01:00,Bolívar,San Antonio Bulo Bulo,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-08-15,20:00,Real Oruro,Oriente Petrolero,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-08-15,22:15,Guabirá,The Strongest,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-08-16,20:00,Always Ready,Real Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-08-16,22:15,Nacional Potosí,ABB,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-17,02:30,Independiente Petrolero,GV San José,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-21,23:30,The Strongest,Universitario de Vinto,4,3,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-22,00:30,Nacional Potosí,Independiente Petrolero,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-22,01:30,Oriente Petrolero,San Antonio Bulo Bulo,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-22,20:00,ABB,GV San José,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-22,22:15,Aurora,Real Potosí,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-23,00:30,Real Tomayapo,Always Ready,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-23,20:00,Real Oruro,Bolívar,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-08-23,22:15,Guabirá,Blooming,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-25,00:00,Universitario de Vinto,Nacional Potosí,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-25,20:00,GV San José,Oriente Petrolero,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-26,20:00,San Antonio Bulo Bulo,The Strongest,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-26,23:30,Real Potosí,Real Tomayapo,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-27,01:30,Blooming,Real Oruro,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-27,20:00,Always Ready,Aurora,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-27,23:30,Independiente Petrolero,Guabirá,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-08-28,01:30,Bolívar,ABB,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-04,20:00,Real Oruro,San Antonio Bulo Bulo,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-04,22:15,ABB,Universitario de Vinto,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-05,00:30,Oriente Petrolero,Always Ready,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-05,20:00,Guabirá,Real Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-05,22:15,Aurora,GV San José,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-06,20:00,Independiente Petrolero,Bolívar,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-06,23:00,The Strongest,Real Tomayapo,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-09-07,01:00,Nacional Potosí,Blooming,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-11,23:00,SA Bulo Bulo,Aurora,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-09-11,23:00,San Antonio Bulo Bulo,Aurora,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-12,00:30,Blooming,Academia del Balompie,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-09-12,01:00,Real Potosí,Oriente Petrolero,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-12,20:00,GV San José,Nacional Potosí,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-12,22:30,The Strongest,Real Oruro,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-13,01:00,Blooming,ABB,6,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-13,20:00,Always Ready,Guabirá,6,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-13,22:30,Universitario de Vinto,Independiente Petrolero,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-09-14,01:00,Real Tomayapo,Bolívar,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-15,20:00,Real Oruro,Real Potosí,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-15,22:15,Academia del Balompie,The Strongest,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-20,2026-09-15,22:30,ABB,The Strongest,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-16,20:00,Guabirá,Aurora,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-16,23:00,Nacional Potosí,Always Ready,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-17,01:30,Blooming,Universitario de Vinto,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-17,23:00,Real Tomayapo,Oriente Petrolero,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-18,00:00,Independiente,SA Bulo Bulo,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-20,2026-09-18,00:00,Independiente Petrolero,San Antonio Bulo Bulo,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-09-18,01:30,Bolívar,GV San José,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-09,20:00,SA Bulo Bulo,Tomayapo,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-21,2026-10-09,20:00,San Antonio Bulo Bulo,Real Tomayapo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-10,00:30,Oriente Petrolero,ABB,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-10,00:30,Oriente Petrolero,Academia del Balompie,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-21,2026-10-10,20:00,Universitario de Vinto,Real Oruro,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-11,00:30,Bolívar,Blooming,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-11,20:00,Real Potosí,The Strongest,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-11,22:15,Aurora,Nacional Potosí,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-12,20:00,GV San José,Guabirá,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-10-12,22:15,Always Ready,Independiente Petrolero,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-16,20:00,ABB,Real Potosí,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-16,20:00,Academia del Balompie,Real Potosi,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-22,2026-10-17,00:30,Blooming,Independiente Petrolero,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-17,01:00,Real Tomayapo,GV San José,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-17,20:00,Real Oruro,Aurora,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-17,22:15,Universitario de Vinto,San Antonio Bulo Bulo,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-17,22:15,Universitario de Vinto,SA Bulo Bulo,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-22,2026-10-18,00:30,Guabirá,Oriente Petrolero,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-18,20:00,Nacional Potosí,Bolívar,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-10-18,22:15,The Strongest,Always Ready,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-24,00:30,Independiente,Academia del Balompie,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-23,2026-10-24,00:30,Independiente Petrolero,ABB,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-24,21:20,GV San José,Blooming,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-24,22:15,SA Bulo Bulo,Real Potosi,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-23,2026-10-24,22:15,San Antonio Bulo Bulo,Real Potosí,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-25,00:30,Oriente Petrolero,The Strongest,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-25,20:00,Always Ready,Real Oruro,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-25,22:15,Aurora,Real Tomayapo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-26,23:00,Nacional Potosí,Guabirá,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-10-27,01:00,Bolívar,Universitario de Vinto,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-10-30,23:00,Real Potosí,Independiente Petrolero,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-10-31,01:00,Oriente Petrolero,Aurora,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-10-31,20:00,Real Oruro,Nacional Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-10-31,22:15,ABB,San Antonio Bulo Bulo,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-10-31,22:15,Academia del Balompie,SA Bulo Bulo,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-24,2026-11-01,00:30,Universitario de Vinto,Always Ready,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-11-01,20:00,The Strongest,GV San José,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-11-01,22:15,Guabirá,Bolívar,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-11-02,22:15,Real Tomayapo,Blooming,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-06,00:00,Independiente Petrolero,Real Tomayapo,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-07,00:30,Guabira,SA Bulo Bulo,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-25,2026-11-07,00:30,Guabirá,San Antonio Bulo Bulo,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-07,20:00,GV San José,Real Oruro,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-07,22:15,Always Ready,ABB,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-07,22:15,Always Ready,Academia del Balompie,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-25,2026-11-08,00:30,Blooming,Oriente Petrolero,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-08,20:00,Nacional Potosí,Real Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-08,22:15,Bolívar,The Strongest,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-11-10,01:30,Aurora,Universitario de Vinto,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-11-21,00:30,Oriente Petrolero,Independiente Petrolero,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-11-21,20:00,Real Tomayapo,Nacional Potosí,1,5,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-21,22:15,ABB,Aurora,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-11-21,22:15,Academia del Balompie,Aurora,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-26,2026-11-22,00:30,SA Bulo Bulo,Always Ready,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-27,2026-11-22,00:30,San Antonio Bulo Bulo,Always Ready,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-11-22,20:00,Real Potosí,Bolívar,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-11-22,22:15,The Strongest,Blooming,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-11-23,20:00,Real Oruro,Guabirá,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-11-23,22:15,Universitario de Vinto,GV San José,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-27,00:00,Independiente Petrolero,Real Oruro,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-28,00:30,Nacional Potosí,Oriente Petrolero,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-28,01:00,Academia del Balompie,Tomayapo,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-28,2026-11-28,03:00,ABB,Real Tomayapo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-28,20:00,GV San José,Real Potosí,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-28,22:15,Guabirá,Universitario de Vinto,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-11-29,00:30,Blooming,San Antonio Bulo Bulo,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-29,00:30,Blooming,SA Bulo Bulo,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-27,2026-11-29,20:00,Aurora,The Strongest,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-11-29,22:15,Bolívar,Always Ready,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-01,20:00,Real Oruro,ABB,1,5,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-12-01,20:00,Real Oruro,Academia del Balompie,1,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
-28,2026-12-01,22:15,Real Tomayapo,Guabirá,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-12-02,01:30,Real Potosí,Universitario de Vinto,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-12-02,20:00,Always Ready,Blooming,6,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-12-02,23:30,The Strongest,Nacional Potosí,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-12-03,01:30,Oriente Petrolero,Bolívar,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-12-03,20:00,SA Bulo Bulo,GV San Jose,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-29,2026-12-03,20:00,San Antonio Bulo Bulo,GV San José,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-12-04,01:00,Aurora,Independiente Petrolero,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-05,20:30,Real Oruro,Real Tomayapo,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-05,20:30,Universitario de Vinto,Oriente Petrolero,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-06,21:00,Always Ready,GV San José,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-06,21:00,Bolívar,Aurora,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-06,21:00,Guabira,Academia del Balompie,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-29,2026-12-06,21:00,Guabirá,ABB,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-07,00:00,Blooming,Real Potosí,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-07,00:00,Independiente Petrolero,The Strongest,3,5,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-12-07,00:00,Nacional Potosi,SA Bulo Bulo,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-30,2026-12-07,00:00,Nacional Potosí,San Antonio Bulo Bulo,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-11,23:30,Aurora,Blooming,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-11,23:30,The Strongest,Guabirá,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-12,01:30,Oriente Petrolero,Real Oruro,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-12,20:00,ABB,Nacional Potosí,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-12,20:00,Academia del Balompie,Nacional Potosi,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-30,2026-12-12,20:00,GV San José,Independiente Petrolero,3,6,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-12,20:00,Real Tomayapo,Universitario de Vinto,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-13,21:00,Real Potosí,Always Ready,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-12-13,21:00,SA Bulo Bulo,Bolivar,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-30,2026-12-13,21:00,San Antonio Bulo Bulo,Bolívar,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-12-16,00:00,Mineros Potosi,Academia del Balompie,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+1,2026-04-03,00:30,Blooming,Guabirá,5,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-04-03,20:00,Bolívar,Real Oruro,5,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-04-03,22:15,Independiente Petrolero,Nacional Potosí,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-04-04,00:30,San Antonio Bulo Bulo,Oriente Petrolero,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-04-04,20:00,Always Ready,Real Tomayapo,4,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-04-04,22:15,Real Potosí,Aurora,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-04-05,20:00,GV San José,ABB,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+1,2026-04-05,22:15,Universitario de Vinto,The Strongest,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-04-11,00:30,Aurora,Always Ready,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-04-11,01:00,Guabirá,Independiente Petrolero,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-04-11,20:00,ABB,Bolívar,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-04-11,22:15,Nacional Potosí,Universitario de Vinto,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-04-12,00:30,Oriente Petrolero,GV San José,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-04-12,20:00,Real Oruro,Blooming,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+2,2026-04-12,22:15,The Strongest,San Antonio Bulo Bulo,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+3,2026-04-14,01:00,Real Tomayapo,Real Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-21,20:00,Universitario de Vinto,ABB,5,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-21,23:00,GV San José,Aurora,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-22,01:00,Bolívar,Independiente Petrolero,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-22,20:00,Always Ready,Oriente Petrolero,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-22,23:00,Real Potosí,Guabirá,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-23,01:00,Blooming,Nacional Potosí,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-23,20:00,San Antonio Bulo Bulo,Real Oruro,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-24,01:00,Real Tomayapo,The Strongest,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-25,00:30,Guabirá,Always Ready,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-25,01:00,Independiente Petrolero,Universitario de Vinto,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-25,20:00,Nacional Potosí,GV San José,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-25,22:15,ABB,Blooming,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-26,00:30,Oriente Petrolero,Real Potosí,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-26,20:00,Real Oruro,The Strongest,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+4,2026-04-26,22:15,Bolívar,Real Tomayapo,6,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-04-28,01:00,Aurora,San Antonio Bulo Bulo,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-05-01,20:00,San Antonio Bulo Bulo,Independiente Petrolero,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-05-01,22:15,Real Potosí,Real Oruro,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-05-02,00:30,Oriente Petrolero,Real Tomayapo,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-05-02,20:00,Always Ready,Nacional Potosí,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-05-02,22:15,Aurora,Guabirá,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-05-03,20:00,GV San José,Bolívar,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+5,2026-05-03,22:15,The Strongest,ABB,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-05-05,01:00,Universitario de Vinto,Blooming,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-05-09,00:30,Real Tomayapo,San Antonio Bulo Bulo,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-05-09,22:15,Guabirá,GV San José,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-05-10,00:30,Blooming,Bolívar,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-05-10,20:00,Independiente Petrolero,Always Ready,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+6,2026-05-10,22:15,The Strongest,Real Potosí,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-11,20:00,ABB,Oriente Petrolero,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-12,20:00,San Antonio Bulo Bulo,Universitario de Vinto,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-13,01:00,Aurora,Real Oruro,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-13,23:00,Independiente Petrolero,Blooming,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-14,01:00,Bolívar,Nacional Potosí,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-14,20:00,Always Ready,The Strongest,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-15,01:00,Oriente Petrolero,Guabirá,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-16,01:00,Real Tomayapo,Aurora,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-16,20:00,Universitario de Vinto,Bolívar,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+7,2026-05-17,00:30,Guabirá,Nacional Potosí,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-05-29,20:00,San Antonio Bulo Bulo,Guabirá,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-05-30,20:00,ABB,Always Ready,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+8,2026-05-31,21:00,Oriente Petrolero,Blooming,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+9,2026-06-02,01:00,Universitario de Vinto,Aurora,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,espn
+10,2026-07-07,00:30,GV San José,Real Tomayapo,3,2,H,,,,22,10,6,6,14,8,15,4,,,,,1,2,0,0,65.3,34.7,9,3,1,1,4,3,449,256,367,194,0,0,0,0,,,,,,,,,,,,,"14,47,65,69,96",espn
+10,2026-07-08,23:00,Real Oruro,Universitario de Vinto,4,1,H,,,,16,17,8,5,11,13,5,6,,,,,1,4,1,0,40.6,59.4,2,4,1,2,4,4,276,405,221,337,0,0,0,0,,,,,,,,,,,,,"30,34,55,66,83",espn
+10,2026-07-09,01:00,Real Potosí,ABB,3,1,H,,,,20,10,9,5,7,11,4,8,,,,,2,2,1,2,50.8,49.2,4,3,1,3,4,6,363,358,308,278,0,0,0,0,,,,,,,,,,,,,"9,26,48,96",espn
+10,2026-07-10,01:00,Nacional Potosí,Aurora,2,0,H,,,,11,10,5,2,9,7,2,2,,,,,1,2,0,0,54.4,45.6,1,2,1,2,2,3,501,407,441,347,0,0,0,0,,,,,,,,,,,,,"56,74",espn
+10,2026-07-11,20:00,Real Oruro,GV San José,3,1,H,,,,22,13,8,4,10,11,6,5,,,,,5,2,0,2,51.5,48.5,4,2,3,3,3,5,330,304,266,237,0,0,0,0,,,,,,,,,,,,,"30,58,72,87",espn
+10,2026-07-12,00:30,Real Tomayapo,Independiente Petrolero,2,1,H,,,,17,5,6,1,14,13,2,1,,,,,1,2,1,1,56.8,43.2,1,1,3,2,0,4,412,322,353,253,0,0,0,0,,,,,,,,,,,,,"57,62,80",espn
+10,2026-07-12,20:00,Real Potosí,Nacional Potosí,1,1,D,,,,24,8,2,3,6,17,8,3,,,,,1,4,1,1,58.5,41.5,10,2,4,4,2,1,355,275,297,204,0,0,0,0,,,,,,,,,,,,,"36,98",espn
+10,2026-07-12,22:15,The Strongest,Bolívar,1,1,D,,,,10,20,2,4,13,8,2,4,,,,,2,2,0,0,39.6,60.4,3,8,3,0,3,1,312,485,267,428,0,0,0,0,,,,,,,,,,,,,"23,34",espn
+11,2026-07-14,23:00,Real Oruro,Always Ready,0,6,A,,,,9,20,2,8,15,12,4,5,,,,,2,1,1,0,35.5,64.5,1,5,2,5,5,2,247,468,176,407,0,0,0,0,,,,,,,,,,,,,"24,32,35,80,83,92",espn
+11,2026-07-15,01:00,Blooming,GV San José,1,1,D,,,,13,10,2,4,16,13,6,2,,,,,4,3,0,1,64.6,35.4,3,3,4,4,3,1,420,230,321,138,0,0,0,0,,,,,,,,,,,,,"32,87",espn
+11,2026-07-15,23:00,Real Potosí,San Antonio Bulo Bulo,5,0,H,,,,19,6,10,1,9,11,6,3,,,,,1,1,0,1,60.2,39.8,2,2,2,4,1,5,454,313,396,228,0,0,0,0,,,,,,,,,,,,,"37,46,48,77,94",espn
+11,2026-07-16,01:00,The Strongest,Oriente Petrolero,2,1,H,,,,19,9,5,5,11,14,8,3,,,,,2,3,1,0,58.4,41.6,7,2,4,2,4,3,453,327,397,269,0,0,0,0,,,,,,,,,,,,,"11,23,67",espn
+11,2026-07-16,20:00,ABB,Independiente Petrolero,3,1,H,,,,18,6,6,1,12,12,2,2,,,,,3,4,0,1,45.8,54.2,5,1,1,6,1,3,329,397,286,328,0,0,0,0,,,,,,,,,,,,,"36,50,71,88",espn
+11,2026-07-18,01:00,Bolívar,Guabirá,4,0,H,,,,15,8,7,0,10,6,5,1,,,,,0,2,0,0,59.2,40.8,2,2,2,2,1,3,507,361,444,298,0,0,0,0,,,,,,,,,,,,,"4,64,75,94",espn
+11,2026-07-18,20:00,Always Ready,Universitario de Vinto,4,0,H,,,,22,4,9,1,16,10,9,1,,,,,0,1,0,0,57.4,42.6,5,1,3,5,1,5,472,361,417,305,0,0,0,0,,,,,,,,,,,,,"48,50,55,88",espn
+11,2026-07-19,01:30,Aurora,Oriente Petrolero,2,2,D,,,,23,14,6,5,14,13,11,1,,,,,2,4,0,0,64.2,35.8,9,2,1,3,3,4,419,243,360,182,0,0,0,0,,,,,,,,,,,,,"8,23,64,71",espn
+11,2026-07-19,16:00,GV San José,The Strongest,0,0,D,,,,8,20,1,2,25,9,3,4,,,,,5,3,0,0,40.2,59.8,2,6,5,1,2,0,283,424,208,343,0,0,0,0,,,,,,,,,,,,,,espn
+12,2026-07-20,00:00,Nacional Potosí,Real Oruro,1,4,A,,,,14,12,8,5,9,10,4,3,,,,,2,0,1,0,66.5,33.5,2,2,3,3,2,7,563,290,510,229,0,0,0,0,,,,,,,,,,,,,"17,46,59,79,81",espn
+12,2026-07-20,01:30,Blooming,Real Tomayapo,1,0,H,,,,15,13,7,3,18,16,5,6,,,,,3,1,0,0,56.0,44.0,2,3,1,0,3,5,404,317,325,235,0,0,0,0,,,,,,,,,,,,,27,espn
+12,2026-07-20,20:00,San Antonio Bulo Bulo,ABB,2,1,H,,,,10,19,3,7,17,8,0,6,,,,,2,1,1,0,31.4,68.6,2,1,5,2,6,2,229,456,168,407,0,0,0,0,,,,,,,,,,,,,"7,46,61",espn
+12,2026-07-21,00:00,Independiente Petrolero,Real Potosí,1,2,A,,,,17,19,7,6,19,10,7,3,,,,,2,0,0,0,58.6,41.4,4,8,2,0,4,6,472,331,389,269,0,0,0,0,,,,,,,,,,,,,"7,33,94",espn
+12,2026-07-24,00:00,Aurora,ABB,3,2,H,,,,15,8,4,3,16,16,3,4,,,,,3,4,1,1,64.2,35.8,3,1,3,2,0,1,356,202,296,139,0,0,0,0,,,,,,,,,,,,,"21,34,47,50,69",espn
+12,2026-07-25,00:30,Independiente Petrolero,Oriente Petrolero,1,2,A,,,,28,15,6,7,10,19,9,3,,,,,1,4,0,0,64.9,35.1,11,4,1,0,5,5,463,246,391,182,0,0,0,0,,,,,,,,,,,,,"26,78,93",espn
+12,2026-07-25,20:00,Always Ready,San Antonio Bulo Bulo,3,1,H,,,,29,7,9,4,13,2,9,2,,,,,2,2,0,0,71.2,28.8,8,0,2,1,3,6,567,238,515,166,0,0,0,0,,,,,,,,,,,,,"49,65,77,81",espn
+12,2026-07-25,22:15,Guabirá,Real Oruro,4,1,H,,,,17,16,8,2,10,13,4,5,,,,,2,3,0,0,52.3,47.7,4,5,3,1,1,4,364,326,258,230,0,0,0,0,,,,,,,,,,,,,"2,6,39,43,63",espn
+12,2026-07-26,00:30,Nacional Potosí,Real Tomayapo,4,1,H,,,,16,3,7,2,6,11,4,2,,,,,1,2,0,0,63.8,36.2,3,0,5,0,1,3,618,350,552,282,0,0,0,0,,,,,,,,,,,,,"15,20,36,39,72",espn
+12,2026-07-26,20:00,Blooming,The Strongest,1,1,D,,,,17,16,2,6,5,16,7,8,,,,,1,3,1,0,44.3,55.7,3,4,0,2,5,1,308,387,247,337,0,0,0,0,,,,,,,,,,,,,"8,73",espn
+12,2026-07-26,22:15,Bolívar,Real Potosí,2,1,H,,,,14,12,8,4,8,15,6,4,,,,,1,2,0,0,66.5,33.5,5,2,6,1,3,6,551,272,482,208,0,0,0,0,,,,,,,,,,,,,"16,47,57",espn
+13,2026-07-27,20:00,GV San José,Universitario de Vinto,2,1,H,,,,6,19,2,5,17,12,2,4,,,,,3,1,0,0,47.2,52.8,0,5,2,3,4,0,358,401,291,340,0,0,0,0,,,,,,,,,,,,,"27,59,85",espn
+13,2026-07-31,00:00,Real Tomayapo,ABB,1,1,D,,,,18,11,3,3,14,16,8,1,,,,,2,3,0,0,58.3,41.7,9,2,0,2,2,2,427,321,344,240,0,0,0,0,,,,,,,,,,,,,"5,72",espn
+13,2026-07-31,20:00,Universitario de Vinto,Guabirá,1,1,D,,,,25,3,6,2,10,12,13,2,,,,,1,1,0,0,66.8,33.2,7,0,4,2,1,5,483,251,415,169,0,0,0,0,,,,,,,,,,,,,"41,43",espn
+13,2026-07-31,22:30,The Strongest,Aurora,1,1,D,,,,16,20,7,8,14,12,4,5,,,,,1,4,0,0,53.0,47.0,5,2,4,0,7,6,390,343,317,272,0,0,0,0,,,,,,,,,,,,,"55,97",espn
+13,2026-08-01,20:00,Real Oruro,Independiente Petrolero,0,3,A,,,,13,12,3,7,18,12,3,2,,,,,3,3,0,0,55.0,45.0,3,2,4,2,4,3,364,303,298,238,0,0,0,0,,,,,,,,,,,,,"70,84,92",espn
+13,2026-08-01,22:15,San Antonio Bulo Bulo,Blooming,2,0,H,,,,10,18,4,4,22,10,3,5,,,,,2,2,0,0,39.5,60.5,4,3,3,5,4,2,310,471,232,404,0,0,0,0,,,,,,,,,,,,,"46,68",espn
+13,2026-08-02,00:30,Oriente Petrolero,Nacional Potosí,1,0,H,,,,20,7,5,1,16,11,4,3,,,,,2,2,0,0,52.1,47.9,6,0,0,1,1,4,325,316,236,211,0,0,0,0,,,,,,,,,,,,,92,espn
+13,2026-08-02,20:00,Real Potosí,GV San José,0,0,D,,,,16,7,7,0,13,20,7,2,,,,,1,2,0,0,62.5,37.5,4,1,2,2,1,6,414,255,332,182,0,0,0,0,,,,,,,,,,,,,,espn
+13,2026-08-02,22:15,Always Ready,Bolívar,1,0,H,,,,15,6,3,2,16,11,7,5,,,,,2,5,0,0,59.2,40.8,2,1,2,1,2,2,301,213,255,160,0,0,0,0,,,,,,,,,,,,,77,espn
+14,2026-08-04,20:00,ABB,Real Oruro,4,1,H,,,,16,11,8,1,10,15,5,3,,,,,1,1,0,1,50.9,49.1,3,5,4,0,1,4,354,353,309,307,0,0,0,0,,,,,,,,,,,,,"18,50,55,70,72",espn
+14,2026-08-04,23:00,Independiente Petrolero,Aurora,1,1,D,,,,16,24,9,6,10,6,2,12,,,,,3,1,1,1,32.8,67.2,2,7,0,0,4,7,283,556,226,493,0,0,0,0,,,,,,,,,,,,,"16,79",espn
+14,2026-08-05,01:00,Guabirá,Real Tomayapo,3,0,H,,,,20,6,6,1,14,10,15,4,,,,,3,3,0,3,62.6,37.4,8,2,1,0,1,3,333,212,266,132,0,0,0,0,,,,,,,,,,,,,"44,68,74",espn
+14,2026-08-05,20:00,GV San José,San Antonio Bulo Bulo,0,0,D,,,,21,16,7,3,8,12,7,5,,,,,1,1,0,0,49.2,50.8,4,3,3,1,3,7,363,392,309,329,0,0,0,0,,,,,,,,,,,,,,espn
+14,2026-08-05,23:00,Nacional Potosí,The Strongest,2,3,A,,,,8,14,2,9,12,7,3,1,,,,,3,1,0,0,48.8,51.2,1,1,1,4,6,0,429,460,358,396,0,0,0,0,,,,,,,,,,,,,"18,23,47,50,83",espn
+14,2026-08-06,00:30,Blooming,Always Ready,0,0,D,,,,9,10,4,2,13,17,7,3,,,,,1,2,1,1,52.0,48.0,1,4,0,3,2,4,324,303,227,214,0,0,0,0,,,,,,,,,,,,,,espn
+14,2026-08-06,01:00,Bolívar,Oriente Petrolero,2,1,H,,,,16,17,9,7,12,15,13,4,,,,,2,3,0,0,57.5,42.5,5,4,1,1,6,7,403,304,343,245,0,0,0,0,,,,,,,,,,,,,"23,37,56",espn
+14,2026-08-06,20:00,Universitario de Vinto,Real Potosí,0,2,A,,,,22,11,3,6,11,10,7,3,,,,,3,1,0,1,69.5,30.5,6,2,2,1,4,3,434,203,377,135,0,0,0,0,,,,,,,,,,,,,"8,61",espn
+14,2026-08-07,00:30,Real Tomayapo,Real Oruro,1,2,A,,,,17,15,4,5,7,13,9,3,,,,,0,2,0,0,58.9,41.1,3,4,1,1,3,3,422,313,339,208,0,0,0,0,,,,,,,,,,,,,"13,43,82",espn
+14,2026-08-07,22:15,ABB,Guabirá,0,1,A,,,,18,4,7,2,8,7,9,2,,,,,0,2,0,0,56.8,43.2,2,1,8,1,1,7,471,377,417,293,0,0,0,0,,,,,,,,,,,,,94,espn
+14,2026-08-08,00:30,Aurora,Bolívar,2,4,A,,,,11,13,6,5,15,11,6,4,,,,,4,2,0,0,45.0,55.0,0,3,1,2,1,4,290,363,236,310,0,0,0,0,,,,,,,,,,,,,"11,14,50,53,58,91",espn
+14,2026-08-08,20:00,San Antonio Bulo Bulo,Nacional Potosí,2,1,H,,,,15,17,4,3,11,8,4,3,,,,,2,2,0,0,42.3,57.7,3,3,2,3,2,2,336,447,263,383,0,0,0,0,,,,,,,,,,,,,"40,80,97",espn
+14,2026-08-08,22:15,The Strongest,Independiente Petrolero,1,2,A,,,,20,9,5,3,10,14,3,1,,,,,2,4,0,1,53.4,46.6,1,0,2,2,1,4,447,402,397,344,0,0,0,0,,,,,,,,,,,,,"24,67,97",espn
+14,2026-08-09,00:30,Oriente Petrolero,Universitario de Vinto,5,0,H,,,,13,8,8,3,22,13,7,1,,,,,2,1,0,0,51.6,48.4,0,2,3,2,3,3,352,339,276,266,0,0,0,0,,,,,,,,,,,,,"23,34,47,74,91",espn
+14,2026-08-09,20:00,GV San José,Always Ready,2,3,A,,,,7,19,3,7,17,10,6,4,,,,,3,2,0,0,29.9,70.1,1,4,7,1,4,1,175,418,114,366,0,0,0,0,,,,,,,,,,,,,"4,10,43,62,76",espn
+14,2026-08-09,22:15,Real Potosí,Blooming,2,0,H,,,,18,2,12,0,12,13,9,1,,,,,2,2,0,0,50.1,49.9,3,0,1,2,0,10,357,374,286,307,0,0,0,0,,,,,,,,,,,,,"27,49",espn
+15,2026-08-14,20:00,Universitario de Vinto,Real Tomayapo,0,1,A,,,,17,16,4,7,11,9,10,2,,,,,1,1,0,0,70.7,29.3,6,2,0,3,5,4,504,223,437,161,,,,,,,,,,,,,,,,,65,espn
+15,2026-08-15,00:30,Blooming,Aurora,3,0,H,,,,11,11,6,5,18,19,2,9,,,,,2,5,1,2,54.2,45.8,1,3,6,1,5,3,435,358,368,281,,,,,,,,,,,,,,,,,"17,60,68",espn
+15,2026-08-15,01:00,Bolívar,San Antonio Bulo Bulo,4,1,H,,,,27,10,12,5,7,12,6,1,,,,,0,2,0,1,63.2,36.8,2,1,5,3,4,8,493,293,448,227,,,,,,,,,,,,,,,,,"2,26,41,55,98",espn
+15,2026-08-15,20:00,Real Oruro,Oriente Petrolero,2,3,A,,,,12,12,4,7,13,17,6,7,,,,,1,3,0,0,50.8,49.2,2,2,0,1,4,2,348,354,261,267,,,,,,,,,,,,,,,,,"12,18,31,40,45",espn
+15,2026-08-15,22:15,Guabirá,The Strongest,3,1,H,,,,22,15,12,5,8,7,6,3,,,,,0,4,0,0,44.5,55.5,4,5,3,5,4,9,279,358,193,273,,,,,,,,,,,,,,,,,"23,47,85,89",espn
+15,2026-08-16,20:00,Always Ready,Real Potosí,1,1,D,,,,20,13,6,4,12,13,6,7,,,,,1,5,0,1,65.2,34.8,3,3,4,2,3,5,569,292,484,195,,,,,,,,,,,,,,,,,"53,90",espn
+15,2026-08-16,22:15,Nacional Potosí,ABB,2,0,H,,,,21,10,6,2,16,8,3,1,,,,,0,1,0,0,56.4,43.6,7,3,3,7,2,4,436,344,372,272,,,,,,,,,,,,,,,,,"21,78",espn
+16,2026-08-17,02:30,Independiente Petrolero,GV San José,1,0,H,,,,13,16,4,2,13,11,2,4,,,,,4,1,1,0,46.7,53.3,2,5,1,2,2,3,381,425,298,358,,,,,,,,,,,,,,,,,29,espn
+16,2026-08-21,23:30,The Strongest,Universitario de Vinto,4,3,H,,,,10,11,8,6,16,17,3,5,,,,,3,3,0,0,55.0,45.0,1,3,2,2,3,5,362,284,299,216,,,,,,,,,,,,,,,,,"7,29,32,46,50,66,85",espn
+16,2026-08-22,00:30,Nacional Potosí,Independiente Petrolero,3,0,H,,,,15,14,6,1,12,10,7,5,,,,,1,1,0,0,51.7,48.3,4,4,2,1,1,3,392,380,330,317,,,,,,,,,,,,,,,,,"15,50,82",espn
+16,2026-08-22,01:30,Oriente Petrolero,San Antonio Bulo Bulo,4,0,H,,,,27,12,8,2,17,11,3,9,,,,,1,4,0,0,46.2,53.8,6,3,6,0,2,4,265,300,198,222,,,,,,,,,,,,,,,,,"22,53,83,94",espn
+16,2026-08-22,20:00,ABB,GV San José,2,2,D,,,,16,16,7,4,20,18,3,6,,,,,3,5,0,0,42.7,57.3,5,3,1,2,3,5,281,368,219,302,,,,,,,,,,,,,,,,,"28,34,63,91",espn
+16,2026-08-22,22:15,Aurora,Real Potosí,0,0,D,,,,8,11,4,5,11,9,2,4,,,,,3,1,0,0,61.6,38.4,1,0,1,1,5,4,538,325,445,247,,,,,,,,,,,,,,,,,,espn
+16,2026-08-23,00:30,Real Tomayapo,Always Ready,1,1,D,,,,10,18,5,4,15,9,4,4,,,,,4,3,0,0,29.6,70.4,3,8,3,3,3,4,205,488,139,408,,,,,,,,,,,,,,,,,"49,64",espn
+16,2026-08-23,20:00,Real Oruro,Bolívar,2,4,A,,,,14,17,5,8,17,8,3,6,,,,,4,1,0,0,43.0,57.0,1,2,5,2,4,3,280,369,226,311,,,,,,,,,,,,,,,,,"17,23,63,68,80,82",espn
+16,2026-08-23,22:15,Guabirá,Blooming,1,1,D,,,,20,13,10,7,13,15,5,4,,,,,5,3,0,3,59.0,41.0,2,2,1,1,6,9,357,245,250,136,,,,,,,,,,,,,,,,,"57,69",espn
+17,2026-08-25,00:00,Universitario de Vinto,Nacional Potosí,2,0,H,,,,19,14,7,6,9,7,8,6,,,,,1,2,0,1,42.2,57.8,4,6,0,3,6,4,309,432,254,363,,,,,,,,,,,,,,,,,"8,74",espn
+17,2026-08-25,20:00,GV San José,Oriente Petrolero,3,3,D,,,,13,15,6,6,12,13,2,4,,,,,3,3,2,0,28.2,71.8,0,4,0,3,3,3,173,427,107,360,,,,,,,,,,,,,,,,,"4,25,61,65,72,85",espn
+17,2026-08-26,20:00,San Antonio Bulo Bulo,The Strongest,0,3,A,,,,14,18,1,8,17,12,6,4,,,,,1,1,1,0,36.6,63.4,8,5,3,5,5,1,287,500,237,450,,,,,,,,,,,,,,,,,"39,50,98",espn
+17,2026-08-26,23:30,Real Potosí,Real Tomayapo,0,1,A,,,,14,18,3,4,6,14,4,6,,,,,6,2,3,0,40.2,59.8,4,4,0,0,3,3,290,435,211,369,,,,,,,,,,,,,,,,,83,espn
+17,2026-08-27,01:30,Blooming,Real Oruro,1,1,D,,,,15,9,6,3,16,22,10,5,,,,,0,3,0,1,68.3,31.7,4,2,2,1,2,5,487,227,403,132,,,,,,,,,,,,,,,,,"68,89",espn
+17,2026-08-27,20:00,Always Ready,Aurora,2,2,D,,,,13,15,3,6,12,9,0,3,,,,,2,3,1,0,47.7,52.3,4,1,1,4,4,0,398,438,331,370,,,,,,,,,,,,,,,,,"7,11,36,69",espn
+17,2026-08-27,23:30,Independiente Petrolero,Guabirá,3,1,H,,,,13,11,4,4,9,6,5,5,,,,,0,2,0,0,52.3,47.7,3,1,5,3,4,3,407,365,345,289,,,,,,,,,,,,,,,,,"20,39,56,69",espn
+17,2026-08-28,01:30,Bolívar,ABB,4,1,H,,,,18,10,8,5,12,12,5,6,,,,,0,3,0,0,65.0,35.0,4,3,2,0,4,4,487,256,433,189,,,,,,,,,,,,,,,,,"53,59,63,83,85",espn
+18,2026-09-04,20:00,Real Oruro,San Antonio Bulo Bulo,2,0,H,,,,14,21,3,9,20,10,4,5,,,,,1,1,0,0,38.4,61.6,3,4,0,1,9,1,252,409,181,323,0,0,0,0,,,,,,,,,,,,,"4,87",espn
+18,2026-09-04,22:15,ABB,Universitario de Vinto,2,0,H,,,,9,15,3,3,13,12,0,5,,,,,2,2,0,0,47.4,52.6,1,3,3,0,3,1,337,359,263,284,0,0,0,0,,,,,,,,,,,,,"27,87",espn
+18,2026-09-05,00:30,Oriente Petrolero,Always Ready,1,2,A,,,,14,8,3,3,21,15,10,1,,,,,3,4,0,0,62.7,37.3,3,2,2,1,1,2,319,205,238,122,0,0,0,0,,,,,,,,,,,,,"18,49,66",espn
+18,2026-09-05,20:00,Guabirá,Real Potosí,1,1,D,,,,13,6,4,1,10,10,7,2,,,,,4,3,0,0,65.5,34.5,2,1,4,4,0,3,537,285,436,182,0,0,0,0,,,,,,,,,,,,,"66,80",espn
+18,2026-09-05,22:15,Aurora,GV San José,3,0,H,,,,18,18,8,8,15,6,5,5,,,,,2,2,0,0,61.8,38.2,5,5,6,1,8,6,560,337,502,275,0,0,0,0,,,,,,,,,,,,,"7,9,14",espn
+18,2026-09-06,20:00,Independiente Petrolero,Bolívar,0,4,A,,,,5,20,2,5,14,10,0,4,,,,,3,0,2,0,36.5,63.5,0,4,2,1,1,2,266,448,198,390,0,0,0,0,,,,,,,,,,,,,"24,43,75,86",espn
+18,2026-09-06,23:00,The Strongest,Real Tomayapo,3,1,H,,,,24,12,7,6,10,11,10,1,,,,,1,3,0,0,58.6,41.4,7,1,0,0,5,4,488,348,432,298,0,0,0,0,,,,,,,,,,,,,"24,41,76,93",espn
+18,2026-09-07,01:00,Nacional Potosí,Blooming,2,1,H,,,,15,6,9,2,13,10,7,4,,,,,3,2,0,0,65.4,34.6,0,1,2,1,1,7,523,275,455,208,0,0,0,0,,,,,,,,,,,,,"34,43,74",espn
+19,2026-09-11,23:00,SA Bulo Bulo,Aurora,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-09-11,23:00,San Antonio Bulo Bulo,Aurora,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"25,43",espn
+19,2026-09-12,00:30,Blooming,Academia del Balompie,6,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-09-12,01:00,Real Potosí,Oriente Petrolero,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,6,1,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"24,30,106",espn
+19,2026-09-12,20:00,GV San José,Nacional Potosí,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"47,61,90",espn
+19,2026-09-12,22:30,The Strongest,Real Oruro,5,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"20,40,53,69,78",espn
+19,2026-09-13,01:00,Blooming,ABB,6,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"31,42,51,61,78,83,92",espn
+19,2026-09-13,20:00,Always Ready,Guabirá,6,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"17,20,35,40,46,88",espn
+19,2026-09-13,22:30,Universitario de Vinto,Independiente Petrolero,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"12,44,48,90",espn
+19,2026-09-14,01:00,Real Tomayapo,Bolívar,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"30,60,92",espn
+20,2026-09-15,20:00,Real Oruro,Real Potosí,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"37,92",espn
+20,2026-09-15,22:15,Academia del Balompie,The Strongest,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-09-15,22:30,ABB,The Strongest,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,6,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"33,51,59",espn
+20,2026-09-16,20:00,Guabirá,Aurora,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"4,8,47,52",espn
+20,2026-09-16,23:00,Nacional Potosí,Always Ready,0,4,A,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"47,60,81,88",espn
+20,2026-09-17,01:30,Blooming,Universitario de Vinto,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,6,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"49,81",espn
+20,2026-09-17,23:00,Real Tomayapo,Oriente Petrolero,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"24,42",espn
+20,2026-09-18,00:00,Independiente,SA Bulo Bulo,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+20,2026-09-18,00:00,Independiente Petrolero,San Antonio Bulo Bulo,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"27,44,79,96",espn
+20,2026-09-18,01:30,Bolívar,GV San José,4,2,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"33,37,46,48,60,94",espn
+21,2026-10-09,20:00,SA Bulo Bulo,Tomayapo,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+21,2026-10-09,20:00,San Antonio Bulo Bulo,Real Tomayapo,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+21,2026-10-10,00:30,Oriente Petrolero,ABB,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,90,espn
+21,2026-10-10,00:30,Oriente Petrolero,Academia del Balompie,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+21,2026-10-10,20:00,Universitario de Vinto,Real Oruro,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"1,4,75,79",espn
+21,2026-10-11,00:30,Bolívar,Blooming,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,10,espn
+21,2026-10-11,20:00,Real Potosí,The Strongest,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,82,espn
+21,2026-10-11,22:15,Aurora,Nacional Potosí,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"16,36,56,69",espn
+21,2026-10-12,20:00,GV San José,Guabirá,4,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"7,10,42,48,53",espn
+21,2026-10-12,22:15,Always Ready,Independiente Petrolero,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"24,55",espn
+22,2026-10-16,20:00,ABB,Real Potosí,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,3,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,10,espn
+22,2026-10-16,20:00,Academia del Balompie,Real Potosi,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-10-17,00:30,Blooming,Independiente Petrolero,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+22,2026-10-17,01:00,Real Tomayapo,GV San José,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,49,espn
+22,2026-10-17,20:00,Real Oruro,Aurora,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,41,espn
+22,2026-10-17,22:15,Universitario de Vinto,San Antonio Bulo Bulo,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"18,44,77",espn
+22,2026-10-17,22:15,Universitario de Vinto,SA Bulo Bulo,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2026-10-18,00:30,Guabirá,Oriente Petrolero,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"14,78",espn
+22,2026-10-18,20:00,Nacional Potosí,Bolívar,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,63,espn
+22,2026-10-18,22:15,The Strongest,Always Ready,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"51,60,78",espn
+23,2026-10-24,00:30,Independiente,Academia del Balompie,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-10-24,00:30,Independiente Petrolero,ABB,4,2,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"3,17,23,28,59,79",espn
+23,2026-10-24,21:20,GV San José,Blooming,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,6,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"50,62,76",espn
+23,2026-10-24,22:15,SA Bulo Bulo,Real Potosi,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+23,2026-10-24,22:15,San Antonio Bulo Bulo,Real Potosí,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"36,51,51",espn
+23,2026-10-25,00:30,Oriente Petrolero,The Strongest,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"13,49,63",espn
+23,2026-10-25,20:00,Always Ready,Real Oruro,5,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"7,26,53,80,85,93",espn
+23,2026-10-25,22:15,Aurora,Real Tomayapo,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,28,espn
+23,2026-10-26,23:00,Nacional Potosí,Guabirá,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"56,69,94",espn
+23,2026-10-27,01:00,Bolívar,Universitario de Vinto,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"35,58,80",espn
+24,2026-10-30,23:00,Real Potosí,Independiente Petrolero,1,1,D,,,,24,9,8,4,6,16,9,3,,,,,2,4,0,0,62.7,37.3,5,0,2,1,3,7,439,274,376,193,,,,,,,,,,,,,,,,,"68,87",espn
+24,2026-10-31,01:00,Oriente Petrolero,Aurora,1,1,D,,,,16,6,4,2,15,10,0,2,,,,,1,2,0,1,67.5,32.5,5,1,2,0,1,3,472,229,412,165,,,,,,,,,,,,,,,,,"35,67",espn
+24,2026-10-31,20:00,Real Oruro,Nacional Potosí,1,1,D,,,,21,10,8,4,10,8,5,5,,,,,0,2,0,2,42.8,57.2,7,1,0,3,3,7,317,448,249,391,,,,,,,,,,,,,,,,,"66,83",espn
+24,2026-10-31,22:15,ABB,San Antonio Bulo Bulo,2,3,A,,,,25,10,10,4,11,8,7,4,,,,,2,2,0,1,69.8,30.2,5,3,1,1,1,8,458,197,397,137,,,,,,,,,,,,,,,,,"28,34,46,53,90",espn
+24,2026-10-31,22:15,Academia del Balompie,SA Bulo Bulo,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-11-01,00:30,Universitario de Vinto,Always Ready,1,3,A,,,,14,14,5,8,16,10,5,1,,,,,4,2,0,1,56.4,43.6,5,2,3,4,5,4,382,303,327,254,,,,,,,,,,,,,,,,,"3,38,45,72",espn
+24,2026-11-01,20:00,The Strongest,GV San José,4,2,H,,,,26,25,11,7,10,15,3,16,,,,,2,4,0,0,58.3,41.7,7,11,2,3,5,7,388,263,342,205,,,,,,,,,,,,,,,,,"26,48,54,60,76,94",espn
+24,2026-11-01,22:15,Guabirá,Bolívar,1,2,A,,,,16,19,5,6,15,19,4,3,,,,,2,2,0,0,45.2,54.8,2,5,0,2,3,4,242,295,170,237,,,,,,,,,,,,,,,,,"32,55,91",espn
+24,2026-11-02,22:15,Real Tomayapo,Blooming,1,2,A,,,,20,19,5,6,18,16,7,3,,,,,4,3,0,0,58.6,41.4,3,1,2,1,4,4,358,262,276,190,,,,,,,,,,,,,,,,,"15,54,77",espn
+25,2026-11-06,00:00,Independiente Petrolero,Real Tomayapo,0,2,A,,,,10,16,2,7,8,18,2,2,,,,,3,2,0,0,70.8,29.2,0,2,2,0,5,2,523,218,454,146,,,,,,,,,,,,,,,,,"56,86",espn
+25,2026-11-07,00:30,Guabira,SA Bulo Bulo,5,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-11-07,00:30,Guabirá,San Antonio Bulo Bulo,5,1,H,,,,25,17,8,4,9,10,5,4,,,,,1,3,0,0,48.5,51.5,7,3,1,2,4,3,316,331,246,248,,,,,,,,,,,,,,,,,"44,58,70,80,90,92",espn
+25,2026-11-07,20:00,GV San José,Real Oruro,1,3,A,,,,8,19,3,9,9,21,5,5,,,,,6,3,1,1,41.5,58.5,1,3,5,0,6,2,283,408,208,326,,,,,,,,,,,,,,,,,"43,61,66,87",espn
+25,2026-11-07,22:15,Always Ready,ABB,3,2,H,,,,23,19,6,7,5,15,7,5,,,,,3,6,0,1,57.9,42.1,8,3,0,1,5,4,397,297,359,255,,,,,,,,,,,,,,,,,"33,46,78,82,87",espn
+25,2026-11-07,22:15,Always Ready,Academia del Balompie,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-11-08,00:30,Blooming,Oriente Petrolero,0,1,A,,,,12,24,0,6,14,19,1,5,,,,,5,5,3,3,34.7,65.3,5,7,2,1,5,0,212,399,148,333,,,,,,,,,,,,,,,,,75,espn
+25,2026-11-08,20:00,Nacional Potosí,Real Potosí,1,1,D,,,,6,10,4,5,17,9,5,3,,,,,3,1,2,0,46.6,53.4,1,3,1,4,4,3,246,277,195,234,,,,,,,,,,,,,,,,,"39,47",espn
+25,2026-11-08,22:15,Bolívar,The Strongest,1,0,H,,,,23,12,4,2,17,10,7,4,,,,,5,5,0,0,54.1,45.9,10,1,0,0,2,3,365,304,326,245,,,,,,,,,,,,,,,,,41,espn
+25,2026-11-10,01:30,Aurora,Universitario de Vinto,1,1,D,,,,18,10,8,3,11,10,8,3,,,,,4,1,0,1,57.1,42.9,4,3,7,2,2,7,352,273,298,205,,,,,,,,,,,,,,,,,"69,100",espn
+26,2026-11-21,00:30,Oriente Petrolero,Independiente Petrolero,2,2,D,,,,21,12,7,4,10,9,10,3,,,,,1,6,1,0,49.9,50.1,5,2,0,4,2,5,317,320,251,256,,,,,,,,,,,,,,,,,"26,41,57,73",espn
+26,2026-11-21,20:00,Real Tomayapo,Nacional Potosí,1,5,A,,,,19,18,10,8,15,8,4,2,,,,,1,3,1,0,32.0,68.0,6,3,1,1,3,9,242,558,185,489,,,,,,,,,,,,,,,,,"34,38,49,74,88,93",espn
+27,2026-11-21,22:15,ABB,Aurora,1,2,A,,,,18,16,6,4,16,10,3,2,,,,,2,1,0,0,51.2,48.8,3,7,1,0,2,5,359,353,316,289,,,,,,,,,,,,,,,,,"6,39,70",espn
+26,2026-11-21,22:15,Academia del Balompie,Aurora,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+26,2026-11-22,00:30,SA Bulo Bulo,Always Ready,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+27,2026-11-22,00:30,San Antonio Bulo Bulo,Always Ready,0,3,A,,,,5,14,1,9,7,11,3,5,,,,,2,1,0,0,44.7,55.3,1,0,1,2,6,1,408,496,332,423,,,,,,,,,,,,,,,,,"17,88,93",espn
+26,2026-11-22,20:00,Real Potosí,Bolívar,1,0,H,,,,14,14,4,4,9,9,0,8,,,,,3,5,0,0,39.7,60.3,3,5,2,2,4,3,230,343,179,261,,,,,,,,,,,,,,,,,92,espn
+26,2026-11-22,22:15,The Strongest,Blooming,4,0,H,,,,25,7,13,3,13,10,9,3,,,,,2,3,0,0,62.6,37.4,6,1,1,4,3,8,523,315,468,254,,,,,,,,,,,,,,,,,"8,17,22,92",espn
+26,2026-11-23,20:00,Real Oruro,Guabirá,0,3,A,,,,22,20,5,10,13,12,6,2,,,,,3,5,0,0,61.6,38.4,3,1,1,3,6,5,404,253,329,187,,,,,,,,,,,,,,,,,"9,66,95",espn
+26,2026-11-23,22:15,Universitario de Vinto,GV San José,3,0,H,,,,20,8,8,2,21,12,3,3,,,,,2,3,0,0,57.7,42.3,4,1,1,4,2,4,381,284,335,210,,,,,,,,,,,,,,,,,"51,59,94",espn
+27,2026-11-27,00:00,Independiente Petrolero,Real Oruro,4,1,H,,,,15,16,7,5,13,10,4,3,,,,,1,3,0,1,47.5,52.5,1,4,4,1,5,2,328,361,256,287,,,,,,,,,,,,,,,,,"12,22,46,69,81",espn
+27,2026-11-28,00:30,Nacional Potosí,Oriente Petrolero,5,0,H,,,,33,7,13,0,7,4,10,3,,,,,1,1,0,0,72.2,27.8,3,4,3,1,0,8,500,200,443,132,,,,,,,,,,,,,,,,,"20,55,60,74,80",espn
+27,2026-11-28,01:00,Academia del Balompie,Tomayapo,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+28,2026-11-28,03:00,ABB,Real Tomayapo,1,0,H,,,,22,19,7,8,10,18,1,3,,,,,2,4,0,0,52.6,47.4,4,2,1,0,7,5,391,350,347,310,,,,,,,,,,,,,,,,,9,espn
+27,2026-11-28,20:00,GV San José,Real Potosí,2,3,A,,,,12,14,3,6,11,10,5,4,,,,,2,3,1,0,50.2,49.8,3,3,3,1,3,1,382,379,322,308,,,,,,,,,,,,,,,,,"2,9,29,46,67",espn
+27,2026-11-28,22:15,Guabirá,Universitario de Vinto,0,2,A,,,,21,10,6,6,6,18,13,6,,,,,0,3,0,0,60.3,39.7,5,1,7,0,4,6,350,248,287,173,,,,,,,,,,,,,,,,,"12,79",espn
+28,2026-11-29,00:30,Blooming,San Antonio Bulo Bulo,2,0,H,,,,18,11,4,5,17,13,4,1,,,,,2,2,0,0,61.9,38.1,4,1,0,0,5,2,480,296,414,227,,,,,,,,,,,,,,,,,"74,81",espn
+27,2026-11-29,00:30,Blooming,SA Bulo Bulo,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+27,2026-11-29,20:00,Aurora,The Strongest,2,1,H,,,,25,5,9,3,18,8,5,4,,,,,2,2,0,0,49.4,50.6,9,0,0,1,2,7,366,377,314,312,,,,,,,,,,,,,,,,,"37,52,73",espn
+27,2026-11-29,22:15,Bolívar,Always Ready,2,2,D,,,,7,15,3,7,13,19,2,4,,,,,3,2,0,0,47.8,52.2,2,4,2,3,5,1,316,340,258,289,,,,,,,,,,,,,,,,,"22,28,67,77",espn
+29,2026-12-01,20:00,Real Oruro,ABB,1,5,A,,,,18,28,6,18,23,6,4,4,,,,,3,2,1,0,46.5,53.5,4,3,1,3,13,4,287,333,231,283,,,,,,,,,,,,,,,,,"11,39,60,88,92,93",espn
+28,2026-12-01,20:00,Real Oruro,Academia del Balompie,1,5,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+28,2026-12-01,22:15,Real Tomayapo,Guabirá,0,0,D,,,,16,11,6,5,13,13,4,4,,,,,4,4,1,0,45.8,54.2,4,1,0,1,5,6,329,393,244,306,,,,,,,,,,,,,,,,,,espn
+28,2026-12-02,01:30,Real Potosí,Universitario de Vinto,0,1,A,,,,14,16,4,5,12,11,7,8,,,,,2,4,0,0,56.8,43.2,2,2,2,0,4,4,400,319,344,258,,,,,,,,,,,,,,,,,53,espn
+28,2026-12-02,20:00,Always Ready,Blooming,6,0,H,,,,33,9,12,3,16,7,6,2,,,,,2,2,0,0,55.7,44.3,8,3,2,0,3,6,407,335,373,286,,,,,,,,,,,,,,,,,"33,45,52,59,63,85",espn
+28,2026-12-02,23:30,The Strongest,Nacional Potosí,2,2,D,,,,17,18,8,8,8,9,3,3,,,,,1,4,0,0,38.6,61.4,4,4,4,0,6,6,305,500,246,435,,,,,,,,,,,,,,,,,"31,44,63,77",espn
+28,2026-12-03,01:30,Oriente Petrolero,Bolívar,1,3,A,,,,16,17,4,6,20,8,2,3,,,,,3,3,0,0,47.2,52.8,3,5,1,1,3,2,288,317,213,244,,,,,,,,,,,,,,,,,"17,67,76,98",espn
+28,2026-12-03,20:00,SA Bulo Bulo,GV San Jose,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+29,2026-12-03,20:00,San Antonio Bulo Bulo,GV San José,2,1,H,,,,22,24,7,9,10,10,4,10,,,,,3,2,0,1,53.2,46.8,6,7,5,0,8,5,386,325,313,262,,,,,,,,,,,,,,,,,"27,44,83",espn
+28,2026-12-04,01:00,Aurora,Independiente Petrolero,1,1,D,,,,28,9,8,3,6,8,3,2,,,,,4,2,0,0,72.0,28.0,8,2,1,0,2,7,573,223,518,159,,,,,,,,,,,,,,,,,"69,86",espn
+29,2026-12-05,20:30,Real Oruro,Real Tomayapo,0,1,A,,,,3,12,1,4,22,12,2,0,,,,,3,1,1,0,57.0,43.0,1,2,1,0,3,1,416,311,344,236,,,,,,,,,,,,,,,,,11,espn
+29,2026-12-05,20:30,Universitario de Vinto,Oriente Petrolero,0,0,D,,,,21,11,7,3,10,8,11,4,,,,,3,2,0,0,61.4,38.6,5,2,4,0,3,7,380,245,333,193,,,,,,,,,,,,,,,,,,espn
+29,2026-12-06,21:00,Always Ready,GV San José,5,0,H,,,,17,12,7,5,9,12,10,1,,,,,1,3,0,0,57.8,42.2,3,0,3,0,5,2,435,324,384,258,,,,,,,,,,,,,,,,,"41,62,75,90,92",espn
+29,2026-12-06,21:00,Bolívar,Aurora,2,1,H,,,,17,9,5,3,9,15,3,4,,,,,2,4,0,0,53.7,46.3,2,4,0,1,2,3,413,359,374,306,,,,,,,,,,,,,,,,,"37,61,87",espn
+29,2026-12-06,21:00,Guabira,Academia del Balompie,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+29,2026-12-06,21:00,Guabirá,ABB,2,0,H,,,,19,10,5,1,20,10,6,2,,,,,2,2,0,1,53.9,46.1,3,5,1,0,1,3,337,299,256,223,,,,,,,,,,,,,,,,,"3,6",espn
+29,2026-12-07,00:00,Blooming,Real Potosí,0,2,A,,,,9,13,3,6,19,15,2,1,,,,,3,4,0,0,65.3,34.7,0,1,4,0,4,3,426,226,363,153,,,,,,,,,,,,,,,,,"83,86",espn
+29,2026-12-07,00:00,Independiente Petrolero,The Strongest,3,5,A,,,,25,20,9,11,8,8,6,8,,,,,0,1,0,0,52.3,47.7,3,5,1,1,6,6,326,297,247,237,,,,,,,,,,,,,,,,,"8,11,50,53,63,69,82,92",espn
+29,2026-12-07,00:00,Nacional Potosi,SA Bulo Bulo,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-12-07,00:00,Nacional Potosí,San Antonio Bulo Bulo,3,0,H,,,,23,10,7,2,8,8,7,3,,,,,1,0,0,0,61.3,38.7,3,1,1,3,2,4,474,306,417,248,,,,,,,,,,,,,,,,,"50,61,93",espn
+30,2026-12-11,23:30,Aurora,Blooming,2,1,H,,,,25,9,9,4,14,8,6,2,,,,,2,1,0,1,61.7,38.3,2,3,4,0,2,7,443,280,388,214,,,,,,,,,,,,,,,,,"1,40,74",espn
+30,2026-12-11,23:30,The Strongest,Guabirá,1,2,A,,,,22,16,5,7,11,11,10,4,,,,,3,1,0,0,67.8,32.2,10,3,3,1,5,4,531,248,471,190,,,,,,,,,,,,,,,,,"5,49,67",espn
+30,2026-12-12,01:30,Oriente Petrolero,Real Oruro,2,1,H,,,,10,17,6,8,12,20,5,4,,,,,2,2,0,1,69.3,30.7,1,3,1,0,7,4,472,213,410,159,,,,,,,,,,,,,,,,,"68,73,86",espn
+30,2026-12-12,20:00,ABB,Nacional Potosí,1,0,H,,,,13,24,5,5,9,8,1,12,,,,,2,2,0,0,30.9,69.1,2,5,3,0,4,4,202,426,144,371,,,,,,,,,,,,,,,,,53,espn
+30,2026-12-12,20:00,Academia del Balompie,Nacional Potosi,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-12-12,20:00,GV San José,Independiente Petrolero,3,6,A,,,,16,27,7,11,9,11,2,3,,,,,1,0,0,0,47.3,52.7,2,6,1,5,5,5,341,382,278,329,,,,,,,,,,,,,,,,,"3,28,39,51,53,55,66,76,90",espn
+30,2026-12-12,20:00,Real Tomayapo,Universitario de Vinto,2,1,H,,,,18,9,4,5,13,13,2,5,,,,,3,2,0,0,43.6,56.4,4,2,1,0,4,2,314,410,256,345,,,,,,,,,,,,,,,,,"59,72,82",espn
+30,2026-12-13,21:00,Real Potosí,Always Ready,1,3,A,,,,14,18,2,7,7,11,5,6,1,4,4,2,2,3,0,0,39.4,60.6,7,4,1,5,4,1,275,442,224,385,18,17,5,5,1.25,2.31,0.97,2.68,0.88,1.28,1,3,8,12,17,30,"9,12,21,48",espn
+30,2026-12-13,21:00,SA Bulo Bulo,Bolivar,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+30,2026-12-13,21:00,San Antonio Bulo Bulo,Bolívar,1,1,D,,,,12,8,2,1,12,9,2,2,,,,,3,1,0,2,53.3,46.7,3,2,1,0,0,1,404,358,342,303,,,,,,,,,,,,,,,,,"23,84",espn
+31,2026-12-16,00:00,Mineros Potosi,Academia del Balompie,1,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

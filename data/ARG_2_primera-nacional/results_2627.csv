@@ -1,669 +1,669 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-02-13,21:30,San Miguel,Central Norte,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,00:00,Colón (Santa Fe),Deportivo Madryn,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,01:00,Atletico Rafaela,Almagro,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,01:30,Godoy Cruz Antonio Tomba,Ciudad de Bolívar,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,02:00,Gimnasia y Tiro (Salta),Colegiales,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,21:00,Acassuso,Chaco For Ever,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,21:00,All Boys,Mitre (Santiago del Estero),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,21:00,Deportivo Morón,Defensores de Belgrano,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,21:00,San Telmo,Ferro Carril Oeste,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,22:00,Agropecuario,Deportivo Maipú,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-14,23:00,Tristán Suárez,Temperley,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-15,21:00,Chacarita Juniors,San Martín (San Juan),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-15,21:00,Güemes,Nueva Chicago,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-15,21:30,Los Andes,Almirante Brown,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-15,23:00,Racing (Córdoba),Estudiantes (Buenos Aires),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-15,23:00,San Martín (Tucumán),Patronato,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-16,21:00,Atlanta,Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-16,21:00,Gimnasia y Esgrima (Jujuy),Midland,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,00:00,Deportivo Maipú,Atletico Rafaela,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,00:00,Patronato,Gimnasia y Tiro (Salta),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,00:00,Quilmes,Midland,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,00:00,San Martín (San Juan),Güemes,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,21:00,Acassuso,Racing (Córdoba),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,21:00,Almagro,San Martín (Tucumán),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,21:00,Nueva Chicago,Tristán Suárez,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,23:00,Deportivo Madryn,Deportivo Morón,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-21,23:00,Ferro Carril Oeste,San Miguel,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,00:00,Colegiales,Atlanta,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,00:00,Temperley,Agropecuario,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,01:00,Chaco For Ever,San Telmo,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,21:00,Almirante Brown,All Boys,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,21:00,Chacarita Juniors,Gimnasia y Esgrima (Jujuy),3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,21:00,Ciudad de Bolívar,Los Andes,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,21:00,Defensores de Belgrano,Godoy Cruz Antonio Tomba,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-22,22:00,Central Norte,Colón (Santa Fe),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-23,14:45,Mitre (Santiago del Estero),Estudiantes (Buenos Aires),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-28,00:30,Agropecuario,Nueva Chicago,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-28,00:30,Colón (Santa Fe),Ferro Carril Oeste,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-28,02:00,Gimnasia y Tiro (Salta),Almagro,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-28,21:00,Los Andes,Defensores de Belgrano,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-28,21:00,San Miguel,Chaco For Ever,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,00:30,Atletico Rafaela,Temperley,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,00:30,Estudiantes (Buenos Aires),Almirante Brown,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,00:30,Tristán Suárez,San Martín (San Juan),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:00,All Boys,Ciudad de Bolívar,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:00,Deportivo Morón,Central Norte,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:00,Gimnasia y Esgrima (Jujuy),Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:00,Godoy Cruz Antonio Tomba,Deportivo Madryn,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:00,Güemes,Chacarita Juniors,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:00,Midland,Colegiales,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:00,San Telmo,Acassuso,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,21:30,San Martín (Tucumán),Deportivo Maipú,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-01,22:00,Racing (Córdoba),Mitre (Santiago del Estero),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-03,01:00,Atlanta,Patronato,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,00:00,Colón (Santa Fe),Acassuso,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,00:00,Quilmes,Patronato,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,01:00,Atletico Rafaela,San Martín (San Juan),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,01:00,Racing (Córdoba),Almirante Brown,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,18:00,Los Andes,Central Norte,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,20:00,All Boys,Deportivo Madryn,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,20:00,Deportivo Morón,Chaco For Ever,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,20:00,Estudiantes (Buenos Aires),Defensores de Belgrano,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,20:00,San Miguel,San Telmo,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,22:00,Godoy Cruz Antonio Tomba,Ferro Carril Oeste,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-14,23:00,Tristán Suárez,Güemes,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-15,20:00,Agropecuario,Chacarita Juniors,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-15,20:00,Gimnasia y Tiro (Salta),Temperley,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-15,20:00,Midland,Almagro,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-15,21:00,Gimnasia y Esgrima (Jujuy),Colegiales,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-15,21:00,Mitre (Santiago del Estero),Ciudad de Bolívar,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-15,22:00,San Martín (Tucumán),Nueva Chicago,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-17,01:00,Atlanta,Deportivo Maipú,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,01:30,San Martín (San Juan),San Martín (Tucumán),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,18:00,Almagro,Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,20:00,Acassuso,Deportivo Morón,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,20:00,Defensores de Belgrano,Mitre (Santiago del Estero),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,20:00,San Miguel,Racing (Córdoba),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,21:00,Ciudad de Bolívar,Almirante Brown,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,23:00,Deportivo Madryn,Estudiantes (Buenos Aires),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,23:00,Ferro Carril Oeste,Los Andes,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-21,23:00,Tristán Suárez,Gimnasia y Esgrima (Jujuy),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,01:00,Chaco For Ever,Godoy Cruz Antonio Tomba,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,20:00,Chacarita Juniors,Atletico Rafaela,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,20:00,Patronato,Colegiales,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,20:00,San Telmo,Colón (Santa Fe),3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,20:00,Temperley,Atlanta,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,21:00,Central Norte,All Boys,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,21:00,Güemes,Agropecuario,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-22,23:00,Deportivo Maipú,Midland,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-23,20:00,Nueva Chicago,Gimnasia y Tiro (Salta),3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-27,22:15,Ciudad de Bolívar,Agropecuario,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-28,00:00,Colegiales,San Miguel,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-28,02:10,Chaco For Ever,Gimnasia y Esgrima (Jujuy),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-28,02:10,San Martín (San Juan),Racing (Córdoba),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-28,17:00,Atlanta,Ferro Carril Oeste,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-28,19:30,Almagro,Deportivo Morón,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-28,20:00,Almirante Brown,Tristán Suárez,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,19:00,Los Andes,Temperley,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,19:30,Nueva Chicago,All Boys,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,20:00,Chacarita Juniors,Estudiantes (Buenos Aires),0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,20:00,Deportivo Madryn,San Martín (Tucumán),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,20:00,Patronato,Colón (Santa Fe),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,20:00,San Telmo,Quilmes,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,21:00,Deportivo Maipú,Godoy Cruz Antonio Tomba,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,21:00,Güemes,Mitre (Santiago del Estero),2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-29,21:30,Gimnasia y Tiro (Salta),Central Norte,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-30,20:00,Defensores de Belgrano,Atletico Rafaela,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,02:00,Gimnasia y Tiro (Salta),San Martín (San Juan),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,19:30,All Boys,Ferro Carril Oeste,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,20:00,Agropecuario,Tristán Suárez,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,20:00,Colegiales,Almagro,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,20:00,Estudiantes (Buenos Aires),Central Norte,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,20:00,Midland,Temperley,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,20:30,Godoy Cruz Antonio Tomba,Acassuso,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,21:30,San Martín (Tucumán),Chacarita Juniors,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-04,23:00,Colón (Santa Fe),San Miguel,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,00:00,Atletico Rafaela,Güemes,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,19:00,Los Andes,Chaco For Ever,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,19:30,Almirante Brown,Defensores de Belgrano,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,19:30,Deportivo Morón,San Telmo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,21:00,Gimnasia y Esgrima (Jujuy),Patronato,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,21:00,Quilmes,Deportivo Maipú,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,21:00,Racing (Córdoba),Ciudad de Bolívar,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-05,23:00,Mitre (Santiago del Estero),Deportivo Madryn,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-08,00:00,Midland,Acassuso,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-08,01:00,Atlanta,Nueva Chicago,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-11,19:30,Almagro,Patronato,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-11,19:30,San Miguel,Deportivo Morón,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-11,19:30,San Telmo,Godoy Cruz Antonio Tomba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,19:00,Acassuso,Los Andes,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,19:00,Chacarita Juniors,Gimnasia y Tiro (Salta),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,19:00,Defensores de Belgrano,Ciudad de Bolívar,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,19:00,Ferro Carril Oeste,Estudiantes (Buenos Aires),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,19:00,Temperley,Quilmes,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,20:00,Agropecuario,Gimnasia y Esgrima (Jujuy),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,20:00,Deportivo Madryn,Almirante Brown,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,21:00,Central Norte,Mitre (Santiago del Estero),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,21:00,Chaco For Ever,All Boys,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,21:00,Güemes,San Martín (Tucumán),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,22:30,Deportivo Maipú,Colegiales,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-12,23:00,Colón (Santa Fe),Racing (Córdoba),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-13,00:00,Tristán Suárez,Atletico Rafaela,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-13,23:00,Nueva Chicago,Midland,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-14,01:30,San Martín (San Juan),Atlanta,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,00:00,Ciudad de Bolívar,Deportivo Madryn,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,00:00,Patronato,Deportivo Maipú,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,19:00,Los Andes,San Telmo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,19:00,Midland,San Martín (San Juan),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,19:30,All Boys,Acassuso,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,19:30,Deportivo Morón,Colón (Santa Fe),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,20:30,Godoy Cruz Antonio Tomba,San Miguel,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-18,20:30,Quilmes,Nueva Chicago,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,00:00,Gimnasia y Tiro (Salta),Güemes,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,00:00,Racing (Córdoba),Defensores de Belgrano,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,18:00,Colegiales,Temperley,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,19:00,Almirante Brown,Central Norte,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,19:00,Estudiantes (Buenos Aires),Chaco For Ever,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,19:00,Mitre (Santiago del Estero),Ferro Carril Oeste,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,19:30,Gimnasia y Esgrima (Jujuy),Almagro,6,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-19,23:00,San Martín (Tucumán),Tristán Suárez,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-20,00:00,Atletico Rafaela,Agropecuario,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-21,01:00,Atlanta,Chacarita Juniors,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-25,19:30,San Miguel,Los Andes,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-25,19:30,San Telmo,All Boys,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-25,19:30,Temperley,Patronato,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-25,21:30,San Martín (San Juan),Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-25,22:00,Atletico Rafaela,Gimnasia y Esgrima (Jujuy),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,19:00,Deportivo Morón,Racing (Córdoba),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,19:00,Nueva Chicago,Colegiales,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,19:00,Tristán Suárez,Gimnasia y Tiro (Salta),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,19:30,Acassuso,Estudiantes (Buenos Aires),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,19:30,Chacarita Juniors,Midland,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,20:00,Agropecuario,San Martín (Tucumán),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,20:00,Deportivo Madryn,Defensores de Belgrano,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,21:00,Central Norte,Ciudad de Bolívar,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,21:00,Chaco For Ever,Mitre (Santiago del Estero),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,21:00,Güemes,Atlanta,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,22:00,Deportivo Maipú,Almagro,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-26,23:00,Colón (Santa Fe),Godoy Cruz Antonio Tomba,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-28,23:30,Ferro Carril Oeste,Almirante Brown,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-30,00:30,All Boys,San Miguel,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-02,00:00,San Martín (Tucumán),Atletico Rafaela,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-02,19:30,Defensores de Belgrano,Central Norte,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-02,19:30,Estudiantes (Buenos Aires),San Telmo,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-02,19:30,Los Andes,Colón (Santa Fe),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,17:00,Atlanta,Tristán Suárez,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,19:00,Almagro,Temperley,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,19:00,Colegiales,San Martín (San Juan),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,19:00,Mitre (Santiago del Estero),Acassuso,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,19:30,Almirante Brown,Chaco For Ever,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,19:30,Gimnasia y Esgrima (Jujuy),Deportivo Maipú,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,20:00,Ciudad de Bolívar,Ferro Carril Oeste,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,20:00,Patronato,Nueva Chicago,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,20:30,Godoy Cruz Antonio Tomba,Deportivo Morón,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,20:30,Midland,Güemes,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-03,21:00,Racing (Córdoba),Deportivo Madryn,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-04,00:00,Quilmes,Chacarita Juniors,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-05,01:30,Gimnasia y Tiro (Salta),Agropecuario,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-09,19:00,Deportivo Morón,Los Andes,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-09,19:00,San Telmo,Mitre (Santiago del Estero),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-09,19:00,Tristán Suárez,Midland,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-09,19:30,San Miguel,Estudiantes (Buenos Aires),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-09,19:30,Temperley,Deportivo Maipú,0,5,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-09,20:30,San Martín (San Juan),Patronato,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-09,22:00,Atletico Rafaela,Gimnasia y Tiro (Salta),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,19:30,Acassuso,Almirante Brown,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,19:30,Chacarita Juniors,Colegiales,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,20:00,Agropecuario,Atlanta,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,20:00,Güemes,Quilmes,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,20:30,Chaco For Ever,Ciudad de Bolívar,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,20:30,Godoy Cruz Antonio Tomba,Racing (Córdoba),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,21:00,Central Norte,Deportivo Madryn,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-10,22:00,Colón (Santa Fe),All Boys,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-11,23:00,Ferro Carril Oeste,Defensores de Belgrano,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-11,23:30,Nueva Chicago,Almagro,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-13,01:10,San Martín (Tucumán),Gimnasia y Esgrima (Jujuy),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-16,01:00,Racing (Córdoba),Central Norte,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-16,17:00,Atlanta,Atletico Rafaela,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-16,19:00,Los Andes,Godoy Cruz Antonio Tomba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-16,19:30,Almirante Brown,San Telmo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-16,19:30,Estudiantes (Buenos Aires),Colón (Santa Fe),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-16,20:00,Ciudad de Bolívar,Acassuso,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-16,20:00,Colegiales,Güemes,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,19:00,Deportivo Madryn,Ferro Carril Oeste,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,19:30,Almagro,San Martín (San Juan),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,19:30,Gimnasia y Esgrima (Jujuy),Temperley,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,20:00,Mitre (Santiago del Estero),San Miguel,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,20:00,Patronato,Chacarita Juniors,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,20:30,Midland,Agropecuario,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,21:00,Deportivo Maipú,Nueva Chicago,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,21:00,Gimnasia y Tiro (Salta),San Martín (Tucumán),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-17,21:00,Quilmes,Tristán Suárez,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-18,00:00,All Boys,Deportivo Morón,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-18,19:30,Defensores de Belgrano,Chaco For Ever,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-23,19:00,Los Andes,Racing (Córdoba),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-23,19:00,San Telmo,Ciudad de Bolívar,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-23,19:00,Tristán Suárez,Colegiales,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-23,19:30,San Miguel,Almirante Brown,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-23,20:00,Nueva Chicago,Temperley,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-23,20:30,Atletico Rafaela,Midland,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-23,20:30,San Martín (San Juan),Deportivo Maipú,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,18:00,Acassuso,Defensores de Belgrano,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,19:00,Deportivo Morón,Estudiantes (Buenos Aires),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,19:30,Chacarita Juniors,Almagro,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,20:00,Agropecuario,Quilmes,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,20:00,Chaco For Ever,Deportivo Madryn,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,20:00,Ferro Carril Oeste,Central Norte,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,20:30,Godoy Cruz Antonio Tomba,All Boys,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,22:00,Colón (Santa Fe),Mitre (Santiago del Estero),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,22:30,Gimnasia y Tiro (Salta),Gimnasia y Esgrima (Jujuy),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,22:30,Güemes,Patronato,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-24,23:00,San Martín (Tucumán),Atlanta,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-30,01:00,Racing (Córdoba),Ferro Carril Oeste,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-30,19:00,Colegiales,Agropecuario,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-30,19:00,Estudiantes (Buenos Aires),Godoy Cruz Antonio Tomba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-30,19:30,All Boys,Los Andes,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-30,19:30,Almirante Brown,Colón (Santa Fe),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-30,19:30,Defensores de Belgrano,San Telmo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,17:30,Atlanta,Gimnasia y Tiro (Salta),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,19:00,Deportivo Madryn,Acassuso,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,19:30,Almagro,Güemes,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,20:00,Ciudad de Bolívar,San Miguel,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,20:00,Midland,San Martín (Tucumán),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,20:00,Mitre (Santiago del Estero),Deportivo Morón,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,20:00,Patronato,Tristán Suárez,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,20:00,Temperley,San Martín (San Juan),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,20:30,Central Norte,Chaco For Ever,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,21:00,Deportivo Maipú,Chacarita Juniors,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-31,21:00,Quilmes,Atletico Rafaela,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-06,01:30,Gimnasia y Tiro (Salta),Midland,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-06,18:00,Atlanta,Gimnasia y Esgrima (Jujuy),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-06,19:00,Los Andes,Estudiantes (Buenos Aires),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-06,19:30,Acassuso,Central Norte,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-06,19:30,San Miguel,Defensores de Belgrano,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-06,20:30,Atletico Rafaela,Colegiales,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-06,23:00,Tristán Suárez,Almagro,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,19:00,Deportivo Morón,Almirante Brown,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,19:00,San Telmo,Deportivo Madryn,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,19:30,All Boys,Racing (Córdoba),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,19:30,Chacarita Juniors,Temperley,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,20:00,Agropecuario,Patronato,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,20:00,Chaco For Ever,Ferro Carril Oeste,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,20:00,Güemes,Deportivo Maipú,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,20:30,Godoy Cruz Antonio Tomba,Mitre (Santiago del Estero),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,21:00,Colón (Santa Fe),Ciudad de Bolívar,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-06-07,21:30,San Martín (Tucumán),Quilmes,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,00:00,Gimnasia y Esgrima (Jujuy),San Martín (San Juan),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,18:30,Midland,Atlanta,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,19:00,Colegiales,San Martín (Tucumán),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,19:30,Almagro,Agropecuario,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,19:30,Defensores de Belgrano,Colón (Santa Fe),0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,19:30,Nueva Chicago,Chacarita Juniors,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,20:00,Ciudad de Bolívar,Deportivo Morón,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-13,21:00,Quilmes,Gimnasia y Tiro (Salta),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,18:30,Almirante Brown,Godoy Cruz Antonio Tomba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,19:00,Deportivo Madryn,San Miguel,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,19:00,Estudiantes (Buenos Aires),All Boys,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,19:30,Ferro Carril Oeste,Acassuso,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,19:30,Patronato,Atletico Rafaela,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,20:00,Mitre (Santiago del Estero),Los Andes,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,20:00,Racing (Córdoba),Chaco For Ever,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,20:00,Temperley,Güemes,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,20:30,Central Norte,San Telmo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-14,20:30,Deportivo Maipú,Tristán Suárez,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-17,19:00,Gimnasia y Esgrima (Jujuy),Nueva Chicago,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,19:00,Almagro,Atlanta,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,19:00,Ciudad de Bolívar,Estudiantes (Buenos Aires),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,19:00,Colegiales,Quilmes,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,19:00,San Telmo,Racing (Córdoba),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,19:30,Acassuso,San Miguel,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,20:00,Chaco For Ever,Colón (Santa Fe),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,20:00,San Martín (San Juan),Agropecuario,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-20,20:00,Temperley,San Martín (Tucumán),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,19:00,Deportivo Madryn,Los Andes,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,19:30,Almirante Brown,Mitre (Santiago del Estero),3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,19:30,Chacarita Juniors,Tristán Suárez,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,19:30,Defensores de Belgrano,All Boys,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,19:30,Ferro Carril Oeste,Deportivo Morón,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,19:30,Patronato,Midland,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,20:30,Central Norte,Godoy Cruz Antonio Tomba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,20:30,Deportivo Maipú,Gimnasia y Tiro (Salta),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-06-21,21:00,Güemes,Gimnasia y Esgrima (Jujuy),1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-06-23,22:30,Nueva Chicago,Atletico Rafaela,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,19:00,Colegiales,Gimnasia y Tiro (Salta),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,19:30,Almagro,Atletico Rafaela,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,19:30,Almirante Brown,Los Andes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,19:30,Defensores de Belgrano,Deportivo Morón,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,19:30,Nueva Chicago,Güemes,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,19:30,Temperley,Tristán Suárez,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,20:00,Ciudad de Bolívar,Godoy Cruz Antonio Tomba,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-04,22:00,Quilmes,Atlanta,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,19:00,Deportivo Madryn,Colón (Santa Fe),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,19:00,Estudiantes (Buenos Aires),Racing (Córdoba),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,19:30,Chaco For Ever,Acassuso,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,19:30,Ferro Carril Oeste,San Telmo,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,19:30,Patronato,San Martín (Tucumán),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,20:00,Midland,Gimnasia y Esgrima (Jujuy),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,20:00,Mitre (Santiago del Estero),All Boys,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,20:00,San Martín (San Juan),Chacarita Juniors,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,20:30,Central Norte,San Miguel,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-05,20:30,Deportivo Maipú,Agropecuario,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,All Boys,Almirante Brown,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,Atletico Rafaela,Deportivo Maipú,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,Deportivo Morón,Deportivo Madryn,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,Estudiantes (Buenos Aires),Mitre (Santiago del Estero),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,Los Andes,Ciudad de Bolívar,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,San Miguel,Ferro Carril Oeste,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,San Telmo,Chaco For Ever,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-11,19:00,Tristán Suárez,Nueva Chicago,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,19:00,Gimnasia y Esgrima (Jujuy),Chacarita Juniors,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,19:30,Colón (Santa Fe),Central Norte,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,20:00,Agropecuario,Temperley,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,20:00,Güemes,San Martín (San Juan),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,20:00,Midland,Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,20:00,Racing (Córdoba),Acassuso,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,20:30,Godoy Cruz Antonio Tomba,Defensores de Belgrano,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,21:00,Gimnasia y Tiro (Salta),Patronato,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-07-12,22:00,San Martín (Tucumán),Almagro,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-14,01:00,Atlanta,Colegiales,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-17,00:00,Ciudad de Bolívar,All Boys,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-17,00:30,Temperley,Atletico Rafaela,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-17,19:00,Almirante Brown,Estudiantes (Buenos Aires),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-17,19:00,Deportivo Maipú,San Martín (Tucumán),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-17,20:00,Mitre (Santiago del Estero),Racing (Córdoba),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-17,22:00,Nueva Chicago,Agropecuario,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-07-17,23:30,Ferro Carril Oeste,Colón (Santa Fe),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-25,19:00,Estudiantes (Buenos Aires),Ciudad de Bolívar,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-25,19:00,Tristán Suárez,Chacarita Juniors,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-25,20:00,Atletico Rafaela,Nueva Chicago,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-25,23:00,San Martín (Tucumán),Temperley,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,19:00,Agropecuario,San Martín (San Juan),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,19:00,All Boys,Defensores de Belgrano,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,19:00,Los Andes,Deportivo Madryn,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,19:30,Colón (Santa Fe),Chaco For Ever,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,19:30,Deportivo Morón,Ferro Carril Oeste,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,19:30,San Miguel,Acassuso,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,20:00,Gimnasia y Esgrima (Jujuy),Güemes,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,20:00,Midland,Patronato,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,20:00,Mitre (Santiago del Estero),Almirante Brown,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,20:00,Racing (Córdoba),San Telmo,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,20:30,Godoy Cruz Antonio Tomba,Central Norte,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,22:00,Gimnasia y Tiro (Salta),Deportivo Maipú,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-07-26,23:00,Quilmes,Colegiales,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-07-27,00:00,Atlanta,Almagro,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,18:30,Nueva Chicago,San Martín (Tucumán),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,19:00,Acassuso,Colón (Santa Fe),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,19:00,Almagro,Midland,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,19:00,Colegiales,Gimnasia y Esgrima (Jujuy),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,19:00,Defensores de Belgrano,Estudiantes (Buenos Aires),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,19:00,Ferro Carril Oeste,Godoy Cruz Antonio Tomba,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,19:30,Patronato,Quilmes,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-01,19:30,San Martín (San Juan),Atletico Rafaela,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,19:00,Almirante Brown,Racing (Córdoba),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,19:00,Chacarita Juniors,Agropecuario,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,19:00,Ciudad de Bolívar,Mitre (Santiago del Estero),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,19:00,San Telmo,San Miguel,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,19:30,Deportivo Maipú,Atlanta,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,19:30,Temperley,Gimnasia y Tiro (Salta),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,20:00,Chaco For Ever,Deportivo Morón,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,20:00,Deportivo Madryn,All Boys,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-02,20:30,Central Norte,Los Andes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-05,19:00,Almagro,Gimnasia y Tiro (Salta),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-05,23:00,Quilmes,Gimnasia y Esgrima (Jujuy),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-07,00:00,Midland,Deportivo Maipú,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-08,19:00,Agropecuario,Güemes,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-08,19:00,Almirante Brown,Ciudad de Bolívar,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-08,19:00,Estudiantes (Buenos Aires),Deportivo Madryn,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-08,20:00,Atletico Rafaela,Chacarita Juniors,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,18:00,Atlanta,Temperley,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,18:30,Los Andes,Ferro Carril Oeste,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,19:00,Colegiales,Patronato,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,19:00,Deportivo Morón,Acassuso,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,19:30,Colón (Santa Fe),San Telmo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,20:00,Mitre (Santiago del Estero),Defensores de Belgrano,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,20:00,Racing (Córdoba),San Miguel,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,20:30,Godoy Cruz Antonio Tomba,Chaco For Ever,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,21:00,Quilmes,Almagro,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,21:30,Gimnasia y Tiro (Salta),Nueva Chicago,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-08-09,22:00,San Martín (Tucumán),San Martín (San Juan),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-10,19:00,All Boys,Central Norte,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-10,19:00,Gimnasia y Esgrima (Jujuy),Tristán Suárez,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-14,00:30,Atletico Rafaela,Defensores de Belgrano,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-14,19:00,Acassuso,Midland,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,19:00,Agropecuario,Ciudad de Bolívar,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,19:00,Deportivo Morón,Almagro,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,19:00,Ferro Carril Oeste,Atlanta,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,19:00,San Miguel,Colegiales,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,20:00,Mitre (Santiago del Estero),Güemes,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,20:30,Colón (Santa Fe),Patronato,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,22:00,Godoy Cruz Antonio Tomba,Deportivo Maipú,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,23:00,Estudiantes (Buenos Aires),Chacarita Juniors,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-15,23:00,Quilmes,San Telmo,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-16,19:00,Tristán Suárez,Almirante Brown,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-16,20:00,Gimnasia y Esgrima (Jujuy),Chaco For Ever,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-16,21:00,Central Norte,Gimnasia y Tiro (Salta),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-16,21:00,Racing (Córdoba),San Martín (San Juan),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-16,21:00,San Martín (Tucumán),Deportivo Madryn,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-08-16,22:00,Temperley,Los Andes,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-17,19:00,All Boys,Nueva Chicago,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-19,19:00,Chacarita Juniors,Güemes,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-21,19:00,Acassuso,Godoy Cruz Antonio Tomba,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-21,19:30,San Telmo,Deportivo Morón,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-21,23:00,Deportivo Madryn,Mitre (Santiago del Estero),4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,19:00,Tristán Suárez,Agropecuario,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,19:30,Almagro,Colegiales,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,19:30,Defensores de Belgrano,Almirante Brown,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,19:30,Nueva Chicago,Atlanta,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,19:30,Patronato,Gimnasia y Esgrima (Jujuy),3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,19:30,San Martín (San Juan),Gimnasia y Tiro (Salta),3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,19:30,San Miguel,Colón (Santa Fe),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-22,20:00,Chaco For Ever,Los Andes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-23,02:00,Central Norte,Estudiantes (Buenos Aires),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-23,19:00,Chacarita Juniors,San Martín (Tucumán),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-23,19:30,Ciudad de Bolívar,Racing (Córdoba),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-23,19:30,Deportivo Maipú,Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-08-23,20:00,Temperley,Midland,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-24,00:00,Ferro Carril Oeste,All Boys,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-24,20:00,Güemes,Atletico Rafaela,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-25,23:00,Deportivo Madryn,Godoy Cruz Antonio Tomba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-26,19:00,Acassuso,San Telmo,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-26,19:00,Chaco For Ever,San Miguel,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-26,19:00,San Martín (San Juan),Nueva Chicago,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-26,19:30,Patronato,Atlanta,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-27,01:30,Central Norte,Deportivo Morón,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-29,02:00,Gimnasia y Tiro (Salta),Chacarita Juniors,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-29,19:00,Colegiales,Deportivo Maipú,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-29,20:00,Atletico Rafaela,Tristán Suárez,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-29,20:00,Ciudad de Bolívar,Defensores de Belgrano,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-29,20:30,Midland,Nueva Chicago,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,19:00,Almirante Brown,Deportivo Madryn,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,19:00,Mitre (Santiago del Estero),Central Norte,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,19:30,All Boys,Chaco For Ever,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,19:30,Atlanta,San Martín (San Juan),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,19:30,Deportivo Morón,San Miguel,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,19:30,Estudiantes (Buenos Aires),Ferro Carril Oeste,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,19:30,Patronato,Almagro,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,21:00,Racing (Córdoba),Colón (Santa Fe),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,22:00,Godoy Cruz Antonio Tomba,San Telmo,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,22:30,San Martín (Tucumán),Güemes,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-08-30,23:00,Quilmes,Temperley,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-08-31,23:00,Los Andes,Acassuso,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-01,01:00,Gimnasia y Esgrima (Jujuy),Agropecuario,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-02,00:00,Colegiales,Midland,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-04,00:00,Ferro Carril Oeste,Mitre (Santiago del Estero),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-04,19:30,Defensores de Belgrano,Racing (Córdoba),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-05,19:00,San Telmo,Los Andes,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-05,19:00,Tristán Suárez,San Martín (Tucumán),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-05,19:30,Acassuso,All Boys,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-05,19:30,Chacarita Juniors,Atlanta,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-05,21:00,Colón (Santa Fe),Deportivo Morón,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,19:00,Agropecuario,Atletico Rafaela,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,19:00,San Miguel,Godoy Cruz Antonio Tomba,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,19:30,Almagro,Gimnasia y Esgrima (Jujuy),1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,19:30,San Martín (San Juan),Midland,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,20:00,Chaco For Ever,Estudiantes (Buenos Aires),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,20:00,Deportivo Madryn,Ciudad de Bolívar,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,20:00,Deportivo Maipú,Patronato,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,20:00,Temperley,Colegiales,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,21:00,Central Norte,Almirante Brown,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-06,21:00,Güemes,Gimnasia y Tiro (Salta),1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-07,21:00,Nueva Chicago,Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-09,19:30,Defensores de Belgrano,Los Andes,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-12,02:00,Gimnasia y Tiro (Salta),Tristán Suárez,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-12,19:00,Atlanta,Güemes,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-12,19:00,Colegiales,Nueva Chicago,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-12,19:30,All Boys,San Telmo,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-12,19:30,Almagro,Deportivo Maipú,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-12,20:00,Ciudad de Bolívar,Central Norte,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-12,21:00,Quilmes,San Martín (San Juan),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,19:00,Los Andes,San Miguel,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,19:30,Almirante Brown,Ferro Carril Oeste,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,19:30,Estudiantes (Buenos Aires),Acassuso,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,19:30,Patronato,Temperley,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,20:00,Gimnasia y Esgrima (Jujuy),Atletico Rafaela,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,20:00,Mitre (Santiago del Estero),Chaco For Ever,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,20:00,Racing (Córdoba),Deportivo Morón,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,20:30,Midland,Chacarita Juniors,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,22:00,Godoy Cruz Antonio Tomba,Colón (Santa Fe),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-09-13,22:30,San Martín (Tucumán),Agropecuario,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-14,19:30,Defensores de Belgrano,Deportivo Madryn,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-16,19:00,San Martín (San Juan),Tristán Suárez,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-19,19:00,Acassuso,Mitre (Santiago del Estero),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-19,19:30,Ferro Carril Oeste,Ciudad de Bolívar,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-19,19:30,San Miguel,All Boys,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-19,19:30,San Telmo,Estudiantes (Buenos Aires),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-19,20:00,Atletico Rafaela,San Martín (Tucumán),4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-19,20:00,Temperley,Almagro,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,19:00,Agropecuario,Gimnasia y Tiro (Salta),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,19:00,Chacarita Juniors,Quilmes,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,19:00,Deportivo Morón,Godoy Cruz Antonio Tomba,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,20:00,Deportivo Madryn,Racing (Córdoba),2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,20:30,Colón (Santa Fe),Los Andes,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,20:30,Deportivo Maipú,Gimnasia y Esgrima (Jujuy),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,21:00,Central Norte,Defensores de Belgrano,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,21:00,Chaco For Ever,Almirante Brown,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,21:00,Güemes,Midland,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-09-20,21:00,San Martín (San Juan),Colegiales,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-21,19:00,Tristán Suárez,Atlanta,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-21,23:00,Nueva Chicago,Patronato,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-26,00:00,Colegiales,Chacarita Juniors,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-26,19:30,Almirante Brown,Acassuso,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-26,19:30,Estudiantes (Buenos Aires),San Miguel,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-26,20:00,All Boys,Colón (Santa Fe),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-26,20:00,Ciudad de Bolívar,Chaco For Ever,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-26,20:00,Quilmes,Güemes,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-26,23:00,Deportivo Madryn,Central Norte,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,19:30,Almagro,Nueva Chicago,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,19:30,Atlanta,Agropecuario,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,19:30,Defensores de Belgrano,Ferro Carril Oeste,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,19:30,Los Andes,Deportivo Morón,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,20:00,Mitre (Santiago del Estero),San Telmo,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,20:00,Patronato,San Martín (San Juan),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,20:30,Deportivo Maipú,Temperley,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,20:30,Midland,Tristán Suárez,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,21:00,Racing (Córdoba),Godoy Cruz Antonio Tomba,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-09-27,22:00,Gimnasia y Tiro (Salta),Atletico Rafaela,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-09-28,01:00,Gimnasia y Esgrima (Jujuy),San Martín (Tucumán),2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-02,23:00,Ferro Carril Oeste,Deportivo Madryn,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-03,19:00,Acassuso,Ciudad de Bolívar,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-03,19:00,Colón (Santa Fe),Estudiantes (Buenos Aires),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-03,19:00,Deportivo Morón,All Boys,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-03,19:00,San Miguel,Mitre (Santiago del Estero),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-03,19:00,Temperley,Gimnasia y Esgrima (Jujuy),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-03,19:00,Tristán Suárez,Quilmes,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,19:00,Agropecuario,Midland,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,19:30,Chacarita Juniors,Patronato,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,19:30,San Telmo,Almirante Brown,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,20:30,Central Norte,Racing (Córdoba),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,21:00,Güemes,Colegiales,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,21:00,San Martín (San Juan),Almagro,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,21:20,Chaco For Ever,Defensores de Belgrano,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,21:30,Atletico Rafaela,Atlanta,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,22:00,Godoy Cruz Antonio Tomba,Los Andes,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-04,22:30,San Martín (Tucumán),Gimnasia y Tiro (Salta),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-05,21:00,Nueva Chicago,Deportivo Maipú,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-10,19:00,Colegiales,Tristán Suárez,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-10,19:30,Almagro,Chacarita Juniors,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-10,20:00,Quilmes,Agropecuario,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-10,20:30,Midland,Atletico Rafaela,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,19:00,Atlanta,San Martín (Tucumán),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,19:00,Deportivo Madryn,Chaco For Ever,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,19:30,Almirante Brown,San Miguel,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,19:30,Defensores de Belgrano,Acassuso,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,19:30,Estudiantes (Buenos Aires),Deportivo Morón,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,20:00,Gimnasia y Esgrima (Jujuy),Gimnasia y Tiro (Salta),2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,20:00,Mitre (Santiago del Estero),Colón (Santa Fe),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,20:00,Patronato,Güemes,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,20:00,Temperley,Nueva Chicago,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,21:00,Central Norte,Ferro Carril Oeste,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,21:00,Deportivo Maipú,San Martín (San Juan),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-10-11,23:30,Ciudad de Bolívar,San Telmo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-12,21:00,Racing (Córdoba),Los Andes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-12,23:30,All Boys,Godoy Cruz Antonio Tomba,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,01:00,Atletico Rafaela,Quilmes,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,02:00,Gimnasia y Tiro (Salta),Atlanta,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,18:30,Chacarita Juniors,Deportivo Maipú,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,19:00,Agropecuario,Colegiales,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,19:30,Acassuso,Deportivo Madryn,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,19:30,San Miguel,Ciudad de Bolívar,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,20:30,Tristán Suárez,Patronato,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-17,22:00,Colón (Santa Fe),Almirante Brown,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,19:00,Deportivo Morón,Mitre (Santiago del Estero),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,19:30,Los Andes,All Boys,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,19:30,Nueva Chicago,Gimnasia y Esgrima (Jujuy),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,20:00,Ferro Carril Oeste,Racing (Córdoba),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,21:00,Chaco For Ever,Central Norte,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,21:00,Güemes,Almagro,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,22:00,Godoy Cruz Antonio Tomba,Estudiantes (Buenos Aires),6,3,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,22:00,San Martín (San Juan),Temperley,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-10-18,22:30,San Martín (Tucumán),Midland,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-19,19:30,San Telmo,Defensores de Belgrano,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-24,00:00,Colegiales,Atletico Rafaela,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-24,19:30,Almagro,Tristán Suárez,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-24,20:00,Ferro Carril Oeste,Chaco For Ever,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-24,21:00,Quilmes,San Martín (Tucumán),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-24,23:00,Deportivo Madryn,San Telmo,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,01:00,Ciudad de Bolívar,Colón (Santa Fe),0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,19:30,Almirante Brown,Deportivo Morón,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,19:30,Estudiantes (Buenos Aires),Los Andes,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,20:00,Gimnasia y Esgrima (Jujuy),Atlanta,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,20:00,Patronato,Agropecuario,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,20:00,Racing (Córdoba),All Boys,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,20:00,Temperley,Chacarita Juniors,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,21:00,Central Norte,Acassuso,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,21:00,Deportivo Maipú,Güemes,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,21:00,Midland,Gimnasia y Tiro (Salta),3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-10-25,21:00,Mitre (Santiago del Estero),Godoy Cruz Antonio Tomba,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-26,17:00,Nueva Chicago,San Martín (San Juan),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-26,19:30,Defensores de Belgrano,San Miguel,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,Acassuso,Ferro Carril Oeste,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,Agropecuario,Almagro,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,Atlanta,Midland,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,Godoy Cruz Antonio Tomba,Almirante Brown,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,Güemes,Temperley,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,San Martín (San Juan),Gimnasia y Esgrima (Jujuy),5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,San Miguel,Deportivo Madryn,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,San Telmo,Central Norte,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:00,Tristán Suárez,Deportivo Maipú,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,19:30,Los Andes,Mitre (Santiago del Estero),0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,20:00,Deportivo Morón,Ciudad de Bolívar,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,21:00,Chaco For Ever,Racing (Córdoba),3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-10-31,22:00,Colón (Santa Fe),Defensores de Belgrano,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-01,22:30,San Martín (Tucumán),Colegiales,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-38,2026-11-01,23:00,Gimnasia y Tiro (Salta),Quilmes,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-39,2026-11-02,17:00,All Boys,Estudiantes (Buenos Aires),1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-39,2026-11-02,19:00,Atletico Rafaela,Patronato,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-39,2026-11-02,19:00,Chacarita Juniors,Nueva Chicago,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-14,00:00,Gimnasia y Esgrima (Jujuy),Almirante Brown,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-14,19:00,Atlanta,Estudiantes (Buenos Aires),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-14,20:00,Temperley,Ciudad de Bolívar,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-14,22:00,Colón (Santa Fe),Midland,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-15,00:30,Ferro Carril Oeste,Gimnasia y Tiro (Salta),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-15,19:00,Deportivo Morón,Colegiales,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-40,2026-11-15,21:00,Godoy Cruz Antonio Tomba,Tristán Suárez,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-11-21,21:00,Ciudad de Bolívar,Atlanta,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-11-21,21:30,Colón (Santa Fe),Deportivo Morón,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-41,2026-11-22,01:30,Gimnasia y Esgrima (Jujuy),Deportivo Madryn,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-11-23,01:00,Gimnasia y Tiro (Salta),Tristán Suárez,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-11-27,23:00,Atlanta,Ciudad de Bolívar,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-11-28,00:00,Deportivo Madryn,Gimnasia y Esgrima (Jujuy),2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-11-28,01:00,Deportivo Morón,Colón (Santa Fe),0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-42,2026-11-28,01:00,Tristán Suárez,Gimnasia y Tiro (Salta),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-43,2026-12-02,00:00,Colón (Santa Fe),Tristán Suárez,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-43,2026-12-02,00:00,Deportivo Madryn,Atlanta,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-43,2026-12-06,23:00,Atlanta,Deportivo Madryn,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-44,2026-12-07,01:00,Tristán Suárez,Colón (Santa Fe),1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-44,2026-12-13,00:00,Colón (Santa Fe),Deportivo Madryn,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-45,2026-12-19,21:30,Deportivo Madryn,Colón (Santa Fe),3,2,H,,,,,,,,,,,,,,,,,,,,,espn
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+1,2026-02-13,21:30,San Miguel,Central Norte,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,4,espn
+1,2026-02-14,00:00,Colón (Santa Fe),Deportivo Madryn,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,59,92",espn
+1,2026-02-14,01:00,Atletico Rafaela,Almagro,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+1,2026-02-14,01:30,Godoy Cruz Antonio Tomba,Ciudad de Bolívar,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"59,86",espn
+1,2026-02-14,02:00,Gimnasia y Tiro (Salta),Colegiales,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,33,65",espn
+1,2026-02-14,21:00,Acassuso,Chaco For Ever,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"37,48",espn
+1,2026-02-14,21:00,All Boys,Mitre (Santiago del Estero),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,33,80",espn
+1,2026-02-14,21:00,Deportivo Morón,Defensores de Belgrano,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,57",espn
+1,2026-02-14,21:00,San Telmo,Ferro Carril Oeste,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,88",espn
+1,2026-02-14,22:00,Agropecuario,Deportivo Maipú,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"40,60,89",espn
+1,2026-02-14,23:00,Tristán Suárez,Temperley,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+1,2026-02-15,21:00,Chacarita Juniors,San Martín (San Juan),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"11,37",espn
+1,2026-02-15,21:00,Güemes,Nueva Chicago,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,67,espn
+1,2026-02-15,21:30,Los Andes,Almirante Brown,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+1,2026-02-15,23:00,Racing (Córdoba),Estudiantes (Buenos Aires),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,17,espn
+1,2026-02-15,23:00,San Martín (Tucumán),Patronato,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+2,2026-02-16,21:00,Atlanta,Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,91,espn
+2,2026-02-16,21:00,Gimnasia y Esgrima (Jujuy),Midland,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"29,34,93",espn
+2,2026-02-21,00:00,Deportivo Maipú,Atletico Rafaela,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,45,68",espn
+2,2026-02-21,00:00,Patronato,Gimnasia y Tiro (Salta),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"31,76,78",espn
+2,2026-02-21,00:00,Quilmes,Midland,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+2,2026-02-21,00:00,San Martín (San Juan),Güemes,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,48,72",espn
+2,2026-02-21,21:00,Acassuso,Racing (Córdoba),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"37,80,90",espn
+2,2026-02-21,21:00,Almagro,San Martín (Tucumán),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,6,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,2,espn
+2,2026-02-21,21:00,Nueva Chicago,Tristán Suárez,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+2,2026-02-21,23:00,Deportivo Madryn,Deportivo Morón,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"11,67",espn
+2,2026-02-21,23:00,Ferro Carril Oeste,San Miguel,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"45,96",espn
+2,2026-02-22,00:00,Colegiales,Atlanta,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,60,espn
+2,2026-02-22,00:00,Temperley,Agropecuario,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,47,espn
+2,2026-02-22,01:00,Chaco For Ever,San Telmo,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,29,44,96",espn
+2,2026-02-22,21:00,Almirante Brown,All Boys,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,5,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"14,22,48",espn
+2,2026-02-22,21:00,Chacarita Juniors,Gimnasia y Esgrima (Jujuy),3,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,53,83,85",espn
+2,2026-02-22,21:00,Ciudad de Bolívar,Los Andes,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"7,86",espn
+2,2026-02-22,21:00,Defensores de Belgrano,Godoy Cruz Antonio Tomba,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"1,31",espn
+2,2026-02-22,22:00,Central Norte,Colón (Santa Fe),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+3,2026-02-23,14:45,Mitre (Santiago del Estero),Estudiantes (Buenos Aires),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,73,espn
+3,2026-02-28,00:30,Agropecuario,Nueva Chicago,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"75,86",espn
+3,2026-02-28,00:30,Colón (Santa Fe),Ferro Carril Oeste,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"55,73",espn
+3,2026-02-28,02:00,Gimnasia y Tiro (Salta),Almagro,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"48,65",espn
+3,2026-02-28,21:00,Los Andes,Defensores de Belgrano,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,96,espn
+3,2026-02-28,21:00,San Miguel,Chaco For Ever,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"67,84",espn
+3,2026-03-01,00:30,Atletico Rafaela,Temperley,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,36,espn
+3,2026-03-01,00:30,Estudiantes (Buenos Aires),Almirante Brown,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,71,espn
+3,2026-03-01,00:30,Tristán Suárez,San Martín (San Juan),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"1,38,52",espn
+3,2026-03-01,21:00,All Boys,Ciudad de Bolívar,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+3,2026-03-01,21:00,Deportivo Morón,Central Norte,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"58,71",espn
+3,2026-03-01,21:00,Gimnasia y Esgrima (Jujuy),Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,7,espn
+3,2026-03-01,21:00,Godoy Cruz Antonio Tomba,Deportivo Madryn,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+3,2026-03-01,21:00,Güemes,Chacarita Juniors,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"16,30,70",espn
+3,2026-03-01,21:00,Midland,Colegiales,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,84",espn
+3,2026-03-01,21:00,San Telmo,Acassuso,2,3,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,13,43,47,80",espn
+3,2026-03-01,21:30,San Martín (Tucumán),Deportivo Maipú,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,46,54,56",espn
+3,2026-03-01,22:00,Racing (Córdoba),Mitre (Santiago del Estero),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+4,2026-03-03,01:00,Atlanta,Patronato,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+5,2026-03-14,00:00,Colón (Santa Fe),Acassuso,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,58,espn
+5,2026-03-14,00:00,Quilmes,Patronato,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,35,74",espn
+5,2026-03-14,01:00,Atletico Rafaela,San Martín (San Juan),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,82,espn
+5,2026-03-14,01:00,Racing (Córdoba),Almirante Brown,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,50,58",espn
+5,2026-03-14,18:00,Los Andes,Central Norte,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+5,2026-03-14,20:00,All Boys,Deportivo Madryn,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,60,espn
+5,2026-03-14,20:00,Deportivo Morón,Chaco For Ever,3,2,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"17,20,46,56,66",espn
+5,2026-03-14,20:00,Estudiantes (Buenos Aires),Defensores de Belgrano,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,34",espn
+5,2026-03-14,20:00,San Miguel,San Telmo,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"49,87",espn
+5,2026-03-14,22:00,Godoy Cruz Antonio Tomba,Ferro Carril Oeste,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"8,32,83",espn
+5,2026-03-14,23:00,Tristán Suárez,Güemes,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"42,48",espn
+5,2026-03-15,20:00,Agropecuario,Chacarita Juniors,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"29,61",espn
+5,2026-03-15,20:00,Gimnasia y Tiro (Salta),Temperley,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+5,2026-03-15,20:00,Midland,Almagro,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"39,78",espn
+5,2026-03-15,21:00,Gimnasia y Esgrima (Jujuy),Colegiales,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"30,46,57",espn
+5,2026-03-15,21:00,Mitre (Santiago del Estero),Ciudad de Bolívar,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"38,89",espn
+5,2026-03-15,22:00,San Martín (Tucumán),Nueva Chicago,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"24,31",espn
+6,2026-03-17,01:00,Atlanta,Deportivo Maipú,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,61,72,80",espn
+6,2026-03-21,01:30,San Martín (San Juan),San Martín (Tucumán),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,95",espn
+6,2026-03-21,18:00,Almagro,Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,54,espn
+6,2026-03-21,20:00,Acassuso,Deportivo Morón,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,3,6,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"44,46,71",espn
+6,2026-03-21,20:00,Defensores de Belgrano,Mitre (Santiago del Estero),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,4,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+6,2026-03-21,20:00,San Miguel,Racing (Córdoba),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,14,73",espn
+6,2026-03-21,21:00,Ciudad de Bolívar,Almirante Brown,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+6,2026-03-21,23:00,Deportivo Madryn,Estudiantes (Buenos Aires),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"26,40,50",espn
+6,2026-03-21,23:00,Ferro Carril Oeste,Los Andes,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,48",espn
+6,2026-03-21,23:00,Tristán Suárez,Gimnasia y Esgrima (Jujuy),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,82,89",espn
+6,2026-03-22,01:00,Chaco For Ever,Godoy Cruz Antonio Tomba,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,56",espn
+6,2026-03-22,20:00,Chacarita Juniors,Atletico Rafaela,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,90,espn
+6,2026-03-22,20:00,Patronato,Colegiales,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"38,52",espn
+6,2026-03-22,20:00,San Telmo,Colón (Santa Fe),3,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"41,50,64,73",espn
+6,2026-03-22,20:00,Temperley,Atlanta,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,5,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"24,34,80",espn
+6,2026-03-22,21:00,Central Norte,All Boys,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,64,espn
+6,2026-03-22,21:00,Güemes,Agropecuario,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"24,76",espn
+6,2026-03-22,23:00,Deportivo Maipú,Midland,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,12,espn
+7,2026-03-23,20:00,Nueva Chicago,Gimnasia y Tiro (Salta),3,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"35,42,46,74",espn
+7,2026-03-27,22:15,Ciudad de Bolívar,Agropecuario,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+7,2026-03-28,00:00,Colegiales,San Miguel,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+7,2026-03-28,02:10,Chaco For Ever,Gimnasia y Esgrima (Jujuy),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,79,80",espn
+7,2026-03-28,02:10,San Martín (San Juan),Racing (Córdoba),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+7,2026-03-28,17:00,Atlanta,Ferro Carril Oeste,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,62,espn
+7,2026-03-28,19:30,Almagro,Deportivo Morón,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"11,46",espn
+7,2026-03-28,20:00,Almirante Brown,Tristán Suárez,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,5,espn
+7,2026-03-29,19:00,Los Andes,Temperley,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,92,espn
+7,2026-03-29,19:30,Nueva Chicago,All Boys,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+7,2026-03-29,20:00,Chacarita Juniors,Estudiantes (Buenos Aires),0,3,A,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"35,41,80",espn
+7,2026-03-29,20:00,Deportivo Madryn,San Martín (Tucumán),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,4,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,49",espn
+7,2026-03-29,20:00,Patronato,Colón (Santa Fe),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"56,60",espn
+7,2026-03-29,20:00,San Telmo,Quilmes,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,43,60",espn
+7,2026-03-29,21:00,Deportivo Maipú,Godoy Cruz Antonio Tomba,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,4,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,48,espn
+7,2026-03-29,21:00,Güemes,Mitre (Santiago del Estero),2,2,D,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"36,55,62,68",espn
+7,2026-03-29,21:30,Gimnasia y Tiro (Salta),Central Norte,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,4,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,6,espn
+8,2026-03-30,20:00,Defensores de Belgrano,Atletico Rafaela,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"26,53",espn
+8,2026-04-04,02:00,Gimnasia y Tiro (Salta),San Martín (San Juan),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,6,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,46",espn
+8,2026-04-04,19:30,All Boys,Ferro Carril Oeste,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+8,2026-04-04,20:00,Agropecuario,Tristán Suárez,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,14",espn
+8,2026-04-04,20:00,Colegiales,Almagro,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,90,espn
+8,2026-04-04,20:00,Estudiantes (Buenos Aires),Central Norte,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,12,espn
+8,2026-04-04,20:00,Midland,Temperley,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,6,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+8,2026-04-04,20:30,Godoy Cruz Antonio Tomba,Acassuso,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"66,84",espn
+8,2026-04-04,21:30,San Martín (Tucumán),Chacarita Juniors,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"23,50",espn
+8,2026-04-04,23:00,Colón (Santa Fe),San Miguel,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,13,63",espn
+8,2026-04-05,00:00,Atletico Rafaela,Güemes,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,47,83",espn
+8,2026-04-05,19:00,Los Andes,Chaco For Ever,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,78",espn
+8,2026-04-05,19:30,Almirante Brown,Defensores de Belgrano,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"58,86",espn
+8,2026-04-05,19:30,Deportivo Morón,San Telmo,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,77,espn
+8,2026-04-05,21:00,Gimnasia y Esgrima (Jujuy),Patronato,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,94",espn
+8,2026-04-05,21:00,Quilmes,Deportivo Maipú,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"26,60,89",espn
+8,2026-04-05,21:00,Racing (Córdoba),Ciudad de Bolívar,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"1,67",espn
+8,2026-04-05,23:00,Mitre (Santiago del Estero),Deportivo Madryn,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"30,33,46,95",espn
+9,2026-04-08,00:00,Midland,Acassuso,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,53,espn
+9,2026-04-08,01:00,Atlanta,Nueva Chicago,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"27,49,95",espn
+9,2026-04-11,19:30,Almagro,Patronato,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,47,espn
+9,2026-04-11,19:30,San Miguel,Deportivo Morón,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,5,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"5,48,53",espn
+9,2026-04-11,19:30,San Telmo,Godoy Cruz Antonio Tomba,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,66",espn
+9,2026-04-12,19:00,Acassuso,Los Andes,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,57,espn
+9,2026-04-12,19:00,Chacarita Juniors,Gimnasia y Tiro (Salta),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,37",espn
+9,2026-04-12,19:00,Defensores de Belgrano,Ciudad de Bolívar,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+9,2026-04-12,19:00,Ferro Carril Oeste,Estudiantes (Buenos Aires),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,11,espn
+9,2026-04-12,19:00,Temperley,Quilmes,3,3,D,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"14,21,44,70,81,96",espn
+9,2026-04-12,20:00,Agropecuario,Gimnasia y Esgrima (Jujuy),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,3,46",espn
+9,2026-04-12,20:00,Deportivo Madryn,Almirante Brown,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,56,94",espn
+9,2026-04-12,21:00,Central Norte,Mitre (Santiago del Estero),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"53,84",espn
+9,2026-04-12,21:00,Chaco For Ever,All Boys,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,6,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"91,95",espn
+9,2026-04-12,21:00,Güemes,San Martín (Tucumán),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,86",espn
+9,2026-04-12,22:30,Deportivo Maipú,Colegiales,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,46,54,75",espn
+9,2026-04-12,23:00,Colón (Santa Fe),Racing (Córdoba),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,62,espn
+10,2026-04-13,00:00,Tristán Suárez,Atletico Rafaela,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-04-13,23:00,Nueva Chicago,Midland,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,4,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"36,47,96,97",espn
+10,2026-04-14,01:30,San Martín (San Juan),Atlanta,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,74,93",espn
+10,2026-04-18,00:00,Ciudad de Bolívar,Deportivo Madryn,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,87,espn
+10,2026-04-18,00:00,Patronato,Deportivo Maipú,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-04-18,19:00,Los Andes,San Telmo,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-04-18,19:00,Midland,San Martín (San Juan),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,57,espn
+10,2026-04-18,19:30,All Boys,Acassuso,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-04-18,19:30,Deportivo Morón,Colón (Santa Fe),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,46",espn
+10,2026-04-18,20:30,Godoy Cruz Antonio Tomba,San Miguel,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-04-18,20:30,Quilmes,Nueva Chicago,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-04-19,00:00,Gimnasia y Tiro (Salta),Güemes,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"42,50",espn
+10,2026-04-19,00:00,Racing (Córdoba),Defensores de Belgrano,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"56,61,73",espn
+10,2026-04-19,18:00,Colegiales,Temperley,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,47",espn
+10,2026-04-19,19:00,Almirante Brown,Central Norte,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,85,espn
+10,2026-04-19,19:00,Estudiantes (Buenos Aires),Chaco For Ever,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-04-19,19:00,Mitre (Santiago del Estero),Ferro Carril Oeste,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,76,espn
+10,2026-04-19,19:30,Gimnasia y Esgrima (Jujuy),Almagro,6,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,33,48,49,52,80,88",espn
+10,2026-04-19,23:00,San Martín (Tucumán),Tristán Suárez,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,1,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+11,2026-04-20,00:00,Atletico Rafaela,Agropecuario,4,1,H,,,,0,0,0,0,0,0,0,0,,,,,5,3,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"23,58,61,72,75",espn
+11,2026-04-21,01:00,Atlanta,Chacarita Juniors,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,52,espn
+11,2026-04-25,19:30,San Miguel,Los Andes,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"15,60",espn
+11,2026-04-25,19:30,San Telmo,All Boys,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,50,espn
+11,2026-04-25,19:30,Temperley,Patronato,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+11,2026-04-25,21:30,San Martín (San Juan),Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,25,espn
+11,2026-04-25,22:00,Atletico Rafaela,Gimnasia y Esgrima (Jujuy),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+11,2026-04-26,19:00,Deportivo Morón,Racing (Córdoba),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,5,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"47,58,73",espn
+11,2026-04-26,19:00,Nueva Chicago,Colegiales,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+11,2026-04-26,19:00,Tristán Suárez,Gimnasia y Tiro (Salta),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"17,36,74",espn
+11,2026-04-26,19:30,Acassuso,Estudiantes (Buenos Aires),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,74,espn
+11,2026-04-26,19:30,Chacarita Juniors,Midland,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,78,espn
+11,2026-04-26,20:00,Agropecuario,San Martín (Tucumán),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,95",espn
+11,2026-04-26,20:00,Deportivo Madryn,Defensores de Belgrano,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"11,60,92",espn
+11,2026-04-26,21:00,Central Norte,Ciudad de Bolívar,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,24,espn
+11,2026-04-26,21:00,Chaco For Ever,Mitre (Santiago del Estero),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"5,55",espn
+11,2026-04-26,21:00,Güemes,Atlanta,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"70,86",espn
+11,2026-04-26,22:00,Deportivo Maipú,Almagro,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,39,espn
+11,2026-04-26,23:00,Colón (Santa Fe),Godoy Cruz Antonio Tomba,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,4,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+12,2026-04-28,23:30,Ferro Carril Oeste,Almirante Brown,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,11,espn
+12,2026-04-30,00:30,All Boys,San Miguel,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"52,78",espn
+12,2026-05-02,00:00,San Martín (Tucumán),Atletico Rafaela,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"10,17,85",espn
+12,2026-05-02,19:30,Defensores de Belgrano,Central Norte,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,66",espn
+12,2026-05-02,19:30,Estudiantes (Buenos Aires),San Telmo,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,3,2,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,23",espn
+12,2026-05-02,19:30,Los Andes,Colón (Santa Fe),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"35,55",espn
+12,2026-05-03,17:00,Atlanta,Tristán Suárez,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,38,46,69",espn
+12,2026-05-03,19:00,Almagro,Temperley,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"24,71",espn
+12,2026-05-03,19:00,Colegiales,San Martín (San Juan),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"1,84",espn
+12,2026-05-03,19:00,Mitre (Santiago del Estero),Acassuso,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,80",espn
+12,2026-05-03,19:30,Almirante Brown,Chaco For Ever,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,84,espn
+12,2026-05-03,19:30,Gimnasia y Esgrima (Jujuy),Deportivo Maipú,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,67",espn
+12,2026-05-03,20:00,Ciudad de Bolívar,Ferro Carril Oeste,2,4,A,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,38,49,61,81,88",espn
+12,2026-05-03,20:00,Patronato,Nueva Chicago,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"35,41,77",espn
+12,2026-05-03,20:30,Godoy Cruz Antonio Tomba,Deportivo Morón,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,5,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"10,37,39,47",espn
+12,2026-05-03,20:30,Midland,Güemes,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"33,52,80",espn
+12,2026-05-03,21:00,Racing (Córdoba),Deportivo Madryn,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,27,78,88",espn
+13,2026-05-04,00:00,Quilmes,Chacarita Juniors,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+13,2026-05-05,01:30,Gimnasia y Tiro (Salta),Agropecuario,2,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,38,46,83,84",espn
+13,2026-05-09,19:00,Deportivo Morón,Los Andes,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+13,2026-05-09,19:00,San Telmo,Mitre (Santiago del Estero),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+13,2026-05-09,19:00,Tristán Suárez,Midland,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"15,48,54,93",espn
+13,2026-05-09,19:30,San Miguel,Estudiantes (Buenos Aires),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"50,84",espn
+13,2026-05-09,19:30,Temperley,Deportivo Maipú,0,5,A,,,,0,0,0,0,0,0,0,0,,,,,5,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,13,27,38,78",espn
+13,2026-05-09,20:30,San Martín (San Juan),Patronato,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"60,75",espn
+13,2026-05-09,22:00,Atletico Rafaela,Gimnasia y Tiro (Salta),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,63,espn
+13,2026-05-10,19:30,Acassuso,Almirante Brown,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+13,2026-05-10,19:30,Chacarita Juniors,Colegiales,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"53,94",espn
+13,2026-05-10,20:00,Agropecuario,Atlanta,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+13,2026-05-10,20:00,Güemes,Quilmes,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"53,69,82",espn
+13,2026-05-10,20:30,Chaco For Ever,Ciudad de Bolívar,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,54,espn
+13,2026-05-10,20:30,Godoy Cruz Antonio Tomba,Racing (Córdoba),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,25,80",espn
+13,2026-05-10,21:00,Central Norte,Deportivo Madryn,2,3,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,6,45,47,78",espn
+13,2026-05-10,22:00,Colón (Santa Fe),All Boys,3,2,H,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"5,32,58,63,94",espn
+14,2026-05-11,23:00,Ferro Carril Oeste,Defensores de Belgrano,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"34,46,65",espn
+14,2026-05-11,23:30,Nueva Chicago,Almagro,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,27,42",espn
+14,2026-05-13,01:10,San Martín (Tucumán),Gimnasia y Esgrima (Jujuy),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"68,93",espn
+14,2026-05-16,01:00,Racing (Córdoba),Central Norte,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"29,78,91",espn
+14,2026-05-16,17:00,Atlanta,Atletico Rafaela,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"39,81",espn
+14,2026-05-16,19:00,Los Andes,Godoy Cruz Antonio Tomba,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,33,espn
+14,2026-05-16,19:30,Almirante Brown,San Telmo,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+14,2026-05-16,19:30,Estudiantes (Buenos Aires),Colón (Santa Fe),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,6,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"17,45",espn
+14,2026-05-16,20:00,Ciudad de Bolívar,Acassuso,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,61,espn
+14,2026-05-16,20:00,Colegiales,Güemes,4,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"29,59,70,75,86",espn
+14,2026-05-17,19:00,Deportivo Madryn,Ferro Carril Oeste,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,64,espn
+14,2026-05-17,19:30,Almagro,San Martín (San Juan),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,5,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"50,88,92",espn
+14,2026-05-17,19:30,Gimnasia y Esgrima (Jujuy),Temperley,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,69,espn
+14,2026-05-17,20:00,Mitre (Santiago del Estero),San Miguel,4,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,0,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,57,83,89",espn
+14,2026-05-17,20:00,Patronato,Chacarita Juniors,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"48,69",espn
+14,2026-05-17,20:30,Midland,Agropecuario,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"10,65",espn
+14,2026-05-17,21:00,Deportivo Maipú,Nueva Chicago,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,68,espn
+14,2026-05-17,21:00,Gimnasia y Tiro (Salta),San Martín (Tucumán),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,86,espn
+14,2026-05-17,21:00,Quilmes,Tristán Suárez,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,7,espn
+15,2026-05-18,00:00,All Boys,Deportivo Morón,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,0,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,90,espn
+15,2026-05-18,19:30,Defensores de Belgrano,Chaco For Ever,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+15,2026-05-23,19:00,Los Andes,Racing (Córdoba),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"56,67",espn
+15,2026-05-23,19:00,San Telmo,Ciudad de Bolívar,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,61,espn
+15,2026-05-23,19:00,Tristán Suárez,Colegiales,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+15,2026-05-23,19:30,San Miguel,Almirante Brown,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,96,espn
+15,2026-05-23,20:00,Nueva Chicago,Temperley,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"30,95",espn
+15,2026-05-23,20:30,Atletico Rafaela,Midland,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,56,espn
+15,2026-05-23,20:30,San Martín (San Juan),Deportivo Maipú,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,64,80",espn
+15,2026-05-24,18:00,Acassuso,Defensores de Belgrano,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,5,espn
+15,2026-05-24,19:00,Deportivo Morón,Estudiantes (Buenos Aires),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,92",espn
+15,2026-05-24,19:30,Chacarita Juniors,Almagro,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,66,espn
+15,2026-05-24,20:00,Agropecuario,Quilmes,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+15,2026-05-24,20:00,Chaco For Ever,Deportivo Madryn,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,4,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,26,54",espn
+15,2026-05-24,20:00,Ferro Carril Oeste,Central Norte,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,52,espn
+15,2026-05-24,20:30,Godoy Cruz Antonio Tomba,All Boys,4,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"15,40,59,66",espn
+15,2026-05-24,22:00,Colón (Santa Fe),Mitre (Santiago del Estero),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"23,61",espn
+15,2026-05-24,22:30,Gimnasia y Tiro (Salta),Gimnasia y Esgrima (Jujuy),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"66,90",espn
+15,2026-05-24,22:30,Güemes,Patronato,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,88,espn
+15,2026-05-24,23:00,San Martín (Tucumán),Atlanta,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,59,espn
+16,2026-05-30,01:00,Racing (Córdoba),Ferro Carril Oeste,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+16,2026-05-30,19:00,Colegiales,Agropecuario,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+16,2026-05-30,19:00,Estudiantes (Buenos Aires),Godoy Cruz Antonio Tomba,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,47,espn
+16,2026-05-30,19:30,All Boys,Los Andes,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+16,2026-05-30,19:30,Almirante Brown,Colón (Santa Fe),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,75",espn
+16,2026-05-30,19:30,Defensores de Belgrano,San Telmo,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,48,espn
+16,2026-05-31,17:30,Atlanta,Gimnasia y Tiro (Salta),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,5,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"77,87",espn
+16,2026-05-31,19:00,Deportivo Madryn,Acassuso,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+16,2026-05-31,19:30,Almagro,Güemes,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"56,69",espn
+16,2026-05-31,20:00,Ciudad de Bolívar,San Miguel,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"24,30",espn
+16,2026-05-31,20:00,Midland,San Martín (Tucumán),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"36,84",espn
+16,2026-05-31,20:00,Mitre (Santiago del Estero),Deportivo Morón,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,40,51,80",espn
+16,2026-05-31,20:00,Patronato,Tristán Suárez,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,42",espn
+16,2026-05-31,20:00,Temperley,San Martín (San Juan),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"14,28,56",espn
+16,2026-05-31,20:30,Central Norte,Chaco For Ever,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,5,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,70",espn
+16,2026-05-31,21:00,Deportivo Maipú,Chacarita Juniors,3,2,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"49,63,66,80,83",espn
+16,2026-05-31,21:00,Quilmes,Atletico Rafaela,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"41,69",espn
+17,2026-06-06,01:30,Gimnasia y Tiro (Salta),Midland,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,81,espn
+17,2026-06-06,18:00,Atlanta,Gimnasia y Esgrima (Jujuy),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,57,92",espn
+17,2026-06-06,19:00,Los Andes,Estudiantes (Buenos Aires),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+17,2026-06-06,19:30,Acassuso,Central Norte,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,26,38",espn
+17,2026-06-06,19:30,San Miguel,Defensores de Belgrano,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,0,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+17,2026-06-06,20:30,Atletico Rafaela,Colegiales,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,13,espn
+17,2026-06-06,23:00,Tristán Suárez,Almagro,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+17,2026-06-07,19:00,Deportivo Morón,Almirante Brown,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,2,espn
+17,2026-06-07,19:00,San Telmo,Deportivo Madryn,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+17,2026-06-07,19:30,All Boys,Racing (Córdoba),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,37",espn
+17,2026-06-07,19:30,Chacarita Juniors,Temperley,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,20,espn
+17,2026-06-07,20:00,Agropecuario,Patronato,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,5,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"24,56",espn
+17,2026-06-07,20:00,Chaco For Ever,Ferro Carril Oeste,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,4,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"59,62,79",espn
+17,2026-06-07,20:00,Güemes,Deportivo Maipú,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,90,espn
+17,2026-06-07,20:30,Godoy Cruz Antonio Tomba,Mitre (Santiago del Estero),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,49,93",espn
+17,2026-06-07,21:00,Colón (Santa Fe),Ciudad de Bolívar,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+17,2026-06-07,21:30,San Martín (Tucumán),Quilmes,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+18,2026-06-13,00:00,Gimnasia y Esgrima (Jujuy),San Martín (San Juan),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"67,73,83",espn
+18,2026-06-13,18:30,Midland,Atlanta,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,29,100",espn
+18,2026-06-13,19:00,Colegiales,San Martín (Tucumán),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"66,81",espn
+18,2026-06-13,19:30,Almagro,Agropecuario,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"67,92,95",espn
+18,2026-06-13,19:30,Defensores de Belgrano,Colón (Santa Fe),0,3,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"10,22,49",espn
+18,2026-06-13,19:30,Nueva Chicago,Chacarita Juniors,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"60,92",espn
+18,2026-06-13,20:00,Ciudad de Bolívar,Deportivo Morón,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"33,43,88",espn
+18,2026-06-13,21:00,Quilmes,Gimnasia y Tiro (Salta),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,47,espn
+18,2026-06-14,18:30,Almirante Brown,Godoy Cruz Antonio Tomba,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,59,espn
+18,2026-06-14,19:00,Deportivo Madryn,San Miguel,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,56,68,78",espn
+18,2026-06-14,19:00,Estudiantes (Buenos Aires),All Boys,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"7,78,85",espn
+18,2026-06-14,19:30,Ferro Carril Oeste,Acassuso,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"47,75,76",espn
+18,2026-06-14,19:30,Patronato,Atletico Rafaela,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+18,2026-06-14,20:00,Mitre (Santiago del Estero),Los Andes,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,23,62",espn
+18,2026-06-14,20:00,Racing (Córdoba),Chaco For Ever,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"29,53",espn
+18,2026-06-14,20:00,Temperley,Güemes,4,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,24,28,56,75",espn
+18,2026-06-14,20:30,Central Norte,San Telmo,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+18,2026-06-14,20:30,Deportivo Maipú,Tristán Suárez,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,82,espn
+19,2026-06-17,19:00,Gimnasia y Esgrima (Jujuy),Nueva Chicago,4,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"29,44,74,83",espn
+19,2026-06-20,19:00,Almagro,Atlanta,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"49,98",espn
+19,2026-06-20,19:00,Ciudad de Bolívar,Estudiantes (Buenos Aires),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,66,84",espn
+19,2026-06-20,19:00,Colegiales,Quilmes,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,54,85,93",espn
+19,2026-06-20,19:00,San Telmo,Racing (Córdoba),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"14,20",espn
+19,2026-06-20,19:30,Acassuso,San Miguel,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,5,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"16,98",espn
+19,2026-06-20,20:00,Chaco For Ever,Colón (Santa Fe),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,73,espn
+19,2026-06-20,20:00,San Martín (San Juan),Agropecuario,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,85",espn
+19,2026-06-20,20:00,Temperley,San Martín (Tucumán),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"34,80",espn
+19,2026-06-21,19:00,Deportivo Madryn,Los Andes,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,6,4,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,22,34",espn
+19,2026-06-21,19:30,Almirante Brown,Mitre (Santiago del Estero),3,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"24,46,79,94",espn
+19,2026-06-21,19:30,Chacarita Juniors,Tristán Suárez,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+19,2026-06-21,19:30,Defensores de Belgrano,All Boys,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,70,espn
+19,2026-06-21,19:30,Ferro Carril Oeste,Deportivo Morón,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,83,espn
+19,2026-06-21,19:30,Patronato,Midland,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"27,65",espn
+19,2026-06-21,20:30,Central Norte,Godoy Cruz Antonio Tomba,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,32,espn
+19,2026-06-21,20:30,Deportivo Maipú,Gimnasia y Tiro (Salta),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+19,2026-06-21,21:00,Güemes,Gimnasia y Esgrima (Jujuy),1,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"30,34,40,59",espn
+20,2026-06-23,22:30,Nueva Chicago,Atletico Rafaela,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+21,2026-07-04,19:00,Colegiales,Gimnasia y Tiro (Salta),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"13,42,71",espn
+21,2026-07-04,19:30,Almagro,Atletico Rafaela,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,83,espn
+21,2026-07-04,19:30,Almirante Brown,Los Andes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,75,espn
+21,2026-07-04,19:30,Defensores de Belgrano,Deportivo Morón,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"17,60,68",espn
+21,2026-07-04,19:30,Nueva Chicago,Güemes,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"15,73",espn
+21,2026-07-04,19:30,Temperley,Tristán Suárez,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,29,espn
+21,2026-07-04,20:00,Ciudad de Bolívar,Godoy Cruz Antonio Tomba,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,45,47,94",espn
+21,2026-07-04,22:00,Quilmes,Atlanta,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"71,79,96",espn
+21,2026-07-05,19:00,Deportivo Madryn,Colón (Santa Fe),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"52,70,87",espn
+21,2026-07-05,19:00,Estudiantes (Buenos Aires),Racing (Córdoba),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"68,93",espn
+21,2026-07-05,19:30,Chaco For Ever,Acassuso,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"26,56",espn
+21,2026-07-05,19:30,Ferro Carril Oeste,San Telmo,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,36,55",espn
+21,2026-07-05,19:30,Patronato,San Martín (Tucumán),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,21,espn
+21,2026-07-05,20:00,Midland,Gimnasia y Esgrima (Jujuy),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,96",espn
+21,2026-07-05,20:00,Mitre (Santiago del Estero),All Boys,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,95",espn
+21,2026-07-05,20:00,San Martín (San Juan),Chacarita Juniors,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,6,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,38,espn
+21,2026-07-05,20:30,Central Norte,San Miguel,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"10,39",espn
+21,2026-07-05,20:30,Deportivo Maipú,Agropecuario,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"33,46",espn
+22,2026-07-11,19:00,All Boys,Almirante Brown,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,89",espn
+22,2026-07-11,19:00,Atletico Rafaela,Deportivo Maipú,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"14,46,58,90",espn
+22,2026-07-11,19:00,Deportivo Morón,Deportivo Madryn,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"53,64,70,85",espn
+22,2026-07-11,19:00,Estudiantes (Buenos Aires),Mitre (Santiago del Estero),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"16,29,30",espn
+22,2026-07-11,19:00,Los Andes,Ciudad de Bolívar,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,50,54,66",espn
+22,2026-07-11,19:00,San Miguel,Ferro Carril Oeste,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,7,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,24,espn
+22,2026-07-11,19:00,San Telmo,Chaco For Ever,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,38,46,89",espn
+22,2026-07-11,19:00,Tristán Suárez,Nueva Chicago,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,54,espn
+22,2026-07-12,19:00,Gimnasia y Esgrima (Jujuy),Chacarita Juniors,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,72",espn
+22,2026-07-12,19:30,Colón (Santa Fe),Central Norte,4,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"1,16,50,61",espn
+22,2026-07-12,20:00,Agropecuario,Temperley,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+22,2026-07-12,20:00,Güemes,San Martín (San Juan),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"14,66",espn
+22,2026-07-12,20:00,Midland,Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,53,espn
+22,2026-07-12,20:00,Racing (Córdoba),Acassuso,3,2,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"38,54,65,75,89",espn
+22,2026-07-12,20:30,Godoy Cruz Antonio Tomba,Defensores de Belgrano,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,52,espn
+22,2026-07-12,21:00,Gimnasia y Tiro (Salta),Patronato,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"44,75",espn
+22,2026-07-12,22:00,San Martín (Tucumán),Almagro,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,37,45",espn
+23,2026-07-14,01:00,Atlanta,Colegiales,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,54,espn
+23,2026-07-17,00:00,Ciudad de Bolívar,All Boys,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+23,2026-07-17,00:30,Temperley,Atletico Rafaela,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"53,94",espn
+23,2026-07-17,19:00,Almirante Brown,Estudiantes (Buenos Aires),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+23,2026-07-17,19:00,Deportivo Maipú,San Martín (Tucumán),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,7,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+23,2026-07-17,20:00,Mitre (Santiago del Estero),Racing (Córdoba),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,47,espn
+23,2026-07-17,22:00,Nueva Chicago,Agropecuario,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"58,75",espn
+23,2026-07-17,23:30,Ferro Carril Oeste,Colón (Santa Fe),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,52",espn
+24,2026-07-25,19:00,Estudiantes (Buenos Aires),Ciudad de Bolívar,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"33,35,46",espn
+24,2026-07-25,19:00,Tristán Suárez,Chacarita Juniors,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,59,espn
+24,2026-07-25,20:00,Atletico Rafaela,Nueva Chicago,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,68,espn
+24,2026-07-25,23:00,San Martín (Tucumán),Temperley,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,91,99",espn
+24,2026-07-26,19:00,Agropecuario,San Martín (San Juan),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"31,49,85",espn
+24,2026-07-26,19:00,All Boys,Defensores de Belgrano,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+24,2026-07-26,19:00,Los Andes,Deportivo Madryn,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+24,2026-07-26,19:30,Colón (Santa Fe),Chaco For Ever,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,24,espn
+24,2026-07-26,19:30,Deportivo Morón,Ferro Carril Oeste,4,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,32,48,67",espn
+24,2026-07-26,19:30,San Miguel,Acassuso,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+24,2026-07-26,20:00,Gimnasia y Esgrima (Jujuy),Güemes,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,62,70",espn
+24,2026-07-26,20:00,Midland,Patronato,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,72,espn
+24,2026-07-26,20:00,Mitre (Santiago del Estero),Almirante Brown,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+24,2026-07-26,20:00,Racing (Córdoba),San Telmo,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"41,75,86",espn
+24,2026-07-26,20:30,Godoy Cruz Antonio Tomba,Central Norte,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,28,39",espn
+24,2026-07-26,22:00,Gimnasia y Tiro (Salta),Deportivo Maipú,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,79,espn
+24,2026-07-26,23:00,Quilmes,Colegiales,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,5,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,86,espn
+25,2026-07-27,00:00,Atlanta,Almagro,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,15,39,69",espn
+25,2026-08-01,18:30,Nueva Chicago,San Martín (Tucumán),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,6,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"17,28,84",espn
+25,2026-08-01,19:00,Acassuso,Colón (Santa Fe),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,84",espn
+25,2026-08-01,19:00,Almagro,Midland,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,81",espn
+25,2026-08-01,19:00,Colegiales,Gimnasia y Esgrima (Jujuy),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"49,77,90",espn
+25,2026-08-01,19:00,Defensores de Belgrano,Estudiantes (Buenos Aires),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"57,83",espn
+25,2026-08-01,19:00,Ferro Carril Oeste,Godoy Cruz Antonio Tomba,1,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"7,10,41,92",espn
+25,2026-08-01,19:30,Patronato,Quilmes,3,3,D,,,,0,0,0,0,0,0,0,0,,,,,7,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"11,11,14,24,48,75",espn
+25,2026-08-01,19:30,San Martín (San Juan),Atletico Rafaela,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"83,88",espn
+25,2026-08-02,19:00,Almirante Brown,Racing (Córdoba),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,83",espn
+25,2026-08-02,19:00,Chacarita Juniors,Agropecuario,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"51,66,69",espn
+25,2026-08-02,19:00,Ciudad de Bolívar,Mitre (Santiago del Estero),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"15,68",espn
+25,2026-08-02,19:00,San Telmo,San Miguel,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,93,espn
+25,2026-08-02,19:30,Deportivo Maipú,Atlanta,4,2,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,24,27,44,73,86",espn
+25,2026-08-02,19:30,Temperley,Gimnasia y Tiro (Salta),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,34,57",espn
+25,2026-08-02,20:00,Chaco For Ever,Deportivo Morón,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"57,82",espn
+25,2026-08-02,20:00,Deportivo Madryn,All Boys,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"59,81",espn
+25,2026-08-02,20:30,Central Norte,Los Andes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,15,espn
+26,2026-08-05,19:00,Almagro,Gimnasia y Tiro (Salta),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"34,72",espn
+26,2026-08-05,23:00,Quilmes,Gimnasia y Esgrima (Jujuy),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"73,93",espn
+26,2026-08-07,00:00,Midland,Deportivo Maipú,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"7,75",espn
+26,2026-08-08,19:00,Agropecuario,Güemes,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,49,76",espn
+26,2026-08-08,19:00,Almirante Brown,Ciudad de Bolívar,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"54,84",espn
+26,2026-08-08,19:00,Estudiantes (Buenos Aires),Deportivo Madryn,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,76,espn
+26,2026-08-08,20:00,Atletico Rafaela,Chacarita Juniors,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,17,espn
+26,2026-08-09,18:00,Atlanta,Temperley,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,88,espn
+26,2026-08-09,18:30,Los Andes,Ferro Carril Oeste,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"15,57,74",espn
+26,2026-08-09,19:00,Colegiales,Patronato,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"42,49,64,70",espn
+26,2026-08-09,19:00,Deportivo Morón,Acassuso,4,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"17,24,36,37,90",espn
+26,2026-08-09,19:30,Colón (Santa Fe),San Telmo,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,79,espn
+26,2026-08-09,20:00,Mitre (Santiago del Estero),Defensores de Belgrano,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,25,66",espn
+26,2026-08-09,20:00,Racing (Córdoba),San Miguel,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,67,espn
+26,2026-08-09,20:30,Godoy Cruz Antonio Tomba,Chaco For Ever,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,15,57",espn
+26,2026-08-09,21:00,Quilmes,Almagro,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"74,87",espn
+26,2026-08-09,21:30,Gimnasia y Tiro (Salta),Nueva Chicago,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,79",espn
+26,2026-08-09,22:00,San Martín (Tucumán),San Martín (San Juan),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"52,55",espn
+27,2026-08-10,19:00,All Boys,Central Norte,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"62,64",espn
+27,2026-08-10,19:00,Gimnasia y Esgrima (Jujuy),Tristán Suárez,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,29",espn
+27,2026-08-14,00:30,Atletico Rafaela,Defensores de Belgrano,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+27,2026-08-14,19:00,Acassuso,Midland,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"40,80",espn
+27,2026-08-15,19:00,Agropecuario,Ciudad de Bolívar,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,72,espn
+27,2026-08-15,19:00,Deportivo Morón,Almagro,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"8,17",espn
+27,2026-08-15,19:00,Ferro Carril Oeste,Atlanta,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"17,53,60,69",espn
+27,2026-08-15,19:00,San Miguel,Colegiales,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"23,87",espn
+27,2026-08-15,20:00,Mitre (Santiago del Estero),Güemes,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"21,29",espn
+27,2026-08-15,20:30,Colón (Santa Fe),Patronato,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"46,49,58",espn
+27,2026-08-15,22:00,Godoy Cruz Antonio Tomba,Deportivo Maipú,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"17,63,93",espn
+27,2026-08-15,23:00,Estudiantes (Buenos Aires),Chacarita Juniors,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"63,76",espn
+27,2026-08-15,23:00,Quilmes,San Telmo,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"3,11,66",espn
+27,2026-08-16,19:00,Tristán Suárez,Almirante Brown,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"10,29,81,86",espn
+27,2026-08-16,20:00,Gimnasia y Esgrima (Jujuy),Chaco For Ever,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,63,espn
+27,2026-08-16,21:00,Central Norte,Gimnasia y Tiro (Salta),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+27,2026-08-16,21:00,Racing (Córdoba),San Martín (San Juan),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+27,2026-08-16,21:00,San Martín (Tucumán),Deportivo Madryn,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"16,54,81,87",espn
+27,2026-08-16,22:00,Temperley,Los Andes,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"13,47,83",espn
+28,2026-08-17,19:00,All Boys,Nueva Chicago,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,12,espn
+28,2026-08-19,19:00,Chacarita Juniors,Güemes,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,,espn
+28,2026-08-21,19:00,Acassuso,Godoy Cruz Antonio Tomba,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,82,espn
+28,2026-08-21,19:30,San Telmo,Deportivo Morón,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,2,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"17,42,46,93",espn
+28,2026-08-21,23:00,Deportivo Madryn,Mitre (Santiago del Estero),4,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"14,46,61,64",espn
+28,2026-08-22,19:00,Tristán Suárez,Agropecuario,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"71,83",espn
+28,2026-08-22,19:30,Almagro,Colegiales,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+28,2026-08-22,19:30,Defensores de Belgrano,Almirante Brown,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"42,96",espn
+28,2026-08-22,19:30,Nueva Chicago,Atlanta,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,13,espn
+28,2026-08-22,19:30,Patronato,Gimnasia y Esgrima (Jujuy),3,3,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"17,33,57,63,80,83",espn
+28,2026-08-22,19:30,San Martín (San Juan),Gimnasia y Tiro (Salta),3,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"10,26,72,78",espn
+28,2026-08-22,19:30,San Miguel,Colón (Santa Fe),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"46,66,72",espn
+28,2026-08-22,20:00,Chaco For Ever,Los Andes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,4,espn
+28,2026-08-23,02:00,Central Norte,Estudiantes (Buenos Aires),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"62,70,95",espn
+28,2026-08-23,19:00,Chacarita Juniors,San Martín (Tucumán),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"8,71,79",espn
+28,2026-08-23,19:30,Ciudad de Bolívar,Racing (Córdoba),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"10,43",espn
+28,2026-08-23,19:30,Deportivo Maipú,Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,50,espn
+28,2026-08-23,20:00,Temperley,Midland,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"11,49,52",espn
+29,2026-08-24,00:00,Ferro Carril Oeste,All Boys,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,56,espn
+29,2026-08-24,20:00,Güemes,Atletico Rafaela,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+29,2026-08-25,23:00,Deportivo Madryn,Godoy Cruz Antonio Tomba,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,"36,77",espn
+29,2026-08-26,19:00,Acassuso,San Telmo,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,"65,82,84",espn
+29,2026-08-26,19:00,Chaco For Ever,San Miguel,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,"59,65,89",espn
+29,2026-08-26,19:00,San Martín (San Juan),Nueva Chicago,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,35,espn
+29,2026-08-26,19:30,Patronato,Atlanta,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,"10,82",espn
+29,2026-08-27,01:30,Central Norte,Deportivo Morón,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,,espn
+29,2026-08-29,02:00,Gimnasia y Tiro (Salta),Chacarita Juniors,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,91,espn
+29,2026-08-29,19:00,Colegiales,Deportivo Maipú,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,75,espn
+29,2026-08-29,20:00,Atletico Rafaela,Tristán Suárez,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"43,69,80",espn
+29,2026-08-29,20:00,Ciudad de Bolívar,Defensores de Belgrano,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,90,espn
+29,2026-08-29,20:30,Midland,Nueva Chicago,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"46,58",espn
+29,2026-08-30,19:00,Almirante Brown,Deportivo Madryn,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,17,espn
+29,2026-08-30,19:00,Mitre (Santiago del Estero),Central Norte,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"41,44,85,95",espn
+29,2026-08-30,19:30,All Boys,Chaco For Ever,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+29,2026-08-30,19:30,Atlanta,San Martín (San Juan),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,55,espn
+29,2026-08-30,19:30,Deportivo Morón,San Miguel,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"58,66,77",espn
+29,2026-08-30,19:30,Estudiantes (Buenos Aires),Ferro Carril Oeste,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,1,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"24,61,75,79",espn
+29,2026-08-30,19:30,Patronato,Almagro,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,55,espn
+29,2026-08-30,21:00,Racing (Córdoba),Colón (Santa Fe),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,29,espn
+29,2026-08-30,22:00,Godoy Cruz Antonio Tomba,San Telmo,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"45,82,87",espn
+29,2026-08-30,22:30,San Martín (Tucumán),Güemes,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"16,90",espn
+29,2026-08-30,23:00,Quilmes,Temperley,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,82,espn
+30,2026-08-31,23:00,Los Andes,Acassuso,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+30,2026-09-01,01:00,Gimnasia y Esgrima (Jujuy),Agropecuario,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"69,93",espn
+30,2026-09-02,00:00,Colegiales,Midland,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,"27,43,90",espn
+30,2026-09-04,00:00,Ferro Carril Oeste,Mitre (Santiago del Estero),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+30,2026-09-04,19:30,Defensores de Belgrano,Racing (Córdoba),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"7,16,59",espn
+30,2026-09-05,19:00,San Telmo,Los Andes,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+30,2026-09-05,19:00,Tristán Suárez,San Martín (Tucumán),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"19,95",espn
+30,2026-09-05,19:30,Acassuso,All Boys,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,52,espn
+30,2026-09-05,19:30,Chacarita Juniors,Atlanta,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,50,espn
+30,2026-09-05,21:00,Colón (Santa Fe),Deportivo Morón,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"41,47,52",espn
+30,2026-09-06,19:00,Agropecuario,Atletico Rafaela,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"12,49",espn
+30,2026-09-06,19:00,San Miguel,Godoy Cruz Antonio Tomba,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"29,39,76",espn
+30,2026-09-06,19:30,Almagro,Gimnasia y Esgrima (Jujuy),1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"7,44,74",espn
+30,2026-09-06,19:30,San Martín (San Juan),Midland,3,2,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"12,52,77,87,91",espn
+30,2026-09-06,20:00,Chaco For Ever,Estudiantes (Buenos Aires),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,0,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,44,espn
+30,2026-09-06,20:00,Deportivo Madryn,Ciudad de Bolívar,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"27,42,71,93",espn
+30,2026-09-06,20:00,Deportivo Maipú,Patronato,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+30,2026-09-06,20:00,Temperley,Colegiales,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"42,43,50,73",espn
+30,2026-09-06,21:00,Central Norte,Almirante Brown,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+30,2026-09-06,21:00,Güemes,Gimnasia y Tiro (Salta),1,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"23,44,62,91",espn
+31,2026-09-07,21:00,Nueva Chicago,Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,9,espn
+31,2026-09-09,19:30,Defensores de Belgrano,Los Andes,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,"30,95",espn
+31,2026-09-12,02:00,Gimnasia y Tiro (Salta),Tristán Suárez,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+31,2026-09-12,19:00,Atlanta,Güemes,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"36,53",espn
+31,2026-09-12,19:00,Colegiales,Nueva Chicago,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,1,espn
+31,2026-09-12,19:30,All Boys,San Telmo,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,0,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,62,espn
+31,2026-09-12,19:30,Almagro,Deportivo Maipú,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"16,18,31,39",espn
+31,2026-09-12,20:00,Ciudad de Bolívar,Central Norte,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+31,2026-09-12,21:00,Quilmes,San Martín (San Juan),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,5,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,50,espn
+31,2026-09-13,19:00,Los Andes,San Miguel,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"55,68",espn
+31,2026-09-13,19:30,Almirante Brown,Ferro Carril Oeste,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+31,2026-09-13,19:30,Estudiantes (Buenos Aires),Acassuso,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,82,espn
+31,2026-09-13,19:30,Patronato,Temperley,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+31,2026-09-13,20:00,Gimnasia y Esgrima (Jujuy),Atletico Rafaela,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"39,50,56",espn
+31,2026-09-13,20:00,Mitre (Santiago del Estero),Chaco For Ever,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+31,2026-09-13,20:00,Racing (Córdoba),Deportivo Morón,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,4,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"41,72,90",espn
+31,2026-09-13,20:30,Midland,Chacarita Juniors,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,39,espn
+31,2026-09-13,22:00,Godoy Cruz Antonio Tomba,Colón (Santa Fe),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"45,82",espn
+31,2026-09-13,22:30,San Martín (Tucumán),Agropecuario,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"64,70,72",espn
+32,2026-09-14,19:30,Defensores de Belgrano,Deportivo Madryn,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,6,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"34,39,60",espn
+32,2026-09-16,19:00,San Martín (San Juan),Tristán Suárez,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,0,,,,,,,,,,,,,,,espn
+32,2026-09-19,19:00,Acassuso,Mitre (Santiago del Estero),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"63,77",espn
+32,2026-09-19,19:30,Ferro Carril Oeste,Ciudad de Bolívar,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,18,espn
+32,2026-09-19,19:30,San Miguel,All Boys,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"49,52",espn
+32,2026-09-19,19:30,San Telmo,Estudiantes (Buenos Aires),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,63,espn
+32,2026-09-19,20:00,Atletico Rafaela,San Martín (Tucumán),4,2,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"25,27,34,40,65,95",espn
+32,2026-09-19,20:00,Temperley,Almagro,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"3,6,56,65",espn
+32,2026-09-20,19:00,Agropecuario,Gimnasia y Tiro (Salta),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,91,espn
+32,2026-09-20,19:00,Chacarita Juniors,Quilmes,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,5,6,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"16,70,94",espn
+32,2026-09-20,19:00,Deportivo Morón,Godoy Cruz Antonio Tomba,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"30,36,71",espn
+32,2026-09-20,20:00,Deportivo Madryn,Racing (Córdoba),2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"46,85",espn
+32,2026-09-20,20:30,Colón (Santa Fe),Los Andes,3,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"17,41,43",espn
+32,2026-09-20,20:30,Deportivo Maipú,Gimnasia y Esgrima (Jujuy),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"46,57",espn
+32,2026-09-20,21:00,Central Norte,Defensores de Belgrano,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,18,espn
+32,2026-09-20,21:00,Chaco For Ever,Almirante Brown,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,11,espn
+32,2026-09-20,21:00,Güemes,Midland,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"32,88",espn
+32,2026-09-20,21:00,San Martín (San Juan),Colegiales,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"38,53",espn
+33,2026-09-21,19:00,Tristán Suárez,Atlanta,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+33,2026-09-21,23:00,Nueva Chicago,Patronato,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"29,55",espn
+33,2026-09-26,00:00,Colegiales,Chacarita Juniors,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"16,38,39",espn
+33,2026-09-26,19:30,Almirante Brown,Acassuso,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,57,espn
+33,2026-09-26,19:30,Estudiantes (Buenos Aires),San Miguel,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"49,69,81",espn
+33,2026-09-26,20:00,All Boys,Colón (Santa Fe),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+33,2026-09-26,20:00,Ciudad de Bolívar,Chaco For Ever,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"49,57,64",espn
+33,2026-09-26,20:00,Quilmes,Güemes,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"9,91",espn
+33,2026-09-26,23:00,Deportivo Madryn,Central Norte,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+33,2026-09-27,19:30,Almagro,Nueva Chicago,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,5,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,8,espn
+33,2026-09-27,19:30,Atlanta,Agropecuario,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,16,espn
+33,2026-09-27,19:30,Defensores de Belgrano,Ferro Carril Oeste,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,11,espn
+33,2026-09-27,19:30,Los Andes,Deportivo Morón,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"33,76,92",espn
+33,2026-09-27,20:00,Mitre (Santiago del Estero),San Telmo,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"28,90",espn
+33,2026-09-27,20:00,Patronato,San Martín (San Juan),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"3,40,90",espn
+33,2026-09-27,20:30,Deportivo Maipú,Temperley,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,73,espn
+33,2026-09-27,20:30,Midland,Tristán Suárez,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,30,espn
+33,2026-09-27,21:00,Racing (Córdoba),Godoy Cruz Antonio Tomba,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"6,46,69,85",espn
+33,2026-09-27,22:00,Gimnasia y Tiro (Salta),Atletico Rafaela,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,48,espn
+34,2026-09-28,01:00,Gimnasia y Esgrima (Jujuy),San Martín (Tucumán),2,2,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,2,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"15,41,54,56",espn
+34,2026-10-02,23:00,Ferro Carril Oeste,Deportivo Madryn,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"76,91",espn
+34,2026-10-03,19:00,Acassuso,Ciudad de Bolívar,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+34,2026-10-03,19:00,Colón (Santa Fe),Estudiantes (Buenos Aires),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,88,espn
+34,2026-10-03,19:00,Deportivo Morón,All Boys,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"28,79,89",espn
+34,2026-10-03,19:00,San Miguel,Mitre (Santiago del Estero),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"56,94",espn
+34,2026-10-03,19:00,Temperley,Gimnasia y Esgrima (Jujuy),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"21,27,45",espn
+34,2026-10-03,19:00,Tristán Suárez,Quilmes,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+34,2026-10-04,19:00,Agropecuario,Midland,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+34,2026-10-04,19:30,Chacarita Juniors,Patronato,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,94,espn
+34,2026-10-04,19:30,San Telmo,Almirante Brown,3,2,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"9,11,39,52,62",espn
+34,2026-10-04,20:30,Central Norte,Racing (Córdoba),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"33,91",espn
+34,2026-10-04,21:00,Güemes,Colegiales,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,73,espn
+34,2026-10-04,21:00,San Martín (San Juan),Almagro,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"47,50,67",espn
+34,2026-10-04,21:20,Chaco For Ever,Defensores de Belgrano,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"5,48,63,85",espn
+34,2026-10-04,21:30,Atletico Rafaela,Atlanta,2,3,A,,,,0,0,0,0,0,0,0,0,,,,,4,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"25,41,71,81,90",espn
+34,2026-10-04,22:00,Godoy Cruz Antonio Tomba,Los Andes,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"51,84,91",espn
+34,2026-10-04,22:30,San Martín (Tucumán),Gimnasia y Tiro (Salta),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,1,1,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,68,espn
+35,2026-10-05,21:00,Nueva Chicago,Deportivo Maipú,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,4,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,79,espn
+35,2026-10-10,19:00,Colegiales,Tristán Suárez,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+35,2026-10-10,19:30,Almagro,Chacarita Juniors,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"14,21,74",espn
+35,2026-10-10,20:00,Quilmes,Agropecuario,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,0,1,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,7,espn
+35,2026-10-10,20:30,Midland,Atletico Rafaela,4,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"13,25,78,92",espn
+35,2026-10-11,19:00,Atlanta,San Martín (Tucumán),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,74,espn
+35,2026-10-11,19:00,Deportivo Madryn,Chaco For Ever,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"6,14,93",espn
+35,2026-10-11,19:30,Almirante Brown,San Miguel,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"31,83",espn
+35,2026-10-11,19:30,Defensores de Belgrano,Acassuso,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"38,42,71",espn
+35,2026-10-11,19:30,Estudiantes (Buenos Aires),Deportivo Morón,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"53,87",espn
+35,2026-10-11,20:00,Gimnasia y Esgrima (Jujuy),Gimnasia y Tiro (Salta),2,2,D,,,,0,0,0,0,0,0,0,0,,,,,0,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"62,70,75,85",espn
+35,2026-10-11,20:00,Mitre (Santiago del Estero),Colón (Santa Fe),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+35,2026-10-11,20:00,Patronato,Güemes,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,7,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"66,80",espn
+35,2026-10-11,20:00,Temperley,Nueva Chicago,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"56,87,94",espn
+35,2026-10-11,21:00,Central Norte,Ferro Carril Oeste,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"9,23",espn
+35,2026-10-11,21:00,Deportivo Maipú,San Martín (San Juan),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"34,47",espn
+35,2026-10-11,23:30,Ciudad de Bolívar,San Telmo,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,83,espn
+36,2026-10-12,21:00,Racing (Córdoba),Los Andes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,79,espn
+36,2026-10-12,23:30,All Boys,Godoy Cruz Antonio Tomba,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+36,2026-10-17,01:00,Atletico Rafaela,Quilmes,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,2,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,2,espn
+36,2026-10-17,02:00,Gimnasia y Tiro (Salta),Atlanta,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"15,29,77,92",espn
+36,2026-10-17,18:30,Chacarita Juniors,Deportivo Maipú,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,24,espn
+36,2026-10-17,19:00,Agropecuario,Colegiales,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"18,49,94",espn
+36,2026-10-17,19:30,Acassuso,Deportivo Madryn,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,4,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+36,2026-10-17,19:30,San Miguel,Ciudad de Bolívar,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"2,49,88",espn
+36,2026-10-17,20:30,Tristán Suárez,Patronato,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,25,espn
+36,2026-10-17,22:00,Colón (Santa Fe),Almirante Brown,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"66,79,87,91",espn
+36,2026-10-18,19:00,Deportivo Morón,Mitre (Santiago del Estero),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"34,93",espn
+36,2026-10-18,19:30,Los Andes,All Boys,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"58,74",espn
+36,2026-10-18,19:30,Nueva Chicago,Gimnasia y Esgrima (Jujuy),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,68,espn
+36,2026-10-18,20:00,Ferro Carril Oeste,Racing (Córdoba),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,58,espn
+36,2026-10-18,21:00,Chaco For Ever,Central Norte,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"36,47,88",espn
+36,2026-10-18,21:00,Güemes,Almagro,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"15,21,70",espn
+36,2026-10-18,22:00,Godoy Cruz Antonio Tomba,Estudiantes (Buenos Aires),6,3,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"13,33,40,43,45,52,58,70,87",espn
+36,2026-10-18,22:00,San Martín (San Juan),Temperley,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"41,66",espn
+36,2026-10-18,22:30,San Martín (Tucumán),Midland,3,2,H,,,,0,0,0,0,0,0,0,0,,,,,4,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"31,57,78,85,92",espn
+37,2026-10-19,19:30,San Telmo,Defensores de Belgrano,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+37,2026-10-24,00:00,Colegiales,Atletico Rafaela,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"38,83",espn
+37,2026-10-24,19:30,Almagro,Tristán Suárez,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"52,71",espn
+37,2026-10-24,20:00,Ferro Carril Oeste,Chaco For Ever,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,1,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"1,46,74",espn
+37,2026-10-24,21:00,Quilmes,San Martín (Tucumán),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"7,28,84",espn
+37,2026-10-24,23:00,Deportivo Madryn,San Telmo,4,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"34,43,46,65,82",espn
+37,2026-10-25,01:00,Ciudad de Bolívar,Colón (Santa Fe),0,2,A,,,,0,0,0,0,0,0,0,0,,,,,5,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"61,90",espn
+37,2026-10-25,19:30,Almirante Brown,Deportivo Morón,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,9,espn
+37,2026-10-25,19:30,Estudiantes (Buenos Aires),Los Andes,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"45,76",espn
+37,2026-10-25,20:00,Gimnasia y Esgrima (Jujuy),Atlanta,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"50,61,66",espn
+37,2026-10-25,20:00,Patronato,Agropecuario,0,2,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"26,69",espn
+37,2026-10-25,20:00,Racing (Córdoba),All Boys,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"52,68,72",espn
+37,2026-10-25,20:00,Temperley,Chacarita Juniors,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,4,4,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,92,espn
+37,2026-10-25,21:00,Central Norte,Acassuso,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+37,2026-10-25,21:00,Deportivo Maipú,Güemes,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"45,47,79,90",espn
+37,2026-10-25,21:00,Midland,Gimnasia y Tiro (Salta),3,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"35,48,87",espn
+37,2026-10-25,21:00,Mitre (Santiago del Estero),Godoy Cruz Antonio Tomba,0,3,A,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"13,75,88",espn
+38,2026-10-26,17:00,Nueva Chicago,San Martín (San Juan),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"47,64",espn
+38,2026-10-26,19:30,Defensores de Belgrano,San Miguel,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+38,2026-10-31,19:00,Acassuso,Ferro Carril Oeste,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+38,2026-10-31,19:00,Agropecuario,Almagro,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"6,43,62",espn
+38,2026-10-31,19:00,Atlanta,Midland,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+38,2026-10-31,19:00,Godoy Cruz Antonio Tomba,Almirante Brown,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"19,92,93",espn
+38,2026-10-31,19:00,Güemes,Temperley,2,2,D,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"34,44,48,86",espn
+38,2026-10-31,19:00,San Martín (San Juan),Gimnasia y Esgrima (Jujuy),5,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"10,13,22,42,46,51",espn
+38,2026-10-31,19:00,San Miguel,Deportivo Madryn,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,5,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,54,espn
+38,2026-10-31,19:00,San Telmo,Central Norte,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,60,espn
+38,2026-10-31,19:00,Tristán Suárez,Deportivo Maipú,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,0,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+38,2026-10-31,19:30,Los Andes,Mitre (Santiago del Estero),0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+38,2026-10-31,20:00,Deportivo Morón,Ciudad de Bolívar,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"22,46",espn
+38,2026-10-31,21:00,Chaco For Ever,Racing (Córdoba),3,1,H,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"16,73,82,86",espn
+38,2026-10-31,22:00,Colón (Santa Fe),Defensores de Belgrano,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"71,80",espn
+38,2026-11-01,22:30,San Martín (Tucumán),Colegiales,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,0,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+38,2026-11-01,23:00,Gimnasia y Tiro (Salta),Quilmes,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,9,espn
+39,2026-11-02,17:00,All Boys,Estudiantes (Buenos Aires),1,0,H,,,,0,0,0,0,0,0,0,0,,,,,0,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,78,espn
+39,2026-11-02,19:00,Atletico Rafaela,Patronato,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+39,2026-11-02,19:00,Chacarita Juniors,Nueva Chicago,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"51,56",espn
+40,2026-11-14,00:00,Gimnasia y Esgrima (Jujuy),Almirante Brown,2,0,H,,,,0,0,0,0,0,0,0,0,,,,,1,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"55,73",espn
+40,2026-11-14,19:00,Atlanta,Estudiantes (Buenos Aires),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"48,54",espn
+40,2026-11-14,20:00,Temperley,Ciudad de Bolívar,1,2,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"37,42,76",espn
+40,2026-11-14,22:00,Colón (Santa Fe),Midland,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,40,espn
+40,2026-11-15,00:30,Ferro Carril Oeste,Gimnasia y Tiro (Salta),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,2,3,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,15,espn
+40,2026-11-15,19:00,Deportivo Morón,Colegiales,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"17,34",espn
+40,2026-11-15,21:00,Godoy Cruz Antonio Tomba,Tristán Suárez,3,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"12,32,40,68",espn
+41,2026-11-21,21:00,Ciudad de Bolívar,Atlanta,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,25,espn
+41,2026-11-21,21:30,Colón (Santa Fe),Deportivo Morón,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+41,2026-11-22,01:30,Gimnasia y Esgrima (Jujuy),Deportivo Madryn,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,3,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,71,espn
+42,2026-11-23,01:00,Gimnasia y Tiro (Salta),Tristán Suárez,0,0,D,,,,0,0,0,0,0,0,0,0,,,,,1,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,espn
+42,2026-11-27,23:00,Atlanta,Ciudad de Bolívar,0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,35,espn
+42,2026-11-28,00:00,Deportivo Madryn,Gimnasia y Esgrima (Jujuy),2,1,H,,,,0,0,0,0,0,0,0,0,,,,,2,4,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"20,69,91",espn
+42,2026-11-28,01:00,Deportivo Morón,Colón (Santa Fe),0,1,A,,,,0,0,0,0,0,0,0,0,,,,,3,4,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,48,espn
+42,2026-11-28,01:00,Tristán Suárez,Gimnasia y Tiro (Salta),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,2,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"49,66",espn
+43,2026-12-02,00:00,Colón (Santa Fe),Tristán Suárez,1,0,H,,,,0,0,0,0,0,0,0,0,,,,,2,1,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,71,espn
+43,2026-12-02,00:00,Deportivo Madryn,Atlanta,2,1,H,,,,0,0,0,0,0,0,0,0,,,,,3,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"43,47,59",espn
+43,2026-12-06,23:00,Atlanta,Deportivo Madryn,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,5,3,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"28,61",espn
+44,2026-12-07,01:00,Tristán Suárez,Colón (Santa Fe),1,1,D,,,,0,0,0,0,0,0,0,0,,,,,4,4,1,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"28,71",espn
+44,2026-12-13,00:00,Colón (Santa Fe),Deportivo Madryn,1,1,D,,,,0,0,0,0,0,0,0,0,,,,,1,5,0,0,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"42,72",espn
+45,2026-12-19,21:30,Deportivo Madryn,Colón (Santa Fe),3,2,H,,,,0,0,0,0,0,0,0,0,,,,,3,2,0,1,0.0,0.0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,"1,35,52,61,73",espn

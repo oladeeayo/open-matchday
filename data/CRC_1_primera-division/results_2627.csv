@@ -1,95 +1,95 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-07-24,03:00,Herediano,Puntarenas FC,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-07-25,00:00,Cartagines,Inter San Carlos,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-07-25,03:00,Saprissa,Zeledon,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-07-26,00:00,San Carlos,Escorpiones,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-07-26,03:00,Sporting FC,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-01,00:00,Puntarenas FC,Sporting FC,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-02,03:00,Alajuelense,Escorpiones,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-02,23:00,Saprissa,San Carlos,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-03,01:00,Inter San Carlos,Herediano,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-04,03:00,Zeledon,Cartagines,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-08,03:00,Cartagines,Sporting FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-09,01:00,Escorpiones,Zeledon,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-09,03:00,Puntarenas FC,Saprissa,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-09,22:00,Inter San Carlos,San Carlos,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-10,01:00,Herediano,Alajuelense,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-15,03:00,San Carlos,Herediano,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-15,23:00,Alajuelense,Puntarenas FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-16,03:00,Saprissa,Cartagines,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-16,23:00,Zeledon,Inter San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-08-18,03:00,Sporting FC,Escorpiones,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-22,00:00,Escorpiones,Cartagines,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-22,02:00,Puntarenas FC,Zeledon,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,03:00,Herediano,Sporting FC,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-23,22:00,Inter San Carlos,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-08-24,01:00,Alajuelense,San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-29,03:00,Sporting FC,Inter San Carlos,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-30,03:00,Zeledon,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-30,18:00,Cartagines,Herediano,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-30,23:00,San Carlos,Puntarenas FC,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-6,2026-08-31,01:00,Saprissa,Escorpiones,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,00:00,Herediano,Zeledon,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-05,03:00,Escorpiones,Inter San Carlos,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-06,03:00,Alajuelense,Saprissa,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-06,23:00,Puntarenas FC,Cartagines,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-09-07,02:00,San Carlos,Sporting FC,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,00:00,Inter San Carlos,Puntarenas FC,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,03:00,Zeledon,San Carlos,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-13,03:00,Escorpiones,Herediano,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-13,23:00,Sporting FC,Saprissa,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-14,01:00,Cartagines,Alajuelense,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-19,00:00,Puntarenas FC,Escorpiones,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-19,03:00,Zeledon,Sporting FC,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-20,00:00,Alajuelense,Inter San Carlos,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-20,03:00,Saprissa,Herediano,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-09-21,02:00,San Carlos,Cartagines,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-10,00:00,Puntarenas FC,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-10,03:00,Sporting FC,Cartagines,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-10,22:00,Inter San Carlos,Zeledon,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-11,00:00,Escorpiones,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-11,03:00,Herediano,San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-14,00:00,Zeledon,Escorpiones,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-14,01:00,Cartagines,Puntarenas FC,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-14,03:00,San Carlos,Inter San Carlos,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-15,03:00,Alajuelense,Herediano,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-16,03:00,Saprissa,Sporting FC,6,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-18,03:00,Inter San Carlos,Alajuelense,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-18,18:00,Cartagines,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-18,23:00,Zeledon,Herediano,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-20,01:00,Sporting FC,San Carlos,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-10-20,03:00,Escorpiones,Puntarenas FC,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-24,03:00,Escorpiones,Sporting FC,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-25,01:00,Puntarenas FC,Inter San Carlos,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-25,03:00,Herediano,Cartagines,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-25,23:00,San Carlos,Saprissa,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-26,01:00,Alajuelense,Zeledon,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-10-31,01:00,Inter San Carlos,Escorpiones,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-10-31,03:00,Zeledon,Puntarenas FC,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-01,03:00,Sporting FC,Herediano,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-01,18:00,Cartagines,San Carlos,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-14,2026-11-01,23:00,Saprissa,Alajuelense,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-04,02:00,Sporting FC,Zeledon,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-05,00:00,Inter San Carlos,Cartagines,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-05,01:00,Puntarenas FC,San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-05,03:00,Escorpiones,Alajuelense,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-11-06,03:00,Herediano,Saprissa,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-08,01:00,San Carlos,Zeledon,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-08,03:00,Alajuelense,Sporting FC,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-08,18:00,Cartagines,Escorpiones,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-08,23:00,Saprissa,Puntarenas FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-11-09,01:30,Herediano,Inter San Carlos,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-11-21,00:30,Puntarenas FC,Herediano,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-11-21,03:00,Escorpiones,San Carlos,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-11-22,03:00,Zeledon,Saprissa,1,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-11-22,23:00,Inter San Carlos,Sporting FC,2,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-11-24,03:00,Alajuelense,Cartagines,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-11-28,03:00,Herediano,Escorpiones,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-11-29,02:00,Cartagines,Zeledon,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-11-29,02:00,San Carlos,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-11-29,02:00,Saprissa,Inter San Carlos,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-11-29,02:00,Sporting FC,Puntarenas FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-10,03:00,Alajuelense,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-11,03:00,Sporting FC,Cartagines,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-13,03:00,Saprissa,Alajuelense,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-19,2026-12-13,18:00,Cartagines,Sporting FC,0,0,D,,,,,,,,,,,,,,,,,,,,,soccerway
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+1,2026-07-24,03:00,Herediano,Puntarenas FC,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-07-25,00:00,Cartagines,Inter San Carlos,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-07-25,03:00,Saprissa,Zeledon,5,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-07-26,00:00,San Carlos,Escorpiones,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+1,2026-07-26,03:00,Sporting FC,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-01,00:00,Puntarenas FC,Sporting FC,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-02,03:00,Alajuelense,Escorpiones,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-02,23:00,Saprissa,San Carlos,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-03,01:00,Inter San Carlos,Herediano,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+2,2026-08-04,03:00,Zeledon,Cartagines,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-08,03:00,Cartagines,Sporting FC,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-09,01:00,Escorpiones,Zeledon,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-09,03:00,Puntarenas FC,Saprissa,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-09,22:00,Inter San Carlos,San Carlos,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+3,2026-08-10,01:00,Herediano,Alajuelense,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-15,03:00,San Carlos,Herediano,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-15,23:00,Alajuelense,Puntarenas FC,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-16,03:00,Saprissa,Cartagines,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-16,23:00,Zeledon,Inter San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+4,2026-08-18,03:00,Sporting FC,Escorpiones,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-22,00:00,Escorpiones,Cartagines,1,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-22,02:00,Puntarenas FC,Zeledon,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-23,03:00,Herediano,Sporting FC,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-23,22:00,Inter San Carlos,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+5,2026-08-24,01:00,Alajuelense,San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-29,03:00,Sporting FC,Inter San Carlos,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-30,03:00,Zeledon,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-30,18:00,Cartagines,Herediano,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-30,23:00,San Carlos,Puntarenas FC,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+6,2026-08-31,01:00,Saprissa,Escorpiones,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,00:00,Herediano,Zeledon,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-05,03:00,Escorpiones,Inter San Carlos,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-06,03:00,Alajuelense,Saprissa,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-06,23:00,Puntarenas FC,Cartagines,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+7,2026-09-07,02:00,San Carlos,Sporting FC,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,00:00,Inter San Carlos,Puntarenas FC,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-12,03:00,Zeledon,San Carlos,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-13,03:00,Escorpiones,Herediano,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-13,23:00,Sporting FC,Saprissa,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+8,2026-09-14,01:00,Cartagines,Alajuelense,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-19,00:00,Puntarenas FC,Escorpiones,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-19,03:00,Zeledon,Sporting FC,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-20,00:00,Alajuelense,Inter San Carlos,5,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-20,03:00,Saprissa,Herediano,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+9,2026-09-21,02:00,San Carlos,Cartagines,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-10,00:00,Puntarenas FC,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-10,03:00,Sporting FC,Cartagines,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-10,22:00,Inter San Carlos,Zeledon,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-11,00:00,Escorpiones,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+10,2026-10-11,03:00,Herediano,San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-14,00:00,Zeledon,Escorpiones,1,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-14,01:00,Cartagines,Puntarenas FC,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-14,03:00,San Carlos,Inter San Carlos,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-15,03:00,Alajuelense,Herediano,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+11,2026-10-16,03:00,Saprissa,Sporting FC,6,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-18,03:00,Inter San Carlos,Alajuelense,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-18,18:00,Cartagines,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-18,23:00,Zeledon,Herediano,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-20,01:00,Sporting FC,San Carlos,3,3,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-10-20,03:00,Escorpiones,Puntarenas FC,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-24,03:00,Escorpiones,Sporting FC,2,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-25,01:00,Puntarenas FC,Inter San Carlos,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-25,03:00,Herediano,Cartagines,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-25,23:00,San Carlos,Saprissa,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-10-26,01:00,Alajuelense,Zeledon,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-10-31,01:00,Inter San Carlos,Escorpiones,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-10-31,03:00,Zeledon,Puntarenas FC,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-01,03:00,Sporting FC,Herediano,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-01,18:00,Cartagines,San Carlos,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+14,2026-11-01,23:00,Saprissa,Alajuelense,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-04,02:00,Sporting FC,Zeledon,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-05,00:00,Inter San Carlos,Cartagines,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-05,01:00,Puntarenas FC,San Carlos,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-05,03:00,Escorpiones,Alajuelense,1,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-11-06,03:00,Herediano,Saprissa,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-08,01:00,San Carlos,Zeledon,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-08,03:00,Alajuelense,Sporting FC,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-08,18:00,Cartagines,Escorpiones,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-08,23:00,Saprissa,Puntarenas FC,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-11-09,01:30,Herediano,Inter San Carlos,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-21,00:30,Puntarenas FC,Herediano,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-21,03:00,Escorpiones,San Carlos,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-22,03:00,Zeledon,Saprissa,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-22,23:00,Inter San Carlos,Sporting FC,2,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-11-24,03:00,Alajuelense,Cartagines,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-11-28,03:00,Herediano,Escorpiones,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-11-29,02:00,Cartagines,Zeledon,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-11-29,02:00,San Carlos,Alajuelense,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-11-29,02:00,Saprissa,Inter San Carlos,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-11-29,02:00,Sporting FC,Puntarenas FC,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-10,03:00,Alajuelense,Saprissa,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-11,03:00,Sporting FC,Cartagines,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-13,03:00,Saprissa,Alajuelense,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-13,18:00,Cartagines,Sporting FC,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

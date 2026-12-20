@@ -1,400 +1,400 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-02-06,11:00,Kyoto Sanga,Vissel Kobe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-06,11:00,V-Varen Nagasaki,Sanfrecce Hiroshima,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-06,11:00,Yokohama F. Marinos,Machida Zelvia,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-07,05:00,JEF United Ichihara-Chiba,Urawa Red Diamonds,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-07,05:30,FC Tokyo,Kashima Antlers,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-07,08:00,Cerezo Osaka,Gamba Osaka,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-08,05:05,Avispa Fukuoka,Fagiano Okayama,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-08,06:00,Nagoya Grampus,Shimizu S-Pulse,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-08,07:00,Kawasaki Frontale,Kashiwa Reysol,5,3,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-02-08,08:00,Tokyo Verdy 1969,Mito Hollyhock,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-13,11:00,Vissel Kobe,V-Varen Nagasaki,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-14,06:00,Machida Zelvia,Mito Hollyhock,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-14,06:00,Sanfrecce Hiroshima,Fagiano Okayama,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-14,06:00,Shimizu S-Pulse,Kyoto Sanga,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-14,07:00,FC Tokyo,Urawa Red Diamonds,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-14,07:00,Kashima Antlers,Yokohama F. Marinos,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-15,05:00,JEF United Ichihara-Chiba,Kawasaki Frontale,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-15,06:00,Kashiwa Reysol,Tokyo Verdy 1969,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-15,07:00,Avispa Fukuoka,Cerezo Osaka,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-02-15,08:00,Gamba Osaka,Nagoya Grampus,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-21,06:00,Tokyo Verdy 1969,Machida Zelvia,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-21,06:00,Yokohama F. Marinos,Urawa Red Diamonds,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-21,06:30,Shimizu S-Pulse,Vissel Kobe,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-21,07:00,Kawasaki Frontale,FC Tokyo,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-21,07:00,Nagoya Grampus,V-Varen Nagasaki,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-21,08:00,Kashima Antlers,Kashiwa Reysol,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-22,06:00,Fagiano Okayama,Gamba Osaka,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-22,06:00,Kyoto Sanga,Avispa Fukuoka,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-22,06:00,Mito Hollyhock,JEF United Ichihara-Chiba,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-02-22,07:00,Cerezo Osaka,Sanfrecce Hiroshima,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-27,11:00,Machida Zelvia,JEF United Ichihara-Chiba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-27,11:00,Sanfrecce Hiroshima,Kyoto Sanga,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-27,11:00,Vissel Kobe,Avispa Fukuoka,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-28,05:00,Yokohama F. Marinos,Tokyo Verdy 1969,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-28,06:00,Urawa Red Diamonds,Kashima Antlers,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-28,07:00,FC Tokyo,Kashiwa Reysol,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-28,07:00,Gamba Osaka,Shimizu S-Pulse,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-02-28,09:00,V-Varen Nagasaki,Cerezo Osaka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-01,06:00,Fagiano Okayama,Nagoya Grampus,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-01,08:00,Kawasaki Frontale,Mito Hollyhock,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-07,05:00,JEF United Ichihara-Chiba,Kashiwa Reysol,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-07,06:00,FC Tokyo,Yokohama F. Marinos,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-07,07:00,Cerezo Osaka,Shimizu S-Pulse,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-07,07:00,Urawa Red Diamonds,Mito Hollyhock,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-07,08:00,Avispa Fukuoka,Nagoya Grampus,1,5,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-07,08:00,Kashima Antlers,Tokyo Verdy 1969,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-08,04:55,Fagiano Okayama,Kyoto Sanga,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-03-08,07:00,Gamba Osaka,V-Varen Nagasaki,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,05:00,Yokohama F. Marinos,JEF United Ichihara-Chiba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,06:00,Kashiwa Reysol,Machida Zelvia,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,06:00,Kyoto Sanga,Cerezo Osaka,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,06:00,Mito Hollyhock,FC Tokyo,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,06:00,Nagoya Grampus,Vissel Kobe,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,06:00,Shimizu S-Pulse,Fagiano Okayama,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,07:00,Kashima Antlers,Kawasaki Frontale,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,07:00,Sanfrecce Hiroshima,Gamba Osaka,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-14,08:00,Tokyo Verdy 1969,Urawa Red Diamonds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-03-15,06:00,V-Varen Nagasaki,Avispa Fukuoka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,10:30,Cerezo Osaka,Fagiano Okayama,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:00,Avispa Fukuoka,Shimizu S-Pulse,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:00,JEF United Ichihara-Chiba,FC Tokyo,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:00,Mito Hollyhock,Yokohama F. Marinos,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:00,Nagoya Grampus,Sanfrecce Hiroshima,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:00,Tokyo Verdy 1969,Kawasaki Frontale,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:00,V-Varen Nagasaki,Kyoto Sanga,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:00,Vissel Kobe,Gamba Osaka,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:30,Machida Zelvia,Kashima Antlers,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-18,11:30,Urawa Red Diamonds,Kashiwa Reysol,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-21,06:00,Fagiano Okayama,V-Varen Nagasaki,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-21,06:30,Avispa Fukuoka,Gamba Osaka,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,05:00,Shimizu S-Pulse,Sanfrecce Hiroshima,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,06:00,Kyoto Sanga,Nagoya Grampus,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,06:00,Tokyo Verdy 1969,FC Tokyo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,07:00,Cerezo Osaka,Vissel Kobe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,07:00,Kashima Antlers,JEF United Ichihara-Chiba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,07:00,Kawasaki Frontale,Yokohama F. Marinos,0,5,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,08:00,Kashiwa Reysol,Mito Hollyhock,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-03-22,08:00,Urawa Red Diamonds,Machida Zelvia,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-27,11:00,Vissel Kobe,Sanfrecce Hiroshima,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-03-28,06:00,Machida Zelvia,Kawasaki Frontale,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-01,11:00,Machida Zelvia,FC Tokyo,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-01,11:00,Vissel Kobe,Shimizu S-Pulse,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-04,05:00,JEF United Ichihara-Chiba,Tokyo Verdy 1969,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-04,06:00,Mito Hollyhock,Kashima Antlers,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-04,07:00,Nagoya Grampus,Cerezo Osaka,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-04,08:00,Gamba Osaka,Kyoto Sanga,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-05,05:00,V-Varen Nagasaki,Shimizu S-Pulse,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-05,06:00,Fagiano Okayama,Vissel Kobe,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-05,06:00,Kashiwa Reysol,Yokohama F. Marinos,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-05,06:00,Sanfrecce Hiroshima,Avispa Fukuoka,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-05,07:00,FC Tokyo,Machida Zelvia,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-05,08:00,Kawasaki Frontale,Urawa Red Diamonds,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,05:00,JEF United Ichihara-Chiba,Mito Hollyhock,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,06:00,Avispa Fukuoka,V-Varen Nagasaki,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,06:00,Machida Zelvia,Kashiwa Reysol,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,06:00,Sanfrecce Hiroshima,Shimizu S-Pulse,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,07:00,Vissel Kobe,Nagoya Grampus,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,07:00,Yokohama F. Marinos,FC Tokyo,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,08:00,Gamba Osaka,Cerezo Osaka,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-11,08:00,Kyoto Sanga,Fagiano Okayama,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-12,06:00,Urawa Red Diamonds,Tokyo Verdy 1969,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-04-12,08:00,Kawasaki Frontale,Kashima Antlers,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-18,05:00,Yokohama F. Marinos,Kawasaki Frontale,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-18,06:00,Kashima Antlers,Urawa Red Diamonds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-18,06:00,Sanfrecce Hiroshima,V-Varen Nagasaki,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-18,07:00,Tokyo Verdy 1969,JEF United Ichihara-Chiba,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-18,08:00,Cerezo Osaka,Kyoto Sanga,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-19,05:00,Mito Hollyhock,Kashiwa Reysol,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-19,07:00,Gamba Osaka,Fagiano Okayama,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-04-19,08:00,Nagoya Grampus,Avispa Fukuoka,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-22,11:00,Gamba Osaka,Avispa Fukuoka,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-24,11:00,FC Tokyo,Mito Hollyhock,5,2,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-24,11:00,Kashiwa Reysol,Kashima Antlers,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-25,06:00,Fagiano Okayama,Avispa Fukuoka,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-25,06:00,Shimizu S-Pulse,Nagoya Grampus,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-25,06:00,Urawa Red Diamonds,Yokohama F. Marinos,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-25,07:00,Kawasaki Frontale,JEF United Ichihara-Chiba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-25,08:00,Sanfrecce Hiroshima,Cerezo Osaka,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-04-25,10:30,V-Varen Nagasaki,Gamba Osaka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,05:00,Shimizu S-Pulse,V-Varen Nagasaki,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,05:00,Tokyo Verdy 1969,Kashima Antlers,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,06:00,Avispa Fukuoka,Sanfrecce Hiroshima,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,06:00,JEF United Ichihara-Chiba,Yokohama F. Marinos,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,06:00,Vissel Kobe,Cerezo Osaka,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,07:00,Kyoto Sanga,Gamba Osaka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,07:00,Nagoya Grampus,Fagiano Okayama,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,07:00,Urawa Red Diamonds,Kawasaki Frontale,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,08:00,Kashiwa Reysol,FC Tokyo,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-04-29,08:00,Mito Hollyhock,Machida Zelvia,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-02,04:55,Fagiano Okayama,Sanfrecce Hiroshima,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-02,06:00,FC Tokyo,Kawasaki Frontale,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-02,06:00,Kyoto Sanga,Shimizu S-Pulse,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-02,06:00,Yokohama F. Marinos,Mito Hollyhock,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-02,07:00,Gamba Osaka,Vissel Kobe,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-02,08:00,Urawa Red Diamonds,JEF United Ichihara-Chiba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-03,06:00,Tokyo Verdy 1969,Kashiwa Reysol,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-03,07:00,Cerezo Osaka,Avispa Fukuoka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-03,08:00,Kashima Antlers,Machida Zelvia,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-05-03,09:00,V-Varen Nagasaki,Nagoya Grampus,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,05:00,Shimizu S-Pulse,Cerezo Osaka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,05:00,V-Varen Nagasaki,Fagiano Okayama,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,06:00,Avispa Fukuoka,Kyoto Sanga,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,06:00,Nagoya Grampus,Gamba Osaka,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,07:00,FC Tokyo,JEF United Ichihara-Chiba,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,07:00,Sanfrecce Hiroshima,Vissel Kobe,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,08:00,Kashima Antlers,Mito Hollyhock,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,08:00,Machida Zelvia,Yokohama F. Marinos,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,09:00,Kawasaki Frontale,Tokyo Verdy 1969,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-06,11:00,Kashiwa Reysol,Urawa Red Diamonds,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-09,06:00,Mito Hollyhock,Urawa Red Diamonds,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-09,08:00,Cerezo Osaka,V-Varen Nagasaki,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,06:00,Shimizu S-Pulse,Avispa Fukuoka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,06:00,Vissel Kobe,Fagiano Okayama,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,06:00,Yokohama F. Marinos,Kashima Antlers,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,07:00,FC Tokyo,Tokyo Verdy 1969,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,07:00,Gamba Osaka,Sanfrecce Hiroshima,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,08:00,Kashiwa Reysol,Kawasaki Frontale,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,08:00,Nagoya Grampus,Kyoto Sanga,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-05-10,09:00,JEF United Ichihara-Chiba,Machida Zelvia,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-13,11:00,Machida Zelvia,Tokyo Verdy 1969,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-13,11:00,Vissel Kobe,Kyoto Sanga,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-16,06:00,Mito Hollyhock,Tokyo Verdy 1969,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-16,08:00,Urawa Red Diamonds,FC Tokyo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-16,09:00,Yokohama F. Marinos,Kashiwa Reysol,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-17,05:00,V-Varen Nagasaki,Vissel Kobe,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-17,06:00,Fagiano Okayama,Shimizu S-Pulse,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-17,06:00,JEF United Ichihara-Chiba,Kashima Antlers,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-17,07:00,Cerezo Osaka,Nagoya Grampus,6,1,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-17,07:00,Kyoto Sanga,Sanfrecce Hiroshima,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-05-17,11:00,Kawasaki Frontale,Machida Zelvia,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-22,11:30,Machida Zelvia,Urawa Red Diamonds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-23,06:00,Avispa Fukuoka,Vissel Kobe,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-23,06:00,Sanfrecce Hiroshima,Nagoya Grampus,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-23,09:30,Kashima Antlers,FC Tokyo,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-23,10:00,Kashiwa Reysol,JEF United Ichihara-Chiba,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-23,11:00,Kyoto Sanga,V-Varen Nagasaki,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-24,04:55,Fagiano Okayama,Cerezo Osaka,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-24,06:00,Mito Hollyhock,Kawasaki Frontale,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-24,06:00,Tokyo Verdy 1969,Yokohama F. Marinos,0,6,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-05-24,09:00,Shimizu S-Pulse,Gamba Osaka,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,06:00,Nagoya Grampus,Machida Zelvia,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,06:00,Sanfrecce Hiroshima,Kawasaki Frontale,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,06:00,Vissel Kobe,Kashima Antlers,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,07:00,Cerezo Osaka,FC Tokyo,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,08:00,Avispa Fukuoka,JEF United Ichihara-Chiba,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,08:00,Gamba Osaka,Tokyo Verdy 1969,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,09:00,V-Varen Nagasaki,Mito Hollyhock,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-30,11:00,Kyoto Sanga,Kashiwa Reysol,2,6,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-31,06:00,Fagiano Okayama,Urawa Red Diamonds,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-05-31,06:00,Shimizu S-Pulse,Yokohama F. Marinos,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,06:00,FC Tokyo,Cerezo Osaka,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,06:00,JEF United Ichihara-Chiba,Avispa Fukuoka,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,06:00,Kashima Antlers,Vissel Kobe,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,07:00,Machida Zelvia,Nagoya Grampus,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,07:00,Mito Hollyhock,V-Varen Nagasaki,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,08:00,Tokyo Verdy 1969,Gamba Osaka,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,08:00,Urawa Red Diamonds,Fagiano Okayama,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,09:00,Yokohama F. Marinos,Shimizu S-Pulse,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,10:00,Kashiwa Reysol,Kyoto Sanga,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-06-06,11:00,Kawasaki Frontale,Sanfrecce Hiroshima,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-07,11:25,Yokohama F. Marinos,Kashima Antlers,3,4,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-07,11:30,Gamba Osaka,Urawa Red Diamonds,4,3,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-08,11:00,Avispa Fukuoka,Vissel Kobe,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-08,11:00,Cerezo Osaka,Fagiano Okayama,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-08,11:00,FC Tokyo,Machida Zelvia,1,5,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-08,11:00,Kashiwa Reysol,Mito Hollyhock,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-08,11:00,Nagoya Grampus,Shimizu S-Pulse,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-08,11:15,Sanfrecce Hiroshima,JEF United Ichihara-Chiba,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-09,10:00,Tokyo Verdy 1969,Kawasaki Frontale,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-08-09,11:00,V-Varen Nagasaki,Kyoto Sanga,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-14,11:00,Tokyo Verdy 1969,Kashiwa Reysol,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,10:00,Kashima Antlers,Nagoya Grampus,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,10:00,Mito Hollyhock,Gamba Osaka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,10:30,Shimizu S-Pulse,Yokohama F. Marinos,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,10:55,Fagiano Okayama,V-Varen Nagasaki,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,11:00,Avispa Fukuoka,Cerezo Osaka,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,11:00,JEF United Ichihara-Chiba,Machida Zelvia,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,11:00,Kawasaki Frontale,Kyoto Sanga,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,11:00,Urawa Red Diamonds,Sanfrecce Hiroshima,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-08-15,11:00,Vissel Kobe,FC Tokyo,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-21,11:00,Kashiwa Reysol,V-Varen Nagasaki,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-21,11:30,FC Tokyo,JEF United Ichihara-Chiba,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-22,10:00,Kashima Antlers,Avispa Fukuoka,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-22,10:30,Fagiano Okayama,Tokyo Verdy 1969,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-22,11:00,Cerezo Osaka,Shimizu S-Pulse,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-22,11:00,Kyoto Sanga,Mito Hollyhock,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-22,11:00,Nagoya Grampus,Gamba Osaka,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-22,11:15,Sanfrecce Hiroshima,Kawasaki Frontale,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-22,11:30,Yokohama F. Marinos,Vissel Kobe,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-23,11:30,Machida Zelvia,Urawa Red Diamonds,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,10:00,Gamba Osaka,Sanfrecce Hiroshima,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,10:00,Mito Hollyhock,Machida Zelvia,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,10:30,Shimizu S-Pulse,Kashiwa Reysol,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,10:30,V-Varen Nagasaki,FC Tokyo,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,11:00,Kawasaki Frontale,JEF United Ichihara-Chiba,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,11:00,Kyoto Sanga,Avispa Fukuoka,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,11:00,Nagoya Grampus,Fagiano Okayama,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,11:00,Tokyo Verdy 1969,Kashima Antlers,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,11:00,Urawa Red Diamonds,Yokohama F. Marinos,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-29,11:00,Vissel Kobe,Cerezo Osaka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Avispa Fukuoka,Urawa Red Diamonds,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Cerezo Osaka,Kashiwa Reysol,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,JEF United Ichihara-Chiba,Fagiano Okayama,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Machida Zelvia,Kawasaki Frontale,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Mito Hollyhock,Kashima Antlers,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Sanfrecce Hiroshima,Nagoya Grampus,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Shimizu S-Pulse,FC Tokyo,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Tokyo Verdy 1969,Vissel Kobe,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,V-Varen Nagasaki,Gamba Osaka,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-02,11:00,Yokohama F. Marinos,Kyoto Sanga,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-05,11:00,Avispa Fukuoka,Mito Hollyhock,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,10:00,Fagiano Okayama,Sanfrecce Hiroshima,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,10:00,JEF United Ichihara-Chiba,Gamba Osaka,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,10:00,Kashima Antlers,Urawa Red Diamonds,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,10:00,Nagoya Grampus,Machida Zelvia,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,11:00,Cerezo Osaka,Tokyo Verdy 1969,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,11:00,Kashiwa Reysol,Yokohama F. Marinos,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,11:00,Kawasaki Frontale,Shimizu S-Pulse,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,11:00,Vissel Kobe,V-Varen Nagasaki,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-09-06,11:30,FC Tokyo,Kyoto Sanga,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-11,11:00,Kyoto Sanga,Kashiwa Reysol,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-11,11:00,Vissel Kobe,Kashima Antlers,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-12,10:00,Mito Hollyhock,Kawasaki Frontale,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-12,10:30,Shimizu S-Pulse,Avispa Fukuoka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-12,11:00,Gamba Osaka,FC Tokyo,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-12,11:00,Machida Zelvia,Yokohama F. Marinos,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-12,11:00,Sanfrecce Hiroshima,Cerezo Osaka,6,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-12,11:00,V-Varen Nagasaki,Nagoya Grampus,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-13,10:00,Tokyo Verdy 1969,JEF United Ichihara-Chiba,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-09-13,10:30,Urawa Red Diamonds,Fagiano Okayama,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,10:00,Avispa Fukuoka,Sanfrecce Hiroshima,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,10:00,Kawasaki Frontale,Kashima Antlers,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,10:30,Shimizu S-Pulse,JEF United Ichihara-Chiba,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,10:30,Urawa Red Diamonds,Tokyo Verdy 1969,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,10:30,V-Varen Nagasaki,Cerezo Osaka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,11:00,FC Tokyo,Nagoya Grampus,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,11:00,Fagiano Okayama,Kyoto Sanga,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-19,11:30,Yokohama F. Marinos,Mito Hollyhock,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-20,09:00,Gamba Osaka,Vissel Kobe,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-09-20,09:00,Machida Zelvia,Kashiwa Reysol,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-09,11:00,Kashima Antlers,Gamba Osaka,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-09,11:00,Kashiwa Reysol,Vissel Kobe,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-10,06:00,Cerezo Osaka,Yokohama F. Marinos,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-10,07:00,Avispa Fukuoka,Fagiano Okayama,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-10,07:00,FC Tokyo,Urawa Red Diamonds,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-10,11:00,Kyoto Sanga,Machida Zelvia,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-11,06:00,JEF United Ichihara-Chiba,V-Varen Nagasaki,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-11,07:00,Mito Hollyhock,Shimizu S-Pulse,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-11,07:00,Tokyo Verdy 1969,Sanfrecce Hiroshima,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-10-11,08:00,Kawasaki Frontale,Nagoya Grampus,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,05:00,Shimizu S-Pulse,Gamba Osaka,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,06:00,JEF United Ichihara-Chiba,Yokohama F. Marinos,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,06:00,Sanfrecce Hiroshima,Kyoto Sanga,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,06:00,Tokyo Verdy 1969,FC Tokyo,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,07:00,Cerezo Osaka,Kawasaki Frontale,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,07:00,Kashima Antlers,V-Varen Nagasaki,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,08:00,Mito Hollyhock,Urawa Red Diamonds,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-17,11:00,Kashiwa Reysol,Nagoya Grampus,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-18,05:55,Fagiano Okayama,Vissel Kobe,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-10-18,08:00,Machida Zelvia,Avispa Fukuoka,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,Avispa Fukuoka,Gamba Osaka,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,FC Tokyo,Kashiwa Reysol,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,Fagiano Okayama,Mito Hollyhock,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,Kawasaki Frontale,Vissel Kobe,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,Kyoto Sanga,Kashima Antlers,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,Nagoya Grampus,Cerezo Osaka,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,Shimizu S-Pulse,Machida Zelvia,0,5,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,V-Varen Nagasaki,Sanfrecce Hiroshima,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:00,Yokohama F. Marinos,Tokyo Verdy 1969,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-21,11:30,Urawa Red Diamonds,JEF United Ichihara-Chiba,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-24,06:00,Sanfrecce Hiroshima,Shimizu S-Pulse,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-24,07:00,Kashima Antlers,Kashiwa Reysol,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-24,07:00,Tokyo Verdy 1969,Avispa Fukuoka,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-24,07:00,Vissel Kobe,Machida Zelvia,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-24,08:00,Gamba Osaka,Kyoto Sanga,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-25,06:00,Nagoya Grampus,Yokohama F. Marinos,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-25,07:00,Cerezo Osaka,JEF United Ichihara-Chiba,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-25,07:00,Urawa Red Diamonds,V-Varen Nagasaki,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-25,08:00,FC Tokyo,Mito Hollyhock,6,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-10-25,08:00,Kawasaki Frontale,Fagiano Okayama,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-10-31,06:00,Fagiano Okayama,FC Tokyo,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-10-31,06:00,Kyoto Sanga,Shimizu S-Pulse,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-10-31,06:00,Mito Hollyhock,Sanfrecce Hiroshima,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-10-31,07:00,Kashima Antlers,Cerezo Osaka,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-10-31,07:00,Vissel Kobe,Nagoya Grampus,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-10-31,08:00,Kashiwa Reysol,Urawa Red Diamonds,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-11-01,05:00,Yokohama F. Marinos,Kawasaki Frontale,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-11-01,06:00,JEF United Ichihara-Chiba,Avispa Fukuoka,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-11-01,06:00,V-Varen Nagasaki,Tokyo Verdy 1969,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-11-01,07:00,Machida Zelvia,Gamba Osaka,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-07,05:00,Shimizu S-Pulse,Tokyo Verdy 1969,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-07,06:00,Nagoya Grampus,Kyoto Sanga,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-07,06:00,Yokohama F. Marinos,Fagiano Okayama,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-07,07:00,Avispa Fukuoka,V-Varen Nagasaki,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-07,07:00,FC Tokyo,Kashima Antlers,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-07,08:00,Kashiwa Reysol,Kawasaki Frontale,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-08,06:00,Machida Zelvia,Sanfrecce Hiroshima,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-08,06:00,Vissel Kobe,Urawa Red Diamonds,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-08,07:00,Gamba Osaka,Cerezo Osaka,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-11-08,09:00,JEF United Ichihara-Chiba,Mito Hollyhock,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-20,11:00,Kashima Antlers,Shimizu S-Pulse,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-20,11:00,Kashiwa Reysol,JEF United Ichihara-Chiba,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-20,11:00,Vissel Kobe,Mito Hollyhock,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-21,06:00,Kyoto Sanga,Urawa Red Diamonds,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-21,06:00,Machida Zelvia,V-Varen Nagasaki,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-21,06:00,Sanfrecce Hiroshima,Yokohama F. Marinos,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-21,06:00,Tokyo Verdy 1969,Nagoya Grampus,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-21,07:00,Cerezo Osaka,FC Tokyo,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-21,07:00,Kawasaki Frontale,Avispa Fukuoka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-11-21,08:00,Gamba Osaka,Fagiano Okayama,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-25,11:00,Avispa Fukuoka,Yokohama F. Marinos,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-25,11:00,FC Tokyo,Sanfrecce Hiroshima,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-25,11:00,Fagiano Okayama,Shimizu S-Pulse,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-25,11:00,JEF United Ichihara-Chiba,Nagoya Grampus,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-25,11:00,Mito Hollyhock,Tokyo Verdy 1969,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-25,11:00,V-Varen Nagasaki,Kawasaki Frontale,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-25,11:30,Urawa Red Diamonds,Cerezo Osaka,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-28,06:00,Kyoto Sanga,Cerezo Osaka,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-28,06:00,Shimizu S-Pulse,Urawa Red Diamonds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-28,07:00,Kashima Antlers,Fagiano Okayama,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-28,07:00,Vissel Kobe,JEF United Ichihara-Chiba,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-28,08:00,Kashiwa Reysol,Sanfrecce Hiroshima,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-29,06:00,Mito Hollyhock,V-Varen Nagasaki,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-29,06:00,Yokohama F. Marinos,FC Tokyo,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-29,07:00,Kawasaki Frontale,Gamba Osaka,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-29,07:00,Nagoya Grampus,Avispa Fukuoka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-11-29,08:00,Machida Zelvia,Tokyo Verdy 1969,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-04,10:30,FC Tokyo,Kawasaki Frontale,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-05,05:00,JEF United Ichihara-Chiba,Kashima Antlers,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-05,06:00,Tokyo Verdy 1969,Kyoto Sanga,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-05,06:00,Urawa Red Diamonds,Nagoya Grampus,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-05,07:00,Cerezo Osaka,Mito Hollyhock,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-05,07:00,V-Varen Nagasaki,Shimizu S-Pulse,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-06,06:00,Sanfrecce Hiroshima,Vissel Kobe,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-06,07:00,Gamba Osaka,Yokohama F. Marinos,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-06,08:00,Kashiwa Reysol,Avispa Fukuoka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-12-06,08:00,Machida Zelvia,Fagiano Okayama,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-12,06:00,Cerezo Osaka,Machida Zelvia,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-12,06:00,Shimizu S-Pulse,Vissel Kobe,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-12,08:00,Gamba Osaka,Tokyo Verdy 1969,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-13,05:00,Yokohama F. Marinos,V-Varen Nagasaki,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-13,06:00,Fagiano Okayama,Kashiwa Reysol,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-13,06:00,Kyoto Sanga,JEF United Ichihara-Chiba,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-13,06:00,Sanfrecce Hiroshima,Kashima Antlers,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-13,07:00,Avispa Fukuoka,FC Tokyo,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-13,07:00,Nagoya Grampus,Mito Hollyhock,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-12-13,07:00,Urawa Red Diamonds,Kawasaki Frontale,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-16,11:00,Gamba Osaka,Kashiwa Reysol,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-16,11:00,Kashima Antlers,Machida Zelvia,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,05:00,JEF United Ichihara-Chiba,Cerezo Osaka,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,05:00,Kyoto Sanga,Fagiano Okayama,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,06:00,Mito Hollyhock,FC Tokyo,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,06:00,Nagoya Grampus,Sanfrecce Hiroshima,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,06:30,Avispa Fukuoka,Shimizu S-Pulse,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,06:30,V-Varen Nagasaki,Urawa Red Diamonds,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,07:00,Kashima Antlers,Tokyo Verdy 1969,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,07:00,Vissel Kobe,Yokohama F. Marinos,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,08:00,Gamba Osaka,Machida Zelvia,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-12-19,08:00,Kawasaki Frontale,Kashiwa Reysol,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+1,2026-02-06,11:00,Kyoto Sanga,Vissel Kobe,1,1,D,,,,16,13,7,2,16,5,5,5,,,,,2,1,0,0,51.7,48.3,2,5,2,4,1,6,338,312,224,205,17,18,8,4,,,,,,,,,,,,,"37,53",espn
+1,2026-02-06,11:00,V-Varen Nagasaki,Sanfrecce Hiroshima,1,3,A,,,,12,18,3,7,13,10,1,5,,,,,0,0,0,0,56.2,43.8,4,3,3,1,3,1,554,418,458,330,7,18,1,7,,,,,,,,,,,,,"35,50,54,81",espn
+1,2026-02-06,11:00,Yokohama F. Marinos,Machida Zelvia,2,3,A,,,,15,8,5,4,12,15,5,1,,,,,1,1,0,0,63.9,36.1,4,1,3,3,1,3,540,310,429,188,20,6,3,0,,,,,,,,,,,,,"8,16,17,67",espn
+1,2026-02-07,05:00,JEF United Ichihara-Chiba,Urawa Red Diamonds,0,2,A,,,,17,20,7,6,10,8,13,6,,,,,2,0,0,0,51.5,48.5,4,4,1,5,2,5,428,416,348,339,29,15,5,3,,,,,,,,,,,,,"5,12",espn
+1,2026-02-07,05:30,FC Tokyo,Kashima Antlers,1,1,D,,,,23,12,8,3,14,9,11,4,,,,,1,2,0,1,57.7,42.3,7,6,4,0,2,6,482,365,395,287,36,14,6,1,,,,,,,,,,,,,46,espn
+1,2026-02-07,08:00,Cerezo Osaka,Gamba Osaka,0,0,D,,,,4,19,1,4,16,13,4,5,,,,,1,1,1,1,23.4,76.6,1,8,2,2,4,1,199,665,119,573,9,34,2,10,,,,,,,,,,,,,,espn
+1,2026-02-08,05:05,Avispa Fukuoka,Fagiano Okayama,1,1,D,,,,13,6,5,1,16,16,6,4,,,,,1,3,0,0,60.0,40.0,5,1,1,1,0,4,433,286,333,197,21,18,3,5,,,,,,,,,,,,,,espn
+1,2026-02-08,06:00,Nagoya Grampus,Shimizu S-Pulse,1,0,H,,,,15,7,3,3,11,17,5,5,,,,,3,2,0,0,51.8,48.2,4,1,2,1,3,2,431,393,329,295,17,22,6,4,,,,,,,,,,,,,58,espn
+1,2026-02-08,07:00,Kawasaki Frontale,Kashiwa Reysol,5,3,H,,,,13,27,7,6,5,5,2,8,,,,,0,0,0,0,36.4,63.6,4,8,0,0,3,2,387,673,304,584,8,17,2,6,,,,,,,,,,,,,"6,11,25,38,60,81,94",espn
+1,2026-02-08,08:00,Tokyo Verdy 1969,Mito Hollyhock,3,1,H,,,,8,10,3,1,8,13,2,4,,,,,0,2,0,0,40.6,59.4,2,4,3,0,0,1,434,633,328,524,11,17,2,4,,,,,,,,,,,,,"8,21,49,59",espn
+2,2026-02-13,11:00,Vissel Kobe,V-Varen Nagasaki,2,0,H,,,,19,4,4,3,10,13,9,1,,,,,1,3,0,0,55.4,44.6,4,1,5,1,3,2,509,420,384,293,21,8,4,2,,,,,,,,,,,,,,espn
+2,2026-02-14,06:00,Machida Zelvia,Mito Hollyhock,2,2,D,,,,9,16,3,8,7,14,3,4,,,,,0,0,0,0,55.8,44.2,4,4,2,2,5,1,449,360,353,261,19,13,4,4,,,,,,,,,,,,,"42,43",espn
+2,2026-02-14,06:00,Sanfrecce Hiroshima,Fagiano Okayama,1,1,D,,,,12,12,4,1,8,11,6,1,,,,,0,1,0,1,71.7,28.3,7,4,2,1,0,3,609,236,520,162,24,11,4,3,,,,,,,,,,,,,48,espn
+2,2026-02-14,06:00,Shimizu S-Pulse,Kyoto Sanga,1,1,D,,,,12,10,5,1,7,15,6,5,,,,,1,1,0,0,44.5,55.5,2,2,3,2,0,4,266,339,140,203,20,15,4,4,,,,,,,,,,,,,"46,102",espn
+2,2026-02-14,07:00,FC Tokyo,Urawa Red Diamonds,1,1,D,,,,11,13,5,3,13,7,8,5,,,,,4,0,0,0,59.1,40.9,2,2,1,1,2,4,442,308,351,218,27,17,8,4,,,,,,,,,,,,,78,espn
+2,2026-02-14,07:00,Kashima Antlers,Yokohama F. Marinos,1,0,H,,,,8,10,2,2,8,14,6,5,,,,,1,1,0,0,64.2,35.8,0,1,1,1,2,1,474,258,368,177,22,17,8,3,,,,,,,,,,,,,,espn
+2,2026-02-15,05:00,JEF United Ichihara-Chiba,Kawasaki Frontale,0,0,D,,,,22,17,4,4,14,5,6,5,,,,,3,0,0,0,48.0,52.0,12,6,1,3,4,4,446,494,370,421,20,18,7,3,,,,,,,,,,,,,,espn
+2,2026-02-15,06:00,Kashiwa Reysol,Tokyo Verdy 1969,1,2,A,,,,11,6,2,3,11,12,6,3,,,,,1,2,1,0,55.0,45.0,4,1,1,0,1,1,527,427,437,357,10,13,2,3,,,,,,,,,,,,,"33,92",espn
+2,2026-02-15,07:00,Avispa Fukuoka,Cerezo Osaka,0,2,A,,,,8,13,0,4,11,12,5,4,,,,,3,3,0,0,44.5,55.5,3,6,2,1,1,0,448,572,357,490,20,14,4,4,,,,,,,,,,,,,44,espn
+2,2026-02-15,08:00,Gamba Osaka,Nagoya Grampus,0,0,D,,,,17,21,7,9,11,11,6,3,,,,,1,1,0,0,49.5,50.5,6,2,2,0,9,7,372,370,286,283,15,21,4,9,,,,,,,,,,,,,,espn
+3,2026-02-21,06:00,Tokyo Verdy 1969,Machida Zelvia,2,2,D,,,,8,11,2,4,6,9,2,4,,,,,0,1,0,0,50.7,49.3,1,2,1,1,2,0,446,426,360,328,9,15,3,8,,,,,,,,,,,,,"80,89",espn
+3,2026-02-21,06:00,Yokohama F. Marinos,Urawa Red Diamonds,0,2,A,,,,15,12,1,5,6,13,5,4,,,,,1,2,0,0,50.6,49.4,5,4,0,3,3,1,409,410,306,290,20,11,4,5,,,,,,,,,,,,,"55,84",espn
+3,2026-02-21,06:30,Shimizu S-Pulse,Vissel Kobe,1,0,H,,,,10,6,3,1,11,11,9,5,,,,,3,2,0,1,52.1,47.9,1,2,3,3,1,2,296,278,202,181,23,14,3,2,,,,,,,,,,,,,55,espn
+3,2026-02-21,07:00,Kawasaki Frontale,FC Tokyo,1,2,A,,,,7,22,3,5,6,16,3,4,,,,,3,2,0,0,56.0,44.0,3,8,2,0,3,2,601,463,529,402,16,18,2,6,,,,,,,,,,,,,"18,31,37",espn
+3,2026-02-21,07:00,Nagoya Grampus,V-Varen Nagasaki,1,3,A,,,,14,16,3,7,12,12,8,3,,,,,1,1,0,0,59.5,40.5,4,4,2,0,4,3,485,344,408,262,28,8,6,2,,,,,,,,,,,,,"58,79,96",espn
+3,2026-02-21,08:00,Kashima Antlers,Kashiwa Reysol,2,0,H,,,,8,8,5,4,9,12,3,4,,,,,0,2,0,0,45.9,54.1,2,3,1,1,4,3,459,536,379,453,8,11,1,1,,,,,,,,,,,,,,espn
+3,2026-02-22,06:00,Fagiano Okayama,Gamba Osaka,1,2,A,,,,19,9,8,7,23,12,10,2,,,,,1,1,0,0,46.4,53.6,4,2,2,2,5,7,330,413,230,305,32,5,7,0,,,,,,,,,,,,,"14,32,76",espn
+3,2026-02-22,06:00,Kyoto Sanga,Avispa Fukuoka,2,0,H,,,,15,5,6,0,12,11,7,5,,,,,3,2,0,0,55.6,44.4,4,3,2,3,0,4,351,275,248,169,22,21,4,4,,,,,,,,,,,,,32,espn
+3,2026-02-22,06:00,Mito Hollyhock,JEF United Ichihara-Chiba,1,1,D,,,,13,7,6,2,15,12,4,4,,,,,3,3,1,0,40.2,59.8,3,1,1,0,1,5,278,409,174,307,10,15,5,3,,,,,,,,,,,,,"23,31",espn
+3,2026-02-22,07:00,Cerezo Osaka,Sanfrecce Hiroshima,1,2,A,,,,8,14,1,4,9,10,2,6,,,,,2,0,0,0,51.9,48.1,3,2,0,4,0,0,443,398,332,287,12,22,2,8,,,,,,,,,,,,,"55,97",espn
+4,2026-02-27,11:00,Machida Zelvia,JEF United Ichihara-Chiba,2,1,H,,,,17,10,5,5,11,5,4,2,,,,,2,1,0,0,41.2,58.8,5,2,1,1,4,3,400,573,325,492,16,19,4,5,,,,,,,,,,,,,"5,59,64",espn
+4,2026-02-27,11:00,Sanfrecce Hiroshima,Kyoto Sanga,1,2,A,,,,21,12,5,6,12,16,10,5,,,,,0,5,0,0,46.4,53.6,7,3,4,2,4,3,290,345,189,240,25,16,12,4,,,,,,,,,,,,,81,espn
+4,2026-02-27,11:00,Vissel Kobe,Avispa Fukuoka,2,1,H,,,,21,9,7,4,1,13,7,2,,,,,0,3,0,1,76.2,23.8,6,2,3,2,3,5,711,220,636,144,24,8,8,2,,,,,,,,,,,,,"53,60",espn
+4,2026-02-28,05:00,Yokohama F. Marinos,Tokyo Verdy 1969,3,2,H,,,,12,6,4,3,15,12,7,3,,,,,1,3,0,0,48.1,51.9,1,1,0,1,1,0,378,402,284,313,19,23,7,9,,,,,,,,,,,,,"49,49",espn
+4,2026-02-28,06:00,Urawa Red Diamonds,Kashima Antlers,2,3,A,,,,11,13,3,4,17,10,6,7,,,,,1,1,0,0,44.0,56.0,2,3,1,0,2,1,321,415,237,325,20,19,9,12,,,,,,,,,,,,,"14,19,45",espn
+4,2026-02-28,07:00,FC Tokyo,Kashiwa Reysol,0,2,A,,,,14,10,4,6,7,10,3,5,,,,,2,2,0,0,50.1,49.9,2,3,1,2,4,4,492,495,395,420,13,11,3,2,,,,,,,,,,,,,82,espn
+4,2026-02-28,07:00,Gamba Osaka,Shimizu S-Pulse,2,2,D,,,,12,16,7,4,13,7,4,4,,,,,0,0,0,0,55.9,44.1,0,9,3,0,0,5,488,380,356,252,13,18,5,1,,,,,,,,,,,,,"27,41,83,86",espn
+4,2026-02-28,09:00,V-Varen Nagasaki,Cerezo Osaka,1,0,H,,,,22,15,6,4,6,11,8,4,,,,,1,2,0,0,41.6,58.4,7,7,1,0,4,5,411,582,317,485,22,24,5,3,,,,,,,,,,,,,38,espn
+4,2026-03-01,06:00,Fagiano Okayama,Nagoya Grampus,1,1,D,,,,17,7,4,2,13,11,9,3,,,,,0,1,0,0,42.1,57.9,4,2,2,3,1,3,353,509,257,416,30,14,8,6,,,,,,,,,,,,,,espn
+4,2026-03-01,08:00,Kawasaki Frontale,Mito Hollyhock,2,2,D,,,,15,10,5,6,6,13,7,2,,,,,0,3,0,0,64.0,36.0,5,2,2,0,4,3,634,362,545,277,26,8,3,4,,,,,,,,,,,,,"45,49,84,93",espn
+5,2026-03-07,05:00,JEF United Ichihara-Chiba,Kashiwa Reysol,2,1,H,,,,11,23,5,6,10,8,3,5,,,,,0,1,0,0,33.0,67.0,1,5,1,2,5,3,298,615,222,517,13,24,4,8,,,,,,,,,,,,,"48,61,88",espn
+5,2026-03-07,06:00,FC Tokyo,Yokohama F. Marinos,3,0,H,,,,17,8,8,1,16,9,4,3,,,,,0,2,0,0,47.7,52.3,4,4,4,0,1,4,414,458,331,367,19,12,5,3,,,,,,,,,,,,,"1,16,46",espn
+5,2026-03-07,07:00,Cerezo Osaka,Shimizu S-Pulse,0,0,D,,,,18,11,8,0,17,10,6,5,,,,,2,3,0,0,59.4,40.6,4,7,2,3,0,8,552,372,436,261,22,16,9,2,,,,,,,,,,,,,,espn
+5,2026-03-07,07:00,Urawa Red Diamonds,Mito Hollyhock,2,0,H,,,,8,12,5,2,9,16,2,5,,,,,0,1,0,1,52.8,47.2,1,6,0,3,2,3,446,394,341,304,11,13,2,7,,,,,,,,,,,,,"41,93",espn
+5,2026-03-07,08:00,Avispa Fukuoka,Nagoya Grampus,1,5,A,,,,17,22,5,6,16,11,3,2,,,,,3,0,1,0,39.8,60.2,5,4,1,3,1,4,341,514,266,418,13,21,4,8,,,,,,,,,,,,,"12,25,39,64,89,96",espn
+5,2026-03-07,08:00,Kashima Antlers,Tokyo Verdy 1969,2,0,H,,,,12,3,5,1,13,13,6,5,,,,,0,1,0,0,54.1,45.9,2,1,1,1,1,3,524,445,439,368,21,17,3,2,,,,,,,,,,,,,50,espn
+5,2026-03-08,04:55,Fagiano Okayama,Kyoto Sanga,1,0,H,,,,15,11,5,4,12,16,5,1,,,,,1,1,0,0,46.3,53.7,2,3,1,4,4,4,297,349,193,235,18,12,5,5,,,,,,,,,,,,,84,espn
+5,2026-03-08,07:00,Gamba Osaka,V-Varen Nagasaki,3,2,H,,,,16,7,7,3,10,8,9,2,,,,,0,0,0,0,60.5,39.5,4,3,1,1,1,4,557,369,432,264,22,8,6,1,,,,,,,,,,,,,"13,27,83",espn
+6,2026-03-14,05:00,Yokohama F. Marinos,JEF United Ichihara-Chiba,2,0,H,,,,17,4,4,1,17,18,7,2,,,,,2,0,0,0,46.9,53.1,3,2,1,7,1,2,336,397,231,291,28,13,6,3,,,,,,,,,,,,,74,espn
+6,2026-03-14,06:00,Kashiwa Reysol,Machida Zelvia,0,1,A,,,,11,9,3,2,8,11,0,2,,,,,1,1,0,0,69.4,30.6,4,5,3,0,1,3,723,316,642,247,9,8,3,1,,,,,,,,,,,,,29,espn
+6,2026-03-14,06:00,Kyoto Sanga,Cerezo Osaka,1,2,A,,,,15,14,2,8,8,10,6,10,,,,,1,3,0,0,54.5,45.5,6,3,1,3,4,1,420,352,317,258,26,25,10,3,,,,,,,,,,,,,,espn
+6,2026-03-14,06:00,Mito Hollyhock,FC Tokyo,1,1,D,,,,14,11,4,1,14,11,4,4,,,,,1,3,0,0,49.2,50.8,6,5,2,2,0,3,369,382,261,282,14,16,5,3,,,,,,,,,,,,,61,espn
+6,2026-03-14,06:00,Nagoya Grampus,Vissel Kobe,0,3,A,,,,15,21,5,9,11,14,7,3,,,,,2,0,0,0,52.9,47.1,4,6,2,4,6,4,418,378,332,296,22,18,6,5,,,,,,,,,,,,,58,espn
+6,2026-03-14,06:00,Shimizu S-Pulse,Fagiano Okayama,1,1,D,,,,19,13,5,5,7,14,7,7,,,,,0,1,0,0,61.6,38.4,6,3,4,3,4,4,471,295,355,196,31,17,7,7,,,,,,,,,,,,,58,espn
+6,2026-03-14,07:00,Kashima Antlers,Kawasaki Frontale,1,0,H,,,,16,13,6,2,14,9,7,2,,,,,1,0,0,0,51.5,48.5,6,5,0,0,2,5,523,499,437,418,20,11,6,2,,,,,,,,,,,,,79,espn
+6,2026-03-14,07:00,Sanfrecce Hiroshima,Gamba Osaka,2,0,H,,,,20,6,4,2,12,17,10,3,,,,,2,2,0,1,50.6,49.4,5,2,4,0,2,2,321,338,234,241,35,8,9,1,,,,,,,,,,,,,"41,67",espn
+6,2026-03-14,08:00,Tokyo Verdy 1969,Urawa Red Diamonds,1,0,H,,,,14,15,5,4,12,11,2,6,,,,,1,2,0,0,30.7,69.3,0,3,1,2,4,2,268,590,186,495,9,34,3,9,,,,,,,,,,,,,,espn
+6,2026-03-15,06:00,V-Varen Nagasaki,Avispa Fukuoka,1,0,H,,,,13,11,3,4,8,12,7,3,,,,,1,0,0,0,60.7,39.3,4,4,1,3,3,2,495,317,386,233,13,10,4,1,,,,,,,,,,,,,76,espn
+7,2026-03-18,10:30,Cerezo Osaka,Fagiano Okayama,1,2,A,,,,7,11,3,4,14,13,2,4,,,,,0,2,0,0,55.4,44.6,1,4,2,4,2,2,447,358,339,268,16,13,2,3,,,,,,,,,,,,,69,espn
+7,2026-03-18,11:00,Avispa Fukuoka,Shimizu S-Pulse,1,1,D,,,,13,7,2,2,11,7,5,2,,,,,2,1,0,0,53.2,46.8,8,3,4,5,1,1,407,352,302,250,20,21,7,5,,,,,,,,,,,,,59,espn
+7,2026-03-18,11:00,JEF United Ichihara-Chiba,FC Tokyo,1,2,A,,,,11,25,3,11,13,7,5,8,,,,,1,1,0,0,45.9,54.1,3,7,1,2,8,2,390,468,309,386,17,18,5,5,,,,,,,,,,,,,"31,78,80",espn
+7,2026-03-18,11:00,Mito Hollyhock,Yokohama F. Marinos,1,0,H,,,,15,5,3,1,11,9,3,4,,,,,1,0,0,0,65.7,34.3,7,1,0,3,1,1,544,281,423,165,20,13,8,4,,,,,,,,,,,,,62,espn
+7,2026-03-18,11:00,Nagoya Grampus,Sanfrecce Hiroshima,2,1,H,,,,13,17,7,3,11,16,7,5,,,,,1,2,0,0,44.0,56.0,3,4,1,0,2,5,359,461,259,357,23,27,10,6,,,,,,,,,,,,,50,espn
+7,2026-03-18,11:00,Tokyo Verdy 1969,Kawasaki Frontale,0,2,A,,,,9,8,1,5,8,8,7,6,,,,,2,2,0,0,57.1,42.9,4,0,3,2,3,1,505,385,418,291,19,15,5,4,,,,,,,,,,,,,"9,23",espn
+7,2026-03-18,11:00,V-Varen Nagasaki,Kyoto Sanga,1,2,A,,,,12,14,2,5,6,11,1,3,,,,,0,2,0,0,45.5,54.5,5,2,0,2,2,1,387,456,269,355,8,18,2,3,,,,,,,,,,,,,"5,42",espn
+7,2026-03-18,11:00,Vissel Kobe,Gamba Osaka,2,2,D,,,,15,14,3,8,9,19,6,3,,,,,1,1,0,0,44.9,55.1,3,2,1,4,6,1,329,431,220,339,29,12,9,6,,,,,,,,,,,,,"23,83",espn
+7,2026-03-18,11:30,Machida Zelvia,Kashima Antlers,0,3,A,,,,16,10,3,5,12,10,7,3,,,,,2,0,0,0,44.4,55.6,5,1,0,2,2,3,416,536,350,455,21,14,9,6,,,,,,,,,,,,,"5,44,91",espn
+7,2026-03-18,11:30,Urawa Red Diamonds,Kashiwa Reysol,1,1,D,,,,13,15,4,4,6,9,4,8,,,,,0,1,0,0,38.9,61.1,3,5,0,1,3,3,343,535,265,458,12,18,2,5,,,,,,,,,,,,,49,espn
+7,2026-03-21,06:00,Fagiano Okayama,V-Varen Nagasaki,0,1,A,,,,12,9,2,4,10,7,5,5,,,,,1,0,0,0,54.6,45.4,2,2,1,2,3,2,414,354,318,242,28,13,9,8,,,,,,,,,,,,,,espn
+7,2026-03-21,06:30,Avispa Fukuoka,Gamba Osaka,2,2,D,,,,20,6,7,4,15,14,4,1,,,,,1,1,0,0,49.0,51.0,4,0,3,3,2,5,380,404,260,309,12,2,4,0,,,,,,,,,,,,,"11,22,42,92",espn
+7,2026-03-22,05:00,Shimizu S-Pulse,Sanfrecce Hiroshima,3,1,H,,,,12,15,7,5,11,11,5,5,,,,,0,1,0,0,45.3,54.7,0,7,0,3,4,3,330,389,205,260,10,19,1,7,,,,,,,,,,,,,"19,21,66",espn
+7,2026-03-22,06:00,Kyoto Sanga,Nagoya Grampus,1,1,D,,,,21,16,7,5,14,6,9,7,,,,,3,0,0,0,46.2,53.8,7,5,0,1,3,6,288,323,208,235,17,31,4,9,,,,,,,,,,,,,19,espn
+7,2026-03-22,06:00,Tokyo Verdy 1969,FC Tokyo,0,0,D,,,,9,7,2,1,13,8,6,2,,,,,2,1,0,0,35.7,64.3,3,3,3,1,1,2,289,523,188,401,11,14,3,3,,,,,,,,,,,,,,espn
+7,2026-03-22,07:00,Cerezo Osaka,Vissel Kobe,1,1,D,,,,7,11,3,1,11,8,8,7,,,,,1,2,0,0,50.4,49.6,1,3,0,3,0,2,451,436,355,347,18,25,4,2,,,,,,,,,,,,,67,espn
+7,2026-03-22,07:00,Kashima Antlers,JEF United Ichihara-Chiba,2,1,H,,,,18,10,4,2,8,14,10,4,,,,,1,1,0,0,65.9,34.1,6,3,0,0,1,2,650,324,576,261,21,21,9,3,,,,,,,,,,,,,"4,70",espn
+7,2026-03-22,07:00,Kawasaki Frontale,Yokohama F. Marinos,0,5,A,,,,11,15,5,9,14,11,7,5,,,,,0,1,0,0,67.8,32.2,2,1,7,2,3,3,558,256,485,192,17,16,7,6,,,,,,,,,,,,,"30,53,62,72",espn
+7,2026-03-22,08:00,Kashiwa Reysol,Mito Hollyhock,3,0,H,,,,17,8,6,0,6,12,4,3,,,,,0,3,0,0,51.7,48.3,7,4,1,0,0,3,539,492,445,410,11,16,3,6,,,,,,,,,,,,,"15,31",espn
+7,2026-03-22,08:00,Urawa Red Diamonds,Machida Zelvia,1,2,A,,,,19,15,6,6,8,12,6,2,,,,,2,2,0,0,52.2,47.8,5,2,0,1,4,5,435,407,336,315,24,13,6,2,,,,,,,,,,,,,"55,81",espn
+8,2026-03-27,11:00,Vissel Kobe,Sanfrecce Hiroshima,2,1,H,,,,11,12,3,3,13,12,2,5,,,,,3,0,0,0,58.4,41.6,3,2,1,5,1,1,458,323,319,182,12,13,2,3,,,,,,,,,,,,,"49,84",espn
+8,2026-03-28,06:00,Machida Zelvia,Kawasaki Frontale,1,1,D,,,,12,10,3,2,11,6,3,3,,,,,1,0,1,0,46.5,53.5,2,4,1,0,1,2,443,513,361,432,20,23,8,5,,,,,,,,,,,,,,espn
+9,2026-04-01,11:00,Machida Zelvia,FC Tokyo,0,3,A,,,,8,9,3,4,9,10,3,3,,,,,1,1,0,0,46.0,54.0,2,4,4,1,1,3,434,517,362,432,10,10,3,1,,,,,,,,,,,,,"32,64,77",espn
+9,2026-04-01,11:00,Vissel Kobe,Shimizu S-Pulse,2,0,H,,,,9,5,3,2,7,11,0,6,,,,,1,1,0,0,46.8,53.2,3,2,2,3,2,1,408,451,281,324,6,20,3,3,,,,,,,,,,,,,61,espn
+9,2026-04-04,05:00,JEF United Ichihara-Chiba,Tokyo Verdy 1969,3,2,H,,,,11,18,6,7,11,7,5,10,,,,,3,1,0,0,48.8,51.2,1,3,1,3,5,3,376,377,290,299,13,34,3,5,,,,,,,,,,,,,"19,40,46,85",espn
+9,2026-04-04,06:00,Mito Hollyhock,Kashima Antlers,1,1,D,,,,8,19,2,4,8,7,2,8,,,,,1,2,1,0,28.7,71.3,4,2,4,2,2,1,268,667,186,569,10,26,2,9,,,,,,,,,,,,,"34,96",espn
+9,2026-04-04,07:00,Nagoya Grampus,Cerezo Osaka,3,0,H,,,,13,14,4,2,6,11,7,6,,,,,1,3,0,0,40.8,59.2,4,2,3,2,2,1,298,457,212,362,26,17,6,4,,,,,,,,,,,,,"46,61",espn
+9,2026-04-04,08:00,Gamba Osaka,Kyoto Sanga,2,0,H,,,,21,6,8,0,10,23,5,2,,,,,1,3,0,0,52.4,47.6,7,2,2,2,1,5,387,355,269,247,17,13,3,3,,,,,,,,,,,,,"13,75",espn
+9,2026-04-05,05:00,V-Varen Nagasaki,Shimizu S-Pulse,0,3,A,,,,7,11,1,4,10,10,4,4,,,,,0,1,0,0,54.5,45.5,2,4,1,2,1,1,556,462,455,371,14,15,3,4,,,,,,,,,,,,,"1,48",espn
+9,2026-04-05,06:00,Fagiano Okayama,Vissel Kobe,1,4,A,,,,9,13,3,7,15,10,6,6,,,,,1,2,0,0,45.1,54.9,2,1,2,2,4,2,304,386,209,280,24,19,4,2,,,,,,,,,,,,,"8,45,65,88",espn
+9,2026-04-05,06:00,Kashiwa Reysol,Yokohama F. Marinos,3,0,H,,,,17,5,4,2,10,6,6,3,,,,,1,0,0,1,63.3,36.7,7,2,5,0,2,2,520,295,450,213,16,11,3,2,,,,,,,,,,,,,"18,80,82",espn
+9,2026-04-05,06:00,Sanfrecce Hiroshima,Avispa Fukuoka,0,1,A,,,,14,13,4,3,10,9,5,3,,,,,2,3,0,0,75.1,24.9,3,4,1,1,1,4,675,225,593,145,29,9,10,4,,,,,,,,,,,,,,espn
+9,2026-04-05,07:00,FC Tokyo,Machida Zelvia,0,0,D,,,,6,12,2,3,6,8,1,7,,,,,0,1,0,0,60.5,39.5,1,2,3,1,3,2,535,335,459,270,12,18,2,4,,,,,,,,,,,,,,espn
+9,2026-04-05,08:00,Kawasaki Frontale,Urawa Red Diamonds,3,2,H,,,,14,13,3,3,6,20,7,3,,,,,2,1,0,0,53.6,46.4,6,6,2,2,1,1,391,348,307,281,20,8,2,4,,,,,,,,,,,,,"9,56,94",espn
+10,2026-04-11,05:00,JEF United Ichihara-Chiba,Mito Hollyhock,1,1,D,,,,10,13,6,3,10,9,2,3,,,,,2,1,0,0,49.3,50.7,2,6,2,2,1,5,389,407,314,323,15,9,3,3,,,,,,,,,,,,,"49,75",espn
+10,2026-04-11,06:00,Avispa Fukuoka,V-Varen Nagasaki,1,0,H,,,,15,2,4,1,20,12,7,2,,,,,0,2,0,0,41.8,58.2,5,0,2,0,1,3,327,469,259,396,15,7,3,0,,,,,,,,,,,,,62,espn
+10,2026-04-11,06:00,Machida Zelvia,Kashiwa Reysol,1,0,H,,,,16,4,4,1,6,8,5,2,,,,,0,0,0,0,47.8,52.2,5,0,2,2,1,3,428,478,347,409,17,8,2,3,,,,,,,,,,,,,75,espn
+10,2026-04-11,06:00,Sanfrecce Hiroshima,Shimizu S-Pulse,1,1,D,,,,22,7,6,2,11,7,4,1,,,,,1,0,0,0,57.4,42.6,7,1,4,2,1,5,455,347,348,243,24,7,5,2,,,,,,,,,,,,,74,espn
+10,2026-04-11,07:00,Vissel Kobe,Nagoya Grampus,3,2,H,,,,17,12,3,3,8,16,7,2,,,,,1,1,0,0,57.6,42.4,7,2,3,0,1,0,400,294,291,202,22,12,8,6,,,,,,,,,,,,,"27,52,68",espn
+10,2026-04-11,07:00,Yokohama F. Marinos,FC Tokyo,1,3,A,,,,9,9,1,5,10,13,4,4,,,,,0,2,0,0,56.7,43.3,3,0,6,1,3,0,435,325,360,251,12,17,3,2,,,,,,,,,,,,,"45,64,74,78",espn
+10,2026-04-11,08:00,Gamba Osaka,Cerezo Osaka,0,1,A,,,,18,9,7,5,9,14,3,1,,,,,3,2,0,0,53.1,46.9,3,1,2,1,4,5,428,387,339,305,23,8,6,2,,,,,,,,,,,,,40,espn
+10,2026-04-11,08:00,Kyoto Sanga,Fagiano Okayama,5,1,H,,,,17,12,10,1,8,11,6,11,,,,,3,0,0,0,56.9,43.1,4,0,2,2,0,5,331,239,229,150,22,29,7,8,,,,,,,,,,,,,"12,50,53,56,91",espn
+10,2026-04-12,06:00,Urawa Red Diamonds,Tokyo Verdy 1969,1,1,D,,,,16,7,4,2,8,15,6,2,,,,,2,3,0,0,61.5,38.5,8,2,0,0,1,3,494,311,399,231,23,9,4,3,,,,,,,,,,,,,"46,74",espn
+10,2026-04-12,08:00,Kawasaki Frontale,Kashima Antlers,0,2,A,,,,14,10,3,4,12,6,10,6,,,,,1,2,0,0,54.6,45.4,6,1,0,2,2,2,498,415,437,344,27,17,8,8,,,,,,,,,,,,,"53,64",espn
+11,2026-04-18,05:00,Yokohama F. Marinos,Kawasaki Frontale,1,2,A,,,,11,8,3,4,8,9,1,2,,,,,1,1,0,0,50.8,49.2,5,3,1,1,2,2,453,445,364,350,18,13,7,4,,,,,,,,,,,,,"15,48,97",espn
+11,2026-04-18,06:00,Kashima Antlers,Urawa Red Diamonds,1,0,H,,,,12,11,5,1,10,18,7,4,,,,,0,2,0,0,58.2,41.8,1,3,3,1,1,4,488,348,406,274,24,14,3,3,,,,,,,,,,,,,81,espn
+11,2026-04-18,06:00,Sanfrecce Hiroshima,V-Varen Nagasaki,2,0,H,,,,22,8,9,1,5,13,6,1,,,,,0,1,0,1,61.5,38.5,8,4,3,1,1,7,517,337,412,232,24,3,9,2,,,,,,,,,,,,,"10,52",espn
+11,2026-04-18,07:00,Tokyo Verdy 1969,JEF United Ichihara-Chiba,1,0,H,,,,15,3,4,0,13,14,3,5,,,,,0,2,0,0,47.3,52.7,2,1,1,1,0,3,390,434,286,337,17,14,3,2,,,,,,,,,,,,,,espn
+11,2026-04-18,08:00,Cerezo Osaka,Kyoto Sanga,3,0,H,,,,9,13,4,4,4,16,3,5,,,,,0,4,0,0,49.0,51.0,2,3,4,0,4,0,371,381,279,272,9,11,1,1,,,,,,,,,,,,,"18,66,96",espn
+11,2026-04-19,05:00,Mito Hollyhock,Kashiwa Reysol,2,0,H,,,,9,7,3,3,10,4,7,6,,,,,2,0,0,1,54.2,45.8,3,3,2,0,3,1,509,437,428,357,20,11,5,2,,,,,,,,,,,,,"60,65",espn
+11,2026-04-19,07:00,Gamba Osaka,Fagiano Okayama,2,2,D,,,,14,5,5,1,8,13,9,2,,,,,1,1,0,0,73.5,26.5,4,0,1,1,0,3,621,220,534,135,34,17,10,3,,,,,,,,,,,,,"5,65",espn
+11,2026-04-19,08:00,Nagoya Grampus,Avispa Fukuoka,2,2,D,,,,15,9,4,6,7,15,5,5,,,,,1,4,0,0,64.2,35.8,5,1,2,3,4,2,470,270,376,185,37,17,9,6,,,,,,,,,,,,,"35,93",espn
+12,2026-04-22,11:00,Gamba Osaka,Avispa Fukuoka,1,2,A,,,,15,8,4,4,8,15,5,5,,,,,1,4,0,0,68.4,31.6,4,2,1,0,2,3,612,279,527,195,20,12,4,3,,,,,,,,,,,,,,espn
+12,2026-04-24,11:00,FC Tokyo,Mito Hollyhock,5,2,H,,,,21,9,10,3,6,3,7,1,,,,,0,2,0,0,48.5,51.5,4,1,3,4,1,5,456,490,373,399,18,12,8,3,,,,,,,,,,,,,"35,43,50,68,70,74",espn
+12,2026-04-24,11:00,Kashiwa Reysol,Kashima Antlers,0,1,A,,,,13,12,2,3,11,15,8,2,,,,,2,2,0,1,52.2,47.8,7,6,3,1,3,2,496,462,419,382,23,15,4,3,,,,,,,,,,,,,46,espn
+12,2026-04-25,06:00,Fagiano Okayama,Avispa Fukuoka,2,0,H,,,,6,9,2,2,11,13,3,7,,,,,0,2,0,0,39.1,60.9,2,2,3,3,2,0,288,454,196,341,15,19,2,3,,,,,,,,,,,,,"27,61",espn
+12,2026-04-25,06:00,Shimizu S-Pulse,Nagoya Grampus,0,2,A,,,,6,9,1,5,14,8,1,3,,,,,0,0,0,0,51.2,48.8,2,1,4,2,3,1,494,467,405,380,9,11,3,3,,,,,,,,,,,,,88,espn
+12,2026-04-25,06:00,Urawa Red Diamonds,Yokohama F. Marinos,2,3,A,,,,14,8,4,4,9,13,9,2,,,,,1,1,0,0,60.5,39.5,6,1,3,0,1,3,434,291,334,200,31,10,11,2,,,,,,,,,,,,,"21,79,90",espn
+12,2026-04-25,07:00,Kawasaki Frontale,JEF United Ichihara-Chiba,2,1,H,,,,10,16,5,6,8,13,5,3,,,,,2,1,0,0,47.3,52.7,2,5,0,2,5,3,438,488,357,422,15,19,4,5,,,,,,,,,,,,,"5,89",espn
+12,2026-04-25,08:00,Sanfrecce Hiroshima,Cerezo Osaka,2,1,H,,,,16,11,6,5,9,14,11,5,,,,,1,1,0,0,59.2,40.8,6,2,1,6,4,5,520,368,416,275,34,10,9,2,,,,,,,,,,,,,"12,86,93",espn
+12,2026-04-25,10:30,V-Varen Nagasaki,Gamba Osaka,1,1,D,,,,11,17,4,7,11,6,7,8,,,,,1,0,0,0,44.7,55.3,3,5,1,1,6,3,304,392,206,291,25,14,7,5,,,,,,,,,,,,,"78,80",espn
+13,2026-04-29,05:00,Shimizu S-Pulse,V-Varen Nagasaki,1,2,A,,,,7,18,1,6,10,7,3,4,,,,,0,2,1,0,42.5,57.5,4,5,0,1,4,0,344,463,255,384,15,20,2,4,,,,,,,,,,,,,"21,46",espn
+13,2026-04-29,05:00,Tokyo Verdy 1969,Kashima Antlers,2,1,H,,,,18,10,5,3,17,8,6,4,,,,,1,0,0,1,33.1,66.9,7,4,1,1,2,3,268,553,181,457,18,22,6,6,,,,,,,,,,,,,34,espn
+13,2026-04-29,06:00,Avispa Fukuoka,Sanfrecce Hiroshima,2,2,D,,,,11,15,3,4,11,13,3,3,,,,,3,2,1,0,43.0,57.0,6,5,4,0,1,1,362,471,276,382,14,26,2,7,,,,,,,,,,,,,"4,10,19,72",espn
+13,2026-04-29,06:00,JEF United Ichihara-Chiba,Yokohama F. Marinos,2,3,A,,,,11,13,4,4,12,6,4,4,,,,,0,0,0,0,39.8,60.2,4,6,5,1,1,2,316,479,231,387,11,16,5,4,,,,,,,,,,,,,"18,58,63,98",espn
+13,2026-04-29,06:00,Vissel Kobe,Cerezo Osaka,0,0,D,,,,10,9,3,4,10,10,5,3,,,,,2,1,0,0,63.0,37.0,1,2,8,0,4,4,590,348,499,262,32,14,9,2,,,,,,,,,,,,,,espn
+13,2026-04-29,07:00,Kyoto Sanga,Gamba Osaka,1,1,D,,,,12,9,2,1,14,7,7,3,,,,,0,1,0,0,52.2,47.8,2,4,4,3,0,1,349,331,220,188,20,9,8,2,,,,,,,,,,,,,"89,94",espn
+13,2026-04-29,07:00,Nagoya Grampus,Fagiano Okayama,1,1,D,,,,10,13,3,4,6,13,7,2,,,,,1,2,0,0,64.9,35.1,3,0,0,2,3,2,576,310,490,228,24,14,4,5,,,,,,,,,,,,,65,espn
+13,2026-04-29,07:00,Urawa Red Diamonds,Kawasaki Frontale,2,0,H,,,,18,7,6,1,10,8,9,1,,,,,1,0,0,0,60.8,39.2,6,3,0,0,1,4,588,378,523,300,20,11,5,3,,,,,,,,,,,,,"54,71",espn
+13,2026-04-29,08:00,Kashiwa Reysol,FC Tokyo,1,3,A,,,,15,18,7,9,8,7,5,4,,,,,1,0,0,0,56.6,43.4,2,3,1,0,6,6,512,385,419,309,13,17,3,5,,,,,,,,,,,,,"43,60,72,89",espn
+13,2026-04-29,08:00,Mito Hollyhock,Machida Zelvia,2,2,D,,,,12,13,4,5,6,7,6,10,,,,,0,1,0,0,59.6,40.4,3,3,0,0,3,4,530,349,444,261,18,20,3,8,,,,,,,,,,,,,"17,67,90",espn
+13,2026-05-02,04:55,Fagiano Okayama,Sanfrecce Hiroshima,1,0,H,,,,13,12,2,2,17,9,5,4,,,,,3,1,0,0,39.7,60.3,5,4,3,2,2,1,285,442,200,340,22,24,9,8,,,,,,,,,,,,,,espn
+13,2026-05-02,06:00,FC Tokyo,Kawasaki Frontale,2,0,H,,,,12,10,5,1,9,8,6,3,,,,,1,1,0,0,46.1,53.9,4,2,2,1,1,3,455,532,369,460,12,17,2,4,,,,,,,,,,,,,56,espn
+13,2026-05-02,06:00,Kyoto Sanga,Shimizu S-Pulse,1,2,A,,,,16,18,5,5,12,5,8,10,,,,,4,1,1,0,44.2,55.8,3,4,2,4,3,4,275,345,170,260,15,21,9,4,,,,,,,,,,,,,"64,68",espn
+13,2026-05-02,06:00,Yokohama F. Marinos,Mito Hollyhock,1,1,D,,,,10,19,4,7,8,5,4,8,,,,,1,1,0,0,36.1,63.9,3,5,1,3,6,3,274,474,184,375,12,38,7,12,,,,,,,,,,,,,27,espn
+13,2026-05-02,07:00,Gamba Osaka,Vissel Kobe,5,0,H,,,,11,14,8,5,9,6,3,6,,,,,0,1,0,0,34.7,65.3,1,2,1,1,5,3,314,569,227,475,9,38,6,12,,,,,,,,,,,,,"80,82",espn
+13,2026-05-02,08:00,Urawa Red Diamonds,JEF United Ichihara-Chiba,2,0,H,,,,11,9,6,1,15,11,6,7,,,,,0,2,0,0,54.7,45.3,4,1,4,1,1,4,464,375,395,299,13,17,6,3,,,,,,,,,,,,,64,espn
+13,2026-05-03,06:00,Tokyo Verdy 1969,Kashiwa Reysol,1,0,H,,,,11,10,3,3,9,9,3,10,,,,,1,0,0,0,26.1,73.9,2,3,1,3,3,2,273,787,192,692,9,13,2,1,,,,,,,,,,,,,90,espn
+13,2026-05-03,07:00,Cerezo Osaka,Avispa Fukuoka,1,1,D,,,,7,8,1,4,12,6,7,3,,,,,2,0,0,0,71.6,28.4,2,1,1,3,2,0,686,276,605,199,24,8,4,2,,,,,,,,,,,,,11,espn
+13,2026-05-03,08:00,Kashima Antlers,Machida Zelvia,1,1,D,,,,10,12,3,5,8,14,7,5,,,,,0,4,0,0,60.0,40.0,2,3,1,3,4,2,516,338,426,267,21,20,3,3,,,,,,,,,,,,,53,espn
+13,2026-05-03,09:00,V-Varen Nagasaki,Nagoya Grampus,1,2,A,,,,18,11,9,5,12,3,9,9,,,,,1,0,0,0,49.7,50.3,3,3,0,3,3,7,389,400,277,309,28,20,7,4,,,,,,,,,,,,,"29,34,54",espn
+14,2026-05-06,05:00,Shimizu S-Pulse,Cerezo Osaka,1,1,D,,,,22,8,8,3,9,13,4,7,,,,,1,1,0,0,50.6,49.4,6,1,7,0,1,7,378,375,286,297,25,15,9,5,,,,,,,,,,,,,90,espn
+14,2026-05-06,05:00,V-Varen Nagasaki,Fagiano Okayama,2,1,H,,,,11,8,3,3,10,15,5,3,,,,,1,2,0,0,48.9,51.1,2,1,1,2,2,1,359,374,228,246,10,16,3,2,,,,,,,,,,,,,"19,43,50",espn
+14,2026-05-06,06:00,Avispa Fukuoka,Kyoto Sanga,1,1,D,,,,11,15,1,5,10,4,8,7,,,,,2,2,0,0,40.4,59.6,4,6,0,3,4,0,264,390,177,311,16,22,5,7,,,,,,,,,,,,,,espn
+14,2026-05-06,06:00,Nagoya Grampus,Gamba Osaka,2,1,H,,,,15,11,6,6,8,10,3,4,,,,,0,2,0,0,40.6,59.4,1,4,1,0,5,4,351,531,280,443,22,15,5,4,,,,,,,,,,,,,"8,95",espn
+14,2026-05-06,07:00,FC Tokyo,JEF United Ichihara-Chiba,0,3,A,,,,23,14,3,3,17,16,7,2,,,,,1,1,0,0,62.2,37.8,8,2,4,2,0,3,499,305,410,231,26,15,6,6,,,,,,,,,,,,,"6,73",espn
+14,2026-05-06,07:00,Sanfrecce Hiroshima,Vissel Kobe,1,1,D,,,,21,9,7,2,9,6,6,1,,,,,2,2,0,0,58.0,42.0,8,1,0,2,1,6,442,324,334,213,23,12,4,4,,,,,,,,,,,,,63,espn
+14,2026-05-06,08:00,Kashima Antlers,Mito Hollyhock,3,0,H,,,,17,6,7,2,10,12,6,2,,,,,1,0,0,1,70.4,29.6,4,2,2,1,2,4,579,241,505,169,23,10,8,3,,,,,,,,,,,,,79,espn
+14,2026-05-06,08:00,Machida Zelvia,Yokohama F. Marinos,2,0,H,,,,8,6,2,2,13,12,4,1,,,,,1,0,0,0,44.8,55.2,4,2,4,1,2,0,350,439,260,344,11,8,4,1,,,,,,,,,,,,,53,espn
+14,2026-05-06,09:00,Kawasaki Frontale,Tokyo Verdy 1969,1,0,H,,,,5,8,1,4,11,16,1,6,,,,,0,0,0,0,60.4,39.6,0,3,1,3,4,0,501,320,401,232,9,15,1,2,,,,,,,,,,,,,73,espn
+14,2026-05-06,11:00,Kashiwa Reysol,Urawa Red Diamonds,0,1,A,,,,12,13,0,4,8,3,7,4,,,,,0,1,0,0,52.2,47.8,4,4,0,1,3,0,512,468,428,390,15,13,3,4,,,,,,,,,,,,,,espn
+14,2026-05-09,06:00,Mito Hollyhock,Urawa Red Diamonds,1,4,A,,,,5,17,2,7,7,6,0,7,,,,,2,0,1,0,34.0,66.0,1,6,0,0,3,1,368,717,302,641,8,15,3,3,,,,,,,,,,,,,"24,70,77,79,84",espn
+14,2026-05-09,08:00,Cerezo Osaka,V-Varen Nagasaki,3,2,H,,,,21,7,8,4,9,14,8,3,,,,,1,2,0,0,65.8,34.2,6,0,5,2,2,5,523,276,440,178,23,8,6,4,,,,,,,,,,,,,"25,28,72,94",espn
+14,2026-05-10,06:00,Shimizu S-Pulse,Avispa Fukuoka,1,1,D,,,,8,8,1,2,10,10,4,2,,,,,2,3,0,0,56.5,43.5,3,0,2,1,1,0,412,318,307,215,11,9,2,4,,,,,,,,,,,,,"70,75",espn
+14,2026-05-10,06:00,Vissel Kobe,Fagiano Okayama,0,3,A,,,,19,9,7,5,3,15,8,5,,,,,0,1,0,0,73.5,26.5,6,1,4,3,2,7,589,205,497,123,24,18,8,4,,,,,,,,,,,,,"28,89",espn
+14,2026-05-10,06:00,Yokohama F. Marinos,Kashima Antlers,1,1,D,,,,16,9,3,3,15,4,9,3,,,,,0,0,0,0,34.3,65.7,9,3,1,6,2,2,257,516,186,428,22,15,6,6,,,,,,,,,,,,,,espn
+14,2026-05-10,07:00,FC Tokyo,Tokyo Verdy 1969,2,1,H,,,,17,12,9,2,14,15,4,4,,,,,3,0,0,0,68.2,31.8,1,5,0,1,1,5,503,228,400,138,24,18,7,5,,,,,,,,,,,,,"29,41,95",espn
+14,2026-05-10,07:00,Gamba Osaka,Sanfrecce Hiroshima,0,1,A,,,,13,12,6,4,4,17,3,1,,,,,0,2,0,0,52.8,47.2,0,1,2,0,3,5,447,399,357,315,13,17,3,3,,,,,,,,,,,,,68,espn
+14,2026-05-10,08:00,Kashiwa Reysol,Kawasaki Frontale,1,0,H,,,,10,13,2,4,4,8,4,10,,,,,0,0,0,0,49.2,50.8,6,5,1,1,4,1,532,538,442,442,5,20,1,1,,,,,,,,,,,,,,espn
+14,2026-05-10,08:00,Nagoya Grampus,Kyoto Sanga,3,0,H,,,,14,9,6,5,12,7,8,5,,,,,1,2,0,0,38.1,61.9,5,1,1,1,5,3,258,444,181,353,22,19,6,4,,,,,,,,,,,,,29,espn
+14,2026-05-10,09:00,JEF United Ichihara-Chiba,Machida Zelvia,0,2,A,,,,13,10,6,4,14,14,6,0,,,,,1,0,0,0,55.5,44.5,3,1,1,3,2,6,467,381,369,305,17,8,3,0,,,,,,,,,,,,,7,espn
+15,2026-05-13,11:00,Machida Zelvia,Tokyo Verdy 1969,0,0,D,,,,11,6,3,0,7,8,8,2,,,,,0,1,0,0,62.2,37.8,1,4,1,0,0,3,589,361,497,274,20,8,5,2,,,,,,,,,,,,,,espn
+15,2026-05-13,11:00,Vissel Kobe,Kyoto Sanga,1,0,H,,,,12,9,2,1,9,12,10,1,,,,,1,1,0,0,48.9,51.1,5,2,1,3,1,2,360,385,258,277,23,11,6,5,,,,,,,,,,,,,78,espn
+15,2026-05-16,06:00,Mito Hollyhock,Tokyo Verdy 1969,0,1,A,,,,14,8,2,3,10,11,3,4,,,,,2,2,0,0,61.5,38.5,4,3,0,2,2,2,486,299,386,219,17,14,6,3,,,,,,,,,,,,,54,espn
+15,2026-05-16,08:00,Urawa Red Diamonds,FC Tokyo,0,0,D,,,,9,20,2,6,6,11,6,7,,,,,0,0,0,0,55.1,44.9,4,3,1,1,6,2,509,410,422,329,22,20,6,6,,,,,,,,,,,,,,espn
+15,2026-05-16,09:00,Yokohama F. Marinos,Kashiwa Reysol,0,1,A,,,,14,5,2,3,12,6,7,3,,,,,2,1,0,0,55.0,45.0,4,1,0,3,1,2,453,385,348,273,28,7,5,2,,,,,,,,,,,,,41,espn
+15,2026-05-17,05:00,V-Varen Nagasaki,Vissel Kobe,2,2,D,,,,13,15,5,6,11,9,5,3,,,,,2,1,0,0,42.1,57.9,2,2,3,2,4,3,302,426,214,329,16,16,2,6,,,,,,,,,,,,,"21,45",espn
+15,2026-05-17,06:00,Fagiano Okayama,Shimizu S-Pulse,2,0,H,,,,11,11,4,2,9,7,2,4,,,,,0,1,0,0,39.8,60.2,2,5,2,2,2,2,272,410,157,317,16,17,2,5,,,,,,,,,,,,,"11,79",espn
+15,2026-05-17,06:00,JEF United Ichihara-Chiba,Kashima Antlers,0,2,A,,,,10,13,4,5,14,11,9,0,,,,,1,0,1,0,39.3,60.7,2,2,2,0,3,4,313,503,239,422,18,11,4,3,,,,,,,,,,,,,"43,88",espn
+15,2026-05-17,07:00,Cerezo Osaka,Nagoya Grampus,6,1,H,,,,15,12,9,4,12,5,4,3,,,,,1,0,0,0,42.0,58.0,4,3,1,6,3,4,364,491,301,420,12,30,2,7,,,,,,,,,,,,,"22,39,42,54,87,89",espn
+15,2026-05-17,07:00,Kyoto Sanga,Sanfrecce Hiroshima,0,4,A,,,,3,17,2,9,6,14,1,10,,,,,2,1,0,0,55.3,44.7,1,4,1,1,3,2,396,301,284,211,11,27,2,5,,,,,,,,,,,,,"29,49,75",espn
+15,2026-05-17,11:00,Kawasaki Frontale,Machida Zelvia,1,1,D,,,,20,6,9,2,9,10,9,2,,,,,1,1,0,0,64.5,35.5,4,1,1,0,1,8,672,370,589,293,28,9,7,4,,,,,,,,,,,,,89,espn
+16,2026-05-22,11:30,Machida Zelvia,Urawa Red Diamonds,1,0,H,,,,16,15,4,4,8,10,5,3,,,,,0,1,0,0,39.4,60.6,5,5,2,2,4,3,403,630,339,557,16,16,4,6,,,,,,,,,,,,,10,espn
+16,2026-05-23,06:00,Avispa Fukuoka,Vissel Kobe,0,1,A,,,,15,9,5,3,9,6,6,1,,,,,4,0,0,0,46.4,53.6,4,2,4,2,2,5,342,403,231,282,16,12,2,5,,,,,,,,,,,,,,espn
+16,2026-05-23,06:00,Sanfrecce Hiroshima,Nagoya Grampus,4,2,H,,,,12,13,5,4,12,7,2,6,,,,,1,0,0,0,38.1,61.9,3,2,2,2,3,1,344,541,257,449,13,30,3,12,,,,,,,,,,,,,"33,46,47,49,56,67",espn
+16,2026-05-23,09:30,Kashima Antlers,FC Tokyo,1,0,H,,,,7,17,1,3,11,15,1,6,,,,,1,1,0,0,49.6,50.4,1,6,0,0,3,0,456,460,366,384,10,15,2,4,,,,,,,,,,,,,79,espn
+16,2026-05-23,10:00,Kashiwa Reysol,JEF United Ichihara-Chiba,4,2,H,,,,14,14,9,4,7,9,6,3,,,,,0,3,0,0,57.7,42.3,3,4,2,1,2,5,610,443,540,367,19,16,4,3,,,,,,,,,,,,,"35,39,47,75,85",espn
+16,2026-05-23,11:00,Kyoto Sanga,V-Varen Nagasaki,1,0,H,,,,22,10,8,0,10,10,7,4,,,,,2,1,0,0,54.6,45.4,7,6,3,1,0,7,380,322,286,219,24,16,7,5,,,,,,,,,,,,,,espn
+16,2026-05-24,04:55,Fagiano Okayama,Cerezo Osaka,2,3,A,,,,18,14,8,6,17,7,8,3,,,,,2,2,0,0,50.4,49.6,4,2,1,2,3,6,313,320,217,226,26,9,7,3,,,,,,,,,,,,,"8,56,71,81,90",espn
+16,2026-05-24,06:00,Mito Hollyhock,Kawasaki Frontale,1,3,A,,,,11,17,3,5,11,10,4,3,,,,,0,0,0,0,43.3,56.7,2,3,0,2,2,2,406,546,310,448,13,8,2,3,,,,,,,,,,,,,"58,78,85,91",espn
+16,2026-05-24,06:00,Tokyo Verdy 1969,Yokohama F. Marinos,0,6,A,,,,13,17,4,7,10,13,6,4,,,,,0,2,0,0,50.6,49.4,5,4,2,1,1,2,367,367,275,275,22,14,7,2,,,,,,,,,,,,,"25,36,47,59,91",espn
+16,2026-05-24,09:00,Shimizu S-Pulse,Gamba Osaka,1,2,A,,,,12,12,2,3,8,12,5,1,,,,,1,3,0,0,50.3,49.7,3,5,0,1,2,1,446,455,358,364,23,9,6,3,,,,,,,,,,,,,75,espn
+17,2026-05-30,06:00,Nagoya Grampus,Machida Zelvia,2,2,D,,,,12,17,7,8,7,13,1,2,,,,,0,4,0,0,58.0,42.0,1,7,2,2,6,5,532,387,466,321,0,0,0,0,,,,,,,,,,,,,"6,10,78,92",espn
+17,2026-05-30,06:00,Sanfrecce Hiroshima,Kawasaki Frontale,2,1,H,,,,18,10,7,3,11,6,6,2,,,,,0,1,0,0,46.1,53.9,3,2,1,1,2,5,424,502,324,406,0,0,0,0,,,,,,,,,,,,,"11,20,43",espn
+17,2026-05-30,06:00,Vissel Kobe,Kashima Antlers,5,0,H,,,,16,9,8,2,9,14,3,2,,,,,1,1,0,0,37.5,62.5,1,2,1,3,1,3,261,443,173,353,0,0,0,0,,,,,,,,,,,,,"28,50,69,89,94",espn
+17,2026-05-30,07:00,Cerezo Osaka,FC Tokyo,2,2,D,,,,15,12,5,4,12,13,5,4,,,,,1,2,0,0,52.9,47.1,3,2,2,2,3,3,458,410,374,325,0,0,0,0,,,,,,,,,,,,,"35,47,49,79",espn
+17,2026-05-30,08:00,Avispa Fukuoka,JEF United Ichihara-Chiba,2,2,D,,,,14,9,7,4,12,8,2,4,,,,,2,1,0,0,57.1,42.9,4,3,0,4,1,5,536,406,446,311,0,0,0,0,,,,,,,,,,,,,"15,54,66,87",espn
+17,2026-05-30,08:00,Gamba Osaka,Tokyo Verdy 1969,1,1,D,,,,5,12,2,3,7,15,8,6,,,,,0,0,0,0,59.8,40.2,1,4,1,1,2,1,498,327,389,225,0,0,0,0,,,,,,,,,,,,,"42,47",espn
+17,2026-05-30,09:00,V-Varen Nagasaki,Mito Hollyhock,1,0,H,,,,10,13,3,4,6,12,0,7,,,,,0,0,0,0,43.0,57.0,2,6,0,2,4,2,471,615,383,525,0,0,0,0,,,,,,,,,,,,,1,espn
+17,2026-05-30,11:00,Kyoto Sanga,Kashiwa Reysol,2,6,A,,,,10,18,5,10,4,9,2,4,,,,,2,1,0,0,53.6,46.4,2,4,2,3,4,3,472,411,379,318,0,0,0,0,,,,,,,,,,,,,"1,2,39,46,67,87,90,96",espn
+17,2026-05-31,06:00,Fagiano Okayama,Urawa Red Diamonds,1,1,D,,,,20,7,6,3,12,9,9,1,,,,,0,0,0,0,41.1,58.9,6,0,3,1,2,4,300,461,239,385,0,0,0,0,,,,,,,,,,,,,"48,70",espn
+17,2026-05-31,06:00,Shimizu S-Pulse,Yokohama F. Marinos,1,1,D,,,,10,3,1,2,8,16,10,0,,,,,1,0,0,0,59.4,40.6,1,0,2,3,1,1,379,273,266,177,0,0,0,0,,,,,,,,,,,,,"56,72",espn
+18,2026-06-06,06:00,FC Tokyo,Cerezo Osaka,1,3,A,,,,22,12,4,6,14,10,11,1,,,,,1,2,0,0,52.7,47.3,9,3,3,2,3,3,457,439,390,364,0,0,0,0,,,,,,,,,,,,,"10,35,43,62",espn
+18,2026-06-06,06:00,JEF United Ichihara-Chiba,Avispa Fukuoka,1,2,A,,,,8,12,1,4,12,14,8,7,,,,,0,0,0,0,56.9,43.1,3,5,1,0,2,0,457,343,373,265,0,0,0,0,,,,,,,,,,,,,"32,57,67",espn
+18,2026-06-06,06:00,Kashima Antlers,Vissel Kobe,2,0,H,,,,19,8,9,3,11,7,8,7,,,,,3,0,0,0,54.1,45.9,5,2,7,3,3,7,378,333,245,190,0,0,0,0,,,,,,,,,,,,,"68,70",espn
+18,2026-06-06,07:00,Machida Zelvia,Nagoya Grampus,2,1,H,,,,19,16,7,5,10,8,8,2,,,,,3,1,0,1,49.4,50.6,9,4,4,2,4,5,561,586,471,497,0,0,0,0,,,,,,,,,,,,,"93,100,113",espn
+18,2026-06-06,07:00,Mito Hollyhock,V-Varen Nagasaki,0,1,A,,,,16,5,5,3,6,10,7,1,,,,,0,0,0,0,70.6,29.4,4,0,0,1,2,5,681,291,589,197,0,0,0,0,,,,,,,,,,,,,15,espn
+18,2026-06-06,08:00,Tokyo Verdy 1969,Gamba Osaka,2,4,A,,,,11,14,1,8,12,9,5,0,,,,,1,3,0,0,52.8,47.2,2,1,1,1,4,1,500,459,396,353,0,0,0,0,,,,,,,,,,,,,"16,46,49,82,88,96",espn
+18,2026-06-06,08:00,Urawa Red Diamonds,Fagiano Okayama,0,2,A,,,,18,14,4,7,8,8,5,4,,,,,1,1,0,0,68.4,31.6,5,2,1,4,3,4,598,268,515,181,0,0,0,0,,,,,,,,,,,,,"18,93",espn
+18,2026-06-06,09:00,Yokohama F. Marinos,Shimizu S-Pulse,3,0,H,,,,14,13,5,3,6,15,1,4,,,,,0,2,0,0,56.1,43.9,1,4,5,1,3,2,458,346,343,236,0,0,0,0,,,,,,,,,,,,,"28,66,89",espn
+18,2026-06-06,10:00,Kashiwa Reysol,Kyoto Sanga,0,1,A,,,,5,12,0,2,11,9,3,7,,,,,2,4,0,0,33.1,66.9,3,3,1,2,1,0,286,571,208,477,0,0,0,0,,,,,,,,,,,,,57,espn
+18,2026-06-06,11:00,Kawasaki Frontale,Sanfrecce Hiroshima,0,1,A,,,,12,21,5,8,10,18,5,9,,,,,2,1,0,0,58.9,41.1,2,7,3,3,6,6,510,345,433,266,0,0,0,0,,,,,,,,,,,,,44,espn
+19,2026-08-07,11:25,Yokohama F. Marinos,Kashima Antlers,3,4,A,,,,11,21,4,5,19,7,0,9,,,,,0,1,0,0,32.2,67.8,2,10,1,9,1,1,266,571,173,474,0,0,0,0,,,,,,,,,,,,,"7,11,18,58,81,99,102",espn
+19,2026-08-07,11:30,Gamba Osaka,Urawa Red Diamonds,4,3,H,,,,12,19,9,6,11,12,5,6,,,,,0,3,0,1,61.4,38.6,0,6,1,2,2,5,460,286,383,213,0,0,0,0,,,,,,,,,,,,,"17,36,52,78,80,84,86",espn
+19,2026-08-08,11:00,Avispa Fukuoka,Vissel Kobe,0,1,A,,,,11,7,2,3,22,5,3,1,,,,,2,1,0,0,45.7,54.3,5,2,1,2,2,2,337,405,245,281,0,0,0,0,,,,,,,,,,,,,23,espn
+19,2026-08-08,11:00,Cerezo Osaka,Fagiano Okayama,2,1,H,,,,6,17,4,5,14,10,5,8,,,,,1,0,0,0,49.9,50.1,1,2,2,6,3,2,410,397,313,305,0,0,0,0,,,,,,,,,,,,,"8,20,24",espn
+19,2026-08-08,11:00,FC Tokyo,Machida Zelvia,1,5,A,,,,9,17,4,8,11,10,2,5,,,,,1,1,1,0,44.0,56.0,2,1,1,3,3,3,415,512,337,443,0,0,0,0,,,,,,,,,,,,,"5,27,47,51,65,80",espn
+19,2026-08-08,11:00,Kashiwa Reysol,Mito Hollyhock,2,1,H,,,,9,16,7,3,5,11,1,5,,,,,0,1,0,0,53.3,46.7,0,6,1,1,2,5,582,493,511,416,0,0,0,0,,,,,,,,,,,,,"5,36,68",espn
+19,2026-08-08,11:00,Nagoya Grampus,Shimizu S-Pulse,0,1,A,,,,18,14,6,6,5,14,13,7,,,,,0,1,0,1,75.3,24.7,4,3,1,1,5,6,611,195,531,124,0,0,0,0,,,,,,,,,,,,,38,espn
+19,2026-08-08,11:15,Sanfrecce Hiroshima,JEF United Ichihara-Chiba,3,0,H,,,,23,7,8,3,5,14,3,0,,,,,1,1,0,0,54.3,45.7,3,1,4,1,3,4,508,438,432,365,0,0,0,0,,,,,,,,,,,,,"3,79,88",espn
+19,2026-08-09,10:00,Tokyo Verdy 1969,Kawasaki Frontale,1,1,D,,,,15,16,4,4,13,9,4,4,,,,,0,1,0,0,31.0,69.0,3,3,2,1,3,3,289,641,208,559,0,0,0,0,,,,,,,,,,,,,"46,96",espn
+19,2026-08-09,11:00,V-Varen Nagasaki,Kyoto Sanga,2,1,H,,,,16,10,4,3,10,13,7,4,,,,,1,3,0,0,41.8,58.2,3,4,0,2,2,2,327,460,242,379,0,0,0,0,,,,,,,,,,,,,"11,29,54",espn
+20,2026-08-14,11:00,Tokyo Verdy 1969,Kashiwa Reysol,1,3,A,,,,13,17,4,6,10,9,3,5,,,,,1,2,0,0,37.3,62.7,5,6,0,0,3,3,430,717,365,657,,,,,,,,,,,,,,,,,"2,11,65,82",espn
+20,2026-08-15,10:00,Kashima Antlers,Nagoya Grampus,2,1,H,,,,16,13,6,1,14,14,3,4,,,,,3,1,0,0,49.3,50.7,4,4,0,1,0,5,481,480,386,401,,,,,,,,,,,,,,,,,"22,54,98",espn
+20,2026-08-15,10:00,Mito Hollyhock,Gamba Osaka,1,1,D,,,,16,19,4,4,14,9,9,9,,,,,1,0,0,0,31.8,68.2,4,7,2,2,3,2,278,625,221,559,,,,,,,,,,,,,,,,,"18,74",espn
+20,2026-08-15,10:30,Shimizu S-Pulse,Yokohama F. Marinos,0,1,A,,,,12,11,4,3,10,16,7,5,,,,,1,0,0,0,39.1,60.9,3,4,2,2,2,5,262,425,165,318,,,,,,,,,,,,,,,,,79,espn
+20,2026-08-15,10:55,Fagiano Okayama,V-Varen Nagasaki,1,0,H,,,,22,3,3,0,12,10,5,1,,,,,0,1,0,0,43.0,57.0,4,0,2,4,0,2,367,522,269,411,,,,,,,,,,,,,,,,,54,espn
+20,2026-08-15,11:00,Avispa Fukuoka,Cerezo Osaka,3,0,H,,,,13,7,6,1,11,11,4,2,,,,,1,0,0,0,33.4,66.6,2,2,6,0,1,3,265,536,162,449,,,,,,,,,,,,,,,,,"35,43,74",espn
+20,2026-08-15,11:00,JEF United Ichihara-Chiba,Machida Zelvia,0,4,A,,,,9,18,2,5,16,13,2,8,,,,,3,0,0,0,51.9,48.1,1,4,1,1,1,2,432,390,363,317,,,,,,,,,,,,,,,,,"17,34,70,82",espn
+20,2026-08-15,11:00,Kawasaki Frontale,Kyoto Sanga,2,2,D,,,,21,13,7,6,9,8,6,1,,,,,1,2,0,0,55.8,44.2,6,2,1,2,4,5,488,399,373,282,,,,,,,,,,,,,,,,,"43,54,58,64",espn
+20,2026-08-15,11:00,Urawa Red Diamonds,Sanfrecce Hiroshima,1,4,A,,,,3,26,1,9,17,7,1,11,,,,,2,1,0,0,48.1,51.9,1,10,4,3,5,1,342,358,249,264,,,,,,,,,,,,,,,,,"16,22,47,61,75",espn
+20,2026-08-15,11:00,Vissel Kobe,FC Tokyo,2,2,D,,,,13,17,3,4,8,10,7,4,,,,,0,0,0,0,57.9,42.1,4,5,1,3,2,1,438,319,359,236,,,,,,,,,,,,,,,,,"35,40,69,93",espn
+21,2026-08-21,11:00,Kashiwa Reysol,V-Varen Nagasaki,4,2,H,,,,12,5,5,4,7,6,8,2,,,,,1,0,0,0,68.9,31.1,3,0,1,0,2,3,839,377,755,299,,,,,,,,,,,,,,,,,"6,51,56,63,77,83",espn
+21,2026-08-21,11:30,FC Tokyo,JEF United Ichihara-Chiba,2,0,H,,,,22,7,5,1,11,5,5,1,,,,,1,0,0,0,63.0,37.0,7,2,1,1,1,3,578,337,482,231,,,,,,,,,,,,,,,,,"72,85",espn
+21,2026-08-22,10:00,Kashima Antlers,Avispa Fukuoka,3,2,H,,,,11,20,4,7,8,10,2,8,,,,,1,1,0,1,56.2,43.8,3,6,2,1,5,2,543,416,461,335,,,,,,,,,,,,,,,,,"31,43,60,64,76",espn
+21,2026-08-22,10:30,Fagiano Okayama,Tokyo Verdy 1969,0,0,D,,,,17,5,3,0,12,14,6,1,,,,,1,2,0,0,57.1,42.9,7,3,1,2,0,3,447,350,351,245,,,,,,,,,,,,,,,,,,espn
+21,2026-08-22,11:00,Cerezo Osaka,Shimizu S-Pulse,1,0,H,,,,13,10,5,3,10,13,7,6,,,,,2,2,0,0,57.8,42.2,4,3,4,4,2,4,482,343,370,242,,,,,,,,,,,,,,,,,62,espn
+21,2026-08-22,11:00,Kyoto Sanga,Mito Hollyhock,1,3,A,,,,15,15,4,6,9,4,1,7,,,,,0,0,0,0,58.1,41.9,2,7,2,3,3,3,555,401,460,324,,,,,,,,,,,,,,,,,"17,31,68,82",espn
+21,2026-08-22,11:00,Nagoya Grampus,Gamba Osaka,3,1,H,,,,21,10,12,3,10,19,4,3,,,,,0,2,0,1,51.6,48.4,4,6,3,1,2,8,417,398,342,326,,,,,,,,,,,,,,,,,"7,11,83,97",espn
+21,2026-08-22,11:15,Sanfrecce Hiroshima,Kawasaki Frontale,1,1,D,,,,15,18,7,6,6,10,3,3,,,,,2,1,0,0,55.9,44.1,2,3,1,2,5,6,536,425,472,357,,,,,,,,,,,,,,,,,"29,58",espn
+21,2026-08-22,11:30,Yokohama F. Marinos,Vissel Kobe,1,0,H,,,,8,8,1,0,21,19,6,2,,,,,4,2,0,0,43.8,56.2,5,2,2,4,0,0,333,425,253,339,,,,,,,,,,,,,,,,,8,espn
+21,2026-08-23,11:30,Machida Zelvia,Urawa Red Diamonds,3,1,H,,,,13,22,7,3,10,9,1,3,,,,,0,1,0,0,37.6,62.4,0,7,2,0,2,4,346,586,266,504,,,,,,,,,,,,,,,,,"8,46,54,60",espn
+22,2026-08-29,10:00,Gamba Osaka,Sanfrecce Hiroshima,0,0,D,,,,10,17,3,4,8,10,5,7,,,,,1,2,1,0,46.2,53.8,3,8,3,1,4,3,416,473,345,398,,,,,,,,,,,,,,,,,,espn
+22,2026-08-29,10:00,Mito Hollyhock,Machida Zelvia,1,1,D,,,,14,18,4,3,13,9,3,2,,,,,0,1,0,0,39.0,61.0,3,8,5,1,2,3,371,573,283,482,,,,,,,,,,,,,,,,,"27,33",espn
+22,2026-08-29,10:30,Shimizu S-Pulse,Kashiwa Reysol,0,1,A,,,,6,17,0,3,9,9,3,6,,,,,0,0,0,0,38.3,61.7,2,7,1,0,3,0,359,598,284,519,,,,,,,,,,,,,,,,,71,espn
+22,2026-08-29,10:30,V-Varen Nagasaki,FC Tokyo,0,3,A,,,,5,13,1,6,6,11,7,3,,,,,2,1,0,0,50.7,49.3,4,1,2,1,3,1,554,543,458,472,,,,,,,,,,,,,,,,,"37,49,55",espn
+22,2026-08-29,11:00,Kawasaki Frontale,JEF United Ichihara-Chiba,4,2,H,,,,15,18,6,9,7,12,5,4,,,,,2,4,0,0,43.2,56.8,4,4,2,2,7,2,428,565,351,483,,,,,,,,,,,,,,,,,"10,26,37,38,42,48",espn
+22,2026-08-29,11:00,Kyoto Sanga,Avispa Fukuoka,2,1,H,,,,9,19,3,9,7,11,1,6,,,,,1,3,0,0,43.0,57.0,1,3,1,0,8,1,356,457,256,346,,,,,,,,,,,,,,,,,"8,63,86",espn
+22,2026-08-29,11:00,Nagoya Grampus,Fagiano Okayama,2,1,H,,,,15,15,4,2,10,17,6,9,,,,,2,3,0,0,64.8,35.2,6,6,1,0,1,2,485,260,391,187,,,,,,,,,,,,,,,,,"38,43,91",espn
+22,2026-08-29,11:00,Tokyo Verdy 1969,Kashima Antlers,0,2,A,,,,3,25,1,6,15,11,5,4,,,,,1,3,0,0,34.9,65.1,2,6,1,0,5,1,374,708,292,624,,,,,,,,,,,,,,,,,"42,50",espn
+22,2026-08-29,11:00,Urawa Red Diamonds,Yokohama F. Marinos,3,2,H,,,,19,10,8,6,17,17,4,3,,,,,1,3,0,0,46.1,53.9,5,2,4,2,4,5,334,387,230,284,,,,,,,,,,,,,,,,,"38,40,57,64,71",espn
+22,2026-08-29,11:00,Vissel Kobe,Cerezo Osaka,1,0,H,,,,12,13,6,3,13,11,4,9,,,,,2,1,0,0,44.2,55.8,3,3,2,2,3,4,349,431,261,342,,,,,,,,,,,,,,,,,71,espn
+23,2026-09-02,11:00,Avispa Fukuoka,Urawa Red Diamonds,2,3,A,,,,16,20,8,6,15,10,5,1,,,,,2,1,0,0,36.8,63.2,1,6,2,2,3,5,270,495,197,412,,,,,,,,,,,,,,,,,"7,24,34,83,85",espn
+23,2026-09-02,11:00,Cerezo Osaka,Kashiwa Reysol,2,0,H,,,,12,11,3,5,5,4,7,9,,,,,1,0,0,0,48.4,51.6,5,2,1,3,5,1,472,506,378,424,,,,,,,,,,,,,,,,,"20,68",espn
+23,2026-09-02,11:00,JEF United Ichihara-Chiba,Fagiano Okayama,1,2,A,,,,7,18,1,4,9,13,4,5,,,,,2,1,0,0,46.5,53.5,2,9,0,0,2,0,403,450,286,353,,,,,,,,,,,,,,,,,"31,41,94",espn
+23,2026-09-02,11:00,Machida Zelvia,Kawasaki Frontale,2,1,H,,,,14,9,6,2,11,10,6,2,,,,,0,0,0,0,48.1,51.9,2,2,2,0,1,4,420,464,343,386,,,,,,,,,,,,,,,,,"59,75,81",espn
+23,2026-09-02,11:00,Mito Hollyhock,Kashima Antlers,4,2,H,,,,7,16,5,5,7,6,2,4,,,,,1,1,0,0,24.5,75.5,1,5,5,0,3,1,271,824,193,722,,,,,,,,,,,,,,,,,"8,21,48,53,55,83",espn
+23,2026-09-02,11:00,Sanfrecce Hiroshima,Nagoya Grampus,3,0,H,,,,16,3,7,1,11,6,2,1,,,,,1,2,0,0,52.6,47.4,4,1,2,3,1,4,532,472,447,386,,,,,,,,,,,,,,,,,"71,80,91",espn
+23,2026-09-02,11:00,Shimizu S-Pulse,FC Tokyo,1,1,D,,,,8,17,3,5,13,10,4,3,,,,,0,0,0,0,44.3,55.7,3,7,1,5,4,1,339,441,254,350,,,,,,,,,,,,,,,,,"50,53",espn
+23,2026-09-02,11:00,Tokyo Verdy 1969,Vissel Kobe,0,2,A,,,,7,15,0,7,15,12,3,6,,,,,3,1,0,0,58.0,42.0,3,3,3,1,5,0,485,335,392,239,,,,,,,,,,,,,,,,,"16,51",espn
+23,2026-09-02,11:00,V-Varen Nagasaki,Gamba Osaka,2,2,D,,,,20,16,10,6,9,11,5,5,,,,,2,1,0,0,44.2,55.8,4,3,1,1,4,8,383,483,303,396,,,,,,,,,,,,,,,,,"79,84,90,94",espn
+23,2026-09-02,11:00,Yokohama F. Marinos,Kyoto Sanga,1,1,D,,,,17,14,2,6,8,19,3,4,,,,,2,1,0,0,61.8,38.2,10,3,3,1,5,1,408,253,328,161,,,,,,,,,,,,,,,,,"64,73",espn
+23,2026-09-05,11:00,Avispa Fukuoka,Mito Hollyhock,1,1,D,,,,16,10,5,4,11,18,5,2,,,,,2,3,0,0,46.4,53.6,1,3,1,2,3,4,378,439,293,350,0,0,0,0,,,,,,,,,,,,,"53,86",espn
+23,2026-09-06,10:00,Fagiano Okayama,Sanfrecce Hiroshima,3,2,H,,,,10,21,5,7,14,8,2,8,,,,,1,0,1,0,23.2,76.8,1,2,2,4,5,2,240,789,154,705,0,0,0,0,,,,,,,,,,,,,"10,21,47,50,64",espn
+23,2026-09-06,10:00,JEF United Ichihara-Chiba,Gamba Osaka,2,0,H,,,,13,19,5,1,14,5,4,3,,,,,2,0,0,0,37.4,62.6,4,7,3,0,1,3,354,578,258,476,0,0,0,0,,,,,,,,,,,,,"1,52",espn
+23,2026-09-06,10:00,Kashima Antlers,Urawa Red Diamonds,0,1,A,,,,17,11,3,3,11,10,5,8,,,,,1,3,0,0,58.5,41.5,4,7,0,3,3,3,472,331,372,230,0,0,0,0,,,,,,,,,,,,,20,espn
+23,2026-09-06,10:00,Nagoya Grampus,Machida Zelvia,1,3,A,,,,12,12,1,5,11,15,6,2,,,,,2,1,0,0,60.8,39.2,7,2,2,1,2,1,483,320,418,246,0,0,0,0,,,,,,,,,,,,,"52,55,75,97",espn
+23,2026-09-06,11:00,Cerezo Osaka,Tokyo Verdy 1969,0,0,D,,,,18,8,2,2,8,11,10,3,,,,,1,0,0,0,66.6,33.4,6,0,0,1,2,2,618,309,521,207,0,0,0,0,,,,,,,,,,,,,,espn
+23,2026-09-06,11:00,Kashiwa Reysol,Yokohama F. Marinos,0,2,A,,,,15,13,1,4,8,9,4,3,,,,,1,1,0,0,59.3,40.7,6,5,4,1,2,1,572,385,478,290,0,0,0,0,,,,,,,,,,,,,"19,48",espn
+23,2026-09-06,11:00,Kawasaki Frontale,Shimizu S-Pulse,3,1,H,,,,25,13,9,4,16,11,8,5,,,,,1,3,0,1,56.4,43.6,9,4,4,0,3,5,488,365,426,291,0,0,0,0,,,,,,,,,,,,,"1,68,77,90",espn
+23,2026-09-06,11:00,Vissel Kobe,V-Varen Nagasaki,3,1,H,,,,15,10,7,1,6,15,2,1,,,,,0,2,0,0,54.7,45.3,2,2,1,1,0,4,521,442,418,356,0,0,0,0,,,,,,,,,,,,,"2,34,52,93",espn
+23,2026-09-06,11:30,FC Tokyo,Kyoto Sanga,2,0,H,,,,19,9,6,3,5,11,7,5,,,,,0,3,0,0,69.3,30.7,7,3,2,1,2,4,604,267,515,177,0,0,0,0,,,,,,,,,,,,,"70,75",espn
+24,2026-09-11,11:00,Kyoto Sanga,Kashiwa Reysol,2,3,A,,,,15,19,5,6,13,14,7,5,,,,,3,2,0,0,43.9,56.1,4,7,2,3,3,3,376,482,302,402,0,0,0,0,,,,,,,,,,,,,"3,33,59,67,71",espn
+24,2026-09-11,11:00,Vissel Kobe,Kashima Antlers,2,1,H,,,,9,12,3,2,4,13,2,3,,,,,0,3,0,0,53.3,46.7,4,1,0,3,1,1,431,382,307,283,0,0,0,0,,,,,,,,,,,,,"56,73,77",espn
+24,2026-09-12,10:00,Mito Hollyhock,Kawasaki Frontale,0,1,A,,,,8,19,2,9,7,11,2,7,,,,,1,2,0,0,57.2,42.8,1,4,3,1,8,2,600,439,517,371,0,0,0,0,,,,,,,,,,,,,59,espn
+24,2026-09-12,10:30,Shimizu S-Pulse,Avispa Fukuoka,1,0,H,,,,13,6,3,1,12,18,1,5,,,,,1,1,0,0,56.2,43.8,1,1,0,2,1,2,451,356,371,285,0,0,0,0,,,,,,,,,,,,,71,espn
+24,2026-09-12,11:00,Gamba Osaka,FC Tokyo,0,2,A,,,,11,16,2,6,9,12,5,13,,,,,0,3,0,0,52.6,47.4,3,3,2,3,4,2,423,382,337,296,0,0,0,0,,,,,,,,,,,,,"38,52",espn
+24,2026-09-12,11:00,Machida Zelvia,Yokohama F. Marinos,1,1,D,,,,10,11,5,3,8,10,5,6,,,,,2,1,1,0,54.7,45.3,3,3,4,0,2,3,486,411,392,312,0,0,0,0,,,,,,,,,,,,,"12,84",espn
+24,2026-09-12,11:00,Sanfrecce Hiroshima,Cerezo Osaka,6,1,H,,,,20,10,11,3,8,5,9,4,,,,,0,1,0,0,48.7,51.3,5,5,2,1,2,5,447,475,351,376,0,0,0,0,,,,,,,,,,,,,"10,18,48,55,57,80,91",espn
+24,2026-09-12,11:00,V-Varen Nagasaki,Nagoya Grampus,2,0,H,,,,16,12,9,2,17,13,3,4,,,,,1,1,0,0,32.4,67.6,2,2,1,0,2,6,323,660,262,584,0,0,0,0,,,,,,,,,,,,,"36,57",espn
+24,2026-09-13,10:00,Tokyo Verdy 1969,JEF United Ichihara-Chiba,1,1,D,,,,22,8,6,5,16,20,9,1,,,,,2,4,0,0,61.4,38.6,7,0,0,0,4,5,431,285,324,164,0,0,0,0,,,,,,,,,,,,,"58,92",espn
+24,2026-09-13,10:30,Urawa Red Diamonds,Fagiano Okayama,1,2,A,,,,12,12,2,3,10,10,4,8,,,,,1,3,0,0,59.9,40.1,5,1,5,1,1,1,505,324,404,223,0,0,0,0,,,,,,,,,,,,,"18,27,101",espn
+25,2026-09-19,10:00,Avispa Fukuoka,Sanfrecce Hiroshima,0,1,A,,,,3,32,0,10,12,8,2,16,,,,,1,2,2,0,15.8,84.2,1,11,0,2,8,0,143,754,69,683,0,0,0,0,,,,,,,,,,,,,68,espn
+25,2026-09-19,10:00,Kawasaki Frontale,Kashima Antlers,3,3,D,,,,25,14,11,7,20,16,3,2,,,,,4,1,0,0,53.9,46.1,6,3,2,0,4,8,517,449,454,369,0,0,0,0,,,,,,,,,,,,,"44,48,54,67,83,97",espn
+25,2026-09-19,10:30,Shimizu S-Pulse,JEF United Ichihara-Chiba,2,1,H,,,,12,8,4,4,5,11,8,3,,,,,2,0,0,0,50.3,49.7,1,0,1,3,3,2,421,425,324,321,0,0,0,0,,,,,,,,,,,,,"30,47,71",espn
+25,2026-09-19,10:30,Urawa Red Diamonds,Tokyo Verdy 1969,3,1,H,,,,12,5,4,1,8,19,8,3,,,,,0,2,0,0,46.9,53.1,3,1,0,1,0,0,332,389,244,291,0,0,0,0,,,,,,,,,,,,,"24,32,44,62",espn
+25,2026-09-19,10:30,V-Varen Nagasaki,Cerezo Osaka,1,1,D,,,,14,17,1,6,10,9,7,4,,,,,2,3,0,0,43.9,56.1,6,4,6,1,5,0,375,478,306,388,0,0,0,0,,,,,,,,,,,,,"34,51",espn
+25,2026-09-19,11:00,FC Tokyo,Nagoya Grampus,1,0,H,,,,9,14,2,2,19,12,2,4,,,,,2,1,1,0,38.4,61.6,4,6,1,2,2,1,350,555,282,477,0,0,0,0,,,,,,,,,,,,,56,espn
+25,2026-09-19,11:00,Fagiano Okayama,Kyoto Sanga,1,2,A,,,,7,13,1,3,11,10,7,3,,,,,2,2,1,0,36.0,64.0,3,1,1,1,1,0,288,529,192,428,0,0,0,0,,,,,,,,,,,,,"10,46,92",espn
+25,2026-09-19,11:30,Yokohama F. Marinos,Mito Hollyhock,2,0,H,,,,10,8,5,1,12,5,1,5,,,,,2,3,0,0,50.3,49.7,1,3,5,5,1,3,470,464,379,378,0,0,0,0,,,,,,,,,,,,,"8,83",espn
+25,2026-09-20,09:00,Gamba Osaka,Vissel Kobe,0,1,A,,,,16,13,5,3,11,10,4,7,,,,,3,0,0,0,56.5,43.5,3,5,4,0,2,5,402,302,315,198,0,0,0,0,,,,,,,,,,,,,90,espn
+25,2026-09-20,09:00,Machida Zelvia,Kashiwa Reysol,2,4,A,,,,7,23,2,10,10,14,1,8,,,,,0,3,1,0,35.5,64.5,2,9,3,1,6,0,356,657,277,586,0,0,0,0,,,,,,,,,,,,,"38,53,58,65,88,92",espn
+26,2026-10-09,11:00,Kashima Antlers,Gamba Osaka,2,0,H,,,,14,12,3,5,13,18,1,4,,,,,2,1,0,0,54.2,45.8,5,2,2,1,4,1,448,379,340,272,0,0,0,0,,,,,,,,,,,,,"52,60",espn
+26,2026-10-09,11:00,Kashiwa Reysol,Vissel Kobe,4,2,H,,,,17,15,6,6,10,7,4,2,,,,,1,0,0,0,44.4,55.6,5,3,2,2,2,2,418,518,327,405,0,0,0,0,,,,,,,,,,,,,"27,53,64,81,84,88",espn
+26,2026-10-10,06:00,Cerezo Osaka,Yokohama F. Marinos,0,0,D,,,,11,12,2,1,11,13,5,4,,,,,4,1,0,0,50.6,49.4,0,4,2,3,1,2,376,359,283,276,0,0,0,0,,,,,,,,,,,,,,espn
+26,2026-10-10,07:00,Avispa Fukuoka,Fagiano Okayama,2,1,H,,,,11,10,6,3,13,10,2,3,,,,,4,2,0,0,40.7,59.3,2,2,2,5,2,4,303,436,225,346,0,0,0,0,,,,,,,,,,,,,"7,61,76",espn
+26,2026-10-10,07:00,FC Tokyo,Urawa Red Diamonds,3,0,H,,,,16,11,5,2,13,13,3,3,,,,,1,0,0,0,54.0,46.0,5,2,1,2,2,2,431,368,338,300,0,0,0,0,,,,,,,,,,,,,"63,69,85",espn
+26,2026-10-10,11:00,Kyoto Sanga,Machida Zelvia,0,1,A,,,,17,13,4,5,16,6,4,10,,,,,1,1,0,0,38.5,61.5,7,5,6,0,4,4,343,547,259,465,0,0,0,0,,,,,,,,,,,,,86,espn
+26,2026-10-11,06:00,JEF United Ichihara-Chiba,V-Varen Nagasaki,1,1,D,,,,16,13,4,3,13,7,9,4,,,,,2,1,0,0,40.6,59.4,4,3,0,0,2,4,342,521,241,429,0,0,0,0,,,,,,,,,,,,,"5,95",espn
+26,2026-10-11,07:00,Mito Hollyhock,Shimizu S-Pulse,1,2,A,,,,7,9,2,4,11,12,7,1,,,,,2,1,0,0,60.4,39.6,2,1,2,0,2,1,542,359,425,246,0,0,0,0,,,,,,,,,,,,,"48,75,91",espn
+26,2026-10-11,07:00,Tokyo Verdy 1969,Sanfrecce Hiroshima,0,2,A,,,,6,11,3,5,15,10,2,4,,,,,3,1,0,0,32.9,67.1,0,3,1,2,3,3,303,627,204,523,0,0,0,0,,,,,,,,,,,,,"47,58",espn
+26,2026-10-11,08:00,Kawasaki Frontale,Nagoya Grampus,1,2,A,,,,11,15,2,5,16,11,4,6,,,,,1,2,0,0,50.6,49.4,2,4,1,2,3,1,493,482,420,402,0,0,0,0,,,,,,,,,,,,,"2,4,73",espn
+27,2026-10-17,05:00,Shimizu S-Pulse,Gamba Osaka,2,2,D,,,,12,12,5,4,9,13,7,4,,,,,1,2,0,0,35.4,64.6,1,3,0,1,2,3,265,497,162,399,0,0,0,0,,,,,,,,,,,,,"9,42,84,95",espn
+27,2026-10-17,06:00,JEF United Ichihara-Chiba,Yokohama F. Marinos,0,0,D,,,,16,12,4,2,17,12,8,6,,,,,4,3,0,0,42.1,57.9,6,5,4,1,2,4,305,430,216,333,0,0,0,0,,,,,,,,,,,,,,espn
+27,2026-10-17,06:00,Sanfrecce Hiroshima,Kyoto Sanga,3,0,H,,,,24,7,7,2,6,14,9,4,,,,,1,1,0,0,62.8,37.2,7,2,1,0,2,4,510,305,412,220,0,0,0,0,,,,,,,,,,,,,"48,78,82",espn
+27,2026-10-17,06:00,Tokyo Verdy 1969,FC Tokyo,0,4,A,,,,2,23,0,8,11,8,1,11,,,,,2,0,1,0,18.0,82.0,0,7,3,1,4,0,158,711,89,641,0,0,0,0,,,,,,,,,,,,,"41,55,68,94",espn
+27,2026-10-17,07:00,Cerezo Osaka,Kawasaki Frontale,2,4,A,,,,12,9,3,5,10,15,3,2,,,,,2,2,1,0,41.3,58.7,2,1,0,7,1,1,412,591,329,528,0,0,0,0,,,,,,,,,,,,,"10,43,48,48,74,89",espn
+27,2026-10-17,07:00,Kashima Antlers,V-Varen Nagasaki,2,0,H,,,,5,16,3,4,13,19,2,6,,,,,0,3,0,0,48.8,51.2,1,3,2,1,3,2,474,488,405,420,0,0,0,0,,,,,,,,,,,,,"2,5",espn
+27,2026-10-17,08:00,Mito Hollyhock,Urawa Red Diamonds,0,1,A,,,,1,28,1,6,6,7,0,13,,,,,1,1,1,0,14.2,85.8,0,7,0,1,5,1,134,769,62,688,0,0,0,0,,,,,,,,,,,,,94,espn
+27,2026-10-17,11:00,Kashiwa Reysol,Nagoya Grampus,1,3,A,,,,15,9,3,4,11,10,7,2,,,,,2,0,0,0,58.8,41.2,6,0,1,1,1,2,609,422,507,327,0,0,0,0,,,,,,,,,,,,,"6,23,36,79",espn
+27,2026-10-18,05:55,Fagiano Okayama,Vissel Kobe,0,3,A,,,,14,21,4,8,12,7,10,8,,,,,4,0,0,0,44.0,56.0,3,4,1,3,5,3,308,405,214,312,0,0,0,0,,,,,,,,,,,,,"49,56,64",espn
+27,2026-10-18,08:00,Machida Zelvia,Avispa Fukuoka,3,0,H,,,,8,9,7,1,15,9,2,5,,,,,2,0,0,0,52.2,47.8,0,4,1,1,1,4,478,429,394,330,0,0,0,0,,,,,,,,,,,,,"22,73,76",espn
+28,2026-10-21,11:00,Avispa Fukuoka,Gamba Osaka,1,2,A,,,,15,7,3,3,12,14,3,6,,,,,3,1,0,0,48.7,51.3,6,0,0,3,1,2,415,442,334,356,0,0,0,0,,,,,,,,,,,,,"50,75,77",espn
+28,2026-10-21,11:00,FC Tokyo,Kashiwa Reysol,0,0,D,,,,19,12,3,3,8,8,5,5,,,,,3,4,0,0,55.5,44.5,5,4,0,1,2,3,586,469,510,393,0,0,0,0,,,,,,,,,,,,,,espn
+28,2026-10-21,11:00,Fagiano Okayama,Mito Hollyhock,2,0,H,,,,13,7,5,3,10,12,4,2,,,,,1,0,0,0,41.6,58.4,3,2,5,1,3,4,362,521,268,410,0,0,0,0,,,,,,,,,,,,,"52,65",espn
+28,2026-10-21,11:00,Kawasaki Frontale,Vissel Kobe,2,1,H,,,,17,10,7,3,10,7,4,2,,,,,1,1,0,0,53.3,46.7,3,1,3,2,1,5,432,383,347,297,0,0,0,0,,,,,,,,,,,,,"61,71,73",espn
+28,2026-10-21,11:00,Kyoto Sanga,Kashima Antlers,2,2,D,,,,3,19,3,11,20,11,2,5,,,,,2,0,0,0,27.0,73.0,0,2,1,1,9,1,241,663,158,568,0,0,0,0,,,,,,,,,,,,,"16,78,95,97",espn
+28,2026-10-21,11:00,Nagoya Grampus,Cerezo Osaka,1,1,D,,,,14,9,3,4,13,10,2,1,,,,,1,4,0,0,58.5,41.5,4,2,4,2,2,2,598,425,517,329,0,0,0,0,,,,,,,,,,,,,"3,62",espn
+28,2026-10-21,11:00,Shimizu S-Pulse,Machida Zelvia,0,5,A,,,,6,25,2,12,18,12,4,5,,,,,1,0,1,0,32.8,67.2,1,4,2,1,7,2,274,553,195,489,0,0,0,0,,,,,,,,,,,,,"35,50,62,77,82",espn
+28,2026-10-21,11:00,V-Varen Nagasaki,Sanfrecce Hiroshima,4,0,H,,,,12,18,4,2,14,13,0,10,,,,,2,0,0,1,26.2,73.8,2,8,2,1,3,0,257,719,181,636,0,0,0,0,,,,,,,,,,,,,"36,45,73,97",espn
+28,2026-10-21,11:00,Yokohama F. Marinos,Tokyo Verdy 1969,2,2,D,,,,14,12,4,3,13,18,6,6,,,,,0,2,0,0,58.8,41.2,5,2,2,8,1,3,489,335,416,252,0,0,0,0,,,,,,,,,,,,,"23,50,73,93",espn
+28,2026-10-21,11:30,Urawa Red Diamonds,JEF United Ichihara-Chiba,3,2,H,,,,10,14,4,2,7,14,6,3,,,,,0,5,0,0,51.0,49.0,3,4,0,2,0,1,334,322,213,205,0,0,0,0,,,,,,,,,,,,,"19,31,55,81,91",espn
+28,2026-10-24,06:00,Sanfrecce Hiroshima,Shimizu S-Pulse,4,0,H,,,,16,10,7,2,16,12,7,4,,,,,1,1,0,0,58.8,41.2,4,3,0,0,2,3,515,356,414,270,0,0,0,0,,,,,,,,,,,,,"41,50,69,75",espn
+28,2026-10-24,07:00,Kashima Antlers,Kashiwa Reysol,2,3,A,,,,24,11,3,6,4,13,9,2,,,,,0,1,0,0,61.7,38.3,9,2,2,3,3,1,621,397,518,306,0,0,0,0,,,,,,,,,,,,,"14,35,46,59,88",espn
+28,2026-10-24,07:00,Tokyo Verdy 1969,Avispa Fukuoka,3,1,H,,,,12,10,6,2,10,18,4,5,,,,,0,3,0,0,50.5,49.5,3,4,3,1,0,3,404,397,318,314,0,0,0,0,,,,,,,,,,,,,"10,56,74,90",espn
+28,2026-10-24,07:00,Vissel Kobe,Machida Zelvia,0,0,D,,,,18,19,6,7,6,13,8,4,,,,,1,2,0,0,49.8,50.2,7,2,3,2,7,6,399,403,300,325,0,0,0,0,,,,,,,,,,,,,,espn
+28,2026-10-24,08:00,Gamba Osaka,Kyoto Sanga,2,2,D,,,,12,14,7,3,12,15,2,2,,,,,1,1,1,0,46.7,53.3,1,3,3,3,1,5,379,429,273,327,0,0,0,0,,,,,,,,,,,,,"31,39,65,92",espn
+28,2026-10-25,06:00,Nagoya Grampus,Yokohama F. Marinos,1,1,D,,,,21,11,7,7,10,18,7,3,,,,,1,1,0,0,54.5,45.5,7,2,6,3,6,4,471,395,392,334,0,0,0,0,,,,,,,,,,,,,"14,74",espn
+28,2026-10-25,07:00,Cerezo Osaka,JEF United Ichihara-Chiba,2,2,D,,,,25,13,5,5,10,17,5,2,,,,,3,2,0,0,60.0,40.0,7,5,1,3,3,3,519,355,412,259,0,0,0,0,,,,,,,,,,,,,"23,47,96,98",espn
+28,2026-10-25,07:00,Urawa Red Diamonds,V-Varen Nagasaki,1,0,H,,,,19,6,5,1,9,8,7,4,,,,,0,1,0,0,60.7,39.3,8,3,2,1,1,4,519,344,423,241,0,0,0,0,,,,,,,,,,,,,71,espn
+28,2026-10-25,08:00,FC Tokyo,Mito Hollyhock,6,0,H,,,,23,11,11,2,7,8,7,5,,,,,1,0,0,0,53.7,46.3,6,2,1,0,2,5,498,432,412,347,0,0,0,0,,,,,,,,,,,,,"32,46,66,70,76,93",espn
+28,2026-10-25,08:00,Kawasaki Frontale,Fagiano Okayama,2,1,H,,,,6,20,2,2,9,12,3,8,,,,,1,2,0,0,51.2,48.8,1,6,2,2,1,0,409,370,297,284,0,0,0,0,,,,,,,,,,,,,"12,51,75",espn
+29,2026-10-31,06:00,Fagiano Okayama,FC Tokyo,0,4,A,,,,12,21,4,8,6,9,8,5,,,,,1,0,0,0,39.2,60.8,4,7,2,2,4,4,352,574,270,484,,,,,,,,,,,,,,,,,"46,49,63,93",espn
+29,2026-10-31,06:00,Kyoto Sanga,Shimizu S-Pulse,2,0,H,,,,8,7,7,0,10,9,6,6,,,,,3,3,0,0,47.7,52.3,0,1,2,0,0,5,376,400,256,299,,,,,,,,,,,,,,,,,"9,50",espn
+29,2026-10-31,06:00,Mito Hollyhock,Sanfrecce Hiroshima,0,3,A,,,,3,17,0,7,6,6,0,7,,,,,1,0,1,0,23.2,76.8,1,5,0,3,4,0,265,883,187,794,,,,,,,,,,,,,,,,,"30,54,83",espn
+29,2026-10-31,07:00,Kashima Antlers,Cerezo Osaka,4,1,H,,,,16,16,7,3,14,11,10,2,,,,,3,3,0,0,54.2,45.8,3,8,1,0,2,2,554,475,469,394,,,,,,,,,,,,,,,,,"14,22,25,36,70",espn
+29,2026-10-31,07:00,Vissel Kobe,Nagoya Grampus,3,1,H,,,,11,13,4,4,5,13,8,6,,,,,1,1,0,0,55.2,44.8,0,3,3,2,3,1,447,362,357,276,,,,,,,,,,,,,,,,,"2,38,47,91",espn
+29,2026-10-31,08:00,Kashiwa Reysol,Urawa Red Diamonds,4,0,H,,,,16,21,9,1,13,7,5,6,,,,,2,0,0,1,46.9,53.1,5,8,0,1,1,5,457,507,341,417,,,,,,,,,,,,,,,,,"37,68,90,92",espn
+29,2026-11-01,05:00,Yokohama F. Marinos,Kawasaki Frontale,4,2,H,,,,17,14,8,4,11,13,7,4,,,,,3,1,0,0,45.5,54.5,1,2,1,3,2,4,369,450,289,372,,,,,,,,,,,,,,,,,"12,28,33,41,56,92",espn
+29,2026-11-01,06:00,JEF United Ichihara-Chiba,Avispa Fukuoka,3,0,H,,,,13,4,4,2,12,14,4,1,,,,,2,1,0,0,54.6,45.4,3,0,1,1,3,1,436,366,348,269,,,,,,,,,,,,,,,,,"25,65,95",espn
+29,2026-11-01,06:00,V-Varen Nagasaki,Tokyo Verdy 1969,1,2,A,,,,19,15,4,3,11,15,5,4,,,,,2,0,0,0,49.1,50.9,5,6,0,2,1,3,427,453,325,361,,,,,,,,,,,,,,,,,"57,76,81",espn
+29,2026-11-01,07:00,Machida Zelvia,Gamba Osaka,0,0,D,,,,14,21,5,10,4,13,7,6,,,,,1,1,0,0,56.9,43.1,3,7,0,3,9,5,519,404,430,328,,,,,,,,,,,,,,,,,,espn
+30,2026-11-07,05:00,Shimizu S-Pulse,Tokyo Verdy 1969,0,1,A,,,,13,6,4,1,12,14,10,3,,,,,2,2,0,0,58.8,41.2,2,1,0,3,0,4,378,268,283,191,,,,,,,,,,,,,,,,,72,espn
+30,2026-11-07,06:00,Nagoya Grampus,Kyoto Sanga,0,2,A,,,,12,13,3,6,15,17,4,1,,,,,2,2,0,0,67.7,32.3,3,4,2,2,4,3,615,298,504,196,,,,,,,,,,,,,,,,,"43,52",espn
+30,2026-11-07,06:00,Yokohama F. Marinos,Fagiano Okayama,1,1,D,,,,9,14,2,5,9,21,8,6,,,,,0,2,1,0,58.3,41.7,2,1,0,11,4,1,473,326,384,240,,,,,,,,,,,,,,,,,"42,48",espn
+30,2026-11-07,07:00,Avispa Fukuoka,V-Varen Nagasaki,1,1,D,,,,14,6,3,1,16,14,4,2,,,,,1,2,0,0,61.8,38.2,3,2,1,1,0,2,564,355,461,255,,,,,,,,,,,,,,,,,"11,72",espn
+30,2026-11-07,07:00,FC Tokyo,Kashima Antlers,2,0,H,,,,11,7,3,1,16,10,5,7,,,,,2,2,1,0,38.4,61.6,3,0,0,2,2,2,360,579,274,469,,,,,,,,,,,,,,,,,"60,95",espn
+30,2026-11-07,08:00,Kashiwa Reysol,Kawasaki Frontale,2,1,H,,,,22,9,9,3,5,12,4,2,,,,,0,1,0,0,46.7,53.3,8,1,1,0,2,7,549,621,464,528,,,,,,,,,,,,,,,,,"40,44,52",espn
+30,2026-11-08,06:00,Machida Zelvia,Sanfrecce Hiroshima,0,0,D,,,,13,19,4,7,11,12,3,5,,,,,1,1,0,0,54.8,45.2,1,5,0,3,7,4,493,413,414,328,,,,,,,,,,,,,,,,,,espn
+30,2026-11-08,06:00,Vissel Kobe,Urawa Red Diamonds,2,2,D,,,,19,20,5,9,6,7,2,5,,,,,0,0,0,0,42.7,57.3,7,5,2,1,7,3,380,489,266,380,,,,,,,,,,,,,,,,,"43,69,91,94",espn
+30,2026-11-08,07:00,Gamba Osaka,Cerezo Osaka,2,3,A,,,,21,17,5,8,13,12,4,6,,,,,2,4,0,0,62.5,37.5,5,2,3,0,5,3,544,320,432,216,,,,,,,,,,,,,,,,,"11,55,64,74,81",espn
+30,2026-11-08,09:00,JEF United Ichihara-Chiba,Mito Hollyhock,1,0,H,,,,12,14,2,0,11,12,0,4,,,,,1,1,0,0,49.1,50.9,4,6,3,1,0,1,424,441,286,301,,,,,,,,,,,,,,,,,86,espn
+31,2026-11-20,11:00,Kashima Antlers,Shimizu S-Pulse,1,1,D,,,,17,5,3,2,11,8,7,3,,,,,0,1,0,0,63.1,36.9,5,1,1,3,1,2,623,367,529,273,,,,,,,,,,,,,,,,,"73,88",espn
+31,2026-11-20,11:00,Kashiwa Reysol,JEF United Ichihara-Chiba,0,1,A,,,,13,5,7,3,7,9,11,1,,,,,1,0,0,0,67.3,32.7,3,2,1,1,2,8,700,348,594,243,,,,,,,,,,,,,,,,,76,espn
+31,2026-11-20,11:00,Vissel Kobe,Mito Hollyhock,1,2,A,,,,20,8,7,3,7,8,4,2,,,,,0,1,1,0,65.7,34.3,7,2,2,2,1,6,676,347,585,288,,,,,,,,,,,,,,,,,"6,51,89",espn
+31,2026-11-21,06:00,Kyoto Sanga,Urawa Red Diamonds,2,1,H,,,,13,14,4,4,12,9,6,4,,,,,3,0,0,0,49.9,50.1,5,4,4,2,2,2,371,384,255,259,,,,,,,,,,,,,,,,,"35,75,86",espn
+31,2026-11-21,06:00,Machida Zelvia,V-Varen Nagasaki,0,0,D,,,,19,11,2,2,8,17,9,2,,,,,0,3,0,0,64.1,35.9,5,1,2,2,2,2,518,302,424,201,,,,,,,,,,,,,,,,,,espn
+31,2026-11-21,06:00,Sanfrecce Hiroshima,Yokohama F. Marinos,2,2,D,,,,18,19,7,9,13,11,5,0,,,,,1,1,0,0,37.4,62.6,4,7,1,2,7,4,349,586,263,506,,,,,,,,,,,,,,,,,"28,66,72,93",espn
+31,2026-11-21,06:00,Tokyo Verdy 1969,Nagoya Grampus,0,0,D,,,,8,12,4,4,14,14,3,6,,,,,1,1,0,0,34.6,65.4,2,4,3,3,4,4,312,588,228,510,,,,,,,,,,,,,,,,,,espn
+31,2026-11-21,07:00,Cerezo Osaka,FC Tokyo,0,3,A,,,,2,14,1,7,10,20,0,1,,,,,4,0,0,0,58.2,41.8,0,2,1,1,4,1,663,476,556,374,,,,,,,,,,,,,,,,,"8,49,90",espn
+31,2026-11-21,07:00,Kawasaki Frontale,Avispa Fukuoka,1,0,H,,,,21,11,6,3,8,12,6,4,,,,,2,2,0,0,55.0,45.0,4,2,5,3,2,5,524,433,443,347,,,,,,,,,,,,,,,,,60,espn
+31,2026-11-21,08:00,Gamba Osaka,Fagiano Okayama,0,1,A,,,,17,6,3,1,5,17,6,3,,,,,1,2,1,0,68.8,31.2,9,4,0,1,0,3,662,299,576,221,,,,,,,,,,,,,,,,,52,espn
+32,2026-11-25,11:00,Avispa Fukuoka,Yokohama F. Marinos,1,2,A,,,,11,9,3,4,14,13,4,5,,,,,3,0,0,0,35.7,64.3,5,4,2,2,2,2,309,541,199,438,,,,,,,,,,,,,,,,,"12,91,94",espn
+32,2026-11-25,11:00,FC Tokyo,Sanfrecce Hiroshima,2,2,D,,,,16,6,2,2,13,5,4,2,,,,,1,1,0,0,57.4,42.6,3,2,2,1,0,0,564,421,481,313,,,,,,,,,,,,,,,,,"15,74,79,89",espn
+32,2026-11-25,11:00,Fagiano Okayama,Shimizu S-Pulse,2,0,H,,,,12,4,5,0,11,5,8,2,,,,,0,0,0,0,32.7,67.3,2,3,6,3,0,2,261,560,161,446,,,,,,,,,,,,,,,,,"63,75",espn
+32,2026-11-25,11:00,JEF United Ichihara-Chiba,Nagoya Grampus,1,2,A,,,,18,21,6,4,18,9,6,6,,,,,4,1,0,0,40.7,59.3,5,8,0,2,2,5,329,475,210,367,,,,,,,,,,,,,,,,,"16,39,73",espn
+32,2026-11-25,11:00,Mito Hollyhock,Tokyo Verdy 1969,1,0,H,,,,15,7,4,0,13,10,6,2,,,,,1,1,0,1,65.2,34.8,8,5,0,3,0,3,643,345,556,255,,,,,,,,,,,,,,,,,68,espn
+32,2026-11-25,11:00,V-Varen Nagasaki,Kawasaki Frontale,1,2,A,,,,15,22,3,8,10,7,5,7,,,,,2,2,0,0,50.2,49.8,8,7,3,1,6,2,529,533,441,439,,,,,,,,,,,,,,,,,"18,22,48",espn
+32,2026-11-25,11:30,Urawa Red Diamonds,Cerezo Osaka,2,2,D,,,,15,27,6,8,9,3,3,10,,,,,0,2,0,0,51.6,48.4,4,9,2,0,5,4,511,457,390,358,,,,,,,,,,,,,,,,,"11,22,56,62",espn
+32,2026-11-28,06:00,Kyoto Sanga,Cerezo Osaka,4,1,H,,,,6,16,5,2,16,5,2,7,,,,,1,1,0,0,37.0,63.0,0,5,4,0,1,1,348,587,242,488,,,,,,,,,,,,,,,,,"25,40,45,53,81",espn
+32,2026-11-28,06:00,Shimizu S-Pulse,Urawa Red Diamonds,1,0,H,,,,10,17,3,7,8,14,3,8,,,,,2,1,0,0,50.5,49.5,4,4,2,0,7,2,398,385,299,299,,,,,,,,,,,,,,,,,77,espn
+32,2026-11-28,07:00,Kashima Antlers,Fagiano Okayama,1,1,D,,,,16,7,4,0,13,9,10,2,,,,,1,3,0,0,68.8,31.2,4,2,0,4,0,3,638,281,543,192,,,,,,,,,,,,,,,,,"65,91",espn
+32,2026-11-28,07:00,Vissel Kobe,JEF United Ichihara-Chiba,3,1,H,,,,18,13,6,4,8,16,3,3,,,,,0,2,0,0,59.7,40.3,6,3,0,3,3,3,582,388,497,289,,,,,,,,,,,,,,,,,"21,56,74,98",espn
+32,2026-11-28,08:00,Kashiwa Reysol,Sanfrecce Hiroshima,3,1,H,,,,20,13,12,2,14,8,4,8,,,,,2,0,0,0,35.8,64.2,4,5,0,0,1,9,377,661,305,566,,,,,,,,,,,,,,,,,"19,24,28,57",espn
+32,2026-11-29,06:00,Mito Hollyhock,V-Varen Nagasaki,1,0,H,,,,20,9,8,2,1,9,7,3,,,,,0,1,0,0,45.7,54.3,5,2,1,0,2,7,444,525,317,401,,,,,,,,,,,,,,,,,91,espn
+32,2026-11-29,06:00,Yokohama F. Marinos,FC Tokyo,1,1,D,,,,17,9,5,2,11,17,3,6,,,,,1,2,0,0,51.6,48.4,2,3,5,6,2,4,428,399,321,297,,,,,,,,,,,,,,,,,"13,36",espn
+32,2026-11-29,07:00,Kawasaki Frontale,Gamba Osaka,1,2,A,,,,11,12,1,4,5,12,6,7,,,,,0,0,0,0,57.9,42.1,5,6,2,1,2,1,555,402,464,319,,,,,,,,,,,,,,,,,"44,55,76",espn
+32,2026-11-29,07:00,Nagoya Grampus,Avispa Fukuoka,1,0,H,,,,11,14,4,7,4,10,7,2,,,,,1,1,0,0,64.4,35.6,2,4,0,1,7,3,620,351,522,267,,,,,,,,,,,,,,,,,54,espn
+32,2026-11-29,08:00,Machida Zelvia,Tokyo Verdy 1969,4,1,H,,,,23,9,6,6,11,8,2,6,,,,,0,2,0,0,53.0,47.0,3,2,4,0,5,2,508,452,427,358,,,,,,,,,,,,,,,,,"3,15,50,60,89",espn
+33,2026-12-04,10:30,FC Tokyo,Kawasaki Frontale,1,0,H,,,,15,13,4,3,8,14,8,7,,,,,2,1,0,0,42.3,57.7,6,6,1,3,2,1,402,559,336,488,,,,,,,,,,,,,,,,,45,espn
+33,2026-12-05,05:00,JEF United Ichihara-Chiba,Kashima Antlers,3,2,H,,,,20,21,9,7,6,7,4,4,,,,,1,2,0,0,44.1,55.9,4,4,2,2,3,6,387,476,285,357,,,,,,,,,,,,,,,,,"42,45,50,93,95",espn
+33,2026-12-05,06:00,Tokyo Verdy 1969,Kyoto Sanga,1,0,H,,,,8,8,0,0,16,16,5,4,,,,,1,4,0,0,51.1,48.9,3,6,3,5,0,0,396,371,299,259,,,,,,,,,,,,,,,,,50,espn
+33,2026-12-05,06:00,Urawa Red Diamonds,Nagoya Grampus,0,0,D,,,,20,9,4,2,11,8,10,4,,,,,1,1,0,0,51.4,48.6,8,1,1,3,2,4,383,366,277,269,,,,,,,,,,,,,,,,,,espn
+33,2026-12-05,07:00,Cerezo Osaka,Mito Hollyhock,1,1,D,,,,17,7,3,3,7,11,5,3,,,,,2,2,0,0,71.0,29.0,6,3,2,4,2,2,695,279,604,206,,,,,,,,,,,,,,,,,"51,86",espn
+33,2026-12-05,07:00,V-Varen Nagasaki,Shimizu S-Pulse,2,2,D,,,,16,12,8,5,10,10,8,6,,,,,1,0,0,0,52.2,47.8,0,2,2,3,2,6,419,386,318,289,,,,,,,,,,,,,,,,,"48,57,80,95",espn
+33,2026-12-06,06:00,Sanfrecce Hiroshima,Vissel Kobe,0,1,A,,,,20,8,6,4,8,8,14,1,,,,,2,2,1,0,60.1,39.9,7,0,1,1,3,6,514,352,433,283,,,,,,,,,,,,,,,,,53,espn
+33,2026-12-06,07:00,Gamba Osaka,Yokohama F. Marinos,0,0,D,,,,15,13,4,3,11,19,5,6,,,,,0,5,0,0,55.7,44.3,6,3,6,2,2,4,491,384,396,287,,,,,,,,,,,,,,,,,,espn
+33,2026-12-06,08:00,Kashiwa Reysol,Avispa Fukuoka,1,0,H,,,,28,5,7,3,5,10,5,3,,,,,0,2,0,0,58.1,41.9,13,1,3,2,3,6,614,432,518,342,,,,,,,,,,,,,,,,,33,espn
+33,2026-12-06,08:00,Machida Zelvia,Fagiano Okayama,1,1,D,,,,19,5,7,4,6,11,9,4,,,,,1,1,0,0,71.6,28.4,6,0,3,3,3,6,659,259,574,179,,,,,,,,,,,,,,,,,"88,92",espn
+34,2026-12-12,06:00,Cerezo Osaka,Machida Zelvia,1,2,A,,,,8,16,2,6,4,9,2,1,,,,,0,1,0,0,37.5,62.5,2,7,2,2,3,1,414,675,335,597,,,,,,,,,,,,,,,,,"5,48,63",espn
+34,2026-12-12,06:00,Shimizu S-Pulse,Vissel Kobe,3,2,H,,,,14,12,3,5,7,13,3,4,,,,,0,2,0,0,48.1,51.9,5,0,2,2,2,0,372,393,282,283,,,,,,,,,,,,,,,,,"6,25,48,50,74",espn
+34,2026-12-12,08:00,Gamba Osaka,Tokyo Verdy 1969,1,0,H,,,,5,14,3,8,7,16,1,4,,,,,2,0,0,0,48.7,51.3,0,4,2,5,7,2,473,478,370,365,,,,,,,,,,,,,,,,,23,espn
+34,2026-12-13,05:00,Yokohama F. Marinos,V-Varen Nagasaki,1,0,H,,,,25,7,8,4,7,13,10,3,7,3,3,0,1,1,0,0,57.0,43.0,8,2,1,9,4,7,489,371,406,287,28,16,9,1,3.42,0.43,2.33,0.3,1.12,0.3,5,0,16,4,41,16,47,espn
+34,2026-12-13,06:00,Fagiano Okayama,Kashiwa Reysol,0,0,D,,,,9,11,1,3,10,17,4,7,2,1,2,6,0,2,0,0,31.2,68.8,4,5,1,1,3,1,326,752,240,662,20,14,1,2,0.59,0.65,0.07,0.27,0.67,1.53,0,1,3,6,12,33,,espn
+34,2026-12-13,06:00,Kyoto Sanga,JEF United Ichihara-Chiba,1,3,A,,,,17,12,5,5,9,10,7,5,1,3,6,2,2,1,1,0,62.3,37.7,5,2,3,3,2,4,509,315,413,215,26,8,6,2,1.68,1.22,1.37,1.42,1.01,0.42,1,3,9,8,17,21,"2,30,74,92",espn
+34,2026-12-13,06:00,Sanfrecce Hiroshima,Kashima Antlers,3,1,H,,,,15,17,6,5,9,12,3,4,0,1,3,3,0,2,0,0,50.5,49.5,3,4,1,0,4,3,491,474,409,401,18,23,6,6,2.83,1.78,2.11,1.54,0.93,1.12,5,2,10,11,25,21,"45,54,77,79",espn
+34,2026-12-13,07:00,Avispa Fukuoka,FC Tokyo,1,3,A,,,,6,12,2,5,14,13,1,6,0,3,1,3,1,3,0,0,36.2,63.8,1,5,1,0,2,1,313,565,246,493,16,20,2,2,0.3,1.86,0.36,2.84,0.31,1.17,1,4,3,7,10,32,"49,60,66,90",espn
+34,2026-12-13,07:00,Nagoya Grampus,Mito Hollyhock,1,1,D,,,,21,17,5,4,7,9,12,5,3,0,9,5,1,3,0,0,72.3,27.7,11,4,0,1,4,4,687,263,614,188,36,16,10,5,1.53,1.68,0.34,0.78,1.65,0.94,2,2,15,9,43,25,"46,62",espn
+34,2026-12-13,07:00,Urawa Red Diamonds,Kawasaki Frontale,0,3,A,,,,19,11,8,5,9,12,9,5,,,,,1,1,1,0,67.7,32.3,2,1,0,0,2,8,567,275,472,200,,,,,,,,,,,,,,,,,"17,48,91",espn
+35,2026-12-16,11:00,Gamba Osaka,Kashiwa Reysol,1,0,H,,,,16,12,7,5,6,9,9,4,3,2,6,2,2,3,0,0,58.9,41.1,5,4,0,3,5,6,609,422,506,321,15,9,6,2,1.58,0.93,1.56,0.3,1.33,0.49,1,2,10,7,20,18,73,espn
+35,2026-12-16,11:00,Kashima Antlers,Machida Zelvia,1,0,H,,,,7,20,1,7,7,7,2,7,,,,,1,1,0,0,33.0,67.0,2,5,1,1,7,0,325,639,255,560,,,,,,,,,,,,,,,,,67,espn
+35,2026-12-19,05:00,JEF United Ichihara-Chiba,Cerezo Osaka,1,0,H,,,,8,20,2,6,14,10,4,5,3,2,1,3,2,3,0,0,34.5,65.5,3,7,1,3,6,1,325,618,242,513,10,25,2,6,0.37,1.78,0.64,2.08,0.4,1.43,1,2,3,12,8,38,52,espn
+35,2026-12-19,05:00,Kyoto Sanga,Fagiano Okayama,5,1,H,,,,15,14,8,7,14,9,4,2,4,0,0,2,0,1,0,0,59.7,40.3,3,5,4,1,6,3,565,368,453,280,19,24,4,7,2.83,0.88,4.27,0.8,2.22,0.4,3,0,10,8,31,18,"46,50,66,71,77,93",espn
+35,2026-12-19,06:00,Mito Hollyhock,FC Tokyo,0,0,D,,,,6,20,2,3,11,7,4,16,2,8,2,8,0,1,0,0,35.6,64.4,1,7,2,2,3,2,329,597,246,504,18,41,4,9,0.27,1.44,0.24,0.54,0.29,1.34,1,1,4,12,14,40,,espn
+35,2026-12-19,06:00,Nagoya Grampus,Sanfrecce Hiroshima,0,4,A,,,,13,12,2,6,6,13,2,6,0,3,2,3,0,0,0,0,62.5,37.5,2,2,1,0,2,2,705,418,619,341,19,11,4,2,0.8,2.4,0.13,3.6,0.95,1.14,0,3,6,9,25,26,"13,24,29,50",espn
+35,2026-12-19,06:30,Avispa Fukuoka,Shimizu S-Pulse,1,1,D,,,,15,13,2,4,12,8,7,5,5,0,2,5,1,2,0,0,41.6,58.4,6,3,0,0,3,1,322,453,225,351,14,20,5,7,1.39,0.87,0.33,0.89,0.64,0.98,1,3,7,9,16,19,"73,76",espn
+35,2026-12-19,06:30,V-Varen Nagasaki,Urawa Red Diamonds,1,1,D,,,,22,19,11,3,4,9,8,5,,,,,2,2,0,0,49.2,50.8,2,8,1,2,2,9,451,476,367,388,,,,,,,,,,,,,,,,,"45,66",espn
+35,2026-12-19,07:00,Kashima Antlers,Tokyo Verdy 1969,2,1,H,,,,19,8,9,2,6,14,10,4,7,1,3,3,0,2,0,0,60.3,39.7,2,1,2,2,2,7,540,356,456,269,30,19,10,2,1.84,0.56,2.46,0.08,1.34,0.62,5,0,13,5,31,17,"20,38,65",espn
+35,2026-12-19,07:00,Vissel Kobe,Yokohama F. Marinos,2,1,H,,,,9,17,2,4,13,16,3,2,3,0,0,2,3,1,0,0,38.9,61.1,1,4,6,3,2,0,324,500,229,407,12,27,4,7,0.51,1.52,0.36,1.71,0.7,0.99,2,2,5,11,18,26,"5,29,51",espn
+35,2026-12-19,08:00,Gamba Osaka,Machida Zelvia,1,0,H,,,,9,9,2,4,12,6,2,1,2,1,0,0,2,2,0,0,53.8,46.2,3,2,0,4,4,1,545,465,456,372,8,15,0,3,0.94,1.01,0.5,0.51,0.8,0.89,1,2,4,7,15,28,87,espn
+35,2026-12-19,08:00,Kawasaki Frontale,Kashiwa Reysol,4,0,H,,,,21,16,10,1,7,10,3,9,,,,,0,2,0,0,47.8,52.2,6,9,0,2,1,4,520,572,421,481,,,,,,,,,,,,,,,,,"46,54,59,95",espn

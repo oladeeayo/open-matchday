@@ -1,391 +1,391 @@
-gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-1,2026-03-07,00:00,Charleston Battery,Pittsburgh Riverhounds,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-07,01:30,Lexington,Louisville City FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,01:30,Sporting JAX,Hartford Athletic,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,02:30,San Antonio FC,Phoenix Rising FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,03:00,El Paso Locomotive FC,Colorado Springs Switchbacks FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,03:30,Birmingham Legion FC,Tampa Bay Rowdies,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,04:00,Monterey Bay,Oakland Roots,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,04:00,Orange County SC,Las Vegas Lights FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,04:00,Sacramento Republic FC,FC Tulsa,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-1,2026-03-08,20:30,Brooklyn FC,Indy Eleven,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-11,17:00,Birmingham Legion FC,Hartford Athletic,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-14,00:00,Lexington,Sacramento Republic FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-14,20:00,Loudoun United FC,Pittsburgh Riverhounds,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-14,21:00,Detroit City FC,Brooklyn FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-14,21:00,Louisville City FC,Miami FC,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-14,21:00,Rhode Island FC,Sporting JAX,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-14,22:00,Colorado Springs Switchbacks FC,Las Vegas Lights FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-15,01:00,FC Tulsa,San Antonio FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-15,03:00,Monterey Bay,El Paso Locomotive FC,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-15,03:00,Oakland Roots,New Mexico United,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-2,2026-03-15,03:00,Phoenix Rising FC,Orange County SC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-21,00:00,Brooklyn FC,Hartford Athletic,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-21,00:00,Charleston Battery,Birmingham Legion FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-21,00:00,Indy Eleven,Detroit City FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-21,00:30,Tampa Bay Rowdies,Pittsburgh Riverhounds,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-21,20:00,Loudoun United FC,Miami FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-21,21:00,Louisville City FC,Rhode Island FC,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-22,01:00,FC Tulsa,Las Vegas Lights FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-22,01:30,San Antonio FC,New Mexico United,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-22,03:00,Orange County SC,Colorado Springs Switchbacks FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-22,03:00,Phoenix Rising FC,Oakland Roots,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-3,2026-03-22,03:00,Sacramento Republic FC,Monterey Bay,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-25,00:00,Lexington,Brooklyn FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-25,00:30,Sporting JAX,Miami FC,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-28,00:00,Miami FC,Rhode Island FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-28,00:00,Pittsburgh Riverhounds,Sporting JAX,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-28,00:30,Brooklyn FC,Louisville City FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-28,00:30,Tampa Bay Rowdies,Loudoun United FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-28,20:00,New Mexico United,Colorado Springs Switchbacks FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-28,21:00,Detroit City FC,Charleston Battery,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-28,22:00,Hartford Athletic,Indy Eleven,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-29,01:00,FC Tulsa,Phoenix Rising FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-29,01:00,Oakland Roots,Orange County SC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-29,03:00,Sacramento Republic FC,El Paso Locomotive FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-29,03:30,Las Vegas Lights FC,Monterey Bay,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-4,2026-03-29,21:00,San Antonio FC,Lexington,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-04,00:00,Indy Eleven,Pittsburgh Riverhounds,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-04,00:30,Sporting JAX,Tampa Bay Rowdies,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-04,21:00,Louisville City FC,Charleston Battery,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-04,21:00,Miami FC,Hartford Athletic,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-04,21:00,Rhode Island FC,Detroit City FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-04,22:00,Colorado Springs Switchbacks FC,Lexington,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-04,22:00,Loudoun United FC,Birmingham Legion FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-05,02:00,El Paso Locomotive FC,Las Vegas Lights FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-05,03:00,Monterey Bay,San Antonio FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-05,03:00,Orange County SC,New Mexico United,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-5,2026-04-05,03:00,Sacramento Republic FC,Phoenix Rising FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-09,03:00,Orange County SC,San Antonio FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-10,23:30,Loudoun United FC,Louisville City FC,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-11,00:00,Brooklyn FC,Charleston Battery,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-11,00:00,Hartford Athletic,El Paso Locomotive FC,0,4,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-11,00:00,Indy Eleven,Monterey Bay,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-11,00:00,Lexington,Rhode Island FC,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-11,00:30,Tampa Bay Rowdies,Oakland Roots,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-11,21:00,Detroit City FC,Sporting JAX,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-12,01:00,FC Tulsa,Orange County SC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-12,01:30,San Antonio FC,Miami FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-12,03:00,Phoenix Rising FC,New Mexico United,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-12,03:30,Las Vegas Lights FC,Sacramento Republic FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-6,2026-04-12,22:00,Birmingham Legion FC,Pittsburgh Riverhounds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-18,00:00,Hartford Athletic,Loudoun United FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-18,00:00,Miami FC,Phoenix Rising FC,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-18,00:00,Pittsburgh Riverhounds,Detroit City FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-18,20:00,Charleston Battery,Tampa Bay Rowdies,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-18,22:00,Colorado Springs Switchbacks FC,Monterey Bay,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-18,22:00,Louisville City FC,Sporting JAX,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-19,02:00,El Paso Locomotive FC,San Antonio FC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-19,03:00,Oakland Roots,FC Tulsa,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-19,03:00,Orange County SC,Lexington,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-7,2026-04-19,22:00,Birmingham Legion FC,Indy Eleven,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-21,00:00,Brooklyn FC,Sacramento Republic FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-22,00:30,Rhode Island FC,Charleston Battery,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-8,2026-04-23,03:00,Oakland Roots,Las Vegas Lights FC,4,2,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-04-30,02:00,El Paso Locomotive FC,FC Tulsa,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-02,00:00,Charleston Battery,Sporting JAX,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-02,00:00,Miami FC,Brooklyn FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-02,00:00,Pittsburgh Riverhounds,Phoenix Rising FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-02,00:30,Rhode Island FC,Birmingham Legion FC,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-02,00:30,Tampa Bay Rowdies,Indy Eleven,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-02,22:00,Loudoun United FC,Oakland Roots,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-02,23:00,Detroit City FC,Louisville City FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-03,00:00,Monterey Bay,FC Tulsa,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-03,01:30,San Antonio FC,Colorado Springs Switchbacks FC,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-03,03:00,Sacramento Republic FC,Orange County SC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-9,2026-05-03,03:30,Las Vegas Lights FC,Lexington,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-07,02:00,New Mexico United,El Paso Locomotive FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-08,00:30,Lexington,Monterey Bay,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-08,01:00,Birmingham Legion FC,Miami FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-09,00:00,Brooklyn FC,Loudoun United FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-09,00:00,Hartford Athletic,Detroit City FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-09,00:00,Indy Eleven,Sporting JAX,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-09,00:00,Louisville City FC,Pittsburgh Riverhounds,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-09,00:30,Rhode Island FC,Tampa Bay Rowdies,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-09,02:00,Colorado Springs Switchbacks FC,Orange County SC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-10,02:00,New Mexico United,Las Vegas Lights FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-10,03:00,Oakland Roots,El Paso Locomotive FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-10,2026-05-10,03:00,Phoenix Rising FC,San Antonio FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-21,01:00,Detroit City FC,Miami FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-21,02:00,New Mexico United,Tampa Bay Rowdies,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-23,00:00,Indy Eleven,Lexington,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-23,00:00,Miami FC,Louisville City FC,4,3,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-23,00:30,Rhode Island FC,Brooklyn FC,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-23,00:30,Tampa Bay Rowdies,Phoenix Rising FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-23,01:30,FC Tulsa,Hartford Athletic,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-23,23:00,Loudoun United FC,Detroit City FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-24,01:30,San Antonio FC,Sacramento Republic FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-24,02:00,New Mexico United,Charleston Battery,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-24,03:00,Monterey Bay,Birmingham Legion FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-24,03:00,Orange County SC,Oakland Roots,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-11,2026-05-24,03:30,Las Vegas Lights FC,Colorado Springs Switchbacks FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-27,00:30,Sporting JAX,San Antonio FC,4,4,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-30,00:00,Hartford Athletic,New Mexico United,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-30,00:00,Indy Eleven,Rhode Island FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-30,00:00,Louisville City FC,Tampa Bay Rowdies,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-30,00:00,Pittsburgh Riverhounds,Miami FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-30,23:00,Charleston Battery,Detroit City FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-31,01:00,Oakland Roots,Colorado Springs Switchbacks FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-31,02:00,El Paso Locomotive FC,Lexington,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-31,03:00,Monterey Bay,Loudoun United FC,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-31,03:30,Las Vegas Lights FC,FC Tulsa,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-31,03:30,Phoenix Rising FC,Sacramento Republic FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-12,2026-05-31,19:00,Sporting JAX,Brooklyn FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-13,2026-06-04,01:00,Birmingham Legion FC,Louisville City FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-11,01:45,Tampa Bay Rowdies,Charleston Battery,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-11,01:51,Detroit City FC,El Paso Locomotive FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-11,03:00,Monterey Bay,Sporting JAX,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-11,03:30,Phoenix Rising FC,Louisville City FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-13,00:00,Lexington,San Antonio FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-13,00:00,Pittsburgh Riverhounds,Indy Eleven,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-13,00:30,Charleston Battery,FC Tulsa,5,1,H,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-13,00:30,Tampa Bay Rowdies,Hartford Athletic,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-13,23:00,Loudoun United FC,Rhode Island FC,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-14,01:00,Birmingham Legion FC,Las Vegas Lights FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-14,01:00,Louisville City FC,Brooklyn FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-14,02:00,Colorado Springs Switchbacks FC,Sacramento Republic FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-14,02:00,El Paso Locomotive FC,Phoenix Rising FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-14,02:10,Sporting JAX,Detroit City FC,2,6,A,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-14,02:30,New Mexico United,Orange County SC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-14,2026-06-14,03:00,Oakland Roots,Miami FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-17,20:00,Oakland Roots,Birmingham Legion FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-18,01:30,FC Tulsa,Monterey Bay,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-20,00:00,Brooklyn FC,Tampa Bay Rowdies,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-20,00:00,Hartford Athletic,Pittsburgh Riverhounds,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-21,01:00,Birmingham Legion FC,Loudoun United FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-21,01:30,FC Tulsa,Colorado Springs Switchbacks FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-21,02:30,Sporting JAX,Charleston Battery,2,5,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-21,03:00,Monterey Bay,El Paso Locomotive FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-21,03:30,Las Vegas Lights FC,Orange County SC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-21,03:30,Phoenix Rising FC,Oakland Roots,3,4,A,,,,,,,,,,,,,,,,,,,,,espn
-15,2026-06-21,04:00,Sacramento Republic FC,New Mexico United,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-06-24,00:00,Charleston Battery,Loudoun United FC,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-06-24,00:33,Miami FC,Orange County SC,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-16,2026-06-25,01:00,Colorado Springs Switchbacks FC,San Antonio FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-03,00:30,Loudoun United FC,Sporting JAX,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-03,01:00,Birmingham Legion FC,Detroit City FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-04,00:30,Rhode Island FC,Orange County SC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-04,21:00,Indy Eleven,Charleston Battery,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-04,23:00,Tampa Bay Rowdies,Lexington,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-05,00:00,Miami FC,Birmingham Legion FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-05,01:00,Louisville City FC,Hartford Athletic,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-05,01:06,Pittsburgh Riverhounds,Brooklyn FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-05,02:00,Colorado Springs Switchbacks FC,Phoenix Rising FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-05,02:00,San Antonio FC,Monterey Bay,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-05,02:30,New Mexico United,Oakland Roots,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-17,2026-07-05,03:30,Las Vegas Lights FC,El Paso Locomotive FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-07-08,00:00,Hartford Athletic,Orange County SC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-18,2026-07-09,03:30,Sacramento Republic FC,Rhode Island FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-15,00:00,Lexington,New Mexico United,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-15,00:00,Miami FC,Indy Eleven,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-15,00:30,Sporting JAX,Pittsburgh Riverhounds,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-18,00:00,Detroit City FC,Indy Eleven,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-18,00:00,Loudoun United FC,Tampa Bay Rowdies,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-18,00:00,Sporting JAX,Brooklyn FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-18,00:30,Charleston Battery,Sacramento Republic FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-18,00:30,Rhode Island FC,Hartford Athletic,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-18,17:00,Pittsburgh Riverhounds,Louisville City FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-19,01:30,FC Tulsa,El Paso Locomotive FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-19,02:00,San Antonio FC,Las Vegas Lights FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-19,2026-07-19,03:30,Phoenix Rising FC,Monterey Bay,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-22,00:00,Lexington,Oakland Roots,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-23,02:50,Colorado Springs Switchbacks FC,Miami FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-25,00:00,Brooklyn FC,San Antonio FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-25,00:00,Detroit City FC,Las Vegas Lights FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-25,00:00,Indy Eleven,Loudoun United FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-25,00:00,Miami FC,Tampa Bay Rowdies,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-25,00:00,Pittsburgh Riverhounds,Rhode Island FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-26,01:30,FC Tulsa,Lexington,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-26,02:00,Colorado Springs Switchbacks FC,Charleston Battery,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-26,02:00,El Paso Locomotive FC,Sporting JAX,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-26,03:00,Monterey Bay,Orange County SC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-26,03:00,Oakland Roots,Sacramento Republic FC,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-20,2026-07-26,03:30,Phoenix Rising FC,Hartford Athletic,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-29,00:00,Pittsburgh Riverhounds,FC Tulsa,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-07-29,00:30,Louisville City FC,Birmingham Legion FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-01,00:00,Lexington,Monterey Bay,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-01,00:00,Loudoun United FC,Hartford Athletic,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-01,00:30,Charleston Battery,Brooklyn FC,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-01,02:00,San Antonio FC,Indy Eleven,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,00:00,Birmingham Legion FC,Rhode Island FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,01:00,Tampa Bay Rowdies,Louisville City FC,5,4,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,01:06,Miami FC,Detroit City FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,02:30,New Mexico United,Colorado Springs Switchbacks FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,03:00,Oakland Roots,Pittsburgh Riverhounds,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,03:00,Orange County SC,El Paso Locomotive FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,03:30,Las Vegas Lights FC,Phoenix Rising FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-21,2026-08-02,04:00,Sacramento Republic FC,Sporting JAX,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-06,01:30,FC Tulsa,Sacramento Republic FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-06,02:00,El Paso Locomotive FC,Monterey Bay,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-06,03:30,Las Vegas Lights FC,Oakland Roots,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-08,00:00,Lexington,Phoenix Rising FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-08,00:00,Loudoun United FC,Charleston Battery,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-08,00:00,Miami FC,Las Vegas Lights FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-08,00:00,Pittsburgh Riverhounds,Sacramento Republic FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-08,00:30,Rhode Island FC,Colorado Springs Switchbacks FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-09,01:00,Louisville City FC,San Antonio FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-09,01:30,FC Tulsa,Detroit City FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-09,02:00,El Paso Locomotive FC,Oakland Roots,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-09,03:00,Monterey Bay,New Mexico United,2,5,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-09,03:00,Orange County SC,Tampa Bay Rowdies,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-22,2026-08-09,22:00,Indy Eleven,Hartford Athletic,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-15,00:00,Detroit City FC,Loudoun United FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-15,00:00,Hartford Athletic,Miami FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-15,00:00,Pittsburgh Riverhounds,Charleston Battery,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-15,00:00,Sporting JAX,Indy Eleven,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-15,00:30,Tampa Bay Rowdies,Rhode Island FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-16,02:00,Colorado Springs Switchbacks FC,Birmingham Legion FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-16,02:00,San Antonio FC,El Paso Locomotive FC,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-16,02:30,New Mexico United,FC Tulsa,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-16,03:00,Oakland Roots,Monterey Bay,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-16,03:00,Orange County SC,Louisville City FC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-16,03:30,Las Vegas Lights FC,Brooklyn FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-23,2026-08-16,04:00,Sacramento Republic FC,Lexington,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-20,03:00,Phoenix Rising FC,Colorado Springs Switchbacks FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-22,00:00,Brooklyn FC,Pittsburgh Riverhounds,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-22,00:00,Detroit City FC,Tampa Bay Rowdies,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-22,00:00,Indy Eleven,Louisville City FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-22,00:00,Lexington,Las Vegas Lights FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-22,00:30,Rhode Island FC,Monterey Bay,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-22,23:30,Loudoun United FC,New Mexico United,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-23,01:00,Birmingham Legion FC,Sporting JAX,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-23,02:00,Colorado Springs Switchbacks FC,El Paso Locomotive FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-23,02:00,San Antonio FC,Oakland Roots,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-23,03:00,Orange County SC,FC Tulsa,1,5,A,,,,,,,,,,,,,,,,,,,,,espn
-24,2026-08-23,04:00,Sacramento Republic FC,Phoenix Rising FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-24,00:00,Charleston Battery,Miami FC,5,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-27,02:00,El Paso Locomotive FC,Pittsburgh Riverhounds,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-27,02:30,New Mexico United,Lexington,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-29,00:00,Brooklyn FC,Sporting JAX,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-29,00:00,Hartford Athletic,Birmingham Legion FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-29,00:00,Lexington,Colorado Springs Switchbacks FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-29,22:00,Pittsburgh Riverhounds,Tampa Bay Rowdies,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,01:00,Louisville City FC,Detroit City FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,01:00,Oakland Roots,Orange County SC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,01:30,FC Tulsa,Rhode Island FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,02:00,El Paso Locomotive FC,Loudoun United FC,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,02:30,New Mexico United,San Antonio FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,03:00,Monterey Bay,Sacramento Republic FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,03:30,Las Vegas Lights FC,Charleston Battery,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-25,2026-08-30,03:30,Phoenix Rising FC,Indy Eleven,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-02,00:00,Charleston Battery,Hartford Athletic,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-04,00:00,Loudoun United FC,Colorado Springs Switchbacks FC,4,5,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-05,00:00,Detroit City FC,Hartford Athletic,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-05,00:00,Indy Eleven,Birmingham Legion FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-05,00:00,Sporting JAX,Lexington,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-05,00:30,Rhode Island FC,Louisville City FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-05,00:30,Tampa Bay Rowdies,Brooklyn FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-06,01:30,San Antonio FC,FC Tulsa,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-06,02:00,Orange County SC,Sacramento Republic FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-06,03:00,Monterey Bay,Phoenix Rising FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-06,03:30,Las Vegas Lights FC,New Mexico United,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-26,2026-09-06,15:45,Miami FC,Pittsburgh Riverhounds,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,00:00,Birmingham Legion FC,Charleston Battery,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,00:00,Brooklyn FC,Miami FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,00:00,Hartford Athletic,Tampa Bay Rowdies,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,00:00,Louisville City FC,El Paso Locomotive FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,00:00,Pittsburgh Riverhounds,Loudoun United FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,00:00,Sporting JAX,Rhode Island FC,0,3,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,02:30,New Mexico United,Indy Eleven,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-12,03:00,Colorado Springs Switchbacks FC,San Antonio FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-13,03:00,Oakland Roots,Lexington,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-13,03:00,Orange County SC,Las Vegas Lights FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-13,03:00,Phoenix Rising FC,FC Tulsa,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-27,2026-09-13,03:00,Sacramento Republic FC,Detroit City FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-15,00:00,Indy Eleven,Brooklyn FC,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-16,23:00,Hartford Athletic,Sporting JAX,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-17,01:30,Birmingham Legion FC,New Mexico United,4,4,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-19,00:00,Brooklyn FC,FC Tulsa,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-19,00:00,Charleston Battery,Monterey Bay,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-19,00:00,Detroit City FC,Pittsburgh Riverhounds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-19,00:00,Lexington,Orange County SC,6,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-19,00:00,Louisville City FC,Loudoun United FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-19,00:30,Rhode Island FC,Miami FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-19,00:30,Tampa Bay Rowdies,Birmingham Legion FC,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-20,00:00,Sacramento Republic FC,San Antonio FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-20,02:00,Colorado Springs Switchbacks FC,New Mexico United,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-20,03:00,Phoenix Rising FC,El Paso Locomotive FC,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-20,03:30,Las Vegas Lights FC,Hartford Athletic,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-28,2026-09-20,22:00,Indy Eleven,Oakland Roots,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-23,17:00,Birmingham Legion FC,Brooklyn FC,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-25,00:00,Hartford Athletic,Louisville City FC,2,2,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-25,00:30,Sporting JAX,Loudoun United FC,1,4,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-26,00:00,Charleston Battery,Rhode Island FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-26,00:00,Detroit City FC,Colorado Springs Switchbacks FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-26,00:00,Indy Eleven,Miami FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-26,02:00,El Paso Locomotive FC,FC Tulsa,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-27,01:30,San Antonio FC,Tampa Bay Rowdies,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-27,02:00,New Mexico United,Sacramento Republic FC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-27,03:00,Monterey Bay,Lexington,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-27,03:00,Oakland Roots,Phoenix Rising FC,3,0,H,,,,,,,,,,,,,,,,,,,,,espn
-29,2026-09-27,03:00,Orange County SC,Pittsburgh Riverhounds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-30,00:00,Brooklyn FC,Detroit City FC,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-30,00:00,Miami FC,Sporting JAX,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-09-30,00:30,Rhode Island FC,Indy Eleven,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-01,01:00,FC Tulsa,New Mexico United,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-01,03:00,Sacramento Republic FC,Las Vegas Lights FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-03,00:00,Brooklyn FC,Rhode Island FC,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-03,00:00,Detroit City FC,Birmingham Legion FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-03,00:00,Lexington,El Paso Locomotive FC,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-03,00:30,Tampa Bay Rowdies,Miami FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-03,23:00,Loudoun United FC,Indy Eleven,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-04,01:00,FC Tulsa,Sacramento Republic FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-04,02:00,Colorado Springs Switchbacks FC,Oakland Roots,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-04,03:00,Orange County SC,Monterey Bay,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-04,03:30,Las Vegas Lights FC,San Antonio FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-30,2026-10-04,23:00,New Mexico United,Phoenix Rising FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-09,00:30,Lexington,FC Tulsa,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-10,00:00,Detroit City FC,Rhode Island FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-10,00:00,Indy Eleven,Tampa Bay Rowdies,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-10,00:00,Miami FC,Loudoun United FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-10,00:00,Pittsburgh Riverhounds,Hartford Athletic,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-10,23:00,Charleston Battery,Louisville City FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-11,02:00,El Paso Locomotive FC,Orange County SC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-11,02:00,New Mexico United,Monterey Bay,3,1,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-11,03:00,Oakland Roots,San Antonio FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-11,03:00,Phoenix Rising FC,Las Vegas Lights FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-31,2026-10-11,03:00,Sacramento Republic FC,Colorado Springs Switchbacks FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-14,00:00,Hartford Athletic,Charleston Battery,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-14,00:00,Sporting JAX,Birmingham Legion FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-14,00:30,Rhode Island FC,Loudoun United FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-17,00:00,Hartford Athletic,Brooklyn FC,2,3,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-17,00:00,Louisville City FC,Indy Eleven,4,1,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-17,00:00,Miami FC,Charleston Battery,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-17,00:30,Rhode Island FC,Pittsburgh Riverhounds,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-17,00:30,Tampa Bay Rowdies,Detroit City FC,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-18,01:00,FC Tulsa,Oakland Roots,2,4,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-18,01:30,San Antonio FC,New Mexico United,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-18,02:00,El Paso Locomotive FC,Sacramento Republic FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-18,03:00,Monterey Bay,Colorado Springs Switchbacks FC,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-18,03:00,Orange County SC,Phoenix Rising FC,1,3,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-18,03:30,Las Vegas Lights FC,Lexington,3,5,A,,,,,,,,,,,,,,,,,,,,,espn
-32,2026-10-18,22:00,Birmingham Legion FC,Loudoun United FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-21,00:30,Sporting JAX,Louisville City FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-21,23:30,Brooklyn FC,Birmingham Legion FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-24,00:00,Hartford Athletic,Rhode Island FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-24,00:00,Louisville City FC,Detroit City FC,0,0,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-24,00:00,Pittsburgh Riverhounds,Birmingham Legion FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-24,00:30,Tampa Bay Rowdies,Sporting JAX,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-24,22:00,Loudoun United FC,Brooklyn FC,4,3,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-24,23:00,Charleston Battery,Indy Eleven,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-25,01:30,San Antonio FC,Orange County SC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-25,02:00,Colorado Springs Switchbacks FC,FC Tulsa,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-25,02:00,El Paso Locomotive FC,New Mexico United,0,1,A,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-25,03:00,Monterey Bay,Las Vegas Lights FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-25,03:00,Phoenix Rising FC,Lexington,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-33,2026-10-25,03:00,Sacramento Republic FC,Oakland Roots,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-30,00:00,Charleston Battery,Rhode Island FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-30,00:30,Tampa Bay Rowdies,Miami FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-30,23:30,Louisville City FC,Pittsburgh Riverhounds,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-31,01:00,Detroit City FC,Hartford Athletic,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-10-31,02:00,El Paso Locomotive FC,San Antonio FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-34,2026-11-01,20:00,Lexington,Colorado Springs Switchbacks FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-11-02,02:32,New Mexico United,Phoenix Rising FC,2,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-11-02,03:00,Sacramento Republic FC,FC Tulsa,1,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-11-08,01:00,Louisville City FC,Miami FC,3,2,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-11-08,01:30,Charleston Battery,Hartford Athletic,3,3,D,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-11-08,03:30,New Mexico United,Colorado Springs Switchbacks FC,4,0,H,,,,,,,,,,,,,,,,,,,,,espn
-35,2026-11-08,04:00,Sacramento Republic FC,El Paso Locomotive FC,2,1,H,,,,,,,,,,,,,,,,,,,,,espn
-36,2026-11-14,00:00,Charleston Battery,Louisville City FC,0,2,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-17,03:00,New Mexico United,Sacramento Republic FC,1,2,A,,,,,,,,,,,,,,,,,,,,,espn
-37,2026-11-21,18:00,Sacramento Republic FC,Louisville City FC,1,1,D,,,,,,,,,,,,,,,,,,,,,espn
+gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
+1,2026-03-07,00:00,Charleston Battery,Pittsburgh Riverhounds,2,1,H,,,,10,5,7,2,14,4,8,1,,,,,2,0,0,0,49.5,50.5,1,1,0,0,3,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,52,62",espn
+1,2026-03-07,01:30,Lexington,Louisville City FC,1,2,A,,,,11,15,2,4,13,11,1,7,,,,,1,1,0,0,47.1,52.9,2,6,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,52,85",espn
+1,2026-03-08,01:30,Sporting JAX,Hartford Athletic,0,3,A,,,,13,14,2,8,10,7,9,2,,,,,2,1,0,0,68.2,31.8,6,0,0,0,5,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"44,79,90",espn
+1,2026-03-08,02:30,San Antonio FC,Phoenix Rising FC,2,1,H,,,,9,9,2,4,20,22,1,5,,,,,3,4,0,0,55.1,44.9,0,2,0,0,2,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,49,54",espn
+1,2026-03-08,03:00,El Paso Locomotive FC,Colorado Springs Switchbacks FC,2,2,D,,,,16,10,7,2,16,12,3,3,,,,,6,1,0,0,53.2,46.8,3,3,0,0,0,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"5,21,50,67",espn
+1,2026-03-08,03:30,Birmingham Legion FC,Tampa Bay Rowdies,0,1,A,,,,8,14,2,2,8,18,4,2,,,,,1,6,0,0,50.7,49.3,1,4,0,0,1,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,57,espn
+1,2026-03-08,04:00,Monterey Bay,Oakland Roots,0,1,A,,,,11,9,4,3,16,10,1,3,,,,,4,1,0,0,39.2,60.8,4,4,0,0,2,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,85,espn
+1,2026-03-08,04:00,Orange County SC,Las Vegas Lights FC,1,1,D,,,,5,6,1,3,15,14,2,4,,,,,0,1,0,0,43.2,56.8,0,0,0,0,2,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,84",espn
+1,2026-03-08,04:00,Sacramento Republic FC,FC Tulsa,2,0,H,,,,9,12,2,3,22,13,2,0,,,,,3,1,0,0,52.1,47.9,1,3,0,0,3,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"68,83",espn
+1,2026-03-08,20:30,Brooklyn FC,Indy Eleven,1,0,H,,,,13,17,5,4,16,13,5,5,,,,,4,2,0,0,56.9,43.1,5,2,0,0,4,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,26,espn
+2,2026-03-11,17:00,Birmingham Legion FC,Hartford Athletic,0,0,D,,,,16,7,2,2,8,22,5,5,,,,,1,5,1,0,52.7,47.3,7,1,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+2,2026-03-14,00:00,Lexington,Sacramento Republic FC,0,0,D,,,,9,7,1,2,8,13,2,2,,,,,1,1,0,0,49.6,50.4,3,0,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+2,2026-03-14,20:00,Loudoun United FC,Pittsburgh Riverhounds,2,3,A,,,,6,14,2,8,19,7,1,5,,,,,2,2,0,0,35.6,64.4,4,3,0,0,5,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,26,48,69,70",espn
+2,2026-03-14,21:00,Detroit City FC,Brooklyn FC,3,0,H,,,,15,7,5,2,17,14,6,1,,,,,1,2,0,0,41.2,58.8,0,3,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,32,85",espn
+2,2026-03-14,21:00,Louisville City FC,Miami FC,4,1,H,,,,25,6,8,2,9,9,12,0,,,,,1,0,0,0,52.5,47.5,10,1,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"8,28,30,44,68",espn
+2,2026-03-14,21:00,Rhode Island FC,Sporting JAX,1,1,D,,,,23,6,6,5,21,21,4,0,,,,,1,1,0,1,57.5,42.5,5,0,0,0,4,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"79,84",espn
+2,2026-03-14,22:00,Colorado Springs Switchbacks FC,Las Vegas Lights FC,3,2,H,,,,21,9,8,2,7,10,7,4,,,,,0,0,0,0,63.2,36.8,4,1,0,0,0,6,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"60,70,75,79,85",espn
+2,2026-03-15,01:00,FC Tulsa,San Antonio FC,0,0,D,,,,13,9,3,1,14,21,8,4,,,,,3,2,0,0,51.3,48.7,4,4,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+2,2026-03-15,03:00,Monterey Bay,El Paso Locomotive FC,0,3,A,,,,12,13,0,5,22,17,8,3,,,,,3,2,1,0,45.7,54.3,2,5,0,0,2,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,51,53",espn
+2,2026-03-15,03:00,Oakland Roots,New Mexico United,2,1,H,,,,10,16,5,6,7,10,0,9,,,,,3,1,0,0,35.8,64.2,2,4,0,0,5,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,80,82",espn
+2,2026-03-15,03:00,Phoenix Rising FC,Orange County SC,1,1,D,,,,12,9,3,4,10,24,2,3,,,,,3,2,1,1,44.1,55.9,3,1,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"38,93",espn
+3,2026-03-21,00:00,Brooklyn FC,Hartford Athletic,1,2,A,,,,26,10,11,2,11,16,11,4,,,,,3,1,0,0,69.7,30.3,7,3,0,0,0,10,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,40,62",espn
+3,2026-03-21,00:00,Charleston Battery,Birmingham Legion FC,3,2,H,,,,28,12,10,5,19,6,8,4,,,,,1,2,0,0,56.7,43.3,14,1,0,0,3,7,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,27,58,80,93",espn
+3,2026-03-21,00:00,Indy Eleven,Detroit City FC,2,1,H,,,,18,22,7,6,15,8,5,11,,,,,1,0,0,0,28.8,71.2,5,7,0,0,4,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"43,56,62",espn
+3,2026-03-21,00:30,Tampa Bay Rowdies,Pittsburgh Riverhounds,3,0,H,,,,17,2,7,0,15,6,4,3,,,,,3,2,0,0,44.1,55.9,5,0,0,0,0,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"47,77,94",espn
+3,2026-03-21,20:00,Loudoun United FC,Miami FC,0,0,D,,,,14,18,3,11,15,16,5,5,,,,,5,2,0,0,56.7,43.3,8,3,0,0,10,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+3,2026-03-21,21:00,Louisville City FC,Rhode Island FC,4,2,H,,,,15,10,6,8,10,11,10,2,,,,,2,4,0,1,56.5,43.5,4,1,0,0,6,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"21,23,48,56,76,92",espn
+3,2026-03-22,01:00,FC Tulsa,Las Vegas Lights FC,3,2,H,,,,12,10,5,3,10,15,4,6,,,,,2,2,0,0,35.0,65.0,2,4,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,41,61,66,82",espn
+3,2026-03-22,01:30,San Antonio FC,New Mexico United,1,0,H,,,,20,10,9,4,16,16,9,1,,,,,6,3,0,0,52.8,47.2,2,1,0,0,4,8,0,0,0,0,0,0,0,0,,,,,,,,,,,,,74,espn
+3,2026-03-22,03:00,Orange County SC,Colorado Springs Switchbacks FC,1,0,H,,,,5,11,2,2,13,16,4,7,,,,,1,0,0,0,52.1,47.9,2,4,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,88,espn
+3,2026-03-22,03:00,Phoenix Rising FC,Oakland Roots,2,2,D,,,,12,16,6,5,15,14,5,4,,,,,5,3,0,0,47.0,53.0,3,4,0,0,2,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"42,47,85,96",espn
+3,2026-03-22,03:00,Sacramento Republic FC,Monterey Bay,1,1,D,,,,9,12,4,2,10,16,7,0,,,,,3,0,0,0,58.3,41.7,3,6,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"62,84",espn
+4,2026-03-25,00:00,Lexington,Brooklyn FC,3,0,H,,,,21,10,9,3,11,21,4,2,,,,,4,4,0,0,60.0,40.0,6,5,0,0,3,6,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"74,84,91",espn
+4,2026-03-25,00:30,Sporting JAX,Miami FC,2,4,A,,,,15,12,6,7,17,13,8,4,,,,,2,3,0,0,50.5,49.5,3,1,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,12,23,53,58,84",espn
+4,2026-03-28,00:00,Miami FC,Rhode Island FC,2,1,H,,,,9,20,5,7,19,16,0,6,,,,,3,1,0,1,40.6,59.4,2,5,0,0,6,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,50,65",espn
+4,2026-03-28,00:00,Pittsburgh Riverhounds,Sporting JAX,3,2,H,,,,9,10,4,5,12,14,4,4,,,,,1,2,0,0,40.0,60.0,0,4,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"7,27,50,58,62",espn
+4,2026-03-28,00:30,Brooklyn FC,Louisville City FC,0,1,A,,,,7,13,2,5,8,16,4,9,,,,,2,5,0,0,53.9,46.1,1,5,0,0,5,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,60,espn
+4,2026-03-28,00:30,Tampa Bay Rowdies,Loudoun United FC,3,1,H,,,,21,6,10,1,14,11,8,3,,,,,3,2,0,0,54.0,46.0,3,1,0,0,0,6,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"7,48,52,80",espn
+4,2026-03-28,20:00,New Mexico United,Colorado Springs Switchbacks FC,3,2,H,,,,17,14,6,3,13,15,7,5,,,,,5,2,0,0,50.8,49.2,4,6,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"57,64,75,94,96",espn
+4,2026-03-28,21:00,Detroit City FC,Charleston Battery,1,0,H,,,,13,4,4,2,16,12,8,6,,,,,1,2,0,0,45.2,54.8,1,1,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,75,espn
+4,2026-03-28,22:00,Hartford Athletic,Indy Eleven,2,2,D,,,,10,10,3,4,8,15,5,2,,,,,2,2,0,0,64.3,35.7,1,4,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"33,48,72,88",espn
+4,2026-03-29,01:00,FC Tulsa,Phoenix Rising FC,1,1,D,,,,10,9,2,3,20,24,4,5,,,,,4,4,0,0,56.0,44.0,5,3,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"50,74",espn
+4,2026-03-29,01:00,Oakland Roots,Orange County SC,0,1,A,,,,13,10,5,4,19,17,6,2,,,,,1,2,1,0,59.9,40.1,5,4,0,0,2,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,47,espn
+4,2026-03-29,03:00,Sacramento Republic FC,El Paso Locomotive FC,1,2,A,,,,15,8,6,3,15,13,5,6,,,,,2,1,0,1,61.1,38.9,3,2,0,0,1,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,37,92",espn
+4,2026-03-29,03:30,Las Vegas Lights FC,Monterey Bay,1,0,H,,,,16,6,7,2,14,19,3,5,,,,,1,4,0,0,52.3,47.7,0,2,0,0,2,6,0,0,0,0,0,0,0,0,,,,,,,,,,,,,49,espn
+4,2026-03-29,21:00,San Antonio FC,Lexington,2,0,H,,,,11,12,3,3,14,12,3,9,,,,,1,1,0,0,48.2,51.8,2,1,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,75",espn
+5,2026-04-04,00:00,Indy Eleven,Pittsburgh Riverhounds,1,1,D,,,,11,14,4,8,18,13,2,6,,,,,2,1,0,0,34.1,65.9,2,3,0,0,7,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"19,90",espn
+5,2026-04-04,00:30,Sporting JAX,Tampa Bay Rowdies,0,1,A,,,,8,17,1,3,9,12,0,7,,,,,2,0,0,0,29.9,70.1,2,3,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,95,espn
+5,2026-04-04,21:00,Louisville City FC,Charleston Battery,0,2,A,,,,10,4,3,3,12,18,11,1,,,,,0,4,0,0,59.6,40.4,1,0,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,65",espn
+5,2026-04-04,21:00,Miami FC,Hartford Athletic,0,0,D,,,,9,12,4,1,19,8,3,9,,,,,5,0,0,0,54.4,45.6,2,6,0,0,1,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+5,2026-04-04,21:00,Rhode Island FC,Detroit City FC,0,0,D,,,,14,4,2,1,15,13,3,2,,,,,1,2,0,0,52.7,47.3,5,1,0,0,1,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+5,2026-04-04,22:00,Colorado Springs Switchbacks FC,Lexington,1,1,D,,,,14,8,2,3,10,16,9,4,,,,,3,1,0,0,54.6,45.4,4,1,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"11,79",espn
+5,2026-04-04,22:00,Loudoun United FC,Birmingham Legion FC,2,2,D,,,,9,9,4,3,17,14,4,4,,,,,5,3,0,0,50.2,49.8,1,3,0,0,1,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"16,31,54,79",espn
+5,2026-04-05,02:00,El Paso Locomotive FC,Las Vegas Lights FC,3,2,H,,,,9,8,5,4,15,15,1,8,,,,,1,1,0,0,42.5,57.5,3,1,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"7,23,34,48,60",espn
+5,2026-04-05,03:00,Monterey Bay,San Antonio FC,0,0,D,,,,9,9,3,0,19,12,8,3,,,,,2,2,0,0,35.2,64.8,2,5,0,0,0,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+5,2026-04-05,03:00,Orange County SC,New Mexico United,0,1,A,,,,15,6,1,1,11,17,6,4,,,,,2,2,0,0,59.5,40.5,4,1,0,0,0,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,32,espn
+5,2026-04-05,03:00,Sacramento Republic FC,Phoenix Rising FC,2,0,H,,,,11,13,4,3,22,16,3,9,,,,,6,3,0,0,38.4,61.6,3,3,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"10,24",espn
+6,2026-04-09,03:00,Orange County SC,San Antonio FC,2,0,H,,,,13,13,6,4,15,14,3,6,,,,,2,5,0,0,35.9,64.1,3,1,0,0,4,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"11,34",espn
+6,2026-04-10,23:30,Loudoun United FC,Louisville City FC,3,3,D,,,,14,16,5,4,8,12,4,8,,,,,0,3,0,0,47.4,52.6,3,6,0,0,1,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"8,20,26,45,61,72",espn
+6,2026-04-11,00:00,Brooklyn FC,Charleston Battery,3,0,H,,,,11,13,7,4,11,13,8,10,,,,,4,1,0,0,28.7,71.3,2,6,0,0,4,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"8,31,60",espn
+6,2026-04-11,00:00,Hartford Athletic,El Paso Locomotive FC,0,4,A,,,,11,11,5,7,18,13,1,5,,,,,1,3,0,0,42.4,57.6,1,3,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,24,32,64",espn
+6,2026-04-11,00:00,Indy Eleven,Monterey Bay,3,1,H,,,,12,9,8,2,20,16,4,4,,,,,3,3,0,0,37.3,62.7,1,3,0,0,1,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"14,51,55,68",espn
+6,2026-04-11,00:00,Lexington,Rhode Island FC,1,3,A,,,,14,13,5,8,13,11,9,2,,,,,2,0,0,0,66.5,33.5,6,2,0,0,5,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,27,68,85",espn
+6,2026-04-11,00:30,Tampa Bay Rowdies,Oakland Roots,2,2,D,,,,13,8,6,2,10,8,7,1,,,,,1,0,0,0,50.1,49.9,4,1,0,0,1,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,12,47,49",espn
+6,2026-04-11,21:00,Detroit City FC,Sporting JAX,1,0,H,,,,17,6,6,0,15,23,3,3,,,,,1,3,0,0,62.8,37.2,3,4,0,0,0,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,6,espn
+6,2026-04-12,01:00,FC Tulsa,Orange County SC,0,1,A,,,,13,7,3,3,18,10,4,3,,,,,4,1,0,0,67.9,32.1,1,1,0,0,2,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,55,espn
+6,2026-04-12,01:30,San Antonio FC,Miami FC,0,0,D,,,,18,11,3,3,13,11,1,5,,,,,4,3,0,1,65.0,35.0,6,6,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+6,2026-04-12,03:00,Phoenix Rising FC,New Mexico United,3,0,H,,,,11,7,9,1,18,18,1,5,,,,,2,4,0,0,45.2,54.8,1,3,0,0,1,6,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"13,75,82",espn
+6,2026-04-12,03:30,Las Vegas Lights FC,Sacramento Republic FC,1,1,D,,,,9,9,3,2,12,14,4,5,,,,,2,4,0,0,50.1,49.9,3,5,0,0,1,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,30",espn
+6,2026-04-12,22:00,Birmingham Legion FC,Pittsburgh Riverhounds,1,0,H,,,,10,10,2,1,9,14,1,6,,,,,2,0,0,0,51.0,49.0,4,3,0,0,1,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,25,espn
+7,2026-04-18,00:00,Hartford Athletic,Loudoun United FC,0,0,D,,,,11,10,4,2,11,9,6,3,,,,,3,2,0,0,52.3,47.7,2,0,0,0,2,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+7,2026-04-18,00:00,Miami FC,Phoenix Rising FC,0,3,A,,,,16,9,3,4,20,21,5,4,,,,,2,4,0,0,49.7,50.3,2,2,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"8,58,92",espn
+7,2026-04-18,00:00,Pittsburgh Riverhounds,Detroit City FC,2,1,H,,,,11,19,3,4,13,10,4,9,,,,,4,1,0,0,31.4,68.6,2,10,0,0,3,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,83,92",espn
+7,2026-04-18,20:00,Charleston Battery,Tampa Bay Rowdies,1,1,D,,,,12,11,4,3,12,11,6,5,,,,,2,4,0,0,56.7,43.3,2,3,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"80,82",espn
+7,2026-04-18,22:00,Colorado Springs Switchbacks FC,Monterey Bay,4,1,H,,,,19,4,9,1,19,20,5,1,,,,,2,5,0,0,55.3,44.7,4,2,0,0,0,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,46,57,70,73",espn
+7,2026-04-18,22:00,Louisville City FC,Sporting JAX,1,0,H,,,,23,1,7,0,9,13,8,2,,,,,0,4,0,0,65.3,34.7,10,0,0,0,0,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,96,espn
+7,2026-04-19,02:00,El Paso Locomotive FC,San Antonio FC,2,3,A,,,,19,13,8,5,14,5,8,5,,,,,2,1,0,0,63.6,36.4,4,3,0,0,2,6,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"16,42,47,55,90",espn
+7,2026-04-19,03:00,Oakland Roots,FC Tulsa,1,1,D,,,,7,20,4,8,8,15,1,4,,,,,2,3,1,0,45.1,54.9,0,3,0,0,7,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"4,70",espn
+7,2026-04-19,03:00,Orange County SC,Lexington,0,0,D,,,,12,7,3,2,10,16,5,6,,,,,2,2,0,0,50.2,49.8,3,2,0,0,2,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+7,2026-04-19,22:00,Birmingham Legion FC,Indy Eleven,2,2,D,,,,17,8,4,4,14,12,9,2,,,,,3,0,0,0,70.6,29.4,5,0,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"39,68,81,89",espn
+8,2026-04-21,00:00,Brooklyn FC,Sacramento Republic FC,1,1,D,,,,8,11,4,3,18,13,4,5,,,,,0,1,1,0,38.5,61.5,1,3,0,0,2,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"27,96",espn
+8,2026-04-22,00:30,Rhode Island FC,Charleston Battery,4,0,H,,,,13,13,6,2,10,11,3,8,,,,,0,1,0,0,37.0,63.0,2,7,0,0,2,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"51,61,66,83",espn
+8,2026-04-23,03:00,Oakland Roots,Las Vegas Lights FC,4,2,H,,,,12,7,6,2,14,16,7,0,,,,,2,2,0,0,55.6,44.4,3,3,0,0,0,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"18,22,58,69,78,87",espn
+9,2026-04-30,02:00,El Paso Locomotive FC,FC Tulsa,1,4,A,,,,14,9,4,5,13,15,1,3,,,,,5,5,1,0,50.8,49.2,2,2,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"47,57,58,73,84",espn
+9,2026-05-02,00:00,Charleston Battery,Sporting JAX,4,0,H,,,,14,3,7,0,16,19,8,2,,,,,3,3,0,1,74.0,26.0,2,1,0,0,0,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"28,32,42,64",espn
+9,2026-05-02,00:00,Miami FC,Brooklyn FC,3,2,H,,,,15,11,5,5,18,16,8,5,,,,,3,1,0,0,46.6,53.4,1,2,0,0,3,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"35,37,51,71,75",espn
+9,2026-05-02,00:00,Pittsburgh Riverhounds,Phoenix Rising FC,0,1,A,,,,9,8,2,1,14,15,2,3,,,,,1,2,0,0,47.4,52.6,3,5,0,0,0,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,64,espn
+9,2026-05-02,00:30,Rhode Island FC,Birmingham Legion FC,1,3,A,,,,19,11,7,7,12,15,3,4,,,,,3,1,0,0,61.7,38.3,5,2,0,0,4,6,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,17,48,57",espn
+9,2026-05-02,00:30,Tampa Bay Rowdies,Indy Eleven,1,0,H,,,,12,13,3,4,19,11,6,3,,,,,1,1,0,0,68.3,31.7,3,3,0,0,4,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,53,espn
+9,2026-05-02,22:00,Loudoun United FC,Oakland Roots,2,2,D,,,,16,15,5,3,16,9,7,8,,,,,5,1,0,0,42.0,58.0,5,3,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,18,66,92",espn
+9,2026-05-02,23:00,Detroit City FC,Louisville City FC,2,1,H,,,,17,16,4,4,11,17,6,2,,,,,2,2,0,0,50.4,49.6,3,5,0,0,1,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"38,47,71",espn
+9,2026-05-03,00:00,Monterey Bay,FC Tulsa,1,2,A,,,,8,8,2,3,19,18,5,2,,,,,3,2,0,0,60.0,40.0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,49,57",espn
+9,2026-05-03,01:30,San Antonio FC,Colorado Springs Switchbacks FC,3,3,D,,,,18,10,8,3,19,20,6,1,,,,,3,3,0,0,58.4,41.6,7,2,0,0,1,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"25,34,46,83,97,100",espn
+9,2026-05-03,03:00,Sacramento Republic FC,Orange County SC,3,2,H,,,,18,14,6,5,11,8,14,5,,,,,3,1,0,0,59.7,40.3,7,5,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,57,73,88,95",espn
+9,2026-05-03,03:30,Las Vegas Lights FC,Lexington,2,1,H,,,,8,14,3,5,11,15,2,2,,,,,4,3,1,0,45.7,54.3,3,2,0,0,3,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"6,11,38",espn
+10,2026-05-07,02:00,New Mexico United,El Paso Locomotive FC,2,2,D,,,,12,22,6,8,15,13,4,6,,,,,3,3,0,0,51.8,48.2,1,6,0,0,6,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"12,14,24,86",espn
+10,2026-05-08,00:30,Lexington,Monterey Bay,3,1,H,,,,16,11,8,1,14,12,6,1,,,,,1,3,0,0,47.5,52.5,6,5,0,0,0,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"26,31,56,64",espn
+10,2026-05-08,01:00,Birmingham Legion FC,Miami FC,0,0,D,,,,15,7,4,3,18,14,5,3,,,,,2,1,0,0,54.0,46.0,6,2,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+10,2026-05-09,00:00,Brooklyn FC,Loudoun United FC,0,1,A,,,,9,10,1,3,15,19,5,1,,,,,0,2,0,0,54.6,45.4,2,1,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,26,espn
+10,2026-05-09,00:00,Hartford Athletic,Detroit City FC,2,1,H,,,,12,9,5,3,15,15,4,8,,,,,2,3,0,0,45.1,54.9,3,3,0,0,3,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"59,84,89",espn
+10,2026-05-09,00:00,Indy Eleven,Sporting JAX,2,1,H,,,,23,8,9,1,16,10,10,2,,,,,1,3,0,0,54.1,45.9,6,2,0,0,0,7,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"45,51,65",espn
+10,2026-05-09,00:00,Louisville City FC,Pittsburgh Riverhounds,0,2,A,,,,27,4,8,2,19,11,12,2,,,,,2,0,0,0,64.0,36.0,7,1,0,0,0,8,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"9,52",espn
+10,2026-05-09,00:30,Rhode Island FC,Tampa Bay Rowdies,1,1,D,,,,11,10,6,2,13,15,3,6,,,,,2,5,0,0,50.4,49.6,1,3,0,0,1,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"29,85",espn
+10,2026-05-09,02:00,Colorado Springs Switchbacks FC,Orange County SC,2,2,D,,,,14,8,2,3,15,14,5,0,,,,,2,4,0,0,59.8,40.2,4,1,0,0,1,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"22,51,65,96",espn
+10,2026-05-10,02:00,New Mexico United,Las Vegas Lights FC,3,1,H,,,,18,13,7,4,9,10,5,5,,,,,2,3,0,0,59.8,40.2,6,2,0,0,3,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"32,40,53,73",espn
+10,2026-05-10,03:00,Oakland Roots,El Paso Locomotive FC,2,1,H,,,,15,5,4,2,10,7,6,1,,,,,1,1,0,1,65.8,34.2,4,0,0,0,1,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"3,50,83",espn
+10,2026-05-10,03:00,Phoenix Rising FC,San Antonio FC,1,1,D,,,,14,11,4,4,14,14,3,3,,,,,4,3,1,0,47.6,52.4,5,2,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"48,80",espn
+11,2026-05-21,01:00,Detroit City FC,Miami FC,2,1,H,,,,8,9,4,4,11,23,1,5,,,,,2,6,1,0,42.1,57.9,2,2,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,76,84",espn
+11,2026-05-21,02:00,New Mexico United,Tampa Bay Rowdies,0,1,A,,,,9,18,3,4,13,15,4,7,,,,,6,5,0,0,61.5,38.5,5,3,0,0,3,2,0,0,0,0,0,0,0,0,,,,,,,,,,,,,5,espn
+11,2026-05-23,00:00,Indy Eleven,Lexington,3,1,H,,,,17,8,6,2,17,11,5,6,,,,,2,3,0,1,48.7,51.3,4,1,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"13,51,71,76",espn
+11,2026-05-23,00:00,Miami FC,Louisville City FC,4,3,H,,,,6,17,3,8,15,20,0,9,,,,,4,1,0,0,39.5,60.5,0,3,0,0,5,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"20,29,41,72,82,83,89",espn
+11,2026-05-23,00:30,Rhode Island FC,Brooklyn FC,4,1,H,,,,18,4,9,1,11,19,2,3,,,,,5,2,0,0,48.6,51.4,4,1,0,0,0,5,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"39,62,72,82,85",espn
+11,2026-05-23,00:30,Tampa Bay Rowdies,Phoenix Rising FC,3,0,H,,,,13,8,6,3,21,15,3,3,,,,,0,0,0,0,46.4,53.6,4,2,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"2,28,33",espn
+11,2026-05-23,01:30,FC Tulsa,Hartford Athletic,2,0,H,,,,6,17,3,5,15,13,3,5,,,,,3,5,0,1,31.0,69.0,1,5,0,0,5,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"46,61",espn
+11,2026-05-23,23:00,Loudoun United FC,Detroit City FC,0,0,D,,,,5,6,2,2,20,14,1,5,,,,,6,2,0,0,54.8,45.2,2,0,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,espn
+11,2026-05-24,01:30,San Antonio FC,Sacramento Republic FC,2,1,H,,,,9,15,6,6,19,12,0,7,,,,,6,3,0,0,41.7,58.3,1,1,0,0,5,4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"27,33,55",espn
+11,2026-05-24,02:00,New Mexico United,Charleston Battery,1,0,H,,,,12,13,5,5,17,8,4,6,,,,,5,2,0,0,53.9,46.1,3,3,0,0,5,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,81,espn
+11,2026-05-24,03:00,Monterey Bay,Birmingham Legion FC,2,0,H,,,,9,8,5,2,24,15,4,4,,,,,2,2,0,0,54.6,45.4,2,3,0,0,1,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"60,78",espn
+11,2026-05-24,03:00,Orange County SC,Oakland Roots,3,2,H,,,,12,20,6,5,5,11,3,6,,,,,2,2,0,0,41.8,58.2,3,3,0,0,3,3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"8,40,50,56",espn
+11,2026-05-24,03:30,Las Vegas Lights FC,Colorado Springs Switchbacks FC,2,0,H,,,,10,17,3,2,15,15,2,6,,,,,3,3,0,0,45.0,55.0,3,4,0,0,2,1,0,0,0,0,0,0,0,0,,,,,,,,,,,,,"47,59",espn
+12,2026-05-27,00:30,Sporting JAX,San Antonio FC,4,4,D,,,,7,16,5,7,16,14,4,5,,,,,3,2,0,0,32.5,67.5,1,4,2,2,3,1,237,514,186,449,0,0,0,0,,,,,,,,,,,,,"6,23,45,48,51,54,76,89",espn
+12,2026-05-30,00:00,Hartford Athletic,New Mexico United,0,0,D,,,,13,9,2,2,20,13,8,2,,,,,2,2,1,0,47.8,52.2,7,2,1,2,2,2,276,336,219,261,0,0,0,0,,,,,,,,,,,,,,espn
+12,2026-05-30,00:00,Indy Eleven,Rhode Island FC,1,0,H,,,,8,20,2,6,6,9,5,6,,,,,2,2,0,0,46.1,53.9,3,4,3,0,6,1,360,421,266,338,0,0,0,0,,,,,,,,,,,,,55,espn
+12,2026-05-30,00:00,Louisville City FC,Tampa Bay Rowdies,0,2,A,,,,6,13,2,4,9,11,3,5,,,,,2,3,0,0,36.7,63.3,1,4,2,2,2,2,285,501,190,410,0,0,0,0,,,,,,,,,,,,,"76,94",espn
+12,2026-05-30,00:00,Pittsburgh Riverhounds,Miami FC,2,0,H,,,,17,5,6,1,17,19,3,3,,,,,1,3,0,0,46.0,54.0,5,2,2,0,1,4,429,509,348,415,0,0,0,0,,,,,,,,,,,,,"49,73",espn
+12,2026-05-30,23:00,Charleston Battery,Detroit City FC,2,0,H,,,,10,9,6,4,16,9,4,6,,,,,5,2,0,0,49.5,50.5,3,2,1,2,4,4,380,366,320,307,0,0,0,0,,,,,,,,,,,,,"14,16",espn
+12,2026-05-31,01:00,Oakland Roots,Colorado Springs Switchbacks FC,0,1,A,,,,5,13,0,1,9,10,3,8,,,,,0,0,0,0,54.9,45.1,0,6,1,0,1,0,491,401,400,314,0,0,0,0,,,,,,,,,,,,,5,espn
+12,2026-05-31,02:00,El Paso Locomotive FC,Lexington,1,4,A,,,,8,22,1,8,12,15,3,7,,,,,1,2,2,0,42.5,57.5,2,6,1,1,5,0,365,484,292,415,0,0,0,0,,,,,,,,,,,,,"9,44,64,81,89",espn
+12,2026-05-31,03:00,Monterey Bay,Loudoun United FC,4,1,H,,,,14,11,8,6,17,16,2,5,,,,,2,1,0,0,43.3,56.7,1,1,0,2,5,4,365,479,280,391,0,0,0,0,,,,,,,,,,,,,"5,11,47,62,86",espn
+12,2026-05-31,03:30,Las Vegas Lights FC,FC Tulsa,0,0,D,,,,11,9,3,2,14,17,2,3,,,,,0,1,0,0,63.0,37.0,2,1,2,0,2,3,507,296,447,225,0,0,0,0,,,,,,,,,,,,,,espn
+12,2026-05-31,03:30,Phoenix Rising FC,Sacramento Republic FC,2,0,H,,,,23,6,10,2,16,13,5,5,,,,,5,0,0,0,49.3,50.7,6,0,1,4,2,7,427,433,359,362,0,0,0,0,,,,,,,,,,,,,"39,49",espn
+12,2026-05-31,19:00,Sporting JAX,Brooklyn FC,2,2,D,,,,6,18,2,9,10,7,1,7,,,,,1,0,0,0,52.2,47.8,1,6,0,1,7,0,385,348,336,297,0,0,0,0,,,,,,,,,,,,,"8,23,37,55",espn
+13,2026-06-04,01:00,Birmingham Legion FC,Louisville City FC,1,1,D,,,,12,13,2,1,11,22,2,6,,,,,4,2,0,0,51.4,48.6,6,3,1,1,0,1,455,408,370,327,0,0,0,0,,,,,,,,,,,,,"10,42",espn
+14,2026-06-11,01:45,Tampa Bay Rowdies,Charleston Battery,2,2,D,,,,12,11,5,5,20,10,5,3,,,,,4,1,0,0,54.6,45.4,5,2,1,1,3,3,416,349,349,277,0,0,0,0,,,,,,,,,,,,,"30,55,81,91",espn
+14,2026-06-11,01:51,Detroit City FC,El Paso Locomotive FC,1,1,D,,,,26,7,6,1,13,17,10,5,,,,,2,2,0,0,55.5,44.5,10,4,2,1,0,6,394,325,346,243,0,0,0,0,,,,,,,,,,,,,"42,49",espn
+14,2026-06-11,03:00,Monterey Bay,Sporting JAX,2,1,H,,,,13,11,6,3,19,18,5,4,,,,,2,2,0,0,58.5,41.5,5,4,3,2,2,4,540,364,475,299,0,0,0,0,,,,,,,,,,,,,"19,70,80",espn
+14,2026-06-11,03:30,Phoenix Rising FC,Louisville City FC,0,2,A,,,,19,12,5,5,16,10,7,4,,,,,5,1,0,0,69.4,30.6,2,1,0,2,3,5,529,234,464,158,0,0,0,0,,,,,,,,,,,,,"53,67",espn
+14,2026-06-13,00:00,Lexington,San Antonio FC,2,0,H,,,,11,4,3,0,9,10,1,6,,,,,1,1,0,0,48.1,51.9,2,3,0,2,0,1,469,501,393,414,0,0,0,0,,,,,,,,,,,,,"48,68",espn
+14,2026-06-13,00:00,Pittsburgh Riverhounds,Indy Eleven,1,0,H,,,,13,9,5,2,16,14,4,4,,,,,3,3,0,0,59.6,40.4,2,2,1,1,2,4,478,316,387,221,0,0,0,0,,,,,,,,,,,,,92,espn
+14,2026-06-13,00:30,Charleston Battery,FC Tulsa,5,1,H,,,,18,13,10,5,9,16,3,4,,,,,1,3,0,0,65.7,34.3,3,4,3,3,3,5,493,251,420,179,0,0,0,0,,,,,,,,,,,,,"15,16,18,46,80,93",espn
+14,2026-06-13,00:30,Tampa Bay Rowdies,Hartford Athletic,0,1,A,,,,28,9,5,6,11,11,15,1,,,,,2,0,0,0,75.7,24.3,7,0,2,4,5,5,542,177,489,112,0,0,0,0,,,,,,,,,,,,,20,espn
+14,2026-06-13,23:00,Loudoun United FC,Rhode Island FC,1,4,A,,,,11,14,3,6,13,17,1,3,,,,,3,2,0,0,66.6,33.4,4,1,3,3,2,2,554,266,466,186,0,0,0,0,,,,,,,,,,,,,"22,48,58,71,89",espn
+14,2026-06-14,01:00,Birmingham Legion FC,Las Vegas Lights FC,1,2,A,,,,13,14,2,4,7,16,2,7,,,,,3,0,0,0,53.5,46.5,4,5,6,2,2,1,471,405,406,336,0,0,0,0,,,,,,,,,,,,,"15,60,89",espn
+14,2026-06-14,01:00,Louisville City FC,Brooklyn FC,2,2,D,,,,25,14,7,9,10,16,14,2,,,,,2,2,0,1,56.5,43.5,11,1,3,1,6,4,441,355,340,263,0,0,0,0,,,,,,,,,,,,,"4,30,55,89",espn
+14,2026-06-14,02:00,Colorado Springs Switchbacks FC,Sacramento Republic FC,0,1,A,,,,13,5,2,1,18,17,4,1,,,,,4,5,0,0,60.4,39.6,5,0,2,2,0,2,457,308,387,234,0,0,0,0,,,,,,,,,,,,,66,espn
+14,2026-06-14,02:00,El Paso Locomotive FC,Phoenix Rising FC,1,1,D,,,,10,7,3,2,17,21,0,4,,,,,2,3,0,0,43.0,57.0,1,2,2,1,1,2,296,377,250,314,0,0,0,0,,,,,,,,,,,,,"46,70",espn
+14,2026-06-14,02:10,Sporting JAX,Detroit City FC,2,6,A,,,,13,12,6,10,13,12,5,3,,,,,3,3,0,0,49.8,50.2,4,0,2,2,4,4,425,439,373,381,0,0,0,0,,,,,,,,,,,,,"9,13,26,48,57,69,81,92",espn
+14,2026-06-14,02:30,New Mexico United,Orange County SC,1,1,D,,,,13,15,3,1,18,9,3,4,,,,,0,1,0,0,62.8,37.2,4,5,1,2,0,2,471,274,394,206,0,0,0,0,,,,,,,,,,,,,"2,18",espn
+14,2026-06-14,03:00,Oakland Roots,Miami FC,0,0,D,,,,12,11,3,2,17,13,7,5,,,,,3,4,0,0,65.5,34.5,3,1,0,0,2,3,593,314,512,234,0,0,0,0,,,,,,,,,,,,,,espn
+15,2026-06-17,20:00,Oakland Roots,Birmingham Legion FC,1,1,D,,,,13,8,3,2,18,9,10,4,,,,,3,3,0,0,66.7,33.3,3,3,0,7,1,2,572,297,492,224,0,0,0,0,,,,,,,,,,,,,"47,93",espn
+15,2026-06-18,01:30,FC Tulsa,Monterey Bay,2,0,H,,,,8,8,3,2,12,19,2,5,,,,,1,4,0,0,35.9,64.1,1,2,1,1,2,1,263,476,185,391,0,0,0,0,,,,,,,,,,,,,"26,51",espn
+15,2026-06-20,00:00,Brooklyn FC,Tampa Bay Rowdies,0,2,A,,,,12,13,3,5,11,18,5,3,,,,,2,1,0,0,45.7,54.3,2,3,2,1,3,3,421,511,310,402,0,0,0,0,,,,,,,,,,,,,"29,33",espn
+15,2026-06-20,00:00,Hartford Athletic,Pittsburgh Riverhounds,0,0,D,,,,8,9,3,2,12,8,12,3,,,,,1,1,0,0,51.6,48.4,3,2,1,3,2,3,415,398,311,306,0,0,0,0,,,,,,,,,,,,,,espn
+15,2026-06-21,01:00,Birmingham Legion FC,Loudoun United FC,1,1,D,,,,20,14,6,5,9,16,5,5,,,,,1,2,0,0,60.1,39.9,6,4,1,2,4,5,484,313,408,226,0,0,0,0,,,,,,,,,,,,,"67,89",espn
+15,2026-06-21,01:30,FC Tulsa,Colorado Springs Switchbacks FC,1,2,A,,,,12,11,2,2,19,13,0,3,,,,,3,1,0,0,45.0,55.0,2,4,1,0,0,1,284,351,203,278,0,0,0,0,,,,,,,,,,,,,"46,55,60",espn
+15,2026-06-21,02:30,Sporting JAX,Charleston Battery,2,5,A,,,,10,12,4,7,11,6,3,2,,,,,2,1,1,0,48.0,52.0,1,0,2,2,3,2,435,490,371,428,0,0,0,0,,,,,,,,,,,,,"12,14,19,44,47,53,82",espn
+15,2026-06-21,03:00,Monterey Bay,El Paso Locomotive FC,1,0,H,,,,14,9,5,2,17,11,4,3,,,,,0,1,0,0,40.5,59.5,4,3,1,1,2,4,309,455,235,373,0,0,0,0,,,,,,,,,,,,,91,espn
+15,2026-06-21,03:30,Las Vegas Lights FC,Orange County SC,2,3,A,,,,17,18,8,6,14,10,5,5,,,,,2,0,0,0,58.2,41.8,4,5,2,2,3,6,462,337,400,272,0,0,0,0,,,,,,,,,,,,,"38,45,55,66,76",espn
+15,2026-06-21,03:30,Phoenix Rising FC,Oakland Roots,3,4,A,,,,18,14,9,6,6,9,9,2,,,,,2,4,1,1,48.3,51.7,4,4,1,2,2,6,394,435,332,380,0,0,0,0,,,,,,,,,,,,,"49,56,62,72,74,78,90",espn
+15,2026-06-21,04:00,Sacramento Republic FC,New Mexico United,0,1,A,,,,18,9,5,5,11,12,5,3,,,,,2,2,0,0,55.2,44.8,6,2,6,1,3,4,506,424,420,348,0,0,0,0,,,,,,,,,,,,,73,espn
+16,2026-06-24,00:00,Charleston Battery,Loudoun United FC,4,1,H,,,,15,12,6,4,12,8,5,2,,,,,2,2,0,0,64.9,35.1,4,3,4,1,3,1,620,331,539,246,0,0,0,0,,,,,,,,,,,,,"14,41,51,81,86",espn
+16,2026-06-24,00:33,Miami FC,Orange County SC,2,4,A,,,,16,14,4,5,18,12,8,3,,,,,2,2,0,0,53.8,46.2,8,4,3,1,1,2,442,388,382,320,0,0,0,0,,,,,,,,,,,,,"14,44,55,60,82,94",espn
+16,2026-06-25,01:00,Colorado Springs Switchbacks FC,San Antonio FC,1,2,A,,,,14,6,5,3,15,20,8,2,,,,,2,6,0,0,54.9,45.1,3,1,1,0,1,4,306,257,252,191,0,0,0,0,,,,,,,,,,,,,"15,29,70",espn
+17,2026-07-03,00:30,Loudoun United FC,Sporting JAX,2,2,D,,,,19,12,8,4,9,4,3,3,,,,,2,1,0,0,53.6,46.4,5,4,4,2,2,6,485,416,415,336,0,0,0,0,,,,,,,,,,,,,"46,81,91,93",espn
+17,2026-07-03,01:00,Birmingham Legion FC,Detroit City FC,1,2,A,,,,14,21,4,7,11,14,5,6,,,,,4,3,0,0,49.0,51.0,3,6,2,1,5,3,361,364,299,299,0,0,0,0,,,,,,,,,,,,,"2,24,92",espn
+17,2026-07-04,00:30,Rhode Island FC,Orange County SC,1,1,D,,,,24,2,3,1,22,12,10,2,,,,,3,2,0,0,42.7,57.3,12,0,1,0,1,2,295,427,229,349,0,0,0,0,,,,,,,,,,,,,"51,67",espn
+17,2026-07-04,21:00,Indy Eleven,Charleston Battery,2,0,H,,,,9,17,3,3,9,13,7,4,,,,,2,2,0,1,40.4,59.6,1,6,4,1,3,1,325,502,269,445,0,0,0,0,,,,,,,,,,,,,"82,94",espn
+17,2026-07-04,23:00,Tampa Bay Rowdies,Lexington,1,4,A,,,,27,8,6,5,13,10,12,2,,,,,3,0,0,0,56.8,43.2,9,1,0,4,1,5,499,397,430,335,0,0,0,0,,,,,,,,,,,,,"12,14,44,78,86",espn
+17,2026-07-05,00:00,Miami FC,Birmingham Legion FC,1,1,D,,,,20,16,6,4,13,15,6,10,,,,,1,0,0,0,57.9,42.1,5,7,1,2,3,5,549,392,494,337,0,0,0,0,,,,,,,,,,,,,"41,78",espn
+17,2026-07-05,01:00,Louisville City FC,Hartford Athletic,1,0,H,,,,24,4,6,1,4,10,7,1,,,,,1,4,0,0,65.2,34.8,8,2,4,1,1,4,533,291,472,209,0,0,0,0,,,,,,,,,,,,,67,espn
+17,2026-07-05,01:06,Pittsburgh Riverhounds,Brooklyn FC,0,2,A,,,,9,5,2,3,12,19,6,4,,,,,2,2,1,1,49.0,51.0,2,1,3,0,1,2,356,381,252,280,0,0,0,0,,,,,,,,,,,,,"49,93",espn
+17,2026-07-05,02:00,Colorado Springs Switchbacks FC,Phoenix Rising FC,3,1,H,,,,21,6,11,1,4,18,14,2,,,,,0,2,0,0,64.6,35.4,4,1,5,1,0,8,425,236,372,168,0,0,0,0,,,,,,,,,,,,,"4,34,48,79",espn
+17,2026-07-05,02:00,San Antonio FC,Monterey Bay,0,0,D,,,,10,9,1,1,13,10,2,5,,,,,3,4,2,0,39.0,61.0,3,3,1,2,1,1,309,491,243,427,0,0,0,0,,,,,,,,,,,,,,espn
+17,2026-07-05,02:30,New Mexico United,Oakland Roots,2,1,H,,,,16,7,7,2,10,6,4,3,,,,,3,2,0,0,52.5,47.5,2,2,2,5,1,5,468,412,402,348,0,0,0,0,,,,,,,,,,,,,"6,41,67",espn
+17,2026-07-05,03:30,Las Vegas Lights FC,El Paso Locomotive FC,1,2,A,,,,12,7,1,3,14,18,8,3,,,,,2,1,0,0,61.7,38.3,9,1,0,2,1,1,502,323,437,263,0,0,0,0,,,,,,,,,,,,,"20,51,52",espn
+18,2026-07-08,00:00,Hartford Athletic,Orange County SC,2,2,D,,,,23,11,8,6,16,9,17,4,,,,,0,3,0,0,51.5,48.5,5,4,4,0,4,5,295,301,224,226,0,0,0,0,,,,,,,,,,,,,"9,17,69,85",espn
+18,2026-07-09,03:30,Sacramento Republic FC,Rhode Island FC,2,1,H,,,,7,11,4,3,12,11,7,3,,,,,1,1,0,0,52.5,47.5,1,2,4,2,2,2,421,378,342,283,0,0,0,0,,,,,,,,,,,,,"19,24,44",espn
+19,2026-07-15,00:00,Lexington,New Mexico United,1,4,A,,,,11,12,5,4,16,9,4,1,,,,,4,2,0,0,40.5,59.5,3,4,3,3,0,4,319,481,259,416,0,0,0,0,,,,,,,,,,,,,"43,48,62,68,70",espn
+19,2026-07-15,00:00,Miami FC,Indy Eleven,2,0,H,,,,10,13,3,5,18,13,1,9,,,,,1,0,0,0,55.5,44.5,2,6,0,3,4,1,522,405,449,348,0,0,0,0,,,,,,,,,,,,,"44,76",espn
+19,2026-07-15,00:30,Sporting JAX,Pittsburgh Riverhounds,2,1,H,,,,8,11,2,1,11,9,1,2,,,,,2,0,0,0,49.3,50.7,2,2,0,2,0,1,540,549,467,471,0,0,0,0,,,,,,,,,,,,,"29,50,78",espn
+19,2026-07-18,00:00,Detroit City FC,Indy Eleven,2,0,H,,,,17,12,9,3,16,18,5,5,,,,,3,4,0,0,53.9,46.1,3,4,1,4,3,7,374,309,307,237,0,0,0,0,,,,,,,,,,,,,"47,52",espn
+19,2026-07-18,00:00,Loudoun United FC,Tampa Bay Rowdies,1,1,D,,,,9,17,5,3,5,17,5,5,,,,,3,2,0,0,48.8,51.2,1,4,2,1,2,5,387,398,312,326,0,0,0,0,,,,,,,,,,,,,"21,82",espn
+19,2026-07-18,00:00,Sporting JAX,Brooklyn FC,2,2,D,,,,9,14,5,5,17,15,5,3,,,,,2,2,0,0,39.8,60.2,2,2,3,1,2,3,319,493,238,414,0,0,0,0,,,,,,,,,,,,,"3,9,57,75",espn
+19,2026-07-18,00:30,Charleston Battery,Sacramento Republic FC,1,1,D,,,,16,10,6,1,14,12,6,5,,,,,3,2,0,1,53.2,46.8,3,5,0,1,0,5,438,394,378,325,0,0,0,0,,,,,,,,,,,,,"48,73",espn
+19,2026-07-18,00:30,Rhode Island FC,Hartford Athletic,1,0,H,,,,21,6,7,0,16,8,9,2,,,,,3,2,0,0,49.7,50.3,8,2,2,3,0,6,345,343,256,254,0,0,0,0,,,,,,,,,,,,,20,espn
+19,2026-07-18,17:00,Pittsburgh Riverhounds,Louisville City FC,3,1,H,,,,10,11,6,2,15,9,2,7,,,,,1,3,0,0,44.9,55.1,2,3,1,0,1,4,295,353,201,257,0,0,0,0,,,,,,,,,,,,,"47,48,50,68",espn
+19,2026-07-19,01:30,FC Tulsa,El Paso Locomotive FC,1,0,H,,,,8,9,1,1,15,19,5,4,,,,,2,3,0,0,39.9,60.1,2,4,1,2,1,1,282,421,209,349,0,0,0,0,,,,,,,,,,,,,46,espn
+19,2026-07-19,02:00,San Antonio FC,Las Vegas Lights FC,1,2,A,,,,11,12,5,4,9,15,4,5,,,,,2,3,1,0,52.5,47.5,3,2,3,2,2,4,426,386,373,327,0,0,0,0,,,,,,,,,,,,,"6,47,79",espn
+19,2026-07-19,03:30,Phoenix Rising FC,Monterey Bay,3,2,H,,,,20,5,9,2,14,11,9,3,,,,,2,2,0,0,51.8,48.2,4,1,3,2,1,6,398,368,351,313,0,0,0,0,,,,,,,,,,,,,"30,42,52,78,84",espn
+20,2026-07-22,00:00,Lexington,Oakland Roots,2,0,H,,,,10,9,2,4,10,9,3,6,,,,,3,2,0,0,40.8,59.2,4,4,2,2,4,0,402,585,338,512,0,0,0,0,,,,,,,,,,,,,"50,63",espn
+20,2026-07-23,02:50,Colorado Springs Switchbacks FC,Miami FC,2,0,H,,,,13,7,6,3,12,17,7,6,,,,,1,4,0,0,59.5,40.5,3,3,1,1,3,4,433,293,368,227,0,0,0,0,,,,,,,,,,,,,"79,90",espn
+20,2026-07-25,00:00,Brooklyn FC,San Antonio FC,0,1,A,,,,11,18,3,6,10,16,4,6,,,,,3,4,0,0,42.7,57.3,5,5,3,5,5,3,284,391,186,281,0,0,0,0,,,,,,,,,,,,,34,espn
+20,2026-07-25,00:00,Detroit City FC,Las Vegas Lights FC,0,1,A,,,,12,4,5,2,6,23,8,2,,,,,2,5,0,0,59.1,40.9,2,0,2,1,1,5,409,298,327,212,0,0,0,0,,,,,,,,,,,,,1,espn
+20,2026-07-25,00:00,Indy Eleven,Loudoun United FC,0,1,A,,,,20,7,9,2,18,10,9,3,,,,,3,0,0,0,50.4,49.6,6,1,0,0,1,9,422,439,335,364,0,0,0,0,,,,,,,,,,,,,60,espn
+20,2026-07-25,00:00,Miami FC,Tampa Bay Rowdies,2,3,A,,,,10,11,3,5,24,20,3,3,,,,,5,3,0,1,59.9,40.1,5,2,4,2,2,1,450,303,389,243,0,0,0,0,,,,,,,,,,,,,"10,12,47,76,80",espn
+20,2026-07-25,00:00,Pittsburgh Riverhounds,Rhode Island FC,0,1,A,,,,10,6,4,1,14,11,6,4,,,,,1,1,0,0,53.9,46.1,4,2,5,1,0,4,414,362,323,266,0,0,0,0,,,,,,,,,,,,,62,espn
+20,2026-07-26,01:30,FC Tulsa,Lexington,0,0,D,,,,12,11,2,2,13,18,6,4,,,,,4,6,0,0,38.2,61.8,5,4,1,0,2,2,239,401,175,334,0,0,0,0,,,,,,,,,,,,,,espn
+20,2026-07-26,02:00,Colorado Springs Switchbacks FC,Charleston Battery,2,1,H,,,,17,8,4,4,8,8,5,3,,,,,1,3,0,0,52.9,47.1,5,1,1,2,3,2,369,331,309,271,0,0,0,0,,,,,,,,,,,,,"56,81,95",espn
+20,2026-07-26,02:00,El Paso Locomotive FC,Sporting JAX,2,0,H,,,,17,7,9,1,7,12,8,6,,,,,2,4,0,0,63.2,36.8,6,4,3,1,1,7,463,259,384,192,0,0,0,0,,,,,,,,,,,,,"15,83",espn
+20,2026-07-26,03:00,Monterey Bay,Orange County SC,1,2,A,,,,17,8,6,4,18,14,7,1,,,,,1,2,0,0,58.6,41.4,3,2,3,1,3,5,484,350,423,267,0,0,0,0,,,,,,,,,,,,,"48,51,88",espn
+20,2026-07-26,03:00,Oakland Roots,Sacramento Republic FC,1,3,A,,,,10,14,1,9,4,9,3,7,,,,,1,1,0,0,49.7,50.3,5,2,0,3,6,0,492,502,405,441,0,0,0,0,,,,,,,,,,,,,"19,21,75,91",espn
+20,2026-07-26,03:30,Phoenix Rising FC,Hartford Athletic,0,0,D,,,,20,9,6,1,9,8,6,0,,,,,0,0,0,0,63.1,36.9,6,1,2,3,1,6,426,240,343,149,0,0,0,0,,,,,,,,,,,,,,espn
+21,2026-07-29,00:00,Pittsburgh Riverhounds,FC Tulsa,0,1,A,,,,7,10,1,4,10,12,1,4,,,,,0,1,0,0,56.0,44.0,3,2,1,0,3,1,417,325,293,218,0,0,0,0,,,,,,,,,,,,,13,espn
+21,2026-07-29,00:30,Louisville City FC,Birmingham Legion FC,2,1,H,,,,29,10,13,2,14,7,10,1,,,,,3,4,0,0,53.8,46.2,8,4,0,0,1,11,485,419,419,345,0,0,0,0,,,,,,,,,,,,,"6,42,74",espn
+21,2026-08-01,00:00,Lexington,Monterey Bay,3,2,H,,,,22,15,6,5,13,16,11,5,,,,,1,3,0,0,49.4,50.6,4,4,2,1,3,4,398,413,328,336,0,0,0,0,,,,,,,,,,,,,"2,26,29,42,82",espn
+21,2026-08-01,00:00,Loudoun United FC,Hartford Athletic,2,0,H,,,,16,11,7,4,10,14,2,3,,,,,0,2,0,0,56.7,43.3,4,2,0,2,4,5,369,276,283,191,0,0,0,0,,,,,,,,,,,,,"48,73",espn
+21,2026-08-01,00:30,Charleston Battery,Brooklyn FC,5,0,H,,,,16,10,8,5,10,7,3,6,,,,,3,2,1,1,55.6,44.4,1,2,3,0,4,3,431,335,372,274,0,0,0,0,,,,,,,,,,,,,"1,43,54,57,90",espn
+21,2026-08-01,02:00,San Antonio FC,Indy Eleven,3,1,H,,,,24,11,8,3,10,8,5,6,,,,,1,2,0,0,67.8,32.2,5,4,2,1,2,5,639,288,587,215,0,0,0,0,,,,,,,,,,,,,"25,48,70,94",espn
+21,2026-08-02,00:00,Birmingham Legion FC,Rhode Island FC,1,0,H,,,,9,20,2,6,7,15,3,13,,,,,1,2,0,0,41.8,58.2,4,7,2,2,6,1,350,477,277,396,0,0,0,0,,,,,,,,,,,,,63,espn
+21,2026-08-02,01:00,Tampa Bay Rowdies,Louisville City FC,5,4,H,,,,21,11,9,8,8,13,5,2,,,,,0,1,0,0,65.4,34.6,3,1,2,4,4,4,521,277,438,184,0,0,0,0,,,,,,,,,,,,,"21,25,29,48,51,54,63,86,89",espn
+21,2026-08-02,01:06,Miami FC,Detroit City FC,2,2,D,,,,11,15,2,6,22,14,3,4,,,,,5,4,0,0,48.0,52.0,3,6,1,2,4,0,365,393,300,334,0,0,0,0,,,,,,,,,,,,,"34,55,64,89",espn
+21,2026-08-02,02:30,New Mexico United,Colorado Springs Switchbacks FC,1,0,H,,,,6,21,3,6,18,15,3,14,,,,,3,1,0,0,50.6,49.4,0,8,5,3,6,2,349,334,297,274,0,0,0,0,,,,,,,,,,,,,51,espn
+21,2026-08-02,03:00,Oakland Roots,Pittsburgh Riverhounds,0,1,A,,,,7,5,1,2,7,10,4,0,,,,,1,2,0,0,72.5,27.5,4,1,0,0,1,0,778,290,685,200,0,0,0,0,,,,,,,,,,,,,20,espn
+21,2026-08-02,03:00,Orange County SC,El Paso Locomotive FC,2,0,H,,,,8,28,3,10,11,16,3,13,,,,,0,1,0,0,42.7,57.3,2,13,0,4,9,1,362,462,294,407,0,0,0,0,,,,,,,,,,,,,"26,61",espn
+21,2026-08-02,03:30,Las Vegas Lights FC,Phoenix Rising FC,1,1,D,,,,9,9,1,2,11,9,6,5,,,,,1,3,0,0,54.5,45.5,2,3,2,0,3,0,440,365,387,311,0,0,0,0,,,,,,,,,,,,,"2,42",espn
+21,2026-08-02,04:00,Sacramento Republic FC,Sporting JAX,5,0,H,,,,19,1,10,1,10,11,4,0,,,,,1,4,0,0,65.6,34.4,8,1,5,3,1,5,655,338,586,261,0,0,0,0,,,,,,,,,,,,,"7,38,40,43,69",espn
+22,2026-08-06,01:30,FC Tulsa,Sacramento Republic FC,1,0,H,,,,8,10,3,4,11,8,4,2,,,,,2,1,0,0,44.6,55.4,3,2,3,0,4,2,338,427,249,325,0,0,0,0,,,,,,,,,,,,,66,espn
+22,2026-08-06,02:00,El Paso Locomotive FC,Monterey Bay,1,0,H,,,,17,6,5,1,10,18,6,3,,,,,2,2,0,0,49.4,50.6,4,1,2,1,1,4,271,289,207,220,0,0,0,0,,,,,,,,,,,,,30,espn
+22,2026-08-06,03:30,Las Vegas Lights FC,Oakland Roots,0,0,D,,,,14,9,5,2,16,7,5,8,,,,,1,4,0,0,57.4,42.6,5,1,2,1,2,4,417,305,365,248,0,0,0,0,,,,,,,,,,,,,,espn
+22,2026-08-08,00:00,Lexington,Phoenix Rising FC,1,0,H,,,,16,12,6,0,8,11,7,7,,,,,1,1,0,1,54.6,45.4,6,5,3,1,0,5,435,363,381,298,0,0,0,0,,,,,,,,,,,,,63,espn
+22,2026-08-08,00:00,Loudoun United FC,Charleston Battery,0,1,A,,,,13,6,5,2,12,11,6,5,,,,,1,2,0,0,44.7,55.3,0,3,1,1,1,4,403,505,331,440,0,0,0,0,,,,,,,,,,,,,64,espn
+22,2026-08-08,00:00,Miami FC,Las Vegas Lights FC,0,1,A,,,,16,10,6,3,17,18,5,2,,,,,1,3,0,0,46.8,53.2,7,4,2,1,2,5,404,461,340,402,0,0,0,0,,,,,,,,,,,,,34,espn
+22,2026-08-08,00:00,Pittsburgh Riverhounds,Sacramento Republic FC,0,0,D,,,,7,14,4,4,15,4,1,7,,,,,0,0,0,0,43.6,56.4,0,2,2,1,4,4,381,486,274,376,0,0,0,0,,,,,,,,,,,,,,espn
+22,2026-08-08,00:30,Rhode Island FC,Colorado Springs Switchbacks FC,2,0,H,,,,13,12,5,4,23,10,2,2,,,,,6,2,0,0,40.2,59.8,3,3,1,1,3,2,284,423,202,351,0,0,0,0,,,,,,,,,,,,,"69,92",espn
+22,2026-08-09,01:00,Louisville City FC,San Antonio FC,1,1,D,,,,8,9,2,3,12,16,2,4,,,,,0,3,0,0,34.4,65.6,2,1,4,4,2,1,274,534,196,464,0,0,0,0,,,,,,,,,,,,,"12,78",espn
+22,2026-08-09,01:30,FC Tulsa,Detroit City FC,0,1,A,,,,14,5,1,2,9,15,6,1,,,,,2,2,0,0,63.8,36.2,2,1,3,1,1,1,427,254,329,178,0,0,0,0,,,,,,,,,,,,,51,espn
+22,2026-08-09,02:00,El Paso Locomotive FC,Oakland Roots,1,0,H,,,,17,10,6,3,12,10,4,6,,,,,2,0,0,0,42.8,57.2,6,2,1,4,2,5,355,485,281,399,0,0,0,0,,,,,,,,,,,,,9,espn
+22,2026-08-09,03:00,Monterey Bay,New Mexico United,2,5,A,,,,24,12,8,7,12,20,12,2,,,,,1,2,0,0,44.7,55.3,10,2,3,2,2,6,348,453,284,377,0,0,0,0,,,,,,,,,,,,,"6,31,55,74,77,86,91",espn
+22,2026-08-09,03:00,Orange County SC,Tampa Bay Rowdies,0,3,A,,,,5,11,0,4,12,18,1,1,,,,,3,2,0,0,59.6,40.4,1,2,2,3,1,0,500,326,429,252,0,0,0,0,,,,,,,,,,,,,"24,58,89",espn
+22,2026-08-09,22:00,Indy Eleven,Hartford Athletic,1,1,D,,,,10,20,4,5,9,15,2,9,,,,,3,2,0,0,44.5,55.5,0,6,0,1,4,3,233,284,157,217,0,0,0,0,,,,,,,,,,,,,"3,74",espn
+23,2026-08-15,00:00,Detroit City FC,Loudoun United FC,0,0,D,,,,12,11,1,2,13,10,8,3,,,,,2,1,0,0,56.5,43.5,3,3,1,0,2,1,476,372,407,296,,,,,,,,,,,,,,,,,,espn
+23,2026-08-15,00:00,Hartford Athletic,Miami FC,2,1,H,,,,16,15,5,4,15,12,7,3,,,,,1,4,0,0,42.2,57.8,7,6,3,2,3,3,293,423,218,356,,,,,,,,,,,,,,,,,"16,47,94",espn
+23,2026-08-15,00:00,Pittsburgh Riverhounds,Charleston Battery,3,1,H,,,,9,10,5,2,13,13,6,3,,,,,4,2,0,1,27.6,72.4,2,3,1,0,1,2,254,682,164,589,,,,,,,,,,,,,,,,,"2,16,18,61",espn
+23,2026-08-15,00:00,Sporting JAX,Indy Eleven,0,1,A,,,,5,19,2,4,9,8,3,5,,,,,3,1,0,0,59.7,40.3,3,5,2,4,4,2,577,374,500,303,,,,,,,,,,,,,,,,,92,espn
+23,2026-08-15,00:30,Tampa Bay Rowdies,Rhode Island FC,2,0,H,,,,18,7,6,3,6,14,8,3,,,,,2,2,0,0,45.2,54.8,9,1,0,4,3,4,298,372,224,310,,,,,,,,,,,,,,,,,"61,92",espn
+23,2026-08-16,02:00,Colorado Springs Switchbacks FC,Birmingham Legion FC,3,2,H,,,,46,7,13,3,16,10,12,0,,,,,1,1,1,1,67.5,32.5,19,1,2,3,1,10,478,244,416,194,,,,,,,,,,,,,,,,,"24,49,86,95,99",espn
+23,2026-08-16,02:00,San Antonio FC,El Paso Locomotive FC,0,3,A,,,,12,11,3,7,16,21,2,4,,,,,3,3,0,0,64.6,35.4,3,3,2,2,4,3,449,247,381,174,,,,,,,,,,,,,,,,,"20,39,44",espn
+23,2026-08-16,02:30,New Mexico United,FC Tulsa,1,0,H,,,,14,9,4,3,13,12,8,1,,,,,0,1,0,0,70.5,29.5,5,1,1,2,3,2,535,221,468,154,,,,,,,,,,,,,,,,,83,espn
+23,2026-08-16,03:00,Oakland Roots,Monterey Bay,1,1,D,,,,13,9,5,4,12,13,11,4,,,,,1,4,0,0,47.8,52.2,1,0,2,1,3,4,381,432,307,364,,,,,,,,,,,,,,,,,"45,77",espn
+23,2026-08-16,03:00,Orange County SC,Louisville City FC,2,3,A,,,,13,9,3,4,10,19,5,4,,,,,0,1,0,0,63.1,36.9,3,1,0,1,1,1,511,299,447,231,,,,,,,,,,,,,,,,,"6,48,68,70,81",espn
+23,2026-08-16,03:30,Las Vegas Lights FC,Brooklyn FC,2,1,H,,,,23,10,6,4,9,8,4,3,,,,,2,3,0,0,61.5,38.5,7,2,2,2,3,4,475,295,391,197,,,,,,,,,,,,,,,,,"4,68,87",espn
+23,2026-08-16,04:00,Sacramento Republic FC,Lexington,1,0,H,,,,11,3,1,0,15,13,3,1,,,,,3,2,0,0,59.8,40.2,3,1,0,0,0,0,525,354,445,288,,,,,,,,,,,,,,,,,87,espn
+24,2026-08-20,03:00,Phoenix Rising FC,Colorado Springs Switchbacks FC,3,1,H,,,,10,16,5,2,18,10,2,2,,,,,2,2,0,0,43.9,56.1,2,5,0,1,1,3,301,394,245,329,,,,,,,,,,,,,,,,,"35,47,72,91",espn
+24,2026-08-22,00:00,Brooklyn FC,Pittsburgh Riverhounds,0,1,A,,,,7,8,5,4,11,14,3,5,,,,,0,2,0,0,56.3,43.7,1,2,2,1,3,5,415,324,298,195,,,,,,,,,,,,,,,,,83,espn
+24,2026-08-22,00:00,Detroit City FC,Tampa Bay Rowdies,1,0,H,,,,6,6,2,2,14,17,3,4,,,,,3,2,0,0,43.6,56.4,2,1,4,1,2,1,313,397,222,305,,,,,,,,,,,,,,,,,36,espn
+24,2026-08-22,00:00,Indy Eleven,Louisville City FC,2,1,H,,,,15,19,7,8,5,14,2,11,,,,,0,1,0,0,32.0,68.0,3,2,1,2,7,4,280,591,188,494,,,,,,,,,,,,,,,,,"31,58,60",espn
+24,2026-08-22,00:00,Lexington,Las Vegas Lights FC,2,0,H,,,,12,17,5,3,6,10,6,2,,,,,4,3,0,0,46.4,53.6,1,4,1,3,3,2,380,442,305,368,,,,,,,,,,,,,,,,,"51,53",espn
+24,2026-08-22,00:30,Rhode Island FC,Monterey Bay,3,1,H,,,,24,7,10,1,11,17,11,3,,,,,3,5,0,0,45.2,54.8,7,3,2,0,0,7,353,427,289,350,,,,,,,,,,,,,,,,,"5,16,66,83",espn
+24,2026-08-22,23:30,Loudoun United FC,New Mexico United,0,0,D,,,,24,7,8,1,16,10,6,2,,,,,2,2,0,1,52.3,47.7,5,4,2,0,1,8,449,415,395,339,,,,,,,,,,,,,,,,,,espn
+24,2026-08-23,01:00,Birmingham Legion FC,Sporting JAX,2,3,A,,,,18,11,8,5,10,16,5,5,,,,,1,1,0,0,58.4,41.6,3,1,9,1,2,6,470,326,415,256,,,,,,,,,,,,,,,,,"55,58,76,93,101",espn
+24,2026-08-23,02:00,Colorado Springs Switchbacks FC,El Paso Locomotive FC,0,1,A,,,,11,13,4,3,7,10,6,3,,,,,2,2,0,0,49.4,50.6,4,5,0,1,3,4,324,332,259,268,,,,,,,,,,,,,,,,,85,espn
+24,2026-08-23,02:00,San Antonio FC,Oakland Roots,0,1,A,,,,8,10,3,2,13,10,3,6,,,,,2,2,1,0,48.9,51.1,4,2,1,4,1,3,407,424,322,357,,,,,,,,,,,,,,,,,93,espn
+24,2026-08-23,03:00,Orange County SC,FC Tulsa,1,5,A,,,,15,15,2,10,13,13,9,4,,,,,1,5,0,0,56.5,43.5,3,0,0,2,6,2,457,364,410,299,,,,,,,,,,,,,,,,,"4,20,47,55,69,72",espn
+24,2026-08-23,04:00,Sacramento Republic FC,Phoenix Rising FC,2,2,D,,,,6,9,3,2,12,19,3,2,,,,,1,2,0,0,59.8,40.2,0,2,2,4,0,1,421,285,335,206,,,,,,,,,,,,,,,,,"19,26,45,85",espn
+25,2026-08-24,00:00,Charleston Battery,Miami FC,5,0,H,,,,23,2,11,1,13,16,2,0,,,,,2,2,0,1,64.3,35.7,3,1,3,1,1,6,582,323,537,269,,,,,,,,,,,,,,,,,"19,47,48,62,86",espn
+25,2026-08-27,02:00,El Paso Locomotive FC,Pittsburgh Riverhounds,2,1,H,,,,15,4,4,3,7,8,3,2,,,,,0,1,0,0,64.1,35.9,2,1,1,1,2,2,531,301,443,206,,,,,,,,,,,,,,,,,"53,57,93",espn
+25,2026-08-27,02:30,New Mexico United,Lexington,2,1,H,,,,17,13,4,3,5,14,6,7,,,,,4,2,0,0,65.8,34.2,4,7,3,3,2,2,557,287,513,231,,,,,,,,,,,,,,,,,"51,73,78",espn
+25,2026-08-29,00:00,Brooklyn FC,Sporting JAX,4,1,H,,,,14,18,9,5,7,15,6,5,,,,,0,4,0,0,50.6,49.4,2,3,3,1,4,5,373,356,281,251,,,,,,,,,,,,,,,,,"8,27,35,71,78",espn
+25,2026-08-29,00:00,Hartford Athletic,Birmingham Legion FC,3,2,H,,,,19,11,6,4,18,15,6,5,,,,,3,3,0,0,44.8,55.2,6,2,4,0,2,2,363,475,295,394,,,,,,,,,,,,,,,,,"21,39,42,48,74",espn
+25,2026-08-29,00:00,Lexington,Colorado Springs Switchbacks FC,0,1,A,,,,14,6,2,3,17,6,8,2,,,,,2,0,0,0,54.4,45.6,7,0,1,1,2,2,457,390,394,324,,,,,,,,,,,,,,,,,74,espn
+25,2026-08-29,22:00,Pittsburgh Riverhounds,Tampa Bay Rowdies,0,0,D,,,,9,13,0,2,16,15,2,5,,,,,3,1,0,0,40.5,59.5,4,3,0,0,2,0,289,412,212,336,,,,,,,,,,,,,,,,,,espn
+25,2026-08-30,01:00,Louisville City FC,Detroit City FC,0,0,D,,,,15,10,4,2,10,7,4,5,,,,,1,2,0,0,43.7,56.3,5,3,1,1,2,4,357,474,278,394,,,,,,,,,,,,,,,,,,espn
+25,2026-08-30,01:00,Oakland Roots,Orange County SC,1,1,D,,,,14,13,4,5,15,14,13,3,,,,,3,2,0,0,62.3,37.7,4,2,1,1,4,2,484,289,409,214,,,,,,,,,,,,,,,,,"20,60",espn
+25,2026-08-30,01:30,FC Tulsa,Rhode Island FC,1,0,H,,,,8,13,4,5,12,15,4,6,,,,,6,0,0,0,41.6,58.4,2,4,6,1,6,3,359,502,280,413,,,,,,,,,,,,,,,,,8,espn
+25,2026-08-30,02:00,El Paso Locomotive FC,Loudoun United FC,4,1,H,,,,20,9,10,2,8,7,7,7,,,,,2,0,0,0,52.2,47.8,2,0,2,2,1,6,442,400,374,323,,,,,,,,,,,,,,,,,"5,17,30,40,91",espn
+25,2026-08-30,02:30,New Mexico United,San Antonio FC,1,2,A,,,,10,12,2,2,13,14,1,3,,,,,8,4,0,0,67.6,32.4,4,1,8,3,1,1,350,161,303,113,,,,,,,,,,,,,,,,,"7,46,52",espn
+25,2026-08-30,03:00,Monterey Bay,Sacramento Republic FC,1,1,D,,,,8,17,4,1,14,9,2,6,,,,,1,0,0,0,46.0,54.0,1,8,3,0,0,3,384,439,294,340,,,,,,,,,,,,,,,,,"44,84",espn
+25,2026-08-30,03:30,Las Vegas Lights FC,Charleston Battery,0,2,A,,,,19,7,3,2,11,14,5,1,,,,,1,0,0,0,56.1,43.9,5,1,0,3,0,3,475,387,413,314,,,,,,,,,,,,,,,,,"40,59",espn
+25,2026-08-30,03:30,Phoenix Rising FC,Indy Eleven,2,1,H,,,,12,11,4,3,15,13,3,4,,,,,3,2,0,0,56.5,43.5,6,1,3,3,3,2,474,348,405,293,,,,,,,,,,,,,,,,,"5,7,28",espn
+26,2026-09-02,00:00,Charleston Battery,Hartford Athletic,1,2,A,,,,17,12,7,3,9,20,7,5,,,,,1,3,1,0,50.7,49.3,6,2,0,2,1,6,364,337,289,271,,,,,,,,,,,,,,,,,"29,75,97",espn
+26,2026-09-04,00:00,Loudoun United FC,Colorado Springs Switchbacks FC,4,5,A,,,,20,23,6,5,15,11,4,4,,,,,2,0,1,0,47.4,52.6,7,6,2,3,0,3,352,385,288,310,0,0,0,0,,,,,,,,,,,,,"17,38,50,52,60,84,87,91,97",espn
+26,2026-09-05,00:00,Detroit City FC,Hartford Athletic,1,1,D,,,,23,6,6,2,13,21,12,1,,,,,2,1,0,0,73.0,27.0,4,3,0,3,1,6,467,174,391,93,0,0,0,0,,,,,,,,,,,,,"95,100",espn
+26,2026-09-05,00:00,Indy Eleven,Birmingham Legion FC,2,2,D,,,,18,8,9,4,14,8,9,3,,,,,0,2,0,0,50.7,49.3,5,2,2,0,2,7,419,436,346,383,0,0,0,0,,,,,,,,,,,,,"20,40,66,98",espn
+26,2026-09-05,00:00,Sporting JAX,Lexington,3,2,H,,,,16,19,12,7,12,8,2,9,,,,,2,0,0,0,31.3,68.7,0,7,3,1,5,9,240,520,169,433,0,0,0,0,,,,,,,,,,,,,"19,73,84,88,94",espn
+26,2026-09-05,00:30,Rhode Island FC,Louisville City FC,1,1,D,,,,15,10,2,2,11,20,5,2,,,,,1,4,0,0,59.7,40.3,5,2,0,1,1,1,505,336,422,254,0,0,0,0,,,,,,,,,,,,,"18,48",espn
+26,2026-09-05,00:30,Tampa Bay Rowdies,Brooklyn FC,2,0,H,,,,15,4,5,3,14,10,6,3,,,,,2,2,0,0,56.4,43.6,2,0,2,0,3,3,406,318,340,251,0,0,0,0,,,,,,,,,,,,,"24,92",espn
+26,2026-09-06,01:30,San Antonio FC,FC Tulsa,0,0,D,,,,19,5,5,0,13,12,9,1,,,,,1,6,0,0,64.7,35.3,4,2,3,4,0,5,480,267,402,176,0,0,0,0,,,,,,,,,,,,,,espn
+26,2026-09-06,02:00,Orange County SC,Sacramento Republic FC,1,1,D,,,,4,16,2,4,14,10,2,11,,,,,3,2,0,0,35.0,65.0,1,5,1,2,3,1,275,504,186,431,0,0,0,0,,,,,,,,,,,,,"61,83",espn
+26,2026-09-06,03:00,Monterey Bay,Phoenix Rising FC,1,1,D,,,,10,10,3,4,17,7,2,2,,,,,1,0,0,0,58.7,41.3,2,1,1,4,3,2,498,350,416,264,0,0,0,0,,,,,,,,,,,,,"79,88",espn
+26,2026-09-06,03:30,Las Vegas Lights FC,New Mexico United,1,2,A,,,,18,12,5,4,14,12,3,8,,,,,1,4,0,0,42.8,57.2,3,4,3,4,2,4,313,418,246,355,0,0,0,0,,,,,,,,,,,,,"29,34,79",espn
+26,2026-09-06,15:45,Miami FC,Pittsburgh Riverhounds,2,2,D,,,,17,9,7,3,14,11,7,4,,,,,1,2,0,0,64.5,35.5,4,3,1,1,1,5,584,316,517,259,0,0,0,0,,,,,,,,,,,,,"49,53,60,100",espn
+27,2026-09-12,00:00,Birmingham Legion FC,Charleston Battery,2,2,D,,,,8,11,2,6,9,17,1,6,,,,,2,1,0,0,34.8,65.2,3,3,1,1,4,0,314,587,248,511,0,0,0,0,,,,,,,,,,,,,"11,14,21,39",espn
+27,2026-09-12,00:00,Brooklyn FC,Miami FC,1,1,D,,,,11,16,4,7,11,18,6,3,,,,,1,5,0,0,52.4,47.6,2,4,0,3,6,4,332,309,246,225,0,0,0,0,,,,,,,,,,,,,"70,81",espn
+27,2026-09-12,00:00,Hartford Athletic,Tampa Bay Rowdies,3,1,H,,,,12,21,8,9,13,17,1,5,,,,,4,2,1,1,38.9,61.1,1,3,8,1,8,5,269,427,169,333,0,0,0,0,,,,,,,,,,,,,"26,48,79,87",espn
+27,2026-09-12,00:00,Louisville City FC,El Paso Locomotive FC,1,2,A,,,,16,8,6,3,8,7,12,2,,,,,2,1,0,0,53.2,46.8,4,2,3,1,1,5,431,404,343,320,0,0,0,0,,,,,,,,,,,,,"24,45,77",espn
+27,2026-09-12,00:00,Pittsburgh Riverhounds,Loudoun United FC,1,0,H,,,,10,14,2,1,5,8,3,8,,,,,1,2,0,0,40.9,59.1,5,3,2,0,1,1,381,551,287,458,0,0,0,0,,,,,,,,,,,,,8,espn
+27,2026-09-12,00:00,Sporting JAX,Rhode Island FC,0,3,A,,,,12,25,5,10,13,12,5,7,,,,,1,4,0,0,49.2,50.8,4,7,1,3,7,5,435,450,352,366,0,0,0,0,,,,,,,,,,,,,"38,63,90",espn
+27,2026-09-12,02:30,New Mexico United,Indy Eleven,2,2,D,,,,14,18,5,7,9,10,1,4,,,,,3,1,0,0,71.4,28.6,3,4,5,5,5,3,663,254,596,173,0,0,0,0,,,,,,,,,,,,,"16,18,50,59",espn
+27,2026-09-12,03:00,Colorado Springs Switchbacks FC,San Antonio FC,2,1,H,,,,9,7,4,1,12,16,1,4,,,,,2,2,0,0,52.7,47.3,1,3,5,3,0,2,378,331,312,264,0,0,0,0,,,,,,,,,,,,,"67,70,82",espn
+27,2026-09-13,03:00,Oakland Roots,Lexington,1,4,A,,,,15,13,4,8,11,7,11,1,,,,,2,0,0,0,58.2,41.8,5,0,0,0,4,3,452,332,376,245,0,0,0,0,,,,,,,,,,,,,"22,52,78,83,87",espn
+27,2026-09-13,03:00,Orange County SC,Las Vegas Lights FC,0,2,A,,,,10,10,3,5,10,12,7,6,,,,,1,4,0,0,48.0,52.0,3,2,0,2,3,3,429,484,365,411,0,0,0,0,,,,,,,,,,,,,"13,95",espn
+27,2026-09-13,03:00,Phoenix Rising FC,FC Tulsa,2,1,H,,,,9,10,2,4,17,15,1,2,,,,,1,1,0,0,41.4,58.6,4,1,0,3,3,0,335,477,271,408,0,0,0,0,,,,,,,,,,,,,"6,88,94",espn
+27,2026-09-13,03:00,Sacramento Republic FC,Detroit City FC,1,0,H,,,,15,6,6,1,14,6,7,5,,,,,0,0,0,0,48.3,51.7,0,2,3,2,1,5,386,418,314,342,0,0,0,0,,,,,,,,,,,,,14,espn
+28,2026-09-15,00:00,Indy Eleven,Brooklyn FC,4,0,H,,,,11,11,5,1,9,13,3,7,,,,,0,1,1,0,42.8,57.2,2,5,7,1,1,0,367,486,304,429,0,0,0,0,,,,,,,,,,,,,"18,33,40,48",espn
+28,2026-09-16,23:00,Hartford Athletic,Sporting JAX,2,0,H,,,,21,10,10,3,17,10,3,5,,,,,0,4,0,0,64.3,35.7,4,2,4,0,2,8,457,253,383,157,0,0,0,0,,,,,,,,,,,,,"21,83",espn
+28,2026-09-17,01:30,Birmingham Legion FC,New Mexico United,4,4,D,,,,25,11,14,7,17,18,9,0,,,,,3,2,0,0,52.1,47.9,6,0,3,3,3,10,442,425,385,373,0,0,0,0,,,,,,,,,,,,,"11,16,19,64,66,77,87,99",espn
+28,2026-09-19,00:00,Brooklyn FC,FC Tulsa,2,2,D,,,,9,10,3,3,7,20,0,3,,,,,0,4,1,0,34.4,65.6,1,2,1,2,1,1,298,561,213,471,0,0,0,0,,,,,,,,,,,,,"29,37,64,91",espn
+28,2026-09-19,00:00,Charleston Battery,Monterey Bay,1,0,H,,,,7,10,4,3,8,19,8,3,,,,,0,3,0,0,54.9,45.1,1,2,2,0,3,3,443,373,373,318,0,0,0,0,,,,,,,,,,,,,78,espn
+28,2026-09-19,00:00,Detroit City FC,Pittsburgh Riverhounds,1,0,H,,,,6,2,2,1,11,21,2,4,,,,,2,2,0,0,55.7,44.3,2,0,1,2,1,1,469,371,367,252,0,0,0,0,,,,,,,,,,,,,73,espn
+28,2026-09-19,00:00,Lexington,Orange County SC,6,0,H,,,,26,6,14,1,10,16,5,4,,,,,1,1,0,0,54.0,46.0,4,1,3,0,1,8,457,386,402,334,0,0,0,0,,,,,,,,,,,,,"9,15,24,35,49,85",espn
+28,2026-09-19,00:00,Louisville City FC,Loudoun United FC,2,1,H,,,,15,20,5,7,10,9,1,8,,,,,2,3,0,0,44.6,55.4,6,3,0,2,6,3,363,453,306,382,0,0,0,0,,,,,,,,,,,,,"5,38,45",espn
+28,2026-09-19,00:30,Rhode Island FC,Miami FC,1,2,A,,,,8,15,1,6,23,13,4,0,,,,,4,3,0,0,49.6,50.4,2,2,2,1,3,0,394,410,314,331,0,0,0,0,,,,,,,,,,,,,"25,36,74",espn
+28,2026-09-19,00:30,Tampa Bay Rowdies,Birmingham Legion FC,4,0,H,,,,14,17,6,1,17,7,6,7,,,,,2,2,0,0,44.8,55.2,5,9,2,8,1,3,361,454,294,383,0,0,0,0,,,,,,,,,,,,,"30,39,56,60",espn
+28,2026-09-20,00:00,Sacramento Republic FC,San Antonio FC,0,0,D,,,,21,6,5,1,17,19,12,3,,,,,1,2,0,0,57.8,42.2,6,3,1,4,1,5,431,328,369,262,0,0,0,0,,,,,,,,,,,,,,espn
+28,2026-09-20,02:00,Colorado Springs Switchbacks FC,New Mexico United,0,0,D,,,,23,10,5,3,16,8,10,3,,,,,2,1,0,0,61.3,38.7,6,1,1,2,3,4,378,248,297,165,0,0,0,0,,,,,,,,,,,,,,espn
+28,2026-09-20,03:00,Phoenix Rising FC,El Paso Locomotive FC,1,3,A,,,,17,11,4,5,17,22,6,3,,,,,2,4,1,0,52.6,47.4,4,2,3,0,2,2,361,342,288,273,0,0,0,0,,,,,,,,,,,,,"11,41,51,96",espn
+28,2026-09-20,03:30,Las Vegas Lights FC,Hartford Athletic,1,1,D,,,,22,7,5,2,10,13,4,7,,,,,1,4,0,0,68.7,31.3,7,3,1,3,1,3,494,226,405,147,0,0,0,0,,,,,,,,,,,,,"33,70",espn
+28,2026-09-20,22:00,Indy Eleven,Oakland Roots,0,1,A,,,,17,13,7,3,10,17,7,5,,,,,1,2,0,0,51.7,48.3,5,4,0,0,2,6,382,370,272,281,0,0,0,0,,,,,,,,,,,,,59,espn
+29,2026-09-23,17:00,Birmingham Legion FC,Brooklyn FC,4,0,H,,,,15,9,7,2,9,19,4,4,,,,,0,1,0,0,55.4,44.6,6,3,3,2,2,3,498,394,446,340,0,0,0,0,,,,,,,,,,,,,"14,48,84,92",espn
+29,2026-09-25,00:00,Hartford Athletic,Louisville City FC,2,2,D,,,,13,11,4,5,12,14,8,7,,,,,2,3,1,0,38.3,61.7,5,4,2,1,3,2,257,436,174,350,0,0,0,0,,,,,,,,,,,,,"11,48,53,73",espn
+29,2026-09-25,00:30,Sporting JAX,Loudoun United FC,1,4,A,,,,17,16,5,7,10,14,7,4,,,,,1,2,0,0,56.2,43.8,5,4,0,1,3,4,537,424,464,343,0,0,0,0,,,,,,,,,,,,,"4,30,56,58,73",espn
+29,2026-09-26,00:00,Charleston Battery,Rhode Island FC,2,0,H,,,,14,6,6,5,9,14,8,1,,,,,0,3,0,1,58.7,41.3,1,0,3,2,5,4,484,343,409,268,0,0,0,0,,,,,,,,,,,,,"77,84",espn
+29,2026-09-26,00:00,Detroit City FC,Colorado Springs Switchbacks FC,0,0,D,,,,6,7,1,1,18,21,4,4,,,,,2,3,0,0,37.1,62.9,0,0,3,0,1,1,204,366,125,276,0,0,0,0,,,,,,,,,,,,,,espn
+29,2026-09-26,00:00,Indy Eleven,Miami FC,0,2,A,,,,8,9,2,6,16,16,4,1,,,,,2,4,0,0,39.9,60.1,1,2,1,1,4,2,322,534,232,458,0,0,0,0,,,,,,,,,,,,,"17,44",espn
+29,2026-09-26,02:00,El Paso Locomotive FC,FC Tulsa,1,1,D,,,,9,12,5,3,16,18,5,3,,,,,2,6,0,0,66.4,33.6,1,3,1,2,2,4,428,209,358,128,0,0,0,0,,,,,,,,,,,,,"8,17",espn
+29,2026-09-27,01:30,San Antonio FC,Tampa Bay Rowdies,0,0,D,,,,16,4,5,0,16,16,6,6,,,,,1,1,0,0,57.8,42.2,5,0,2,1,0,5,365,259,310,184,0,0,0,0,,,,,,,,,,,,,,espn
+29,2026-09-27,02:00,New Mexico United,Sacramento Republic FC,2,3,A,,,,17,16,6,7,13,12,4,2,,,,,3,3,0,0,71.8,28.2,4,4,3,4,4,4,643,248,556,173,0,0,0,0,,,,,,,,,,,,,"12,49,73,78,85",espn
+29,2026-09-27,03:00,Monterey Bay,Lexington,2,3,A,,,,7,17,3,8,17,11,4,13,,,,,3,0,1,0,52.5,47.5,1,4,1,0,5,1,416,365,341,292,0,0,0,0,,,,,,,,,,,,,"1,5,74,80,85",espn
+29,2026-09-27,03:00,Oakland Roots,Phoenix Rising FC,3,0,H,,,,10,12,8,2,9,15,1,6,,,,,0,2,0,0,32.5,67.5,0,7,0,3,2,5,281,571,185,462,0,0,0,0,,,,,,,,,,,,,"7,22,71",espn
+29,2026-09-27,03:00,Orange County SC,Pittsburgh Riverhounds,1,0,H,,,,10,14,2,3,21,14,5,2,,,,,1,1,0,0,57.7,42.3,4,5,1,2,3,1,485,358,419,290,0,0,0,0,,,,,,,,,,,,,90,espn
+30,2026-09-30,00:00,Brooklyn FC,Detroit City FC,1,3,A,,,,10,14,4,4,12,12,3,4,,,,,0,3,0,0,45.3,54.7,3,5,1,9,1,3,365,434,280,361,0,0,0,0,,,,,,,,,,,,,"53,70,72,93",espn
+30,2026-09-30,00:00,Miami FC,Sporting JAX,4,1,H,,,,12,11,6,3,12,9,2,4,,,,,1,4,0,1,61.2,38.8,2,3,8,1,2,2,488,302,450,251,0,0,0,0,,,,,,,,,,,,,"38,42,43,80,85",espn
+30,2026-09-30,00:30,Rhode Island FC,Indy Eleven,1,0,H,,,,15,13,4,5,11,14,5,6,,,,,3,2,0,0,59.1,40.9,6,4,0,3,5,3,446,298,352,215,0,0,0,0,,,,,,,,,,,,,23,espn
+30,2026-10-01,01:00,FC Tulsa,New Mexico United,1,0,H,,,,20,10,8,6,13,10,8,5,,,,,3,1,0,1,30.8,69.2,10,1,2,2,6,7,222,517,157,435,0,0,0,0,,,,,,,,,,,,,19,espn
+30,2026-10-01,03:00,Sacramento Republic FC,Las Vegas Lights FC,3,2,H,,,,15,11,5,5,11,14,14,6,,,,,3,4,0,0,54.9,45.1,3,1,3,1,3,2,416,355,345,273,0,0,0,0,,,,,,,,,,,,,"13,36,50,58,82",espn
+30,2026-10-03,00:00,Brooklyn FC,Rhode Island FC,1,3,A,,,,7,11,1,6,22,22,6,3,,,,,1,3,0,0,56.9,43.1,4,4,1,5,3,0,372,289,275,209,0,0,0,0,,,,,,,,,,,,,"18,21,55,85",espn
+30,2026-10-03,00:00,Detroit City FC,Birmingham Legion FC,1,0,H,,,,8,6,2,1,19,15,1,4,,,,,3,3,0,0,43.1,56.9,3,3,2,3,1,1,355,480,293,409,0,0,0,0,,,,,,,,,,,,,22,espn
+30,2026-10-03,00:00,Lexington,El Paso Locomotive FC,3,1,H,,,,35,5,11,1,13,4,6,3,,,,,1,0,0,1,60.4,39.6,8,1,2,0,0,8,571,371,527,303,0,0,0,0,,,,,,,,,,,,,"32,37,62,66",espn
+30,2026-10-03,00:30,Tampa Bay Rowdies,Miami FC,1,2,A,,,,16,10,6,4,15,13,7,7,,,,,1,0,0,0,59.6,40.4,4,1,6,1,2,4,414,285,356,214,0,0,0,0,,,,,,,,,,,,,"5,54,60",espn
+30,2026-10-03,23:00,Loudoun United FC,Indy Eleven,1,1,D,,,,30,8,6,2,14,13,8,4,,,,,3,3,0,0,74.2,25.8,13,2,0,0,1,5,606,205,525,137,0,0,0,0,,,,,,,,,,,,,"44,95",espn
+30,2026-10-04,01:00,FC Tulsa,Sacramento Republic FC,1,1,D,,,,4,11,1,4,15,14,2,3,,,,,2,2,0,0,45.7,54.3,1,0,1,1,4,0,331,383,231,294,0,0,0,0,,,,,,,,,,,,,"9,89",espn
+30,2026-10-04,02:00,Colorado Springs Switchbacks FC,Oakland Roots,0,0,D,,,,18,4,4,1,8,11,8,4,,,,,0,0,0,0,63.4,36.6,5,1,3,1,1,4,514,305,431,209,0,0,0,0,,,,,,,,,,,,,,espn
+30,2026-10-04,03:00,Orange County SC,Monterey Bay,1,2,A,,,,12,14,5,6,14,20,4,3,,,,,1,4,1,0,48.3,51.7,2,2,2,0,4,4,376,399,316,346,0,0,0,0,,,,,,,,,,,,,"5,61,65",espn
+30,2026-10-04,03:30,Las Vegas Lights FC,San Antonio FC,1,0,H,,,,14,14,7,5,15,12,8,2,,,,,2,3,0,0,46.1,53.9,2,3,3,2,5,6,387,447,312,382,0,0,0,0,,,,,,,,,,,,,48,espn
+30,2026-10-04,23:00,New Mexico United,Phoenix Rising FC,2,1,H,,,,11,24,6,5,21,16,4,4,,,,,4,4,0,0,46.1,53.9,1,7,1,0,4,4,319,367,257,290,0,0,0,0,,,,,,,,,,,,,"5,72,81",espn
+31,2026-10-09,00:30,Lexington,FC Tulsa,0,0,D,,,,16,5,4,1,12,12,3,1,,,,,1,1,0,0,63.4,36.6,5,2,3,1,1,4,567,324,489,242,0,0,0,0,,,,,,,,,,,,,,espn
+31,2026-10-10,00:00,Detroit City FC,Rhode Island FC,1,0,H,,,,8,9,1,1,9,24,2,2,,,,,0,5,1,0,44.0,56.0,2,2,2,4,1,0,275,348,175,240,0,0,0,0,,,,,,,,,,,,,56,espn
+31,2026-10-10,00:00,Indy Eleven,Tampa Bay Rowdies,1,3,A,,,,10,8,4,4,12,17,5,10,,,,,1,2,0,0,28.4,71.6,4,3,3,1,1,3,197,506,116,436,0,0,0,0,,,,,,,,,,,,,"5,73,85,92",espn
+31,2026-10-10,00:00,Miami FC,Loudoun United FC,0,2,A,,,,16,11,5,3,15,7,3,2,,,,,3,0,0,0,53.1,46.9,3,2,0,6,1,5,509,450,442,384,0,0,0,0,,,,,,,,,,,,,"85,97",espn
+31,2026-10-10,00:00,Pittsburgh Riverhounds,Hartford Athletic,2,1,H,,,,10,9,5,2,11,10,2,1,,,,,2,1,0,0,54.3,45.7,3,1,0,7,1,3,439,355,314,221,0,0,0,0,,,,,,,,,,,,,"6,41,66",espn
+31,2026-10-10,23:00,Charleston Battery,Louisville City FC,0,2,A,,,,10,11,2,3,10,5,6,5,,,,,0,1,0,0,62.4,37.6,4,1,1,3,1,2,540,322,475,263,0,0,0,0,,,,,,,,,,,,,"51,88",espn
+31,2026-10-11,02:00,El Paso Locomotive FC,Orange County SC,2,1,H,,,,20,12,6,2,21,17,10,9,,,,,4,2,0,0,51.9,48.1,6,6,1,1,1,4,395,364,312,295,0,0,0,0,,,,,,,,,,,,,"30,43,51",espn
+31,2026-10-11,02:00,New Mexico United,Monterey Bay,3,1,H,,,,20,19,8,6,12,13,7,3,,,,,1,3,0,0,50.6,49.4,4,5,4,0,5,5,346,329,284,257,0,0,0,0,,,,,,,,,,,,,"18,27,56,58",espn
+31,2026-10-11,03:00,Oakland Roots,San Antonio FC,0,0,D,,,,10,9,3,4,11,10,6,3,,,,,1,3,0,0,54.6,45.4,2,1,0,1,4,3,448,372,368,284,0,0,0,0,,,,,,,,,,,,,,espn
+31,2026-10-11,03:00,Phoenix Rising FC,Las Vegas Lights FC,3,2,H,,,,15,9,5,3,22,16,8,7,,,,,3,1,0,0,33.5,66.5,6,0,2,3,1,2,246,499,182,424,0,0,0,0,,,,,,,,,,,,,"24,30,54,77,85",espn
+31,2026-10-11,03:00,Sacramento Republic FC,Colorado Springs Switchbacks FC,1,1,D,,,,12,9,1,3,10,14,6,3,,,,,2,3,0,0,44.7,55.3,5,1,0,1,2,0,291,362,208,286,0,0,0,0,,,,,,,,,,,,,"48,75",espn
+32,2026-10-14,00:00,Hartford Athletic,Charleston Battery,1,1,D,,,,8,11,2,2,14,11,5,4,,,,,1,2,0,0,37.6,62.4,4,4,2,2,2,1,274,482,189,413,0,0,0,0,,,,,,,,,,,,,"42,75",espn
+32,2026-10-14,00:00,Sporting JAX,Birmingham Legion FC,0,1,A,,,,10,14,2,7,19,11,6,6,,,,,4,1,0,0,47.4,52.6,5,6,0,3,6,2,431,494,367,436,0,0,0,0,,,,,,,,,,,,,37,espn
+32,2026-10-14,00:30,Rhode Island FC,Loudoun United FC,1,0,H,,,,26,7,5,2,16,9,9,5,,,,,0,3,1,0,40.7,59.3,11,3,2,3,2,3,347,517,288,435,0,0,0,0,,,,,,,,,,,,,3,espn
+32,2026-10-17,00:00,Hartford Athletic,Brooklyn FC,2,3,A,,,,22,5,8,3,10,15,6,0,,,,,0,3,0,1,59.3,40.7,2,1,4,1,0,6,482,336,386,245,0,0,0,0,,,,,,,,,,,,,"21,55,57,63,79",espn
+32,2026-10-17,00:00,Louisville City FC,Indy Eleven,4,1,H,,,,14,9,5,5,15,10,4,4,,,,,2,1,0,0,55.8,44.2,4,3,0,1,4,1,605,468,532,394,0,0,0,0,,,,,,,,,,,,,"7,33,43,51,71",espn
+32,2026-10-17,00:00,Miami FC,Charleston Battery,1,2,A,,,,15,18,4,6,7,9,5,12,,,,,1,0,0,0,50.0,50.0,3,6,3,3,4,3,415,403,352,349,0,0,0,0,,,,,,,,,,,,,"25,74,77",espn
+32,2026-10-17,00:30,Rhode Island FC,Pittsburgh Riverhounds,1,1,D,,,,18,3,6,1,14,15,6,0,,,,,1,0,0,0,59.5,40.5,5,0,1,1,0,5,477,326,382,244,0,0,0,0,,,,,,,,,,,,,"74,95",espn
+32,2026-10-17,00:30,Tampa Bay Rowdies,Detroit City FC,1,0,H,,,,8,4,2,2,16,24,2,4,,,,,2,4,0,0,48.6,51.4,3,0,0,2,2,1,304,325,225,256,0,0,0,0,,,,,,,,,,,,,88,espn
+32,2026-10-18,01:00,FC Tulsa,Oakland Roots,2,4,A,,,,15,10,3,6,14,19,4,2,,,,,0,0,0,0,53.2,46.8,6,1,1,2,2,1,448,405,356,295,0,0,0,0,,,,,,,,,,,,,"3,21,49,60,83,87",espn
+32,2026-10-18,01:30,San Antonio FC,New Mexico United,1,0,H,,,,16,5,4,1,16,15,6,3,,,,,4,1,1,1,48.8,51.2,4,2,1,4,1,3,398,416,330,357,0,0,0,0,,,,,,,,,,,,,29,espn
+32,2026-10-18,02:00,El Paso Locomotive FC,Sacramento Republic FC,0,1,A,,,,9,7,4,2,12,15,2,5,,,,,2,0,0,0,51.0,49.0,1,1,10,3,1,4,392,368,306,267,0,0,0,0,,,,,,,,,,,,,87,espn
+32,2026-10-18,03:00,Monterey Bay,Colorado Springs Switchbacks FC,0,1,A,,,,7,15,2,4,26,16,2,9,,,,,3,2,0,0,51.4,48.6,0,5,1,3,2,2,345,322,270,243,0,0,0,0,,,,,,,,,,,,,28,espn
+32,2026-10-18,03:00,Orange County SC,Phoenix Rising FC,1,3,A,,,,13,15,5,8,10,24,9,6,,,,,2,4,0,0,62.2,37.8,4,3,0,2,5,4,452,268,375,190,0,0,0,0,,,,,,,,,,,,,"10,19,58,76",espn
+32,2026-10-18,03:30,Las Vegas Lights FC,Lexington,3,5,A,,,,8,16,3,5,15,14,2,9,,,,,1,0,0,0,51.0,49.0,1,6,2,1,0,0,448,418,370,331,0,0,0,0,,,,,,,,,,,,,"4,25,39,47,62,75,81,91",espn
+32,2026-10-18,22:00,Birmingham Legion FC,Loudoun United FC,0,0,D,,,,18,13,3,3,11,9,5,5,,,,,1,0,0,0,60.5,39.5,7,4,2,1,3,3,580,381,519,303,0,0,0,0,,,,,,,,,,,,,,espn
+33,2026-10-21,00:30,Sporting JAX,Louisville City FC,0,2,A,,,,8,12,1,5,10,12,3,9,,,,,2,3,0,0,47.3,52.7,2,4,0,2,4,1,462,509,373,422,0,0,0,0,,,,,,,,,,,,,"77,85",espn
+33,2026-10-21,23:30,Brooklyn FC,Birmingham Legion FC,1,2,A,,,,10,5,3,2,23,15,4,1,,,,,2,2,0,0,44.7,55.3,2,2,3,1,0,2,417,525,327,442,0,0,0,0,,,,,,,,,,,,,"7,18,63",espn
+33,2026-10-24,00:00,Hartford Athletic,Rhode Island FC,2,1,H,,,,6,6,3,3,17,10,4,3,,,,,3,4,0,0,49.0,51.0,1,0,1,0,2,1,350,366,227,250,0,0,0,0,,,,,,,,,,,,,"25,68,78",espn
+33,2026-10-24,00:00,Louisville City FC,Detroit City FC,0,0,D,,,,6,9,1,3,14,9,6,3,,,,,3,2,0,0,54.9,45.1,0,3,7,3,3,1,431,361,357,276,0,0,0,0,,,,,,,,,,,,,,espn
+33,2026-10-24,00:00,Pittsburgh Riverhounds,Birmingham Legion FC,2,1,H,,,,18,12,5,2,20,7,5,6,,,,,1,0,0,0,45.4,54.6,3,5,2,1,1,3,423,501,339,412,0,0,0,0,,,,,,,,,,,,,"55,56,82",espn
+33,2026-10-24,00:30,Tampa Bay Rowdies,Sporting JAX,2,0,H,,,,18,5,8,1,13,10,7,3,,,,,4,6,0,0,61.1,38.9,3,1,0,1,1,6,428,279,371,214,0,0,0,0,,,,,,,,,,,,,"29,82",espn
+33,2026-10-24,22:00,Loudoun United FC,Brooklyn FC,4,3,H,,,,18,12,11,5,12,12,3,2,,,,,2,1,0,0,59.6,40.4,2,1,1,1,2,6,571,379,502,320,0,0,0,0,,,,,,,,,,,,,"3,17,23,47,48,65,88",espn
+33,2026-10-24,23:00,Charleston Battery,Indy Eleven,1,0,H,,,,13,13,3,4,7,10,3,4,,,,,0,0,0,0,82.6,17.4,7,3,1,1,3,2,688,138,623,69,0,0,0,0,,,,,,,,,,,,,78,espn
+33,2026-10-25,01:30,San Antonio FC,Orange County SC,2,1,H,,,,13,8,4,2,14,12,5,2,,,,,1,3,0,0,57.5,42.5,4,1,2,3,1,2,466,349,389,267,0,0,0,0,,,,,,,,,,,,,"15,58,86",espn
+33,2026-10-25,02:00,Colorado Springs Switchbacks FC,FC Tulsa,2,0,H,,,,8,7,3,2,7,19,1,3,,,,,1,3,1,0,52.0,48.0,0,1,0,6,2,1,341,310,261,228,0,0,0,0,,,,,,,,,,,,,"31,60",espn
+33,2026-10-25,02:00,El Paso Locomotive FC,New Mexico United,0,1,A,,,,17,10,3,3,7,16,1,3,,,,,0,2,0,0,53.3,46.7,6,3,0,2,2,3,370,323,272,228,0,0,0,0,,,,,,,,,,,,,94,espn
+33,2026-10-25,03:00,Monterey Bay,Las Vegas Lights FC,2,1,H,,,,8,20,2,4,12,7,1,7,,,,,4,2,1,0,53.3,46.7,1,5,2,4,3,0,495,427,423,353,0,0,0,0,,,,,,,,,,,,,"74,79,88",espn
+33,2026-10-25,03:00,Phoenix Rising FC,Lexington,3,3,D,,,,10,11,2,6,22,10,7,5,,,,,4,2,0,0,32.7,67.3,4,1,0,0,3,0,246,547,170,469,0,0,0,0,,,,,,,,,,,,,"10,29,46,53,65,77",espn
+33,2026-10-25,03:00,Sacramento Republic FC,Oakland Roots,3,2,H,,,,18,9,8,5,9,12,3,3,,,,,0,2,0,0,51.8,48.2,3,3,1,1,2,5,516,477,427,389,0,0,0,0,,,,,,,,,,,,,"2,45,50,81,90",espn
+34,2026-10-30,00:00,Charleston Battery,Rhode Island FC,1,1,D,,,,18,17,3,5,18,29,9,6,,,,,5,6,0,0,68.1,31.9,11,6,2,2,4,2,658,302,552,203,,,,,,,,,,,,,,,,,"28,94",espn
+34,2026-10-30,00:30,Tampa Bay Rowdies,Miami FC,1,1,D,,,,17,12,4,3,18,18,8,1,,,,,4,8,0,1,47.3,52.7,4,3,4,0,2,3,432,501,355,401,,,,,,,,,,,,,,,,,"34,44",espn
+34,2026-10-30,23:30,Louisville City FC,Pittsburgh Riverhounds,1,0,H,,,,13,5,5,1,15,16,7,2,,,,,3,2,0,0,47.8,52.2,2,1,2,2,1,4,613,680,477,541,,,,,,,,,,,,,,,,,106,espn
+34,2026-10-31,01:00,Detroit City FC,Hartford Athletic,1,2,A,,,,20,7,8,3,3,14,6,3,,,,,0,0,1,0,50.6,49.4,4,3,0,5,0,7,350,340,239,234,,,,,,,,,,,,,,,,,"33,45,75",espn
+34,2026-10-31,02:00,El Paso Locomotive FC,San Antonio FC,2,1,H,,,,10,14,3,7,16,16,4,8,,,,,7,4,0,0,40.7,59.3,3,1,2,3,5,0,260,368,191,296,,,,,,,,,,,,,,,,,"14,54,84",espn
+34,2026-11-01,20:00,Lexington,Colorado Springs Switchbacks FC,1,1,D,,,,14,22,2,4,27,16,4,8,,,,,4,1,0,0,41.1,58.9,5,6,0,1,3,1,368,502,271,409,,,,,,,,,,,,,,,,,"12,78",espn
+35,2026-11-02,02:32,New Mexico United,Phoenix Rising FC,2,0,H,,,,12,14,8,4,16,20,4,6,,,,,1,1,0,2,51.7,48.3,3,5,2,3,4,6,299,265,237,208,,,,,,,,,,,,,,,,,"7,48",espn
+35,2026-11-02,03:00,Sacramento Republic FC,FC Tulsa,1,0,H,,,,11,7,3,1,17,17,3,5,,,,,4,1,0,0,60.0,40.0,3,3,2,1,1,2,439,286,357,197,,,,,,,,,,,,,,,,,88,espn
+35,2026-11-08,01:00,Louisville City FC,Miami FC,3,2,H,,,,26,5,6,3,12,12,15,0,,,,,0,3,0,0,53.2,46.8,4,1,2,1,1,3,410,401,349,318,,,,,,,,,,,,,,,,,"19,32,79,90,98",espn
+35,2026-11-08,01:30,Charleston Battery,Hartford Athletic,3,3,D,,,,26,16,6,7,17,17,11,5,,,,,2,2,0,0,67.8,32.2,10,2,0,7,4,3,668,316,560,205,,,,,,,,,,,,,,,,,"13,16,31,80,83,97",espn
+35,2026-11-08,03:30,New Mexico United,Colorado Springs Switchbacks FC,4,0,H,,,,18,18,8,3,9,13,4,6,,,,,2,2,0,1,40.6,59.4,3,6,2,0,3,4,255,371,177,287,,,,,,,,,,,,,,,,,"2,29,44,71",espn
+35,2026-11-08,04:00,Sacramento Republic FC,El Paso Locomotive FC,2,1,H,,,,17,16,5,6,13,14,5,3,,,,,2,0,0,0,40.4,59.6,4,3,0,1,5,3,348,542,262,435,,,,,,,,,,,,,,,,,"14,21,57",espn
+36,2026-11-14,00:00,Charleston Battery,Louisville City FC,0,2,A,,,,21,6,6,3,10,12,14,1,,,,,1,0,0,0,70.8,29.2,8,3,1,1,1,6,620,262,534,180,,,,,,,,,,,,,,,,,"9,68",espn
+37,2026-11-17,03:00,New Mexico United,Sacramento Republic FC,1,2,A,,,,17,14,10,6,10,9,9,6,,,,,0,1,0,0,60.5,39.5,3,2,4,0,4,7,691,449,582,354,,,,,,,,,,,,,,,,,"52,71,102",espn
+37,2026-11-21,18:00,Sacramento Republic FC,Louisville City FC,1,1,D,,,,18,16,4,3,17,15,10,4,,,,,1,1,0,0,65.0,35.0,4,6,1,3,2,3,907,475,775,350,,,,,,,,,,,,,,,,,"14,31",espn

@@ -1,45 +1,61 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
 JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Unibetuk,2.9,2.9,2.45,2.65,3.1,2.55
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Betway,2.9,2.9,2.4,2.4,3.3,2.63
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,BetUK,2.85,2.85,2.4,2.6,3.1,2.5
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,BetMGM.uk,2.85,2.88,2.4,2.55,3.15,2.45
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Betfair,2.8,2.88,2.45,2.5,3.2,2.6
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Betfred,2.6,2.8,2.5,2.38,3.1,2.5
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,7BetUK,2.71,3.0,2.4,2.14,3.33,2.83
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Paddy Power,2.8,2.88,2.45,2.5,3.2,2.6
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,10bet,2.7,3.0,2.55,2.7,3.0,2.55
 JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,William Hill,2.9,2.7,2.45,2.9,2.7,2.45
-JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Skybet,2.8,2.88,2.45,2.45,3.1,2.5
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,7BetUK,2.71,3.0,2.4,2.14,3.33,2.83
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Betfred,2.6,2.8,2.5,2.38,3.1,2.5
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,BetUK,2.85,2.85,2.4,2.6,3.1,2.5
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Paddy Power,2.88,2.8,2.45,2.5,3.2,2.6
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Ladbrokes,2.8,2.8,2.45,2.8,2.8,2.45
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Skybet,2.88,2.8,2.45,2.45,3.1,2.5
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,SpreadEX,2.9,2.75,2.45,2.9,2.75,2.45
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Betway,2.9,2.9,2.4,2.4,3.3,2.63
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Coral,2.8,2.8,2.45,2.8,2.8,2.45
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,Betfair,2.88,2.8,2.45,2.5,3.2,2.6
+JAM_20261220T2300_waterhouse_vs_portmore,UkAozDMk,BetMGM.uk,2.85,2.88,2.4,2.55,3.15,2.45
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,William Hill,3.6,3.6,1.75,3.6,3.6,1.75
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,Skybet,3.6,3.8,1.73,3.6,3.8,1.73
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,10bet,3.85,3.8,1.73,3.75,4.1,1.7
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,7BetUK,3.6,3.8,1.73,2.83,3.75,2.0
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,Paddy Power,3.7,4.0,1.73,3.7,4.0,1.73
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,SpreadEX,3.6,3.8,1.73,3.6,3.8,1.73
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,Betfred,3.6,3.75,1.67,3.5,3.75,1.67
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,Betfair,3.7,4.0,1.73,3.7,3.9,1.73
+JAM_20261220T2000_treasure-beach_vs_molynes-united,n3Q7seUF,Betway,3.6,4.0,1.73,3.6,4.0,1.73
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,BetUK,2.05,3.2,3.25,2.02,3.5,3.1
 JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,BetMGM.uk,2.0,3.25,3.2,2.0,3.5,3.0
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Betfred,1.95,3.2,3.1,2.0,3.3,2.88
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Betfair,2.0,3.25,3.3,2.0,3.5,3.1
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Betfred,2.0,3.1,3.1,2.0,3.3,2.88
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Ladbrokes,2.05,3.2,3.25,2.05,3.2,3.25
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Betway,2.05,3.3,3.3,2.0,3.6,3.0
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Coral,2.05,3.2,3.25,2.05,3.2,3.25
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,SpreadEX,2.05,3.1,3.25,2.05,3.1,3.25
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,William Hill,2.0,3.0,3.3,2.0,3.0,3.3
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,10bet,2.05,3.3,3.25,2.05,3.55,3.0
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Skybet,2.0,3.1,3.25,2.0,3.4,3.0
+JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Unibetuk,2.05,3.25,3.25,2.05,3.5,3.1
 JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,7BetUK,2.05,3.14,3.2,1.95,3.67,3.0
 JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Paddy Power,2.0,3.25,3.3,2.0,3.5,3.1
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Unibetuk,2.05,3.25,3.25,2.05,3.5,3.1
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,William Hill,2.0,3.0,3.3,2.0,3.0,3.3
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,10bet,1.95,3.3,3.5,2.05,3.55,3.0
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Skybet,2.0,3.1,3.25,2.0,3.4,3.0
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Ladbrokes,2.05,3.2,3.25,2.05,3.2,3.25
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Coral,2.05,3.2,3.25,2.05,3.2,3.25
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Betway,2.05,3.3,3.3,2.0,3.6,3.0
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,Betfair,2.0,3.25,3.3,2.0,3.5,3.1
-JAM_20261220T2000_mount-pleasant_vs_tru-juice-fc,KGOFuZbS,BetUK,2.05,3.2,3.25,2.02,3.5,3.1
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Betway,8.0,5.75,1.25,8.5,5.0,1.3
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Unibetuk,10.0,6.0,1.22,7.5,4.75,1.34
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,William Hill,9.5,5.0,1.25,10.0,5.0,1.22
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,10bet,10.6,5.4,1.22,7.0,4.4,1.36
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Skybet,8.5,5.75,1.22,7.0,4.75,1.29
 JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,7BetUK,7.0,5.33,1.25,8.5,4.33,1.3
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,10bet,8.5,5.5,1.25,7.0,4.4,1.36
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,William Hill,9.5,5.0,1.25,10.0,5.0,1.22
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Unibetuk,9.0,5.75,1.25,7.5,4.75,1.34
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Betway,8.5,5.75,1.25,8.5,5.0,1.3
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Coral,7.5,5.25,1.25,8.5,5.75,1.22
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,BetMGM.uk,8.5,5.5,1.22,7.0,4.7,1.31
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,BetUK,8.5,5.4,1.24,7.0,4.6,1.33
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Betfred,8.5,5.5,1.22,8.0,4.6,1.29
 JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Betfair,9.0,6.0,1.2,7.5,5.0,1.29
 JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Paddy Power,9.0,6.0,1.2,7.5,5.0,1.29
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,BetUK,9.5,5.6,1.22,7.0,4.6,1.33
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,BetMGM.uk,9.0,5.75,1.2,7.0,4.7,1.31
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Betfred,9.0,5.5,1.22,8.0,4.6,1.29
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Ladbrokes,8.5,5.75,1.22,8.5,5.75,1.22
-JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Coral,8.5,5.75,1.22,8.5,5.75,1.22
-JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,7BetUK,1.71,3.5,4.0,1.62,3.6,4.5
-JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,10bet,1.73,3.7,4.0,1.6,3.65,5.0
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Ladbrokes,7.5,5.25,1.25,8.5,5.75,1.22
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,SpreadEX,8.0,5.5,1.22,8.0,5.5,1.22
+JAM_20261220T2000_humble-lions_vs_tivoli,vwNaqHa3,Skybet,8.5,5.75,1.22,7.0,4.75,1.29
+JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,Skybet,1.67,3.6,4.0,1.57,3.6,4.75
 JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,William Hill,1.67,3.5,4.0,1.75,3.25,4.0
 JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,Betway,1.67,3.8,4.0,1.62,3.8,4.5
 JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,Betfair,1.67,3.8,4.2,1.57,3.75,5.0
-JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,Skybet,1.67,3.6,4.0,1.57,3.6,4.75
+JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,Betfred,1.67,3.4,4.0,1.67,3.3,4.0
 JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,Paddy Power,1.67,3.8,4.2,1.57,3.75,5.0
-JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,Betfred,1.67,3.5,3.75,1.67,3.3,4.0
+JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,7BetUK,1.68,3.67,4.0,1.62,3.6,4.5
+JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,SpreadEX,1.67,3.75,4.0,1.67,3.75,4.0
+JAM_20261220T2000_cavalier_vs_fc-dunbeholden,CWUDLD7d,10bet,1.67,3.65,4.4,1.6,3.65,5.0
