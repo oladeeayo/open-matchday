@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "open-matchday: free 2026/27 football results, fixtures and match statistics"
+title: "open-matchday: free 2026/27 football results, fixtures, stats, xG and player box scores"
 abstract: >-
   A daily-updated CSV dataset of 2026/27 football match results, upcoming
-  fixtures, half-time scores, goal minutes and match statistics (shots, fouls,
-  cards, corners) for 75 competitions across Europe and the world, compiled
-  from free, keyless public sources.
+  fixtures, half-time scores, goal events, team statistics (shots, fouls,
+  cards, 1H/2H corners, possession, passes, xG, big chances, box shots),
+  player box scores, and pre-match odds for 147 competitions worldwide,
+  compiled from free public sources.
 authors:
   - name: "open-matchday contributors"
 repository-code: "https://github.com/oladeeayo/open-matchday"

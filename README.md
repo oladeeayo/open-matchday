@@ -1,314 +1,191 @@
 # open-matchday
 
-**Free, open football data for 2026/27 — 75 competitions as clean CSV files, refreshed every day.**
+**Free, daily-updated open football data for 2026/27 — 147 competitions, 18,700+ results, 12,300+ fixtures, match stats, xG, goal events, player box scores & pre-match odds as clean CSVs.**
 
-![Updated daily](https://img.shields.io/badge/data-updated%20daily-brightgreen)
-![Season 2026/27](https://img.shields.io/badge/season-2026%2F27-blue)
-![CSV](https://img.shields.io/badge/format-CSV-informational)
-![No API key](https://img.shields.io/badge/API%20key-none-brightgreen)
-![Free for non-commercial use](https://img.shields.io/badge/use-free%20non--commercial-lightgrey)
+[![Updated daily](https://img.shields.io/badge/data-updated%20daily-16a34a)](build_summary.json)
+[![Competitions](https://img.shields.io/badge/competitions-147-2563eb)](LEAGUE_INDEX.md)
+[![Matches](https://img.shields.io/badge/results-18%2C700%2B-0f172a)](build_summary.json)
+[![Season 2026/27](https://img.shields.io/badge/season-2026%2F27-0284c7)](LEAGUE_INDEX.md)
+[![Format CSV](https://img.shields.io/badge/format-UTF--8%20CSV-475569)](DATA_DICTIONARY.md)
+[![No API key](https://img.shields.io/badge/API%20key-none-16a34a)](#quick-start)
 
-Match results, upcoming fixtures, half-time scores, goal minutes and detailed
-match statistics — **shots, shots on target, fouls, yellow/red cards and
-corners** (including first- and second-half corner splits) — for the
-**Premier League, La Liga, Serie A, Bundesliga and Ligue 1**, the UEFA
-Champions/Europa/Conference Leagues, and 70 more competitions across Europe,
-South America, North America, Asia and Oceania.
+Clean, keyless, open football (soccer) datasets covering the **Premier League, La Liga, Serie A, Bundesliga, Ligue 1**, **UEFA Champions / Europa / Conference Leagues**, domestic cups, top European divisions, EFL 1–4, Scotland 1–4, Brasileirão, Liga Profesional, MLS, Liga MX, Saudi Pro League, J1 League, and **130+ more leagues worldwide** — refreshed automatically every day at **00:00 UTC**.
 
-One fixed schema across every league. No API key, no signup, no rate limits,
-no paid feed — plain UTF-8 CSV you can `curl`, load with pandas/DuckDB/R, or
-commit into your own project.
+No API key. No signup. No rate limits. Just plain UTF-8 CSV you can `curl`, stream via jsDelivr CDN, or query straight over HTTP with **pandas**, **Polars**, **DuckDB**, **R**, or **JavaScript**.
 
 ```bash
 curl -O https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv
 ```
 
-> **Season code:** folder and file names use `2627` = 2026/27. Calendar-year
-> competitions (Brazil, Argentina, Mexico, USA, Japan, China) run Jan–Dec and
-> therefore also contain their early-2026 matches.
+> **Season code:** `2627` = 2026/27. Calendar-year leagues (Brazil, Argentina, Mexico, USA, Sweden, Norway, Peru, Japan, China) run Jan–Dec and include their early-2026 matches.
 
 ---
 
-## Contents
+## Why open-matchday?
 
-- [Get the data](#get-the-data)
-- [Quick start](#quick-start)
-- [What you get](#what-you-get)
-- [Find your competition](#find-your-competition)
-- [Data dictionary](#data-dictionary)
-- [Coverage and freshness](#coverage-and-freshness)
-- [How it is built](#how-it-is-built)
-- [Limitations](#limitations)
-- [License and attribution](#license-and-attribution)
-- [Need more advanced data?](#need-more-advanced-data)
-- [Citation](#citation)
-- [Repository layout](#repository-layout)
+| | |
+|---|---|
+| **Competitions** | **147** across Europe, South America, North America, Asia, Africa & Oceania ([LEAGUE_INDEX.md](LEAGUE_INDEX.md)) |
+| **Finished matches** | **18,700+** results and growing daily ([build_summary.json](build_summary.json)) |
+| **Upcoming fixtures** | **12,300+** fixtures |
+| **Core match stats** | Scores, HT scores, shots, SOT, fouls, yellow/red cards, corners (**full-match + 1H/2H splits**) |
+| **Enriched stats** *(rolling out)* | `xG`, `xGOT`, `xA`, big chances, box shots, box touches, possession, passes, crosses, saves, offsides, blocked shots |
+| **Goal events & players** *(rolling out)* | Minute, side (`H`/`A`), running score, scorer, assist, type (`goals_2627.csv`) + player box scores & minutes (`players_2627.csv`, **62 competitions**) |
+| **Pre-match odds** | Multi-bookmaker 1X2, over/under, BTTS, handicaps & HT/FT scopes (`odds_*.csv`) |
+| **Update cadence** | Daily at **00:00 UTC** via GitHub Actions (validated before publish) |
+| **Access** | Raw GitHub, jsDelivr CDN, ZIP download, shallow `git clone` |
+| **Cost** | Free for informational, research, and non-commercial use |
 
-## Get the data
+---
 
-Four ways, pick whichever fits you:
+## Quick Start
 
-**1. One-off download — no git needed.** Grab the whole dataset as a ZIP:
-
-```
-https://github.com/oladeeayo/open-matchday/archive/refs/heads/master.zip
-```
-
-**2. Single file with `curl`.**
-
-```bash
-curl -O https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ESP_1_la-liga/results_2627.csv
-```
-
-**3. Shallow clone (only the current state, no history):**
-
-```bash
-git clone --depth 1 https://github.com/oladeeayo/open-matchday.git
-```
-
-**4. Hotlink via CDN.** [jsDelivr](https://www.jsdelivr.com/) mirrors the
-repository with edge caching — friendlier for web apps and repeated reads:
-
-```
-https://cdn.jsdelivr.net/gh/oladeeayo/open-matchday@master/data/ENG_1_premier-league/results_2627.csv
-```
-
-For reproducible research, pin a commit SHA instead of `master`:
-
-```bash
-git rev-parse HEAD
-# then use .../open-matchday/<sha>/data/...
-```
-
-## Quick start
-
-### pandas
-
+### Python (`pandas`)
 ```python
 import pandas as pd
 
 BASE = "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data"
 df = pd.read_csv(f"{BASE}/ENG_1_premier-league/results_2627.csv")
 
-df[df.gw == 6]                                  # one gameweek
-df[df.home == "Arsenal"]                        # one team
-df.groupby("home")["ft_home"].sum().sort_values(ascending=False)   # home goals
+df[df.gw == 6]                                                       # one matchday
+df[df.home == "Arsenal"]                                             # one team at home
+df.groupby("home")["ft_home"].mean().sort_values(ascending=False)    # avg home goals
 ```
 
-### DuckDB (query the CSV over HTTP, no download)
-
+### DuckDB (query directly over HTTP, zero download)
 ```sql
 SELECT home,
-       count(*)                    AS played,
-       sum(ft_home)                AS goals_for,
-       avg(home_corners)           AS avg_corners
+       count(*)          AS played,
+       avg(ft_home)      AS avg_goals,
+       avg(home_corners) AS avg_corners
 FROM read_csv_auto(
   'https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv'
 )
 GROUP BY home
-ORDER BY goals_for DESC;
+ORDER BY avg_goals DESC;
+```
+
+### Python (`polars`)
+```python
+import polars as pl
+df = pl.read_csv("https://cdn.jsdelivr.net/gh/oladeeayo/open-matchday@master/data/ESP_1_la-liga/results_2627.csv")
+print(df.head(5))
 ```
 
 ### R
-
 ```r
-df <- read.csv("https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ESP_1_la-liga/results_2627.csv")
-subset(df, home == "Real Madrid")
+df <- read.csv("https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv")
+subset(df, home == "Inter")
 ```
 
-## What you get
-
-| | |
-|---|---|
-| **Competitions** | 75 (see [LEAGUE_INDEX.md](LEAGUE_INDEX.md)) |
-| **Finished matches** | 8,500+ result rows and growing daily |
-| **Upcoming fixtures** | 9,100+ fixture rows |
-| **Goal events** | 1,900+ goal rows (top-5 leagues, Germany 1–3, UEFA) |
-| **Format** | UTF-8 CSV, one folder per competition, fixed header |
-| **Update cadence** | Daily at 00:00 UTC via GitHub Actions |
-| **Access** | ZIP download, git clone, raw GitHub, jsDelivr CDN |
-| **Cost** | Free for informational, non-commercial use |
-
-Every competition folder contains:
-
+### JavaScript / Browser (`fetch`)
+```js
+const url = "https://cdn.jsdelivr.net/gh/oladeeayo/open-matchday@master/data/ENG_1_premier-league/fixtures_2627.csv";
+const csv = await fetch(url).then((r) => r.text());
 ```
+
+### Download options
+- **ZIP (all 147 competitions):** `https://github.com/oladeeayo/open-matchday/archive/refs/heads/master.zip`
+- **Shallow clone:** `git clone --depth 1 https://github.com/oladeeayo/open-matchday.git`
+- **Edge CDN (faster for web apps):** `https://cdn.jsdelivr.net/gh/oladeeayo/open-matchday@master/data/<FOLDER>/results_2627.csv`
+- **Reproducible pin:** replace `@master` with a specific commit SHA from `git rev-parse HEAD`.
+
+---
+
+## Per-Competition Files
+
+```text
 data/ENG_1_premier-league/
-    results_2627.csv    finished matches — score, HT, stats, corners, goal minutes
-    fixtures_2627.csv   upcoming matches — gw, date, time, home, away
-    goals_2627.csv      goal-by-goal detail (only where a provider supplies it)
+  results_2627.csv        finished matches: scores, HT, shots, corners (1H/2H), cards,
+                          possession, passes, crosses, xG/xGOT/xA, big chances, box shots
+  fixtures_2627.csv       upcoming fixtures (gw, date, time, home, away)
+  goals_2627.csv          goal-by-goal events (minute, score, scorer, side, assist, type)
+  players_2627.csv        player box scores & minutes (where ESPN rosters are available)
+  odds_fixtures_2627.csv  upcoming fixtures joined to pre-match best odds
+  odds_1x2_2627.csv       full-time 1X2 opening & current bookmaker prices
+  odds_markets_2627.csv   1X2, DC, O/U, BTTS, DNB, handicaps, HT/FT across FT/1H/2H
+  over25_2627.csv         next-round Poisson O2.5 baseline check (informational only)
 ```
 
-## Find your competition
+> **Note:** Newly added enrichment fields (`xG`, `xGOT`, `xA`, `big_chances`, `box_shots`, `box_touches`, `possession`, `passes`, `crosses`, `saves`, `offsides`, `players_2627.csv`, and expanded `goals_2627.csv`) are populated as the daily build refreshes each competition.
+
+---
+
+## Popular Competitions
 
 Folder names follow `<COUNTRY>_<TIER>_<league-slug>`:
 
-| Folder | Competition |
-|---|---|
-| `ENG_1_premier-league` | Premier League |
-| `ESP_1_la-liga` | La Liga |
-| `GER_1_bundesliga` | Bundesliga |
-| `ITA_1_serie-a` | Serie A |
-| `FRA_1_ligue-1` | Ligue 1 |
-| `NED_1_eredivisie` | Eredivisie |
-| `POR_1_primeira-liga` | Primeira Liga |
-| `BEL_1_pro-league` | Belgian Pro League |
-| `TUR_1_super-lig` | Süper Lig |
-| `GRE_1_super-league` | Super League Greece |
-| `UEFA_1_champions-league` | UEFA Champions League |
-| `ENG_2_championship` | EFL Championship |
-| `BRA_1_serie-a` | Brasileirão Série A |
-| `USA_1_mls` | Major League Soccer |
+| Folder | Competition | Folder | Competition |
+|---|---|---|---|
+| `ENG_1_premier-league` | Premier League | `NED_1_eredivisie` | Eredivisie |
+| `ESP_1_la-liga` | La Liga | `POR_1_primeira-liga` | Primeira Liga |
+| `GER_1_bundesliga` | Bundesliga | `BEL_1_pro-league` | Belgian Pro League |
+| `ITA_1_serie-a` | Serie A | `TUR_1_super-lig` | Süper Lig |
+| `FRA_1_ligue-1` | Ligue 1 | `SCO_1_premiership` | Scottish Premiership |
+| `UEFA_1_champions-league` | UEFA Champions League | `ENG_2_championship` | EFL Championship |
+| `UEFA_1_europa-league` | UEFA Europa League | `BRA_1_serie-a` | Brasileirão Série A |
+| `UEFA_1_conference-league` | UEFA Conference League | `ARG_1_liga-profesional` | Liga Profesional |
+| `USA_1_mls` | Major League Soccer | `MEX_1_liga-mx` | Liga MX |
+| `SAU_1_pro-league` | Saudi Pro League | `JPN_1_j1-league` | J1 League |
 
-The complete list of all 75 competitions, with the source used for each, is in
-**[LEAGUE_INDEX.md](LEAGUE_INDEX.md)**.
+Full list of all **147 competitions**: **[LEAGUE_INDEX.md](LEAGUE_INDEX.md)**.  
+Field-by-field schema & nullability: **[DATA_DICTIONARY.md](DATA_DICTIONARY.md)**.
 
-## Data dictionary
+---
 
-Full field-by-field documentation (types, nullability, sources, examples):
-**[DATA_DICTIONARY.md](DATA_DICTIONARY.md)**.
+## How It Is Built
 
-`results_<season>.csv` in brief:
+A dependency-free Python pipeline merges multiple keyless public sources daily, normalises team names & dates, deduplicates cross-source overlaps, validates invariants, and publishes only green builds:
 
-| Column | Type | Meaning |
-|---|---|---|
-| `gw` | int | Gameweek / matchday (true round where the provider supplies one) |
-| `date` | `YYYY-MM-DD` | Match date (UTC) |
-| `time` | `HH:MM` | Kickoff, CET-1 convention; blank when unknown |
-| `home`, `away` | text | Team names in provider spelling |
-| `ft_home`, `ft_away`, `ft_result` | int, int, `H`/`D`/`A` | Full-time score and result |
-| `ht_home`, `ht_away`, `ht_result` | int, int, `H`/`D`/`A` | Half-time score (blank when unavailable) |
-| `home_shots` … `away_red` | int | Shots, shots on target, fouls, corners, cards (blank when unavailable) |
-| `home_corners_1h`, `away_corners_1h` | int | First-half corners — top-10 leagues only |
-| `home_corners_2h`, `away_corners_2h` | int | Second-half corners — top-10 leagues only |
-| `goal_minutes` | text | Comma-separated goal minutes, e.g. `"12,45,90"` |
-| `source` | text | `openligadb`, `fixturedl`, `espn`, `fd.co.uk` or `soccerway` |
-
-`fixtures_<season>.csv` has `gw, date, time, home, away` and no scores.
-`goals_<season>.csv` has `gw, date, home, away, minute, score_home, score_away, scorer`.
-
-## Coverage and freshness
-
-Coverage is deliberately uneven: every competition has results and fixtures,
-but detailed stats depend on which free provider covers that league.
-
-| Data | Coverage |
-|---|---|
-| Results + fixtures | **All 75 competitions** (cups gain fixtures round by round) |
-| Half-time scores | ~20% of result rows (football-data.co.uk and OpenLigaDB leagues) |
-| Shots / fouls / cards | ~19% of result rows (football-data.co.uk leagues) |
-| Corner totals | ~19% of result rows |
-| Corner 1H + 2H splits | **Every played match in the top-10 leagues** (784 rows and growing) |
-| Goal minutes | ~8% of result rows (top-5, Germany 1–3, UEFA) |
-
-- **Updated daily** at 00:00 UTC by GitHub Actions; a red run means the
-  dataset was *not* published, so what you see here always passes validation.
-- football-data.co.uk supplies match statistics and may lag by a gameweek or
-  two; scores are refreshed daily from fresher sources.
-- The last build timestamp and per-league counts live in
-  [build_summary.json](build_summary.json).
-- Fixture lists are complete where a provider publishes a full-season spine;
-  other competitions grow as schedules are released.
-
-## How it is built
-
-A small Python pipeline (standard library only, no dependencies) merges
-several keyless free sources into one normalised record per match, then
-publishes the generated CSVs to this repository daily:
-
-```
-fixturedownload.com ─┐
-OpenLigaDB ──────────┤
-ESPN site API ───────┼─► merge / normalise / dedupe ─► data/<league>/*.csv
+```text
+OpenLigaDB ──────────┐
+fixturedownload.com ─┤
+ESPN site API ───────┼─► merge / normalise / dedupe ─► enrich (FotMob + Flashscore) ─► data/<league>/*.csv
 football-data.co.uk ─┤
-Fotmob ──────────────┤
 Soccerway ───────────┘
 ```
 
-Merge priority is `OpenLigaDB > fixturedownload > ESPN > football-data.co.uk >
-Soccerway`, with fuzzy team-name matching, ambiguity guards and postponement
-handling. The top-10 leagues additionally get per-match corner totals and
-half-by-half splits from FotMob. The build pipeline itself runs in a private
-repository; this one stays focused on the published data and its documentation.
+- **Match & stats merge priority:** `OpenLigaDB > fixturedownload > ESPN > football-data.co.uk > Soccerway`.
+- **Enrichment:** ESPN summaries (**62 competitions** — goal events, possession, passes, crosses, player box scores & minutes), FotMob (1H/2H corners + xG/big chances where available), and Flashscore (xG, xGOT, xA, big chances, box shots, box touches, 1H/2H corners, pre-match odds).
+
+---
 
 ## Limitations
 
-- **Not live.** Scores refresh once a day; do not use this for in-play data.
-- **Nulls are real.** Blank means "no free source provided it", never zero.
-- **Derived gameweeks.** Only OpenLigaDB and fixturedownload supply official
-  round numbers; elsewhere `gw` is clustered into Mon–Sun weeks.
-- **Provider spelling.** Team names follow the winning source; the same club
-  can appear under a different spelling in another competition.
-- **Kickoff times** use a fixed CET-1 offset, so summer fixtures can be one
-  hour off local time.
-- **No xG, lineups, injuries, odds or play-by-play.** Goals are available as
-  minutes (and scorers for German leagues), not full event data.
-- **Coverage varies.** Check the per-competition table in
-  [LEAGUE_INDEX.md](LEAGUE_INDEX.md) before relying on a stat for a league.
+- **Not live / in-play:** refreshed once daily at 00:00 UTC.
+- **Nulls are real:** blank means no free source provided that field — never `0`.
+- **Uneven depth across tiers:** top European and global divisions carry rich stats, xG, goals, and player box scores; semi-pro / regional / U21 divisions carry scores and basic fixtures only.
+- **Provider spelling:** team names follow the winning source; the same club may differ across competitions.
+- **Kickoff times:** fixed CET-1 (UTC+1) convention, so summer fixtures can be 1 hour off local time.
 
-## License and attribution
+---
 
-This compilation is shared for **informational, non-commercial use**.
+## Projects Using This Data
 
-- **You may** use it in personal projects, research, journalism, dashboards and
-  open-source tools, with attribution.
-- **You may not** sell it, sub-license it, charge for access, or present it as a
-  commercial data feed.
-- **Attribute** by linking to this repository and naming `open-matchday` as the
-  source.
-- **Provider rights remain with the providers.** football-data.co.uk, ESPN,
-  FotMob, Soccerway, OpenLigaDB and fixturedownload have their own terms; this
-  repository's compilation does not override them. Read
-  [DISCLAIMER.md](DISCLAIMER.md) before redistributing.
+Building an app, dashboard, notebook, or research paper with `open-matchday`? Open an issue or PR to add your link here!
 
-There is no OSI-approved license file because the upstream data is
-non-commercial; the terms above and in [DISCLAIMER.md](DISCLAIMER.md) are the
-license.
+- **[Slip.Tools](https://slip.tools)** — free football predictions, league trends, slip studio & booking code converter powered by `open-matchday`.
 
-## Need more advanced data?
+---
 
-The published CSVs are deliberately broad and free. If you need something
-**more sophisticated or advanced** — xG, lineups, per-shot events, historical
-seasons, odds, a bespoke export for your model or study — here's how to reach
-out:
+## License, Attribution & Citation
 
-- **Open an issue** for questions, data requests, or ideas. This is the best
-  first step: we can scope what you need, and the answer stays visible to
-  everyone who wants the same thing.
-- **Open a pull request** when you already have a concrete fix or addition —
-  a correction backed by an official source, a new competition, or a schema
-  improvement. Keep the CSV schema stable and describe your source in the PR.
-- **For research collaborations or larger custom datasets**, open an issue and
-  say what you're building; we'll work out the details there.
+Shared for **informational, research, educational, and non-commercial use**.
 
-Feature requests are welcome — this dataset grows because users ask for things.
+- **You may** use it in personal projects, research, journalism, dashboards, and open-source tools with attribution linking to this repository.
+- **You may not** resell it, charge for access, or redistribute it as a commercial data feed.
+- Upstream provider terms remain with their respective providers — see **[DISCLAIMER.md](DISCLAIMER.md)**.
 
-## Citation
-
-If you use this dataset in published work, cite the repository. A
-machine-readable record is provided in [CITATION.cff](CITATION.cff).
+Machine-readable citation metadata is in [CITATION.cff](CITATION.cff):
 
 ```bibtex
 @misc{openmatchday2026,
-  title        = {open-matchday: free 2026/27 football results, fixtures and match statistics},
+  title        = {open-matchday: free 2026/27 football results, fixtures, stats, xG, player box scores and odds},
   author       = {{open-matchday contributors}},
   year         = {2026},
   howpublished = {\url{https://github.com/oladeeayo/open-matchday}},
-  note         = {Season 2026/27, accessed 2026-10-28}
+  note         = {Season 2026/27, 147 competitions, daily UTC refresh}
 }
 ```
 
-## Repository layout
-
-```
-data/<COUNTRY>_<TIER>_<league-slug>/
-    results_<season>.csv   finished matches
-    fixtures_<season>.csv  upcoming matches
-    goals_<season>.csv     goal events (where available)
-build_summary.json         per-league row counts and errors from the last build
-LEAGUE_INDEX.md            generated index of all 75 competitions
-DATA_DICTIONARY.md         field-by-field schema reference
-CITATION.cff               citation metadata
-DISCLAIMER.md              provider terms, data rights, no-warranty notice
-```
-
-*Not affiliated with any league, club, federation or commercial data provider.*
+*Not affiliated with any league, club, federation, or commercial data provider. Feedback, data requests, and PRs are welcome in Issues.*
