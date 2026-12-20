@@ -162,9 +162,17 @@ Soccerway ───────────┘
 
 ## Projects Using This Data
 
-Building an app, dashboard, notebook, or research paper with `open-matchday`? Open an issue or PR to add your link here!
+Building an app, dashboard, notebook, model, or research paper with `open-matchday`? **We'd love to feature it here!**
 
 - **[Slip.Tools](https://slip.tools)** — free football predictions, league trends, slip studio & booking code converter powered by `open-matchday`.
+
+### Add your project
+To get listed here, **[open a GitHub issue](https://github.com/oladeeayo/open-matchday/issues/new?title=Add+project%3A+%3CYour+Project+Name%3E&body=Project+name%3A%0ALink%3A%0AWhat+it+does+(1%E2%80%932+lines)%3A%0AWhich+files%2Fleagues+you+use%3A)** (or submit a PR adding one bullet above) with:
+- Your project **name** and **link**
+- A **1–2 line description** of what it does
+- Which **files or competitions** you use
+
+Projects of any size are welcome — personal tools, notebooks, blogs, visualizations, papers, and open-source apps.
 
 ---
 
