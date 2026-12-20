@@ -1,19 +1,19 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-15,2026-12-26,13:30,Chiangrai Utd,Rayong FC,THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,2026-12-26T12:30:00Z,0,,,,,,,2026-12-19T04:41:39Z
-15,2026-12-26,13:00,Port FC,Uthai Thani,THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,2026-12-26T12:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-15,2026-12-26,12:30,Prachuap,Ayutthaya Utd,THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,2026-12-26T11:30:00Z,0,,,,,,,2026-12-19T04:41:39Z
-15,2026-12-26,12:00,Buriram,Bangkok Utd,THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,2026-12-26T11:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-14,2026-12-24,13:00,Lamphun Warrior,Ratchaburi,THA_20261224T1200_lamphun-warrior_vs_ratchaburi,vgPVyAYF,2026-12-24T12:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-14,2026-12-24,12:00,Pattani,Chonburi,THA_20261224T1100_pattani_vs_chonburi,WSLNwW33,2026-12-24T11:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-14,2026-12-23,13:00,Uthai Thani,Buriram,THA_20261223T1200_uthai-thani_vs_buriram-united-f-c,vZYyGSBd,2026-12-23T12:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-14,2026-12-23,12:30,Sukhothai,Pathum United,THA_20261223T1130_sukhothai_vs_pathum-united,W8VTHlsp,2026-12-23T11:30:00Z,0,,,,,,,2026-12-19T04:41:39Z
-14,2026-12-23,12:00,Rasisalai Utd,Prachuap,THA_20261223T1100_rasisalai-united_vs_prachuap,E5AlxJSb,2026-12-23T11:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-14,2026-12-22,13:00,Bangkok Utd,Chiangrai Utd,THA_20261222T1200_bangkok-utd_vs_chiangrai-utd,6u7tvubn,2026-12-22T12:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-14,2026-12-22,12:00,Rayong FC,Sisaket United,THA_20261222T1100_rayong-fc_vs_sisaket-united,GGRWJyDU,2026-12-22T11:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-13,2026-12-20,13:00,Ratchaburi,Pattani,THA_20261220T1200_ratchaburi_vs_pattani,jeBHNJD5,2026-12-20T12:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-13,2026-12-20,12:00,Chonburi,Ayutthaya Utd,THA_20261220T1100_chonburi_vs_ayutthaya-united,AH91R1Et,2026-12-20T11:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-13,2026-12-20,12:00,Buriram,Lamphun Warrior,THA_20261220T1100_buriram-united-f-c_vs_lamphun-warrior,rV79Puqg,2026-12-20T11:00:00Z,0,,,,,,,2026-12-19T04:41:39Z
-13,2026-12-19,13:30,Prachuap,Uthai Thani,THA_20261219T1230_prachuap_vs_uthai-thani,KhUi7bTO,2026-12-19T12:30:00Z,19,1.75,3.6,4.6,1.75,1.8,Ladbrokes,2026-12-19T04:41:39Z
-13,2026-12-19,13:00,Sisaket United,Sukhothai,THA_20261219T1200_sisaket-united_vs_sukhothai,YyWq9KbC,2026-12-19T12:00:00Z,19,1.95,3.6,3.8,1.57,1.65,10bet,2026-12-19T04:41:39Z
-13,2026-12-19,12:30,Chiangrai Utd,Rasisalai Utd,THA_20261219T1130_chiangrai-utd_vs_rasisalai-united,0OXyBtUa,2026-12-19T11:30:00Z,19,1.33,6.0,9.5,1.84,1.54,Unibetuk,2026-12-19T04:41:39Z
-13,2026-12-19,12:00,Rayong FC,Bangkok Utd,THA_20261219T1100_rayong-fc_vs_bangkok-utd,hbUTC2am,2026-12-19T11:00:00Z,19,4.2,3.8,1.78,1.62,1.65,10bet,2026-12-19T04:41:39Z
+15,2026-12-27,13:00,Pathum United,Lamphun Warrior,THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,2026-12-27T12:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+15,2026-12-27,12:30,Sisaket United,Pattani,THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,2026-12-27T11:30:00Z,0,,,,,,,2026-12-20T04:23:44Z
+15,2026-12-27,12:00,Ratchaburi,Rasisalai Utd,THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,2026-12-27T11:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+15,2026-12-27,12:00,Chonburi,Sukhothai,THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,2026-12-27T11:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+15,2026-12-26,13:30,Chiangrai Utd,Rayong FC,THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,2026-12-26T12:30:00Z,0,,,,,,,2026-12-20T04:23:44Z
+15,2026-12-26,13:00,Port FC,Uthai Thani,THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,2026-12-26T12:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+15,2026-12-26,12:30,Prachuap,Ayutthaya Utd,THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,2026-12-26T11:30:00Z,0,,,,,,,2026-12-20T04:23:44Z
+15,2026-12-26,12:00,Buriram,Bangkok Utd,THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,2026-12-26T11:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+14,2026-12-24,13:00,Lamphun Warrior,Ratchaburi,THA_20261224T1200_lamphun-warrior_vs_ratchaburi,vgPVyAYF,2026-12-24T12:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+14,2026-12-24,12:00,Pattani,Chonburi,THA_20261224T1100_pattani_vs_chonburi,WSLNwW33,2026-12-24T11:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+14,2026-12-23,13:00,Uthai Thani,Buriram,THA_20261223T1200_uthai-thani_vs_buriram-united-f-c,vZYyGSBd,2026-12-23T12:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+14,2026-12-23,12:30,Sukhothai,Pathum United,THA_20261223T1130_sukhothai_vs_pathum-united,W8VTHlsp,2026-12-23T11:30:00Z,0,,,,,,,2026-12-20T04:23:44Z
+14,2026-12-23,12:00,Rasisalai Utd,Prachuap,THA_20261223T1100_rasisalai-united_vs_prachuap,E5AlxJSb,2026-12-23T11:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+14,2026-12-22,13:00,Bangkok Utd,Chiangrai Utd,THA_20261222T1200_bangkok-utd_vs_chiangrai-utd,6u7tvubn,2026-12-22T12:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+14,2026-12-22,12:00,Rayong FC,Sisaket United,THA_20261222T1100_rayong-fc_vs_sisaket-united,GGRWJyDU,2026-12-22T11:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+13,2026-12-20,13:00,Ratchaburi,Pattani,THA_20261220T1200_ratchaburi_vs_pattani,jeBHNJD5,2026-12-20T12:00:00Z,19,1.27,6.5,8.5,1.7,1.35,Ladbrokes,2026-12-20T04:23:44Z
+13,2026-12-20,12:00,Chonburi,Ayutthaya Utd,THA_20261220T1100_chonburi_vs_ayutthaya-united,AH91R1Et,2026-12-20T11:00:00Z,19,1.87,3.75,3.95,1.62,1.7,10bet,2026-12-20T04:23:44Z
+13,2026-12-20,12:00,Buriram,Lamphun Warrior,THA_20261220T1100_buriram-united-f-c_vs_lamphun-warrior,rV79Puqg,2026-12-20T11:00:00Z,19,1.25,6.0,11.0,2.0,1.53,10bet,2026-12-20T04:23:44Z

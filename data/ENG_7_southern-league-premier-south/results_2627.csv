@@ -1,11 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-13,2026-10-17,15:00,Bracknell,Chichester,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-17,15:00,Chippenham,Poole,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-17,15:00,Evesham,Taunton,1,4,A,,,,,,,,,,,,,,,,,,,,,soccerway
-18,2026-10-17,15:00,Gosport,Basingstoke,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-17,15:00,Hanwell Town,Bath,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-17,15:00,Havant & W,Hanworth,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-10-17,15:00,Malvern Town,Frome,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-20,19:30,Wimborne,Gosport,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-20,19:45,Bath,Havant & W,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-20,19:45,Chertsey,Evesham,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -113,3 +106,12 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 23,2026-12-12,16:00,Sholing,Hanworth,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-12-15,20:45,Chichester,Gloucester,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-12-15,20:45,Hanwell Town,Uxbridge,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Bath,Chertsey,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Frome,Basingstoke,6,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Gosport,Plymouth Parkway,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Hanwell Town,Bracknell,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Hanworth,Uxbridge,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Havant & W,Evesham,2,5,A,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Poole,Gloucester,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Taunton,Chippenham,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Yate Town,Chichester,2,3,A,,,,,,,,,,,,,,,,,,,,,soccerway

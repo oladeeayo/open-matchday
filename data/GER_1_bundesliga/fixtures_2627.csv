@@ -1,9 +1,4 @@
 gw,date,time,home,away
-14,2026-12-19,15:30,1. FSV Mainz 05,1. FC Köln
-14,2026-12-19,15:30,Bayer 04 Leverkusen,Eintracht Frankfurt
-14,2026-12-19,15:30,FC Augsburg,SC Paderborn 07
-14,2026-12-19,15:30,SV 07 Elversberg,Hamburger SV
-14,2026-12-19,18:30,RB Leipzig,Borussia Dortmund
 14,2026-12-20,15:30,SC Freiburg,VfB Stuttgart
 14,2026-12-20,17:30,1. FC Union Berlin,TSG Hoffenheim
 14,2026-12-20,19:30,FC Schalke 04,Borussia Mönchengladbach
@@ -43,42 +38,42 @@ gw,date,time,home,away
 18,2027-01-24,15:30,Eintracht Frankfurt,1. FC Union Berlin
 18,2027-01-24,17:30,Bayer 04 Leverkusen,SV 07 Elversberg
 18,2027-01-24,19:30,TSG Hoffenheim,1. FC Köln
-19,2027-01-30,15:30,1. FC Köln,VfB Stuttgart
-19,2027-01-30,15:30,1. FC Union Berlin,Bayer 04 Leverkusen
+19,2027-01-29,20:30,FC Augsburg,Eintracht Frankfurt
 19,2027-01-30,15:30,1. FSV Mainz 05,Hamburger SV
-19,2027-01-30,15:30,Borussia Dortmund,TSG Hoffenheim
-19,2027-01-30,15:30,FC Augsburg,Eintracht Frankfurt
-19,2027-01-30,15:30,FC Bayern München,FC Schalke 04
 19,2027-01-30,15:30,RB Leipzig,SV Werder Bremen
 19,2027-01-30,15:30,SC Freiburg,SC Paderborn 07
 19,2027-01-30,15:30,SV 07 Elversberg,Borussia Mönchengladbach
+19,2027-01-30,18:30,FC Bayern München,FC Schalke 04
+19,2027-01-31,15:30,1. FC Union Berlin,Bayer 04 Leverkusen
+19,2027-01-31,17:30,Borussia Dortmund,TSG Hoffenheim
+19,2027-01-31,19:30,1. FC Köln,VfB Stuttgart
+20,2027-02-05,20:30,SV Werder Bremen,1. FC Köln
 20,2027-02-06,15:30,Bayer 04 Leverkusen,FC Augsburg
 20,2027-02-06,15:30,Borussia Mönchengladbach,SC Freiburg
 20,2027-02-06,15:30,Eintracht Frankfurt,1. FSV Mainz 05
-20,2027-02-06,15:30,FC Bayern München,SV 07 Elversberg
 20,2027-02-06,15:30,FC Schalke 04,1. FC Union Berlin
-20,2027-02-06,15:30,Hamburger SV,RB Leipzig
-20,2027-02-06,15:30,SC Paderborn 07,Borussia Dortmund
-20,2027-02-06,15:30,SV Werder Bremen,1. FC Köln
 20,2027-02-06,15:30,VfB Stuttgart,TSG Hoffenheim
-21,2027-02-13,15:30,1. FC Köln,Hamburger SV
+20,2027-02-06,18:30,Hamburger SV,RB Leipzig
+20,2027-02-07,15:30,FC Bayern München,SV 07 Elversberg
+20,2027-02-07,17:30,SC Paderborn 07,Borussia Dortmund
+21,2027-02-12,20:30,SV 07 Elversberg,FC Schalke 04
 21,2027-02-13,15:30,1. FC Union Berlin,FC Bayern München
 21,2027-02-13,15:30,1. FSV Mainz 05,Borussia Mönchengladbach
 21,2027-02-13,15:30,Borussia Dortmund,VfB Stuttgart
-21,2027-02-13,15:30,FC Augsburg,SV Werder Bremen
 21,2027-02-13,15:30,RB Leipzig,Bayer 04 Leverkusen
-21,2027-02-13,15:30,SC Freiburg,Eintracht Frankfurt
-21,2027-02-13,15:30,SV 07 Elversberg,FC Schalke 04
 21,2027-02-13,15:30,TSG Hoffenheim,SC Paderborn 07
-22,2027-02-20,15:30,Bayer 04 Leverkusen,1. FSV Mainz 05
-22,2027-02-20,15:30,Borussia Mönchengladbach,1. FC Köln
-22,2027-02-20,15:30,Eintracht Frankfurt,RB Leipzig
+21,2027-02-13,18:30,1. FC Köln,Hamburger SV
+21,2027-02-14,15:30,FC Augsburg,SV Werder Bremen
+21,2027-02-14,17:30,SC Freiburg,Eintracht Frankfurt
+22,2027-02-19,20:30,FC Schalke 04,SC Freiburg
 22,2027-02-20,15:30,FC Bayern München,FC Augsburg
-22,2027-02-20,15:30,FC Schalke 04,SC Freiburg
-22,2027-02-20,15:30,Hamburger SV,TSG Hoffenheim
 22,2027-02-20,15:30,SV 07 Elversberg,1. FC Union Berlin
 22,2027-02-20,15:30,SV Werder Bremen,Borussia Dortmund
 22,2027-02-20,15:30,VfB Stuttgart,SC Paderborn 07
+22,2027-02-20,18:30,Eintracht Frankfurt,RB Leipzig
+22,2027-02-21,15:30,Borussia Mönchengladbach,1. FC Köln
+22,2027-02-21,17:30,Hamburger SV,TSG Hoffenheim
+22,2027-02-21,19:30,Bayer 04 Leverkusen,1. FSV Mainz 05
 23,2027-02-27,15:30,1. FC Köln,Eintracht Frankfurt
 23,2027-02-27,15:30,1. FSV Mainz 05,FC Schalke 04
 23,2027-02-27,15:30,Borussia Dortmund,1. FC Union Berlin

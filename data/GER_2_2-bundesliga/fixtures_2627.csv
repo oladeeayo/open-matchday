@@ -1,8 +1,4 @@
 gw,date,time,home,away
-16,2026-12-19,13:00,FC St. Pauli,Hertha BSC
-16,2026-12-19,13:00,Karlsruher SC,Dynamo Dresden
-16,2026-12-19,13:00,VfL Wolfsburg,DSC Arminia Bielefeld
-16,2026-12-19,20:30,VfL Bochum,1. FC Magdeburg
 16,2026-12-20,13:30,1. FC Heidenheim 1846,Eintracht Braunschweig
 16,2026-12-20,13:30,Hannover 96,1. FC Kaiserslautern
 16,2026-12-20,13:30,SV Darmstadt 98,SpVgg Greuther Fürth
@@ -24,42 +20,42 @@ gw,date,time,home,away
 18,2027-01-24,13:30,DSC Arminia Bielefeld,Karlsruher SC
 18,2027-01-24,13:30,Holstein Kiel,SV Darmstadt 98
 18,2027-01-24,13:30,SpVgg Greuther Fürth,FC St. Pauli
+19,2027-01-29,18:30,1. FC Magdeburg,VfL Osnabrück
+19,2027-01-29,18:30,SV Darmstadt 98,Dynamo Dresden
+19,2027-01-30,13:00,1. FC Nürnberg,SpVgg Greuther Fürth
+19,2027-01-30,13:00,Energie Cottbus,DSC Arminia Bielefeld
+19,2027-01-30,13:00,VfL Bochum,Eintracht Braunschweig
+19,2027-01-30,20:30,FC St. Pauli,Holstein Kiel
 19,2027-01-31,13:30,1. FC Heidenheim 1846,Hertha BSC
-19,2027-01-31,13:30,1. FC Magdeburg,VfL Osnabrück
-19,2027-01-31,13:30,1. FC Nürnberg,SpVgg Greuther Fürth
-19,2027-01-31,13:30,Energie Cottbus,DSC Arminia Bielefeld
-19,2027-01-31,13:30,FC St. Pauli,Holstein Kiel
 19,2027-01-31,13:30,Karlsruher SC,1. FC Kaiserslautern
-19,2027-01-31,13:30,SV Darmstadt 98,Dynamo Dresden
-19,2027-01-31,13:30,VfL Bochum,Eintracht Braunschweig
 19,2027-01-31,13:30,VfL Wolfsburg,Hannover 96
-20,2027-02-07,13:30,1. FC Kaiserslautern,FC St. Pauli
-20,2027-02-07,13:30,DSC Arminia Bielefeld,1. FC Nürnberg
+20,2027-02-05,18:30,Hannover 96,SV Darmstadt 98
+20,2027-02-05,18:30,Holstein Kiel,1. FC Magdeburg
+20,2027-02-06,13:00,1. FC Kaiserslautern,FC St. Pauli
+20,2027-02-06,13:00,Hertha BSC,Eintracht Braunschweig
+20,2027-02-06,13:00,VfL Wolfsburg,Karlsruher SC
+20,2027-02-06,20:30,DSC Arminia Bielefeld,1. FC Nürnberg
 20,2027-02-07,13:30,Dynamo Dresden,1. FC Heidenheim 1846
-20,2027-02-07,13:30,Hannover 96,SV Darmstadt 98
-20,2027-02-07,13:30,Hertha BSC,Eintracht Braunschweig
-20,2027-02-07,13:30,Holstein Kiel,1. FC Magdeburg
 20,2027-02-07,13:30,SpVgg Greuther Fürth,Energie Cottbus
 20,2027-02-07,13:30,VfL Osnabrück,VfL Bochum
-20,2027-02-07,13:30,VfL Wolfsburg,Karlsruher SC
-21,2027-02-14,13:30,1. FC Heidenheim 1846,SpVgg Greuther Fürth
-21,2027-02-14,13:30,1. FC Magdeburg,Hertha BSC
-21,2027-02-14,13:30,1. FC Nürnberg,Holstein Kiel
+21,2027-02-12,18:30,1. FC Heidenheim 1846,SpVgg Greuther Fürth
+21,2027-02-12,18:30,Karlsruher SC,Hannover 96
+21,2027-02-13,13:00,1. FC Magdeburg,Hertha BSC
+21,2027-02-13,13:00,1. FC Nürnberg,Holstein Kiel
+21,2027-02-13,13:00,Energie Cottbus,VfL Wolfsburg
+21,2027-02-13,20:30,FC St. Pauli,DSC Arminia Bielefeld
 21,2027-02-14,13:30,Eintracht Braunschweig,VfL Osnabrück
-21,2027-02-14,13:30,Energie Cottbus,VfL Wolfsburg
-21,2027-02-14,13:30,FC St. Pauli,DSC Arminia Bielefeld
-21,2027-02-14,13:30,Karlsruher SC,Hannover 96
 21,2027-02-14,13:30,SV Darmstadt 98,1. FC Kaiserslautern
 21,2027-02-14,13:30,VfL Bochum,Dynamo Dresden
+22,2027-02-19,18:30,Hertha BSC,VfL Osnabrück
+22,2027-02-19,18:30,VfL Wolfsburg,FC St. Pauli
+22,2027-02-20,13:00,Dynamo Dresden,Eintracht Braunschweig
+22,2027-02-20,13:00,Energie Cottbus,Karlsruher SC
+22,2027-02-20,13:00,SpVgg Greuther Fürth,VfL Bochum
+22,2027-02-20,20:30,Hannover 96,1. FC Nürnberg
 22,2027-02-21,13:30,1. FC Kaiserslautern,1. FC Magdeburg
 22,2027-02-21,13:30,DSC Arminia Bielefeld,SV Darmstadt 98
-22,2027-02-21,13:30,Dynamo Dresden,Eintracht Braunschweig
-22,2027-02-21,13:30,Energie Cottbus,Karlsruher SC
-22,2027-02-21,13:30,Hannover 96,1. FC Nürnberg
-22,2027-02-21,13:30,Hertha BSC,VfL Osnabrück
 22,2027-02-21,13:30,Holstein Kiel,1. FC Heidenheim 1846
-22,2027-02-21,13:30,SpVgg Greuther Fürth,VfL Bochum
-22,2027-02-21,13:30,VfL Wolfsburg,FC St. Pauli
 23,2027-02-28,13:30,1. FC Heidenheim 1846,DSC Arminia Bielefeld
 23,2027-02-28,13:30,1. FC Magdeburg,SpVgg Greuther Fürth
 23,2027-02-28,13:30,1. FC Nürnberg,Karlsruher SC

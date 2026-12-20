@@ -1,11 +1,13 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-12,2026-12-24,19:00,Petrojet,Modern Sport,EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,2026-12-24T18:00:00Z,6,3.1,2.9,2.55,2.0,2.5,Skybet,2026-12-19T04:41:39Z
-12,2026-12-24,19:00,Ceramica Cleopatra,Al Ahly,EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,2026-12-24T18:00:00Z,6,5.0,3.6,1.7,1.91,2.0,Skybet,2026-12-19T04:41:39Z
-12,2026-12-24,16:00,Al Ittihad,ZED,EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,2026-12-24T15:00:00Z,3,3.25,2.75,2.6,2.1,2.75,Paddy Power,2026-12-19T04:41:39Z
-12,2026-12-23,19:00,Zamalek,El Gaish,EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,2026-12-23T18:00:00Z,8,1.95,3.05,4.6,2.0,2.38,Skybet,2026-12-19T04:41:39Z
-12,2026-12-23,19:00,Smouha,Pyramids,EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,2026-12-23T18:00:00Z,8,6.75,3.6,1.58,2.38,2.25,Unibetuk,2026-12-19T04:41:39Z
-12,2026-12-23,16:00,Al Masry,El Gouna,EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,2026-12-23T15:00:00Z,8,1.6,3.6,6.0,2.25,2.25,Paddy Power,2026-12-19T04:41:39Z
-12,2026-12-22,19:00,National Bank Egypt,Al Qanah,EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,2026-12-22T18:00:00Z,10,1.8,3.5,4.6,1.95,2.1,Paddy Power,2026-12-19T04:41:39Z
-12,2026-12-22,19:00,Ghazl El Mahallah,Arab Contractors,EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,2026-12-22T18:00:00Z,10,3.9,2.62,2.4,2.63,3.25,Skybet,2026-12-19T04:41:39Z
-12,2026-12-22,16:00,Asyut Petroleum,Enppi,EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,2026-12-22T15:00:00Z,10,4.2,3.1,1.95,2.1,2.55,Paddy Power,2026-12-19T04:41:39Z
-12,2026-12-22,16:00,Abu Qir Semad,Wadi Degla,EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,2026-12-22T15:00:00Z,10,4.0,2.9,2.2,2.1,2.63,Skybet,2026-12-19T04:41:39Z
+13,2026-12-27,19:00,Pyramids,Zamalek,EGY_20261227T1800_pyramids_vs_zamalek,Q7lAKlQc,2026-12-27T18:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+13,2026-12-27,16:00,Enppi,National Bank Egypt,EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,2026-12-27T15:00:00Z,0,,,,,,,2026-12-20T04:23:44Z
+12,2026-12-24,19:00,Petrojet,Modern Sport,EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,2026-12-24T18:00:00Z,8,3.0,2.9,2.56,2.0,2.5,Skybet,2026-12-20T04:23:44Z
+12,2026-12-24,19:00,Ceramica Cleopatra,Al Ahly,EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,2026-12-24T18:00:00Z,8,5.0,3.6,1.71,1.91,2.0,Skybet,2026-12-20T04:23:44Z
+12,2026-12-24,16:00,Al Ittihad,ZED,EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,2026-12-24T15:00:00Z,5,3.25,2.75,2.6,2.1,2.75,Betfair,2026-12-20T04:23:44Z
+12,2026-12-23,19:00,Zamalek,El Gaish,EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,2026-12-23T18:00:00Z,10,2.0,3.0,4.4,2.1,2.5,Skybet,2026-12-20T04:23:44Z
+12,2026-12-23,19:00,Smouha,Pyramids,EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,2026-12-23T18:00:00Z,10,6.0,3.6,1.58,2.38,2.4,Paddy Power,2026-12-20T04:23:44Z
+12,2026-12-23,16:00,Al Masry,El Gouna,EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,2026-12-23T15:00:00Z,10,1.55,3.7,6.5,2.38,2.25,Ladbrokes,2026-12-20T04:23:44Z
+12,2026-12-22,19:00,National Bank Egypt,Al Qanah,EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,2026-12-22T18:00:00Z,12,1.8,3.5,4.6,1.95,2.1,Unibetuk,2026-12-20T04:23:44Z
+12,2026-12-22,19:00,Ghazl El Mahallah,Arab Contractors,EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,2026-12-22T18:00:00Z,12,3.9,2.62,2.4,2.4,3.25,Skybet,2026-12-20T04:23:44Z
+12,2026-12-22,16:00,Asyut Petroleum,Enppi,EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,2026-12-22T15:00:00Z,12,4.33,3.2,1.95,2.1,2.55,Paddy Power,2026-12-20T04:23:44Z
+12,2026-12-22,16:00,Abu Qir Semad,Wadi Degla,EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,2026-12-22T15:00:00Z,12,4.0,3.0,2.15,2.1,2.63,Betfair,2026-12-20T04:23:44Z

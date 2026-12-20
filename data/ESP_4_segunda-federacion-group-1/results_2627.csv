@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-4,2026-09-26,16:00,Amorebieta,Ourense CF,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-26,17:30,Sestao,Atl. Astorga,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,11:00,Oviedo B,Torrelavega,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,11:30,Llanera,Rayo Cantabria,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,14:30,Eibar B,Compostela,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -107,3 +105,9 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-13,17:00,Compostela,Rayo Cantabria,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,17:00,Ourense CF,Alaves B,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,18:30,Portugalete,Llanera,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,12:00,Alaves B,Amorebieta,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,15:45,Llanera,Eibar B,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,16:00,Oviedo B,Ourense CF,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,16:30,Atl. Astorga,Torrelavega,0,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,17:00,Gernika,Compostela,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,18:00,Sestao,Portugalete,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway

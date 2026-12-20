@@ -1,11 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-3,2026-09-20,10:30,Getafe B,CF Talavera,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-20,11:00,Conquense,Salamanca,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-20,11:00,RSD Alcala,Gimnastica Segoviana,5,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-20,11:00,Valladolid Promesas,Albacete B,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-20,16:00,Atl. Tordesillas,Navalcarnero,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-09-20,16:30,Real Avila,Puertollano C.F.,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-26,17:00,Gimnastica Segoviana,San Sebastian Reyes,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,10:30,Atl. Madrid C,Real Madrid C,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,11:00,Albacete B,Atl. Paso,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,16:00,CF Talavera,Valladolid Promesas,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -114,3 +107,6 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-13,17:00,Gimnastica Segoviana,Real Madrid C,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,17:00,Guadalajara,Real Avila,3,3,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,17:00,Puertollano C.F.,Albacete B,4,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,17:00,San Sebastian Reyes,Guadalajara,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,18:00,Real Madrid C,Puertollano C.F.,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,19:00,Conquense,Atl. Tordesillas,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway

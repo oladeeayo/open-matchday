@@ -1,14 +1,4 @@
 gw,date,time,home,away
-20,2026-12-19,13:30,Northampton Town,Exeter City
-20,2026-12-19,16:00,Accrington Stanley,Chesterfield
-20,2026-12-19,16:00,Gillingham,Cheltenham Town
-20,2026-12-19,16:00,Grimsby Town,Barnet
-20,2026-12-19,16:00,Newport County,Oldham Athletic
-20,2026-12-19,16:00,Port Vale,Rotherham United
-20,2026-12-19,16:00,Rochdale,Bristol Rovers
-20,2026-12-19,16:00,Swindon Town,Tranmere Rovers
-20,2026-12-19,16:00,Walsall,Shrewsbury Town
-20,2026-12-19,16:00,York City,Crawley Town
 20,2026-12-20,14:00,Colchester United,Fleetwood Town
 21,2026-12-26,16:00,Barnet,Colchester United
 21,2026-12-26,16:00,Bristol Rovers,Walsall
@@ -52,9 +42,7 @@ gw,date,time,home,away
 24,2027-01-09,16:00,Bristol Rovers,Rochdale
 24,2027-01-09,16:00,Cheltenham Town,Gillingham
 24,2027-01-09,16:00,Crawley Town,York City
-24,2027-01-09,16:00,Exeter City,Northampton Town
 24,2027-01-09,16:00,Fleetwood Town,Colchester United
-24,2027-01-09,16:00,Oldham Athletic,Newport County
 24,2027-01-09,16:00,Rotherham United,Port Vale
 24,2027-01-09,16:00,Salford City,Crewe Alexandra
 24,2027-01-09,16:00,Tranmere Rovers,Swindon Town
@@ -144,6 +132,7 @@ gw,date,time,home,away
 31,2027-02-13,16:00,Shrewsbury Town,Fleetwood Town
 31,2027-02-13,16:00,Walsall,Exeter City
 31,2027-02-13,16:00,York City,Crewe Alexandra
+24,2027-02-16,20:45,Oldham Athletic,Newport County
 32,2027-02-18,21:00,Rochdale,Walsall
 32,2027-02-20,13:30,Cheltenham Town,Crawley Town
 32,2027-02-20,13:30,Exeter City,Port Vale
@@ -156,6 +145,7 @@ gw,date,time,home,away
 32,2027-02-20,16:00,Salford City,Rotherham United
 32,2027-02-20,16:00,Swindon Town,York City
 32,2027-02-20,16:00,Tranmere Rovers,Gillingham
+24,2027-02-23,20:45,Exeter City,Northampton Town
 33,2027-02-27,13:30,Barnet,Walsall
 33,2027-02-27,13:30,Gillingham,Colchester United
 33,2027-02-27,16:00,Accrington Stanley,Port Vale

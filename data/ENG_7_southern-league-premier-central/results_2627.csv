@@ -1,7 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-12,2026-10-24,15:00,Bishop's Stortford,Real Bedford,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-10-24,15:00,Hitchin,Bury Town,5,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,15:00,Stratford,Alvechurch,4,4,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-10-27,20:45,Alvechurch,Anstey Nomads,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-10-27,20:45,Banbury,Worcester,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-10-27,20:45,Bishop's Stortford,Stamford,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,3 +102,14 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 19,2026-12-15,20:45,Halesowen,Peterborough Sports,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
 19,2026-12-15,20:45,Real Bedford,Kettering,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-12-15,20:45,Stourbridge,Anstey Nomads,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Alvechurch,Stratford,1,1,D,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Banbury,Redditch,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Bishop's Stortford,Worcester,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Bromsgrove,Stamford,6,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Halesowen,Leiston,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Hitchin,Leamington,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Kettering,Bury Town,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Needham Market,Rushall,1,2,A,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Peterborough Sports,Leighton Town,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Racing Club Warwick,Stourbridge,2,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+24,2026-12-19,16:00,Real Bedford,Anstey Nomads,0,5,A,,,,,,,,,,,,,,,,,,,,,soccerway

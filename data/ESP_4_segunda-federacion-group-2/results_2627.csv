@@ -1,7 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,goal_minutes,source
-4,2026-09-26,16:15,Ebro,Terrassa,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-26,18:00,Barcelona B,Pena,4,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-26,18:00,Manresa,UD Logrones B,0,1,A,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,16:00,Calamocha,Tudelano,0,3,A,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,16:00,Espanyol B,Arnedo,5,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 4,2026-09-27,16:00,Girona B,Osasuna B,3,2,H,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -107,3 +104,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-13,16:30,Arnedo,Girona B,3,1,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,17:00,Terrassa,Naxara,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,18:00,Barcelona B,Reus FCR,2,2,D,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,16:00,Ebro,Barbastro,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,16:00,Girona B,Reus FCR,1,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,19:00,Espanyol B,Manresa,3,0,H,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-19,19:00,Terrassa,Utebo FC,2,1,H,,,,,,,,,,,,,,,,,,,,,soccerway

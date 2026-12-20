@@ -1,13 +1,13 @@
 gw,date,time,home,away
-16,2027-01-02,14:00,FC Metz,AS Nancy Lorraine
 16,2027-01-02,19:00,Clermont Foot 63,Pau FC
 16,2027-01-02,19:00,Dijon FCO,FC Nantes
 16,2027-01-02,19:00,Grenoble Foot 38,FC Sochaux-Montbéliard
 16,2027-01-02,19:00,Montpellier Hérault SC,En Avant Guingamp
 16,2027-01-02,19:00,Rodez Aveyron Football,Red Star FC
-16,2027-01-02,19:00,Stade de Reims,Stade Lavallois MFC
 16,2027-01-02,19:00,USL Dunkerque,US Boulogne CO
 16,2027-01-04,20:45,FC Annecy,AS Saint-Étienne
+16,2027-01-04,20:45,FC Metz,AS Nancy Lorraine
+16,2027-01-04,20:45,Stade de Reims,Stade Lavallois MFC
 17,2027-01-15,20:00,AS Nancy Lorraine,Grenoble Foot 38
 17,2027-01-15,20:00,Dijon FCO,USL Dunkerque
 17,2027-01-15,20:00,FC Sochaux-Montbéliard,Rodez Aveyron Football
@@ -44,15 +44,15 @@ gw,date,time,home,away
 20,2027-02-04,00:00,Stade Lavallois MFC,Dijon FCO
 20,2027-02-04,00:00,Stade de Reims,AS Nancy Lorraine
 20,2027-02-04,00:00,US Boulogne CO,Clermont Foot 63
-21,2027-02-11,00:00,AS Nancy Lorraine,Red Star FC
-21,2027-02-11,00:00,AS Saint-Étienne,FC Metz
-21,2027-02-11,00:00,Clermont Foot 63,Stade Lavallois MFC
-21,2027-02-11,00:00,Dijon FCO,Grenoble Foot 38
-21,2027-02-11,00:00,FC Annecy,FC Sochaux-Montbéliard
-21,2027-02-11,00:00,FC Nantes,US Boulogne CO
-21,2027-02-11,00:00,Montpellier Hérault SC,Stade de Reims
-21,2027-02-11,00:00,Rodez Aveyron Football,En Avant Guingamp
-21,2027-02-11,00:00,USL Dunkerque,Pau FC
+21,2027-02-12,20:00,AS Nancy Lorraine,Red Star FC
+21,2027-02-12,20:00,Clermont Foot 63,Stade Lavallois MFC
+21,2027-02-12,20:00,Dijon FCO,Grenoble Foot 38
+21,2027-02-12,20:00,FC Annecy,FC Sochaux-Montbéliard
+21,2027-02-12,20:00,Rodez Aveyron Football,En Avant Guingamp
+21,2027-02-13,14:00,FC Nantes,US Boulogne CO
+21,2027-02-13,14:00,Montpellier Hérault SC,Stade de Reims
+21,2027-02-13,20:00,AS Saint-Étienne,FC Metz
+21,2027-02-15,20:45,USL Dunkerque,Pau FC
 22,2027-02-18,00:00,En Avant Guingamp,Clermont Foot 63
 22,2027-02-18,00:00,FC Metz,Montpellier Hérault SC
 22,2027-02-18,00:00,FC Sochaux-Montbéliard,Dijon FCO
