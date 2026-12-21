@@ -101,7 +101,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,234862,Regan Booty,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,297424,Matt Rush,F,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,267328,Tarryn Allarakhia,AM-L,1,67,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,127003,Lewis Richards,AM-R,1,56,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,127003,Lewis Richardson,AM-R,1,56,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,328036,Abdul Abdulmalik,SUB,0,34,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,381630,Oliver Bainbridge,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-08,Boreham Wood,Tamworth,Boreham Wood,H,306867,Marley Marshall,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -463,7 +463,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-15,FC Halifax Town,Boreham Wood,Boreham Wood,A,263135,Danny Cashman,SUB,0,33,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-15,FC Halifax Town,Boreham Wood,Boreham Wood,A,365358,Farhaan Ali Wahid,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-15,FC Halifax Town,Boreham Wood,Boreham Wood,A,306867,Marley Marshall,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
-2,2026-08-15,FC Halifax Town,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+2,2026-08-15,FC Halifax Town,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-15,Gateshead,Woking,Gateshead,H,298325,Peter Jameson,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-15,Gateshead,Woking,Gateshead,H,329871,Alex Lankshear,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-15,Gateshead,Woking,Gateshead,H,170447,David Ferguson,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -886,7 +886,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,234862,Regan Booty,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,297424,Matt Rush,F,1,55,0,0,0,0,0,0,0,0,0,0,0,0
 3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,365358,Farhaan Ali Wahid,AM-L,1,60,0,0,0,0,0,0,0,0,0,0,0,0
-3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,AM-R,1,18,0,0,0,0,0,0,0,0,0,0,0,0
+3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,AM-R,1,18,0,0,0,0,0,0,0,0,0,0,0,0
 3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,306867,Marley Marshall,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
 3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,263135,Danny Cashman,SUB,0,30,0,0,0,0,0,0,0,0,0,0,0,0
 3,2026-08-22,Forest Green Rovers,Boreham Wood,Boreham Wood,A,113029,James Clarke,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1114,7 +1114,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,254370,Tom White,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,297424,Matt Rush,F,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,365358,Farhaan Ali Wahid,AM-L,1,45,0,0,0,0,0,0,0,0,0,0,0,0
-4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,127003,Lewis Richards,AM-R,1,66,0,0,0,0,0,0,0,0,0,0,0,0
+4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,127003,Lewis Richardson,AM-R,1,66,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,263135,Danny Cashman,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,113029,James Clarke,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-27,Boreham Wood,Boston United,Boreham Wood,H,267328,Tarryn Allarakhia,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1760,7 +1760,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-08-31,Worthing,Boreham Wood,Boreham Wood,A,263135,Danny Cashman,AM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-08-31,Worthing,Boreham Wood,Boreham Wood,A,267328,Tarryn Allarakhia,AM-R,1,73,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-08-31,Worthing,Boreham Wood,Boreham Wood,A,306867,Marley Marshall,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-08-31,Worthing,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,SUB,0,17,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-08-31,Worthing,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,SUB,0,17,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-08-31,Worthing,Boreham Wood,Boreham Wood,A,113029,James Clarke,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-08-31,Yeovil Town,Tamworth,Yeovil Town,H,3101195,Josiah Alexander Barker,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-08-31,Yeovil Town,Tamworth,Yeovil Town,H,270650,Joy Mukena,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2166,7 +2166,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-05,Boreham Wood,Carlisle United,Boreham Wood,H,263135,Danny Cashman,AM-L,1,68,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-05,Boreham Wood,Carlisle United,Boreham Wood,H,267328,Tarryn Allarakhia,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-05,Boreham Wood,Carlisle United,Boreham Wood,H,266783,Tylor Golden,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-05,Boreham Wood,Carlisle United,Boreham Wood,H,127003,Lewis Richards,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-05,Boreham Wood,Carlisle United,Boreham Wood,H,127003,Lewis Richardson,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-05,Boreham Wood,Carlisle United,Boreham Wood,H,306867,Marley Marshall,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-05,Boreham Wood,Carlisle United,Boreham Wood,H,266415,Jay Bird,SUB,0,22,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-05,Boreham Wood,Carlisle United,Carlisle United,A,243770,Adam Desbois,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2329,7 +2329,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-12,Eastleigh,Boreham Wood,Boreham Wood,A,297424,Matt Rush,F,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-12,Eastleigh,Boreham Wood,Boreham Wood,A,365358,Farhaan Ali Wahid,AM-L,1,80,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-12,Eastleigh,Boreham Wood,Boreham Wood,A,267328,Tarryn Allarakhia,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-6,2026-09-12,Eastleigh,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
+6,2026-09-12,Eastleigh,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-12,Eastleigh,Boreham Wood,Boreham Wood,A,266415,Jay Bird,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-12,FC Halifax Town,AFC Hornchurch,FC Halifax Town,H,351892,True Grant,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-12,FC Halifax Town,AFC Hornchurch,FC Halifax Town,H,252081,Shaun Hobson,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2899,7 +2899,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-09-16,Scunthorpe United,Boreham Wood,Boreham Wood,A,263135,Danny Cashman,AM-L,1,72,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-16,Scunthorpe United,Boreham Wood,Boreham Wood,A,267328,Tarryn Allarakhia,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-16,Scunthorpe United,Boreham Wood,Boreham Wood,A,306867,Marley Marshall,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-7,2026-09-16,Scunthorpe United,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
+7,2026-09-16,Scunthorpe United,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-16,Scunthorpe United,Boreham Wood,Boreham Wood,A,200034,Ben Whitfield,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-18,Yeovil Town,Solihull Moors,Yeovil Town,H,3101195,Josiah Alexander Barker,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-18,Yeovil Town,Solihull Moors,Yeovil Town,H,301269,Joseph Gubbins,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3062,7 +3062,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,306715,Zak Brunt,F,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,266415,Jay Bird,LF,1,56,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,267328,Tarryn Allarakhia,RF,1,21,0,0,0,0,0,0,0,0,0,0,0,0
-7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,127003,Lewis Richards,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
+7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,127003,Lewis Richardson,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,200034,Ben Whitfield,SUB,0,26,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,306867,Marley Marshall,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-09-19,Boreham Wood,Harrogate Town,Boreham Wood,H,266783,Tylor Golden,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3501,7 +3501,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,306867,Marley Marshall,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,254370,Tom White,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,266415,Jay Bird,F,1,76,0,0,0,0,0,0,0,0,0,0,0,0
-8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,AM-L,1,70,0,0,0,0,0,0,0,0,0,0,0,0
+8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,AM-L,1,70,0,0,0,0,0,0,0,0,0,0,0,0
 8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,200034,Ben Whitfield,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,266783,Tylor Golden,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
 8,2026-09-26,Solihull Moors,Boreham Wood,Boreham Wood,A,280210,Ollie Kensdale,SUB,0,2,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3637,7 +3637,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,306867,Marley Marshall,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,254370,Tom White,RM,1,22,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,266415,Jay Bird,F,1,9,0,0,0,0,0,0,0,0,0,0,0,0
-9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,127003,Lewis Richards,AM-L,1,75,0,0,0,0,0,0,0,0,0,0,0,0
+9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,127003,Lewis Richardson,AM-L,1,75,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,200034,Ben Whitfield,AM-R,1,74,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,266783,Tylor Golden,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-09-29,Boreham Wood,Kidderminster Harriers,Boreham Wood,H,263135,Danny Cashman,SUB,0,15,0,0,0,0,0,0,0,0,0,0,0,0
@@ -4056,7 +4056,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,254370,Tom White,LM,1,48,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,306867,Marley Marshall,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,266415,Jay Bird,F,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,127003,Lewis Richards,AM-L,1,81,0,0,0,0,0,0,0,0,0,0,0,0
+9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,127003,Lewis Richardson,AM-L,1,81,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,200034,Ben Whitfield,AM-R,1,74,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,277042,William Wright,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 9,2026-10-03,Boreham Wood,Altrincham,Boreham Wood,H,263135,Danny Cashman,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
@@ -4349,7 +4349,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,254370,Tom White,LM,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,234862,Regan Booty,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,266415,Jay Bird,F,1,76,0,0,0,0,0,0,0,0,0,0,0,0
-10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,AM-L,1,76,0,0,0,0,0,0,0,0,0,0,0,0
+10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,AM-L,1,76,0,0,0,0,0,0,0,0,0,0,0,0
 10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,200034,Ben Whitfield,AM-R,1,75,0,0,0,0,0,0,0,0,0,0,0,0
 10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,181515,Conor Wilkinson,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
 10,2026-10-09,Sutton United,Boreham Wood,Boreham Wood,A,277042,William Wright,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
@@ -6037,7 +6037,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 13,2026-11-14,Yeovil Town,Boreham Wood,Boreham Wood,A,200034,Ben Whitfield,AM-R,1,74,0,0,0,0,0,0,0,0,0,0,0,0
 13,2026-11-14,Yeovil Town,Boreham Wood,Boreham Wood,A,306867,Marley Marshall,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 13,2026-11-14,Yeovil Town,Boreham Wood,Boreham Wood,A,263135,Danny Cashman,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
-13,2026-11-14,Yeovil Town,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
+13,2026-11-14,Yeovil Town,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
 13,2026-11-14,Yeovil Town,Boreham Wood,Boreham Wood,A,277042,William Wright,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 13,2026-11-14,Yeovil Town,Boreham Wood,Boreham Wood,A,266415,Jay Bird,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 14,2026-11-20,Southend United,Boreham Wood,Southend United,H,173283,Joseph Duncan,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -6070,7 +6070,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 14,2026-11-20,Southend United,Boreham Wood,Boreham Wood,A,266415,Jay Bird,SUB,0,2,0,0,0,0,0,0,0,0,0,0,0,0
 14,2026-11-20,Southend United,Boreham Wood,Boreham Wood,A,277042,William Wright,SUB,0,13,0,0,0,0,0,0,0,0,0,0,0,0
 14,2026-11-20,Southend United,Boreham Wood,Boreham Wood,A,306867,Marley Marshall,SUB,0,13,0,0,0,0,0,0,0,0,0,0,0,0
-14,2026-11-20,Southend United,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,SUB,0,22,0,0,0,0,0,0,0,0,0,0,0,0
+14,2026-11-20,Southend United,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,SUB,0,22,0,0,0,0,0,0,0,0,0,0,0,0
 14,2026-11-21,Solihull Moors,Altrincham,Solihull Moors,H,41201,Sam Johnson,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 14,2026-11-21,Solihull Moors,Altrincham,Solihull Moors,H,289570,Tyler French,CD,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 14,2026-11-21,Solihull Moors,Altrincham,Solihull Moors,H,231162,Alex Whitmore,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -6688,7 +6688,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,297424,Matt Rush,F,1,57,1,0,0,0,0,0,0,0,0,0,1,0
 15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,267328,Tarryn Allarakhia,AM-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,200034,Ben Whitfield,AM-R,1,14,2,0,0,0,0,0,0,0,0,0,1,0
-15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,127003,Lewis Richards,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
+15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,127003,Lewis Richardson,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,266415,Jay Bird,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,306867,Marley Marshall,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-25,Boreham Wood,Aldershot Town,Boreham Wood,H,277042,William Wright,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
@@ -6932,7 +6932,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 15,2026-11-28,Boreham Wood,Gateshead,Boreham Wood,H,200034,Ben Whitfield,AM-R,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-28,Boreham Wood,Gateshead,Boreham Wood,H,266415,Jay Bird,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-28,Boreham Wood,Gateshead,Boreham Wood,H,277042,William Wright,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-15,2026-11-28,Boreham Wood,Gateshead,Boreham Wood,H,127003,Lewis Richards,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
+15,2026-11-28,Boreham Wood,Gateshead,Boreham Wood,H,127003,Lewis Richardson,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-28,Boreham Wood,Gateshead,Boreham Wood,H,263135,Danny Cashman,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-28,Boreham Wood,Gateshead,Boreham Wood,H,306867,Marley Marshall,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 15,2026-11-28,Boreham Wood,Gateshead,Gateshead,A,326220,Max Thompson,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -7359,7 +7359,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 17,2026-12-08,Boreham Wood,Sutton United,Boreham Wood,H,200034,Ben Whitfield,AM-R,1,58,0,0,0,0,0,0,0,0,0,0,0,0
 17,2026-12-08,Boreham Wood,Sutton United,Boreham Wood,H,263135,Danny Cashman,SUB,0,32,0,0,0,0,0,0,0,0,0,0,0,0
 17,2026-12-08,Boreham Wood,Sutton United,Boreham Wood,H,277042,William Wright,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
-17,2026-12-08,Boreham Wood,Sutton United,Boreham Wood,H,127003,Lewis Richards,SUB,0,32,0,0,0,0,0,0,0,0,0,0,0,0
+17,2026-12-08,Boreham Wood,Sutton United,Boreham Wood,H,127003,Lewis Richardson,SUB,0,32,0,0,0,0,0,0,0,0,0,0,0,0
 17,2026-12-08,Boreham Wood,Sutton United,Sutton United,A,372017,Spike Brits,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 17,2026-12-08,Boreham Wood,Sutton United,Sutton United,A,177344,Jordan Moore,CD-L,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 17,2026-12-08,Boreham Wood,Sutton United,Sutton United,A,198188,Will Nightingale,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -7877,7 +7877,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,234862,Regan Booty,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,297424,Matt Rush,F,1,38,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,267328,Tarryn Allarakhia,AM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,127003,Lewis Richards,AM-R,1,64,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,127003,Lewis Richardson,AM-R,1,64,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,365358,Farhaan Ali Wahid,SUB,0,26,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,113029,James Clarke,SUB,0,68,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-19,Altrincham,Boreham Wood,Boreham Wood,A,277042,William Wright,SUB,0,15,0,0,0,0,0,0,0,0,0,0,0,0
@@ -7972,3 +7972,90 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 18,2026-12-19,Tamworth,Hartlepool United,Hartlepool United,A,191554,Jordan Hugill,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-19,Tamworth,Hartlepool United,Hartlepool United,A,3122634,Charlie Thomas Thornton,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-19,Tamworth,Hartlepool United,Hartlepool United,A,206972,Jack Hunter,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,351892,True Grant,G,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,252081,Shaun Hobson,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,354039,Will Flint,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,341947,Deniche Hill,LB,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,379453,Raheem Conte,RB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,367449,Zak Gilsenan,AM,1,45,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,333425,Tommy Mcdermott,LM,1,45,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,347284,Cody Johnson,RM,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,307952,Conor Carty,F,1,90,1,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,223895,Ben Tollitt,AM-L,1,38,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,358261,Connor Douglas,AM-R,1,88,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,374134,Cruz Allen,SUB,0,25,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,351861,Tayt-Lemar Trusty,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,326189,Chris Sze,SUB,0,45,1,0,0,0,0,0,1,0,0,0,0,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,FC Halifax Town,H,390066,Will Hugill,SUB,0,2,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,367358,Nat Ford,G,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,174620,Cheyenne Dunkley,CD,1,75,0,0,0,0,0,0,0,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,231162,Alex Whitmore,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,289570,Tyler French,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,353497,Jamie Andrews,CM-L,1,90,0,0,0,0,0,0,1,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,300043,Scott High,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,6156,Marvin Johnson,LM,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,238722,Tyrell Warren,RM,1,90,0,0,0,0,0,0,1,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,398713,Ben Wodskou,F,1,45,1,0,0,0,0,0,0,0,0,0,2,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,151159,Elias Kachunga,CF-L,1,65,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,279766,Florent Hoti,CF-R,1,65,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,245944,Joe Sbarra,SUB,0,25,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,324507,Oscar Rutherford,SUB,0,15,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,311178,Jacob Wakeling,SUB,0,25,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,FC Halifax Town,Solihull Moors,Solihull Moors,A,304377,Junior Tiensia,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,239537,Admiral Muskwe,,0,11,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,328282,Aidan Francis-Clarke,,0,25,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,243381,Diallang Jaiyesimi,,0,18,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,388557,Abraham Kanu,,0,11,0,0,0,0,0,0,1,0,0,0,0,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,397582,Dillon Addai,G,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,243618,Dion Conroy,CD-L,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,282917,Jack Cook,CD-R,1,58,0,0,0,0,0,0,1,0,0,0,0,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,261508,Jayden Harris,SW,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,296630,Connor Mcavoy,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,236641,Kyle Smith,RB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,347334,Dylan Kadji,CM,1,72,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,264246,Jayden Mundle-Smith,LM,1,79,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,408280,Tobias Brenan,RM,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,173201,Luke Norris,CF-L,1,44,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Wealdstone,H,234696,Olufela Olomola,CF-R,1,90,1,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,291650,Ben Winterbottom,G,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,234933,Paul Kalambayi,CD,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,308563,Thierry Latty-Fairweather,CD-L,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,324614,Marcel Oakley,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,332982,Isaac Marriott,CM-L,1,61,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,378557,Corey Edwards,CM-R,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,242206,Danny Amos,LM,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,367362,Xavier Benjamin,RM,1,90,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,240720,Innes Cameron,F,1,90,1,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,352886,Siyabonga Ligendza,CF-L,1,74,0,0,0,0,0,0,1,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,243435,Rekeem Harper,CF-R,1,61,0,0,0,0,0,0,0,0,0,0,1,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,279294,Kelsey Mooney,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,408758,Arian Allen,SUB,0,29,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Wealdstone,Barrow,Barrow,A,306779,Keaton Ward,SUB,0,29,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,241820,Archie Mair,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,246926,Kenton Richardson,CD,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,329867,Bradley Nicholson,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,328816,Jack Ellis,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,293336,Miguel Azeez,CM-L,1,71,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,298935,Harvey Bunker,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,296462,Teddy Jenks,AM,1,7,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,333428,Joshua Williams,LM,1,71,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,263136,David Ajiboye,RM,1,37,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,310087,Regan Linney,CF-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,275686,Georgie Kelly,CF-R,1,56,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,312546,Ryan Galvin,SUB,0,19,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,223003,Luke Armstrong,SUB,0,29,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,333231,Harvey Macadam,SUB,0,28,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,304378,Micah Obiero,SUB,0,19,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Carlisle United,H,227782,Elliot Embleton,SUB,0,19,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,227790,Nicholas Hayes,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,388228,Jack Matton,CD,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,246306,Oliver Harfield,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,243376,Michee Efete,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,395864,Jacob Borgnis,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,344815,Dominic Odusanya,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,324679,Kwaku Frimpong,AM,1,45,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,368350,Sashiel Adom-Malaki,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,367002,Brody Peart,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,352903,Annisuis Lewis,CF-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,5333291,Daniel Cummings,CF-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-20,Carlisle United,Aldershot Town,Aldershot Town,A,253928,Tristan Abrahams,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0

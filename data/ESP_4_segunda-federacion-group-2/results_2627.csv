@@ -1,11 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-4,2026-09-27,16:00,Calamocha,Tudelano,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-27,16:00,Espanyol B,Arnedo,5,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-27,16:00,Girona B,Osasuna B,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-27,16:00,Naxara,Barbastro,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-27,16:00,SD Logrones,Olot,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-4,2026-09-27,17:00,Utebo FC,Reus FCR,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-5,2026-10-03,16:00,Pena,SD Logrones,4,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-10-04,16:00,Arnedo,Ebro,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-10-04,16:00,Barbastro,Utebo FC,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 5,2026-10-04,16:00,Osasuna B,Calamocha,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -98,13 +91,18 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-12,17:00,Manresa,SD Logrones,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-12,17:00,Pena,Ebro,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-12,17:00,Utebo FC,Espanyol B,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-12-13,12:00,Barbastro,Calamocha,2,1,H,,,,17,5,8,2,,,6,1,4,1,2,0,3,4,0,2,66.0,34.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,12:00,Barbastro,Calamocha,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,12:00,Tudelano,Olot,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-12-13,12:00,UD Logrones B,Osasuna B,1,1,D,,,,11,4,4,3,,,6,8,3,5,3,3,2,2,,,60.0,40.0,,,2,0,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,12:00,UD Logrones B,Osasuna B,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,16:30,Arnedo,Girona B,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-15,2026-12-13,17:00,Terrassa,Naxara,3,0,H,,,,13,9,10,3,,,5,4,3,2,2,2,1,3,,,55.0,45.0,,,2,3,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-13,17:00,Terrassa,Naxara,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-13,18:00,Barcelona B,Reus FCR,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-12-19,16:00,Ebro,Barbastro,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-12-19,16:00,Girona B,Reus FCR,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-12-19,19:00,Espanyol B,Manresa,3,0,H,,,,11,4,6,1,,,8,3,5,1,3,2,2,2,0,1,61.0,39.0,,,1,0,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-12-19,19:00,Terrassa,Utebo FC,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-20,12:00,Olot,Pena,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-20,16:00,Calamocha,Barcelona B,0,1,A,,,,12,10,4,5,,,0,9,0,4,0,5,5,1,,,39.0,61.0,,,5,0,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-20,16:30,Arnedo,UD Logrones B,1,1,D,,,,11,8,5,5,,,5,4,1,1,4,3,2,4,0,1,52.0,48.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-20,17:00,Osasuna B,Naxara,2,0,H,,,,8,7,3,2,,,3,3,2,2,1,1,1,2,,,58.0,42.0,,,4,2,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+16,2026-12-20,17:30,SD Logrones,Tudelano,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

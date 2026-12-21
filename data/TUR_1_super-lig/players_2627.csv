@@ -3345,7 +3345,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,164414,Emre Bilgin,G,1,90,0,0,0,0,0,0,0,0,0,8,1,0
 12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,241321,Zak Jules,CD,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,322822,Anil Yasar,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
-12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,340186,Yiğit Demir,CD-R,1,74,0,0,0,0,0,0,0,0,0,0,1,0
+12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,340186,Yigit Demir,CD-R,1,74,0,0,0,0,0,0,0,0,0,0,1,0
 12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,259114,Mete Demir,LB,1,90,0,0,0,0,2,0,0,0,0,0,1,0
 12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,373611,David Costa,RB,1,90,0,0,2,0,1,3,0,0,0,0,1,0
 12,2026-11-22,Trabzonspor,Eyüpspor,Eyupspor,A,196296,Tashkin Ilter,CM,1,85,0,0,0,0,1,1,0,0,0,0,1,0
@@ -4043,7 +4043,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,164414,Emre Bilgin,G,1,90,0,0,0,0,0,0,0,0,0,7,4,0
 15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,241321,Zak Jules,CD,1,90,0,0,0,0,0,0,0,0,0,0,4,0
 15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,322822,Anil Yasar,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,4,0
-15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,340186,Yiğit Demir,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,4,0
+15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,340186,Yigit Demir,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,4,0
 15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,259114,Mete Demir,LB,1,90,0,0,0,0,0,1,0,0,0,0,4,0
 15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,373611,David Costa,RB,1,74,0,0,0,0,0,4,0,0,0,0,3,0
 15,2026-12-12,Eyüpspor,Galatasaray,Eyupspor,H,196296,Tashkin Ilter,CM,1,64,0,0,0,0,1,0,0,0,0,0,3,0
@@ -4308,7 +4308,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,164414,Emre Bilgin,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
 16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,241321,Zak Jules,CD,1,90,0,0,0,0,2,0,0,0,0,0,1,0
 16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,322822,Anil Yasar,CD-L,1,90,0,0,1,0,1,0,0,0,0,0,1,0
-16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,340186,Yiğit Demir,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,1,0
+16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,340186,Yigit Demir,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,1,0
 16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,345759,Simone Giordano,LB,1,90,0,0,2,1,1,1,0,0,0,0,1,0
 16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,373611,David Costa,RB,1,85,0,0,0,0,2,1,0,0,0,0,1,0
 16,2026-12-19,Konyaspor,Eyüpspor,Eyupspor,A,196296,Tashkin Ilter,CM,1,68,0,0,0,0,0,0,0,0,0,0,1,0
@@ -4381,3 +4381,97 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 16,2026-12-19,Galatasaray,Alanyaspor,Alanyaspor,A,362717,Iván Cédric,SUB,0,24,1,0,2,1,1,3,0,0,0,0,0,0
 16,2026-12-19,Galatasaray,Alanyaspor,Alanyaspor,A,392055,Arda Usluoglu,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
 16,2026-12-19,Galatasaray,Alanyaspor,Alanyaspor,A,346891,Baran Gezek,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,241797,Irfan Can Egribayat,G,1,90,0,0,0,0,0,1,0,0,0,3,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,345237,Metehan Baltaci,CD-L,1,90,0,0,1,0,0,1,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,387711,Arda Çelik,CD-R,1,90,0,0,1,0,0,2,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,250903,Thalisson Kelven,LB,1,90,0,1,3,0,1,0,1,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,224188,Pedro Pereira,RB,1,90,0,0,0,0,0,2,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,183152,Salih Ucan,CM-L,1,54,1,0,2,1,3,1,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,275061,Ousmane Diabate,CM-R,1,90,0,0,1,0,1,0,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,290081,Tiago Gouveia,LM,1,75,0,0,5,0,0,2,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,231367,Adama Traoré,RM,1,36,0,1,1,0,2,0,1,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,228556,Sekou Koita,CF-L,1,19,1,0,4,2,1,2,1,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,297219,Franco Tongya,CF-R,1,90,0,0,5,3,1,3,1,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,405540,Rafael Luís,SUB,0,15,0,0,0,0,2,0,0,0,0,0,0,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,287200,Firatacan Uzum,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,388090,Victor Orakpo,SUB,0,16,0,0,1,1,0,1,0,0,0,0,0,0
+16,2026-12-20,Gençlerbirligi,Çorum,Genclerbirligi,H,296162,Pedro Mendes,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,191997,Marcos Felipe,G,1,90,0,0,0,0,0,0,0,0,0,3,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,292170,Hrvoje Smolcic,CD-L,1,90,0,0,1,1,0,1,0,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,230757,Çaglar Söyüncü,CD-R,1,90,0,0,0,0,2,0,0,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,335861,Andrei Borza,LB,1,45,0,0,0,0,2,0,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,292231,Gokhan Sazdagi,RB,1,27,0,0,1,0,3,2,1,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,303049,Mohammed Diomande,AM,1,31,0,0,1,0,0,1,1,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,259179,Markus Karlsbakk,LM,1,45,0,0,0,0,2,1,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,237455,Ylber Ramadani,RM,1,90,0,0,0,0,0,2,0,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,305554,Youssoufa Moukoko,F,1,59,0,0,2,0,1,0,0,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,298350,Alexandros Kyziridis,AM-L,1,90,1,0,3,2,0,1,0,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,306932,Goktan Gurpuz,AM-R,1,90,0,0,0,0,2,0,1,0,0,0,2,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,266015,Huseyin Bulut,SUB,0,10,0,0,0,0,1,0,1,0,0,0,0,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,414676,Ermin Mahmic,SUB,0,45,0,0,2,1,1,0,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,205323,Fredy,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,3106689,Arda Hilmi Şengül,SUB,0,45,0,0,1,0,0,0,0,0,0,0,1,0
+16,2026-12-20,Gençlerbirligi,Çorum,Çorum FK,A,174979,Mame Thiam,SUB,0,31,0,0,0,0,1,0,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,217643,Okan Kocuk,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,364674,Igor Drapinski,CD-L,1,90,0,0,1,0,3,0,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,277119,Strahinja Erakovic,CD-R,1,90,0,0,1,0,0,0,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,305194,Logi Tomasson,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,377770,Haluk Tan,RB,1,90,0,0,1,1,2,3,1,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,387789,Antoine Sekongo,AM,1,73,0,0,0,0,2,1,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,311429,Samed Onur,LM,1,90,0,0,0,0,0,5,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,252392,Elliot Watt,RM,1,90,0,0,1,0,1,1,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,267519,Mohamed Bayo,F,1,83,0,0,1,1,1,1,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,307519,Afonso Sousa,AM-L,1,29,1,0,4,3,0,1,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,290726,Tanguy Coulibaly,AM-R,1,83,0,1,1,0,2,2,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,283431,Elayis Tavsan,SUB,0,7,0,0,0,0,0,0,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,273301,Fatih Kaya,SUB,0,7,0,0,0,0,1,0,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,399469,Oskar Øhlenschlaeger,SUB,0,17,0,0,1,0,0,2,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Samsunspor,H,261298,Emre Kilinc,SUB,0,17,0,0,1,0,1,1,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,259520,Mehmet Ataberk Dadadeniz,G,1,90,0,0,0,0,0,2,0,0,0,4,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,340239,Abakar Sylla,CD-L,1,90,0,0,1,0,4,0,1,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,200981,Myenty Abena,CD-R,1,90,1,0,1,1,0,0,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,337078,Efe Sarikaya,LB,1,13,0,0,0,0,2,0,1,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,3115974,Sabahattin Destici,RB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,173816,Alexandru Maxim,AM,1,45,0,0,1,0,0,1,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,257066,Ulrich Meleke,LM,1,90,0,0,0,0,2,1,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,325025,Ogün Özçiçek,RM,1,64,0,0,2,0,1,1,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,240580,Serdar Dursun,F,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,297299,Sontje Hansen,AM-L,1,74,0,0,1,0,1,1,0,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,385702,Victor Gidado,AM-R,1,78,0,0,0,0,2,0,1,0,0,0,1,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,310965,Kerim Çalhanoglu,SUB,0,45,0,0,0,0,1,1,1,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,216287,Juninho Bacuna,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,405892,Karamba Gassama,SUB,0,16,0,0,0,0,0,1,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,281531,Drissa Camara,SUB,0,26,0,1,1,1,3,1,0,0,0,0,0,0
+16,2026-12-20,Samsunspor,Gaziantep,Gaziantep FK,A,273296,Halil Dervisoglu,SUB,0,45,0,0,1,0,1,2,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,205750,Alexander Nübel,G,1,90,0,0,0,0,0,0,0,0,0,1,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,280711,Emir Han Topcu,CD-L,1,90,0,0,0,0,3,4,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,283682,Tiago Djaló,CD-R,1,90,0,0,0,0,2,1,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,225563,Salih Özcan,DM,1,90,0,0,2,0,2,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,345243,Kassoum Ouattara,LB,1,45,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,216420,Amir Murillo,RB,1,90,0,0,1,0,3,1,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,272700,Orkun Kökçü,CM-L,1,90,0,1,3,1,2,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,319985,Junior Olaitan,CM-R,1,50,1,0,3,1,1,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,384290,Ilhan Fakili,LM,1,68,0,1,6,2,0,1,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,217476,Václav Cerný,RM,1,44,1,0,2,1,1,1,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,235677,Dusan Vlahovic,F,1,74,1,1,4,1,1,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,283691,Ridvan Yilmaz,SUB,0,45,0,0,0,0,3,1,1,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,323975,Fabio Miretti,SUB,0,14,0,0,2,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,302434,Oh Hyeon-Gyu,SUB,0,15,0,0,1,1,0,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,318534,Ernest Poku,SUB,0,22,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Besiktas,H,283930,Kartal Kayra Yilmaz,SUB,0,5,0,0,0,0,1,0,1,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,261595,Yahia Fofana,G,1,90,0,0,0,0,0,0,0,0,0,4,3,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,373422,Siaka Bakayoko,CD-L,1,84,0,0,0,0,0,0,0,0,0,0,3,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,245506,Tayyib Talha Sanuc,CD-R,1,73,0,0,0,0,0,1,0,0,0,0,2,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,388794,Zakaria Ariss,LB,1,90,0,0,1,0,1,3,0,0,0,0,3,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,306808,Mithat Pala,RB,1,90,0,0,0,0,1,4,0,0,0,0,3,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,299572,Ibrahim Olawoyin,AM,1,90,0,0,1,0,0,2,0,0,0,0,3,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,228546,Moussa Diakité,LM,1,72,0,0,0,0,0,1,0,0,0,0,2,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,218618,Taylan Antalyali,RM,1,90,0,0,0,0,1,2,1,0,0,0,3,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,286948,Gennaro Borrelli,F,1,90,0,0,2,0,3,2,1,0,0,0,3,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,365404,Emrecan Bulut,AM-L,1,65,0,0,1,1,1,1,0,0,0,0,2,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,328463,Adedire Mebude,AM-R,1,65,0,0,1,0,0,2,0,0,0,0,2,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,3126864,Umut Erdem,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,375314,Iustin Doicaru,SUB,0,25,0,0,0,0,1,0,0,0,0,0,1,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,266562,Ahmed Kutucu,SUB,0,25,0,0,1,0,1,0,1,0,0,0,1,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,303122,Khusniddin Alikulov,SUB,0,17,0,0,0,0,0,0,0,0,0,0,1,0
+16,2026-12-20,Besiktas,Çaykur Rizespor,Caykur Rizespor,A,291634,Dal Varesanovic,SUB,0,18,0,0,1,0,1,1,0,0,0,0,1,0

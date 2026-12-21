@@ -304,7 +304,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,180635,Jorge Cardona,CD-R,1,90,0,0,0,0,2,1,0,0,0,0,1,0
 2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,379388,Kevin Tamayo,LB,1,90,0,1,1,0,1,0,0,0,0,0,1,0
 2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,286864,Juan David Cuesta,RB,1,81,0,0,2,2,2,0,0,0,0,0,1,0
-2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,229362,Lucho Sánchez,AM,1,90,0,0,2,1,2,4,1,0,0,0,1,0
+2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,229362,Luis Sánchez,AM,1,90,0,0,2,1,2,4,1,0,0,0,1,0
 2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,312812,Johan Esteban Beltran,LM,1,36,0,0,1,0,1,0,1,0,0,0,1,0
 2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,287400,Jaime Alvarado Hoyos,RM,1,8,0,0,0,0,1,1,1,0,0,0,1,0
 2,2026-01-19,Cúcuta Deportivo,Once Caldas,Once Caldas,A,70974,Dayro Moreno,F,1,90,2,0,5,4,1,0,0,0,0,0,1,0
@@ -569,7 +569,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,379388,Kevin Tamayo,LB,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,286864,Juan David Cuesta,RB,1,90,0,0,2,0,1,0,0,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,312812,Johan Esteban Beltran,CM-L,1,63,0,0,0,0,0,2,0,0,0,0,0,0
-3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,229362,Lucho Sánchez,CM-R,1,82,0,0,1,1,0,0,0,0,0,0,1,0
+3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,229362,Luis Sánchez,CM-R,1,82,0,0,1,1,0,0,0,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,203357,Luis Gómez,LM,1,90,0,0,5,1,0,0,0,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,162716,Michael Barrios,RM,1,72,0,0,1,0,0,1,0,0,0,0,0,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,70974,Dayro Moreno,F,1,90,0,0,2,1,0,0,0,0,0,0,1,0
@@ -577,7 +577,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,387396,Jefry Zapata,SUB,0,8,0,0,1,0,0,0,0,0,0,0,0,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Once Caldas,H,322986,Jader Quiñónes,SUB,0,27,0,0,1,0,2,0,1,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Independiente Santa Fe,A,148184,Andrés Mosquera,G,1,90,0,0,0,0,0,0,0,0,0,4,1,0
-3,2026-01-26,Once Caldas,Independiente Santa Fe,Independiente Santa Fe,A,195785,Víctor Moreno,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+3,2026-01-26,Once Caldas,Independiente Santa Fe,Independiente Santa Fe,A,195785,Victor Moreno,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Independiente Santa Fe,A,138391,Emanuel Olivera,CD-R,1,90,0,0,2,0,0,0,0,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Independiente Santa Fe,A,195727,Christian Mafla,LB,1,90,0,0,0,0,1,1,1,0,0,0,1,0
 3,2026-01-26,Once Caldas,Independiente Santa Fe,Independiente Santa Fe,A,197051,Helibelton Palacios,RB,1,90,0,0,0,0,1,1,0,0,0,0,1,0
@@ -1233,7 +1233,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Fortaleza CEIF,H,66822,David Ramírez,SUB,0,1,0,0,0,0,1,0,1,0,0,0,0,0
 4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Fortaleza CEIF,H,292931,Franco Pulicastro,SUB,0,12,0,0,0,0,0,0,0,0,0,0,1,0
 4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Independiente Santa Fe,A,148184,Andrés Mosquera,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
-4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Independiente Santa Fe,A,195785,Víctor Moreno,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Independiente Santa Fe,A,195785,Victor Moreno,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Independiente Santa Fe,A,138391,Emanuel Olivera,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,1,0
 4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Independiente Santa Fe,A,195727,Christian Mafla,LB,1,90,0,0,1,1,1,2,0,0,0,0,1,0
 4,2026-02-07,Fortaleza CEIF,Independiente Santa Fe,Independiente Santa Fe,A,197051,Helibelton Palacios,RB,1,90,0,0,0,0,1,2,0,0,0,0,1,0
@@ -1764,7 +1764,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-02-14,América de Cali,Independiente Santa Fe,América de Cali,H,177243,Jorge Valencia,SUB,0,45,1,0,4,2,0,1,0,0,0,0,0,0
 5,2026-02-14,América de Cali,Independiente Santa Fe,América de Cali,H,301460,Kevin Angulo,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-02-14,América de Cali,Independiente Santa Fe,Independiente Santa Fe,A,148184,Andrés Mosquera,G,1,90,0,0,0,0,0,0,0,0,0,5,1,0
-5,2026-02-14,América de Cali,Independiente Santa Fe,Independiente Santa Fe,A,195785,Víctor Moreno,CD-L,1,90,0,0,0,0,2,0,1,0,0,0,1,0
+5,2026-02-14,América de Cali,Independiente Santa Fe,Independiente Santa Fe,A,195785,Victor Moreno,CD-L,1,90,0,0,0,0,2,0,1,0,0,0,1,0
 5,2026-02-14,América de Cali,Independiente Santa Fe,Independiente Santa Fe,A,138391,Emanuel Olivera,CD-R,1,90,0,0,2,0,1,1,1,0,0,0,1,0
 5,2026-02-14,América de Cali,Independiente Santa Fe,Independiente Santa Fe,A,195727,Christian Mafla,LB,1,90,0,0,0,0,0,1,0,0,0,0,1,0
 5,2026-02-14,América de Cali,Independiente Santa Fe,Independiente Santa Fe,A,197051,Helibelton Palacios,RB,1,90,0,0,0,0,2,0,0,0,0,0,1,0
@@ -1897,7 +1897,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,286864,Juan David Cuesta,RB,1,90,0,0,0,0,0,2,0,0,0,0,2,0
 5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,387396,Jefry Zapata,AM,1,90,0,0,1,0,0,1,0,0,0,0,2,0
 5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,234941,Iván Rojas,LM,1,33,0,0,0,0,0,0,1,0,0,0,1,0
-5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,229362,Lucho Sánchez,RM,1,66,0,0,0,0,0,1,0,0,0,0,1,0
+5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,229362,Luis Sánchez,RM,1,66,0,0,0,0,0,1,0,0,0,0,1,0
 5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,70974,Dayro Moreno,F,1,62,0,0,1,0,0,1,0,0,0,0,1,0
 5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,162716,Michael Barrios,AM-L,1,90,0,0,0,0,1,0,0,0,0,0,2,0
 5,2026-02-15,Deportes Tolima,Once Caldas,Once Caldas,A,379930,Mateo Zuleta,AM-R,1,65,0,0,1,0,1,1,1,0,0,0,1,0

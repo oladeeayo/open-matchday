@@ -1,15 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-7,2026-10-04,15:00,Niger Tornadoes,Kun Khalifa,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Bendel,Barau,4,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Doma United,Warri Wolves,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Enyimba,Plateau United,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Inter Lagos,Katsina Utd,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Kwara,Ranchers Bees,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Rangers Int'l,Abia Warriors,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Rivers United,Ikorodu City,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-7,2026-10-04,16:00,Shooting,Nasarawa,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-10-07,16:00,Shooting,Kano Pillars,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-10-09,17:00,Katsina Utd,Enyimba,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-10-10,16:00,Ikorodu City,Kwara,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-10-10,16:00,Ranchers Bees,Niger Tornadoes,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 8,2026-10-11,16:00,Abia Warriors,Rivers United,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -99,14 +88,22 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 16,2026-12-06,16:00,Ranchers Bees,Warri Wolves,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 16,2026-12-08,16:00,Rivers United,Doma United,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 10,2026-12-09,16:00,Sporting Lagos,Rangers Int'l,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-13,15:00,Doma United,Kwara,1,1,D,,,,13,8,7,3,,,6,4,3,1,3,3,2,2,,,50.0,50.0,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-13,15:00,Doma United,Kwara,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-13,15:30,Katsina Utd,Abia Warriors,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-13,16:00,Enyimba,Rangers Int'l,0,2,A,,,,9,8,3,4,,,6,7,4,3,2,4,1,1,,,50.0,50.0,,,1,2,0,0,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-13,16:00,Enyimba,Rangers Int'l,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-13,16:00,Kano Pillars,Bendel,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-13,16:00,Kun Khalifa,Sporting Lagos,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-13,16:00,Nasarawa,Ranchers Bees,5,1,H,,,,17,9,12,6,,,4,6,1,5,3,1,0,1,,,53.0,47.0,,,4,3,0,0,,,,,,,,,,,,,,,,,,,,,,soccerway
-17,2026-12-13,16:00,Plateau United,Barau,1,2,A,,,,13,6,4,2,,,2,1,2,1,0,0,2,2,,,55.0,45.0,,,0,1,0,0,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-13,16:00,Nasarawa,Ranchers Bees,5,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-13,16:00,Plateau United,Barau,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-13,16:00,Warri Wolves,Ikorodu City,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-14,16:00,Inter Lagos,Rivers United,2,3,A,,,,5,8,3,5,,,2,2,1,1,1,1,1,1,,,45.0,55.0,,,1,1,0,0,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-14,16:00,Shooting,Niger Tornadoes,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 18,2026-12-19,18:00,Ikorodu City,Nasarawa,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,16:00,Abia Warriors,Warri Wolves,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,16:00,Barau,Katsina Utd,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,16:00,Bendel,Plateau United,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,16:00,Kwara,Inter Lagos,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,16:00,Niger Tornadoes,Doma United,1,1,D,,,,21,9,11,2,,,13,1,4,1,9,0,1,1,0,1,65.0,35.0,,,2,5,0,0,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,16:00,Rangers Int'l,Kano Pillars,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,16:00,Rivers United,Enyimba,1,0,H,,,,7,7,4,2,,,7,4,4,3,3,1,0,2,,,53.0,47.0,,,2,3,0,0,,,,,,,,,,,,,,,,,,,,,,soccerway
+18,2026-12-20,18:00,Sporting Lagos,Shooting,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

@@ -88,7 +88,7 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 3,2026-08-22,FC Halifax Town,Tamworth,49,4,0,Ben Tollitt,H,,Goal
 3,2026-08-22,FC Halifax Town,Tamworth,76,4,1,TJ Bramble,A,,Goal
 3,2026-08-22,Forest Green Rovers,Boreham Wood,2,0,1,Zak Brunt,A,,Goal
-3,2026-08-22,Forest Green Rovers,Boreham Wood,18,0,2,Lewis Richards,A,,Goal
+3,2026-08-22,Forest Green Rovers,Boreham Wood,18,0,2,Lewis Richardson,A,,Goal
 3,2026-08-22,Forest Green Rovers,Boreham Wood,55,0,3,Matt Rush,A,,Goal
 3,2026-08-22,Harrogate Town,Barrow,15,1,0,Ethan Bristow,H,,Goal
 3,2026-08-22,Harrogate Town,Barrow,35,1,1,Cathal Heffernan,A,,Own Goal
@@ -626,7 +626,7 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 13,2026-11-14,Yeovil Town,Boreham Wood,5,0,1,Tylor Golden,A,,Goal
 13,2026-11-14,Yeovil Town,Boreham Wood,28,1,1,Archie Davies,H,,Goal
 13,2026-11-14,Yeovil Town,Boreham Wood,31,2,1,Slavi Spasov,H,,Penalty - Scored
-13,2026-11-14,Yeovil Town,Boreham Wood,79,2,2,Lewis Richards,A,,Goal
+13,2026-11-14,Yeovil Town,Boreham Wood,79,2,2,Lewis Richardson,A,,Goal
 14,2026-11-20,Southend United,Boreham Wood,19,0,1,Oliver Bainbridge,A,,Goal
 14,2026-11-20,Southend United,Boreham Wood,29,0,2,Ben Whitfield,A,,Goal
 14,2026-11-20,Southend United,Boreham Wood,33,0,3,Zak Brunt,A,,Goal
@@ -833,3 +833,13 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 18,2026-12-19,Worthing,Gateshead,85,1,0,Sam Clucas,H,,Goal
 18,2026-12-19,Tamworth,Hartlepool United,2,0,1,Rhys Lovett,A,,Own Goal
 18,2026-12-19,Tamworth,Hartlepool United,8,1,1,Kieren Donnelly,H,,Goal
+18,2026-12-20,FC Halifax Town,Solihull Moors,45,0,1,Ben Wodskou,A,,Goal
+18,2026-12-20,FC Halifax Town,Solihull Moors,58,1,1,Conor Carty,H,,Goal
+18,2026-12-20,FC Halifax Town,Solihull Moors,69,2,1,Chris Sze,H,,Goal
+18,2026-12-20,Wealdstone,Barrow,42,1,0,Olufela Olomola,H,,Goal
+18,2026-12-20,Wealdstone,Barrow,69,1,1,Innes Cameron,A,,Penalty - Scored
+18,2026-12-20,Carlisle United,Aldershot Town,7,1,0,Teddy Jenks,H,,Goal
+18,2026-12-20,Carlisle United,Aldershot Town,37,2,0,David Ajiboye,H,,Goal
+18,2026-12-20,Carlisle United,Aldershot Town,56,3,0,Georgie Kelly,H,,Goal
+18,2026-12-20,Carlisle United,Aldershot Town,72,3,1,Annisuis Lewis,A,,Goal
+18,2026-12-20,Carlisle United,Aldershot Town,76,3,2,Daniel Cummings,A,,Goal

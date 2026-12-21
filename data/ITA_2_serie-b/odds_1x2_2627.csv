@@ -1,56 +1,128 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,BetUK,2.15,3.5,2.95,2.15,3.5,2.95
-ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,BetMGM.uk,2.12,3.5,2.95,2.12,3.5,2.95
-ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Coral,1.8,3.4,3.7,1.8,3.4,3.7
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,BetMGM.uk,2.7,3.2,2.4,2.7,3.1,2.38
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,BetUK,2.75,3.2,2.4,2.75,3.15,2.4
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Midnite,2.75,3.2,2.45,2.75,3.2,2.45
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Coral,2.7,3.1,2.37,2.7,3.1,2.37
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,10bet,2.8,3.2,2.52,2.76,3.25,2.48
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,William Hill,2.8,3.0,2.45,2.8,3.0,2.45
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Unibetuk,2.8,3.25,2.45,2.8,3.25,2.45
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Ladbrokes,2.7,3.1,2.37,2.7,3.1,2.37
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,7BetUK,2.8,3.14,2.4,2.75,3.14,2.45
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Skybet,2.6,2.9,2.3,2.6,2.9,2.3
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Paddy Power,2.7,3.1,2.4,2.7,3.1,2.4
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Betfair,2.8,3.2,2.45,2.8,3.2,2.45
+ITA_20261227T1830_sampdoria_vs_verona,hrlWUR74,Betfred,2.75,3.1,2.4,2.75,3.1,2.4
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Skybet,2.9,3.1,2.05,3.1,3.1,1.95
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,10bet,3.25,3.45,2.12,3.1,3.5,2.18
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Coral,2.9,3.3,2.1,3.1,3.2,2.05
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,William Hill,3.2,3.3,2.1,3.0,3.2,2.25
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Betfair,3.1,3.4,2.1,3.4,3.4,2.05
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Midnite,3.2,3.4,2.1,3.2,3.3,2.15
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,BetUK,3.1,3.4,2.12,2.9,3.3,2.25
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Betfred,3.1,3.4,2.1,3.1,3.3,2.1
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,BetMGM.uk,3.05,3.4,2.1,2.9,3.3,2.25
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,7BetUK,3.14,3.5,2.05,3.4,3.4,2.0
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Paddy Power,3.1,3.3,2.1,3.3,3.3,2.0
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Unibetuk,3.1,3.4,2.15,3.25,3.4,2.1
+ITA_20261227T1615_cesena_vs_pisa,8YfnRq7T,Ladbrokes,2.9,3.3,2.1,3.1,3.2,2.05
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,7BetUK,2.83,2.71,2.71,2.9,2.67,2.71
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,Ladbrokes,2.7,2.75,2.6,2.8,2.6,2.7
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,BetUK,2.8,2.8,2.65,2.85,2.7,2.7
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,BetMGM.uk,2.75,2.8,2.65,2.8,2.7,2.65
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,Unibetuk,2.85,2.8,2.7,2.9,2.7,2.75
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,William Hill,2.7,3.0,2.62,2.7,3.0,2.62
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,Coral,2.7,2.75,2.6,2.8,2.6,2.7
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,Skybet,2.7,2.5,2.6,2.7,2.5,2.6
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,Paddy Power,2.8,2.63,2.7,2.8,2.63,2.7
+ITA_20261227T1400_sudtirol_vs_carrarese,O876E6NN,Betfair,2.88,2.7,2.75,2.88,2.7,2.75
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,BetUK,1.48,4.2,5.6,1.53,4.1,5.25
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Betfred,1.44,4.2,6.0,1.44,4.2,6.0
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,7BetUK,1.45,4.25,6.0,1.48,4.2,5.67
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Paddy Power,1.44,4.2,5.5,1.44,4.2,5.5
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Unibetuk,1.5,4.25,5.75,1.5,4.25,5.75
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Ladbrokes,1.48,4.0,5.25,1.44,4.2,5.25
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Skybet,1.44,3.9,5.0,1.44,3.9,5.0
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,10bet,1.45,4.4,6.5,1.49,4.33,6.0
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,William Hill,1.5,4.0,5.5,1.5,4.0,5.5
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Coral,1.48,4.0,5.25,1.44,4.2,5.25
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Midnite,1.44,4.33,6.0,1.44,4.33,6.0
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,Betfair,1.47,4.4,5.5,1.47,4.4,5.5
+ITA_20261227T1400_mantova_vs_padova,t2XYa78U,BetMGM.uk,1.47,4.2,5.5,1.52,4.0,5.2
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Midnite,3.0,3.2,2.3,3.0,3.2,2.3
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,7BetUK,3.2,3.1,2.2,3.1,3.1,2.25
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Ladbrokes,2.87,3.1,2.25,2.9,3.0,2.25
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,William Hill,3.1,3.0,2.25,3.0,3.0,2.3
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,10bet,3.1,3.25,2.28,3.15,3.2,2.28
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Unibetuk,3.1,3.1,2.3,3.1,3.1,2.3
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Coral,2.87,3.1,2.25,2.9,3.0,2.25
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,BetUK,3.05,3.1,2.25,2.9,3.25,2.3
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,BetMGM.uk,3.0,3.1,2.25,2.9,3.2,2.25
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Betfred,3.0,3.1,2.25,3.0,3.0,2.3
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Betfair,3.1,3.1,2.3,3.1,3.1,2.3
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Paddy Power,3.0,3.0,2.25,3.0,3.0,2.25
+ITA_20261227T1400_entella_vs_benevento,je9bGShB,Skybet,2.88,2.88,2.2,2.88,2.88,2.2
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Midnite,1.95,3.5,3.5,1.85,3.75,3.6
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Ladbrokes,1.91,3.5,3.3,1.85,3.5,3.5
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,BetMGM.uk,1.91,3.6,3.4,1.98,3.35,3.4
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,BetUK,1.92,3.6,3.4,2.0,3.4,3.4
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Betfred,1.95,3.5,3.4,1.83,3.6,3.6
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Betfair,1.95,3.6,3.5,1.9,3.7,3.7
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Paddy Power,1.91,3.5,3.4,1.85,3.5,3.5
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Coral,1.91,3.5,3.3,1.85,3.5,3.5
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Unibetuk,1.93,3.6,3.5,1.9,3.6,3.6
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,Skybet,1.85,3.3,3.2,1.8,3.3,3.3
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,10bet,1.97,3.65,3.5,1.9,3.65,3.7
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,William Hill,2.0,3.4,3.3,1.91,3.5,3.6
+ITA_20261227T1400_cremonese_vs_ascoli,rV5jIlOb,7BetUK,1.96,3.5,3.4,1.86,3.67,3.6
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,BetUK,1.8,3.65,3.85,1.88,3.55,3.6
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,BetMGM.uk,1.77,3.6,3.85,1.88,3.55,3.55
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Midnite,1.8,3.6,4.0,1.8,3.6,4.0
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Coral,1.75,3.5,3.7,1.75,3.5,3.75
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,William Hill,1.8,3.5,4.0,1.8,3.5,4.0
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,10bet,1.81,3.7,4.1,1.81,3.75,4.0
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Unibetuk,1.8,3.6,3.9,1.8,3.6,3.9
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Ladbrokes,1.75,3.5,3.7,1.75,3.5,3.75
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,7BetUK,1.78,3.6,4.0,1.78,3.6,4.0
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Betfred,1.73,3.6,4.0,1.8,3.5,4.0
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Betfair,1.8,3.75,4.0,1.8,3.75,4.0
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Paddy Power,1.75,3.6,3.8,1.75,3.6,3.8
+ITA_20261227T1400_catanzaro_vs_empoli,KUkOWmwh,Skybet,1.73,3.4,3.6,1.73,3.4,3.6
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,7BetUK,2.13,3.2,3.25,2.0,3.2,3.6
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Midnite,2.1,3.25,3.3,2.15,3.3,3.2
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,BetUK,2.12,3.2,3.3,2.3,3.3,2.88
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,BetMGM.uk,2.1,3.15,3.25,2.25,3.25,2.85
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Ladbrokes,2.1,3.1,3.1,2.0,3.1,3.3
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Coral,2.1,3.1,3.1,2.0,3.1,3.3
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Unibetuk,2.15,3.25,3.4,2.1,3.25,3.4
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,William Hill,2.15,3.0,3.3,2.2,3.0,3.25
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,10bet,2.14,3.25,3.4,2.08,3.3,3.5
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Betfair,2.1,3.2,3.4,2.05,3.25,3.6
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Betfred,2.1,3.2,3.25,2.1,3.25,3.2
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Paddy Power,2.1,3.1,3.3,2.0,3.1,3.4
+ITA_20261227T1400_arezzo_vs_vicenza,fibx9poo,Skybet,2.05,3.0,3.1,1.95,3.0,3.25
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,BetUK,2.15,3.25,3.15,2.15,3.5,2.95
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Ladbrokes,2.1,3.2,3.0,2.15,3.0,3.1
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,7BetUK,2.17,3.1,3.25,2.14,3.1,3.33
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Unibetuk,2.2,3.25,3.25,2.2,3.25,3.25
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,10bet,2.2,3.3,3.2,2.2,3.25,3.25
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,William Hill,2.15,3.3,3.0,2.15,3.25,3.2
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Coral,2.1,3.2,3.0,2.15,3.0,3.1
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Midnite,2.15,3.25,3.2,2.15,3.25,3.2
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,BetMGM.uk,2.12,3.2,3.15,2.12,3.5,2.95
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Betfair,2.2,3.1,3.3,2.2,3.1,3.3
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Betfred,2.15,3.2,3.1,2.15,3.25,3.1
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Paddy Power,2.1,3.0,3.25,2.1,3.0,3.25
+ITA_20261227T1130_modena_vs_palermo,dE7rKAgn,Skybet,2.1,2.9,3.1,2.1,2.9,3.1
+ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Coral,1.83,3.4,3.6,1.8,3.4,3.7
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Unibetuk,1.88,3.5,3.9,1.88,3.5,3.9
-ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Betfred,1.8,3.5,4.0,1.83,3.4,3.75
-ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,BetMGM.uk,1.83,3.45,3.75,1.95,3.45,3.35
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,BetUK,1.85,3.5,3.8,1.98,3.45,3.35
+ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,BetMGM.uk,1.83,3.45,3.75,1.95,3.45,3.35
+ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Betfred,1.8,3.5,4.0,1.83,3.4,3.75
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Midnite,1.8,3.6,3.9,1.91,3.4,3.75
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Betfair,1.83,3.6,4.0,1.83,3.6,4.0
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,7BetUK,1.8,3.5,4.0,1.8,3.5,4.0
-ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Ladbrokes,1.8,3.4,3.7,1.8,3.4,3.7
+ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Ladbrokes,1.83,3.4,3.6,1.8,3.4,3.7
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Paddy Power,1.8,3.5,3.8,1.8,3.5,3.8
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,William Hill,1.85,3.4,3.9,1.85,3.4,3.9
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,Skybet,1.75,3.3,3.6,1.75,3.3,3.6
 ITA_20261226T1615_avellino_vs_juve-stabia,08ivT5xH,10bet,1.84,3.65,3.95,1.84,3.6,4.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Ladbrokes,1.36,4.33,6.5,1.44,4.2,5.25
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Midnite,1.36,4.5,7.5,1.44,4.2,6.5
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,BetMGM.uk,1.38,4.5,6.75,1.47,4.1,5.75
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,BetUK,1.4,4.6,7.0,1.47,4.1,6.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,bet365,1.37,4.33,8.0,1.41,4.2,7.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Coral,1.36,4.33,6.5,1.44,4.2,5.25
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Unibetuk,1.42,4.5,7.0,1.45,4.35,6.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,10bet,1.37,4.6,8.2,1.44,4.3,7.1
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,William Hill,1.36,4.5,7.0,1.44,4.0,6.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,7BetUK,1.4,4.33,7.5,1.44,4.33,6.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Skybet,1.33,4.33,7.0,1.4,4.0,5.25
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Betway,1.38,4.75,7.5,1.43,4.5,6.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Parimatch.uk,1.36,4.5,7.5,1.4,4.33,6.5
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Betfred,1.36,4.5,7.0,1.4,4.2,6.5
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Talksportbet,1.36,4.5,7.5,1.4,4.33,6.5
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,SpreadEX,1.36,4.75,7.5,1.4,4.2,6.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Betano.co.uk,1.36,4.5,7.5,1.4,4.33,6.5
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Betfair,1.36,4.6,8.0,1.44,4.5,6.0
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,BetVictor,1.36,4.5,7.5,1.4,4.33,6.5
-ITA_20261220T1615_palermo_vs_entella,QBQI3k95,Paddy Power,1.33,4.5,7.5,1.4,4.33,6.0
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,BetUK,1.73,3.5,4.6,1.83,3.5,3.9
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,bet365,1.69,3.5,5.0,1.81,3.4,4.1
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,7BetUK,1.71,3.5,4.75,1.71,3.67,4.25
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Ladbrokes,1.7,3.4,4.4,1.75,3.5,3.9
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Unibetuk,1.75,3.5,4.75,1.78,3.6,4.25
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,10bet,1.73,3.5,4.85,1.77,3.65,4.3
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,William Hill,1.7,3.3,4.8,1.75,3.4,4.2
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Coral,1.7,3.4,4.4,1.75,3.5,3.9
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Midnite,1.73,3.5,4.5,1.75,3.6,4.2
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,BetMGM.uk,1.7,3.5,4.6,1.8,3.45,3.9
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Betano.co.uk,1.67,3.6,4.6,1.73,3.5,4.33
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Talksportbet,1.67,3.6,4.6,1.73,3.5,4.33
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,SpreadEX,1.7,3.5,5.0,1.7,3.5,4.2
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Betfred,1.73,3.4,4.5,1.73,3.6,4.0
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Betway,1.7,3.6,5.0,1.7,3.6,4.33
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Skybet,1.67,3.25,4.6,1.7,3.3,3.8
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Parimatch.uk,1.67,3.6,4.6,1.73,3.5,4.33
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Paddy Power,1.67,3.3,4.75,1.73,3.5,4.2
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,Betfair,1.7,3.4,5.0,1.75,3.7,4.33
-ITA_20261220T1400_catanzaro_vs_arezzo,YyUQ1TwI,BetVictor,1.67,3.6,4.6,1.73,3.5,4.33

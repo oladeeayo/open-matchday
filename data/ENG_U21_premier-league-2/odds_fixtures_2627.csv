@@ -1,8 +1,8 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-21,20:00,Wolves U21,Derby U21,ENG_20261221T1900_wolves_vs_derby,WzSRYRV1,2026-12-21T19:00:00Z,0,,,,,,,2026-12-20T11:56:14Z
-16,2026-12-21,20:00,Tottenham U21,Brighton U21,ENG_20261221T1900_tottenham_vs_brighton,OAOJzl1k,2026-12-21T19:00:00Z,0,,,,,,,2026-12-20T11:56:14Z
-16,2026-12-21,20:00,Sunderland U21,Fulham U21,ENG_20261221T1900_sunderland_vs_fulham,SvwltAwS,2026-12-21T19:00:00Z,0,,,,,,,2026-12-20T11:56:14Z
-16,2026-12-21,20:00,Newcastle Utd U21,Bournemouth U21,ENG_20261221T1900_newcastle-utd_vs_bournemouth,zXKtrW8F,2026-12-21T19:00:00Z,0,,,,,,,2026-12-20T11:56:14Z
-16,2026-12-21,20:00,Leicester U21,Chelsea U21,ENG_20261221T1900_leicester_vs_chelsea,S6HYqhv3,2026-12-21T19:00:00Z,0,,,,,,,2026-12-20T11:56:14Z
-16,2026-12-21,20:00,Everton U21,West Brom U21,ENG_20261221T1900_everton_vs_west-brom,zDUnMlnd,2026-12-21T19:00:00Z,0,,,,,,,2026-12-20T11:56:14Z
-16,2026-12-21,20:00,Birmingham U21,Reading U21,ENG_20261221T1900_birmingham_vs_reading,SnRvOAHq,2026-12-21T19:00:00Z,0,,,,,,,2026-12-20T11:56:14Z
+16,2026-12-21,20:00,Wolves U21,Derby U21,ENG_20261221T1900_wolves_vs_derby,WzSRYRV1,2026-12-21T19:00:00Z,16,1.88,4.2,3.25,1.43,1.4,Betway,2026-12-21T05:24:52Z
+16,2026-12-21,20:00,Tottenham U21,Brighton U21,ENG_20261221T1900_tottenham_vs_brighton,OAOJzl1k,2026-12-21T19:00:00Z,13,1.93,4.33,3.2,1.38,1.33,10bet,2026-12-21T05:24:52Z
+16,2026-12-21,20:00,Sunderland U21,Fulham U21,ENG_20261221T1900_sunderland_vs_fulham,SvwltAwS,2026-12-21T19:00:00Z,13,2.3,4.33,2.38,1.25,1.22,10bet,2026-12-21T05:24:52Z
+16,2026-12-21,20:00,Newcastle Utd U21,Bournemouth U21,ENG_20261221T1900_newcastle-utd_vs_bournemouth,zXKtrW8F,2026-12-21T19:00:00Z,9,2.1,4.33,2.75,1.37,1.33,William Hill,2026-12-21T05:24:52Z
+16,2026-12-21,20:00,Leicester U21,Chelsea U21,ENG_20261221T1900_leicester_vs_chelsea,S6HYqhv3,2026-12-21T19:00:00Z,13,3.4,4.5,1.8,1.33,1.29,10bet,2026-12-21T05:24:52Z
+16,2026-12-21,20:00,Everton U21,West Brom U21,ENG_20261221T1900_everton_vs_west-brom,zDUnMlnd,2026-12-21T19:00:00Z,13,1.62,5.0,4.0,1.38,1.29,Betfred,2026-12-21T05:24:52Z
+16,2026-12-21,20:00,Birmingham U21,Reading U21,ENG_20261221T1900_birmingham_vs_reading,SnRvOAHq,2026-12-21T19:00:00Z,16,4.4,4.5,1.6,1.53,1.43,Betway,2026-12-21T05:24:52Z

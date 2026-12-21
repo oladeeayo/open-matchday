@@ -1,14 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-2,2026-08-16,17:00,Sao Joao Ver,AD Fafe,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-16,17:00,Vitoria Sernache,Covilha,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-16,17:30,Caldas,Lusitano GC,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-2,2026-08-16,20:00,Varzim,AD Marco 09,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-21,20:30,AD Fafe,Vitoria Guimaraes B,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-22,11:00,Os Belenenses,Santarem,5,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-22,17:00,Lusitano GC,Mafra,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-22,17:00,Trofense,Sao Joao Ver,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-22,18:00,Covilha,Atletico CP,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-3,2026-08-22,20:30,Pacos Ferreira,Varzim,1,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-23,11:00,Paredes,Leca,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-23,17:00,AD Marco 09,SC Vianense,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 3,2026-08-23,17:00,Caldas,Louletano,2,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -100,12 +90,17 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 12,2026-12-12,16:00,SC Vianense,AD Marco 09,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-12-12,16:00,Sao Joao Ver,Trofense,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-12-12,19:00,Leca,Paredes,2,4,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-12-13,12:00,Varzim,Pacos Ferreira,2,1,H,,,,10,4,5,3,,,10,3,5,1,5,2,2,4,,,49.0,51.0,,,2,1,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-12-13,16:00,Louletano,Caldas,2,0,H,,,,7,10,3,4,,,1,8,0,3,1,5,0,3,,,34.0,66.0,,,0,3,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-12,2026-12-13,16:00,Vitoria Guimaraes B,AD Fafe,1,1,D,,,,7,7,3,3,,,3,6,1,3,2,3,4,2,,,54.0,46.0,,,1,3,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-13,12:00,Varzim,Pacos Ferreira,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-13,16:00,Louletano,Caldas,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-13,16:00,Vitoria Guimaraes B,AD Fafe,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 12,2026-12-13,16:00,Vitoria Sernache,Oliveirense,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-12-19,12:00,Os Belenenses,Vitoria Sernache,2,1,H,,,,12,6,7,4,,,5,0,4,0,1,0,4,2,,,45.0,55.0,,,1,2,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-13,2026-12-19,16:00,AD Marco 09,Sao Joao Ver,2,0,H,,,,13,9,7,2,,,7,10,3,8,4,2,0,1,,,51.0,49.0,,,2,3,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-12-19,16:00,AD Marco 09,Sao Joao Ver,2,0,H,,,,13,9,7,2,,,7,10,3,8,4,2,,,,,51.0,49.0,,,2,3,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-12-19,16:00,Caldas,Santarem,2,2,D,,,,9,9,7,4,,,7,6,2,2,5,4,3,1,,,52.0,48.0,,,1,1,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-12-19,16:00,Lusitano GC,Louletano,1,0,H,,,,7,4,4,0,,,9,4,6,2,3,2,1,1,,,59.0,41.0,,,1,1,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 13,2026-12-19,16:00,Trofense,Vitoria Guimaraes B,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-12-20,16:00,AD Fafe,Leca,0,4,A,,,,7,11,3,7,,,9,6,4,4,5,2,3,1,,,56.0,44.0,,,7,3,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-12-20,16:00,Covilha,Mafra,0,1,A,,,,10,9,2,7,,,4,10,0,7,4,3,1,2,,,47.0,53.0,,,2,4,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-12-20,16:00,Oliveirense,Atletico CP,0,1,A,,,,9,5,7,3,,,5,0,0,0,5,0,2,7,0,1,66.0,34.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-12-20,16:00,Pacos Ferreira,SC Vianense,3,2,H,,,,8,10,3,6,,,4,7,2,2,2,5,3,2,0,1,41.0,59.0,,,3,0,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+13,2026-12-20,16:00,Paredes,Varzim,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

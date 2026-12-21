@@ -622,7 +622,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-22,Rochdale,Crawley Town,Crawley Town,A,380315,Oluwalopemiwa Aderoju,CF-L,1,8,1,0,1,1,3,3,0,0,0,0,1,0
 2,2026-08-22,Rochdale,Crawley Town,Crawley Town,A,243547,Louie Watson,CF-R,1,90,1,0,3,1,2,1,1,0,0,0,1,0
 2,2026-08-22,Rochdale,Crawley Town,Crawley Town,A,308403,Danilo Orsi-Dadomo,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-2,2026-08-22,Rochdale,Crawley Town,Crawley Town,A,127003,Lewis Richards,SUB,0,27,0,0,0,0,0,1,0,0,0,0,0,0
+2,2026-08-22,Rochdale,Crawley Town,Crawley Town,A,127003,Lewis Richardson,SUB,0,27,0,0,0,0,0,1,0,0,0,0,0,0
 2,2026-08-22,Rochdale,Crawley Town,Crawley Town,A,407009,Klaudio Krasniqi,SUB,0,1,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-22,Rotherham United,York City,Rotherham United,H,301659,Ted Cann,G,1,90,0,0,0,0,0,1,0,0,0,2,1,0
 2,2026-08-22,Rotherham United,York City,Rotherham United,H,347287,Lenny Agbaire,CD-L,1,67,0,0,0,0,0,0,0,0,0,0,1,0
@@ -851,7 +851,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,380315,Oluwalopemiwa Aderoju,CF-L,1,90,0,0,0,0,0,3,0,0,0,0,2,0
 3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,243547,Louie Watson,CF-R,1,90,0,0,0,0,1,2,1,0,0,0,2,0
 3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,376381,Ty Ewens-Findlay,SUB,0,33,0,0,0,0,0,0,0,0,0,0,0,0
-3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,127003,Lewis Richards,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
+3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,127003,Lewis Richardson,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
 3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,352878,Dylan Morgan,SUB,0,45,0,0,1,0,1,2,1,0,0,0,0,0
 3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,3103632,Gianmarco Di Biase,SUB,0,10,0,0,0,0,0,1,0,0,0,0,0,0
 3,2026-08-29,Crawley Town,Bristol Rovers,Crawley Town,H,308403,Danilo Orsi-Dadomo,SUB,0,33,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3202,7 +3202,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 10,2026-10-10,Cheltenham Town,Salford City,Salford City,A,362488,Nathan Asilmwe,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
 10,2026-10-10,Crawley Town,Chesterfield,Crawley Town,H,85400,Vito Mannone,G,1,90,0,0,0,0,0,0,0,0,0,3,2,0
 10,2026-10-10,Crawley Town,Chesterfield,Crawley Town,H,243733,Akinwale Odimayo,CD,1,40,0,0,0,0,0,0,0,0,0,0,1,0
-10,2026-10-10,Crawley Town,Chesterfield,Crawley Town,H,127003,Lewis Richards,CD-L,1,76,0,0,1,0,0,2,0,0,0,0,2,0
+10,2026-10-10,Crawley Town,Chesterfield,Crawley Town,H,127003,Lewis Richardson,CD-L,1,76,0,0,1,0,0,2,0,0,0,0,2,0
 10,2026-10-10,Crawley Town,Chesterfield,Crawley Town,H,285930,Priestley Farquharson,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,2,0
 10,2026-10-10,Crawley Town,Chesterfield,Crawley Town,H,369507,Kai Jennings,CM-L,1,90,0,0,1,0,2,2,1,0,0,0,2,0
 10,2026-10-10,Crawley Town,Chesterfield,Crawley Town,H,308409,Jude Arthurs,CM-R,1,90,0,0,1,0,0,1,0,0,0,0,2,0
@@ -3723,7 +3723,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 11,2026-10-17,Salford City,Crawley Town,Salford City,H,143535,Luke Garbutt,SUB,0,24,0,0,0,0,0,1,0,0,0,0,0,0
 11,2026-10-17,Salford City,Crawley Town,Crawley Town,A,85400,Vito Mannone,G,1,90,0,0,0,0,0,0,0,0,0,3,2,0
 11,2026-10-17,Salford City,Crawley Town,Crawley Town,A,306678,Charlie Barker,CD,1,90,0,0,1,1,0,0,0,0,0,0,2,0
-11,2026-10-17,Salford City,Crawley Town,Crawley Town,A,127003,Lewis Richards,CD-L,1,61,0,0,0,0,0,1,0,0,0,0,2,0
+11,2026-10-17,Salford City,Crawley Town,Crawley Town,A,127003,Lewis Richardson,CD-L,1,61,0,0,0,0,0,1,0,0,0,0,2,0
 11,2026-10-17,Salford City,Crawley Town,Crawley Town,A,285930,Priestley Farquharson,CD-R,1,61,0,0,0,0,0,0,0,0,0,0,2,0
 11,2026-10-17,Salford City,Crawley Town,Crawley Town,A,308409,Jude Arthurs,CM-L,1,90,0,0,2,1,1,1,0,0,0,0,2,0
 11,2026-10-17,Salford City,Crawley Town,Crawley Town,A,379270,Nathan Tinsdale,CM-R,1,90,0,0,0,0,6,0,0,0,0,0,2,0
@@ -3926,7 +3926,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 12,2026-10-20,Chesterfield,Colchester United,Colchester United,A,349079,Leon Chiwome,SUB,0,2,0,0,1,0,0,0,0,0,0,0,0,0
 12,2026-10-20,Crawley Town,Shrewsbury Town,Crawley Town,H,85400,Vito Mannone,G,1,90,0,0,0,0,0,0,0,0,0,4,3,0
 12,2026-10-20,Crawley Town,Shrewsbury Town,Crawley Town,H,291432,Jonathan Russell,CD,1,90,0,0,0,0,1,0,1,0,0,0,3,0
-12,2026-10-20,Crawley Town,Shrewsbury Town,Crawley Town,H,127003,Lewis Richards,CD-L,1,71,0,0,0,0,0,1,0,0,0,0,1,0
+12,2026-10-20,Crawley Town,Shrewsbury Town,Crawley Town,H,127003,Lewis Richardson,CD-L,1,71,0,0,0,0,0,1,0,0,0,0,1,0
 12,2026-10-20,Crawley Town,Shrewsbury Town,Crawley Town,H,285930,Priestley Farquharson,CD-R,1,79,0,0,1,0,0,2,0,0,0,0,1,0
 12,2026-10-20,Crawley Town,Shrewsbury Town,Crawley Town,H,308409,Jude Arthurs,CM-L,1,90,0,0,0,0,3,1,0,0,0,0,3,0
 12,2026-10-20,Crawley Town,Shrewsbury Town,Crawley Town,H,379270,Nathan Tinsdale,CM-R,1,71,0,0,1,1,0,1,0,0,0,0,1,0
@@ -4309,7 +4309,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,85400,Vito Mannone,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
 13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,291432,Jonathan Russell,CD-L,1,90,0,0,1,1,2,0,0,0,0,0,1,0
 13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,285930,Priestley Farquharson,CD-R,1,90,0,0,1,0,0,1,0,0,0,0,1,0
-13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,127003,Lewis Richards,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,127003,Lewis Richardson,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,243413,Kellan Gordon,RB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,352878,Dylan Morgan,AM,1,90,1,0,5,4,4,3,0,0,0,0,1,0
 13,2026-10-24,Crawley Town,Tranmere Rovers,Crawley Town,H,308409,Jude Arthurs,LM,1,90,0,0,3,0,2,1,0,0,0,0,1,0
@@ -4775,7 +4775,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,291432,Jonathan Russell,CD-L,1,72,0,0,1,0,1,4,1,0,0,0,0,0
 14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,285930,Priestley Farquharson,CD-R,1,90,0,0,0,0,3,1,0,0,0,0,0,0
 14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,306678,Charlie Barker,DM,1,90,0,0,2,0,0,1,0,0,0,0,0,0
-14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,127003,Lewis Richards,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,127003,Lewis Richardson,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,243413,Kellan Gordon,RB,1,90,0,0,1,0,1,1,1,0,0,0,0,0
 14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,369507,Kai Jennings,CM-L,1,25,0,0,1,0,2,1,1,0,0,0,0,0
 14,2026-10-31,Oldham Athletic,Crawley Town,Crawley Town,A,308409,Jude Arthurs,CM-R,1,90,0,0,2,1,0,2,0,0,0,0,0,0
@@ -5422,7 +5422,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 16,2026-11-21,Crawley Town,Fleetwood Town,Crawley Town,H,352878,Dylan Morgan,AM-R,1,73,0,1,4,0,0,1,0,0,0,0,0,0
 16,2026-11-21,Crawley Town,Fleetwood Town,Crawley Town,H,268783,Stephen Duke-McKenna,SUB,0,17,0,0,1,1,0,0,0,0,0,0,1,0
 16,2026-11-21,Crawley Town,Fleetwood Town,Crawley Town,H,310078,Ade Adeyemo,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
-16,2026-11-21,Crawley Town,Fleetwood Town,Crawley Town,H,127003,Lewis Richards,SUB,0,14,0,0,0,0,0,0,0,0,0,0,1,0
+16,2026-11-21,Crawley Town,Fleetwood Town,Crawley Town,H,127003,Lewis Richardson,SUB,0,14,0,0,0,0,0,0,0,0,0,0,1,0
 16,2026-11-21,Crawley Town,Fleetwood Town,Fleetwood Town,A,39135,Will Davies,,0,22,1,0,1,1,3,0,0,0,0,0,0,0
 16,2026-11-21,Crawley Town,Fleetwood Town,Fleetwood Town,A,362361,Josh Robertson,,0,14,0,0,1,0,0,0,0,0,0,0,0,0
 16,2026-11-21,Crawley Town,Fleetwood Town,Fleetwood Town,A,111016,Ched Evans,,0,40,0,0,0,0,1,0,1,0,0,0,0,0
@@ -5589,7 +5589,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,306678,Charlie Barker,RB,1,90,0,0,0,0,4,0,1,0,0,0,0,0
 8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,369507,Kai Jennings,CM-L,1,90,0,0,0,0,2,2,1,0,0,0,0,0
 8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,352878,Dylan Morgan,CM-R,1,60,0,0,1,0,0,2,0,0,0,0,0,0
-8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,127003,Lewis Richards,LM,1,90,0,0,1,1,1,1,0,0,0,0,0,0
+8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,127003,Lewis Richardson,LM,1,90,0,0,1,1,1,1,0,0,0,0,0,0
 8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,243413,Kellan Gordon,RM,1,66,0,0,2,1,3,2,1,0,0,0,0,0
 8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,380315,Oluwalopemiwa Aderoju,CF-L,1,90,0,0,2,1,0,3,0,0,0,0,0,0
 8,2026-11-24,Crawley Town,Barnet,Crawley Town,H,308403,Danilo Orsi-Dadomo,CF-R,1,75,0,0,1,0,2,2,0,0,0,0,0,0
@@ -5689,7 +5689,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,380315,Oluwalopemiwa Aderoju,CF-L,1,76,0,0,0,0,3,1,0,0,0,0,0,0
 17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,308403,Danilo Orsi-Dadomo,CF-R,1,76,0,0,1,1,0,1,0,0,0,0,0,0
 17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,268783,Stephen Duke-McKenna,SUB,0,34,0,0,1,1,0,2,0,0,0,0,0,0
-17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,127003,Lewis Richards,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,127003,Lewis Richardson,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
 17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,3103632,Gianmarco Di Biase,SUB,0,14,0,0,1,0,0,1,0,0,0,0,0,0
 17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,379270,Nathan Tinsdale,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
 17,2026-11-28,Exeter City,Crawley Town,Crawley Town,A,310078,Ade Adeyemo,SUB,0,46,0,0,0,0,2,0,1,0,0,0,0,0
@@ -6127,7 +6127,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,85400,Vito Mannone,G,1,90,0,0,0,0,0,0,0,0,0,4,3,0
 18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,283795,Josh Flint,CD-L,1,90,0,0,1,0,0,2,0,0,0,0,3,0
 18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,208351,Ben Heneghan,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,3,0
-18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,127003,Lewis Richards,LB,1,4,0,0,0,0,0,0,0,0,0,0,0,0
+18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,127003,Lewis Richardson,LB,1,4,0,0,0,0,0,0,0,0,0,0,0,0
 18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,306678,Charlie Barker,RB,1,90,0,0,0,0,2,1,1,0,0,0,3,0
 18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,308409,Jude Arthurs,CM-L,1,90,0,0,1,0,2,1,0,0,0,0,3,0
 18,2026-12-01,Crawley Town,Port Vale,Crawley Town,H,379270,Nathan Tinsdale,CM-R,1,60,0,0,0,0,0,0,0,0,0,0,2,0
@@ -7108,3 +7108,34 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 20,2026-12-19,York City,Crawley Town,Crawley Town,A,243413,Kellan Gordon,SUB,0,28,0,0,0,0,1,0,0,0,0,0,1,0
 20,2026-12-19,York City,Crawley Town,Crawley Town,A,380315,Oluwalopemiwa Aderoju,SUB,0,18,0,0,1,0,1,1,0,0,0,0,1,0
 20,2026-12-19,York City,Crawley Town,Crawley Town,A,5332476,Connor Neil Ralph Wickham,SUB,0,29,0,0,3,2,0,0,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,328465,Thimothee Lo-Tutala,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,323211,Frankie Terry,CD-L,1,90,0,0,0,0,0,4,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,266425,Jack Tucker,CD-R,1,90,0,0,1,0,2,0,1,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,191342,Rob Hunt,LB,1,87,0,0,0,0,0,1,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,214771,Kane Vincent-Young,RB,1,87,0,0,0,0,1,1,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,128524,Jack Payne,AM,1,90,0,0,2,1,2,0,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,388538,Milton Oni,LM,1,90,0,0,1,1,0,0,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,366241,Ben Perry,RM,1,90,0,0,0,0,3,4,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,402711,Kien Connolly,F,1,72,0,0,1,0,1,2,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,208651,Harry Anderson,AM-L,1,90,0,0,1,0,1,3,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,408883,Moses Sesay,AM-R,1,72,0,0,1,0,0,1,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,362136,Makise Evans,SUB,0,3,0,0,0,0,2,0,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,348267,Jaden Williams,SUB,0,18,0,0,0,0,1,0,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,154332,Sean Raggett,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Colchester United,H,294341,Adrian Akande,SUB,0,18,0,0,0,0,0,0,0,0,0,0,1,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,296624,Mark Helm,,0,19,1,0,1,1,1,1,1,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,276105,Lewis McCann,,0,29,0,0,0,0,1,0,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,127618,Danny Andrew,,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,39135,Will Davies,,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,221993,Ronan Coughlan,,0,19,0,0,0,0,1,0,1,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,169599,Jay Lynch,G,1,90,0,0,0,0,0,1,0,0,0,2,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,162889,Rhys Bennett,CD,1,90,0,0,0,0,3,2,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,408354,Conor Haughey,CD-L,1,90,0,0,0,0,0,2,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,190423,Shaun Rooney,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,342879,Adam Murphy,SW,1,90,0,0,0,0,0,3,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,223583,Andrew Cannon,CM-L,1,90,0,1,4,0,2,1,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,390974,Crispin Mclean,CM-R,1,71,0,0,0,0,0,0,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,347330,Jake Batty,LM,1,76,0,0,1,0,1,0,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,385117,Rafaele Cirino,RM,1,39,0,0,1,0,1,0,1,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,365346,Aaron Loupalo-Bi,CF-L,1,76,0,0,2,0,2,2,0,0,0,0,0,0
+20,2026-12-20,Colchester United,Fleetwood Town,Fleetwood Town,A,111016,Ched Evans,CF-R,1,71,0,0,4,1,4,0,0,0,0,0,0,0
