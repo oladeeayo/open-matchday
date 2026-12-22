@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-9,2026-10-09,15:00,Bodrumspor,Keciorengucu,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-09,15:00,Sivasspor,Pendikspor,4,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-09,18:00,Umraniyespor,Sariyer,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-9,2026-10-09,18:00,Vanspor FK,Bandirmaspor,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 9,2026-10-10,11:30,Boluspor,Antalyaspor,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 9,2026-10-10,14:00,Igdir FK,Batman Petrolspor,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 9,2026-10-10,17:00,Istanbulspor AS,Erokspor,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -107,3 +103,5 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 19,2026-12-20,11:30,Istanbulspor AS,Sivasspor,3,0,H,,,,15,13,9,4,,,3,7,1,4,2,3,4,3,,,51.0,49.0,0,4,0,1,4,6,429,394,368,343,10,28,6,9,2.07,1.22,2.17,0.95,1.03,0.82,6,1,11,9,14,26,,soccerway
 19,2026-12-20,14:00,Igdir FK,Vanspor FK,2,0,H,,,,9,18,4,8,,,3,2,1,0,2,2,2,3,1,0,37.0,63.0,2,3,3,4,8,2,274,463,201,394,11,24,3,9,1.01,0.93,1.77,1.17,0.63,2.06,2,2,6,11,19,33,,soccerway
 19,2026-12-20,17:00,Muglaspor,Keciorengucu,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+19,2026-12-21,15:00,Mardin 1969,Pendikspor,1,1,D,,,,8,8,3,6,,,1,4,1,3,0,1,2,5,,,46.0,54.0,1,0,1,3,5,2,390,464,328,392,16,18,4,2,0.62,0.82,1.33,1.48,0.74,0.92,1,1,4,4,18,18,,soccerway
+19,2026-12-21,18:00,Manisa FK,Sariyer,6,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

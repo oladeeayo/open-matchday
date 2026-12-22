@@ -1,6 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-1,2026-08-28,17:00,Krasava,Omonia 29th May,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-28,18:00,Ol. Nicosia,Nea Salamis,3,3,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-08-29,17:00,AEK Larnaca,APOEL,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-08-29,18:00,Aris,Apollon,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-08-30,17:00,AEL Limassol,Anorthosis,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -102,3 +100,5 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 15,2026-12-20,14:00,AEK Larnaca,Nea Salamis,5,0,H,,,,14,7,8,3,,,4,5,3,4,1,1,2,2,,,56.0,44.0,1,1,1,0,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-20,16:00,Omonia,Aris,4,0,H,,,,9,6,6,2,,,2,2,1,1,1,1,0,2,,,48.0,52.0,2,2,2,1,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-12-20,18:00,AEL Limassol,APOEL,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-21,18:00,Krasava,Omonia Aradippou,1,0,H,,,,10,12,4,1,,,7,9,4,5,3,4,2,1,,,41.0,59.0,4,1,0,0,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+15,2026-12-21,18:00,Ol. Nicosia,Pafos,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

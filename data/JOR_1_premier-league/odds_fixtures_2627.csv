@@ -1,6 +1,8 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-12,2026-12-26,16:00,Al Faisaly Amman,Al Buqaa,JOR_20261226T1500_al-faisaly-amman_vs_al-buqaa,S4f7HRS9,2026-12-26T15:00:00Z,0,,,,,,,2026-12-21T05:24:52Z
-12,2026-12-25,15:00,Al Ramtha,Al Wehdat,JOR_20261225T1400_al-ramtha_vs_al-wehdat,KviaJmbc,2026-12-25T14:00:00Z,0,,,,,,,2026-12-21T05:24:52Z
-12,2026-12-24,13:00,Al Jazeera Amman,Al Arabi Irbid,JOR_20261224T1200_al-jazeera-amman_vs_al-arabi-irbid-jordan,Es4Dep6j,2026-12-24T12:00:00Z,0,,,,,,,2026-12-21T05:24:52Z
-12,2026-12-23,17:00,Al Hussein,Shabab Al Ordon,JOR_20261223T1600_al-hussein_vs_shabab-al-ordon,restEhMH,2026-12-23T16:00:00Z,0,,,,,,,2026-12-21T05:24:52Z
-12,2026-12-23,14:00,Al Salt,Doqarah,JOR_20261223T1300_al-salt_vs_doqarah,zVwYFEi5,2026-12-23T13:00:00Z,0,,,,,,,2026-12-21T05:24:52Z
+13,2026-12-29,17:00,Al Wehdat,Al Jazeera Amman,JOR_20261229T1600_al-wehdat_vs_al-jazeera-amman,W0qoAqLq,2026-12-29T16:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
+13,2026-12-29,14:00,Al Arabi Irbid,Al Hussein,JOR_20261229T1300_al-arabi-irbid-jordan_vs_al-hussein,xIxmU4CF,2026-12-29T13:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
+12,2026-12-26,16:00,Al Faisaly Amman,Al Buqaa,JOR_20261226T1500_al-faisaly-amman_vs_al-buqaa,S4f7HRS9,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
+12,2026-12-25,15:00,Al Ramtha,Al Wehdat,JOR_20261225T1400_al-ramtha_vs_al-wehdat,KviaJmbc,2026-12-25T14:00:00Z,2,3.25,3.0,2.15,2.1,2.5,Betfred,2026-12-22T06:14:06Z
+12,2026-12-24,13:00,Al Jazeera Amman,Al Arabi Irbid,JOR_20261224T1200_al-jazeera-amman_vs_al-arabi-irbid-jordan,Es4Dep6j,2026-12-24T12:00:00Z,3,1.95,3.4,3.6,1.83,2.0,Betway,2026-12-22T06:14:06Z
+12,2026-12-23,17:00,Al Hussein,Shabab Al Ordon,JOR_20261223T1600_al-hussein_vs_shabab-al-ordon,restEhMH,2026-12-23T16:00:00Z,4,1.25,5.25,10.75,2.2,1.65,Unibetuk,2026-12-22T06:14:06Z
+12,2026-12-23,14:00,Al Salt,Doqarah,JOR_20261223T1300_al-salt_vs_doqarah,zVwYFEi5,2026-12-23T13:00:00Z,4,1.95,3.3,4.1,2.0,2.15,10bet,2026-12-22T06:14:06Z

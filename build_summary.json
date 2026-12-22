@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-21T05:24:39Z",
+  "generated_utc": "2026-12-22T06:13:51Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -13,11 +13,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 5,
-      "results": 159,
-      "fixtures": 221,
+      "results": 160,
+      "fixtures": 220,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "La Liga",
@@ -30,11 +30,11 @@
       "dropped_overshoot": 1,
       "corners": 0,
       "flashscore_stats": 7,
-      "results": 171,
-      "fixtures": 209,
+      "results": 172,
+      "fixtures": 208,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Bundesliga",
@@ -252,7 +252,7 @@
       "corners": 0,
       "flashscore_stats": 3,
       "results": 134,
-      "fixtures": 3,
+      "fixtures": 4,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-17"
@@ -337,7 +337,7 @@
       "corners": 0,
       "flashscore_stats": 29,
       "results": 163,
-      "fixtures": 15,
+      "fixtures": 16,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-20"
@@ -522,7 +522,7 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 4,
+      "flashscore_stats": 3,
       "results": 95,
       "fixtures": 85,
       "errors": [],
@@ -590,12 +590,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 5,
-      "results": 130,
-      "fixtures": 176,
+      "flashscore_stats": 7,
+      "results": 132,
+      "fixtures": 174,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Eredivisie",
@@ -642,11 +642,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 4,
-      "results": 143,
-      "fixtures": 163,
+      "results": 144,
+      "fixtures": 162,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Super League Greece",
@@ -744,11 +744,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 0,
-      "results": 255,
-      "fixtures": 1,
+      "results": 256,
+      "fixtures": 0,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-17"
+      "latest": "2026-12-21"
     },
     {
       "league": "Liga I",
@@ -761,11 +761,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 4,
-      "results": 104,
-      "fixtures": 82,
+      "results": 105,
+      "fixtures": 81,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Russian Premier Liga",
@@ -998,12 +998,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 3,
+      "flashscore_stats": 4,
       "results": 103,
-      "fixtures": 79,
+      "fixtures": 77,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Nike Liga",
@@ -1084,11 +1084,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 10,
-      "results": 208,
-      "fixtures": 243,
+      "results": 209,
+      "fixtures": 242,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Serie B",
@@ -1288,11 +1288,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 1,
-      "results": 45,
-      "fixtures": 111,
+      "results": 46,
+      "fixtures": 110,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Chinese Super League",
@@ -1321,12 +1321,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 5,
-      "results": 142,
-      "fixtures": 164,
+      "flashscore_stats": 6,
+      "results": 144,
+      "fixtures": 162,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-18"
+      "latest": "2026-12-21"
     },
     {
       "league": "USL Championship",
@@ -1407,11 +1407,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 2,
-      "results": 59,
-      "fixtures": 97,
+      "results": 60,
+      "fixtures": 96,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "League of Ireland Premier Division",
@@ -1508,12 +1508,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 4,
-      "results": 105,
-      "fixtures": 114,
+      "flashscore_stats": 5,
+      "results": 107,
+      "fixtures": 112,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "1. Lig",
@@ -1525,12 +1525,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 5,
-      "results": 108,
-      "fixtures": 112,
+      "flashscore_stats": 6,
+      "results": 106,
+      "fixtures": 120,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Liga Portugal 2",
@@ -1645,11 +1645,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 8,
-      "results": 106,
-      "fixtures": 105,
+      "results": 105,
+      "fixtures": 104,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "División Profesional",
@@ -1678,12 +1678,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 13,
-      "results": 114,
-      "fixtures": 110,
+      "flashscore_stats": 17,
+      "results": 112,
+      "fixtures": 103,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-19"
+      "latest": "2026-12-21"
     },
     {
       "league": "Professional Development League",
@@ -1730,11 +1730,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 4,
-      "results": 104,
-      "fixtures": 78,
+      "results": 105,
+      "fixtures": 77,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Hong Kong Premier League",
@@ -1816,7 +1816,7 @@
       "corners": 0,
       "flashscore_stats": 4,
       "results": 106,
-      "fixtures": 117,
+      "fixtures": 118,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-20"
@@ -1951,11 +1951,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 2,
-      "results": 114,
-      "fixtures": 121,
+      "results": 115,
+      "fixtures": 120,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-19"
+      "latest": "2026-12-21"
     },
     {
       "league": "Isthmian League Premier Division",
@@ -2019,11 +2019,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 5,
-      "results": 83,
-      "fixtures": 99,
+      "results": 84,
+      "fixtures": 98,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Campeonato de Portugal Group D",
@@ -2223,11 +2223,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 3,
-      "results": 108,
-      "fixtures": 111,
+      "results": 109,
+      "fixtures": 110,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-21"
     },
     {
       "league": "Ghana Premier League",
@@ -2394,7 +2394,7 @@
       "corners": 0,
       "flashscore_stats": 0,
       "results": 94,
-      "fixtures": 90,
+      "fixtures": 92,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-13"
@@ -2409,12 +2409,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 5,
-      "results": 87,
-      "fixtures": 9,
+      "flashscore_stats": 6,
+      "results": 89,
+      "fixtures": 7,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-22"
     },
     {
       "league": "LigaPro Serie A",
