@@ -1,159 +1,126 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Ladbrokes,2.8,2.9,2.37,2.8,2.9,2.37
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Coral,2.8,2.9,2.37,2.8,2.9,2.37
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,BetUK,2.95,2.9,2.4,2.95,2.9,2.4
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,BetMGM.uk,2.88,2.9,2.38,2.9,2.95,2.38
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,William Hill,3.0,2.8,2.5,3.0,2.8,2.45
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Unibetuk,3.0,3.0,2.45,3.0,2.75,2.5
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Paddy Power,3.0,2.88,2.45,3.0,2.7,2.5
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Skybet,2.88,2.8,2.38,2.88,2.6,2.4
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,10bet,2.84,2.9,2.55,3.0,2.92,2.42
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,SpreadEX,2.9,2.7,2.45,2.9,2.7,2.45
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Betway,2.9,2.8,2.5,2.9,2.8,2.4
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Betfair,3.0,2.9,2.5,3.1,2.8,2.55
-EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Betfred,2.8,2.88,2.4,2.88,2.75,2.4
+EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Betfred,1.67,3.2,5.0,1.62,3.3,5.0
+EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Skybet,1.62,3.1,4.5,1.62,3.1,4.5
+EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Betfair,1.7,3.4,5.0,1.67,3.4,5.0
+EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Unibetuk,1.7,3.25,4.75,1.67,3.4,5.25
+EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,William Hill,1.73,3.1,5.0,1.73,3.3,4.8
+EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Paddy Power,1.67,3.3,5.0,1.65,3.3,5.0
+EGY_20261228T1500_arab-contractors-al-mokawloon_vs_abu-qir-semad,YD1OdoYj,Unibetuk,2.1,2.5,4.5,2.0,2.55,5.0
+EGY_20261228T1500_arab-contractors-al-mokawloon_vs_abu-qir-semad,YD1OdoYj,10bet,1.99,2.7,4.6,1.93,2.74,4.8
+EGY_20261228T1500_arab-contractors-al-mokawloon_vs_abu-qir-semad,YD1OdoYj,Betfred,2.0,2.6,4.33,1.83,2.88,4.33
+EGY_20261228T1500_arab-contractors-al-mokawloon_vs_abu-qir-semad,YD1OdoYj,Betfair,2.1,2.63,4.6,1.95,2.75,5.0
+EGY_20261228T1500_arab-contractors-al-mokawloon_vs_abu-qir-semad,YD1OdoYj,Paddy Power,2.05,2.6,4.5,1.91,2.63,4.75
+EGY_20261228T1500_arab-contractors-al-mokawloon_vs_abu-qir-semad,YD1OdoYj,Skybet,2.0,2.45,4.0,1.85,2.5,4.33
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,Betway,3.6,2.9,2.05,3.6,2.9,2.0
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,William Hill,3.6,2.9,2.1,3.6,2.9,2.1
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,Betfred,3.5,2.8,2.1,3.6,2.88,2.0
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,Betfair,3.9,2.9,2.1,3.9,2.9,2.1
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,Paddy Power,3.75,2.88,2.05,3.75,2.88,2.05
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,Skybet,3.5,2.75,2.0,3.5,2.75,2.0
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,10bet,3.7,2.94,2.1,3.75,2.88,2.1
+EGY_20261227T1500_enppi_vs_national-bank-egypt,f57p4TuH,Unibetuk,3.75,3.0,2.05,3.75,2.9,2.05
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,William Hill,2.8,2.8,2.62,3.0,2.8,2.45
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Unibetuk,2.75,3.0,2.6,3.0,2.75,2.5
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Betano.co.uk,2.63,2.88,2.55,2.63,2.88,2.55
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Ladbrokes,2.62,3.0,2.5,2.8,2.9,2.37
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,SpreadEX,2.75,2.7,2.63,2.9,2.7,2.45
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Talksportbet,2.63,2.88,2.55,2.63,2.88,2.55
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,BetMGM.uk,2.65,2.95,2.55,2.9,2.95,2.38
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Betfred,2.63,2.8,2.6,2.88,2.75,2.4
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,BetUK,2.7,2.95,2.55,2.95,2.9,2.4
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Betway,2.8,2.8,2.63,2.9,2.8,2.4
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Coral,2.62,3.0,2.5,2.8,2.9,2.37
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,10bet,2.66,2.94,2.66,3.0,2.92,2.42
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Skybet,2.75,2.75,2.5,2.88,2.6,2.4
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Parimatch.uk,2.63,2.88,2.55,2.63,2.88,2.55
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,7BetUK,2.71,2.71,2.6,2.71,2.71,2.6
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Paddy Power,2.8,2.8,2.63,3.0,2.7,2.5
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,Betfair,2.88,2.88,2.63,3.1,2.8,2.55
+EGY_20261224T1800_petrojet_vs_modern-sport,llErp8lo,BetVictor,2.63,2.88,2.55,2.63,2.88,2.55
 EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,William Hill,4.6,3.4,1.73,5.0,3.3,1.7
-EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,BetUK,4.45,3.5,1.7,5.0,3.5,1.62
-EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,BetMGM.uk,4.33,3.5,1.68,4.8,3.55,1.62
 EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Unibetuk,4.5,3.6,1.73,5.0,3.5,1.67
-EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Coral,4.33,3.4,1.67,4.2,3.5,1.7
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Talksportbet,4.5,3.4,1.65,4.4,3.4,1.67
 EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Ladbrokes,4.33,3.4,1.67,4.2,3.5,1.7
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,SpreadEX,4.75,3.4,1.67,5.0,3.4,1.6
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Betano.co.uk,4.5,3.4,1.65,4.4,3.4,1.67
 EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Betfred,4.33,3.4,1.67,5.0,3.4,1.62
-EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Betfair,5.0,3.6,1.7,5.0,3.6,1.67
-EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Betway,4.5,3.5,1.7,4.5,3.4,1.67
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,BetMGM.uk,4.33,3.5,1.68,4.8,3.55,1.62
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,BetUK,4.45,3.5,1.7,5.0,3.5,1.62
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Coral,4.33,3.4,1.67,4.2,3.5,1.7
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Betway,4.75,3.5,1.7,4.5,3.4,1.67
 EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Skybet,4.5,3.4,1.67,4.33,3.25,1.62
 EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,10bet,4.65,3.45,1.71,4.65,3.45,1.71
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Parimatch.uk,4.5,3.4,1.65,4.4,3.4,1.67
 EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Paddy Power,4.75,3.5,1.67,4.75,3.5,1.62
-EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,SpreadEX,4.6,3.3,1.67,5.0,3.4,1.6
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,SpreadEX,3.3,2.45,2.4,3.3,2.4,2.5
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,BetMGM.uk,3.2,2.7,2.3,3.2,2.7,2.35
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Betfred,3.1,2.6,2.4,3.25,2.38,2.6
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,BetUK,3.3,2.7,2.35,3.3,2.7,2.38
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,7BetUK,5.0,3.25,1.64,4.75,3.25,1.67
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,Betfair,5.0,3.6,1.7,5.0,3.6,1.67
+EGY_20261224T1800_ceramica-cleopatra_vs_al-ahly,hISCkUQN,BetVictor,4.5,3.4,1.65,4.4,3.4,1.67
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Unibetuk,3.25,2.75,2.45,3.4,2.4,2.65
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Coral,3.0,2.7,2.4,2.9,2.62,2.5
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Ladbrokes,3.0,2.7,2.4,2.9,2.62,2.5
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,William Hill,3.0,2.75,2.5,2.9,2.7,2.62
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,BetMGM.uk,3.1,2.75,2.38,3.2,2.7,2.35
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,BetUK,3.15,2.7,2.4,3.3,2.7,2.38
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Talksportbet,2.9,2.8,2.38,2.9,2.8,2.38
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,SpreadEX,3.3,2.5,2.45,3.3,2.4,2.5
 EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Betway,3.4,2.5,2.4,3.25,2.5,2.5
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Coral,3.1,2.7,2.37,2.9,2.62,2.5
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Unibetuk,3.4,2.75,2.4,3.4,2.4,2.65
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,10bet,3.25,2.62,2.5,3.2,2.54,2.62
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,William Hill,3.1,2.75,2.45,2.9,2.7,2.62
-EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Ladbrokes,3.1,2.7,2.37,2.9,2.62,2.5
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Coral,1.95,2.9,3.8,1.95,2.9,3.8
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betway,1.95,2.88,4.33,1.91,2.9,4.2
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Parimatch.uk,1.9,3.0,3.8,1.9,3.0,3.8
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betfred,1.9,2.88,4.2,1.8,2.88,4.6
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,BetMGM.uk,1.95,2.95,3.85,1.95,2.95,3.85
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,BetUK,1.98,2.95,3.95,1.98,2.95,3.9
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Talksportbet,1.9,3.0,3.8,1.9,3.0,3.8
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Ladbrokes,1.95,2.9,3.8,1.95,2.9,3.8
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,SpreadEX,1.91,2.75,4.6,1.95,2.7,4.4
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Betano.co.uk,2.9,2.8,2.38,2.9,2.8,2.38
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Betfred,3.0,2.6,2.5,3.25,2.38,2.6
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,7BetUK,3.25,2.5,2.43,3.5,2.43,2.38
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,Parimatch.uk,2.9,2.8,2.38,2.9,2.8,2.38
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,10bet,3.15,2.7,2.48,3.2,2.54,2.62
+EGY_20261224T1500_al-ittihad-alexandria_vs_zed-fc,phP4ijdB,BetVictor,2.9,2.8,2.38,2.9,2.8,2.38
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Ladbrokes,1.95,2.9,3.9,1.95,2.9,3.8
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Coral,1.95,2.9,3.9,1.95,2.9,3.8
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,BetUK,2.02,2.95,3.8,1.98,2.95,3.9
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,BetMGM.uk,2.0,2.95,3.7,1.95,2.95,3.85
 EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,William Hill,2.0,2.9,4.0,1.91,3.0,4.0
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Unibetuk,2.0,3.0,4.0,1.84,2.9,4.75
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betano.co.uk,1.9,3.0,3.9,1.9,3.0,3.8
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betfair,2.0,2.9,4.5,1.85,3.0,5.0
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,BetVictor,1.9,3.0,3.9,1.9,3.0,3.8
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Paddy Power,1.95,2.88,4.33,1.8,2.88,4.75
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,7BetUK,1.89,2.71,4.5,1.89,2.71,4.5
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Skybet,1.95,2.8,4.0,1.8,2.75,4.33
-EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,10bet,1.88,2.96,4.55,1.93,3.05,4.1
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betway,6.0,3.5,1.55,5.75,3.5,1.55
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Coral,5.5,3.5,1.53,5.25,3.5,1.57
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,BetMGM.uk,5.75,3.55,1.53,5.5,3.55,1.55
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betfred,5.5,3.4,1.53,6.0,3.5,1.5
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,BetUK,5.9,3.55,1.55,5.7,3.55,1.57
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Ladbrokes,5.5,3.5,1.53,5.25,3.5,1.57
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,SpreadEX,6.5,3.4,1.53,6.0,3.3,1.55
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Talksportbet,6.0,3.4,1.53,6.0,3.4,1.53
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,William Hill,6.5,3.3,1.57,6.0,3.3,1.57
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Unibetuk,6.0,3.6,1.58,6.5,3.5,1.54
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betano.co.uk,6.0,3.4,1.53,6.0,3.4,1.53
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betfair,6.5,3.7,1.57,6.5,3.6,1.55
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,7BetUK,6.5,3.33,1.5,6.5,3.33,1.5
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Paddy Power,6.0,3.6,1.53,6.0,3.5,1.53
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,BetVictor,6.0,3.4,1.53,6.0,3.4,1.53
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Unibetuk,2.05,3.0,3.9,1.84,2.9,4.75
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betano.co.uk,1.91,3.0,3.8,1.9,3.0,3.8
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,SpreadEX,1.95,2.8,4.6,1.95,2.7,4.4
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Talksportbet,1.91,3.0,3.8,1.9,3.0,3.8
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betfred,1.91,2.88,4.0,1.8,2.88,4.6
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betway,1.95,2.9,4.5,1.91,2.9,4.2
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Skybet,1.91,2.8,4.2,1.8,2.75,4.33
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,10bet,1.93,2.92,4.35,1.93,3.05,4.1
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Parimatch.uk,1.91,3.0,3.8,1.9,3.0,3.8
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Paddy Power,1.91,2.88,4.4,1.8,2.88,4.75
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,7BetUK,1.89,2.83,4.2,1.89,2.71,4.5
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,Betfair,1.95,2.9,4.5,1.85,3.0,5.0
+EGY_20261223T1800_zamalek_vs_el-gaish,byRdgCRb,BetVictor,1.91,3.0,3.8,1.9,3.0,3.8
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betfair,6.5,3.6,1.55,6.5,3.6,1.55
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,BetVictor,6.5,3.4,1.5,6.0,3.4,1.53
 EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Skybet,5.75,3.4,1.53,5.25,3.25,1.5
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,10bet,6.75,3.5,1.53,6.75,3.5,1.53
-EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Parimatch.uk,6.0,3.4,1.53,6.0,3.4,1.53
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,William Hill,1.55,3.4,6.5,1.6,3.3,6.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,BetMGM.uk,1.5,3.65,5.75,1.52,3.65,5.5
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,BetUK,1.53,3.6,6.0,1.55,3.6,5.8
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,10bet,6.6,3.5,1.53,6.75,3.5,1.53
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Parimatch.uk,6.5,3.4,1.5,6.0,3.4,1.53
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,7BetUK,6.0,3.4,1.52,6.5,3.33,1.5
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Paddy Power,6.0,3.6,1.53,6.0,3.5,1.53
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,BetMGM.uk,6.0,3.65,1.5,5.5,3.55,1.55
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betfred,6.0,3.4,1.5,6.0,3.5,1.5
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,BetUK,6.3,3.6,1.5,5.7,3.55,1.57
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betway,6.5,3.6,1.5,5.75,3.5,1.55
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Coral,5.5,3.5,1.53,5.25,3.5,1.57
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,William Hill,6.0,3.4,1.57,6.0,3.3,1.57
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Unibetuk,6.5,3.75,1.52,6.5,3.5,1.54
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Betano.co.uk,6.5,3.4,1.5,6.0,3.4,1.53
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Ladbrokes,5.5,3.5,1.53,5.25,3.5,1.57
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,SpreadEX,6.5,3.5,1.55,6.0,3.3,1.55
+EGY_20261223T1800_smouha_vs_pyramids,QNSleYdn,Talksportbet,6.5,3.4,1.5,6.0,3.4,1.53
 EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Unibetuk,1.54,3.75,6.0,1.58,3.4,6.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Coral,1.53,3.6,5.5,1.57,3.5,5.25
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Ladbrokes,1.53,3.6,5.5,1.57,3.5,5.25
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,7BetUK,1.54,3.4,5.67,1.48,3.5,6.33
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Ladbrokes,1.53,3.6,5.75,1.57,3.5,5.25
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Coral,1.53,3.6,5.75,1.57,3.5,5.25
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,William Hill,1.57,3.5,6.0,1.6,3.3,6.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,BetMGM.uk,1.5,3.65,5.75,1.52,3.65,5.5
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,BetUK,1.53,3.65,6.0,1.55,3.6,5.8
 EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Paddy Power,1.53,3.6,6.0,1.57,3.4,5.5
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Skybet,1.53,3.5,5.75,1.55,3.2,5.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,10bet,1.53,3.6,6.25,1.6,3.5,5.6
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Parimatch.uk,1.5,3.5,6.0,1.5,3.5,6.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Betfair,1.57,3.75,6.5,1.6,3.5,6.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,SpreadEX,1.5,3.5,6.5,1.5,3.5,6.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,BetVictor,1.5,3.5,6.0,1.5,3.5,6.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Talksportbet,1.5,3.5,6.0,1.5,3.5,6.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,7BetUK,1.5,3.5,6.0,1.48,3.5,6.33
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Betfred,1.5,3.5,6.0,1.62,3.25,5.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Betway,1.53,3.6,6.5,1.55,3.5,5.75
 EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Betano.co.uk,1.5,3.5,6.0,1.5,3.5,6.0
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Betway,1.5,3.6,6.5,1.55,3.5,5.75
-EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Betfred,1.53,3.5,5.5,1.62,3.25,5.0
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Betway,1.78,3.4,4.33,1.75,3.3,4.2
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Coral,1.75,3.3,4.0,1.75,3.4,4.0
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,BetMGM.uk,1.77,3.3,4.0,1.73,3.45,4.1
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,BetUK,1.8,3.3,4.1,1.75,3.4,4.2
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Betfred,1.73,3.2,4.2,1.7,3.2,4.5
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Ladbrokes,1.75,3.3,4.0,1.75,3.4,4.0
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Talksportbet,1.73,3.3,4.2,1.7,3.3,4.33
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,SpreadEX,1.75,3.3,4.6,1.75,3.3,4.6
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,William Hill,1.83,3.25,4.33,1.8,3.2,4.5
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Unibetuk,1.84,3.4,4.25,1.75,3.25,4.75
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Betano.co.uk,1.73,3.3,4.2,1.7,3.3,4.33
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Betfair,1.75,3.5,4.6,1.75,3.3,4.75
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Paddy Power,1.75,3.4,4.5,1.73,3.2,4.5
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,7BetUK,1.82,3.14,4.0,1.71,3.2,4.5
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,BetVictor,1.73,3.3,4.2,1.7,3.3,4.33
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Skybet,1.73,3.25,4.2,1.7,3.0,4.2
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,10bet,1.84,3.3,4.1,1.78,3.4,4.2
-EGY_20261222T1800_national-bank-egypt_vs_al-qanah,hI8VkwL6,Parimatch.uk,1.73,3.3,4.2,1.7,3.3,4.33
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,William Hill,3.1,2.62,2.5,3.6,2.62,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,BetUK,3.05,2.7,2.55,3.75,2.45,2.35
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Ladbrokes,3.0,2.62,2.45,3.5,2.5,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Coral,3.0,2.62,2.45,3.5,2.5,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Unibetuk,3.1,2.7,2.6,4.0,2.45,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,BetMGM.uk,3.0,2.7,2.5,3.7,2.45,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Betano.co.uk,3.0,2.7,2.4,3.0,2.7,2.4
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Betfair,3.4,2.55,2.6,4.2,2.45,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,BetVictor,3.0,2.7,2.4,3.0,2.7,2.4
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,7BetUK,3.0,2.63,2.45,3.8,2.33,2.33
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Paddy Power,3.3,2.5,2.5,4.0,2.4,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Skybet,3.2,2.45,2.5,3.75,2.3,2.2
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,10bet,3.05,2.68,2.56,3.75,2.54,2.34
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Parimatch.uk,3.0,2.7,2.4,3.0,2.7,2.4
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Betway,3.3,2.5,2.63,3.8,2.4,2.3
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Betfred,3.2,2.6,2.4,4.0,2.38,2.25
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,Talksportbet,3.0,2.7,2.4,3.0,2.7,2.4
-EGY_20261222T1800_ghazl-el-mahallah_vs_arab-contractors-al-mokawloon,K4ANiajf,SpreadEX,3.5,2.45,2.63,3.3,2.38,2.63
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,William Hill,3.9,2.9,2.0,4.0,3.0,1.95
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Unibetuk,3.75,3.1,2.05,4.35,3.0,1.9
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Betano.co.uk,3.8,3.0,1.91,3.8,3.0,1.9
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Ladbrokes,3.75,3.0,1.95,3.75,3.1,1.91
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Talksportbet,3.8,3.0,1.91,3.8,3.0,1.9
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,SpreadEX,4.4,2.9,1.95,4.2,2.9,1.91
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,BetMGM.uk,3.65,3.0,1.98,3.85,3.1,1.91
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,BetUK,3.7,3.0,2.0,3.9,3.1,1.93
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Betfred,3.75,2.88,1.95,4.6,3.0,1.73
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Betway,4.2,3.0,1.91,4.0,3.0,1.91
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Coral,3.75,3.0,1.95,3.75,3.1,1.91
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Skybet,4.0,2.9,1.91,4.0,2.8,1.85
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,10bet,3.95,3.0,1.98,4.1,3.05,1.94
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Parimatch.uk,3.8,3.0,1.91,3.8,3.0,1.9
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Paddy Power,4.2,3.0,1.91,4.33,2.9,1.87
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,7BetUK,3.75,2.9,1.96,4.2,2.83,1.89
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,Betfair,4.2,3.1,1.95,4.5,3.0,1.91
-EGY_20261222T1500_asyut-petroleum_vs_enppi,SdhGgLLs,BetVictor,3.8,3.0,1.91,3.8,3.0,1.9
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Unibetuk,3.4,2.9,2.25,4.0,2.65,2.15
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Coral,3.2,2.87,2.15,3.4,2.9,2.05
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Ladbrokes,3.2,2.87,2.15,3.4,2.9,2.05
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,William Hill,3.25,2.8,2.3,3.5,2.9,2.15
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,BetMGM.uk,3.25,2.9,2.18,3.65,2.88,2.05
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,BetUK,3.3,2.85,2.2,3.7,2.85,2.08
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Betfred,3.4,2.75,2.15,3.4,2.6,2.3
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Paddy Power,3.6,2.75,2.2,3.8,2.63,2.2
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,7BetUK,3.25,2.8,2.2,4.0,2.55,2.1
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Skybet,3.5,2.7,2.15,3.5,2.5,2.15
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,10bet,3.5,2.84,2.22,3.85,2.82,2.1
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,SpreadEX,3.8,2.63,2.3,3.9,2.63,2.15
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Betway,3.6,2.7,2.25,3.75,2.7,2.15
-EGY_20261222T1500_abu-qir-semad_vs_wadi-degla,dE1pasbK,Betfair,3.7,2.8,2.2,3.9,2.7,2.25
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Talksportbet,1.5,3.5,6.0,1.5,3.5,6.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Betfair,1.55,3.7,6.0,1.6,3.5,6.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,SpreadEX,1.53,3.6,6.5,1.5,3.5,6.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,BetVictor,1.5,3.5,6.0,1.5,3.5,6.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Skybet,1.53,3.5,5.75,1.55,3.2,5.0
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,10bet,1.52,3.65,6.4,1.6,3.5,5.6
+EGY_20261223T1500_al-masry_vs_el-gouna,0rCwlHkJ,Parimatch.uk,1.5,3.5,6.0,1.5,3.5,6.0

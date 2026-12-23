@@ -1,11 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
 25,2026-12-28,16:00,Worcester,Halesowen,ENG_20261228T1500_worcester_vs_halesowen,0.6841,,,,yes
-25,2026-12-26,16:30,Real Bedford,Hitchin,ENG_20261226T1530_real-bedford_vs_hitchin,0.5833,,,,no
-25,2026-12-26,16:00,Stourbridge,Bromsgrove,ENG_20261226T1500_stourbridge_vs_bromsgrove,0.7655,,,,yes
-25,2026-12-26,16:00,Rushall,Stratford,ENG_20261226T1500_rushall_vs_stratford,0.3500,,,,no
-25,2026-12-26,16:00,Redditch,Alvechurch,ENG_20261226T1500_redditch_vs_alvechurch,0.4525,,,,no
-25,2026-12-26,16:00,Racing Club Warwick,Leamington,ENG_20261226T1500_racing-club-warwick_vs_leamington,0.5536,,,,no
-25,2026-12-26,16:00,Kettering,Banbury,ENG_20261226T1500_kettering_vs_banbury,0.5653,,,,no
-25,2026-12-26,16:00,Bury Town,Peterborough Sports,ENG_20261226T1500_bury-town_vs_peterborough-sports,0.6739,,,,yes
-25,2026-12-26,14:00,Needham Market,Leiston,ENG_20261226T1300_needham-market_vs_leiston,0.6570,,,,yes
-25,2026-12-26,14:00,Bishop's Stortford,Leighton Town,ENG_20261226T1300_stortford_vs_leighton-town,0.6304,,,,yes
+25,2026-12-26,16:30,Real Bedford,Hitchin,ENG_20261226T1530_real-bedford_vs_hitchin,0.5833,1.36,Betfred,-0.2066,no
+25,2026-12-26,16:00,Stourbridge,Bromsgrove,ENG_20261226T1500_stourbridge_vs_bromsgrove,0.7655,1.44,Betfred,+0.1023,yes
+25,2026-12-26,16:00,Rushall,Stratford,ENG_20261226T1500_rushall_vs_stratford,0.3500,1.53,Betfred,-0.4646,no
+25,2026-12-26,16:00,Redditch,Alvechurch,ENG_20261226T1500_redditch_vs_alvechurch,0.4525,1.73,Betfred,-0.2172,no
+25,2026-12-26,16:00,Racing Club Warwick,Leamington,ENG_20261226T1500_racing-club-warwick_vs_leamington,0.5536,1.50,Betfred,-0.1697,no
+25,2026-12-26,16:00,Kettering,Banbury,ENG_20261226T1500_kettering_vs_banbury,0.5653,1.73,Betfred,-0.0220,no
+25,2026-12-26,16:00,Bury Town,Peterborough Sports,ENG_20261226T1500_bury-town_vs_peterborough-sports,0.6739,1.50,Betfred,+0.0109,yes
+25,2026-12-26,14:00,Needham Market,Leiston,ENG_20261226T1300_needham-market_vs_leiston,0.6570,1.44,Betfred,-0.0540,yes
+25,2026-12-26,14:00,Bishop's Stortford,Leighton Town,ENG_20261226T1300_stortford_vs_leighton-town,0.6304,1.57,Betfred,-0.0102,yes

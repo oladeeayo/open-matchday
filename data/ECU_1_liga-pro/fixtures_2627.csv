@@ -1,1 +1,113 @@
 gw,date,time,home,away
+1,2027-01-30,01:30,Dep. Cuenca,Barcelona SC
+1,2027-01-30,20:00,Macara,U. Catolica
+1,2027-01-30,22:30,Guayaquil City,Libertad
+1,2027-01-31,00:30,Leones del Norte,LDU Quito
+1,2027-01-31,01:00,Ind. del Valle,Atletico FC
+1,2027-01-31,19:30,Orense,Nueve de Octubre
+1,2027-01-31,22:00,Emelec,Mushuc Runa
+1,2027-02-02,01:30,Aucas,Tecnico U.
+2,2027-02-07,22:00,Atletico FC,Dep. Cuenca
+2,2027-02-07,22:00,Barcelona SC,Guayaquil City
+2,2027-02-07,22:00,LDU Quito,Aucas
+2,2027-02-07,22:00,Libertad,Ind. del Valle
+2,2027-02-07,22:00,Mushuc Runa,Leones del Norte
+2,2027-02-07,22:00,Nueve de Octubre,Macara
+2,2027-02-07,22:00,Tecnico U.,Emelec
+2,2027-02-07,22:00,U. Catolica,Orense
+3,2027-02-14,22:00,Dep. Cuenca,Aucas
+3,2027-02-14,22:00,Emelec,Nueve de Octubre
+3,2027-02-14,22:00,Guayaquil City,Tecnico U.
+3,2027-02-14,22:00,Ind. del Valle,Mushuc Runa
+3,2027-02-14,22:00,Leones del Norte,Atletico FC
+3,2027-02-14,22:00,Macara,Barcelona SC
+3,2027-02-14,22:00,Orense,LDU Quito
+3,2027-02-14,22:00,U. Catolica,Libertad
+4,2027-02-21,22:00,Atletico FC,Macara
+4,2027-02-21,22:00,Aucas,Emelec
+4,2027-02-21,22:00,Barcelona SC,U. Catolica
+4,2027-02-21,22:00,Ind. del Valle,Leones del Norte
+4,2027-02-21,22:00,Libertad,Orense
+4,2027-02-21,22:00,Mushuc Runa,Dep. Cuenca
+4,2027-02-21,22:00,Nueve de Octubre,Guayaquil City
+4,2027-02-21,22:00,Tecnico U.,LDU Quito
+5,2027-02-28,22:00,Dep. Cuenca,Tecnico U.
+5,2027-02-28,22:00,Emelec,Barcelona SC
+5,2027-02-28,22:00,Guayaquil City,Ind. del Valle
+5,2027-02-28,22:00,LDU Quito,Nueve de Octubre
+5,2027-02-28,22:00,Leones del Norte,Aucas
+5,2027-02-28,22:00,Macara,Libertad
+5,2027-02-28,22:00,Orense,Mushuc Runa
+5,2027-02-28,22:00,U. Catolica,Atletico FC
+6,2027-03-07,22:00,Atletico FC,LDU Quito
+6,2027-03-07,22:00,Aucas,Guayaquil City
+6,2027-03-07,22:00,Barcelona SC,Tecnico U.
+6,2027-03-07,22:00,Ind. del Valle,Dep. Cuenca
+6,2027-03-07,22:00,Libertad,Emelec
+6,2027-03-07,22:00,Macara,Orense
+6,2027-03-07,22:00,Mushuc Runa,U. Catolica
+6,2027-03-07,22:00,Nueve de Octubre,Leones del Norte
+7,2027-03-14,22:00,Atletico FC,Libertad
+7,2027-03-14,22:00,Dep. Cuenca,Nueve de Octubre
+7,2027-03-14,22:00,Emelec,Macara
+7,2027-03-14,22:00,LDU Quito,Ind. del Valle
+7,2027-03-14,22:00,Leones del Norte,Barcelona SC
+7,2027-03-14,22:00,Orense,Guayaquil City
+7,2027-03-14,22:00,Tecnico U.,Mushuc Runa
+7,2027-03-14,22:00,U. Catolica,Aucas
+8,2027-03-17,22:00,Aucas,Orense
+8,2027-03-17,22:00,Emelec,Atletico FC
+8,2027-03-17,22:00,Guayaquil City,Dep. Cuenca
+8,2027-03-17,22:00,Ind. del Valle,U. Catolica
+8,2027-03-17,22:00,Libertad,LDU Quito
+8,2027-03-17,22:00,Mushuc Runa,Macara
+8,2027-03-17,22:00,Nueve de Octubre,Barcelona SC
+8,2027-03-17,22:00,Tecnico U.,Leones del Norte
+9,2027-03-21,22:00,Atletico FC,Nueve de Octubre
+9,2027-03-21,22:00,Barcelona SC,Aucas
+9,2027-03-21,22:00,LDU Quito,Dep. Cuenca
+9,2027-03-21,22:00,Leones del Norte,Guayaquil City
+9,2027-03-21,22:00,Libertad,Mushuc Runa
+9,2027-03-21,22:00,Macara,Tecnico U.
+9,2027-03-21,22:00,Orense,Ind. del Valle
+9,2027-03-21,22:00,U. Catolica,Emelec
+10,2027-04-04,21:00,Aucas,Libertad
+10,2027-04-04,21:00,Barcelona SC,LDU Quito
+10,2027-04-04,21:00,Dep. Cuenca,Leones del Norte
+10,2027-04-04,21:00,Guayaquil City,U. Catolica
+10,2027-04-04,21:00,Ind. del Valle,Macara
+10,2027-04-04,21:00,Mushuc Runa,Atletico FC
+10,2027-04-04,21:00,Orense,Emelec
+10,2027-04-04,21:00,Tecnico U.,Nueve de Octubre
+11,2027-04-11,21:00,Atletico FC,Orense
+11,2027-04-11,21:00,Emelec,Ind. del Valle
+11,2027-04-11,21:00,LDU Quito,Guayaquil City
+11,2027-04-11,21:00,Libertad,Tecnico U.
+11,2027-04-11,21:00,Macara,Dep. Cuenca
+11,2027-04-11,21:00,Mushuc Runa,Barcelona SC
+11,2027-04-11,21:00,Nueve de Octubre,Aucas
+11,2027-04-11,21:00,U. Catolica,Leones del Norte
+12,2027-04-18,21:00,Aucas,Macara
+12,2027-04-18,21:00,Barcelona SC,Orense
+12,2027-04-18,21:00,Dep. Cuenca,U. Catolica
+12,2027-04-18,21:00,Guayaquil City,Atletico FC
+12,2027-04-18,21:00,LDU Quito,Emelec
+12,2027-04-18,21:00,Leones del Norte,Libertad
+12,2027-04-18,21:00,Nueve de Octubre,Mushuc Runa
+12,2027-04-18,21:00,Tecnico U.,Ind. del Valle
+13,2027-04-21,21:00,Atletico FC,Barcelona SC
+13,2027-04-21,21:00,Emelec,Leones del Norte
+13,2027-04-21,21:00,Ind. del Valle,Nueve de Octubre
+13,2027-04-21,21:00,Libertad,Dep. Cuenca
+13,2027-04-21,21:00,Macara,Guayaquil City
+13,2027-04-21,21:00,Mushuc Runa,Aucas
+13,2027-04-21,21:00,Orense,Tecnico U.
+13,2027-04-21,21:00,U. Catolica,LDU Quito
+14,2027-04-25,21:00,Aucas,Ind. del Valle
+14,2027-04-25,21:00,Barcelona SC,Libertad
+14,2027-04-25,21:00,Dep. Cuenca,Orense
+14,2027-04-25,21:00,Guayaquil City,Emelec
+14,2027-04-25,21:00,LDU Quito,Mushuc Runa
+14,2027-04-25,21:00,Leones del Norte,Macara
+14,2027-04-25,21:00,Nueve de Octubre,U. Catolica
+14,2027-04-25,21:00,Tecnico U.,Atletico FC

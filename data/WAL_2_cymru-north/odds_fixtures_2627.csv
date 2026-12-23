@@ -1,9 +1,9 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-19,2026-12-26,15:30,Porthmadog,Holyhead,WAL_20261226T1430_porthmadog_vs_holyhead,GODFVIQH,2026-12-26T14:30:00Z,0,,,,,,,2026-12-22T06:14:06Z
-19,2026-12-26,15:30,Newtown,Caersws FC,WAL_20261226T1430_newtown_vs_caersws-fc,8bA7Xvd5,2026-12-26T14:30:00Z,0,,,,,,,2026-12-22T06:14:06Z
-19,2026-12-26,15:00,Rhyl,Bangor 1876,WAL_20261226T1400_rhyl_vs_bangor-1876,0Y6aZ0Rh,2026-12-26T14:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-19,2026-12-26,15:00,Penrhyncoch,Guilsfield,WAL_20261226T1400_penrhyncoch_vs_guilsfield,SK8iyNdt,2026-12-26T14:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-19,2026-12-26,15:00,Buckley,Mold Alexandra,WAL_20261226T1400_buckley_vs_mold-alexandra,vPTsHJBO,2026-12-26T14:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-19,2026-12-26,15:00,Brickfield,Gresford,WAL_20261226T1400_brickfield-rangers_vs_gresford,WbQZIusC,2026-12-26T14:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-19,2026-12-26,15:00,Bala,Llanuwchllyn,WAL_20261226T1400_bala_vs_llanuwchllyn,boSRK1Ca,2026-12-26T14:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-19,2026-12-26,14:00,Denbigh,Ruthin,WAL_20261226T1300_denbigh_vs_ruthin-town,jLOJMNsm,2026-12-26T13:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
+19,2026-12-26,15:30,Porthmadog,Holyhead,WAL_20261226T1430_porthmadog_vs_holyhead,GODFVIQH,2026-12-26T14:30:00Z,1,1.75,3.8,3.5,,1.53,7BetUK,2026-12-23T05:33:25Z
+19,2026-12-26,15:30,Newtown,Caersws FC,WAL_20261226T1430_newtown_vs_caersws-fc,8bA7Xvd5,2026-12-26T14:30:00Z,1,1.71,3.8,3.67,,,,2026-12-23T05:33:25Z
+19,2026-12-26,15:00,Rhyl,Bangor 1876,WAL_20261226T1400_rhyl_vs_bangor-1876,0Y6aZ0Rh,2026-12-26T14:00:00Z,1,3.4,4.0,1.73,,,,2026-12-23T05:33:25Z
+19,2026-12-26,15:00,Penrhyncoch,Guilsfield,WAL_20261226T1400_penrhyncoch_vs_guilsfield,SK8iyNdt,2026-12-26T14:00:00Z,1,7.0,5.33,1.27,,,,2026-12-23T05:33:25Z
+19,2026-12-26,15:00,Buckley,Mold Alexandra,WAL_20261226T1400_buckley_vs_mold-alexandra,vPTsHJBO,2026-12-26T14:00:00Z,1,2.5,3.75,2.2,,,,2026-12-23T05:33:25Z
+19,2026-12-26,15:00,Brickfield,Gresford,WAL_20261226T1400_brickfield-rangers_vs_gresford,WbQZIusC,2026-12-26T14:00:00Z,1,1.25,5.67,7.0,,,,2026-12-23T05:33:25Z
+19,2026-12-26,15:00,Bala,Llanuwchllyn,WAL_20261226T1400_bala_vs_llanuwchllyn,boSRK1Ca,2026-12-26T14:00:00Z,1,1.31,5.33,6.0,,,,2026-12-23T05:33:25Z
+19,2026-12-26,14:00,Denbigh,Ruthin,WAL_20261226T1300_denbigh_vs_ruthin-town,jLOJMNsm,2026-12-26T13:00:00Z,1,1.47,4.33,4.75,,,,2026-12-23T05:33:25Z

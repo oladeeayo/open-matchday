@@ -28,6 +28,8 @@ after changing the registry (do not hand-edit).
 | `SUI_CUP_swiss-cup` | Swiss Cup | Switzerland | Soccerway | ❌ | schedule page |
 | `FRA_CUP_coupe-de-france` | Coupe de France | France | Soccerway | ❌ | schedule page |
 | `ENG_CUP_fa-trophy` | FA Trophy | England | Soccerway | ❌ | schedule page |
+| `ENG_CUP_efl-trophy` | EFL Trophy | England | ESPN | ❌ | current round |
+| `ITA_CUP_supercoppa` | Supercoppa Italiana | Italy | ESPN + Soccerway | ❌ | current round |
 | `ENG_2_championship` | EFL Championship | England | fixturedownload + ESPN + fd.co.uk | ❌ | full season |
 | `ENG_3_league-one` | EFL League One | England | fixturedownload + ESPN + fd.co.uk | ❌ | full season |
 | `ENG_4_league-two` | EFL League Two | England | fixturedownload + ESPN + fd.co.uk | ❌ | full season |
@@ -154,6 +156,7 @@ after changing the registry (do not hand-edit).
 | `ITA_3_serie-c-group-c` | Serie C Group C | Italy | Soccerway | ❌ | schedule page |
 | `POR_3_liga-3` | Liga 3 | Portugal | Soccerway | ❌ | schedule page |
 | `UEFA_CUP_nations-league` | UEFA Nations League | UEFA | ESPN + Soccerway | ❌ | current round |
+| `ALG_1_ligue-1` | Ligue 1 | Algeria | Soccerway | ❌ | schedule page |
 
 ## Goal-minute availability
 

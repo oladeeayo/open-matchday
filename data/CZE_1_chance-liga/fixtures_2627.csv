@@ -1,44 +1,44 @@
 gw,date,time,home,away
-19,2027-01-30,15:00,Bohemians,Slavia Prague
-19,2027-01-30,15:00,FK Pardubice,Sigma Olomouc
-19,2027-01-30,15:00,Liberec,Zlin
-19,2027-01-30,15:00,Ostrava,Jablonec
-19,2027-01-30,15:00,Plzen,Hradec Kralove
-19,2027-01-30,15:00,Slovacko,Mlada Boleslav
-19,2027-01-30,15:00,Sparta Prague,Artis Brno
-19,2027-01-30,15:00,Zbrojovka Brno,Teplice
-20,2027-02-06,15:00,Artis Brno,FK Pardubice
-20,2027-02-06,15:00,Hradec Kralove,Liberec
-20,2027-02-06,15:00,Jablonec,Teplice
-20,2027-02-06,15:00,Mlada Boleslav,Bohemians
-20,2027-02-06,15:00,Sigma Olomouc,Ostrava
-20,2027-02-06,15:00,Slavia Prague,Sparta Prague
-20,2027-02-06,15:00,Slovacko,Plzen
-20,2027-02-06,15:00,Zlin,Zbrojovka Brno
-21,2027-02-13,15:00,Bohemians,Sigma Olomouc
-21,2027-02-13,15:00,FK Pardubice,Slovacko
-21,2027-02-13,15:00,Liberec,Jablonec
-21,2027-02-13,15:00,Ostrava,Mlada Boleslav
-21,2027-02-13,15:00,Plzen,Artis Brno
-21,2027-02-13,15:00,Sparta Prague,Hradec Kralove
-21,2027-02-13,15:00,Teplice,Zlin
-21,2027-02-13,15:00,Zbrojovka Brno,Slavia Prague
-22,2027-02-20,15:00,Artis Brno,Zbrojovka Brno
-22,2027-02-20,15:00,FK Pardubice,Ostrava
-22,2027-02-20,15:00,Hradec Kralove,Zlin
-22,2027-02-20,15:00,Jablonec,Sparta Prague
-22,2027-02-20,15:00,Mlada Boleslav,Liberec
-22,2027-02-20,15:00,Sigma Olomouc,Plzen
-22,2027-02-20,15:00,Slavia Prague,Teplice
-22,2027-02-20,15:00,Slovacko,Bohemians
-23,2027-02-27,15:00,Bohemians,FK Pardubice
-23,2027-02-27,15:00,Liberec,Artis Brno
-23,2027-02-27,15:00,Ostrava,Slovacko
-23,2027-02-27,15:00,Plzen,Slavia Prague
-23,2027-02-27,15:00,Sparta Prague,Sigma Olomouc
-23,2027-02-27,15:00,Teplice,Hradec Kralove
-23,2027-02-27,15:00,Zbrojovka Brno,Mlada Boleslav
-23,2027-02-27,15:00,Zlin,Jablonec
+19,2027-01-30,12:30,Liberec,Zlin
+19,2027-01-30,14:30,FK Pardubice,Sigma Olomouc
+19,2027-01-30,16:30,Ostrava,Jablonec
+19,2027-01-30,18:30,Zbrojovka Brno,Teplice
+19,2027-01-31,12:30,Slovacko,Mlada Boleslav
+19,2027-01-31,14:30,Bohemians,Slavia Prague
+19,2027-01-31,16:30,Plzen,Hradec Kralove
+19,2027-01-31,18:30,Sparta Prague,Artis Brno
+20,2027-02-06,12:30,Artis Brno,FK Pardubice
+20,2027-02-06,14:30,Slovacko,Plzen
+20,2027-02-06,16:30,Hradec Kralove,Liberec
+20,2027-02-06,18:30,Sigma Olomouc,Ostrava
+20,2027-02-07,12:30,Jablonec,Teplice
+20,2027-02-07,14:30,Mlada Boleslav,Bohemians
+20,2027-02-07,16:30,Zlin,Zbrojovka Brno
+20,2027-02-07,18:30,Slavia Prague,Sparta Prague
+21,2027-02-13,12:30,FK Pardubice,Slovacko
+21,2027-02-13,14:30,Zbrojovka Brno,Slavia Prague
+21,2027-02-13,16:30,Liberec,Jablonec
+21,2027-02-13,18:30,Sparta Prague,Hradec Kralove
+21,2027-02-14,12:30,Plzen,Artis Brno
+21,2027-02-14,14:30,Teplice,Zlin
+21,2027-02-14,16:30,Ostrava,Mlada Boleslav
+21,2027-02-14,18:30,Bohemians,Sigma Olomouc
+22,2027-02-20,12:30,Mlada Boleslav,Liberec
+22,2027-02-20,14:30,FK Pardubice,Ostrava
+22,2027-02-20,16:30,Slavia Prague,Teplice
+22,2027-02-20,18:30,Artis Brno,Zbrojovka Brno
+22,2027-02-21,12:30,Hradec Kralove,Zlin
+22,2027-02-21,14:30,Sigma Olomouc,Plzen
+22,2027-02-21,16:30,Slovacko,Bohemians
+22,2027-02-21,18:30,Jablonec,Sparta Prague
+23,2027-02-27,12:30,Ostrava,Slovacko
+23,2027-02-27,14:30,Liberec,Artis Brno
+23,2027-02-27,16:30,Bohemians,FK Pardubice
+23,2027-02-27,18:30,Zbrojovka Brno,Mlada Boleslav
+23,2027-02-28,12:30,Teplice,Hradec Kralove
+23,2027-02-28,14:30,Sparta Prague,Sigma Olomouc
+23,2027-02-28,16:30,Zlin,Jablonec
+23,2027-02-28,18:30,Plzen,Slavia Prague
 24,2027-03-06,15:00,Artis Brno,Hradec Kralove
 24,2027-03-06,15:00,FK Pardubice,Sparta Prague
 24,2027-03-06,15:00,Jablonec,Zbrojovka Brno

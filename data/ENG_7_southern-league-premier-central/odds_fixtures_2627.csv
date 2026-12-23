@@ -1,12 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-25,2026-12-28,16:00,Worcester,Halesowen,ENG_20261228T1500_worcester_vs_halesowen,xYETQF5K,2026-12-28T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,16:30,Real Bedford,Hitchin,ENG_20261226T1530_real-bedford_vs_hitchin,Y3KdCGjR,2026-12-26T15:30:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,16:00,Stourbridge,Bromsgrove,ENG_20261226T1500_stourbridge_vs_bromsgrove,ARMs3CDD,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-39,2026-12-26,16:00,Stamford,Anstey Nomads,ENG_20261226T1500_stamford_vs_anstey-nomads,MXQTpvp1,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,16:00,Rushall,Stratford,ENG_20261226T1500_rushall_vs_stratford,xEOZ4Yr1,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,16:00,Redditch,Alvechurch,ENG_20261226T1500_redditch_vs_alvechurch,UmLR6fEl,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,16:00,Racing Club Warwick,Leamington,ENG_20261226T1500_racing-club-warwick_vs_leamington,0jMlExME,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,16:00,Kettering,Banbury,ENG_20261226T1500_kettering_vs_banbury,QJQfheae,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,16:00,Bury Town,Peterborough Sports,ENG_20261226T1500_bury-town_vs_peterborough-sports,h6SnfHUr,2026-12-26T15:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,14:00,Needham Market,Leiston,ENG_20261226T1300_needham-market_vs_leiston,YqU2jZT7,2026-12-26T13:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
-25,2026-12-26,14:00,Bishop's Stortford,Leighton Town,ENG_20261226T1300_stortford_vs_leighton-town,OjxHaw7L,2026-12-26T13:00:00Z,0,,,,,,,2026-12-22T06:14:06Z
+25,2026-12-28,16:00,Worcester,Halesowen,ENG_20261228T1500_worcester_vs_halesowen,xYETQF5K,2026-12-28T15:00:00Z,0,,,,,,,2026-12-23T05:33:25Z
+25,2026-12-26,16:30,Real Bedford,Hitchin,ENG_20261226T1530_real-bedford_vs_hitchin,Y3KdCGjR,2026-12-26T15:30:00Z,1,1.33,4.6,6.5,1.62,1.36,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,16:00,Stourbridge,Bromsgrove,ENG_20261226T1500_stourbridge_vs_bromsgrove,ARMs3CDD,2026-12-26T15:00:00Z,1,4.6,4.0,1.53,1.53,1.44,Betfred,2026-12-23T05:33:25Z
+39,2026-12-26,16:00,Stamford,Anstey Nomads,ENG_20261226T1500_stamford_vs_anstey-nomads,MXQTpvp1,2026-12-26T15:00:00Z,1,9.0,5.0,1.22,1.8,1.4,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,16:00,Rushall,Stratford,ENG_20261226T1500_rushall_vs_stratford,xEOZ4Yr1,2026-12-26T15:00:00Z,1,1.95,3.75,2.88,1.5,1.53,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,16:00,Redditch,Alvechurch,ENG_20261226T1500_redditch_vs_alvechurch,UmLR6fEl,2026-12-26T15:00:00Z,1,2.5,3.4,2.38,1.62,1.73,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,16:00,Racing Club Warwick,Leamington,ENG_20261226T1500_racing-club-warwick_vs_leamington,0jMlExME,2026-12-26T15:00:00Z,1,1.95,3.6,3.0,1.44,1.5,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,16:00,Kettering,Banbury,ENG_20261226T1500_kettering_vs_banbury,QJQfheae,2026-12-26T15:00:00Z,1,1.57,3.75,4.6,1.73,1.73,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,16:00,Bury Town,Peterborough Sports,ENG_20261226T1500_bury-town_vs_peterborough-sports,h6SnfHUr,2026-12-26T15:00:00Z,1,1.8,3.75,3.3,1.5,1.5,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,14:00,Needham Market,Leiston,ENG_20261226T1300_needham-market_vs_leiston,YqU2jZT7,2026-12-26T13:00:00Z,1,1.73,3.75,3.6,1.5,1.44,Betfred,2026-12-23T05:33:25Z
+25,2026-12-26,14:00,Bishop's Stortford,Leighton Town,ENG_20261226T1300_stortford_vs_leighton-town,OjxHaw7L,2026-12-26T13:00:00Z,1,2.25,3.5,2.6,1.5,1.57,Betfred,2026-12-23T05:33:25Z

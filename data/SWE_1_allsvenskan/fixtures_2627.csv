@@ -1,1 +1,113 @@
 gw,date,time,home,away
+1,2027-04-04,14:00,AIK,Falkenberg
+1,2027-04-04,14:00,Brommapojkarna,Kalmar
+1,2027-04-04,14:00,Djurgarden,Vasteras SK
+1,2027-04-04,14:00,Elfsborg,GAIS
+1,2027-04-04,14:00,Goteborg,Norrkoping
+1,2027-04-04,14:00,Malmo FF,Sirius
+1,2027-04-04,14:00,Mjallby,Hacken
+1,2027-04-04,14:00,Orgryte,Hammarby
+2,2027-04-11,14:00,Falkenberg,Orgryte
+2,2027-04-11,14:00,GAIS,AIK
+2,2027-04-11,14:00,Hacken,Elfsborg
+2,2027-04-11,14:00,Hammarby,Brommapojkarna
+2,2027-04-11,14:00,Kalmar,Goteborg
+2,2027-04-11,14:00,Norrkoping,Malmo FF
+2,2027-04-11,14:00,Sirius,Djurgarden
+2,2027-04-11,14:00,Vasteras SK,Mjallby
+3,2027-04-18,14:00,AIK,Sirius
+3,2027-04-18,14:00,Brommapojkarna,Vasteras SK
+3,2027-04-18,14:00,Djurgarden,Kalmar
+3,2027-04-18,14:00,Elfsborg,Orgryte
+3,2027-04-18,14:00,Falkenberg,Norrkoping
+3,2027-04-18,14:00,Goteborg,Hacken
+3,2027-04-18,14:00,Malmo FF,GAIS
+3,2027-04-18,14:00,Mjallby,Hammarby
+4,2027-04-25,14:00,GAIS,Goteborg
+4,2027-04-25,14:00,Hacken,Brommapojkarna
+4,2027-04-25,14:00,Hammarby,Djurgarden
+4,2027-04-25,14:00,Kalmar,AIK
+4,2027-04-25,14:00,Norrkoping,Mjallby
+4,2027-04-25,14:00,Orgryte,Malmo FF
+4,2027-04-25,14:00,Sirius,Elfsborg
+4,2027-04-25,14:00,Vasteras SK,Falkenberg
+5,2027-05-02,14:00,Brommapojkarna,GAIS
+5,2027-05-02,14:00,Djurgarden,Orgryte
+5,2027-05-02,14:00,Falkenberg,Kalmar
+5,2027-05-02,14:00,Goteborg,Sirius
+5,2027-05-02,14:00,Hammarby,Hacken
+5,2027-05-02,14:00,Malmo FF,Vasteras SK
+5,2027-05-02,14:00,Mjallby,Elfsborg
+5,2027-05-02,14:00,Norrkoping,AIK
+6,2027-05-09,14:00,AIK,Hammarby
+6,2027-05-09,14:00,Brommapojkarna,Goteborg
+6,2027-05-09,14:00,Elfsborg,Malmo FF
+6,2027-05-09,14:00,GAIS,Falkenberg
+6,2027-05-09,14:00,Hacken,Djurgarden
+6,2027-05-09,14:00,Kalmar,Mjallby
+6,2027-05-09,14:00,Sirius,Orgryte
+6,2027-05-09,14:00,Vasteras SK,Norrkoping
+7,2027-05-16,14:00,Djurgarden,Elfsborg
+7,2027-05-16,14:00,Falkenberg,Brommapojkarna
+7,2027-05-16,14:00,Goteborg,Hammarby
+7,2027-05-16,14:00,Kalmar,Hacken
+7,2027-05-16,14:00,Malmo FF,Mjallby
+7,2027-05-16,14:00,Norrkoping,Sirius
+7,2027-05-16,14:00,Orgryte,GAIS
+7,2027-05-16,14:00,Vasteras SK,AIK
+8,2027-05-23,14:00,AIK,Goteborg
+8,2027-05-23,14:00,Brommapojkarna,Malmo FF
+8,2027-05-23,14:00,Elfsborg,Norrkoping
+8,2027-05-23,14:00,Hacken,Falkenberg
+8,2027-05-23,14:00,Hammarby,Kalmar
+8,2027-05-23,14:00,Mjallby,Djurgarden
+8,2027-05-23,14:00,Orgryte,Vasteras SK
+8,2027-05-23,14:00,Sirius,GAIS
+9,2027-05-30,14:00,Djurgarden,AIK
+9,2027-05-30,14:00,Elfsborg,Vasteras SK
+9,2027-05-30,14:00,Falkenberg,Mjallby
+9,2027-05-30,14:00,GAIS,Hammarby
+9,2027-05-30,14:00,Goteborg,Orgryte
+9,2027-05-30,14:00,Kalmar,Sirius
+9,2027-05-30,14:00,Malmo FF,Hacken
+9,2027-05-30,14:00,Norrkoping,Brommapojkarna
+10,2027-06-06,14:00,AIK,Elfsborg
+10,2027-06-06,14:00,Goteborg,Falkenberg
+10,2027-06-06,14:00,Hacken,Sirius
+10,2027-06-06,14:00,Hammarby,Norrkoping
+10,2027-06-06,14:00,Malmo FF,Djurgarden
+10,2027-06-06,14:00,Mjallby,Brommapojkarna
+10,2027-06-06,14:00,Orgryte,Kalmar
+10,2027-06-06,14:00,Vasteras SK,GAIS
+11,2027-07-04,14:00,AIK,Orgryte
+11,2027-07-04,14:00,Brommapojkarna,Elfsborg
+11,2027-07-04,14:00,Falkenberg,Hammarby
+11,2027-07-04,14:00,GAIS,Djurgarden
+11,2027-07-04,14:00,Hacken,Norrkoping
+11,2027-07-04,14:00,Kalmar,Malmo FF
+11,2027-07-04,14:00,Mjallby,Goteborg
+11,2027-07-04,14:00,Sirius,Vasteras SK
+12,2027-07-11,14:00,Djurgarden,Goteborg
+12,2027-07-11,14:00,Elfsborg,Falkenberg
+12,2027-07-11,14:00,GAIS,Mjallby
+12,2027-07-11,14:00,Malmo FF,AIK
+12,2027-07-11,14:00,Norrkoping,Kalmar
+12,2027-07-11,14:00,Orgryte,Hacken
+12,2027-07-11,14:00,Sirius,Brommapojkarna
+12,2027-07-11,14:00,Vasteras SK,Hammarby
+13,2027-07-18,14:00,Brommapojkarna,AIK
+13,2027-07-18,14:00,Falkenberg,Sirius
+13,2027-07-18,14:00,Goteborg,Elfsborg
+13,2027-07-18,14:00,Hacken,Vasteras SK
+13,2027-07-18,14:00,Hammarby,Malmo FF
+13,2027-07-18,14:00,Kalmar,GAIS
+13,2027-07-18,14:00,Mjallby,Orgryte
+13,2027-07-18,14:00,Norrkoping,Djurgarden
+14,2027-07-25,14:00,AIK,Hacken
+14,2027-07-25,14:00,Djurgarden,Falkenberg
+14,2027-07-25,14:00,Elfsborg,Hammarby
+14,2027-07-25,14:00,GAIS,Norrkoping
+14,2027-07-25,14:00,Malmo FF,Goteborg
+14,2027-07-25,14:00,Orgryte,Brommapojkarna
+14,2027-07-25,14:00,Sirius,Mjallby
+14,2027-07-25,14:00,Vasteras SK,Kalmar

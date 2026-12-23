@@ -1,11 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-1,2026-08-22,15:00,Asyut Petroleum,Petrojet,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-22,15:00,El Gaish,Arab Contractors,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-22,18:00,Al Masry,Smouha,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-22,18:00,Ghazl El Mahallah,Pyramids,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-23,15:00,El Gouna,Modern Sport,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-23,18:00,Al Ahly,Enppi,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-08-23,18:00,Ceramica Cleopatra,Al Qanah,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-26,15:00,Smouha,Asyut Petroleum,0,0,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-26,18:00,National Bank Egypt,Zamalek,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-08-26,18:00,Petrojet,El Gaish,2,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -106,3 +99,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 11,2026-12-16,16:00,Arab Contractors,Modern Sport,1,3,A,,,,9,17,5,4,,,2,6,1,2,1,4,1,5,1,0,38.0,62.0,0,8,0,5,1,4,270,429,176,349,11,31,5,5,0.59,2.33,0.93,1.81,0.59,0.76,1,2,5,9,10,20,,soccerway
 11,2026-12-16,19:00,Al Masry,Ghazl El Mahallah,2,2,D,,,,21,7,6,4,,,8,2,5,1,3,1,3,2,,,61.0,39.0,3,2,0,3,2,4,502,325,417,236,31,9,10,4,1.3,1.15,1.15,1.34,2.05,0.4,0,2,14,5,32,10,,soccerway
 11,2026-12-16,19:00,Enppi,El Gaish,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+12,2026-12-22,16:00,Abu Qir Semad,Wadi Degla,0,0,D,,,,10,6,2,0,,,1,7,0,2,1,5,2,3,,,29.0,71.0,3,1,3,2,0,1,247,599,162,523,7,29,1,5,0.57,0.44,0.05,0.0,0.21,0.49,2,0,7,5,17,17,,soccerway
+12,2026-12-22,16:00,Asyut Petroleum,Enppi,1,2,A,,,,8,17,3,8,,,5,4,0,2,5,2,3,2,,,45.0,55.0,2,3,2,2,6,3,283,356,185,266,19,10,3,4,0.35,1.47,0.58,2.11,0.74,0.74,0,0,6,9,19,21,,soccerway
+12,2026-12-22,19:00,Ghazl El Mahallah,Arab Contractors,1,1,D,,,,16,8,5,1,,,6,3,4,2,2,1,3,1,,,63.0,37.0,4,0,5,2,1,4,453,268,359,170,26,15,6,6,0.85,0.83,1.08,0.11,0.99,0.77,2,1,6,7,29,14,,soccerway
+12,2026-12-22,19:00,National Bank Egypt,Al Qanah,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
