@@ -1,22 +1,22 @@
 gw,date,time,home,away
-19,2027-01-30,17:00,Ferencvaros,Nyiregyhaza
-19,2027-01-30,17:00,Gyor,MTK Budapest
-19,2027-01-30,17:00,Honved,Puskas Academy
-19,2027-01-30,17:00,Paks,Kisvarda
-19,2027-01-30,17:00,Vasas,Debrecen
-19,2027-01-30,17:00,Zalaegerszegi,Ujpest
-20,2027-02-06,17:00,Debrecen,Ferencvaros
-20,2027-02-06,17:00,Kisvarda,Vasas
-20,2027-02-06,17:00,MTK Budapest,Paks
-20,2027-02-06,17:00,Nyiregyhaza,Zalaegerszegi
-20,2027-02-06,17:00,Puskas Academy,Gyor
-20,2027-02-06,17:00,Ujpest,Honved
-21,2027-02-13,17:00,Ferencvaros,Kisvarda
-21,2027-02-13,17:00,Gyor,Paks
-21,2027-02-13,17:00,Honved,Nyiregyhaza
-21,2027-02-13,17:00,Puskas Academy,Ujpest
-21,2027-02-13,17:00,Vasas,MTK Budapest
-21,2027-02-13,17:00,Zalaegerszegi,Debrecen
+19,2027-01-30,14:00,Vasas,Debrecen
+19,2027-01-30,16:30,Honved,Puskas Academy
+19,2027-01-30,19:00,Zalaegerszegi,Ujpest
+19,2027-01-31,13:15,Paks,Kisvarda
+19,2027-01-31,15:30,Gyor,MTK Budapest
+19,2027-02-01,19:00,Ferencvaros,Nyiregyhaza
+20,2027-02-05,19:00,Puskas Academy,Gyor
+20,2027-02-06,13:30,Nyiregyhaza,Zalaegerszegi
+20,2027-02-06,16:00,Debrecen,Ferencvaros
+20,2027-02-06,18:30,MTK Budapest,Paks
+20,2027-02-07,15:30,Ujpest,Honved
+20,2027-02-07,18:00,Kisvarda,Vasas
+21,2027-02-13,13:30,Vasas,MTK Budapest
+21,2027-02-13,16:00,Zalaegerszegi,Debrecen
+21,2027-02-13,18:30,Gyor,Paks
+21,2027-02-14,13:00,Honved,Nyiregyhaza
+21,2027-02-14,15:30,Puskas Academy,Ujpest
+21,2027-02-14,18:00,Ferencvaros,Kisvarda
 22,2027-02-20,17:00,Debrecen,Honved
 22,2027-02-20,17:00,Kisvarda,Zalaegerszegi
 22,2027-02-20,17:00,MTK Budapest,Ferencvaros

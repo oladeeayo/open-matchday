@@ -1,5 +1,4 @@
 gw,date,time,home,away
-16,2026-12-23,19:00,Olympiacos,AEK Athens
 17,2027-01-09,16:00,Levadiakos,OFI Crete
 17,2027-01-09,18:00,AEK Athens,Atromitos
 17,2027-01-09,18:30,Kalamata,Olympiacos
@@ -7,73 +6,73 @@ gw,date,time,home,away
 17,2027-01-10,16:00,Asteras Tripoli,Panathinaikos
 17,2027-01-10,18:30,Aris,PAOK
 17,2027-01-10,18:30,Panetolikos,Kifisia
-18,2027-01-16,21:00,AEK Athens,Kalamata
-18,2027-01-16,21:00,Atromitos,Panetolikos
-18,2027-01-16,21:00,Kifisia,Asteras Tripoli
-18,2027-01-16,21:00,Levadiakos,Iraklis
-18,2027-01-16,21:00,OFI Crete,Panathinaikos
-18,2027-01-16,21:00,PAOK,Olympiacos
-18,2027-01-16,21:00,Volos NFC,Aris
-19,2027-01-23,21:00,Aris,Kifisia
-19,2027-01-23,21:00,Iraklis,PAOK
-19,2027-01-23,21:00,Kalamata,Asteras Tripoli
-19,2027-01-23,21:00,Olympiacos,Levadiakos
-19,2027-01-23,21:00,Panathinaikos,Atromitos
-19,2027-01-23,21:00,Panetolikos,AEK Athens
-19,2027-01-23,21:00,Volos NFC,OFI Crete
-20,2027-01-30,21:00,Atromitos,Aris
-20,2027-01-30,21:00,Iraklis,Asteras Tripoli
-20,2027-01-30,21:00,Kifisia,Volos NFC
-20,2027-01-30,21:00,Levadiakos,Kalamata
-20,2027-01-30,21:00,OFI Crete,AEK Athens
-20,2027-01-30,21:00,PAOK,Panetolikos
-20,2027-01-30,21:00,Panathinaikos,Olympiacos
-21,2027-02-06,21:00,AEK Athens,Kifisia
-21,2027-02-06,21:00,Aris,Panathinaikos
-21,2027-02-06,21:00,Iraklis,OFI Crete
-21,2027-02-06,21:00,Kalamata,PAOK
-21,2027-02-06,21:00,Olympiacos,Asteras Tripoli
-21,2027-02-06,21:00,Panetolikos,Levadiakos
-21,2027-02-06,21:00,Volos NFC,Atromitos
-22,2027-02-13,21:00,Asteras Tripoli,Panetolikos
-22,2027-02-13,21:00,Atromitos,Iraklis
-22,2027-02-13,21:00,Levadiakos,Kifisia
-22,2027-02-13,21:00,OFI Crete,Aris
-22,2027-02-13,21:00,Olympiacos,Volos NFC
-22,2027-02-13,21:00,PAOK,AEK Athens
-22,2027-02-13,21:00,Panathinaikos,Kalamata
-23,2027-02-20,21:00,AEK Athens,Asteras Tripoli
-23,2027-02-20,21:00,Aris,Levadiakos
-23,2027-02-20,21:00,Atromitos,OFI Crete
-23,2027-02-20,21:00,Iraklis,Olympiacos
-23,2027-02-20,21:00,Kifisia,PAOK
-23,2027-02-20,21:00,Panetolikos,Panathinaikos
-23,2027-02-20,21:00,Volos NFC,Kalamata
-24,2027-02-27,21:00,Asteras Tripoli,OFI Crete
-24,2027-02-27,21:00,Kalamata,Kifisia
-24,2027-02-27,21:00,Levadiakos,AEK Athens
-24,2027-02-27,21:00,Olympiacos,Aris
-24,2027-02-27,21:00,PAOK,Atromitos
-24,2027-02-27,21:00,Panathinaikos,Volos NFC
-24,2027-02-27,21:00,Panetolikos,Iraklis
-25,2027-03-06,21:00,AEK Athens,Olympiacos
-25,2027-03-06,21:00,Aris,Asteras Tripoli
-25,2027-03-06,21:00,Atromitos,Levadiakos
-25,2027-03-06,21:00,Iraklis,Kalamata
-25,2027-03-06,21:00,Kifisia,Panathinaikos
-25,2027-03-06,21:00,OFI Crete,Panetolikos
-25,2027-03-06,21:00,Volos NFC,PAOK
-26,2027-03-13,21:00,Asteras Tripoli,Volos NFC
-26,2027-03-13,21:00,Iraklis,AEK Athens
-26,2027-03-13,21:00,Kalamata,Atromitos
-26,2027-03-13,21:00,Olympiacos,Kifisia
-26,2027-03-13,21:00,PAOK,OFI Crete
-26,2027-03-13,21:00,Panathinaikos,Levadiakos
-26,2027-03-13,21:00,Panetolikos,Aris
-27,2027-03-20,19:00,AEK Athens,Panathinaikos
-27,2027-03-20,19:00,Aris,Kalamata
-27,2027-03-20,19:00,Atromitos,Asteras Tripoli
-27,2027-03-20,19:00,Kifisia,Iraklis
-27,2027-03-20,19:00,Levadiakos,PAOK
-27,2027-03-20,19:00,OFI Crete,Olympiacos
-27,2027-03-20,19:00,Volos NFC,Panetolikos
+18,2027-01-16,16:00,Levadiakos,Iraklis
+18,2027-01-16,18:30,AEK Athens,Kalamata
+18,2027-01-17,15:30,Atromitos,Panetolikos
+18,2027-01-17,16:00,OFI Crete,Panathinaikos
+18,2027-01-17,18:00,PAOK,Olympiacos
+18,2027-01-17,19:00,Kifisia,Asteras Tripoli
+19,2027-01-18,18:00,Volos NFC,Aris
+19,2027-01-23,16:00,Panetolikos,AEK Athens
+19,2027-01-23,17:00,Iraklis,PAOK
+19,2027-01-23,18:00,Kalamata,Asteras Tripoli
+19,2027-01-24,15:30,Volos NFC,OFI Crete
+19,2027-01-24,16:30,Panathinaikos,Atromitos
+19,2027-01-24,17:00,Aris,Kifisia
+19,2027-01-24,17:30,Olympiacos,Levadiakos
+20,2027-01-30,16:30,Iraklis,Asteras Tripoli
+20,2027-01-30,16:30,Levadiakos,Kalamata
+20,2027-01-30,17:00,Atromitos,Aris
+20,2027-01-31,16:00,OFI Crete,AEK Athens
+20,2027-01-31,17:00,PAOK,Panetolikos
+20,2027-01-31,18:00,Panathinaikos,Olympiacos
+20,2027-01-31,18:30,Kifisia,Volos NFC
+21,2027-02-06,16:00,Panetolikos,Levadiakos
+21,2027-02-06,16:30,Iraklis,OFI Crete
+21,2027-02-06,18:00,Olympiacos,Asteras Tripoli
+21,2027-02-07,15:00,Volos NFC,Atromitos
+21,2027-02-07,17:00,Kalamata,PAOK
+21,2027-02-07,18:30,AEK Athens,Kifisia
+21,2027-02-07,18:30,Aris,Panathinaikos
+22,2027-02-13,16:30,Levadiakos,Kifisia
+22,2027-02-14,15:30,Asteras Tripoli,Panetolikos
+22,2027-02-14,15:30,Olympiacos,Volos NFC
+22,2027-02-14,16:30,Panathinaikos,Kalamata
+22,2027-02-14,17:30,OFI Crete,Aris
+22,2027-02-14,18:00,PAOK,AEK Athens
+23,2027-02-15,17:00,Atromitos,Iraklis
+23,2027-02-20,16:00,Volos NFC,Kalamata
+23,2027-02-20,18:00,Aris,Levadiakos
+23,2027-02-20,18:30,Kifisia,PAOK
+23,2027-02-21,16:00,Panetolikos,Panathinaikos
+23,2027-02-21,16:30,Iraklis,Olympiacos
+23,2027-02-21,18:00,Atromitos,OFI Crete
+23,2027-02-21,18:30,AEK Athens,Asteras Tripoli
+24,2027-02-27,17:30,PAOK,Atromitos
+24,2027-02-27,18:30,Olympiacos,Aris
+24,2027-02-28,15:00,Kalamata,Kifisia
+24,2027-02-28,16:00,Asteras Tripoli,OFI Crete
+24,2027-02-28,16:30,Panathinaikos,Volos NFC
+24,2027-02-28,18:00,Levadiakos,AEK Athens
+24,2027-02-28,18:00,Panetolikos,Iraklis
+25,2027-03-06,16:00,Volos NFC,PAOK
+25,2027-03-06,18:30,Kifisia,Panathinaikos
+25,2027-03-07,15:00,Atromitos,Levadiakos
+25,2027-03-07,16:00,OFI Crete,Panetolikos
+25,2027-03-07,16:30,Iraklis,Kalamata
+25,2027-03-07,18:00,Aris,Asteras Tripoli
+25,2027-03-07,19:00,AEK Athens,Olympiacos
+26,2027-03-13,16:00,Panetolikos,Aris
+26,2027-03-13,17:00,PAOK,OFI Crete
+26,2027-03-14,16:00,Asteras Tripoli,Volos NFC
+26,2027-03-14,16:30,Panathinaikos,Levadiakos
+26,2027-03-14,18:00,Kalamata,Atromitos
+26,2027-03-14,18:00,Olympiacos,Kifisia
+26,2027-03-14,18:45,Iraklis,AEK Athens
+27,2027-03-21,17:00,AEK Athens,Panathinaikos
+27,2027-03-21,17:00,Aris,Kalamata
+27,2027-03-21,17:00,Atromitos,Asteras Tripoli
+27,2027-03-21,17:00,Kifisia,Iraklis
+27,2027-03-21,17:00,Levadiakos,PAOK
+27,2027-03-21,17:00,OFI Crete,Olympiacos
+27,2027-03-21,17:00,Volos NFC,Panetolikos

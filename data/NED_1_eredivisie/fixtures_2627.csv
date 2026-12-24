@@ -19,13 +19,10 @@ gw,date,time,home,away
 19,2027-01-17,16:45,SC Cambuur,Willem II
 20,2027-01-22,20:00,Excelsior Rotterdam,Fortuna Sittard
 20,2027-01-23,16:30,Ajax,Telstar
-20,2027-01-23,18:45,Feyenoord,PEC Zwolle
 20,2027-01-23,20:00,FC Twente,sc Heerenveen
-20,2027-01-23,21:00,PSV,ADO Den Haag
 20,2027-01-24,12:15,Go Ahead Eagles,SC Cambuur
-20,2027-01-24,14:30,N.E.C. Nijmegen,Willem II
 20,2027-01-24,14:30,Sparta Rotterdam,FC Groningen
-20,2027-01-24,16:45,AZ,FC Utrecht
+20,2027-01-24,16:45,N.E.C. Nijmegen,Willem II
 21,2027-01-29,20:00,FC Utrecht,Excelsior Rotterdam
 21,2027-01-30,16:30,Sparta Rotterdam,Telstar
 21,2027-01-30,18:45,ADO Den Haag,Go Ahead Eagles
@@ -35,107 +32,110 @@ gw,date,time,home,away
 21,2027-01-31,14:30,AZ,Feyenoord
 21,2027-01-31,14:30,FC Twente,SC Cambuur
 21,2027-01-31,16:45,FC Groningen,N.E.C. Nijmegen
+16,2027-02-05,18:45,FC Twente,Sparta Rotterdam
 15,2027-02-05,21:00,ADO Den Haag,Excelsior Rotterdam
-16,2027-02-06,01:00,FC Twente,Sparta Rotterdam
-22,2027-02-13,01:00,Excelsior Rotterdam,Ajax
-22,2027-02-13,01:00,FC Groningen,AZ
-22,2027-02-13,01:00,Feyenoord,N.E.C. Nijmegen
-22,2027-02-13,01:00,Fortuna Sittard,ADO Den Haag
-22,2027-02-13,01:00,Go Ahead Eagles,PEC Zwolle
-22,2027-02-13,01:00,PSV,FC Twente
-22,2027-02-13,01:00,SC Cambuur,FC Utrecht
-22,2027-02-13,01:00,Telstar,sc Heerenveen
-22,2027-02-13,01:00,Willem II,Sparta Rotterdam
-23,2027-02-20,01:00,AZ,Fortuna Sittard
-23,2027-02-20,01:00,Ajax,Go Ahead Eagles
-23,2027-02-20,01:00,FC Twente,Excelsior Rotterdam
-23,2027-02-20,01:00,FC Utrecht,ADO Den Haag
-23,2027-02-20,01:00,Feyenoord,Telstar
-23,2027-02-20,01:00,N.E.C. Nijmegen,Sparta Rotterdam
-23,2027-02-20,01:00,PEC Zwolle,FC Groningen
-23,2027-02-20,01:00,PSV,SC Cambuur
-23,2027-02-20,01:00,sc Heerenveen,Willem II
-24,2027-02-27,01:00,ADO Den Haag,FC Twente
-24,2027-02-27,01:00,Ajax,Feyenoord
-24,2027-02-27,01:00,Excelsior Rotterdam,sc Heerenveen
-24,2027-02-27,01:00,Fortuna Sittard,FC Utrecht
-24,2027-02-27,01:00,N.E.C. Nijmegen,AZ
-24,2027-02-27,01:00,SC Cambuur,PEC Zwolle
-24,2027-02-27,01:00,Sparta Rotterdam,PSV
-24,2027-02-27,01:00,Telstar,Go Ahead Eagles
-24,2027-02-27,01:00,Willem II,FC Groningen
-25,2027-03-06,01:00,ADO Den Haag,Ajax
-25,2027-03-06,01:00,FC Groningen,Telstar
-25,2027-03-06,01:00,FC Twente,AZ
-25,2027-03-06,01:00,Feyenoord,sc Heerenveen
-25,2027-03-06,01:00,Fortuna Sittard,N.E.C. Nijmegen
-25,2027-03-06,01:00,Go Ahead Eagles,Excelsior Rotterdam
-25,2027-03-06,01:00,PEC Zwolle,Willem II
-25,2027-03-06,01:00,PSV,FC Utrecht
-25,2027-03-06,01:00,Sparta Rotterdam,SC Cambuur
-26,2027-03-13,01:00,AZ,Sparta Rotterdam
-26,2027-03-13,01:00,Ajax,PEC Zwolle
-26,2027-03-13,01:00,Excelsior Rotterdam,N.E.C. Nijmegen
-26,2027-03-13,01:00,FC Utrecht,FC Groningen
-26,2027-03-13,01:00,Go Ahead Eagles,Feyenoord
-26,2027-03-13,01:00,SC Cambuur,ADO Den Haag
-26,2027-03-13,01:00,Telstar,PSV
-26,2027-03-13,01:00,Willem II,FC Twente
-26,2027-03-13,01:00,sc Heerenveen,Fortuna Sittard
-27,2027-03-20,01:00,ADO Den Haag,Willem II
-27,2027-03-20,01:00,AZ,Excelsior Rotterdam
-27,2027-03-20,01:00,FC Groningen,PSV
-27,2027-03-20,01:00,FC Twente,Go Ahead Eagles
-27,2027-03-20,01:00,FC Utrecht,Sparta Rotterdam
-27,2027-03-20,01:00,Feyenoord,SC Cambuur
-27,2027-03-20,01:00,N.E.C. Nijmegen,Ajax
-27,2027-03-20,01:00,PEC Zwolle,sc Heerenveen
-27,2027-03-20,01:00,Telstar,Fortuna Sittard
-28,2027-04-03,01:00,Ajax,FC Twente
-28,2027-04-03,01:00,Excelsior Rotterdam,PEC Zwolle
-28,2027-04-03,01:00,Fortuna Sittard,Feyenoord
-28,2027-04-03,01:00,Go Ahead Eagles,N.E.C. Nijmegen
-28,2027-04-03,01:00,PSV,AZ
-28,2027-04-03,01:00,SC Cambuur,Telstar
-28,2027-04-03,01:00,Sparta Rotterdam,ADO Den Haag
-28,2027-04-03,01:00,Willem II,FC Utrecht
-28,2027-04-03,01:00,sc Heerenveen,FC Groningen
-29,2027-04-10,01:00,ADO Den Haag,Feyenoord
-29,2027-04-10,01:00,FC Groningen,Excelsior Rotterdam
-29,2027-04-10,01:00,FC Utrecht,Ajax
-29,2027-04-10,01:00,N.E.C. Nijmegen,sc Heerenveen
-29,2027-04-10,01:00,PEC Zwolle,PSV
-29,2027-04-10,01:00,SC Cambuur,Fortuna Sittard
-29,2027-04-10,01:00,Sparta Rotterdam,Go Ahead Eagles
-29,2027-04-10,01:00,Telstar,FC Twente
-29,2027-04-10,01:00,Willem II,AZ
-30,2027-04-24,01:00,AZ,SC Cambuur
-30,2027-04-24,01:00,Excelsior Rotterdam,Willem II
-30,2027-04-24,01:00,FC Twente,N.E.C. Nijmegen
-30,2027-04-24,01:00,Feyenoord,Sparta Rotterdam
-30,2027-04-24,01:00,Fortuna Sittard,FC Groningen
-30,2027-04-24,01:00,Go Ahead Eagles,FC Utrecht
-30,2027-04-24,01:00,PEC Zwolle,Telstar
-30,2027-04-24,01:00,PSV,Ajax
-30,2027-04-24,01:00,sc Heerenveen,ADO Den Haag
-31,2027-05-01,01:00,Ajax,Fortuna Sittard
-31,2027-05-01,01:00,Excelsior Rotterdam,SC Cambuur
-31,2027-05-01,01:00,FC Groningen,ADO Den Haag
-31,2027-05-01,01:00,Feyenoord,Willem II
-31,2027-05-01,01:00,Go Ahead Eagles,PSV
-31,2027-05-01,01:00,N.E.C. Nijmegen,PEC Zwolle
-31,2027-05-01,01:00,Sparta Rotterdam,FC Twente
-31,2027-05-01,01:00,Telstar,AZ
-31,2027-05-01,01:00,sc Heerenveen,FC Utrecht
-32,2027-05-08,01:00,ADO Den Haag,N.E.C. Nijmegen
-32,2027-05-08,01:00,AZ,Ajax
-32,2027-05-08,01:00,FC Twente,FC Groningen
-32,2027-05-08,01:00,FC Utrecht,Feyenoord
-32,2027-05-08,01:00,Fortuna Sittard,Go Ahead Eagles
-32,2027-05-08,01:00,PEC Zwolle,Sparta Rotterdam
-32,2027-05-08,01:00,PSV,Excelsior Rotterdam
-32,2027-05-08,01:00,SC Cambuur,sc Heerenveen
-32,2027-05-08,01:00,Willem II,Telstar
+20,2027-02-07,14:30,Feyenoord,PEC Zwolle
+20,2027-02-07,16:45,AZ,FC Utrecht
+23,2027-02-09,20:00,N.E.C. Nijmegen,Sparta Rotterdam
+20,2027-02-10,20:00,PSV,ADO Den Haag
+22,2027-02-12,20:00,SC Cambuur,FC Utrecht
+22,2027-02-13,16:30,Feyenoord,N.E.C. Nijmegen
+22,2027-02-13,18:45,FC Groningen,AZ
+22,2027-02-13,20:00,PSV,FC Twente
+22,2027-02-13,21:00,Fortuna Sittard,ADO Den Haag
+22,2027-02-14,12:15,Go Ahead Eagles,PEC Zwolle
+22,2027-02-14,14:30,Excelsior Rotterdam,Ajax
+22,2027-02-14,14:30,Willem II,Sparta Rotterdam
+22,2027-02-14,16:45,Telstar,sc Heerenveen
+23,2027-02-19,20:00,PEC Zwolle,FC Groningen
+23,2027-02-20,16:30,PSV,SC Cambuur
+23,2027-02-20,18:45,Feyenoord,Telstar
+23,2027-02-20,20:00,FC Twente,Excelsior Rotterdam
+23,2027-02-20,21:00,sc Heerenveen,Willem II
+23,2027-02-21,12:15,FC Utrecht,ADO Den Haag
+23,2027-02-21,14:30,Ajax,Go Ahead Eagles
+23,2027-02-21,16:45,AZ,Fortuna Sittard
+24,2027-02-26,20:00,Fortuna Sittard,FC Utrecht
+24,2027-02-27,16:30,Excelsior Rotterdam,sc Heerenveen
+24,2027-02-27,18:45,Telstar,Go Ahead Eagles
+24,2027-02-27,20:00,ADO Den Haag,FC Twente
+24,2027-02-27,21:00,Willem II,FC Groningen
+24,2027-02-28,12:15,Sparta Rotterdam,PSV
+24,2027-02-28,14:30,Ajax,Feyenoord
+24,2027-02-28,14:30,SC Cambuur,PEC Zwolle
+24,2027-02-28,16:45,N.E.C. Nijmegen,AZ
+25,2027-03-05,20:00,Go Ahead Eagles,Excelsior Rotterdam
+25,2027-03-06,16:30,PSV,FC Utrecht
+25,2027-03-06,18:45,FC Twente,AZ
+25,2027-03-06,20:00,FC Groningen,Telstar
+25,2027-03-06,21:00,Feyenoord,sc Heerenveen
+25,2027-03-07,12:15,ADO Den Haag,Ajax
+25,2027-03-07,14:30,PEC Zwolle,Willem II
+25,2027-03-07,14:30,Sparta Rotterdam,SC Cambuur
+25,2027-03-07,16:45,Fortuna Sittard,N.E.C. Nijmegen
+26,2027-03-12,20:00,sc Heerenveen,Fortuna Sittard
+26,2027-03-13,16:30,FC Utrecht,FC Groningen
+26,2027-03-13,18:45,Go Ahead Eagles,Feyenoord
+26,2027-03-13,21:00,Telstar,PSV
+26,2027-03-14,12:15,SC Cambuur,ADO Den Haag
+26,2027-03-14,14:30,AZ,Sparta Rotterdam
+26,2027-03-14,14:30,Excelsior Rotterdam,N.E.C. Nijmegen
+26,2027-03-14,16:45,Ajax,PEC Zwolle
+26,2027-03-14,20:00,Willem II,FC Twente
+27,2027-03-19,20:00,FC Utrecht,Sparta Rotterdam
+27,2027-03-20,16:30,ADO Den Haag,Willem II
+27,2027-03-20,18:45,Telstar,Fortuna Sittard
+27,2027-03-20,20:00,FC Groningen,PSV
+27,2027-03-20,21:00,PEC Zwolle,sc Heerenveen
+27,2027-03-21,12:15,Feyenoord,SC Cambuur
+27,2027-03-21,14:30,AZ,Excelsior Rotterdam
+27,2027-03-21,14:30,FC Twente,Go Ahead Eagles
+27,2027-03-21,16:45,N.E.C. Nijmegen,Ajax
+28,2027-04-03,15:30,Fortuna Sittard,Feyenoord
+28,2027-04-03,17:45,Go Ahead Eagles,N.E.C. Nijmegen
+28,2027-04-03,19:00,PSV,AZ
+28,2027-04-03,19:00,SC Cambuur,Telstar
+28,2027-04-03,20:00,Excelsior Rotterdam,PEC Zwolle
+28,2027-04-04,11:15,Willem II,FC Utrecht
+28,2027-04-04,13:30,Sparta Rotterdam,ADO Den Haag
+28,2027-04-04,13:30,sc Heerenveen,FC Groningen
+28,2027-04-04,15:45,Ajax,FC Twente
+29,2027-04-09,19:00,FC Groningen,Excelsior Rotterdam
+29,2027-04-10,15:30,SC Cambuur,Fortuna Sittard
+29,2027-04-10,17:45,PEC Zwolle,PSV
+29,2027-04-10,20:00,Sparta Rotterdam,Go Ahead Eagles
+29,2027-04-11,11:15,ADO Den Haag,Feyenoord
+29,2027-04-11,13:30,FC Utrecht,Ajax
+29,2027-04-11,13:30,N.E.C. Nijmegen,sc Heerenveen
+29,2027-04-11,15:45,Willem II,AZ
+29,2027-04-11,19:00,Telstar,FC Twente
+30,2027-04-23,19:00,FC Twente,N.E.C. Nijmegen
+30,2027-04-24,15:30,AZ,SC Cambuur
+30,2027-04-24,17:45,Fortuna Sittard,FC Groningen
+30,2027-04-24,19:00,Feyenoord,Sparta Rotterdam
+30,2027-04-24,20:00,PEC Zwolle,Telstar
+30,2027-04-25,11:15,Go Ahead Eagles,FC Utrecht
+30,2027-04-25,13:30,Excelsior Rotterdam,Willem II
+30,2027-04-25,13:30,PSV,Ajax
+30,2027-04-25,15:45,sc Heerenveen,ADO Den Haag
+31,2027-04-30,19:00,Excelsior Rotterdam,SC Cambuur
+31,2027-05-01,15:30,Feyenoord,Willem II
+31,2027-05-01,17:45,sc Heerenveen,FC Utrecht
+31,2027-05-01,19:00,Go Ahead Eagles,PSV
+31,2027-05-01,20:00,N.E.C. Nijmegen,PEC Zwolle
+31,2027-05-02,11:15,Telstar,AZ
+31,2027-05-02,13:30,FC Groningen,ADO Den Haag
+31,2027-05-02,13:30,Sparta Rotterdam,FC Twente
+31,2027-05-02,15:45,Ajax,Fortuna Sittard
+32,2027-05-08,15:30,ADO Den Haag,N.E.C. Nijmegen
+32,2027-05-08,17:45,PEC Zwolle,Sparta Rotterdam
+32,2027-05-08,19:00,PSV,Excelsior Rotterdam
+32,2027-05-08,19:00,Willem II,Telstar
+32,2027-05-08,20:00,Fortuna Sittard,Go Ahead Eagles
+32,2027-05-09,11:15,FC Utrecht,Feyenoord
+32,2027-05-09,13:30,AZ,Ajax
+32,2027-05-09,13:30,SC Cambuur,sc Heerenveen
+32,2027-05-09,15:45,FC Twente,FC Groningen
 33,2027-05-16,13:30,AZ,PEC Zwolle
 33,2027-05-16,13:30,Ajax,Sparta Rotterdam
 33,2027-05-16,13:30,Excelsior Rotterdam,ADO Den Haag
