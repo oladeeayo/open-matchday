@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-24T05:39:15Z",
+  "generated_utc": "2026-12-24T14:23:37Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -507,7 +507,7 @@
       "corners": 0,
       "flashscore_stats": 2,
       "results": 102,
-      "fixtures": 119,
+      "fixtures": 120,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-19"
@@ -1661,12 +1661,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 8,
-      "results": 103,
-      "fixtures": 105,
+      "flashscore_stats": 9,
+      "results": 105,
+      "fixtures": 107,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-23"
+      "latest": "2026-12-24"
     },
     {
       "league": "Liga 1",
@@ -1679,11 +1679,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 13,
-      "results": 105,
-      "fixtures": 103,
+      "results": 106,
+      "fixtures": 104,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-23"
+      "latest": "2026-12-24"
     },
     {
       "league": "División Profesional",
@@ -2309,7 +2309,7 @@
       "corners": 0,
       "flashscore_stats": 2,
       "results": 74,
-      "fixtures": 45,
+      "fixtures": 44,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-23"
@@ -2326,7 +2326,7 @@
       "corners": 0,
       "flashscore_stats": 0,
       "results": 107,
-      "fixtures": 120,
+      "fixtures": 119,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-13"
@@ -2342,11 +2342,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 1,
-      "results": 57,
-      "fixtures": 8,
+      "results": 58,
+      "fixtures": 7,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-23"
+      "latest": "2026-12-24"
     },
     {
       "league": "Kuwait Premier League",
