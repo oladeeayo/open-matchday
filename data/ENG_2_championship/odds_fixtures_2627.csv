@@ -1,25 +1,37 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-24,2026-12-29,21:15,Southampton,West Ham United,ENG_20261229T2015_southampton_vs_west-ham,UeizjARb,2026-12-29T20:15:00Z,3,2.55,3.7,2.5,,,,2026-12-24T14:23:51Z
-24,2026-12-29,21:00,Birmingham City,Cardiff City,ENG_20261229T2000_birmingham_vs_cardiff,Me16W1y0,2026-12-29T20:00:00Z,3,1.8,4.1,3.95,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,West Bromwich Albion,Preston North End,ENG_20261229T1945_west-brom_vs_preston,AZhjnSQN,2026-12-29T19:45:00Z,3,1.48,4.5,6.5,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Watford,Wolverhampton Wanderers,ENG_20261229T1945_watford_vs_wolves,29krlldB,2026-12-29T19:45:00Z,3,5.75,4.3,1.56,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Swansea City,Queens Park Rangers,ENG_20261229T1945_swansea_vs_qpr,UL4EUu6C,2026-12-29T19:45:00Z,3,2.29,3.5,3.0,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Norwich City,Charlton Athletic,ENG_20261229T1945_norwich_vs_charlton,MVmSiWdn,2026-12-29T19:45:00Z,2,1.45,4.5,6.25,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Millwall,Portsmouth,ENG_20261229T1945_millwall_vs_portsmouth,hGDIXSBU,2026-12-29T19:45:00Z,3,2.13,3.5,3.35,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Middlesbrough,Bolton Wanderers,ENG_20261229T1945_middlesbrough_vs_bolton,K2FAZlsI,2026-12-29T19:45:00Z,3,1.31,6.25,9.5,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Derby County,Sheffield United,ENG_20261229T1945_derby_vs_sheffield-utd,CxC2yBC5,2026-12-29T19:45:00Z,3,3.2,3.4,2.18,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Burnley,Lincoln City,ENG_20261229T1945_burnley_vs_lincoln-city,4C8fwXsg,2026-12-29T19:45:00Z,3,1.89,3.7,3.9,,,,2026-12-24T14:23:51Z
-24,2026-12-29,20:45,Bristol City,Stoke City,ENG_20261229T1945_bristol-city_vs_stoke-city,WbAnugDt,2026-12-29T19:45:00Z,3,2.5,3.3,2.75,,,,2026-12-24T14:23:51Z
-24,2026-12-29,19:00,Wrexham,Blackburn Rovers,ENG_20261229T1800_wrexham_vs_blackburn,2Z2MSJzP,2026-12-29T18:00:00Z,3,1.93,3.5,4.1,,,,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Wolverhampton Wanderers,Swansea City,ENG_20261226T1500_wolves_vs_swansea,dhGwLkSO,2026-12-26T15:00:00Z,20,1.55,4.5,6.25,1.8,1.67,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,West Ham United,Norwich City,ENG_20261226T1500_west-ham_vs_norwich,4zDxbBpA,2026-12-26T15:00:00Z,20,1.73,4.1,4.6,1.62,1.62,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Stoke City,Wrexham,ENG_20261226T1500_stoke-city_vs_wrexham,lSCVMBcC,2026-12-26T15:00:00Z,20,2.28,3.2,3.5,2.1,2.63,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Queens Park Rangers,Bristol City,ENG_20261226T1500_qpr_vs_bristol-city,6qNrxUNj,2026-12-26T15:00:00Z,20,1.7,4.1,5.0,1.73,1.73,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Preston North End,Derby County,ENG_20261226T1500_preston_vs_derby,z1WCsj0T,2026-12-26T15:00:00Z,20,2.45,3.4,3.0,1.8,2.0,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Portsmouth,Watford,ENG_20261226T1500_portsmouth_vs_watford,2mY4qCVG,2026-12-26T15:00:00Z,20,1.95,3.6,4.0,1.89,2.1,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Lincoln City,West Bromwich Albion,ENG_20261226T1500_lincoln-city_vs_west-brom,fNUdoY04,2026-12-26T15:00:00Z,20,4.2,3.5,2.0,2.0,2.2,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Charlton Athletic,Southampton,ENG_20261226T1500_charlton_vs_southampton,86WlmfWi,2026-12-26T15:00:00Z,20,3.8,3.9,1.94,1.62,1.73,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Cardiff City,Millwall,ENG_20261226T1500_cardiff_vs_millwall,GEENOXSa,2026-12-26T15:00:00Z,20,2.1,4.1,3.25,1.42,1.5,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,16:00,Blackburn Rovers,Birmingham City,ENG_20261226T1500_blackburn_vs_birmingham,ADHVsafC,2026-12-26T15:00:00Z,20,3.6,3.65,2.08,1.67,1.8,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,13:30,Sheffield United,Middlesbrough,ENG_20261226T1230_sheffield-utd_vs_middlesbrough,WMEUaXFc,2026-12-26T12:30:00Z,20,3.25,3.6,2.22,1.7,1.91,bet365,2026-12-24T14:23:51Z
-23,2026-12-26,13:30,Bolton Wanderers,Burnley,ENG_20261226T1230_bolton_vs_burnley,GCq3Pjvo,2026-12-26T12:30:00Z,20,2.3,3.7,3.0,1.57,1.67,bet365,2026-12-24T14:23:51Z
+25,2027-01-01,18:30,Burnley,Sheffield United,ENG_20270101T1730_burnley_vs_sheffield-utd,v9ZF2mB4,2027-01-01T17:30:00Z,3,2.57,3.45,2.6,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Wrexham,Bolton Wanderers,ENG_20270101T1500_wrexham_vs_bolton,IJboquL5,2027-01-01T15:00:00Z,3,1.8,3.75,4.3,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,West Bromwich Albion,Stoke City,ENG_20270101T1500_west-brom_vs_stoke-city,MkfSdIvq,2027-01-01T15:00:00Z,3,1.93,3.5,3.95,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Watford,Queens Park Rangers,ENG_20270101T1500_watford_vs_qpr,GjSfFQfA,2027-01-01T15:00:00Z,3,3.45,3.55,2.05,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Swansea City,Charlton Athletic,ENG_20270101T1500_swansea_vs_charlton,p60wo1jg,2027-01-01T15:00:00Z,3,1.65,4.1,5.0,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Southampton,Cardiff City,ENG_20270101T1500_southampton_vs_cardiff,hbrWnNLt,2027-01-01T15:00:00Z,3,1.69,4.5,4.33,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Norwich City,Lincoln City,ENG_20270101T1500_norwich_vs_lincoln-city,rwUnHnQc,2027-01-01T15:00:00Z,3,1.56,4.4,5.6,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Middlesbrough,Preston North End,ENG_20270101T1500_middlesbrough_vs_preston,KnyWb5AT,2027-01-01T15:00:00Z,3,1.25,6.75,12.0,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Derby County,Blackburn Rovers,ENG_20270101T1500_derby_vs_blackburn,nZxO0RuH,2027-01-01T15:00:00Z,3,2.4,3.35,2.85,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Bristol City,West Ham United,ENG_20270101T1500_bristol-city_vs_west-ham,WrW749th,2027-01-01T15:00:00Z,3,3.95,3.8,1.83,,,,2026-12-26T07:30:57Z
+25,2027-01-01,16:00,Birmingham City,Portsmouth,ENG_20270101T1500_birmingham_vs_portsmouth,vkqMt6lo,2027-01-01T15:00:00Z,3,1.83,3.65,4.3,,,,2026-12-26T07:30:57Z
+25,2027-01-01,13:30,Millwall,Wolverhampton Wanderers,ENG_20270101T1230_millwall_vs_wolves,GWy1gqYj,2027-01-01T12:30:00Z,3,3.75,3.7,1.93,,,,2026-12-26T07:30:57Z
+24,2026-12-29,21:15,Southampton,West Ham United,ENG_20261229T2015_southampton_vs_west-ham,UeizjARb,2026-12-29T20:15:00Z,3,2.55,3.7,2.5,,,,2026-12-26T07:30:57Z
+24,2026-12-29,21:00,Birmingham City,Cardiff City,ENG_20261229T2000_birmingham_vs_cardiff,Me16W1y0,2026-12-29T20:00:00Z,3,1.8,4.1,3.95,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,West Bromwich Albion,Preston North End,ENG_20261229T1945_west-brom_vs_preston,AZhjnSQN,2026-12-29T19:45:00Z,3,1.48,4.5,6.5,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Watford,Wolverhampton Wanderers,ENG_20261229T1945_watford_vs_wolves,29krlldB,2026-12-29T19:45:00Z,3,5.75,4.3,1.56,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Swansea City,Queens Park Rangers,ENG_20261229T1945_swansea_vs_qpr,UL4EUu6C,2026-12-29T19:45:00Z,3,2.3,3.5,2.95,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Norwich City,Charlton Athletic,ENG_20261229T1945_norwich_vs_charlton,MVmSiWdn,2026-12-29T19:45:00Z,3,1.5,4.5,6.25,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Millwall,Portsmouth,ENG_20261229T1945_millwall_vs_portsmouth,hGDIXSBU,2026-12-29T19:45:00Z,3,2.13,3.5,3.35,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Middlesbrough,Bolton Wanderers,ENG_20261229T1945_middlesbrough_vs_bolton,K2FAZlsI,2026-12-29T19:45:00Z,3,1.27,6.25,9.5,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Derby County,Sheffield United,ENG_20261229T1945_derby_vs_sheffield-utd,CxC2yBC5,2026-12-29T19:45:00Z,3,3.2,3.4,2.2,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Burnley,Lincoln City,ENG_20261229T1945_burnley_vs_lincoln-city,4C8fwXsg,2026-12-29T19:45:00Z,3,1.85,3.7,3.9,,,,2026-12-26T07:30:57Z
+24,2026-12-29,20:45,Bristol City,Stoke City,ENG_20261229T1945_bristol-city_vs_stoke-city,WbAnugDt,2026-12-29T19:45:00Z,3,2.5,3.3,2.75,,,,2026-12-26T07:30:57Z
+24,2026-12-29,19:00,Wrexham,Blackburn Rovers,ENG_20261229T1800_wrexham_vs_blackburn,2Z2MSJzP,2026-12-29T18:00:00Z,3,1.89,3.5,4.1,,,,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Wolverhampton Wanderers,Swansea City,ENG_20261226T1500_wolves_vs_swansea,dhGwLkSO,2026-12-26T15:00:00Z,20,1.62,4.5,6.0,1.67,1.62,Midnite,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,West Ham United,Norwich City,ENG_20261226T1500_west-ham_vs_norwich,4zDxbBpA,2026-12-26T15:00:00Z,20,1.73,4.1,4.6,1.62,1.62,Midnite,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Stoke City,Wrexham,ENG_20261226T1500_stoke-city_vs_wrexham,lSCVMBcC,2026-12-26T15:00:00Z,20,2.28,3.2,3.75,2.1,2.55,Unibetuk,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Queens Park Rangers,Bristol City,ENG_20261226T1500_qpr_vs_bristol-city,6qNrxUNj,2026-12-26T15:00:00Z,20,1.66,4.1,5.25,1.75,1.73,bet365,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Preston North End,Derby County,ENG_20261226T1500_preston_vs_derby,z1WCsj0T,2026-12-26T15:00:00Z,20,2.7,3.35,2.7,1.8,2.05,Unibetuk,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Portsmouth,Watford,ENG_20261226T1500_portsmouth_vs_watford,2mY4qCVG,2026-12-26T15:00:00Z,20,1.95,3.6,4.2,1.86,2.05,Unibetuk,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Lincoln City,West Bromwich Albion,ENG_20261226T1500_lincoln-city_vs_west-brom,fNUdoY04,2026-12-26T15:00:00Z,20,4.2,3.4,2.0,2.0,2.25,10bet,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Charlton Athletic,Southampton,ENG_20261226T1500_charlton_vs_southampton,86WlmfWi,2026-12-26T15:00:00Z,20,3.9,3.9,1.96,1.6,1.65,Unibetuk,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Cardiff City,Millwall,ENG_20261226T1500_cardiff_vs_millwall,GEENOXSa,2026-12-26T15:00:00Z,20,2.08,4.0,3.3,1.4,1.45,Unibetuk,2026-12-26T07:30:57Z
+23,2026-12-26,16:00,Blackburn Rovers,Birmingham City,ENG_20261226T1500_blackburn_vs_birmingham,ADHVsafC,2026-12-26T15:00:00Z,20,3.5,3.6,2.2,1.73,1.91,bet365,2026-12-26T07:30:57Z
+23,2026-12-26,13:30,Sheffield United,Middlesbrough,ENG_20261226T1230_sheffield-utd_vs_middlesbrough,WMEUaXFc,2026-12-26T12:30:00Z,20,3.4,3.6,2.18,1.8,1.91,William Hill,2026-12-26T07:30:57Z
+23,2026-12-26,13:30,Bolton Wanderers,Burnley,ENG_20261226T1230_bolton_vs_burnley,GCq3Pjvo,2026-12-26T12:30:00Z,20,2.4,3.8,2.88,1.55,1.6,Unibetuk,2026-12-26T07:30:57Z

@@ -1,4 +1,9 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-20,2026-12-26,16:00,Partick Thistle,Queen's Park,SCO_20261226T1500_partick_vs_queen-s-park,4WMtPAw3,2026-12-26T15:00:00Z,20,1.25,6.0,12.0,2.1,1.57,bet365,2026-12-24T14:23:51Z
-20,2026-12-26,16:00,Livingston,Stenhousemuir,SCO_20261226T1500_livingston_vs_stenhousemuir,Cxze17od,2026-12-26T15:00:00Z,20,1.36,5.0,9.0,2.2,1.7,Unibetuk,2026-12-24T14:23:51Z
-20,2026-12-26,16:00,Dunfermline Athletic,Raith Rovers,SCO_20261226T1500_dunfermline_vs_raith,4CWn3TGq,2026-12-26T15:00:00Z,20,1.67,3.8,5.0,2.15,2.1,Unibetuk,2026-12-24T14:23:51Z
+21,2027-01-02,16:00,Stenhousemuir,Partick Thistle,SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,Raith Rovers,Arbroath,SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,Queen's Park,Ayr United,SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,Greenock Morton,Livingston,SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,Inverness Caledonian Thistle,Dunfermline Athletic,SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+20,2026-12-26,16:00,Partick Thistle,Queen's Park,SCO_20261226T1500_partick_vs_queen-s-park,4WMtPAw3,2026-12-26T15:00:00Z,20,1.25,6.0,10.5,2.0,1.57,bet365,2026-12-26T07:30:57Z
+20,2026-12-26,16:00,Livingston,Stenhousemuir,SCO_20261226T1500_livingston_vs_stenhousemuir,Cxze17od,2026-12-26T15:00:00Z,20,1.36,5.0,9.0,2.1,1.73,SpreadEX,2026-12-26T07:30:57Z
+20,2026-12-26,16:00,Dunfermline Athletic,Raith Rovers,SCO_20261226T1500_dunfermline_vs_raith,4CWn3TGq,2026-12-26T15:00:00Z,20,1.62,3.8,5.5,2.1,2.08,bet365,2026-12-26T07:30:57Z

@@ -1,79 +1,117 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Unibetuk,1.65,3.75,4.75,1.6,3.75,4.75
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Midnite,1.67,3.6,4.6,1.6,3.75,4.8
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Parimatch.uk,1.55,3.25,4.0,1.53,3.3,4.1
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,William Hill,1.65,3.5,4.4,1.67,3.4,4.2
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,10bet,1.57,3.6,5.4,1.57,3.6,5.4
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Betway,1.62,3.8,4.5,1.6,3.8,4.75
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,BetVictor,1.55,3.25,4.0,1.53,3.3,4.1
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Midnite,1.62,3.75,4.6,1.6,3.75,4.8
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Talksportbet,1.55,3.25,4.0,1.53,3.3,4.1
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,SpreadEX,1.65,3.8,4.6,1.53,3.8,5.0
 THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,7BetUK,1.64,3.6,4.33,1.53,3.75,5.0
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Talksportbet,1.57,3.25,3.9,1.53,3.3,4.1
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,SpreadEX,1.65,3.6,4.33,1.53,3.8,5.0
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Parimatch.uk,1.57,3.25,3.9,1.53,3.3,4.1
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Betano.co.uk,1.57,3.25,3.9,1.53,3.3,4.1
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Betway,1.67,3.8,4.33,1.6,3.8,4.75
-THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,BetVictor,1.57,3.25,3.9,1.53,3.3,4.1
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,7BetUK,1.52,3.8,5.0,1.5,4.0,5.0
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Midnite,1.53,4.0,5.0,1.5,4.0,5.25
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Unibetuk,1.58,4.0,5.0,1.5,4.25,5.0
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,William Hill,1.57,3.7,4.75,1.57,3.7,4.75
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Parimatch.uk,1.45,3.5,4.5,1.44,3.6,4.33
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Betano.co.uk,1.45,3.5,4.5,1.44,3.6,4.33
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Talksportbet,1.45,3.5,4.5,1.44,3.6,4.33
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,BetVictor,1.45,3.5,4.5,1.44,3.6,4.33
-THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Betway,1.55,4.0,4.75,1.57,4.0,4.5
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Talksportbet,1.07,6.0,10.0,1.1,5.25,10.0
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,BetVictor,1.07,6.0,10.0,1.1,5.25,10.0
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Midnite,1.13,7.5,12.0,1.14,7.0,12.0
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Betway,1.13,8.5,13.0,1.14,7.5,13.0
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Unibetuk,1.12,8.0,14.0,1.13,7.0,14.0
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Betano.co.uk,1.07,6.0,10.0,1.1,5.25,10.0
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Parimatch.uk,1.07,6.0,10.0,1.1,5.25,10.0
-THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,7BetUK,1.1,8.5,11.0,1.13,6.33,12.0
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,7BetUK,1.69,3.8,3.75,1.64,3.67,4.2
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,BetVictor,1.6,3.3,3.7,1.57,3.3,3.8
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Midnite,1.73,3.75,3.9,1.62,3.8,4.5
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Betway,1.7,4.0,3.8,1.67,3.8,4.2
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Betano.co.uk,1.6,3.3,3.7,1.57,3.3,3.8
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Unibetuk,1.75,3.9,3.9,1.62,3.9,4.5
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Parimatch.uk,1.6,3.3,3.7,1.57,3.3,3.8
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,William Hill,1.73,3.5,3.8,1.73,3.5,3.8
-THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Talksportbet,1.6,3.3,3.7,1.57,3.3,3.8
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,BetVictor,1.62,3.25,3.7,1.65,3.25,3.5
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Midnite,1.75,3.6,4.0,1.73,3.6,4.2
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Betway,1.73,3.8,3.8,1.78,3.6,3.8
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,William Hill,1.73,3.4,3.9,1.73,3.4,3.9
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Parimatch.uk,1.62,3.25,3.7,1.65,3.25,3.5
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,10bet,1.75,3.55,4.1,1.75,3.55,4.1
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Betano.co.uk,1.62,3.25,3.7,1.65,3.25,3.5
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Talksportbet,1.62,3.25,3.7,1.65,3.25,3.5
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,7BetUK,1.69,3.6,4.0,1.75,3.5,3.8
-THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Unibetuk,1.75,3.6,4.0,1.73,3.6,4.25
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,7BetUK,1.32,4.75,6.67,1.31,4.75,7.0
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,SpreadEX,1.36,4.75,7.0,1.3,4.75,7.0
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,BetVictor,1.29,4.0,5.75,1.3,4.0,5.5
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Midnite,1.33,4.8,7.0,1.33,4.8,7.5
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Betway,1.36,4.75,6.5,1.36,4.75,6.5
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Unibetuk,1.35,4.75,7.0,1.37,4.5,6.5
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Betano.co.uk,1.29,4.0,5.75,1.3,4.0,5.5
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Parimatch.uk,1.29,4.0,5.75,1.3,4.0,5.5
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,William Hill,1.35,4.4,6.5,1.35,4.4,6.5
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,10bet,1.3,4.8,7.8,1.3,4.8,7.8
-THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Talksportbet,1.29,4.0,5.75,1.3,4.0,5.5
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,William Hill,1.62,3.5,4.5,1.62,3.5,4.5
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,10bet,1.62,3.7,4.75,1.62,3.7,4.75
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,7BetUK,1.6,3.67,4.5,1.58,3.75,4.5
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Unibetuk,1.62,3.75,4.75,1.6,3.75,4.75
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Betano.co.uk,1.55,3.25,4.0,1.53,3.3,4.1
+THA_20261227T1200_pathum-united_vs_lamphun-warrior,SddfPi67,Unibetuk,1.65,3.75,4.75,1.6,3.75,4.75
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Unibetuk,1.58,4.0,4.75,1.5,4.25,5.0
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Midnite,1.57,4.0,4.8,1.5,4.0,5.25
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,7BetUK,1.57,3.8,4.5,1.5,4.0,5.0
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,William Hill,1.57,3.75,4.5,1.57,3.7,4.75
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,10bet,1.5,3.85,5.6,1.5,3.85,5.6
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Talksportbet,1.5,3.5,4.2,1.44,3.6,4.33
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Parimatch.uk,1.5,3.5,4.2,1.44,3.6,4.33
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Betano.co.uk,1.5,3.5,4.2,1.44,3.6,4.33
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,Betway,1.57,4.2,4.5,1.57,4.0,4.5
+THA_20261227T1130_sisaket-united_vs_pattani,fqbnRDye,BetVictor,1.5,3.5,4.2,1.44,3.6,4.33
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Unibetuk,1.1,8.0,16.0,1.13,7.0,14.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,7BetUK,1.1,7.0,15.0,1.13,6.33,12.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Midnite,1.11,8.0,13.0,1.14,7.0,12.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,William Hill,1.11,8.0,13.0,1.14,7.0,13.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,10bet,1.11,7.4,17.0,1.1,7.5,17.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Talksportbet,1.06,6.0,11.0,1.1,5.25,10.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,BetVictor,1.06,6.0,11.0,1.1,5.25,10.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Betway,1.13,9.0,13.0,1.14,7.5,13.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Betano.co.uk,1.06,6.0,11.0,1.1,5.25,10.0
+THA_20261227T1100_ratchaburi_vs_rasisalai-united,nJfvTZ6r,Parimatch.uk,1.06,6.0,11.0,1.1,5.25,10.0
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,7BetUK,1.63,3.75,4.2,1.64,3.67,4.2
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Midnite,1.62,3.9,4.5,1.62,3.8,4.5
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,10bet,1.62,3.65,4.8,1.64,4.0,4.2
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,William Hill,1.62,3.75,4.0,1.73,3.5,3.8
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Unibetuk,1.65,4.0,4.25,1.62,3.9,4.5
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Betway,1.62,4.2,4.2,1.67,3.8,4.2
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,BetVictor,1.53,3.4,3.9,1.57,3.3,3.8
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Talksportbet,1.53,3.4,3.9,1.57,3.3,3.8
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Betano.co.uk,1.53,3.4,3.9,1.57,3.3,3.8
+THA_20261227T1100_chonburi_vs_sukhothai,jZg9YeqL,Parimatch.uk,1.53,3.4,3.9,1.57,3.3,3.8
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,7BetUK,1.9,3.33,3.4,1.75,3.5,3.8
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Paddy Power,1.8,3.6,3.7,1.8,3.6,3.7
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,BetUK,1.9,3.4,3.4,1.8,3.5,3.6
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,BetMGM.uk,1.88,3.45,3.35,1.8,3.6,3.55
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Betfred,1.8,3.4,3.4,1.73,3.4,3.6
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Coral,1.85,3.4,3.5,1.75,3.6,3.6
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Betway,1.85,3.6,3.6,1.78,3.6,3.8
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Unibetuk,1.93,3.5,3.5,1.73,3.6,4.25
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,William Hill,1.85,3.3,3.5,1.73,3.4,3.9
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Betano.co.uk,1.75,3.13,3.25,1.65,3.25,3.5
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Talksportbet,1.75,3.13,3.25,1.65,3.25,3.5
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Ladbrokes,1.85,3.4,3.5,1.75,3.6,3.6
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,BetVictor,1.75,3.13,3.25,1.65,3.25,3.5
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Midnite,1.83,3.6,3.6,1.73,3.6,4.2
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Betfair,1.8,3.6,3.7,1.8,3.6,3.7
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Parimatch.uk,1.75,3.13,3.25,1.65,3.25,3.5
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,10bet,1.8,3.35,4.0,1.75,3.55,4.1
+THA_20261226T1230_chiangrai-utd_vs_rayong-fc,ILe1zIE8,Skybet,1.8,3.4,3.6,1.8,3.4,3.6
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Talksportbet,1.3,4.0,5.5,1.3,4.0,5.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,SpreadEX,1.4,4.6,7.0,1.3,4.75,7.0
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Ladbrokes,1.4,4.5,5.75,1.36,4.6,5.75
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Unibetuk,1.4,4.75,6.5,1.37,4.5,6.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,William Hill,1.36,4.2,6.0,1.35,4.4,6.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Betano.co.uk,1.3,4.0,5.5,1.3,4.0,5.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Coral,1.4,4.5,5.75,1.36,4.6,5.75
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Betway,1.4,4.5,6.5,1.36,4.75,6.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,BetUK,1.36,4.55,6.1,1.36,4.8,6.2
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,BetMGM.uk,1.36,4.6,6.0,1.35,4.8,6.0
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Betfred,1.33,4.33,6.0,1.33,4.5,6.0
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,7BetUK,1.38,4.33,6.0,1.31,4.75,7.0
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Paddy Power,1.36,4.5,6.0,1.36,4.5,6.0
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Parimatch.uk,1.3,4.0,5.5,1.3,4.0,5.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,10bet,1.3,4.6,8.5,1.3,4.8,7.8
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Skybet,1.36,4.5,6.0,1.36,4.5,6.0
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,BetVictor,1.3,4.0,5.5,1.3,4.0,5.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Midnite,1.36,4.75,6.5,1.33,4.8,7.5
+THA_20261226T1200_port-fc_vs_uthai-thani,pjSwzl3S,Betfair,1.36,4.6,6.0,1.36,4.6,6.0
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Betway,1.57,4.0,4.75,1.62,3.8,4.5
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Parimatch.uk,1.57,2.8,4.8,1.53,3.4,4.0
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,10bet,1.65,3.7,4.5,1.62,3.7,4.75
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Skybet,1.57,3.8,4.5,1.6,3.75,4.33
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,7BetUK,1.62,3.6,4.5,1.58,3.75,4.5
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,BetVictor,1.57,2.8,4.8,1.53,3.4,4.0
 THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Midnite,1.62,3.75,4.6,1.6,3.8,4.8
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Talksportbet,1.53,3.3,4.1,1.53,3.4,4.0
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,BetVictor,1.53,3.3,4.1,1.53,3.4,4.0
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Betway,1.62,3.8,4.5,1.62,3.8,4.5
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Betano.co.uk,1.53,3.3,4.1,1.53,3.4,4.0
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Parimatch.uk,1.53,3.3,4.1,1.53,3.4,4.0
-THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,SpreadEX,1.65,3.8,4.6,1.57,3.8,4.6
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Midnite,1.62,3.8,4.5,1.57,4.0,4.6
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,7BetUK,1.62,3.75,4.25,1.68,3.67,4.0
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,SpreadEX,1.67,3.9,4.4,1.67,3.75,4.0
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Talksportbet,1.55,3.4,3.8,1.5,3.5,4.2
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,William Hill,1.67,3.5,4.0,1.67,3.5,4.0
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Parimatch.uk,1.55,3.4,3.8,1.5,3.5,4.2
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,10bet,1.62,3.8,4.6,1.62,3.8,4.6
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Unibetuk,1.67,3.75,4.5,1.54,4.0,4.75
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Betano.co.uk,1.55,3.4,3.8,1.5,3.5,4.2
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Betway,1.67,3.8,4.2,1.62,4.0,4.33
-THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,BetVictor,1.55,3.4,3.8,1.5,3.5,4.2
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Paddy Power,1.57,3.8,4.75,1.6,3.8,4.5
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Betfair,1.57,3.9,4.6,1.6,3.9,4.5
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Betano.co.uk,1.57,2.8,4.8,1.53,3.4,4.0
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,William Hill,1.62,3.5,4.5,1.62,3.5,4.5
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Unibetuk,1.62,3.9,4.75,1.6,3.75,4.75
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Talksportbet,1.57,2.8,4.8,1.53,3.4,4.0
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,SpreadEX,1.6,4.0,5.0,1.57,3.8,4.6
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Ladbrokes,1.6,3.75,4.5,1.6,3.8,4.33
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,BetUK,1.6,3.75,4.6,1.6,3.8,4.5
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,BetMGM.uk,1.58,3.8,4.5,1.58,3.8,4.4
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Betfred,1.57,3.5,4.33,1.57,3.6,4.2
+THA_20261226T1130_prachuap_vs_ayutthaya-united,tMD9URQk,Coral,1.6,3.75,4.5,1.6,3.8,4.33
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,William Hill,1.67,3.4,4.2,1.67,3.5,4.0
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,10bet,1.65,3.65,4.6,1.62,3.8,4.6
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Unibetuk,1.7,3.75,4.35,1.54,4.0,4.75
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Midnite,1.67,3.8,4.33,1.57,4.0,4.6
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,7BetUK,1.69,3.6,4.0,1.68,3.67,4.0
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Betway,1.67,3.8,4.33,1.62,4.0,4.33
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Coral,1.61,3.6,4.5,1.67,3.7,4.0
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Ladbrokes,1.61,3.6,4.5,1.67,3.7,4.0
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Talksportbet,1.55,3.3,4.0,1.5,3.5,4.2
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,SpreadEX,1.67,3.9,4.6,1.67,3.75,4.0
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Betano.co.uk,1.55,3.3,4.0,1.5,3.5,4.2
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,BetVictor,1.55,3.3,4.0,1.5,3.5,4.2
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Paddy Power,1.65,3.75,4.33,1.67,3.75,4.2
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Betfair,1.65,3.75,4.33,1.67,3.75,4.2
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Skybet,1.67,3.6,4.2,1.67,3.6,4.0
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Parimatch.uk,1.55,3.3,4.0,1.5,3.5,4.2
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,BetMGM.uk,1.67,3.65,4.1,1.64,3.7,4.1
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,BetUK,1.67,3.6,4.2,1.67,3.7,4.2
+THA_20261226T1100_buriram-united-f-c_vs_bangkok-utd,lnHHS5e2,Betfred,1.62,3.6,4.0,1.6,3.6,4.0

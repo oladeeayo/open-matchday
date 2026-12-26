@@ -1,4 +1,9 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-20,2026-12-26,16:00,Hamilton,Airdrieonians,SCO_20261226T1500_hamilton_vs_airdrieonians,8KDXCEVA,2026-12-26T15:00:00Z,18,1.95,3.5,3.8,1.8,1.95,bet365,2026-12-24T14:23:51Z
-20,2026-12-26,16:00,East Kilbride,Queen of South,SCO_20261226T1500_east-kilbride_vs_queen-of-the-south,z7FPEz1b,2026-12-26T15:00:00Z,18,1.29,6.0,8.5,1.6,1.3,bet365,2026-12-24T14:23:51Z
-20,2026-12-26,16:00,Cove Rangers,Peterhead,SCO_20261226T1500_cove-rangers_vs_peterhead,StCHGdWo,2026-12-26T15:00:00Z,18,2.05,3.7,3.25,1.73,1.8,bet365,2026-12-24T14:23:51Z
+21,2027-01-02,16:00,Queen of South,Alloa,SCO_20270102T1500_queen-of-the-south_vs_alloa,4lfLNVqT,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,Peterhead,Ross County,SCO_20270102T1500_peterhead_vs_ross-county,WzdDPiFG,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,Montrose,Cove Rangers,SCO_20270102T1500_montrose_vs_cove-rangers,Qwg5RDp4,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,East Fife,Hamilton,SCO_20270102T1500_east-fife_vs_hamilton,IDkcTZFi,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+21,2027-01-02,16:00,Airdrieonians,East Kilbride,SCO_20270102T1500_airdrieonians_vs_east-kilbride,QJ2B5WNp,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+20,2026-12-26,16:00,Hamilton,Airdrieonians,SCO_20261226T1500_hamilton_vs_airdrieonians,8KDXCEVA,2026-12-26T15:00:00Z,19,2.05,3.4,3.7,1.8,1.95,bet365,2026-12-26T07:30:57Z
+20,2026-12-26,16:00,East Kilbride,Queen of South,SCO_20261226T1500_east-kilbride_vs_queen-of-the-south,z7FPEz1b,2026-12-26T15:00:00Z,19,1.3,6.0,8.5,1.57,1.3,bet365,2026-12-26T07:30:57Z
+20,2026-12-26,16:00,Cove Rangers,Peterhead,SCO_20261226T1500_cove-rangers_vs_peterhead,StCHGdWo,2026-12-26T15:00:00Z,19,2.05,3.6,3.25,1.73,1.85,bet365,2026-12-26T07:30:57Z

@@ -1,24 +1,38 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-BHR_20261227T1600_al-muharraq_vs_al-hidd,0hRDGAfe,7BetUK,1.33,4.5,6.67,1.58,3.6,4.75
-BHR_20261227T1600_al-muharraq_vs_al-hidd,0hRDGAfe,William Hill,1.36,4.33,6.5,1.36,4.33,6.5
-BHR_20261227T1600_al-khalidiyah_vs_sitra,6kULElP7,William Hill,1.3,4.6,8.0,1.3,4.6,8.0
-BHR_20261227T1600_al-khalidiyah_vs_sitra,6kULElP7,7BetUK,1.27,5.0,7.5,1.27,4.75,8.0
-BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,10bet,3.8,3.25,1.9,3.8,3.25,1.9
-BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,7BetUK,4.0,3.25,1.78,4.0,3.4,1.73
-BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Midnite,4.0,3.4,1.8,3.9,3.4,1.83
-BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,William Hill,4.2,3.2,1.75,4.2,3.2,1.75
-BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Betway,3.8,3.4,1.8,3.8,3.4,1.85
-BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,7BetUK,5.0,4.0,1.5,4.75,3.75,1.56
-BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Betway,5.25,4.2,1.5,7.0,4.33,1.38
-BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Midnite,5.25,4.0,1.5,7.5,4.33,1.36
-BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,William Hill,5.5,3.75,1.5,5.5,3.75,1.5
-BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,10bet,5.4,3.95,1.5,5.4,4.0,1.5
-BHR_20261225T1500_manama-club_vs_al-najma,lWYRPEX8,7BetUK,2.5,3.33,2.38,2.75,3.4,2.17
-BHR_20261225T1500_manama-club_vs_al-najma,lWYRPEX8,Betway,2.5,3.6,2.4,2.75,3.6,2.2
-BHR_20261225T1500_manama-club_vs_al-najma,lWYRPEX8,10bet,2.45,3.45,2.45,2.8,3.5,2.2
-BHR_20261225T1500_manama-club_vs_al-najma,lWYRPEX8,Midnite,2.45,3.5,2.45,2.8,3.5,2.2
-BHR_20261225T1500_al-ittifaq_vs_aali-club,rZot2Bu2,William Hill,1.75,3.25,4.33,1.75,3.25,4.33
-BHR_20261225T1500_al-ittifaq_vs_aali-club,rZot2Bu2,7BetUK,1.7,3.4,4.2,1.71,3.33,4.2
-BHR_20261225T1500_al-ittifaq_vs_aali-club,rZot2Bu2,Betway,1.7,3.6,4.33,1.73,3.6,4.0
-BHR_20261225T1500_al-ittifaq_vs_aali-club,rZot2Bu2,Midnite,1.7,3.5,4.5,1.73,3.5,4.2
-BHR_20261225T1500_al-ittifaq_vs_aali-club,rZot2Bu2,10bet,1.7,3.5,4.4,1.73,3.4,4.33
+BHR_20261227T1600_al-muharraq_vs_al-hidd,0hRDGAfe,William Hill,1.44,4.0,5.5,1.36,4.33,6.5
+BHR_20261227T1600_al-muharraq_vs_al-hidd,0hRDGAfe,7BetUK,1.38,4.33,6.0,1.58,3.6,4.75
+BHR_20261227T1600_al-muharraq_vs_al-hidd,0hRDGAfe,Betway,1.44,4.5,5.75,1.36,4.75,6.5
+BHR_20261227T1600_al-muharraq_vs_al-hidd,0hRDGAfe,Midnite,1.44,4.2,6.0,1.36,4.5,7.0
+BHR_20261227T1600_al-muharraq_vs_al-hidd,0hRDGAfe,10bet,1.48,4.1,5.6,1.48,4.1,5.6
+BHR_20261227T1600_al-khalidiyah_vs_sitra,6kULElP7,10bet,1.4,4.5,6.4,1.4,4.2,7.0
+BHR_20261227T1600_al-khalidiyah_vs_sitra,6kULElP7,7BetUK,1.35,4.5,6.33,1.27,4.75,8.0
+BHR_20261227T1600_al-khalidiyah_vs_sitra,6kULElP7,Betway,1.38,4.75,6.0,1.3,5.25,7.5
+BHR_20261227T1600_al-khalidiyah_vs_sitra,6kULElP7,Midnite,1.36,4.6,7.0,1.3,5.0,7.5
+BHR_20261227T1600_al-khalidiyah_vs_sitra,6kULElP7,William Hill,1.36,4.33,6.5,1.3,4.6,8.0
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,William Hill,4.0,3.0,1.85,4.2,3.2,1.75
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Unibetuk,3.9,3.1,1.84,4.0,3.25,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Ladbrokes,4.0,3.2,1.8,4.0,3.2,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,SpreadEX,4.6,3.2,1.8,4.6,3.1,1.83
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,BetMGM.uk,3.85,3.2,1.83,4.0,3.2,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Betfred,4.0,3.1,1.73,4.0,3.0,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,BetUK,3.9,3.15,1.85,4.1,3.2,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Betway,4.33,3.25,1.8,3.8,3.4,1.85
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Coral,4.0,3.2,1.8,4.0,3.2,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Skybet,4.2,3.1,1.75,4.2,3.0,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,10bet,4.33,3.25,1.8,3.8,3.25,1.9
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,7BetUK,4.2,3.14,1.78,4.0,3.4,1.73
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Paddy Power,4.33,3.2,1.75,4.33,3.1,1.8
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Midnite,4.2,3.25,1.8,3.9,3.4,1.83
+BHR_20261226T1500_malkia_vs_east-riffa,hSN5IWPr,Betfair,4.33,3.2,1.75,4.33,3.1,1.8
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,BetUK,4.75,3.9,1.55,4.8,4.0,1.53
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Betfred,4.6,3.75,1.5,4.6,3.75,1.5
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,7BetUK,4.5,4.0,1.54,4.75,3.75,1.56
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Ladbrokes,4.6,3.8,1.57,4.8,3.9,1.53
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Unibetuk,4.75,4.0,1.54,4.75,4.0,1.52
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,SpreadEX,5.0,4.0,1.57,5.25,4.0,1.55
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,10bet,5.1,3.95,1.53,5.4,4.0,1.5
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,William Hill,5.0,3.7,1.57,5.5,3.75,1.5
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Betway,5.0,4.0,1.55,7.0,4.33,1.38
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Coral,4.6,3.8,1.57,4.8,3.9,1.53
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,Midnite,5.0,3.9,1.57,7.5,4.33,1.36
+BHR_20261226T1500_al-ahli_vs_al-riffa,ddxzOh2L,BetMGM.uk,4.6,3.95,1.53,4.7,4.1,1.52

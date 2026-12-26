@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-24T14:23:37Z",
+  "generated_utc": "2026-12-26T07:30:44Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -1610,12 +1610,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 12,
-      "results": 104,
-      "fixtures": 73,
+      "flashscore_stats": 14,
+      "results": 107,
+      "fixtures": 70,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-23"
+      "latest": "2026-12-24"
     },
     {
       "league": "Botola Pro",
@@ -1628,11 +1628,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 5,
-      "results": 79,
-      "fixtures": 13,
+      "results": 81,
+      "fixtures": 11,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-23"
+      "latest": "2026-12-25"
     },
     {
       "league": "K League 1",
@@ -2274,11 +2274,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 5,
-      "results": 110,
-      "fixtures": 117,
+      "results": 109,
+      "fixtures": 116,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2026-12-25"
     },
     {
       "league": "Liga 1",
@@ -2307,12 +2307,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 2,
-      "results": 74,
-      "fixtures": 44,
+      "flashscore_stats": 4,
+      "results": 78,
+      "fixtures": 41,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-23"
+      "latest": "2026-12-25"
     },
     {
       "league": "Iraq Stars League",
@@ -2324,12 +2324,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 0,
-      "results": 107,
-      "fixtures": 119,
+      "flashscore_stats": 5,
+      "results": 105,
+      "fixtures": 113,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-13"
+      "latest": "2026-12-25"
     },
     {
       "league": "Jordan Premier League",
@@ -2342,11 +2342,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 1,
-      "results": 58,
-      "fixtures": 7,
+      "results": 59,
+      "fixtures": 6,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-24"
+      "latest": "2026-12-25"
     },
     {
       "league": "Kuwait Premier League",
@@ -2375,12 +2375,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 0,
-      "results": 60,
-      "fixtures": 6,
+      "flashscore_stats": 1,
+      "results": 62,
+      "fixtures": 4,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-13"
+      "latest": "2026-12-25"
     },
     {
       "league": "Ligi Kuu Bara",
@@ -2394,10 +2394,10 @@
       "corners": 0,
       "flashscore_stats": 1,
       "results": 104,
-      "fixtures": 115,
+      "fixtures": 113,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-14"
+      "latest": "2026-12-25"
     },
     {
       "league": "WWin Liga BiH",
@@ -2443,9 +2443,9 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 9,
-      "results": 92,
-      "fixtures": 4,
+      "flashscore_stats": 12,
+      "results": 96,
+      "fixtures": 0,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-24"
@@ -2477,12 +2477,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 5,
-      "results": 88,
-      "fixtures": 2,
+      "flashscore_stats": 6,
+      "results": 90,
+      "fixtures": 45,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-23"
+      "latest": "2026-12-24"
     },
     {
       "league": "Serie C Group C",
@@ -2546,11 +2546,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 3,
-      "results": 98,
+      "results": 99,
       "fixtures": 109,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-22"
+      "latest": "2026-12-25"
     }
   ]
 }

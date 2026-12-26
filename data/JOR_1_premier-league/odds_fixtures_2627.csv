@@ -1,8 +1,7 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-13,2026-12-31,13:00,Doqarah,Al Ramtha,JOR_20261231T1200_doqarah_vs_al-ramtha,UiZvWQs3,2026-12-31T12:00:00Z,0,,,,,,,2026-12-24T14:23:51Z
-13,2026-12-30,17:00,Al Faisaly Amman,Al Salt,JOR_20261230T1600_al-faisaly-amman_vs_al-salt,xbng8Nkd,2026-12-30T16:00:00Z,0,,,,,,,2026-12-24T14:23:51Z
-13,2026-12-30,14:00,Al Buqaa,Shabab Al Ordon,JOR_20261230T1300_al-buqaa_vs_shabab-al-ordon,0IhFF5cM,2026-12-30T13:00:00Z,0,,,,,,,2026-12-24T14:23:51Z
-13,2026-12-29,17:00,Al Wehdat,Al Jazeera Amman,JOR_20261229T1600_al-wehdat_vs_al-jazeera-amman,W0qoAqLq,2026-12-29T16:00:00Z,0,,,,,,,2026-12-24T14:23:51Z
-13,2026-12-29,14:00,Al Arabi Irbid,Al Hussein,JOR_20261229T1300_al-arabi-irbid-jordan_vs_al-hussein,xIxmU4CF,2026-12-29T13:00:00Z,0,,,,,,,2026-12-24T14:23:51Z
-12,2026-12-26,16:00,Al Faisaly Amman,Al Buqaa,JOR_20261226T1500_al-faisaly-amman_vs_al-buqaa,S4f7HRS9,2026-12-26T15:00:00Z,5,1.35,4.6,8.0,2.05,1.7,Betway,2026-12-24T14:23:51Z
-12,2026-12-25,15:00,Al Ramtha,Al Wehdat,JOR_20261225T1400_al-ramtha_vs_al-wehdat,KviaJmbc,2026-12-25T14:00:00Z,16,3.5,3.1,2.2,2.15,2.55,Parimatch.uk,2026-12-24T14:23:51Z
+13,2026-12-31,13:00,Doqarah,Al Ramtha,JOR_20261231T1200_doqarah_vs_al-ramtha,UiZvWQs3,2026-12-31T12:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+13,2026-12-30,17:00,Al Faisaly Amman,Al Salt,JOR_20261230T1600_al-faisaly-amman_vs_al-salt,xbng8Nkd,2026-12-30T16:00:00Z,1,1.67,3.4,4.6,2.0,2.1,Betfred,2026-12-26T07:30:57Z
+13,2026-12-30,14:00,Al Buqaa,Shabab Al Ordon,JOR_20261230T1300_al-buqaa_vs_shabab-al-ordon,0IhFF5cM,2026-12-30T13:00:00Z,1,2.5,3.0,2.63,1.8,2.1,Betfred,2026-12-26T07:30:57Z
+13,2026-12-29,17:00,Al Wehdat,Al Jazeera Amman,JOR_20261229T1600_al-wehdat_vs_al-jazeera-amman,W0qoAqLq,2026-12-29T16:00:00Z,2,1.75,3.25,4.5,2.1,2.2,Betfred,2026-12-26T07:30:57Z
+13,2026-12-29,14:00,Al Arabi Irbid,Al Hussein,JOR_20261229T1300_al-arabi-irbid-jordan_vs_al-hussein,xIxmU4CF,2026-12-29T13:00:00Z,2,6.5,4.25,1.42,1.91,1.73,Betfred,2026-12-26T07:30:57Z
+12,2026-12-26,16:00,Al Faisaly Amman,Al Buqaa,JOR_20261226T1500_al-faisaly-amman_vs_al-buqaa,S4f7HRS9,2026-12-26T15:00:00Z,19,1.43,4.4,7.5,1.95,1.73,Unibetuk,2026-12-26T07:30:57Z

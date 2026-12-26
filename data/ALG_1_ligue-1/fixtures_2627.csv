@@ -1,41 +1,41 @@
 gw,date,time,home,away
-11,2026-12-25,18:00,USM Alger,MC Alger
 6,2026-12-26,18:00,CR Belouizdad,Olympique Akbou
 12,2026-12-29,17:45,Temouchent,USM Alger
 12,2026-12-29,20:00,MC Alger,Saoura
 11,2026-12-30,20:00,CR Belouizdad,Constantine
-14,2027-01-02,17:00,ASO Chlef,Saoura
-14,2027-01-02,17:00,Biskra,Olympique Akbou
-14,2027-01-02,17:00,ES Setif,USM Alger
-14,2027-01-02,17:00,Kabylie,Constantine
-14,2027-01-02,17:00,Khenchela,El Biar
-14,2027-01-02,17:00,MC Alger,CR Belouizdad
-14,2027-01-02,17:00,Rouisset,Oran
-14,2027-01-02,17:00,Temouchent,Ben Aknoun
-16,2027-01-30,17:00,Ben Aknoun,ES Setif
-16,2027-01-30,17:00,CR Belouizdad,ASO Chlef
-16,2027-01-30,17:00,Constantine,Temouchent
-16,2027-01-30,17:00,Olympique Akbou,El Biar
-16,2027-01-30,17:00,Oran,MC Alger
-16,2027-01-30,17:00,Rouisset,Kabylie
-16,2027-01-30,17:00,Saoura,Biskra
-16,2027-01-30,17:00,USM Alger,Khenchela
-17,2027-02-06,17:00,ASO Chlef,Constantine
-17,2027-02-06,17:00,Biskra,Ben Aknoun
-17,2027-02-06,17:00,ES Setif,CR Belouizdad
-17,2027-02-06,17:00,El Biar,USM Alger
-17,2027-02-06,17:00,Khenchela,Saoura
-17,2027-02-06,17:00,MC Alger,Kabylie
-17,2027-02-06,17:00,Olympique Akbou,Rouisset
-17,2027-02-06,17:00,Temouchent,Oran
-18,2027-02-13,17:00,Ben Aknoun,Khenchela
-18,2027-02-13,17:00,CR Belouizdad,Biskra
-18,2027-02-13,17:00,Constantine,ES Setif
-18,2027-02-13,17:00,Kabylie,Temouchent
-18,2027-02-13,17:00,Oran,ASO Chlef
-18,2027-02-13,17:00,Rouisset,MC Alger
-18,2027-02-13,17:00,Saoura,El Biar
-18,2027-02-13,17:00,USM Alger,Olympique Akbou
+14,2027-01-02,14:00,Biskra,Olympique Akbou
+14,2027-01-02,14:00,Rouisset,Oran
+14,2027-01-03,14:00,Khenchela,El Biar
+14,2027-01-03,17:00,ASO Chlef,Saoura
+14,2027-01-03,17:00,Temouchent,Ben Aknoun
+14,2027-01-03,20:00,MC Alger,CR Belouizdad
+14,2027-01-04,17:45,ES Setif,USM Alger
+14,2027-01-04,19:00,Kabylie,Constantine
+15,2027-01-09,13:00,El Biar,Rouisset
+15,2027-01-09,13:00,Olympique Akbou,Khenchela
+15,2027-01-10,15:00,Ben Aknoun,ASO Chlef
+15,2027-01-10,18:00,Saoura,ES Setif
+15,2027-01-10,20:00,Oran,Kabylie
+12,2027-01-22,17:00,Oran,CR Belouizdad
+15,2027-01-28,17:45,Constantine,MC Alger
+15,2027-01-28,20:00,USM Alger,Biskra
+15,2027-01-31,20:00,CR Belouizdad,Temouchent
+16,2027-02-11,17:00,Ben Aknoun,ES Setif
+16,2027-02-11,17:00,CR Belouizdad,ASO Chlef
+16,2027-02-11,17:00,Constantine,Temouchent
+16,2027-02-11,17:00,Olympique Akbou,El Biar
+16,2027-02-11,17:00,Oran,MC Alger
+16,2027-02-11,17:00,Rouisset,Kabylie
+16,2027-02-11,17:00,Saoura,Biskra
+16,2027-02-11,17:00,USM Alger,Khenchela
+17,2027-02-18,17:00,ASO Chlef,Constantine
+17,2027-02-18,17:00,Biskra,Ben Aknoun
+17,2027-02-18,17:00,ES Setif,CR Belouizdad
+17,2027-02-18,17:00,El Biar,USM Alger
+17,2027-02-18,17:00,Khenchela,Saoura
+17,2027-02-18,17:00,MC Alger,Kabylie
+17,2027-02-18,17:00,Olympique Akbou,Rouisset
+17,2027-02-18,17:00,Temouchent,Oran
 19,2027-02-20,17:00,ASO Chlef,Kabylie
 19,2027-02-20,17:00,Biskra,Constantine
 19,2027-02-20,17:00,ES Setif,Oran
@@ -44,6 +44,14 @@ gw,date,time,home,away
 19,2027-02-20,17:00,Olympique Akbou,Saoura
 19,2027-02-20,17:00,Temouchent,MC Alger
 19,2027-02-20,17:00,USM Alger,Rouisset
+18,2027-02-25,17:00,Ben Aknoun,Khenchela
+18,2027-02-25,17:00,CR Belouizdad,Biskra
+18,2027-02-25,17:00,Constantine,ES Setif
+18,2027-02-25,17:00,Kabylie,Temouchent
+18,2027-02-25,17:00,Oran,ASO Chlef
+18,2027-02-25,17:00,Rouisset,MC Alger
+18,2027-02-25,17:00,Saoura,El Biar
+18,2027-02-25,17:00,USM Alger,Olympique Akbou
 20,2027-03-13,17:00,Ben Aknoun,Olympique Akbou
 20,2027-03-13,17:00,CR Belouizdad,El Biar
 20,2027-03-13,17:00,Constantine,Khenchela
@@ -100,11 +108,3 @@ gw,date,time,home,away
 26,2027-04-24,16:00,Oran,Ben Aknoun
 26,2027-04-24,16:00,Rouisset,Biskra
 26,2027-04-24,16:00,Temouchent,Olympique Akbou
-27,2027-04-30,16:00,Ben Aknoun,Kabylie
-27,2027-04-30,16:00,CR Belouizdad,Oran
-27,2027-04-30,16:00,Constantine,Rouisset
-27,2027-04-30,16:00,El Biar,ES Setif
-27,2027-04-30,16:00,Khenchela,Biskra
-27,2027-04-30,16:00,Olympique Akbou,ASO Chlef
-27,2027-04-30,16:00,Saoura,MC Alger
-27,2027-04-30,16:00,USM Alger,Temouchent

@@ -1,25 +1,37 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-22,2026-12-29,21:00,Reading,Peterborough United,ENG_20261229T2000_reading_vs_peterborough,A388owjJ,2026-12-29T20:00:00Z,2,1.6,4.33,4.7,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Wycombe Wanderers,Stevenage,ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,2026-12-29T19:45:00Z,2,1.85,3.6,3.95,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Wigan Athletic,Notts County,ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,2026-12-29T19:45:00Z,2,2.35,3.3,2.95,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Stockport County,Huddersfield Town,ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,2026-12-29T19:45:00Z,2,2.1,3.65,3.15,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Sheffield Wednesday,Mansfield Town,ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,2026-12-29T19:45:00Z,2,1.92,3.8,3.5,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Plymouth Argyle,MK Dons,ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,2026-12-29T19:45:00Z,2,2.15,3.7,3.0,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Leyton Orient,Leicester City,ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,2026-12-29T19:45:00Z,2,3.8,3.85,1.83,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Cambridge United,Doncaster Rovers,ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,2026-12-29T19:45:00Z,2,2.05,3.5,3.35,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Bromley,Oxford United,ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,2026-12-29T19:45:00Z,2,4.1,3.9,1.77,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Blackpool,Bradford City,ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,2026-12-29T19:45:00Z,2,3.5,3.55,2.0,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,Barnsley,Burton Albion,ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,2026-12-29T19:45:00Z,2,1.77,3.95,3.9,,,,2026-12-24T14:23:51Z
-22,2026-12-29,20:45,AFC Wimbledon,Luton Town,ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,2026-12-29T19:45:00Z,2,5.6,4.4,1.5,,,,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Stevenage,Reading,ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,2026-12-26T15:00:00Z,20,3.5,3.6,2.1,1.73,1.87,Betfair,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Peterborough United,Wycombe Wanderers,ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,2026-12-26T15:00:00Z,20,2.75,3.8,2.45,1.5,1.58,Unibetuk,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Oxford United,Plymouth Argyle,ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,2026-12-26T15:00:00Z,20,1.95,3.8,4.0,1.62,1.67,SpreadEX,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Notts County,Cambridge United,ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,2026-12-26T15:00:00Z,20,1.95,3.6,4.2,1.95,2.15,Unibetuk,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,MK Dons,Leyton Orient,ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,2026-12-26T15:00:00Z,20,1.9,3.85,4.2,1.67,1.73,Unibetuk,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Mansfield Town,Barnsley,ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,2026-12-26T15:00:00Z,20,2.02,3.9,3.5,1.5,1.58,Unibetuk,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Luton Town,Bromley,ENG_20261226T1500_luton_vs_bromley,2LsNImGF,2026-12-26T15:00:00Z,20,1.25,6.8,12.0,1.87,1.4,BetUK,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Leicester City,AFC Wimbledon,ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,2026-12-26T15:00:00Z,20,1.3,6.0,12.0,1.8,1.45,10bet,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Huddersfield Town,Blackpool,ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,2026-12-26T15:00:00Z,20,1.38,5.4,8.2,1.8,1.53,bet365,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Doncaster Rovers,Wigan Athletic,ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,2026-12-26T15:00:00Z,20,2.15,3.5,3.4,1.67,1.8,10bet,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Burton Albion,Sheffield Wednesday,ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,2026-12-26T15:00:00Z,20,3.55,3.7,2.05,1.62,1.73,Midnite,2026-12-24T14:23:51Z
-21,2026-12-26,16:00,Bradford City,Stockport County,ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,2026-12-26T15:00:00Z,20,3.25,3.5,2.25,1.7,1.87,Betfair,2026-12-24T14:23:51Z
+23,2027-01-02,16:00,Stockport County,Burton Albion,ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+23,2027-01-02,16:00,Plymouth Argyle,Luton Town,ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+23,2027-01-02,16:00,Cambridge United,Mansfield Town,ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,2027-01-02T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Wycombe Wanderers,Leicester City,ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,2027-01-01T15:00:00Z,2,2.75,3.7,2.3,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Wigan Athletic,Bradford City,ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,2027-01-01T15:00:00Z,2,3.1,3.35,2.25,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Sheffield Wednesday,Huddersfield Town,ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,2027-01-01T15:00:00Z,2,3.15,3.65,2.08,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Reading,MK Dons,ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,2027-01-01T15:00:00Z,2,1.88,3.75,3.65,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Leyton Orient,Oxford United,ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,2027-01-01T15:00:00Z,2,2.8,3.5,2.35,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Bromley,Stevenage,ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,2027-01-01T15:00:00Z,2,3.2,3.25,2.2,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Blackpool,Doncaster Rovers,ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,2027-01-01T15:00:00Z,2,2.45,3.6,2.6,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,Barnsley,Notts County,ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,2027-01-01T15:00:00Z,2,2.3,3.6,2.8,,,,2026-12-26T07:30:57Z
+23,2027-01-01,16:00,AFC Wimbledon,Peterborough United,ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,2027-01-01T15:00:00Z,2,3.0,3.6,2.2,,,,2026-12-26T07:30:57Z
+22,2026-12-29,21:00,Reading,Peterborough United,ENG_20261229T2000_reading_vs_peterborough,A388owjJ,2026-12-29T20:00:00Z,2,1.6,4.33,4.7,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Wycombe Wanderers,Stevenage,ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,2026-12-29T19:45:00Z,2,1.85,3.6,3.95,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Wigan Athletic,Notts County,ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,2026-12-29T19:45:00Z,2,2.35,3.3,2.95,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Stockport County,Huddersfield Town,ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,2026-12-29T19:45:00Z,2,2.1,3.65,3.15,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Sheffield Wednesday,Mansfield Town,ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,2026-12-29T19:45:00Z,2,1.92,3.8,3.5,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Plymouth Argyle,MK Dons,ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,2026-12-29T19:45:00Z,2,2.15,3.7,3.0,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Leyton Orient,Leicester City,ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,2026-12-29T19:45:00Z,2,3.8,3.85,1.83,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Cambridge United,Doncaster Rovers,ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,2026-12-29T19:45:00Z,2,2.05,3.5,3.35,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Bromley,Oxford United,ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,2026-12-29T19:45:00Z,2,4.1,3.9,1.77,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Blackpool,Bradford City,ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,2026-12-29T19:45:00Z,2,3.5,3.55,2.0,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,Barnsley,Burton Albion,ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,2026-12-29T19:45:00Z,2,1.77,3.95,3.9,,,,2026-12-26T07:30:57Z
+22,2026-12-29,20:45,AFC Wimbledon,Luton Town,ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,2026-12-29T19:45:00Z,2,5.6,4.4,1.5,,,,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Stevenage,Reading,ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,2026-12-26T15:00:00Z,20,3.5,3.75,2.12,1.75,1.9,bet365,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Peterborough United,Wycombe Wanderers,ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,2026-12-26T15:00:00Z,20,2.7,3.8,2.45,1.5,1.6,bet365,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Oxford United,Plymouth Argyle,ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,2026-12-26T15:00:00Z,20,1.8,4.0,4.4,1.62,1.58,Unibetuk,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Notts County,Cambridge United,ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,2026-12-26T15:00:00Z,20,1.95,3.5,4.2,1.95,2.15,Unibetuk,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,MK Dons,Leyton Orient,ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,2026-12-26T15:00:00Z,20,1.7,4.2,4.8,1.67,1.65,10bet,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Mansfield Town,Barnsley,ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,2026-12-26T15:00:00Z,20,2.05,4.0,3.45,1.45,1.52,Unibetuk,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Luton Town,Bromley,ENG_20261226T1500_luton_vs_bromley,2LsNImGF,2026-12-26T15:00:00Z,20,1.25,7.0,11.0,1.9,1.44,bet365,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Leicester City,AFC Wimbledon,ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,2026-12-26T15:00:00Z,20,1.3,6.5,10.5,1.8,1.44,bet365,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Huddersfield Town,Blackpool,ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,2026-12-26T15:00:00Z,20,1.31,6.0,10.0,2.0,1.6,bet365,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Doncaster Rovers,Wigan Athletic,ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,2026-12-26T15:00:00Z,20,2.25,3.6,3.3,1.67,1.8,Midnite,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Burton Albion,Sheffield Wednesday,ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,2026-12-26T15:00:00Z,20,3.55,3.75,2.08,1.62,1.75,bet365,2026-12-26T07:30:57Z
+21,2026-12-26,16:00,Bradford City,Stockport County,ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,2026-12-26T15:00:00Z,20,3.25,3.6,2.25,1.73,1.91,William Hill,2026-12-26T07:30:57Z
