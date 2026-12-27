@@ -1,283 +1,406 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,BetUK,2.75,3.7,2.3,2.75,3.7,2.3
-ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,BetMGM.uk,2.75,3.65,2.25,2.75,3.65,2.25
-ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,BetMGM.uk,3.05,3.35,2.2,3.05,3.35,2.2
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,Midnite,1.22,5.75,10.0,1.22,5.75,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,Betfred,1.22,6.0,10.0,1.22,6.0,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,7BetUK,1.23,5.67,10.0,1.23,5.67,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,Talksportbet,1.22,5.75,10.0,1.22,5.75,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,William Hill,1.25,5.5,10.0,1.25,5.5,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,10bet,1.22,5.7,13.5,1.22,5.7,13.5
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,Parimatch.uk,1.22,5.75,10.0,1.22,5.75,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,Unibetuk,1.23,5.75,10.0,1.23,5.75,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,Betano.co.uk,1.22,5.75,10.0,1.22,5.75,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,BetVictor,1.22,5.75,10.0,1.22,5.75,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,BetUK,1.24,6.0,10.0,1.23,6.5,10.0
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,BetMGM.uk,1.23,6.0,10.0,1.22,6.25,9.5
+ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,bet365,1.25,5.5,9.0,1.25,5.5,9.0
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Unibetuk,3.1,3.5,2.15,3.1,3.5,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,BetUK,3.1,3.55,2.15,2.95,3.75,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,BetMGM.uk,3.05,3.55,2.15,2.95,3.7,2.12
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,bet365,3.0,3.4,2.15,3.0,3.4,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Midnite,3.0,3.5,2.15,3.0,3.6,2.1
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,7BetUK,3.0,3.5,2.13,3.0,3.5,2.13
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,William Hill,3.0,3.4,2.2,3.0,3.4,2.2
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,10bet,3.05,3.55,2.18,3.0,3.6,2.16
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Betano.co.uk,2.9,3.5,2.15,2.9,3.5,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Talksportbet,2.9,3.5,2.15,2.9,3.5,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Betfred,3.0,3.5,2.15,3.0,3.6,2.1
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Parimatch.uk,2.9,3.5,2.15,2.9,3.5,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Skybet,2.88,3.4,2.1,2.88,3.4,2.1
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Paddy Power,3.0,3.6,2.15,3.0,3.6,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,Betfair,3.0,3.6,2.15,3.0,3.6,2.15
+ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,BetVictor,2.9,3.5,2.15,2.9,3.5,2.15
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Unibetuk,2.25,3.25,3.1,2.25,3.25,3.1
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,10bet,2.28,3.3,3.05,2.28,3.3,3.05
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,William Hill,2.3,3.1,3.0,2.3,3.1,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,7BetUK,2.25,3.2,3.0,2.25,3.2,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Midnite,2.25,3.25,3.0,2.25,3.25,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,BetMGM.uk,2.25,3.3,3.05,2.2,3.45,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,bet365,2.25,3.2,3.0,2.25,3.2,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,BetUK,2.25,3.3,3.1,2.2,3.45,3.05
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Betano.co.uk,2.2,3.25,3.0,2.2,3.25,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Talksportbet,2.2,3.25,3.0,2.2,3.25,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Betfred,2.25,3.25,3.0,2.25,3.25,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Skybet,2.2,3.1,2.88,2.2,3.1,2.88
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Parimatch.uk,2.2,3.25,3.0,2.2,3.25,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Paddy Power,2.25,3.3,3.0,2.25,3.3,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,Betfair,2.25,3.3,3.0,2.25,3.3,3.0
+ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,BetVictor,2.2,3.25,3.0,2.2,3.25,3.0
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Talksportbet,2.9,3.6,2.1,2.9,3.6,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Unibetuk,3.1,3.5,2.1,3.1,3.5,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Betano.co.uk,2.9,3.6,2.1,2.9,3.6,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,William Hill,3.1,3.4,2.1,3.1,3.4,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,BetMGM.uk,3.1,3.55,2.1,2.75,3.65,2.25
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Betfred,3.0,3.5,2.15,3.0,3.5,2.15
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,BetUK,3.15,3.6,2.12,2.75,3.7,2.3
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,bet365,3.1,3.4,2.1,3.1,3.4,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,7BetUK,3.14,3.4,2.1,3.14,3.5,2.05
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Paddy Power,3.1,3.6,2.1,3.1,3.6,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,10bet,3.05,3.55,2.18,3.05,3.55,2.18
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Skybet,3.0,3.4,2.05,3.0,3.4,2.05
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Parimatch.uk,2.9,3.6,2.1,2.9,3.6,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Midnite,3.0,3.5,2.15,3.0,3.5,2.15
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,BetVictor,2.9,3.6,2.1,2.9,3.6,2.1
+ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,Betfair,3.1,3.6,2.1,3.1,3.6,2.1
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,William Hill,3.1,3.2,2.25,3.1,3.2,2.25
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Unibetuk,3.1,3.25,2.2,3.1,3.25,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Betano.co.uk,3.0,3.25,2.2,3.0,3.25,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Talksportbet,3.0,3.25,2.2,3.0,3.25,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,BetMGM.uk,3.05,3.3,2.2,3.05,3.35,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Betfred,3.0,3.4,2.2,3.0,3.4,2.2
 ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,BetUK,3.1,3.35,2.25,3.1,3.35,2.25
-ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,BetUK,3.15,3.65,2.08,3.15,3.65,2.08
-ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,BetMGM.uk,3.15,3.6,2.05,3.15,3.6,2.05
-ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,BetMGM.uk,1.88,3.75,3.65,1.88,3.75,3.65
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,bet365,3.0,3.3,2.2,3.0,3.3,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Skybet,2.9,3.2,2.15,2.9,3.2,2.15
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,10bet,3.0,3.4,2.26,3.0,3.4,2.26
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Parimatch.uk,3.0,3.25,2.2,3.0,3.25,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,7BetUK,3.1,3.2,2.2,3.1,3.2,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Paddy Power,3.1,3.4,2.2,3.1,3.4,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Midnite,3.0,3.4,2.2,3.0,3.4,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,BetVictor,3.0,3.25,2.2,3.0,3.25,2.2
+ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,Betfair,3.1,3.4,2.2,3.1,3.4,2.2
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,BetMGM.uk,3.25,3.7,2.0,3.15,3.6,2.05
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,bet365,3.2,3.6,2.0,3.2,3.6,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Midnite,3.1,3.6,2.05,3.2,3.6,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,BetUK,3.3,3.7,2.02,3.15,3.65,2.08
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,10bet,3.2,3.7,2.05,3.2,3.7,2.05
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,William Hill,3.3,3.4,2.05,3.25,3.6,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Unibetuk,3.25,3.6,2.0,3.25,3.6,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,7BetUK,3.2,3.75,1.96,3.25,3.75,1.94
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Skybet,3.1,3.4,1.95,3.1,3.4,1.95
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Parimatch.uk,3.25,3.5,2.0,3.25,3.5,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Betfred,3.1,3.6,2.05,3.2,3.6,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Talksportbet,3.25,3.5,2.0,3.25,3.5,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Betano.co.uk,3.25,3.5,2.0,3.2,3.5,2.05
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,BetVictor,3.25,3.5,2.0,3.2,3.5,2.05
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Betfair,3.3,3.7,2.0,3.3,3.7,2.0
+ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,Paddy Power,3.3,3.7,2.0,3.3,3.7,2.0
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,10bet,1.84,3.8,3.8,1.84,3.8,3.75
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Skybet,1.8,3.5,3.5,1.8,3.5,3.5
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Parimatch.uk,1.83,3.6,3.7,1.83,3.6,3.7
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,7BetUK,1.82,3.67,3.75,1.82,3.67,3.75
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Paddy Power,1.85,3.75,3.75,1.85,3.75,3.75
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,BetVictor,1.83,3.6,3.7,1.83,3.6,3.7
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Midnite,1.85,3.6,3.75,1.83,3.75,3.6
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Betfair,1.87,3.8,3.8,1.87,3.8,3.8
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,William Hill,1.85,3.5,3.7,1.85,3.5,3.7
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Unibetuk,1.88,3.6,3.6,1.88,3.6,3.6
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Betano.co.uk,1.83,3.6,3.7,1.83,3.6,3.7
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Talksportbet,1.83,3.6,3.7,1.83,3.6,3.7
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,Betfred,1.83,3.6,3.75,1.83,3.6,3.75
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,BetMGM.uk,1.88,3.7,3.65,1.88,3.75,3.65
 ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,BetUK,1.88,3.75,3.65,1.88,3.75,3.65
-ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,BetMGM.uk,2.8,3.5,2.3,2.8,3.5,2.3
-ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,BetUK,2.8,3.5,2.35,2.8,3.5,2.35
-ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,BetUK,3.2,3.25,2.2,3.2,3.25,2.2
-ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,BetMGM.uk,3.15,3.25,2.2,3.15,3.25,2.2
-ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,BetUK,2.45,3.6,2.6,2.45,3.6,2.6
-ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,BetMGM.uk,2.4,3.6,2.55,2.4,3.6,2.55
-ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,BetMGM.uk,2.3,3.55,2.8,2.3,3.55,2.8
-ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,BetUK,2.3,3.6,2.8,2.3,3.6,2.8
-ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,BetMGM.uk,2.95,3.55,2.18,2.95,3.55,2.18
-ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,BetUK,3.0,3.6,2.2,3.0,3.6,2.2
-ENG_20261229T2000_reading_vs_peterborough,A388owjJ,BetUK,1.6,4.33,4.7,1.58,4.33,4.75
-ENG_20261229T2000_reading_vs_peterborough,A388owjJ,BetMGM.uk,1.58,4.3,4.6,1.58,4.3,4.7
-ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,BetUK,1.85,3.6,3.95,1.85,3.6,3.95
-ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,BetMGM.uk,1.85,3.55,3.9,1.85,3.55,3.9
-ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,BetMGM.uk,2.3,3.3,2.9,2.3,3.3,2.9
-ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,BetUK,2.35,3.3,2.95,2.35,3.3,2.95
-ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,BetMGM.uk,2.08,3.6,3.1,2.08,3.6,3.1
-ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,BetUK,2.1,3.65,3.15,2.1,3.65,3.15
-ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,BetMGM.uk,1.91,3.75,3.45,1.91,3.75,3.45
-ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,BetUK,1.92,3.8,3.5,1.92,3.8,3.5
-ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,BetMGM.uk,2.12,3.65,2.95,2.12,3.65,2.95
-ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,BetUK,2.15,3.7,3.0,2.15,3.7,3.0
-ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,BetUK,3.8,3.85,1.83,3.8,3.9,1.83
-ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,BetMGM.uk,3.75,3.85,1.8,3.75,3.85,1.8
-ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,BetMGM.uk,2.02,3.5,3.3,2.02,3.5,3.3
-ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,BetUK,2.05,3.5,3.35,2.05,3.5,3.35
-ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,BetMGM.uk,4.0,3.85,1.75,4.0,3.85,1.75
-ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,BetUK,4.1,3.9,1.77,4.1,3.9,1.77
-ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,BetMGM.uk,3.45,3.5,1.98,3.45,3.5,1.98
-ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,BetUK,3.5,3.55,2.0,3.5,3.55,1.98
-ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,BetUK,1.77,3.95,3.9,1.77,3.95,3.9
-ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,BetMGM.uk,1.77,3.95,3.85,1.77,3.95,3.85
-ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,BetMGM.uk,5.5,4.4,1.48,5.6,4.4,1.48
-ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,BetUK,5.6,4.4,1.5,5.6,4.4,1.5
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,William Hill,3.3,3.3,2.1,3.3,3.6,1.95
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Unibetuk,3.4,3.4,2.1,3.25,3.6,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Betano.co.uk,3.25,3.3,2.05,3.25,3.5,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,SpreadEX,3.3,3.6,2.05,3.3,3.6,1.95
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Talksportbet,3.25,3.3,2.05,3.25,3.5,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Ladbrokes,3.3,3.4,2.1,3.4,3.7,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,BetMGM.uk,3.25,3.4,2.08,3.1,3.4,2.15
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,BetUK,3.35,3.45,2.12,3.3,3.6,2.05
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Betfred,3.3,3.4,2.05,3.1,3.6,2.05
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,bet365,3.4,3.4,2.05,3.25,3.5,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Betway,3.25,3.6,2.05,3.1,3.75,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Coral,3.4,3.5,2.1,3.4,3.75,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Skybet,3.2,3.75,2.0,3.0,3.5,1.95
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,10bet,3.5,3.55,2.1,3.2,3.7,2.05
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Parimatch.uk,3.25,3.3,2.05,3.25,3.5,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,7BetUK,3.25,3.5,2.05,3.25,3.4,2.05
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Paddy Power,3.3,3.6,2.05,3.2,3.75,2.0
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Midnite,3.3,3.4,2.05,3.1,3.6,2.05
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,Betfair,3.3,3.6,2.05,3.25,3.75,2.05
-ENG_20261226T1500_stevenage_vs_reading,URVXP4Nr,BetVictor,3.25,3.3,2.05,3.25,3.5,2.0
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,BetMGM.uk,2.65,3.6,2.35,2.6,3.6,2.38
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,bet365,2.7,3.6,2.35,2.55,3.5,2.4
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,7BetUK,2.67,3.6,2.33,2.55,3.4,2.5
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Ladbrokes,2.7,3.6,2.4,2.6,3.7,2.5
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Unibetuk,2.7,3.6,2.38,2.65,3.6,2.38
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,William Hill,2.62,3.4,2.4,2.5,3.4,2.5
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,10bet,2.7,3.8,2.45,2.52,3.6,2.52
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Coral,2.7,3.6,2.4,2.6,3.7,2.5
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Midnite,2.63,3.6,2.38,2.5,3.6,2.45
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,BetUK,2.7,3.65,2.4,2.65,3.65,2.4
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Betano.co.uk,2.6,3.6,2.3,2.45,3.6,2.45
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,SpreadEX,2.7,3.6,2.4,2.63,3.6,2.38
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Talksportbet,2.6,3.6,2.3,2.45,3.6,2.45
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Betfred,2.63,3.6,2.38,2.5,3.6,2.5
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Betway,2.63,3.6,2.4,2.5,3.6,2.38
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Skybet,2.63,3.8,2.3,2.4,3.4,2.4
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Parimatch.uk,2.6,3.6,2.3,2.45,3.6,2.45
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Paddy Power,2.7,3.6,2.4,2.5,3.6,2.5
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,BetVictor,2.6,3.6,2.3,2.45,3.6,2.45
-ENG_20261226T1500_peterborough_vs_wycombe,bqu2VQaL,Betfair,2.7,3.7,2.4,2.5,3.7,2.55
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Midnite,1.75,3.8,4.0,2.0,3.5,3.4
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Ladbrokes,1.75,3.9,4.0,1.91,3.7,3.7
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,BetMGM.uk,1.77,3.85,3.95,1.85,3.65,3.75
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,BetUK,1.8,3.95,4.0,1.88,3.7,3.8
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,bet365,1.75,3.6,4.33,1.95,3.5,3.4
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Coral,1.8,4.0,4.2,1.91,3.7,3.75
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Unibetuk,1.78,3.9,4.0,1.88,3.6,3.75
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,10bet,1.77,4.0,4.4,1.97,3.65,3.45
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,William Hill,1.75,3.8,4.0,1.85,3.4,3.8
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,7BetUK,1.76,3.8,4.0,1.86,3.5,3.75
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Talksportbet,1.73,3.8,4.0,1.83,3.6,3.7
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Betano.co.uk,1.73,3.8,4.0,1.83,3.6,3.7
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,SpreadEX,1.75,3.9,4.0,1.87,3.6,3.75
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Betfred,1.73,3.75,4.0,2.0,3.5,3.3
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Betway,1.75,4.0,4.0,1.85,3.6,3.6
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Skybet,1.75,4.0,3.8,1.8,3.4,3.6
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Parimatch.uk,1.73,3.8,4.0,1.83,3.6,3.7
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Paddy Power,1.75,3.8,4.0,1.87,3.6,3.8
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,Betfair,1.75,4.0,4.1,1.87,3.7,3.8
-ENG_20261226T1500_oxford-utd_vs_plymouth,QVtfXnV8,BetVictor,1.73,3.8,4.0,1.83,3.6,3.7
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,10bet,1.95,3.5,4.2,2.2,3.35,3.15
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Coral,1.95,3.4,4.0,2.2,3.4,3.3
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Midnite,1.91,3.3,3.9,2.15,3.3,3.2
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,BetUK,1.95,3.45,3.9,2.35,3.25,2.95
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,BetMGM.uk,1.92,3.35,3.8,2.35,3.25,2.95
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,bet365,1.9,3.4,4.1,2.15,3.2,3.2
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,7BetUK,1.89,3.5,3.8,2.17,3.4,3.0
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Ladbrokes,1.95,3.4,4.0,2.2,3.3,3.25
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Unibetuk,1.93,3.4,3.9,2.2,3.4,3.1
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,William Hill,1.91,3.25,3.9,2.15,3.2,3.2
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Paddy Power,1.91,3.3,4.0,2.1,3.4,3.2
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Skybet,1.87,3.5,4.0,2.05,3.2,3.0
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Parimatch.uk,1.87,3.3,3.9,2.15,3.13,3.2
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Betfair,1.91,3.4,4.2,2.15,3.4,3.25
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,BetVictor,1.87,3.3,3.9,2.15,3.13,3.2
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Talksportbet,1.87,3.3,3.9,2.15,3.2,3.1
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,SpreadEX,1.91,3.4,4.0,2.05,3.3,3.3
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Betano.co.uk,1.87,3.3,3.9,2.15,3.13,3.2
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Betway,1.91,3.5,4.0,1.88,3.5,3.8
-ENG_20261226T1500_notts-county_vs_cambridge-utd,Esz99qw2,Betfred,1.9,3.3,4.0,2.15,3.3,3.2
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Betway,1.62,4.2,4.5,1.73,3.8,4.0
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,10bet,1.68,4.1,4.8,1.75,3.9,4.1
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Skybet,1.62,4.2,4.5,1.7,3.6,3.9
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Parimatch.uk,1.62,3.9,4.6,1.73,3.7,4.1
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,7BetUK,1.65,4.0,4.5,1.78,3.75,3.8
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Betfair,1.67,4.1,4.75,1.75,3.9,4.2
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Paddy Power,1.65,4.0,4.75,1.73,3.8,4.2
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,BetVictor,1.62,3.9,4.6,1.73,3.7,4.1
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Midnite,1.62,3.9,4.6,1.75,3.8,4.0
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Unibetuk,1.7,3.9,4.5,1.73,3.9,4.25
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Betano.co.uk,1.62,3.9,4.6,1.73,3.7,4.1
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,William Hill,1.67,3.9,4.5,1.75,3.7,4.2
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Talksportbet,1.62,3.9,4.6,1.73,3.7,4.1
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,SpreadEX,1.65,4.2,4.6,1.7,3.6,4.0
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Ladbrokes,1.67,4.0,4.5,1.75,3.8,4.2
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,bet365,1.65,3.9,4.75,1.73,3.7,4.1
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,BetUK,1.7,4.0,4.6,1.77,3.85,4.0
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,BetMGM.uk,1.67,3.9,4.4,1.77,3.8,3.95
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Betfred,1.62,4.0,4.5,1.73,4.0,4.0
-ENG_20261226T1500_milton-keynes-dons_vs_leyton-orient,AooVGRpS,Coral,1.7,4.2,4.6,1.75,3.9,4.33
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Unibetuk,2.0,3.75,3.25,1.88,3.75,3.5
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,William Hill,2.0,3.6,3.3,1.91,3.7,3.5
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,10bet,2.0,4.0,3.45,1.84,3.85,3.75
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,7BetUK,1.96,3.8,3.25,1.89,3.75,3.4
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Ladbrokes,2.0,3.9,3.3,1.91,3.8,3.6
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Midnite,1.95,3.8,3.25,1.83,3.8,3.6
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,BetUK,2.05,3.8,3.3,1.8,4.0,3.7
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,BetMGM.uk,2.0,3.7,3.2,1.8,4.0,3.65
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,bet365,1.95,3.75,3.4,1.9,3.7,3.4
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Coral,2.0,3.9,3.4,1.91,3.8,3.6
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Betano.co.uk,1.93,3.8,3.2,1.9,3.75,3.3
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,SpreadEX,1.95,3.9,3.3,1.87,3.6,3.3
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Talksportbet,1.93,3.8,3.2,1.9,3.75,3.3
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Betfred,1.95,3.75,3.25,1.83,3.75,3.6
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Betway,1.95,4.0,3.25,1.88,3.8,3.4
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Skybet,1.95,4.0,3.25,1.83,3.6,3.3
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Parimatch.uk,1.93,3.8,3.2,1.9,3.75,3.3
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Paddy Power,1.95,3.8,3.3,1.87,3.8,3.5
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,BetVictor,1.93,3.8,3.2,1.9,3.75,3.3
-ENG_20261226T1500_mansfield_vs_barnsley,6HW0B58k,Betfair,1.95,4.0,3.4,1.9,4.0,3.5
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Midnite,1.22,6.0,10.0,1.22,6.25,10.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Ladbrokes,1.25,6.5,9.0,1.28,6.5,9.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,BetMGM.uk,1.24,6.25,9.0,1.23,6.5,8.5
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,BetUK,1.25,6.5,9.5,1.24,6.75,9.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,bet365,1.25,5.75,10.0,1.22,6.0,9.5
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Coral,1.25,6.5,9.5,1.28,6.5,9.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Unibetuk,1.25,6.0,10.0,1.23,6.0,10.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,10bet,1.25,6.6,11.0,1.24,6.2,9.7
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,William Hill,1.25,6.0,9.5,1.25,5.8,10.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,7BetUK,1.25,5.75,9.5,1.25,5.67,9.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Skybet,1.22,7.0,9.0,1.2,5.75,8.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Parimatch.uk,1.22,5.75,10.0,1.22,5.75,10.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Paddy Power,1.22,6.5,10.0,1.22,6.5,9.5
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Betfair,1.22,6.5,10.5,1.22,6.5,9.5
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,BetVictor,1.22,5.75,10.0,1.22,5.75,10.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Talksportbet,1.22,5.75,10.0,1.22,5.75,9.5
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Betano.co.uk,1.22,5.75,10.0,1.22,5.75,10.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,SpreadEX,1.22,6.5,9.5,1.22,6.5,9.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Betfred,1.22,6.0,10.0,1.2,6.5,10.0
-ENG_20261226T1500_luton_vs_bromley,2LsNImGF,Betway,1.25,6.5,9.0,1.22,6.5,8.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,BetUK,1.29,6.0,8.5,1.24,6.25,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,bet365,1.29,5.5,9.0,1.25,5.5,9.0
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,7BetUK,1.27,5.5,9.0,1.27,5.5,8.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Ladbrokes,1.3,5.75,8.5,1.3,5.75,8.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Unibetuk,1.27,5.75,9.0,1.25,5.75,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,10bet,1.29,6.2,10.0,1.24,6.2,10.0
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,William Hill,1.29,5.5,9.0,1.25,5.8,9.0
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Coral,1.3,6.0,8.5,1.3,6.0,8.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Midnite,1.25,5.75,8.5,1.25,5.75,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,BetMGM.uk,1.27,5.75,8.5,1.23,6.25,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,BetVictor,1.25,5.5,9.0,1.22,5.75,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Betfair,1.25,6.0,10.5,1.22,6.5,10.0
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,SpreadEX,1.25,6.0,9.5,1.25,5.8,9.0
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Skybet,1.22,6.5,9.0,1.2,5.75,8.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Parimatch.uk,1.25,5.5,9.0,1.22,5.75,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Paddy Power,1.25,6.0,10.0,1.22,6.5,10.0
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Betfred,1.25,5.5,9.0,1.22,6.0,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Betway,1.25,6.0,9.0,1.25,6.0,8.0
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Betano.co.uk,1.25,5.5,9.0,1.22,5.75,9.5
-ENG_20261226T1500_leicester_vs_afc-wimbledon,G4qFK9o3,Talksportbet,1.25,5.5,9.0,1.22,5.75,9.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,7BetUK,1.3,5.0,9.0,1.33,5.0,7.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,bet365,1.3,5.25,8.5,1.29,5.25,8.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Ladbrokes,1.3,5.5,9.0,1.36,5.5,7.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,10bet,1.3,5.8,9.75,1.33,5.25,8.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,William Hill,1.3,5.0,8.5,1.36,4.8,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Unibetuk,1.3,5.5,9.0,1.34,5.0,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Coral,1.3,5.5,9.0,1.36,5.5,7.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,BetMGM.uk,1.29,5.5,8.0,1.3,5.5,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,BetUK,1.31,5.6,8.5,1.31,5.5,8.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Midnite,1.29,5.0,9.0,1.3,5.25,8.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Parimatch.uk,1.25,5.25,9.5,1.3,5.0,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Betway,1.29,5.75,9.0,1.3,5.25,7.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Betfred,1.29,5.0,9.0,1.3,5.5,8.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Talksportbet,1.25,5.25,9.5,1.3,5.0,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,SpreadEX,1.29,5.6,9.5,1.3,5.0,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Betano.co.uk,1.25,5.25,9.5,1.3,5.0,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Betfair,1.25,5.5,10.0,1.3,5.5,8.0
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,BetVictor,1.25,5.25,9.5,1.3,5.0,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Paddy Power,1.25,5.5,10.0,1.3,5.5,7.5
-ENG_20261226T1500_huddersfield_vs_blackpool,OAdTd6gd,Skybet,1.25,6.0,9.0,1.29,5.0,7.0
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Midnite,2.15,3.4,3.1,2.1,3.4,3.2
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,7BetUK,2.17,3.33,3.14,2.14,3.33,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Ladbrokes,2.2,3.4,3.2,2.15,3.5,3.2
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,William Hill,2.15,3.3,3.1,2.15,3.3,3.2
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,10bet,2.25,3.6,3.2,2.1,3.5,3.2
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Unibetuk,2.2,3.4,3.25,2.1,3.4,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Coral,2.2,3.4,3.2,2.15,3.5,3.2
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,bet365,2.2,3.3,3.2,2.15,3.3,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,BetMGM.uk,2.18,3.35,3.1,2.12,3.5,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,BetUK,2.2,3.4,3.15,2.15,3.55,3.15
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Paddy Power,2.1,3.5,3.25,2.1,3.4,3.2
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Skybet,2.1,3.6,3.1,2.05,3.25,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Parimatch.uk,2.1,3.4,3.1,2.1,3.4,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,BetVictor,2.1,3.4,3.1,2.1,3.4,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Betfair,2.15,3.5,3.3,2.1,3.4,3.25
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Talksportbet,2.1,3.4,3.1,2.1,3.4,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,SpreadEX,2.2,3.4,3.2,2.1,3.4,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Betano.co.uk,2.1,3.4,3.1,2.1,3.4,3.1
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Betway,2.15,3.4,3.1,2.1,3.4,3.0
-ENG_20261226T1500_doncaster_vs_wigan,GpgLbSOq,Betfred,2.15,3.4,3.1,2.1,3.4,3.2
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,William Hill,3.4,3.4,2.0,3.6,3.5,1.91
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Unibetuk,3.4,3.5,2.05,3.75,3.6,1.88
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Betano.co.uk,3.25,3.5,2.0,3.5,3.5,1.9
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,SpreadEX,3.4,3.6,2.05,3.6,3.6,1.87
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Talksportbet,3.25,3.5,2.0,3.5,3.5,1.9
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Ladbrokes,3.4,3.5,2.05,3.7,3.6,1.91
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,BetMGM.uk,3.3,3.5,2.05,3.7,3.7,1.85
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,BetUK,3.35,3.55,2.08,3.7,3.75,1.88
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Betfred,3.4,3.5,2.0,3.75,3.6,1.83
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,bet365,3.4,3.4,2.05,3.5,3.5,1.91
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Betway,3.3,3.6,2.0,3.4,3.6,1.91
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Coral,3.4,3.6,2.05,3.75,3.7,1.95
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Parimatch.uk,3.25,3.5,2.0,3.5,3.5,1.9
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Skybet,3.3,3.75,2.0,3.5,3.4,1.83
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,10bet,3.55,3.7,2.05,3.9,3.7,1.84
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,7BetUK,3.25,3.5,2.05,3.6,3.6,1.88
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Paddy Power,3.4,3.6,2.0,3.7,3.6,1.9
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Midnite,3.4,3.5,2.0,3.75,3.6,1.83
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,Betfair,3.4,3.6,2.05,3.75,3.7,1.91
-ENG_20261226T1500_burton_vs_sheffield-wed,AoRmHzuB,BetVictor,3.25,3.5,2.0,3.5,3.5,1.9
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Betano.co.uk,3.1,3.3,2.1,3.2,3.4,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Unibetuk,3.1,3.4,2.2,3.0,3.5,2.2
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,William Hill,3.1,3.3,2.15,3.3,3.4,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Talksportbet,3.1,3.3,2.1,3.2,3.4,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,SpreadEX,3.1,3.5,2.2,3.0,3.4,2.15
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Ladbrokes,3.2,3.3,2.2,3.1,3.5,2.2
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Betfred,3.1,3.4,2.15,3.2,3.5,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,BetMGM.uk,3.05,3.35,2.2,3.2,3.45,2.08
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,BetUK,3.15,3.4,2.25,3.25,3.5,2.1
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,bet365,3.2,3.3,2.2,3.2,3.4,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Coral,3.2,3.4,2.25,3.1,3.5,2.2
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Betway,3.1,3.5,2.15,3.0,3.4,2.15
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,10bet,3.25,3.5,2.25,3.2,3.65,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Parimatch.uk,3.1,3.3,2.1,3.2,3.4,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Skybet,3.0,3.6,2.15,3.1,3.4,2.0
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Paddy Power,3.1,3.5,2.2,3.25,3.6,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Betfair,3.1,3.5,2.2,3.3,3.6,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,Midnite,3.1,3.4,2.15,3.2,3.5,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,7BetUK,3.0,3.5,2.17,3.14,3.5,2.05
-ENG_20261226T1500_bradford-city_vs_stockport-county,xYSuJdAb,BetVictor,3.1,3.3,2.1,3.2,3.4,2.05
+ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,bet365,1.9,3.6,3.5,1.9,3.6,3.5
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,bet365,2.63,3.4,2.4,2.63,3.4,2.4
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,BetMGM.uk,2.65,3.55,2.4,2.8,3.5,2.3
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,BetUK,2.65,3.55,2.4,2.8,3.5,2.35
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Midnite,2.63,3.5,2.4,2.7,3.5,2.3
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,William Hill,2.62,3.3,2.45,2.62,3.3,2.45
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,10bet,2.68,3.5,2.42,2.68,3.55,2.4
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Unibetuk,2.65,3.5,2.4,2.65,3.5,2.4
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,7BetUK,2.6,3.5,2.38,2.63,3.5,2.36
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Betfred,2.63,3.5,2.4,2.63,3.5,2.38
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Betano.co.uk,2.63,3.4,2.4,2.63,3.4,2.4
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Talksportbet,2.63,3.4,2.4,2.63,3.4,2.4
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,BetVictor,2.63,3.4,2.4,2.63,3.4,2.4
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Betfair,2.7,3.5,2.45,2.7,3.5,2.45
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Skybet,2.6,3.3,2.3,2.6,3.3,2.3
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Parimatch.uk,2.63,3.4,2.4,2.63,3.4,2.4
+ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,Paddy Power,2.63,3.5,2.4,2.63,3.5,2.4
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,BetMGM.uk,3.45,3.3,2.05,3.15,3.25,2.2
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,BetUK,3.5,3.3,2.08,3.2,3.25,2.2
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Midnite,3.4,3.25,2.05,3.3,3.25,2.1
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,bet365,3.4,3.2,2.05,3.4,3.2,2.05
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,10bet,3.5,3.3,2.08,3.5,3.3,2.08
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,William Hill,3.4,3.1,2.1,3.4,3.1,2.1
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Unibetuk,3.5,3.25,2.05,3.5,3.25,2.05
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,7BetUK,3.4,3.25,2.05,3.4,3.25,2.05
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Betano.co.uk,3.4,3.2,2.05,3.3,3.2,2.1
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Talksportbet,3.4,3.2,2.05,3.4,3.2,2.05
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Betfred,3.4,3.25,2.05,3.3,3.25,2.1
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Skybet,3.3,3.1,2.0,3.3,3.1,2.0
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Parimatch.uk,3.4,3.2,2.05,3.4,3.2,2.05
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Paddy Power,3.5,3.3,2.05,3.5,3.3,2.05
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,BetVictor,3.4,3.2,2.05,3.3,3.2,2.1
+ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,Betfair,3.5,3.3,2.05,3.5,3.3,2.05
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Parimatch.uk,2.5,3.4,2.5,2.5,3.4,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,BetUK,2.5,3.6,2.55,2.45,3.6,2.6
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,BetMGM.uk,2.5,3.55,2.5,2.4,3.6,2.55
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,bet365,2.5,3.4,2.5,2.5,3.4,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Betfred,2.5,3.5,2.5,2.5,3.5,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Talksportbet,2.5,3.4,2.5,2.5,3.4,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,William Hill,2.5,3.4,2.5,2.5,3.4,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Unibetuk,2.5,3.5,2.5,2.5,3.5,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Betano.co.uk,2.5,3.4,2.5,2.5,3.4,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,BetVictor,2.5,3.4,2.5,2.5,3.4,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Midnite,2.5,3.5,2.5,2.5,3.5,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Betfair,2.55,3.6,2.55,2.55,3.6,2.55
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Paddy Power,2.5,3.5,2.5,2.5,3.5,2.5
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,7BetUK,2.45,3.6,2.45,2.43,3.5,2.55
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,10bet,2.54,3.55,2.54,2.54,3.55,2.54
+ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,Skybet,2.45,3.3,2.45,2.45,3.3,2.45
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Betano.co.uk,2.63,3.4,2.38,2.63,3.4,2.38
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Midnite,2.7,3.4,2.4,2.6,3.5,2.45
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,BetVictor,2.63,3.4,2.38,2.63,3.4,2.38
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,7BetUK,2.63,3.5,2.36,2.6,3.5,2.38
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Paddy Power,2.7,3.5,2.38,2.7,3.5,2.38
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Betfair,2.75,3.6,2.4,2.75,3.6,2.4
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,10bet,2.7,3.45,2.44,2.54,3.55,2.54
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Skybet,2.6,3.3,2.3,2.6,3.3,2.3
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Parimatch.uk,2.63,3.4,2.38,2.63,3.4,2.38
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,BetMGM.uk,2.65,3.55,2.38,2.3,3.55,2.8
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,BetUK,2.7,3.55,2.4,2.3,3.6,2.8
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,bet365,2.7,3.4,2.35,2.7,3.4,2.35
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Betfred,2.63,3.4,2.4,2.5,3.5,2.5
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Talksportbet,2.63,3.4,2.38,2.63,3.4,2.38
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,William Hill,2.7,3.3,2.4,2.7,3.3,2.4
+ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,Unibetuk,2.65,3.5,2.38,2.65,3.5,2.38
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,BetMGM.uk,2.8,3.55,2.3,2.95,3.55,2.18
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,BetUK,2.8,3.55,2.3,3.0,3.6,2.2
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,bet365,2.75,3.4,2.3,2.75,3.4,2.3
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Betfred,2.8,3.4,2.3,2.88,3.4,2.25
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,William Hill,2.8,3.3,2.3,2.8,3.3,2.38
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Unibetuk,2.8,3.5,2.3,2.8,3.5,2.3
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Betano.co.uk,2.8,3.4,2.25,2.75,3.4,2.25
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Talksportbet,2.8,3.4,2.25,2.8,3.4,2.25
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Midnite,2.8,3.4,2.3,2.88,3.4,2.25
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,BetVictor,2.8,3.4,2.25,2.75,3.4,2.25
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Betfair,2.88,3.6,2.3,2.88,3.6,2.3
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,10bet,2.9,3.4,2.32,2.94,3.5,2.25
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Skybet,2.7,3.3,2.2,2.7,3.3,2.2
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Parimatch.uk,2.8,3.4,2.25,2.8,3.4,2.25
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,7BetUK,2.8,3.4,2.29,2.8,3.4,2.29
+ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,Paddy Power,2.8,3.5,2.3,2.8,3.5,2.3
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,7BetUK,1.47,4.5,5.33,1.56,4.2,4.75
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Paddy Power,1.5,4.5,5.0,1.57,4.2,5.0
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,bet365,1.5,4.1,5.5,1.5,4.1,5.5
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,10bet,1.51,4.65,5.25,1.58,4.2,5.0
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Skybet,1.5,4.33,5.0,1.53,3.9,4.6
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Parimatch.uk,1.5,4.33,5.25,1.55,4.1,4.8
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Midnite,1.5,4.5,5.25,1.57,4.2,4.8
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Betfair,1.5,4.5,5.5,1.57,4.33,5.0
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,BetVictor,1.5,4.33,5.25,1.55,4.1,4.8
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Talksportbet,1.5,4.33,5.25,1.55,4.1,4.8
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,SpreadEX,1.5,4.6,5.5,1.55,4.4,5.0
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,William Hill,1.5,4.33,5.0,1.57,4.2,5.0
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Unibetuk,1.52,4.5,5.5,1.6,4.25,5.0
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Betano.co.uk,1.5,4.33,5.25,1.55,4.1,4.8
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Betway,1.5,4.5,5.25,1.62,4.2,4.5
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,BetMGM.uk,1.5,4.5,5.25,1.58,4.3,4.7
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,BetUK,1.5,4.6,5.25,1.58,4.33,4.75
+ENG_20261229T2000_reading_vs_peterborough,A388owjJ,Betfred,1.5,4.5,5.0,1.53,4.33,5.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,BetMGM.uk,1.9,3.55,3.7,1.85,3.55,3.9
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,BetUK,1.91,3.6,3.75,1.85,3.6,3.95
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Betfred,1.9,3.5,3.75,1.83,3.5,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,bet365,1.9,3.5,3.7,1.95,3.4,3.5
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Betway,1.88,3.6,3.8,1.88,3.6,3.8
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,William Hill,1.85,3.4,3.9,1.95,3.3,3.6
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Unibetuk,1.93,3.6,3.75,1.88,3.6,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Betano.co.uk,1.83,3.5,3.9,1.8,3.5,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,SpreadEX,1.87,3.4,3.5,2.0,3.4,3.6
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Talksportbet,1.83,3.5,3.9,1.8,3.5,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Midnite,1.85,3.5,3.8,1.83,3.5,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Betfair,1.91,3.6,3.9,1.85,3.6,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,BetVictor,1.83,3.5,3.9,1.8,3.5,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Parimatch.uk,1.83,3.5,3.9,1.8,3.5,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,10bet,1.9,3.55,3.8,1.84,3.55,4.1
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Skybet,1.91,3.4,3.75,1.8,3.4,3.75
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,7BetUK,1.83,3.4,4.0,1.8,3.5,4.0
+ENG_20261229T1945_wycombe_vs_stevenage,xxe1maL6,Paddy Power,1.9,3.5,3.8,1.85,3.6,4.0
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Unibetuk,2.9,3.4,2.35,2.35,3.25,3.0
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Betano.co.uk,3.0,3.2,2.25,2.25,3.25,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,William Hill,2.9,3.25,2.3,2.8,3.2,2.4
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,SpreadEX,2.9,3.4,2.3,2.55,3.25,2.7
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Talksportbet,3.0,3.2,2.25,2.25,3.25,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,BetMGM.uk,2.85,3.35,2.3,2.3,3.3,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,BetUK,2.9,3.4,2.35,2.35,3.3,2.95
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Betfred,2.88,3.25,2.3,2.3,3.25,2.88
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,bet365,2.88,3.25,2.3,2.63,3.2,2.5
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Betway,2.8,3.4,2.3,2.3,3.3,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,10bet,2.96,3.3,2.32,2.32,3.25,3.0
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Skybet,2.9,3.3,2.25,2.25,3.1,2.8
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Parimatch.uk,3.0,3.2,2.25,2.25,3.25,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,7BetUK,2.83,3.33,2.29,2.29,3.25,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Paddy Power,2.9,3.4,2.3,2.3,3.3,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Midnite,2.9,3.25,2.3,2.38,3.2,2.88
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,Betfair,2.9,3.4,2.3,2.3,3.3,2.9
+ENG_20261229T1945_wigan_vs_notts-county,4OdgkLjf,BetVictor,3.0,3.2,2.25,2.25,3.25,2.9
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,William Hill,2.0,3.4,3.3,2.0,3.4,3.3
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Unibetuk,2.0,3.6,3.4,2.1,3.5,3.25
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Betano.co.uk,2.0,3.5,3.25,2.1,3.5,3.0
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,SpreadEX,2.0,3.6,3.4,2.0,3.6,3.4
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Talksportbet,2.0,3.5,3.25,2.1,3.5,3.0
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,BetMGM.uk,1.98,3.6,3.35,2.08,3.6,3.1
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Betfred,2.05,3.5,3.25,2.1,3.5,3.1
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,BetUK,2.0,3.65,3.4,2.1,3.65,3.15
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,bet365,2.05,3.4,3.2,2.05,3.4,3.2
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Betway,2.0,3.6,3.3,2.1,3.6,3.0
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,10bet,2.02,3.6,3.4,2.1,3.55,3.2
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Skybet,2.0,3.5,3.2,2.0,3.4,3.0
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Parimatch.uk,2.0,3.5,3.25,2.1,3.5,3.0
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,7BetUK,1.96,3.6,3.33,2.0,3.6,3.2
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Paddy Power,2.0,3.6,3.3,2.05,3.6,3.2
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Midnite,2.05,3.5,3.25,2.1,3.5,3.1
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,Betfair,2.0,3.6,3.3,2.1,3.6,3.2
+ENG_20261229T1945_stockport-county_vs_huddersfield,dbgoisMs,BetVictor,2.0,3.5,3.25,2.1,3.5,3.0
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,7BetUK,2.08,3.6,3.0,1.88,3.67,3.5
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Paddy Power,2.05,3.7,3.1,1.91,3.8,3.5
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,BetUK,2.05,3.65,3.25,1.92,3.8,3.5
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,BetMGM.uk,2.02,3.65,3.2,1.91,3.75,3.45
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Betfred,2.0,3.75,3.1,1.91,3.6,3.5
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,bet365,2.0,3.5,3.25,2.0,3.5,3.25
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Betway,2.1,3.75,3.0,1.91,3.8,3.4
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Betano.co.uk,2.05,3.5,3.1,1.91,3.7,3.4
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Unibetuk,2.05,3.6,3.25,1.93,3.75,3.5
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,William Hill,2.1,3.5,3.1,2.1,3.5,3.1
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Talksportbet,2.05,3.5,3.1,1.91,3.7,3.4
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,SpreadEX,2.1,3.7,3.1,2.1,3.7,3.1
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Betfair,2.1,3.7,3.1,1.91,3.8,3.6
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Midnite,2.0,3.75,3.1,1.91,3.6,3.5
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,BetVictor,2.05,3.5,3.1,1.91,3.7,3.4
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Parimatch.uk,2.05,3.5,3.1,1.91,3.7,3.4
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,10bet,2.02,3.75,3.25,1.9,3.85,3.5
+ENG_20261229T1945_sheffield-wed_vs_mansfield,QF2Fd3bK,Skybet,2.05,3.6,3.1,1.85,3.5,3.3
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,BetUK,2.3,3.65,2.8,2.15,3.7,3.0
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Betfred,2.3,3.5,2.75,2.15,3.6,2.88
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,BetMGM.uk,2.3,3.6,2.75,2.12,3.65,2.95
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,bet365,2.4,3.4,2.63,2.4,3.4,2.63
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Betway,2.25,3.6,2.75,2.1,3.75,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,William Hill,2.3,3.5,2.75,2.2,3.5,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Unibetuk,2.3,3.6,2.8,2.15,3.75,3.0
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Talksportbet,2.25,3.5,2.75,2.1,3.6,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Betano.co.uk,2.25,3.5,2.75,2.1,3.6,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,SpreadEX,2.3,3.7,2.75,2.2,3.7,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Betfair,2.25,3.7,2.88,2.1,3.75,3.0
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Midnite,2.3,3.5,2.75,2.15,3.6,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,BetVictor,2.25,3.5,2.75,2.1,3.6,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,10bet,2.3,3.6,2.8,2.16,3.65,3.0
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Skybet,2.2,3.6,2.8,2.05,3.5,2.88
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Parimatch.uk,2.25,3.5,2.75,2.1,3.6,2.9
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,7BetUK,2.25,3.6,2.71,2.08,3.6,3.0
+ENG_20261229T1945_plymouth_vs_milton-keynes-dons,YLFTYa6D,Paddy Power,2.2,3.7,2.8,2.1,3.75,3.0
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,BetMGM.uk,3.5,3.7,1.9,3.75,3.85,1.8
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,bet365,3.7,3.6,1.85,3.7,3.6,1.85
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,7BetUK,3.4,3.75,1.89,4.0,3.67,1.76
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Unibetuk,3.6,3.75,1.93,4.0,3.75,1.84
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,William Hill,3.5,3.6,1.91,3.5,3.6,1.91
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,10bet,3.55,3.8,1.9,4.0,3.85,1.78
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Midnite,3.5,3.75,1.85,3.9,3.8,1.75
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,BetUK,3.55,3.75,1.92,3.8,3.9,1.83
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Betfair,3.7,3.8,1.91,3.9,3.9,1.8
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,BetVictor,3.4,3.7,1.87,3.7,3.75,1.8
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Skybet,3.5,3.6,1.85,3.6,3.6,1.75
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Parimatch.uk,3.4,3.7,1.87,3.7,3.75,1.8
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Paddy Power,3.6,3.75,1.87,3.8,3.8,1.8
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Betfred,3.5,3.75,1.9,4.0,3.6,1.8
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Betway,3.5,3.8,1.91,3.8,3.75,1.83
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Betano.co.uk,3.4,3.7,1.87,3.7,3.75,1.8
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,SpreadEX,3.5,3.8,1.91,3.5,3.8,1.91
+ENG_20261229T1945_leyton-orient_vs_leicester,SOCLzMy1,Talksportbet,3.4,3.7,1.87,3.7,3.75,1.8
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Midnite,2.0,3.4,3.4,2.05,3.4,3.3
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,BetMGM.uk,2.02,3.4,3.45,2.02,3.5,3.3
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,BetUK,2.02,3.45,3.5,2.05,3.5,3.35
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,bet365,2.05,3.4,3.2,2.05,3.4,3.2
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Unibetuk,2.05,3.4,3.5,2.05,3.5,3.4
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,10bet,2.0,3.45,3.55,2.06,3.5,3.3
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,William Hill,2.05,3.25,3.5,2.05,3.3,3.4
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,7BetUK,2.05,3.25,3.4,1.96,3.5,3.4
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Betano.co.uk,2.0,3.3,3.4,2.0,3.4,3.3
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,SpreadEX,2.05,3.4,3.5,2.05,3.4,3.5
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Talksportbet,2.0,3.3,3.4,2.0,3.4,3.3
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Betfred,2.0,3.4,3.4,2.05,3.4,3.3
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Betway,2.0,3.4,3.4,2.05,3.5,3.2
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Skybet,2.0,3.3,3.4,1.95,3.3,3.2
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Parimatch.uk,2.0,3.3,3.4,2.0,3.4,3.3
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Paddy Power,2.0,3.4,3.5,2.0,3.5,3.4
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,Betfair,2.0,3.4,3.5,2.0,3.6,3.4
+ENG_20261229T1945_cambridge-utd_vs_doncaster,Kb9Dxr7l,BetVictor,2.0,3.3,3.4,2.0,3.4,3.3
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,William Hill,4.33,3.6,1.75,4.6,3.75,1.67
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Unibetuk,4.35,3.9,1.73,4.25,3.9,1.78
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Betano.co.uk,4.33,3.75,1.67,4.0,3.7,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,SpreadEX,4.33,3.8,1.73,4.75,3.9,1.67
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Talksportbet,4.33,3.75,1.67,4.0,3.7,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,BetMGM.uk,4.3,3.9,1.7,4.0,3.85,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Betfred,4.5,3.75,1.67,4.2,3.75,1.73
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,BetUK,4.33,3.9,1.73,4.1,3.9,1.77
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,bet365,4.33,3.8,1.67,4.5,3.8,1.65
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Betway,4.2,3.8,1.73,3.8,3.8,1.8
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Skybet,4.33,3.75,1.7,3.8,3.6,1.7
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,10bet,4.55,3.8,1.7,4.2,3.8,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Parimatch.uk,4.33,3.75,1.67,4.0,3.7,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,7BetUK,4.25,3.75,1.7,4.2,3.75,1.71
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Paddy Power,4.5,3.8,1.67,4.0,3.8,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Midnite,4.5,3.75,1.67,4.0,3.75,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,Betfair,4.5,3.9,1.7,4.1,3.9,1.75
+ENG_20261229T1945_bromley_vs_oxford-utd,OSNsr4qR,BetVictor,4.33,3.75,1.67,4.0,3.7,1.75
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Midnite,3.6,3.4,1.95,3.4,3.4,2.0
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Talksportbet,3.5,3.4,1.95,3.4,3.5,1.95
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,BetVictor,3.5,3.4,1.95,3.4,3.5,1.95
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,SpreadEX,3.7,3.5,1.95,3.5,3.4,2.0
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,William Hill,3.6,3.3,1.95,3.5,3.3,2.0
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Unibetuk,3.6,3.6,1.95,3.6,3.5,2.0
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Betano.co.uk,3.5,3.4,1.95,3.4,3.5,1.95
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Betway,3.6,3.5,1.95,3.4,3.5,1.95
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,BetUK,3.6,3.6,1.95,3.5,3.55,1.98
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Betfred,3.6,3.4,1.95,3.4,3.4,2.0
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,BetMGM.uk,3.55,3.55,1.92,3.45,3.5,1.98
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,bet365,3.25,3.5,2.0,3.25,3.5,2.0
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,7BetUK,3.67,3.4,1.91,3.6,3.4,1.93
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Paddy Power,3.5,3.5,1.95,3.5,3.6,1.95
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,10bet,3.7,3.45,1.97,3.45,3.55,2.02
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Skybet,3.4,3.4,1.95,3.3,3.4,1.91
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Parimatch.uk,3.5,3.4,1.95,3.4,3.5,1.95
+ENG_20261229T1945_blackpool_vs_bradford-city,G2KZqQEE,Betfair,3.6,3.5,2.0,3.6,3.6,1.95
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Betano.co.uk,1.67,3.9,4.1,1.73,3.8,3.9
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Unibetuk,1.75,4.0,4.0,1.75,3.9,4.25
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,William Hill,1.7,3.9,4.0,1.7,3.9,4.0
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Talksportbet,1.67,3.9,4.1,1.73,3.8,3.9
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,SpreadEX,1.73,3.7,3.8,1.73,4.0,4.0
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,BetUK,1.73,4.1,4.0,1.77,3.95,3.9
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,BetMGM.uk,1.73,4.0,3.95,1.77,3.95,3.85
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Betfred,1.7,4.0,4.0,1.73,4.0,4.0
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,bet365,1.75,3.75,3.9,1.75,3.75,3.9
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Betway,1.73,4.2,3.8,1.8,4.0,3.6
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,10bet,1.71,3.95,4.33,1.75,3.9,4.1
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Skybet,1.7,4.0,3.9,1.7,3.75,3.75
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Parimatch.uk,1.67,3.9,4.1,1.73,3.8,3.9
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,7BetUK,1.69,4.0,4.0,1.73,3.8,4.0
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Betfair,1.73,4.2,4.1,1.75,4.0,4.0
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Midnite,1.7,3.9,4.2,1.75,3.8,4.0
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,Paddy Power,1.7,4.0,4.0,1.75,4.0,4.0
+ENG_20261229T1945_barnsley_vs_burton,A5XmMMM7,BetVictor,1.67,3.9,4.1,1.73,3.8,3.9
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Skybet,5.0,4.33,1.5,5.25,4.0,1.44
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Parimatch.uk,5.5,4.1,1.5,5.5,4.2,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Betway,4.75,4.5,1.55,5.5,4.33,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,BetMGM.uk,5.25,4.33,1.52,5.6,4.4,1.48
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Betfred,5.5,4.2,1.5,5.5,4.33,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,BetUK,5.4,4.4,1.53,5.6,4.4,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,bet365,5.25,3.9,1.55,5.75,4.0,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,SpreadEX,5.0,4.5,1.55,4.75,4.4,1.55
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Talksportbet,5.5,4.1,1.5,5.5,4.2,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Unibetuk,5.5,4.35,1.54,5.75,4.35,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Betano.co.uk,5.5,4.1,1.5,5.5,4.2,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,William Hill,5.0,4.33,1.53,5.0,4.0,1.55
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Midnite,5.25,4.33,1.5,5.75,4.33,1.44
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Betfair,5.0,4.6,1.5,6.0,4.5,1.47
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,BetVictor,5.5,4.1,1.5,5.5,4.2,1.5
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,7BetUK,4.75,4.5,1.52,5.75,4.25,1.47
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,Paddy Power,5.0,4.5,1.5,5.5,4.4,1.44
+ENG_20261229T1945_afc-wimbledon_vs_luton,xhZuOrhe,10bet,5.2,4.33,1.54,5.75,4.4,1.5

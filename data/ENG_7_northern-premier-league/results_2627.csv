@@ -1,9 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-14,2026-10-20,19:45,Guiseley,Cleethorpes,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-21,19:45,Avro,Ashton Utd,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-16,2026-10-24,15:00,Emley,Lancaster,1,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-11,2026-10-24,15:00,FC United,Whitby,4,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-10,2026-10-24,15:00,Warrington,Gainsborough,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 14,2026-10-27,20:45,Bury,Leek,5,3,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 15,2026-10-27,20:45,FC United,Quorn,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 11,2026-10-27,20:45,Gainsborough,Curzon Ashton,0,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -101,3 +96,13 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 24,2026-12-19,16:00,Quorn,Emley,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 24,2026-12-19,16:00,Redcar Athletic,Gainsborough,3,3,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 24,2026-12-19,16:00,Warrington,Stockton,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,14:00,Stockton,Workington,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Avro,Curzon Ashton,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Emley,Cleethorpes,0,6,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,FC United,Bury,3,5,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Gainsborough,Guiseley,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Hyde,Ashton Utd,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Ilkeston,Alfreton,5,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Leek,Quorn,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Warrington Rylands,Warrington,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+25,2026-12-26,16:00,Whitby,Redcar Athletic,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

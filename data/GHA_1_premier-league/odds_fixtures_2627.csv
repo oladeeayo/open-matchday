@@ -1,9 +1,16 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-16,2026-12-27,16:00,Karela,Heart of Lions,GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,2026-12-27T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
-16,2026-12-27,16:00,Holy Stars,Aduana,GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,2026-12-27T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
-16,2026-12-27,16:00,Hearts of Oak,Ashanti,GHA_20261227T1500_hearts-of-oak_vs_ashanti,IZvKDeOl,2026-12-27T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
-16,2026-12-27,16:00,Dreams,Young Apostles,GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,2026-12-27T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
-16,2026-12-27,16:00,Debibi,Samartex,GHA_20261227T1500_debibi-united_vs_samartex,86IaQY7f,2026-12-27T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
-16,2026-12-27,16:00,Bechem United,Medeama,GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,2026-12-27T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
-16,2026-12-26,16:00,Vision,Asante Kotoko,GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,2026-12-26T15:00:00Z,3,2.33,2.8,3.5,2.25,2.62,William Hill,2026-12-26T07:30:57Z
-16,2026-12-26,16:00,Bibiani Gold Stars,Berekum Chelsea,GHA_20261226T1500_bibiani-gold-stars_vs_berekum-chelsea,jmwSBZh1,2026-12-26T15:00:00Z,0,,,,,,,2026-12-26T07:30:57Z
+17,2027-01-03,18:00,Medeama,Hearts of Oak,GHA_20270103T1700_medeama_vs_hearts-of-oak,Ii6YbgEJ,2027-01-03T17:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Young Apostles,Port City,GHA_20270103T1500_young-apostles_vs_port-city,4UFvwCi0,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Swedru All Blacks,Vision,GHA_20270103T1500_swedru-all-blacks_vs_vision,UDbKkky6,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Samartex,Heart of Lions,GHA_20270103T1500_samartex_vs_heart-of-lions,MmeCiB6g,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Karela,Bibiani Gold Stars,GHA_20270103T1500_karela_vs_bibiani-gold-stars,QwDwepDo,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Berekum Chelsea,Bechem United,GHA_20270103T1500_berekum-chelsea_vs_bechem-united,ENi4gXys,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Ashanti,Dreams,GHA_20270103T1500_ashanti_vs_dreams-fc,CfJnyjMC,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Asante Kotoko,Holy Stars,GHA_20270103T1500_asante-kotoko_vs_holy-stars,WGHWvYMm,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+17,2027-01-03,16:00,Aduana,Debibi,GHA_20270103T1500_aduana-stars_vs_debibi-united,2RdSmT5I,2027-01-03T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+16,2026-12-27,16:00,Karela,Heart of Lions,GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,2026-12-27T15:00:00Z,5,1.5,3.5,7.2,2.5,2.5,Skybet,2026-12-27T05:10:11Z
+16,2026-12-27,16:00,Holy Stars,Aduana,GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,2026-12-27T15:00:00Z,2,1.64,3.14,5.5,,,,2026-12-27T05:10:11Z
+16,2026-12-27,16:00,Hearts of Oak,Ashanti,GHA_20261227T1500_hearts-of-oak_vs_ashanti,IZvKDeOl,2026-12-27T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+16,2026-12-27,16:00,Dreams,Young Apostles,GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,2026-12-27T15:00:00Z,5,1.33,4.2,9.6,2.63,2.2,Skybet,2026-12-27T05:10:11Z
+16,2026-12-27,16:00,Debibi,Samartex,GHA_20261227T1500_debibi-united_vs_samartex,86IaQY7f,2026-12-27T15:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
+16,2026-12-27,16:00,Bechem United,Medeama,GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,2026-12-27T15:00:00Z,5,2.0,2.9,3.8,2.2,2.63,Betfair,2026-12-27T05:10:11Z

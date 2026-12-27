@@ -1,115 +1,1403 @@
 match_id,event_id,bookmaker,market,scope,line,selection,selection_index,odds,odds_open
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,first_half,,home,0,2.88,2.88
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,first_half,,away,1,4.0,4.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,first_half,,draw,2,1.85,1.85
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,full_time,,home,0,2.1,2.1
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,full_time,,away,1,3.5,3.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,full_time,,draw,2,2.75,2.75
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,second_half,,home,0,2.62,2.62
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,second_half,,away,1,3.9,3.9
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,home_draw_away,second_half,,draw,2,2.0,2.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,first_half,0.5,over,0,1.5,1.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,first_half,1.5,over,1,3.5,3.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,first_half,2.5,over,2,9.0,9.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,first_half,0.5,under,3,2.5,2.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,first_half,1.5,under,4,1.29,1.29
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,first_half,2.5,under,5,1.05,1.05
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,0.5,over,0,1.11,1.11
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,1.5,over,1,1.53,1.53
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,2.5,over,2,2.62,2.62
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,3.5,over,3,5.0,5.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,4.5,over,4,10.0,10.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,0.5,under,5,6.0,6.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,1.5,under,6,2.38,2.38
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,2.5,under,7,1.44,1.44
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,3.5,under,8,1.14,1.14
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,over_under,full_time,4.5,under,9,1.04,1.04
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,double_chance,full_time,,12,0,1.4,1.4
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,double_chance,full_time,,1X,1,1.25,1.25
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,double_chance,full_time,,X2,2,1.6,1.6
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,both_teams_to_score,full_time,,yes,0,2.25,2.25
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,William Hill,both_teams_to_score,full_time,,no,1,1.6,1.6
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,home_draw_away,first_half,,home,0,3.25,2.8
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,home_draw_away,first_half,,away,1,3.9,4.33
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,home_draw_away,first_half,,draw,2,1.8,1.87
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,home_draw_away,full_time,,home,0,2.3,2.05
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,home_draw_away,full_time,,away,1,3.1,3.65
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,home_draw_away,full_time,,draw,2,2.8,2.75
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,draw_no_bet,full_time,,home,0,1.57,1.42
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,draw_no_bet,full_time,,away,1,2.15,2.55
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,over_under,first_half,0.5,over,0,1.57,1.53
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,over_under,first_half,0.75,over,1,1.87,1.75
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,over_under,first_half,0.5,under,2,2.05,2.15
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,over_under,first_half,0.75,under,3,1.7,1.83
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,over_under,full_time,1.5,over,0,1.53,1.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,over_under,full_time,1.5,under,1,2.2,2.25
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,asian_handicap,first_half,0.0,home,0,1.67,1.55
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,asian_handicap,first_half,0.0,away,1,2.0,2.2
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,asian_handicap,first_half,0.25,away,2,1.57,1.57
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,asian_handicap,first_half,-0.25,home,3,2.15,2.15
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,asian_handicap,full_time,0.25,away,0,1.73,1.93
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,asian_handicap,full_time,-0.25,home,1,1.93,1.73
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,european_handicap,full_time,1.0,away,0,1.55,1.67
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,european_handicap,full_time,-1.0,home,1,5.0,4.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,european_handicap,full_time,-1.0,,2,3.6,3.4
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,double_chance,full_time,,12,0,1.3,1.3
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,double_chance,full_time,,1X,1,1.25,1.18
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,double_chance,full_time,,X2,2,1.55,1.67
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,1/1,0,4.0,3.4
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,x/1,1,4.75,4.75
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,2/1,2,29.0,31.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,1/x,3,15.0,15.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,x/x,4,3.9,3.9
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,2/x,5,15.0,15.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,1/2,6,41.0,41.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,x/2,7,6.5,7.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,half_full_time,full_time,,2/2,8,5.5,6.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,0,61.0,46.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,1,67.0,71.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,2,51.0,61.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,3,2.05,2.15
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,4,3.35,3.1
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,5,6.25,6.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,6,3.8,4.2
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,7,10.0,8.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,8,17.0,15.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,9,51.0,46.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,10,19.0,21.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,11,12.0,15.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,first_half,,,12,34.0,29.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,0,19.0,17.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,1,34.0,34.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,2,81.0,76.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,3,41.0,46.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,4,29.0,34.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,5,34.0,46.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,6,56.0,46.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,7,56.0,46.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,8,81.0,76.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,9,101.0,126.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,10,81.0,101.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,11,91.0,126.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,12,5.0,5.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,13,126.0,101.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,14,126.0,101.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,15,5.0,4.75
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,16,5.0,5.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,17,6.0,7.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,18,8.5,7.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,19,8.5,7.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,20,15.0,15.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,21,10.0,11.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,22,12.0,15.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,correct_score,full_time,,,23,21.0,17.0
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,odd_or_even,full_time,,odd,0,1.91,1.91
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,10bet,odd_or_even,full_time,,even,1,1.8,1.8
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,home_draw_away,full_time,,home,0,2.33,2.05
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,home_draw_away,full_time,,away,1,2.9,3.5
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,home_draw_away,full_time,,draw,2,2.8,2.8
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,over_under,full_time,1.5,over,0,1.54,1.55
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,over_under,full_time,1.5,under,1,2.22,2.2
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,double_chance,full_time,,12,0,1.33,1.32
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,double_chance,full_time,,1X,1,1.29,1.23
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,double_chance,full_time,,X2,2,1.44,1.54
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,odd_or_even,full_time,,odd,0,1.9,1.92
-GHA_20261226T1500_vision_vs_asante-kotoko,0YQ0pfaQ,7BetUK,odd_or_even,full_time,,even,1,1.78,1.76
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,home_draw_away,full_time,,home,0,1.5,1.67
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,home_draw_away,full_time,,away,1,6.33,4.75
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,home_draw_away,full_time,,draw,2,3.25,3.14
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,over_under,full_time,1.5,over,0,1.47,1.47
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,over_under,full_time,2.5,over,1,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,over_under,full_time,1.5,under,2,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,over_under,full_time,2.5,under,3,1.47,1.47
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,double_chance,full_time,,12,0,1.23,1.27
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,double_chance,full_time,,1X,1,1.1,1.14
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,double_chance,full_time,,X2,2,2.0,1.8
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.88
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,7BetUK,odd_or_even,full_time,,even,1,1.79,1.8
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,home_draw_away,first_half,,home,0,2.1,2.1
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,home_draw_away,first_half,,away,1,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,home_draw_away,first_half,,draw,2,2.0,2.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,home_draw_away,full_time,,home,0,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,home_draw_away,full_time,,away,1,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,home_draw_away,full_time,,draw,2,3.5,3.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,0.5,over,0,1.44,1.44
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,1.5,over,1,3.5,3.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,2.5,over,2,10.0,10.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,3.5,over,3,31.0,31.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,0.5,under,4,2.5,2.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,1.5,under,5,1.25,1.25
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,2.5,under,6,1.04,1.04
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,first_half,3.5,under,7,1.01,1.01
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,0.5,over,0,1.05,1.05
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,1.5,over,1,1.44,1.44
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,2.5,over,2,2.4,2.4
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,3.5,over,3,4.75,4.75
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,4.5,over,4,10.0,10.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,5.5,over,5,23.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,0.5,under,6,8.0,8.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,1.5,under,7,2.63,2.63
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,2.5,under,8,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,3.5,under,9,1.17,1.17
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,4.5,under,10,1.03,1.03
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,double_chance,full_time,,12,0,1.22,1.22
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,double_chance,full_time,,1X,1,1.07,1.07
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,double_chance,full_time,,X2,2,2.4,2.4
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,1/1,0,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,x/1,1,4.0,4.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,2/1,2,23.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,1/x,3,15.0,15.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,x/x,4,4.5,4.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,2/x,5,15.0,15.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,1/2,6,76.0,76.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,x/2,7,12.0,12.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,half_full_time,full_time,,2/2,8,11.0,11.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,0,13.0,13.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,1,36.0,36.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,2,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,3,81.0,81.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,4,76.0,76.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,5,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,6,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,7,21.0,21.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,8,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,9,76.0,76.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,10,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,11,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,12,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,13,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,14,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,15,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,16,67.0,67.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,17,81.0,81.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,18,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,19,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,20,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,21,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,22,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,23,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,24,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,25,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,26,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,27,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,28,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,29,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,30,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,31,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,32,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,33,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,34,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,35,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,36,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,37,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,38,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,39,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,40,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,41,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,42,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,43,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,44,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,45,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,46,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,47,4.5,4.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,48,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,49,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,50,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,51,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,52,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,53,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,54,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,55,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,56,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,57,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,58,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,59,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,60,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,61,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,62,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,63,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,64,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,65,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,66,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,67,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,68,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,69,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,70,11.0,11.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,71,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,72,5.5,5.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,73,8.0,8.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,74,21.0,21.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,75,19.0,19.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,76,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,correct_score,full_time,,,77,9.5,9.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,both_teams_to_score,full_time,,yes,0,2.45,2.45
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Paddy Power,both_teams_to_score,full_time,,no,1,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,home_draw_away,first_half,,home,0,2.1,2.1
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,home_draw_away,first_half,,away,1,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,home_draw_away,first_half,,draw,2,2.0,2.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,home_draw_away,full_time,,home,0,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,home_draw_away,full_time,,away,1,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,home_draw_away,full_time,,draw,2,3.5,3.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,0.5,over,0,1.44,1.44
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,1.5,over,1,3.5,3.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,2.5,over,2,10.0,10.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,3.5,over,3,31.0,31.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,4.5,over,4,51.0,51.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,5.5,over,5,51.0,51.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,0.5,under,6,2.5,2.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,1.5,under,7,1.25,1.25
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,2.5,under,8,1.04,1.04
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,3.5,under,9,1.01,1.01
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,4.5,under,10,1.0,1.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,first_half,5.5,under,11,1.0,1.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,0.5,over,0,1.05,1.05
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,1.5,over,1,1.44,1.44
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,2.5,over,2,2.4,2.4
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,3.5,over,3,4.75,4.75
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,4.5,over,4,10.0,10.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,5.5,over,5,23.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,0.5,under,6,8.0,8.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,1.5,under,7,2.63,2.63
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,2.5,under,8,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,3.5,under,9,1.17,1.17
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,4.5,under,10,1.03,1.03
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,double_chance,full_time,,12,0,1.29,1.29
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,double_chance,full_time,,1X,1,1.08,1.08
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,double_chance,full_time,,X2,2,2.4,2.4
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,1/1,0,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,x/1,1,4.0,4.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,2/1,2,23.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,1/x,3,15.0,15.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,x/x,4,4.5,4.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,2/x,5,15.0,15.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,1/2,6,76.0,76.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,x/2,7,12.0,12.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,half_full_time,full_time,,2/2,8,11.0,11.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,0,13.0,13.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,1,36.0,36.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,2,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,3,81.0,81.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,4,76.0,76.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,5,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,6,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,7,21.0,21.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,8,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,9,76.0,76.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,10,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,11,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,12,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,13,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,14,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,15,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,16,67.0,67.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,17,81.0,81.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,18,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,19,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,20,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,21,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,22,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,23,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,24,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,25,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,26,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,27,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,28,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,29,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,30,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,31,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,32,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,33,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,34,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,35,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,36,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,37,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,38,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,39,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,40,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,41,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,42,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,43,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,44,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,45,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,46,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,47,4.5,4.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,48,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,49,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,50,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,51,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,52,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,53,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,54,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,55,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,56,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,57,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,58,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,59,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,60,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,61,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,62,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,63,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,64,6.5,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,65,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,66,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,67,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,68,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,69,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,70,11.0,11.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,71,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,72,5.5,5.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,73,8.0,8.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,74,21.0,21.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,75,19.0,19.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,76,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,correct_score,full_time,,,77,9.5,9.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,both_teams_to_score,full_time,,yes,0,2.45,2.45
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Betfair,both_teams_to_score,full_time,,no,1,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,home_draw_away,first_half,,home,0,2.2,2.45
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,home_draw_away,first_half,,away,1,7.0,5.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,home_draw_away,first_half,,draw,2,1.93,1.9
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,home_draw_away,full_time,,home,0,1.48,1.64
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,home_draw_away,full_time,,away,1,7.2,5.4
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,home_draw_away,full_time,,draw,2,3.3,3.1
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,draw_no_bet,full_time,,home,0,1.11,1.18
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,draw_no_bet,full_time,,away,1,5.0,3.85
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,first_half,0.5,over,0,1.53,1.53
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,first_half,0.75,over,1,1.77,1.77
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,first_half,0.5,under,2,2.15,2.15
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,first_half,0.75,under,3,1.8,1.8
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,full_time,1.5,over,0,1.45,1.45
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,full_time,2.5,over,1,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,full_time,1.5,under,2,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,over_under,full_time,2.5,under,3,1.45,1.45
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,asian_handicap,first_half,0.25,away,0,1.95,1.8
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,asian_handicap,first_half,-0.25,home,1,1.7,1.85
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,asian_handicap,full_time,0.75,away,0,1.93,1.83
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,asian_handicap,full_time,-0.75,home,1,1.73,1.8
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,asian_handicap,full_time,1.0,away,2,1.77,1.73
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,asian_handicap,full_time,-1.0,home,3,1.87,1.93
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,european_handicap,full_time,1.0,away,0,2.45,2.15
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,european_handicap,full_time,-1.0,home,1,2.63,3.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,european_handicap,full_time,-1.0,,2,3.0,3.1
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,double_chance,full_time,,12,0,1.22,1.22
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,double_chance,full_time,,1X,1,1.03,1.08
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,double_chance,full_time,,X2,2,2.45,2.15
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,1/1,0,2.4,2.7
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,x/1,1,3.55,3.85
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,2/1,2,26.0,26.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,1/x,3,17.0,17.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,x/x,4,4.5,4.33
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,2/x,5,19.0,17.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,1/2,6,56.0,51.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,x/2,7,13.0,10.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,half_full_time,full_time,,2/2,8,13.0,9.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,0,41.0,41.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,1,56.0,67.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,2,2.15,2.15
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,3,2.63,2.8
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,4,7.0,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,5,5.75,5.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,6,5.75,6.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,7,15.0,15.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,8,61.0,56.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,9,31.0,26.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,10,26.0,21.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,first_half,,,11,17.0,21.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,0,13.0,13.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,1,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,2,101.0,91.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,3,76.0,61.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,4,71.0,51.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,5,101.0,71.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,6,19.0,26.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,7,26.0,31.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,8,67.0,67.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,9,5.5,5.75
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,10,46.0,61.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,11,61.0,71.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,12,101.0,126.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,13,4.0,4.2
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,14,6.5,5.75
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,15,11.0,9.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,16,4.75,5.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,17,7.5,7.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,18,21.0,19.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,19,21.0,15.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,20,34.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,correct_score,full_time,,,21,8.5,10.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,odd_or_even,full_time,,odd,0,1.91,1.9
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,10bet,odd_or_even,full_time,,even,1,1.8,1.8
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,home_draw_away,first_half,,home,0,2.2,2.2
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,home_draw_away,first_half,,away,1,7.0,7.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,home_draw_away,first_half,,draw,2,2.1,2.1
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,home_draw_away,full_time,,home,0,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,home_draw_away,full_time,,away,1,5.75,5.75
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,home_draw_away,full_time,,draw,2,3.25,3.25
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,0.5,over,0,1.5,1.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,1.5,over,1,3.6,3.6
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,2.5,over,2,10.0,10.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,3.5,over,3,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,0.5,under,4,2.5,2.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,1.5,under,5,1.25,1.25
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,2.5,under,6,1.04,1.04
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,first_half,3.5,under,7,1.01,1.01
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,0.5,over,0,1.06,1.06
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,1.5,over,1,1.44,1.44
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,2.5,over,2,2.5,2.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,3.5,over,3,4.5,4.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,4.5,over,4,11.0,11.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,5.5,over,5,26.0,26.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,0.5,under,6,8.5,8.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,1.5,under,7,2.7,2.7
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,2.5,under,8,1.53,1.53
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,3.5,under,9,1.17,1.17
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,4.5,under,10,1.04,1.04
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,double_chance,full_time,,12,0,1.25,1.25
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,double_chance,full_time,,1X,1,1.08,1.08
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,double_chance,full_time,,X2,2,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,1/1,0,2.38,2.38
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,x/1,1,4.0,4.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,2/1,2,29.0,29.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,1/x,3,19.0,19.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,x/x,4,5.0,5.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,2/x,5,19.0,19.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,1/2,6,67.0,67.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,x/2,7,13.0,13.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,half_full_time,full_time,,2/2,8,12.0,12.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,0,17.0,17.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,1,41.0,41.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,2,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,3,81.0,81.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,4,67.0,67.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,5,101.0,101.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,6,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,7,23.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,8,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,9,67.0,67.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,10,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,11,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,12,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,13,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,14,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,15,7.5,7.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,16,51.0,51.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,17,81.0,81.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,18,126.0,126.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,19,126.0,126.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,20,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,21,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,22,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,23,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,24,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,25,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,26,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,27,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,28,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,29,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,30,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,31,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,32,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,33,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,34,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,35,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,36,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,37,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,38,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,39,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,40,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,41,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,42,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,43,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,44,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,45,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,46,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,47,5.0,5.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,48,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,49,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,50,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,51,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,52,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,53,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,54,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,55,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,56,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,57,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,58,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,59,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,60,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,61,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,62,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,63,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,64,7.5,7.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,65,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,66,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,67,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,68,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,69,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,70,12.0,12.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,71,201.0,201.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,72,6.0,6.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,73,9.0,9.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,74,23.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,75,23.0,23.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,76,34.0,34.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,correct_score,full_time,,,77,11.0,11.0
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,both_teams_to_score,full_time,,yes,0,2.5,2.5
+GHA_20261227T1500_karela_vs_heart-of-lions,0tFiSfwr,Skybet,both_teams_to_score,full_time,,no,1,1.5,1.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,home_draw_away,first_half,,home,0,2.4,2.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,home_draw_away,first_half,,away,1,5.5,5.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,home_draw_away,first_half,,draw,2,1.91,1.93
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,home_draw_away,full_time,,home,0,1.62,1.77
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,home_draw_away,full_time,,away,1,5.5,4.4
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,home_draw_away,full_time,,draw,2,3.1,3.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,draw_no_bet,full_time,,home,0,1.18,1.29
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,draw_no_bet,full_time,,away,1,3.9,3.2
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,over_under,first_half,0.5,over,0,1.55,1.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,over_under,first_half,0.75,over,1,1.8,1.75
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,over_under,first_half,0.5,under,2,2.1,2.2
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,over_under,first_half,0.75,under,3,1.77,1.83
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,over_under,full_time,1.5,over,0,1.55,1.55
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,over_under,full_time,1.5,under,1,2.15,2.15
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,asian_handicap,first_half,0.25,away,0,1.8,1.75
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,asian_handicap,first_half,-0.25,home,1,1.83,1.9
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,asian_handicap,full_time,0.5,away,0,1.87,1.9
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,asian_handicap,full_time,-0.5,home,1,1.77,1.75
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,asian_handicap,full_time,0.75,away,2,1.83,1.8
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,asian_handicap,full_time,-0.75,home,3,1.8,1.85
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,european_handicap,full_time,1.0,away,0,2.15,1.93
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,european_handicap,full_time,-1.0,home,1,3.1,3.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,european_handicap,full_time,-1.0,,2,3.0,3.2
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,double_chance,full_time,,12,0,1.25,1.25
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,double_chance,full_time,,1X,1,1.07,1.13
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,double_chance,full_time,,X2,2,2.15,1.93
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,1/1,0,2.65,2.8
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,x/1,1,3.9,4.33
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,2/1,2,29.0,31.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,1/x,3,17.0,17.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,x/x,4,4.2,4.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,2/x,5,17.0,17.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,1/2,6,56.0,51.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,x/2,7,11.0,9.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,half_full_time,full_time,,2/2,8,9.5,8.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,0,46.0,46.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,1,67.0,71.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,2,2.1,2.2
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,3,2.75,2.85
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,4,6.5,6.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,5,5.0,4.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,6,6.5,6.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,7,15.0,15.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,8,56.0,56.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,9,29.0,26.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,10,21.0,19.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,first_half,,,11,21.0,23.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,0,15.0,17.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,1,41.0,41.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,2,126.0,101.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,3,76.0,61.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,4,61.0,51.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,5,76.0,61.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,6,23.0,31.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,7,34.0,41.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,8,81.0,81.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,9,5.25,5.25
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,10,61.0,76.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,11,81.0,91.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,12,3.85,4.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,13,5.75,5.5
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,14,8.0,7.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,15,5.25,5.75
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,16,8.0,8.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,17,23.0,21.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,18,17.0,13.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,19,23.0,19.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,correct_score,full_time,,,20,10.0,12.0
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,odd_or_even,full_time,,odd,0,1.9,1.87
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,10bet,odd_or_even,full_time,,even,1,1.8,1.83
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,home_draw_away,full_time,,home,0,1.64,1.73
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,home_draw_away,full_time,,away,1,5.0,4.33
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,home_draw_away,full_time,,draw,2,3.14,3.1
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,over_under,full_time,1.5,over,0,1.55,1.55
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,over_under,full_time,1.5,under,1,2.2,2.2
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,double_chance,full_time,,12,0,1.25,1.27
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,double_chance,full_time,,1X,1,1.13,1.15
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,double_chance,full_time,,X2,2,1.86,1.76
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,odd_or_even,full_time,,odd,0,1.87,1.88
+GHA_20261227T1500_holy-stars_vs_aduana-stars,8Q8gnGUD,7BetUK,odd_or_even,full_time,,even,1,1.8,1.8
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,home_draw_away,first_half,,home,0,1.83,2.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,home_draw_away,first_half,,away,1,8.0,7.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,home_draw_away,first_half,,draw,2,2.2,2.1
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,home_draw_away,full_time,,home,0,1.33,1.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,home_draw_away,full_time,,away,1,8.5,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,home_draw_away,full_time,,draw,2,4.2,3.8
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,0.5,over,0,1.4,1.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,1.5,over,1,3.1,3.25
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,2.5,over,2,8.5,9.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,3.5,over,3,26.0,29.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,0.5,under,4,2.75,2.7
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,1.5,under,5,1.33,1.3
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,2.5,under,6,1.05,1.04
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,first_half,3.5,under,7,1.01,1.01
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,0.5,over,0,1.03,1.04
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,1.5,over,1,1.33,1.36
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,2.5,over,2,2.15,2.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,3.5,over,3,4.0,4.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,4.5,over,4,8.5,9.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,5.5,over,5,19.0,21.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,0.5,under,6,9.5,9.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,1.5,under,7,3.0,2.88
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,2.5,under,8,1.65,1.6
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,3.5,under,9,1.2,1.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,4.5,under,10,1.05,1.05
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,double_chance,full_time,,12,0,1.17,1.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,double_chance,full_time,,1X,1,1.05,1.06
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,double_chance,full_time,,X2,2,3.0,2.63
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,1/1,0,2.0,2.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,x/1,1,3.75,4.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,2/1,2,26.0,23.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,1/x,3,19.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,x/x,4,5.5,5.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,2/x,5,19.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,1/2,6,91.0,76.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,x/2,7,15.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,half_full_time,full_time,,2/2,8,13.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,0,13.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,1,46.0,31.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,2,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,3,81.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,4,81.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,5,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,6,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,7,13.0,17.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,8,23.0,29.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,9,76.0,76.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,10,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,11,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,12,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,13,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,14,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,15,8.0,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,16,36.0,51.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,17,67.0,76.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,18,76.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,19,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,20,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,21,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,22,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,23,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,24,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,25,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,26,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,27,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,28,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,29,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,30,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,31,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,32,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,33,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,34,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,35,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,36,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,37,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,38,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,39,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,40,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,41,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,42,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,43,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,44,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,45,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,46,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,47,4.5,4.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,48,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,49,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,50,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,51,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,52,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,53,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,54,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,55,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,56,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,57,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,58,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,59,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,60,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,61,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,62,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,63,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,64,8.0,7.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,65,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,66,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,67,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,68,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,69,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,70,13.0,12.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,71,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,72,5.0,5.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,73,8.5,8.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,74,26.0,21.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,75,23.0,21.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,76,51.0,41.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,correct_score,full_time,,,77,7.5,9.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,both_teams_to_score,full_time,,yes,0,2.63,2.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Paddy Power,both_teams_to_score,full_time,,no,1,1.44,1.53
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,home_draw_away,first_half,,home,0,1.83,2.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,home_draw_away,first_half,,away,1,8.0,7.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,home_draw_away,first_half,,draw,2,2.2,2.1
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,home_draw_away,full_time,,home,0,1.33,1.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,home_draw_away,full_time,,away,1,8.5,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,home_draw_away,full_time,,draw,2,4.2,3.8
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,0.5,over,0,1.4,1.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,1.5,over,1,3.1,3.25
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,2.5,over,2,8.5,9.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,3.5,over,3,26.0,29.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,4.5,over,4,51.0,51.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,5.5,over,5,51.0,51.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,0.5,under,6,2.75,2.7
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,1.5,under,7,1.33,1.3
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,2.5,under,8,1.05,1.04
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,3.5,under,9,1.01,1.01
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,4.5,under,10,1.0,1.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,first_half,5.5,under,11,1.0,1.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,0.5,over,0,1.03,1.04
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,1.5,over,1,1.33,1.36
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,2.5,over,2,2.15,2.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,3.5,over,3,4.0,4.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,4.5,over,4,8.5,9.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,5.5,over,5,19.0,21.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,0.5,under,6,9.5,9.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,1.5,under,7,3.0,2.88
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,2.5,under,8,1.65,1.6
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,3.5,under,9,1.2,1.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,4.5,under,10,1.05,1.05
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,double_chance,full_time,,12,0,1.17,1.22
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,double_chance,full_time,,1X,1,1.06,1.07
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,double_chance,full_time,,X2,2,3.0,2.7
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,1/1,0,2.0,2.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,x/1,1,3.75,4.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,2/1,2,26.0,23.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,1/x,3,19.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,x/x,4,5.5,5.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,2/x,5,19.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,1/2,6,91.0,76.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,x/2,7,15.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,half_full_time,full_time,,2/2,8,13.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,0,13.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,1,46.0,31.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,2,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,3,81.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,4,81.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,5,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,6,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,7,13.0,17.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,8,23.0,29.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,9,76.0,76.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,10,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,11,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,12,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,13,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,14,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,15,8.0,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,16,36.0,51.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,17,67.0,76.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,18,76.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,19,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,20,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,21,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,22,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,23,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,24,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,25,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,26,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,27,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,28,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,29,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,30,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,31,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,32,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,33,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,34,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,35,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,36,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,37,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,38,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,39,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,40,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,41,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,42,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,43,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,44,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,45,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,46,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,47,4.5,4.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,48,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,49,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,50,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,51,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,52,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,53,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,54,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,55,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,56,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,57,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,58,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,59,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,60,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,61,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,62,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,63,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,64,8.0,7.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,65,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,66,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,67,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,68,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,69,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,70,13.0,12.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,71,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,72,5.0,5.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,73,8.5,8.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,74,26.0,21.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,75,23.0,21.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,76,51.0,41.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,correct_score,full_time,,,77,7.5,9.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,both_teams_to_score,full_time,,yes,0,2.63,2.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Betfair,both_teams_to_score,full_time,,no,1,1.44,1.53
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,home_draw_away,full_time,,home,0,1.33,1.43
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,home_draw_away,full_time,,away,1,8.5,7.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,home_draw_away,full_time,,draw,2,3.8,3.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,over_under,full_time,2.5,over,0,2.08,2.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,over_under,full_time,2.5,under,1,1.62,1.55
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,double_chance,full_time,,12,0,1.17,1.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,double_chance,full_time,,1X,1,1.06,1.08
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,double_chance,full_time,,X2,2,2.38,2.17
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,odd_or_even,full_time,,odd,0,1.87,1.87
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,7BetUK,odd_or_even,full_time,,even,1,1.8,1.8
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,home_draw_away,first_half,,home,0,1.87,1.95
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,home_draw_away,first_half,,away,1,8.0,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,home_draw_away,first_half,,draw,2,2.15,2.1
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,home_draw_away,full_time,,home,0,1.33,1.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,home_draw_away,full_time,,away,1,9.6,8.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,home_draw_away,full_time,,draw,2,3.75,3.65
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,draw_no_bet,full_time,,home,0,1.05,1.07
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,draw_no_bet,full_time,,away,1,7.0,6.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,over_under,first_half,0.5,over,0,1.4,1.42
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,over_under,first_half,1.0,over,1,1.93,2.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,over_under,first_half,0.5,under,2,2.45,2.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,over_under,first_half,1.0,under,3,1.67,1.62
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,over_under,full_time,2.5,over,0,2.05,2.15
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,over_under,full_time,2.5,under,1,1.6,1.55
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,asian_handicap,first_half,0.5,away,0,1.8,1.73
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,asian_handicap,first_half,-0.5,home,1,1.83,1.93
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,asian_handicap,full_time,1.0,away,0,1.93,1.93
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,asian_handicap,full_time,-1.0,home,1,1.73,1.73
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,asian_handicap,full_time,1.25,away,2,1.8,1.7
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,asian_handicap,full_time,-1.25,home,3,1.83,1.95
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,european_handicap,full_time,1.0,away,0,3.0,2.75
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,european_handicap,full_time,-1.0,home,1,2.1,2.3
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,european_handicap,full_time,-1.0,,2,3.2,3.1
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,double_chance,full_time,,12,0,1.18,1.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,double_chance,full_time,,1X,1,1.01,1.01
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,double_chance,full_time,,X2,2,3.0,2.75
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,1/1,0,1.95,2.1
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,x/1,1,3.65,3.7
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,2/1,2,26.0,26.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,1/x,3,21.0,19.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,x/x,4,5.25,5.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,2/x,5,21.0,19.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,1/2,6,67.0,61.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,x/2,7,17.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,half_full_time,full_time,,2/2,8,17.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,0,31.0,34.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,1,41.0,41.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,2,2.45,2.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,3,2.55,2.55
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,4,7.0,7.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,5,7.0,6.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,6,4.75,5.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,7,13.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,8,56.0,56.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,9,34.0,31.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,10,34.0,31.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,first_half,,,11,12.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,0,11.0,11.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,1,34.0,34.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,2,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,3,91.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,4,91.0,76.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,5,126.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,6,13.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,7,21.0,23.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,8,61.0,61.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,9,6.5,6.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,10,31.0,34.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,11,46.0,51.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,12,71.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,13,91.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,14,101.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,15,4.2,4.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,16,7.5,7.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,17,15.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,18,4.5,4.75
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,19,7.5,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,20,23.0,23.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,21,26.0,21.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,22,51.0,41.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,correct_score,full_time,,,23,6.5,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,odd_or_even,full_time,,odd,0,1.9,1.9
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,10bet,odd_or_even,full_time,,even,1,1.8,1.8
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,home_draw_away,first_half,,home,0,1.91,2.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,home_draw_away,first_half,,away,1,8.0,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,home_draw_away,first_half,,draw,2,2.25,2.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,home_draw_away,full_time,,home,0,1.33,1.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,home_draw_away,full_time,,away,1,7.0,6.25
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,home_draw_away,full_time,,draw,2,3.9,3.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,0.5,over,0,1.4,1.44
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,1.5,over,1,3.2,3.3
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,2.5,over,2,9.0,9.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,3.5,over,3,26.0,31.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,0.5,under,4,2.75,2.7
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,1.5,under,5,1.33,1.3
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,2.5,under,6,1.05,1.04
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,first_half,3.5,under,7,1.01,1.01
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,0.5,over,0,1.04,1.05
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,1.5,over,1,1.36,1.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,2.5,over,2,2.2,2.25
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,3.5,over,3,4.0,4.33
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,4.5,over,4,8.5,9.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,5.5,over,5,20.0,23.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,0.5,under,6,10.0,10.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,1.5,under,7,3.1,2.88
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,2.5,under,8,1.67,1.62
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,3.5,under,9,1.22,1.2
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,4.5,under,10,1.06,1.06
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,over_under,full_time,5.5,under,11,1.02,1.01
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,double_chance,full_time,,12,0,1.2,1.22
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,double_chance,full_time,,1X,1,1.05,1.07
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,double_chance,full_time,,X2,2,3.0,2.63
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,1/1,0,2.1,2.25
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,x/1,1,4.0,4.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,2/1,2,29.0,26.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,1/x,3,21.0,19.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,x/x,4,6.0,5.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,2/x,5,21.0,19.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,1/2,6,81.0,67.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,x/2,7,17.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,half_full_time,full_time,,2/2,8,15.0,13.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,0,15.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,1,41.0,34.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,2,126.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,3,81.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,4,81.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,5,126.0,101.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,6,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,7,15.0,19.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,8,29.0,29.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,9,67.0,67.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,10,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,11,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,12,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,13,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,14,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,15,8.5,8.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,16,34.0,41.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,17,51.0,67.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,18,67.0,81.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,19,126.0,126.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,20,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,21,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,22,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,23,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,24,126.0,126.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,25,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,26,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,27,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,28,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,29,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,30,126.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,31,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,32,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,33,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,34,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,35,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,36,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,37,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,38,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,39,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,40,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,41,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,42,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,43,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,44,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,45,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,46,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,47,5.0,5.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,48,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,49,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,50,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,51,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,52,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,53,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,54,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,55,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,56,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,57,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,58,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,59,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,60,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,61,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,62,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,63,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,64,9.0,7.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,65,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,66,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,67,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,68,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,69,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,70,15.0,15.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,71,201.0,201.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,72,5.5,6.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,73,9.5,8.5
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,74,29.0,23.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,75,29.0,23.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,76,41.0,41.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,correct_score,full_time,,,77,8.5,10.0
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,both_teams_to_score,full_time,,yes,0,2.63,2.4
+GHA_20261227T1500_dreams-fc_vs_young-apostles,GWL7OCx7,Skybet,both_teams_to_score,full_time,,no,1,1.44,1.53
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,home_draw_away,first_half,,home,0,2.8,2.7
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,home_draw_away,first_half,,away,1,4.5,4.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,home_draw_away,first_half,,draw,2,1.91,1.91
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,home_draw_away,full_time,,home,0,2.0,1.95
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,home_draw_away,full_time,,away,1,3.75,4.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,home_draw_away,full_time,,draw,2,2.9,2.9
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,0.5,over,0,1.5,1.53
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,1.5,over,1,3.75,3.8
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,2.5,over,2,11.0,12.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,3.5,over,3,36.0,36.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,4.5,over,4,51.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,5.5,over,5,51.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,0.5,under,6,2.4,2.4
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,1.5,under,7,1.22,1.22
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,2.5,under,8,1.03,1.03
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,3.5,under,9,1.01,1.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,4.5,under,10,1.0,1.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,first_half,5.5,under,11,1.0,1.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,0.5,over,0,1.06,1.06
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,1.5,over,1,1.5,1.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,2.5,over,2,2.63,2.63
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,3.5,over,3,5.0,5.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,4.5,over,4,12.0,12.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,5.5,over,5,29.0,29.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,0.5,under,6,7.5,7.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,1.5,under,7,2.5,2.45
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,2.5,under,8,1.44,1.44
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,3.5,under,9,1.13,1.13
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,4.5,under,10,1.03,1.03
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,double_chance,full_time,,12,0,1.33,1.36
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,double_chance,full_time,,1X,1,1.22,1.2
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,double_chance,full_time,,X2,2,1.73,1.8
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,1/1,0,3.4,3.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,x/1,1,5.0,4.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,2/1,2,23.0,26.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,1/x,3,13.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,x/x,4,4.2,4.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,2/x,5,13.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,1/2,6,41.0,46.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,x/2,7,8.0,8.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,half_full_time,full_time,,2/2,8,6.5,7.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,0,17.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,1,36.0,36.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,2,81.0,81.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,3,61.0,67.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,4,46.0,56.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,5,61.0,67.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,6,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,7,51.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,8,61.0,61.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,9,81.0,81.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,10,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,11,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,12,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,13,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,14,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,15,6.0,6.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,16,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,17,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,18,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,19,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,20,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,21,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,22,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,23,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,24,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,25,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,26,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,27,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,28,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,29,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,30,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,31,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,32,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,33,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,34,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,35,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,36,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,37,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,38,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,39,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,40,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,41,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,42,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,43,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,44,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,45,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,46,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,47,5.0,4.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,48,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,49,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,50,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,51,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,52,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,53,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,54,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,55,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,56,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,57,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,58,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,59,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,60,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,61,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,62,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,63,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,64,5.5,5.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,65,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,66,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,67,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,68,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,69,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,70,7.5,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,71,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,72,7.5,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,73,8.5,8.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,74,17.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,75,12.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,76,15.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,correct_score,full_time,,,77,15.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,both_teams_to_score,full_time,,yes,0,2.15,2.15
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Betfair,both_teams_to_score,full_time,,no,1,1.62,1.62
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,home_draw_away,full_time,,home,0,2.0,1.82
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,home_draw_away,full_time,,away,1,3.5,4.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,home_draw_away,full_time,,draw,2,2.9,2.9
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,over_under,full_time,1.5,over,0,1.52,1.52
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,over_under,full_time,1.5,under,1,2.25,2.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,double_chance,full_time,,12,0,1.31,1.29
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,double_chance,full_time,,1X,1,1.22,1.18
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,double_chance,full_time,,X2,2,1.57,1.69
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.9
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,7BetUK,odd_or_even,full_time,,even,1,1.79,1.78
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,home_draw_away,first_half,,home,0,2.8,2.7
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,home_draw_away,first_half,,away,1,4.5,4.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,home_draw_away,first_half,,draw,2,1.91,1.91
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,home_draw_away,full_time,,home,0,2.0,1.95
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,home_draw_away,full_time,,away,1,3.75,4.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,home_draw_away,full_time,,draw,2,2.9,2.9
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,0.5,over,0,1.5,1.53
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,1.5,over,1,3.75,3.8
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,2.5,over,2,11.0,12.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,3.5,over,3,36.0,36.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,0.5,under,4,2.4,2.4
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,1.5,under,5,1.22,1.22
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,2.5,under,6,1.03,1.03
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,first_half,3.5,under,7,1.01,1.01
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,0.5,over,0,1.06,1.06
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,1.5,over,1,1.5,1.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,2.5,over,2,2.63,2.63
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,3.5,over,3,5.0,5.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,4.5,over,4,12.0,12.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,5.5,over,5,29.0,29.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,0.5,under,6,7.5,7.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,1.5,under,7,2.5,2.45
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,2.5,under,8,1.44,1.44
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,3.5,under,9,1.13,1.13
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,4.5,under,10,1.03,1.03
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,double_chance,full_time,,12,0,1.33,1.33
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,double_chance,full_time,,1X,1,1.2,1.17
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,double_chance,full_time,,X2,2,1.67,1.73
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,1/1,0,3.4,3.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,x/1,1,5.0,4.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,2/1,2,23.0,26.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,1/x,3,13.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,x/x,4,4.2,4.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,2/x,5,13.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,1/2,6,41.0,46.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,x/2,7,8.0,8.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,half_full_time,full_time,,2/2,8,6.5,7.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,0,17.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,1,36.0,36.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,2,81.0,81.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,3,61.0,67.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,4,46.0,56.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,5,61.0,67.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,6,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,7,51.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,8,61.0,61.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,9,81.0,81.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,10,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,11,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,12,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,13,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,14,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,15,6.0,6.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,16,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,17,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,18,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,19,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,20,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,21,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,22,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,23,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,24,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,25,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,26,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,27,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,28,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,29,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,30,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,31,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,32,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,33,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,34,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,35,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,36,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,37,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,38,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,39,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,40,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,41,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,42,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,43,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,44,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,45,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,46,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,47,5.0,4.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,48,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,49,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,50,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,51,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,52,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,53,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,54,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,55,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,56,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,57,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,58,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,59,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,60,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,61,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,62,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,63,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,64,5.5,5.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,65,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,66,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,67,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,68,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,69,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,70,7.5,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,71,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,72,7.5,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,73,8.5,8.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,74,17.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,75,12.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,76,15.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,correct_score,full_time,,,77,15.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,both_teams_to_score,full_time,,yes,0,2.15,2.15
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Paddy Power,both_teams_to_score,full_time,,no,1,1.62,1.62
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,home_draw_away,first_half,,home,0,2.75,2.75
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,home_draw_away,first_half,,away,1,4.5,5.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,home_draw_away,first_half,,draw,2,1.91,1.91
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,home_draw_away,full_time,,home,0,1.95,1.91
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,home_draw_away,full_time,,away,1,3.5,3.75
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,home_draw_away,full_time,,draw,2,2.8,2.8
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,0.5,over,0,1.53,1.53
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,1.5,over,1,3.8,3.8
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,2.5,over,2,12.0,12.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,3.5,over,3,41.0,41.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,0.5,under,4,2.4,2.4
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,1.5,under,5,1.22,1.22
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,2.5,under,6,1.03,1.03
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,first_half,3.5,under,7,1.01,1.01
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,0.5,over,0,1.07,1.08
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,1.5,over,1,1.5,1.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,2.5,over,2,2.63,2.7
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,3.5,over,3,5.5,5.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,4.5,over,4,12.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,5.5,over,5,31.0,31.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,0.5,under,6,7.5,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,1.5,under,7,2.5,2.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,2.5,under,8,1.44,1.44
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,3.5,under,9,1.14,1.13
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,4.5,under,10,1.03,1.03
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,over_under,full_time,5.5,under,11,1.01,1.01
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,double_chance,full_time,,12,0,1.36,1.36
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,double_chance,full_time,,1X,1,1.25,1.2
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,double_chance,full_time,,X2,2,1.73,1.8
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,1/1,0,3.5,3.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,x/1,1,5.0,5.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,2/1,2,29.0,29.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,1/x,3,15.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,x/x,4,4.33,4.33
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,2/x,5,15.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,1/2,6,41.0,41.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,x/2,7,8.0,8.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,half_full_time,full_time,,2/2,8,6.5,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,0,21.0,21.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,1,41.0,41.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,2,81.0,81.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,3,51.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,4,41.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,5,51.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,6,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,7,41.0,41.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,8,51.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,9,81.0,81.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,10,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,11,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,12,126.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,13,101.0,126.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,14,126.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,15,7.0,6.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,16,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,17,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,18,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,19,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,20,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,21,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,22,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,23,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,24,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,25,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,26,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,27,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,28,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,29,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,30,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,31,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,32,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,33,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,34,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,35,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,36,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,37,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,38,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,39,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,40,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,41,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,42,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,43,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,44,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,45,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,46,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,47,5.5,5.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,48,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,49,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,50,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,51,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,52,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,53,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,54,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,55,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,56,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,57,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,58,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,59,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,60,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,61,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,62,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,63,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,64,6.0,6.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,65,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,66,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,67,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,68,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,69,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,70,8.0,8.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,71,201.0,201.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,72,8.5,8.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,73,9.5,9.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,74,19.0,19.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,75,13.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,76,19.0,21.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,correct_score,full_time,,,77,19.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,both_teams_to_score,full_time,,yes,0,2.2,2.2
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,Skybet,both_teams_to_score,full_time,,no,1,1.67,1.62
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,home_draw_away,first_half,,home,0,2.7,2.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,home_draw_away,first_half,,away,1,4.5,5.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,home_draw_away,first_half,,draw,2,1.91,1.93
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,home_draw_away,full_time,,home,0,1.95,1.8
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,home_draw_away,full_time,,away,1,3.8,4.4
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,home_draw_away,full_time,,draw,2,2.9,3.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,draw_no_bet,full_time,,home,0,1.38,1.29
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,draw_no_bet,full_time,,away,1,2.65,3.1
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,over_under,first_half,0.5,over,0,1.5,1.48
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,over_under,first_half,0.75,over,1,1.7,1.7
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,over_under,first_half,0.5,under,2,2.2,2.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,over_under,first_half,0.75,under,3,1.87,1.87
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,over_under,full_time,1.5,over,0,1.48,1.48
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,over_under,full_time,1.5,under,1,2.3,2.3
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,asian_handicap,first_half,0.25,away,0,1.65,1.73
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,asian_handicap,first_half,-0.25,home,1,2.05,1.93
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,asian_handicap,full_time,0.5,away,0,1.73,1.87
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,asian_handicap,full_time,-0.5,home,1,1.93,1.77
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,european_handicap,full_time,1.0,away,0,1.75,1.91
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,european_handicap,full_time,-1.0,home,1,4.0,3.55
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,european_handicap,full_time,-1.0,,2,3.35,3.2
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,double_chance,full_time,,12,0,1.29,1.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,double_chance,full_time,,1X,1,1.17,1.13
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,double_chance,full_time,,X2,2,1.75,1.91
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,1/1,0,3.2,2.9
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,x/1,1,4.75,4.33
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,2/1,2,29.0,29.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,1/x,3,15.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,x/x,4,4.0,4.2
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,2/x,5,15.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,1/2,6,41.0,46.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,x/2,7,8.0,9.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,half_full_time,full_time,,2/2,8,6.5,8.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,0,46.0,46.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,1,61.0,71.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,2,71.0,71.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,3,2.2,2.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,4,3.1,2.9
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,5,6.0,6.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,6,4.33,4.75
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,7,7.5,7.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,8,15.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,9,46.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,10,21.0,23.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,11,15.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,first_half,,,12,26.0,23.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,0,15.0,15.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,1,34.0,34.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,2,76.0,91.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,3,46.0,51.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,4,34.0,41.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,5,46.0,56.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,6,41.0,31.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,7,41.0,34.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,8,71.0,71.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,9,101.0,101.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,10,5.5,5.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,11,91.0,76.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,12,91.0,91.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,13,4.75,4.33
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,14,5.25,5.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,15,7.0,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,16,7.0,6.25
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,17,7.5,7.5
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,18,15.0,17.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,19,11.0,13.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,20,15.0,19.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,correct_score,full_time,,,21,15.0,12.0
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,odd_or_even,full_time,,odd,0,1.9,1.9
+GHA_20261227T1500_bechem-united_vs_medeama,IgVDZxo8,10bet,odd_or_even,full_time,,even,1,1.8,1.8
