@@ -30,8 +30,8 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 2,2026-08-16,FC Arouca,Moreirense FC,23,1,0,Jóbson Maracás,H,,Own Goal
 2,2026-08-16,FC Arouca,Moreirense FC,30,2,0,José Fontán,H,Lee Hyun-Ju,Goal
 2,2026-08-16,FC Arouca,Moreirense FC,91,3,0,Dylan Nandín,H,Näis Djouahra,Goal
-2,2026-08-16,FC Famalicão,Marítimo M.,21,0,1,Simo,A,,Goal
-2,2026-08-16,FC Famalicão,Marítimo M.,94,0,2,Maurice Boakye,A,,Goal
+2,2026-08-16,FC Famalicão,Marítimo,21,0,1,Simo,A,,Goal
+2,2026-08-16,FC Famalicão,Marítimo,94,0,2,Maurice Boakye,A,,Goal
 2,2026-08-17,Casa Pia AC,SL Benfica,3,0,1,Gianluca Prestianni,A,,Goal
 2,2026-08-17,Casa Pia AC,SL Benfica,14,0,2,Rafa Silva,A,Vangelis Pavlidis,Goal
 2,2026-08-17,Casa Pia AC,SL Benfica,47,0,3,Vangelis Pavlidis,A,,Goal
@@ -39,9 +39,9 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 2,2026-08-17,Casa Pia AC,SL Benfica,54,0,5,Vangelis Pavlidis,A,Leandro Barreiro,Goal
 2,2026-08-17,Casa Pia AC,SL Benfica,58,0,6,Lawrence Ofori,A,,Own Goal
 2,2026-08-17,Casa Pia AC,SL Benfica,61,0,7,Jhon Durán,A,Alexander Bah,Goal
-3,2026-08-22,Marítimo M.,Académico,46,0,1,Soufiane Messeguem,A,,Goal
-3,2026-08-22,Marítimo M.,Académico,70,1,1,Paulo Henrique,H,,Goal
-3,2026-08-22,Marítimo M.,Académico,88,2,1,Adrián Butzke,H,,Penalty - Scored
+3,2026-08-22,Marítimo,Académico,46,0,1,Soufiane Messeguem,A,,Goal
+3,2026-08-22,Marítimo,Académico,70,1,1,Paulo Henrique,H,,Goal
+3,2026-08-22,Marítimo,Académico,88,2,1,Adrián Butzke,H,,Penalty - Scored
 3,2026-08-22,Sporting CP,FC Alverca,2,1,0,Maxi Araújo,H,,Goal
 3,2026-08-22,Sporting CP,FC Alverca,55,2,0,Matheus Mendes,H,,Own Goal
 3,2026-08-22,Sporting CP,FC Alverca,60,3,0,Luis Suárez,H,Geny Catamo,Goal
@@ -55,8 +55,8 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 4,2026-08-28,Rio Ave FC,Sporting CP,26,0,3,Luis Suárez,A,,Goal
 4,2026-08-28,Rio Ave FC,Sporting CP,37,0,4,Luis Suárez,A,Maxi Araújo,Goal
 4,2026-08-29,FC Alverca,Santa Clara,87,0,1,Brenner,A,Welinton Torrão,Goal
-4,2026-08-29,FC Arouca,Marítimo M.,27,0,1,Martín Tejón,A,,Goal
-4,2026-08-29,FC Arouca,Marítimo M.,44,1,1,Espen Van Ee,H,Alfonso Trezza,Goal
+4,2026-08-29,FC Arouca,Marítimo,27,0,1,Martín Tejón,A,,Goal
+4,2026-08-29,FC Arouca,Marítimo,44,1,1,Espen Van Ee,H,Alfonso Trezza,Goal
 4,2026-08-29,Académico,FC Porto,5,0,1,André Silva,A,,Goal
 4,2026-08-29,Académico,FC Porto,20,0,2,Gabri Veiga,A,Pepê,Goal
 4,2026-08-29,Académico,FC Porto,38,0,3,William Gomes,A,Gabri Veiga,Goal
@@ -77,8 +77,8 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 5,2026-09-05,FC Alverca,SC Braga,27,1,0,Chiquinho,H,,Penalty - Scored
 5,2026-09-05,FC Alverca,SC Braga,50,1,1,Pau Víctor,A,Demir Ege Tiknaz,Goal
 5,2026-09-05,FC Alverca,SC Braga,57,1,2,Pau Víctor,A,,Goal
-5,2026-09-05,Marítimo M.,SL Benfica,7,0,1,Leandro Barreiro,A,,Goal
-5,2026-09-05,Marítimo M.,SL Benfica,82,0,2,Gianluca Prestianni,A,,Goal
+5,2026-09-05,Marítimo,SL Benfica,7,0,1,Leandro Barreiro,A,,Goal
+5,2026-09-05,Marítimo,SL Benfica,82,0,2,Gianluca Prestianni,A,,Goal
 5,2026-09-05,Sporting CP,CD Nacional,32,1,0,Luis Suárez,H,,Penalty - Scored
 5,2026-09-05,Sporting CP,CD Nacional,49,2,0,Flávio Gonçalves,H,Luis Suárez,Goal
 5,2026-09-06,Santa Clara,Rio Ave FC,3,1,0,Brenner,H,Vinícius Lopes,Goal
@@ -115,16 +115,16 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 6,2026-09-14,Rio Ave FC,Estrela Amadora,56,1,2,Roland Galcik,H,Diogo Bezerra,Goal
 6,2026-09-14,Rio Ave FC,Estrela Amadora,61,1,3,Abraham Marcus,A,Ianis Stoica,Goal
 6,2026-09-14,Rio Ave FC,Estrela Amadora,78,2,3,Jalen Blesa,H,,Penalty - Scored
-6,2026-09-14,Moreirense FC,Marítimo M.,17,1,0,Manuel Mendonça,H,Tiago Andrade,Goal
-6,2026-09-14,Moreirense FC,Marítimo M.,28,2,0,Leonardo Vonic,H,Kiko Bondoso,Goal
-6,2026-09-14,Moreirense FC,Marítimo M.,86,3,0,Alexandre Parsemain,H,,Penalty - Scored
+6,2026-09-14,Moreirense FC,Marítimo,17,1,0,Manuel Mendonça,H,Tiago Andrade,Goal
+6,2026-09-14,Moreirense FC,Marítimo,28,2,0,Leonardo Vonic,H,Kiko Bondoso,Goal
+6,2026-09-14,Moreirense FC,Marítimo,86,3,0,Alexandre Parsemain,H,,Penalty - Scored
 6,2026-09-14,SC Braga,Estoril Praia,83,1,0,Jonas Wind,H,Gorby,Goal
 7,2026-09-19,CD Nacional,FC Famalicão,7,0,1,Georgios Koutsias,A,Sorriso,Goal
 7,2026-09-19,CD Nacional,FC Famalicão,13,0,2,Sorriso,A,,Goal
 7,2026-09-19,CD Nacional,FC Famalicão,40,0,3,Georgios Koutsias,A,Mathias De Amorim,Goal
 7,2026-09-19,CD Nacional,FC Famalicão,67,0,4,Sorriso,A,Mathias De Amorim,Goal
-7,2026-09-19,Gil Vicente FC,Marítimo M.,7,1,0,Murilo,H,Gil Martins,Goal
-7,2026-09-19,Gil Vicente FC,Marítimo M.,93,1,1,Israel Ayuma,A,Maurice Boakye,Goal
+7,2026-09-19,Gil Vicente FC,Marítimo,7,1,0,Murilo,H,Gil Martins,Goal
+7,2026-09-19,Gil Vicente FC,Marítimo,93,1,1,Israel Ayuma,A,Maurice Boakye,Goal
 7,2026-09-19,FC Alverca,Rio Ave FC,3,1,0,Dawda Camara,H,Chiquinho,Goal
 7,2026-09-19,Sporting CP,FC Arouca,17,1,0,Luis Suárez,H,Iván Fresneda,Goal
 7,2026-09-19,Sporting CP,FC Arouca,81,1,1,José Fontán,A,,Penalty - Scored
@@ -142,9 +142,9 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 8,2026-10-09,SC Braga,Sporting CP,41,1,0,Rui Silva,H,,Own Goal
 8,2026-10-09,SC Braga,Sporting CP,71,1,1,Bernardo,A,,Own Goal
 8,2026-10-09,SC Braga,Sporting CP,82,1,2,Rodrigo Zalazar,A,Geny Catamo,Goal
-8,2026-10-10,Marítimo M.,FC Porto,16,1,0,Gábor Szalai,H,Maxime Dominguez,Goal
-8,2026-10-10,Marítimo M.,FC Porto,42,1,1,Victor Froholdt,A,,Goal
-8,2026-10-10,Marítimo M.,FC Porto,84,1,2,Oskar Pietuszewski,A,Jakub Kiwior,Goal
+8,2026-10-10,Marítimo,FC Porto,16,1,0,Gábor Szalai,H,Maxime Dominguez,Goal
+8,2026-10-10,Marítimo,FC Porto,42,1,1,Victor Froholdt,A,,Goal
+8,2026-10-10,Marítimo,FC Porto,84,1,2,Oskar Pietuszewski,A,Jakub Kiwior,Goal
 8,2026-10-10,Académico,Estoril Praia,29,1,0,Cihan Kahraman,H,Anthony Correia,Goal
 8,2026-10-10,Académico,Estoril Praia,56,1,1,Rafik Guitane,A,João Carvalho,Goal
 8,2026-10-10,Académico,Estoril Praia,88,2,1,Soufiane Messeguem,H,Alejandro Mestanza,Goal
@@ -161,9 +161,9 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 2,2026-10-19,SC Braga,Gil Vicente FC,33,1,0,Pau Víctor,H,,Goal
 2,2026-10-19,SC Braga,Gil Vicente FC,49,1,1,Walace França,A,Murilo,Goal
 2,2026-10-19,SC Braga,Gil Vicente FC,72,1,2,Diogo Travassos,A,,Own Goal
-9,2026-10-23,Vitória SC,Marítimo M.,48,1,0,Paulo Henrique,H,,Own Goal
-9,2026-10-23,Vitória SC,Marítimo M.,60,2,0,Oumar Camara,H,,Goal
-9,2026-10-23,Vitória SC,Marítimo M.,76,3,0,Arnel Jakupovic,H,Samu,Goal
+9,2026-10-23,Vitória SC,Marítimo,48,1,0,Paulo Henrique,H,,Own Goal
+9,2026-10-23,Vitória SC,Marítimo,60,2,0,Oumar Camara,H,,Goal
+9,2026-10-23,Vitória SC,Marítimo,76,3,0,Arnel Jakupovic,H,Samu,Goal
 9,2026-10-24,Estrela Amadora,Casa Pia AC,31,0,1,João Rêgo,A,Mohamed Salah El Boukammiri,Goal
 9,2026-10-24,Estrela Amadora,Casa Pia AC,92,0,2,Lawrence Ofori,A,Henrique Araújo,Goal
 9,2026-10-24,FC Alverca,FC Arouca,24,0,1,Taichi Fukui,A,Javi Sánchez,Goal
@@ -191,8 +191,8 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 10,2026-10-31,FC Porto,Estoril Praia,73,4,0,Gabri Veiga,H,Borja Sainz,Goal
 10,2026-11-01,Académico,Rio Ave FC,69,1,0,Soufiane Messeguem,H,André Clóvis,Goal
 10,2026-11-01,Académico,Rio Ave FC,77,2,0,André Clóvis,H,Alejandro Mestanza,Goal
-10,2026-11-01,Marítimo M.,Santa Clara,36,0,1,Tiago Ribeiro,A,Guilherme Romão,Goal
-10,2026-11-01,Marítimo M.,Santa Clara,60,0,2,Vinícius Lopes,A,Emanuel Moreira,Goal
+10,2026-11-01,Marítimo,Santa Clara,36,0,1,Tiago Ribeiro,A,Guilherme Romão,Goal
+10,2026-11-01,Marítimo,Santa Clara,60,0,2,Vinícius Lopes,A,Emanuel Moreira,Goal
 10,2026-11-01,SC Braga,FC Famalicão,53,1,0,Ricardo Horta,H,Adrian Leon Barisic,Goal
 10,2026-11-01,SC Braga,FC Famalicão,67,2,0,Víctor Rofino,H,,Own Goal
 10,2026-11-01,SC Braga,FC Famalicão,88,3,0,Pau Víctor,H,Víctor Gómez,Goal
@@ -209,9 +209,9 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 11,2026-11-08,Estrela Amadora,SL Benfica,68,1,2,Bernardo Schappo,A,,Own Goal
 11,2026-11-08,Estrela Amadora,SL Benfica,94,1,3,Vangelis Pavlidis,A,Andreas Schjelderup,Goal
 11,2026-11-08,Rio Ave FC,SC Braga,67,0,1,Ricardo Horta,A,,Penalty - Scored
-12,2026-11-27,Marítimo M.,CD Nacional,36,0,1,Song Min-Kyu,A,Miguel Baeza,Goal
-12,2026-11-27,Marítimo M.,CD Nacional,51,0,2,Markus Jensen,A,Chiheb Labidi,Goal
-12,2026-11-27,Marítimo M.,CD Nacional,94,1,2,Samuel Bamba,H,Vladan Danilovic,Goal
+12,2026-11-27,Marítimo,CD Nacional,36,0,1,Song Min-Kyu,A,Miguel Baeza,Goal
+12,2026-11-27,Marítimo,CD Nacional,51,0,2,Markus Jensen,A,Chiheb Labidi,Goal
+12,2026-11-27,Marítimo,CD Nacional,94,1,2,Samuel Bamba,H,Vladan Danilovic,Goal
 12,2026-11-28,Moreirense FC,Santa Clara,38,0,1,Gilberto Batista,A,,Own Goal
 12,2026-11-28,Moreirense FC,Santa Clara,64,0,2,Brenner,A,Djé,Goal
 12,2026-11-28,Académico,FC Alverca,43,0,1,Dawda Camara,A,Chiquinho,Goal
@@ -228,11 +228,11 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 12,2026-11-30,SL Benfica,FC Famalicão,7,1,0,Claudio Echeverri,H,Andreas Schjelderup,Goal
 12,2026-11-30,SL Benfica,FC Famalicão,75,2,0,Vangelis Pavlidis,H,,Penalty - Scored
 12,2026-11-30,SL Benfica,FC Famalicão,78,3,0,Rafa Silva,H,Vangelis Pavlidis,Goal
-13,2026-12-04,Sporting CP,Marítimo M.,21,1,0,Luis Guilherme,H,Sergi Altimira,Goal
-13,2026-12-04,Sporting CP,Marítimo M.,35,1,1,Iván Fresneda,A,,Own Goal
-13,2026-12-04,Sporting CP,Marítimo M.,45,1,2,Vladan Danilovic,A,,Penalty - Scored
-13,2026-12-04,Sporting CP,Marítimo M.,54,2,2,Luis Guilherme,H,João Simões,Goal
-13,2026-12-04,Sporting CP,Marítimo M.,60,3,2,Maxi Araújo,H,,Goal
+13,2026-12-04,Sporting CP,Marítimo,21,1,0,Luis Guilherme,H,Sergi Altimira,Goal
+13,2026-12-04,Sporting CP,Marítimo,35,1,1,Iván Fresneda,A,,Own Goal
+13,2026-12-04,Sporting CP,Marítimo,45,1,2,Vladan Danilovic,A,,Penalty - Scored
+13,2026-12-04,Sporting CP,Marítimo,54,2,2,Luis Guilherme,H,João Simões,Goal
+13,2026-12-04,Sporting CP,Marítimo,60,3,2,Maxi Araújo,H,,Goal
 13,2026-12-05,CD Nacional,SL Benfica,3,0,1,Vangelis Pavlidis,A,,Goal
 13,2026-12-05,CD Nacional,SL Benfica,21,0,2,Gianluca Prestianni,A,Clément Lenglet,Goal
 13,2026-12-05,CD Nacional,SL Benfica,53,0,3,Vangelis Pavlidis,A,Andreas Schjelderup,Goal
@@ -261,9 +261,9 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 14,2026-12-11,Académico,FC Arouca,20,0,1,Barbero,A,,Penalty - Scored
 14,2026-12-11,Académico,FC Arouca,81,1,1,João Guilherme,H,,Goal
 14,2026-12-12,Estoril Praia,Santa Clara,91,1,0,Jordan Holsgrove,H,Yanis Begraoui,Goal
-14,2026-12-12,Marítimo M.,Rio Ave FC,19,0,1,Tamble,A,Gustavo Mancha,Goal
-14,2026-12-12,Marítimo M.,Rio Ave FC,51,1,1,Samuel Bamba,H,Vladan Danilovic,Goal
-14,2026-12-12,Marítimo M.,Rio Ave FC,91,1,2,Jalen Blesa,A,Francisco Petrasso,Goal
+14,2026-12-12,Marítimo,Rio Ave FC,19,0,1,Tamble,A,Gustavo Mancha,Goal
+14,2026-12-12,Marítimo,Rio Ave FC,51,1,1,Samuel Bamba,H,Vladan Danilovic,Goal
+14,2026-12-12,Marítimo,Rio Ave FC,91,1,2,Jalen Blesa,A,Francisco Petrasso,Goal
 14,2026-12-12,Gil Vicente FC,Sporting CP,68,0,1,Gonçalo Inácio,A,Eduardo Felicíssimo,Goal
 14,2026-12-12,Gil Vicente FC,Sporting CP,73,0,2,Rodrigo Zalazar,A,Silas Andersen,Goal
 14,2026-12-12,Gil Vicente FC,Sporting CP,77,0,3,Rodrigo Zalazar,A,Maxi Araújo,Goal
@@ -285,8 +285,8 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 15,2026-12-19,FC Arouca,Casa Pia AC,14,1,1,Barbero,H,,Penalty - Scored
 15,2026-12-20,CD Nacional,Moreirense FC,2,0,1,Leonardo Vonic,A,Álvaro Martínez,Goal
 15,2026-12-20,CD Nacional,Moreirense FC,71,1,1,Allen Obando,H,,Goal
-15,2026-12-20,Estrela Amadora,Marítimo M.,29,0,1,Simo,A,Vladan Danilovic,Goal
-15,2026-12-20,Estrela Amadora,Marítimo M.,47,1,1,Leandro Antonetti,H,,Goal
+15,2026-12-20,Estrela Amadora,Marítimo,29,0,1,Simo,A,Vladan Danilovic,Goal
+15,2026-12-20,Estrela Amadora,Marítimo,47,1,1,Leandro Antonetti,H,,Goal
 15,2026-12-20,Santa Clara,Vitória SC,63,0,1,Gustavo da Silva,A,Arnel Jakupovic,Goal
 15,2026-12-20,Santa Clara,Vitória SC,96,1,1,Fernando,H,,Penalty - Scored
 15,2026-12-21,Rio Ave FC,SL Benfica,11,1,0,Tamble,H,,Goal
@@ -310,3 +310,6 @@ gw,date,home,away,minute,score_home,score_away,scorer,side,assist,type
 15,2026-12-22,Sporting CP,Estoril Praia,36,0,1,Yanis Begraoui,A,João Carvalho,Goal
 15,2026-12-22,Sporting CP,Estoril Praia,49,1,1,Rodrigo Zalazar,H,Luis Guilherme,Goal
 15,2026-12-22,Sporting CP,Estoril Praia,62,2,1,Luis Guilherme,H,Luis Suárez,Goal
+16,2026-12-27,Santa Clara,Estrela Amadora,43,1,0,Pedro Ferreira,H,Fernando,Goal
+16,2026-12-27,Santa Clara,Estrela Amadora,58,2,0,Fernando,H,Edgar Antunes,Goal
+16,2026-12-27,Santa Clara,Estrela Amadora,85,3,0,Luan Patrick,H,,Own Goal

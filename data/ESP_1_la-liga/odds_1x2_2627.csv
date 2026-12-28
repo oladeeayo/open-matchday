@@ -1,105 +1,140 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Betway,1.65,4.0,4.33,1.65,4.0,4.33
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Coral,1.67,4.2,4.6,1.65,4.2,4.8
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Betfred,1.67,4.2,4.6,1.62,4.2,5.0
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,bet365,1.67,3.9,4.5,1.62,4.0,4.75
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Ladbrokes,1.67,4.0,4.5,1.65,4.2,4.6
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Talksportbet,1.62,3.9,4.6,1.6,4.0,4.6
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,SpreadEX,1.67,4.0,4.5,1.67,4.0,4.5
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Betano.co.uk,1.62,3.9,4.6,1.6,4.0,4.6
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Midnite,1.67,4.0,4.6,1.62,4.2,4.75
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,BetVictor,1.62,3.9,4.6,1.6,4.0,4.6
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Betfair,1.67,4.0,4.5,1.62,4.1,4.6
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Paddy Power,1.65,4.0,4.5,1.62,4.0,4.5
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Parimatch.uk,1.62,3.9,4.6,1.6,4.0,4.6
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,Skybet,1.67,4.0,4.5,1.62,4.0,4.6
+ESP_20270104T2000_betis_vs_alaves,pMlqqatB,10bet,1.69,3.9,4.5,1.67,4.0,4.55
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Betano.co.uk,1.85,3.4,3.9,1.73,3.5,4.4
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Unibetuk,1.9,3.4,3.9,1.9,3.4,3.9
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,William Hill,1.85,3.4,4.0,1.85,3.4,4.0
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Ladbrokes,1.91,3.5,4.0,1.85,3.5,4.2
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Talksportbet,1.85,3.4,3.9,1.73,3.5,4.4
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,SpreadEX,1.87,3.5,3.9,1.85,3.6,4.0
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,BetMGM.uk,1.9,3.4,3.85,1.88,3.4,3.8
 ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,bet365,1.85,3.5,4.1,1.9,3.4,4.0
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,10bet,1.89,3.45,4.0,1.81,3.5,4.33
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Midnite,1.85,3.5,4.2,1.91,3.4,4.0
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Coral,1.91,3.5,4.2,1.85,3.6,4.2
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Ladbrokes,1.85,3.5,4.0,1.85,3.5,4.2
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,BetVictor,1.83,3.4,4.0,1.73,3.5,4.4
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Betfair,1.85,3.6,4.0,1.75,3.6,4.5
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Paddy Power,1.83,3.5,4.0,1.75,3.5,4.4
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Parimatch.uk,1.83,3.4,4.0,1.73,3.5,4.4
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Skybet,1.85,3.5,4.0,1.75,3.6,4.5
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Betway,1.8,3.6,3.8,1.8,3.5,4.0
 ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Betfred,1.9,3.5,4.2,1.91,3.5,4.0
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Talksportbet,1.83,3.4,4.0,1.73,3.5,4.4
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Betano.co.uk,1.83,3.4,4.0,1.73,3.5,4.4
-ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,SpreadEX,1.85,3.6,4.0,1.85,3.6,4.0
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Betano.co.uk,2.5,3.4,2.55,2.55,3.4,2.5
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Talksportbet,2.5,3.4,2.55,2.55,3.4,2.5
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Ladbrokes,2.6,3.5,2.6,2.5,3.5,2.6
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,SpreadEX,2.55,3.5,2.55,2.55,3.5,2.55
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Betfred,2.6,3.5,2.63,2.4,3.5,2.8
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,bet365,2.55,3.5,2.55,2.38,3.5,2.75
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Coral,2.6,3.5,2.6,2.5,3.5,2.62
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Betway,2.5,3.5,2.5,2.5,3.5,2.5
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Parimatch.uk,2.5,3.4,2.55,2.55,3.4,2.5
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,10bet,2.55,3.5,2.55,2.44,3.45,2.7
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Skybet,2.6,3.5,2.5,2.6,3.4,2.5
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Paddy Power,2.5,3.4,2.5,2.5,3.4,2.5
-ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,BetVictor,2.5,3.4,2.55,2.55,3.4,2.5
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,BetUK,1.92,3.5,3.9,1.92,3.5,3.9
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Betway,1.85,3.5,3.8,1.8,3.5,4.0
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Coral,1.91,3.5,4.0,1.85,3.6,4.2
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Parimatch.uk,1.85,3.4,3.9,1.73,3.5,4.4
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Skybet,1.85,3.4,4.0,1.75,3.6,4.5
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,10bet,1.92,3.45,3.85,1.81,3.5,4.33
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Paddy Power,1.83,3.4,4.0,1.75,3.5,4.4
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,7BetUK,1.87,3.4,4.0,1.87,3.4,4.0
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Midnite,1.85,3.5,4.2,1.91,3.4,4.0
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,BetVictor,1.85,3.4,3.9,1.73,3.5,4.4
+ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,Betfair,1.85,3.5,4.1,1.75,3.6,4.5
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Unibetuk,2.55,3.5,2.55,2.55,3.5,2.55
 ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Midnite,2.5,3.5,2.6,2.38,3.4,2.8
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,BetVictor,2.5,3.4,2.55,2.55,3.4,2.5
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Paddy Power,2.5,3.4,2.5,2.5,3.4,2.5
 ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Betfair,2.55,3.5,2.5,2.55,3.5,2.5
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,bet365,1.1,9.5,21.0,1.09,9.5,19.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,10bet,1.09,8.7,26.0,1.1,8.7,24.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Midnite,1.09,10.0,19.0,1.09,10.0,19.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Coral,1.12,11.0,15.0,1.11,11.0,15.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Ladbrokes,1.12,11.0,15.0,1.11,11.0,15.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,BetVictor,1.07,9.0,20.0,1.08,8.5,20.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Talksportbet,1.07,9.0,20.0,1.08,8.5,20.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Betfair,1.08,11.0,18.0,1.07,12.0,19.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,SpreadEX,1.07,11.0,19.0,1.07,11.0,19.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Betano.co.uk,1.07,9.0,20.0,1.08,8.5,20.0
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,7BetUK,2.5,3.5,2.55,2.5,3.5,2.55
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Parimatch.uk,2.5,3.4,2.55,2.55,3.4,2.5
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,10bet,2.52,3.5,2.58,2.44,3.45,2.7
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Skybet,2.6,3.5,2.5,2.6,3.4,2.5
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Betway,2.5,3.5,2.5,2.5,3.5,2.5
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Coral,2.6,3.5,2.6,2.5,3.5,2.62
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,BetMGM.uk,2.5,3.45,2.55,2.5,3.45,2.5
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,bet365,2.55,3.5,2.55,2.38,3.5,2.75
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Betfred,2.6,3.5,2.63,2.4,3.5,2.8
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,BetUK,2.55,3.55,2.6,2.55,3.55,2.6
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Ladbrokes,2.6,3.5,2.6,2.5,3.5,2.6
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Talksportbet,2.5,3.4,2.55,2.55,3.4,2.5
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,SpreadEX,2.5,3.5,2.6,2.55,3.5,2.55
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,William Hill,2.5,3.4,2.6,2.5,3.4,2.6
+ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,Betano.co.uk,2.5,3.4,2.55,2.55,3.4,2.5
 ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Betway,1.09,11.0,17.0,1.08,12.0,17.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Coral,1.12,11.0,15.0,1.11,11.0,15.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,BetMGM.uk,1.09,9.0,17.0,1.09,9.0,17.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,bet365,1.1,9.5,21.0,1.09,9.5,19.0
 ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Betfred,1.09,11.0,21.0,1.09,11.0,21.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Paddy Power,1.08,11.0,17.0,1.07,11.0,18.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,BetUK,1.1,10.0,19.0,1.1,10.0,19.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Ladbrokes,1.12,11.0,15.0,1.11,11.0,15.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Talksportbet,1.07,9.0,20.0,1.08,8.5,20.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,SpreadEX,1.07,11.0,19.0,1.07,11.0,19.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,William Hill,1.08,10.0,23.0,1.08,10.0,23.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Betano.co.uk,1.07,9.0,20.0,1.08,8.5,20.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Unibetuk,1.1,8.5,21.0,1.1,8.5,21.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Midnite,1.09,10.0,19.0,1.09,10.0,19.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,BetVictor,1.07,9.0,20.0,1.08,8.5,20.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Paddy Power,1.07,11.0,17.0,1.07,11.0,18.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Betfair,1.07,12.0,18.0,1.07,12.0,19.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,7BetUK,1.07,11.0,18.0,1.07,11.0,18.0
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,10bet,1.09,8.7,26.0,1.1,8.7,24.0
 ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Parimatch.uk,1.07,9.0,20.0,1.08,8.5,20.0
-ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Skybet,1.09,10.5,13.0,1.08,11.0,17.0
-ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,10bet,1.9,3.75,3.6,1.81,3.8,3.9
+ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,Skybet,1.08,11.0,13.0,1.08,11.0,17.0
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Coral,1.95,3.8,3.5,1.95,3.8,3.5
-ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Ladbrokes,1.95,3.75,3.5,1.95,3.75,3.5
-ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Midnite,1.91,3.75,3.6,1.8,3.9,3.9
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,BetMGM.uk,1.92,3.7,3.45,1.91,3.65,3.4
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,bet365,1.9,3.75,3.6,1.8,3.8,3.9
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Midnite,1.91,3.8,3.6,1.8,3.9,3.9
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,BetUK,1.95,3.75,3.55,1.95,3.75,3.55
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Ladbrokes,1.95,3.75,3.5,1.95,3.75,3.5
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,7BetUK,1.89,3.67,3.6,1.89,3.67,3.6
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,10bet,1.9,3.7,3.65,1.81,3.8,3.9
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,William Hill,1.95,3.6,3.5,1.95,3.6,3.5
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Unibetuk,1.93,3.75,3.5,1.93,3.75,3.5
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Betway,1.88,3.75,3.5,1.88,3.75,3.5
-ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Skybet,1.91,3.75,3.6,1.83,3.75,3.8
-ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Betfred,1.91,3.75,3.75,1.8,4.0,4.0
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Betfred,1.91,4.0,3.6,1.8,4.0,4.0
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Talksportbet,1.87,3.7,3.5,1.85,3.6,3.7
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,SpreadEX,1.91,3.75,3.6,1.91,3.75,3.6
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Betano.co.uk,1.87,3.7,3.5,1.85,3.6,3.7
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,BetVictor,1.87,3.7,3.5,1.85,3.6,3.7
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Betfair,1.87,3.75,3.6,1.83,3.75,3.8
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Paddy Power,1.87,3.7,3.6,1.8,3.75,3.8
+ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Skybet,1.91,3.75,3.6,1.83,3.75,3.8
 ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,Parimatch.uk,1.87,3.7,3.5,1.85,3.6,3.7
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,BetMGM.uk,10.0,7.0,1.19,10.0,7.0,1.18
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,bet365,9.5,7.5,1.2,11.0,6.5,1.2
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,William Hill,12.0,6.5,1.2,11.0,6.5,1.22
 ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Midnite,12.0,7.0,1.18,11.0,6.5,1.22
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,BetUK,11.0,7.5,1.2,11.0,7.5,1.2
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,BetVictor,11.5,7.0,1.17,8.5,5.75,1.25
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Betfair,12.0,7.5,1.17,8.0,6.0,1.29
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Paddy Power,12.0,7.0,1.14,7.5,6.0,1.25
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,7BetUK,11.0,7.5,1.17,11.0,7.0,1.18
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,10bet,14.0,6.8,1.17,12.0,6.5,1.2
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Skybet,11.0,7.5,1.17,7.5,6.0,1.29
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Parimatch.uk,11.5,7.0,1.17,8.5,5.75,1.25
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Betway,11.0,7.5,1.18,8.0,6.0,1.25
 ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Coral,10.0,7.5,1.2,9.0,6.5,1.25
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,10bet,13.5,6.75,1.18,12.0,6.5,1.2
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,William Hill,11.0,6.5,1.22,11.0,6.5,1.22
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Unibetuk,11.0,7.0,1.2,11.0,7.0,1.2
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Ladbrokes,10.0,7.0,1.2,9.0,6.5,1.25
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,7BetUK,11.0,7.0,1.18,11.0,7.0,1.18
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,BetMGM.uk,11.0,7.5,1.18,10.0,7.0,1.18
 ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Betfred,12.0,7.5,1.2,12.0,7.0,1.2
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Betway,10.0,7.0,1.18,8.0,6.0,1.25
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Betano.co.uk,11.5,6.5,1.18,8.5,5.75,1.25
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Talksportbet,11.5,6.5,1.18,8.5,5.75,1.25
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,SpreadEX,12.0,7.0,1.18,12.0,7.0,1.18
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,BetVictor,11.5,6.5,1.18,8.5,5.75,1.25
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Betfair,13.0,7.5,1.15,8.0,6.0,1.29
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Parimatch.uk,11.5,6.5,1.18,8.5,5.75,1.25
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Skybet,12.0,7.5,1.17,7.5,6.0,1.29
-ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Paddy Power,13.0,7.5,1.14,7.5,6.0,1.25
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,7BetUK,1.62,4.0,4.75,1.62,4.0,4.75
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Ladbrokes,1.67,4.0,4.6,1.7,4.0,4.33
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,BetUK,1.67,4.1,4.75,1.67,4.1,4.75
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,10bet,1.66,4.1,4.45,1.84,3.7,3.9
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,bet365,10.0,7.5,1.18,11.0,6.5,1.2
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,BetUK,12.0,7.5,1.19,11.0,7.5,1.2
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Ladbrokes,10.0,7.5,1.2,9.0,6.5,1.25
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Talksportbet,11.5,7.0,1.17,8.5,5.75,1.25
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Betano.co.uk,11.5,7.0,1.17,8.5,5.75,1.25
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,SpreadEX,12.0,7.0,1.17,12.0,7.0,1.18
+ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,Unibetuk,12.0,7.0,1.19,11.0,7.0,1.2
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,William Hill,1.67,3.9,4.6,1.67,3.9,4.6
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Unibetuk,1.65,4.0,4.75,1.65,4.0,4.75
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Coral,1.67,4.2,4.6,1.73,4.0,4.4
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,BetMGM.uk,1.64,4.0,4.6,1.64,4.0,4.6
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,bet365,1.67,3.9,4.75,1.83,3.7,3.9
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Midnite,1.67,4.0,4.6,1.83,3.75,3.9
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Betano.co.uk,1.62,3.9,4.6,1.8,3.6,3.9
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Talksportbet,1.62,3.9,4.6,1.8,3.6,3.9
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Ladbrokes,1.67,4.0,4.6,1.7,4.0,4.33
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,SpreadEX,1.65,4.0,4.6,1.65,4.0,4.6
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Unibetuk,1.65,4.0,4.5,1.65,4.0,4.75
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Betfred,1.67,4.2,4.6,1.83,3.75,4.0
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,bet365,1.65,3.9,4.75,1.83,3.7,3.9
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,BetMGM.uk,1.64,4.0,4.5,1.64,4.0,4.6
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,BetUK,1.67,4.1,4.7,1.67,4.1,4.75
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Coral,1.67,4.2,4.6,1.73,4.0,4.4
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Betway,1.62,4.0,4.5,1.73,3.8,4.0
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,10bet,1.66,4.1,4.5,1.84,3.7,3.9
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Parimatch.uk,1.62,3.9,4.6,1.8,3.6,3.9
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Skybet,1.67,4.0,4.6,1.73,3.9,4.2
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Paddy Power,1.62,4.0,4.5,1.7,3.8,4.2
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Skybet,1.62,4.0,4.8,1.73,3.9,4.2
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Paddy Power,1.6,4.0,4.75,1.7,3.8,4.2
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,7BetUK,1.62,4.0,4.75,1.62,4.0,4.75
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Betfair,1.62,4.0,4.75,1.73,3.9,4.2
 ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,BetVictor,1.62,3.9,4.6,1.8,3.6,3.9
-ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Betfair,1.62,4.0,4.6,1.73,3.9,4.2
-ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,Betfred,2.5,3.4,2.8,2.5,3.4,2.75
+ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,Midnite,1.67,4.0,4.6,1.83,3.75,3.9
+ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,bet365,2.45,3.3,2.7,2.4,3.4,2.75
 ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,BetMGM.uk,2.5,3.3,2.65,2.5,3.3,2.65
 ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,BetUK,2.55,3.35,2.75,2.55,3.35,2.75
 ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,Paddy Power,2.45,3.3,2.63,2.5,3.3,2.63
@@ -118,24 +153,24 @@ ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,William Hill,2.5,3.2,2.75,2.5,3.2
 ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,Unibetuk,2.5,3.25,2.7,2.5,3.25,2.7
 ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,Coral,2.6,3.4,2.7,2.6,3.4,2.62
 ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,Betway,2.4,3.3,2.63,2.5,3.3,2.63
-ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,bet365,2.45,3.3,2.7,2.4,3.4,2.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,7BetUK,4.5,3.8,1.68,4.5,3.75,1.69
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,BetMGM.uk,4.2,3.85,1.73,4.2,3.75,1.7
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betfred,4.5,4.0,1.73,4.33,4.0,1.73
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,bet365,4.5,3.75,1.7,4.33,3.9,1.7
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,BetUK,4.33,3.9,1.75,4.4,3.85,1.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betway,4.33,3.8,1.67,4.0,3.8,1.7
+ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,Betfred,2.5,3.4,2.8,2.5,3.4,2.75
 ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Coral,4.4,3.9,1.75,4.33,3.9,1.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betano.co.uk,4.4,3.75,1.67,3.9,3.7,1.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Unibetuk,4.35,3.9,1.73,4.35,3.75,1.73
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,William Hill,4.2,3.75,1.75,4.2,3.75,1.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Ladbrokes,4.33,3.9,1.73,4.2,3.9,1.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Talksportbet,4.4,3.75,1.67,3.9,3.7,1.75
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,BetMGM.uk,4.3,3.85,1.7,4.2,3.75,1.7
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,bet365,4.5,3.75,1.7,4.33,3.9,1.7
 ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Midnite,4.5,3.9,1.7,4.33,4.0,1.7
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,BetVictor,4.4,3.75,1.67,3.9,3.7,1.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betfair,4.4,3.9,1.7,4.33,3.8,1.73
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,BetUK,4.4,3.9,1.73,4.4,3.85,1.75
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,7BetUK,4.5,3.75,1.69,4.5,3.75,1.69
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Ladbrokes,4.33,3.9,1.73,4.2,3.9,1.75
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,10bet,4.5,3.85,1.7,4.4,3.9,1.7
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,William Hill,4.2,3.75,1.75,4.2,3.75,1.75
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Unibetuk,4.5,3.9,1.7,4.35,3.75,1.73
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betway,4.33,3.8,1.67,4.0,3.8,1.7
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betfred,4.5,4.0,1.73,4.33,4.0,1.73
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Talksportbet,4.4,3.75,1.67,3.9,3.7,1.75
 ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,SpreadEX,4.5,3.8,1.7,4.5,3.8,1.73
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,10bet,4.55,3.8,1.7,4.4,3.9,1.7
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Parimatch.uk,4.4,3.75,1.67,3.9,3.7,1.75
-ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Skybet,4.33,3.8,1.7,4.33,3.8,1.73
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betano.co.uk,4.4,3.75,1.67,3.9,3.7,1.75
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,BetVictor,4.4,3.75,1.67,3.9,3.7,1.75
 ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Paddy Power,4.33,3.8,1.7,4.2,3.8,1.7
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Betfair,4.4,3.9,1.7,4.33,3.8,1.73
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Skybet,4.33,3.8,1.7,4.33,3.8,1.73
+ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,Parimatch.uk,4.4,3.75,1.67,3.9,3.7,1.75

@@ -1,51 +1,76 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Unibetuk,5.75,4.0,1.48,5.5,4.0,1.52
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Paddy Power,5.5,4.0,1.44,5.5,4.0,1.44
 SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,bet365,6.0,3.9,1.45,6.0,3.9,1.45
 SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,7BetUK,5.5,3.8,1.48,5.33,3.8,1.5
-SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,BetUK,5.75,4.1,1.48,5.0,3.9,1.58
-SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,BetMGM.uk,5.6,4.1,1.48,4.9,3.85,1.57
-SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,William Hill,5.5,3.8,1.53,5.0,3.8,1.53
-SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Betfred,5.5,3.75,1.5,5.0,4.0,1.5
-SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Betfair,5.5,4.2,1.5,5.5,4.2,1.5
-SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Paddy Power,5.5,4.0,1.44,5.5,4.0,1.44
 SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Skybet,4.8,3.8,1.44,5.0,3.8,1.44
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,BetMGM.uk,1.53,3.8,5.25,1.52,3.9,5.4
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,BetUK,1.55,3.85,5.4,1.53,3.95,5.5
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Betfred,1.53,3.6,5.0,1.53,3.6,5.0
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Betfair,1.57,3.9,5.5,1.62,3.75,5.5
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,bet365,1.55,3.6,5.25,1.57,3.6,5.0
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Skybet,1.53,3.5,4.75,1.55,3.4,4.6
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,William Hill,1.57,3.6,5.0,1.65,3.4,5.0
-SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Unibetuk,1.54,3.75,5.5,1.6,3.6,5.25
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Parimatch.uk,5.75,3.9,1.5,5.75,3.9,1.5
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Betfair,5.5,4.2,1.5,5.5,4.2,1.5
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,BetVictor,5.75,3.9,1.5,5.75,3.9,1.5
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Talksportbet,5.75,3.9,1.5,5.75,3.9,1.5
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,SpreadEX,5.25,3.9,1.5,5.25,3.9,1.5
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,William Hill,5.5,3.8,1.53,5.0,3.8,1.53
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Unibetuk,5.5,4.0,1.5,5.5,4.0,1.52
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Betano.co.uk,5.75,3.9,1.5,5.75,3.9,1.5
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,BetMGM.uk,5.4,4.1,1.48,4.9,3.85,1.57
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,BetUK,5.5,4.1,1.5,5.0,3.9,1.58
+SCO_20270102T1500_stenhousemuir_vs_partick,Sn5MylN8,Betfred,5.5,3.75,1.5,5.0,4.0,1.5
 SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Paddy Power,1.53,3.8,5.0,1.57,3.6,5.0
 SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,7BetUK,1.53,3.6,5.33,1.5,3.6,5.67
-SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Skybet,3.9,3.3,1.67,4.33,3.5,1.55
-SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Betfair,4.4,3.7,1.75,5.0,4.0,1.62
-SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,BetUK,4.2,3.65,1.73,3.25,3.3,2.08
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,bet365,1.55,3.6,5.25,1.57,3.6,5.0
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,BetMGM.uk,1.53,3.8,5.25,1.52,3.9,5.4
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Betfred,1.53,3.6,5.0,1.53,3.6,5.0
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,BetUK,1.55,3.85,5.4,1.53,3.95,5.5
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Unibetuk,1.54,3.75,5.5,1.6,3.6,5.25
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,William Hill,1.57,3.6,5.0,1.65,3.4,5.0
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Betano.co.uk,1.55,3.7,5.5,1.57,3.6,5.5
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Talksportbet,1.55,3.7,5.5,1.57,3.6,5.5
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,SpreadEX,1.55,3.6,5.0,1.55,3.6,5.0
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Betfair,1.57,3.9,5.5,1.62,3.75,5.5
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,BetVictor,1.55,3.7,5.5,1.57,3.6,5.5
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Skybet,1.53,3.5,4.75,1.55,3.4,4.6
+SCO_20270102T1500_raith_vs_arbroath,29DzEpV1,Parimatch.uk,1.55,3.7,5.5,1.57,3.6,5.5
 SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,BetMGM.uk,4.1,3.6,1.73,3.2,3.3,2.08
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,BetUK,4.2,3.65,1.73,3.25,3.3,2.08
 SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Betfred,4.0,3.4,1.73,4.0,3.4,1.73
 SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,bet365,4.0,3.5,1.73,4.0,3.5,1.73
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,SpreadEX,4.33,3.5,1.67,4.33,3.5,1.67
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Talksportbet,4.33,3.6,1.7,4.4,3.6,1.7
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,William Hill,4.33,3.4,1.73,4.2,3.4,1.75
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Unibetuk,4.25,3.6,1.75,4.5,3.75,1.65
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Betano.co.uk,4.33,3.6,1.7,4.4,3.6,1.7
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Betfair,4.4,3.7,1.75,5.0,4.0,1.62
 SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Paddy Power,4.2,3.6,1.7,4.75,3.8,1.57
 SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,7BetUK,4.5,3.4,1.65,4.2,3.4,1.7
-SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Unibetuk,4.25,3.6,1.75,4.5,3.75,1.65
-SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,William Hill,4.33,3.4,1.73,4.2,3.4,1.75
-SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,BetMGM.uk,5.4,4.1,1.48,5.6,4.1,1.48
-SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,William Hill,5.5,3.8,1.5,5.5,3.9,1.5
-SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,bet365,5.0,3.9,1.53,5.0,3.9,1.53
-SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,7BetUK,5.5,4.0,1.45,5.5,4.0,1.45
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,BetVictor,4.33,3.6,1.7,4.4,3.6,1.7
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Skybet,3.9,3.3,1.67,4.33,3.5,1.55
+SCO_20270102T1500_queen-s-park_vs_ayr,fqASF60k,Parimatch.uk,4.33,3.6,1.7,4.4,3.6,1.7
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,SpreadEX,5.25,3.9,1.47,5.25,3.9,1.47
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Talksportbet,5.75,3.9,1.5,5.75,3.9,1.5
 SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Unibetuk,5.5,4.0,1.5,5.75,4.0,1.5
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Betano.co.uk,5.75,3.9,1.5,5.75,3.9,1.5
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,William Hill,5.5,3.8,1.5,5.5,3.9,1.5
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,BetMGM.uk,5.4,4.1,1.48,5.6,4.1,1.48
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,bet365,5.5,4.1,1.48,5.0,3.9,1.53
 SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,BetUK,5.5,4.1,1.5,5.75,4.1,1.48
-SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Betfair,6.0,4.33,1.47,6.0,4.33,1.47
 SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Betfred,5.5,4.0,1.44,5.5,4.0,1.44
 SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Paddy Power,5.5,4.2,1.44,5.5,4.2,1.44
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,7BetUK,5.5,4.0,1.45,5.5,4.0,1.45
 SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Skybet,5.0,3.8,1.44,5.0,3.8,1.44
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Parimatch.uk,5.75,3.9,1.5,5.75,3.9,1.5
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,Betfair,6.0,4.33,1.47,6.0,4.33,1.47
+SCO_20270102T1500_morton_vs_livingston,jmLlNl8F,BetVictor,5.75,3.9,1.5,5.75,3.9,1.5
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Unibetuk,3.1,3.1,2.25,2.6,3.1,2.6
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Betano.co.uk,3.0,3.2,2.25,3.0,3.2,2.25
 SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,William Hill,3.0,2.9,2.3,2.62,2.9,2.6
-SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Betfair,3.1,3.1,2.3,2.7,3.1,2.63
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Talksportbet,3.0,3.2,2.25,3.0,3.2,2.25
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,SpreadEX,3.0,3.0,2.2,3.0,3.0,2.2
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,BetUK,3.05,3.15,2.25,2.4,3.35,2.65
 SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,BetMGM.uk,3.0,3.15,2.2,2.38,3.35,2.65
 SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Betfred,2.88,3.1,2.2,2.5,3.0,2.6
-SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,BetUK,3.05,3.15,2.25,2.4,3.35,2.65
-SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,bet365,3.0,3.3,2.1,2.7,3.25,2.3
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,bet365,2.9,3.3,2.15,2.7,3.25,2.3
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Skybet,2.88,2.88,2.15,2.5,2.88,2.45
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Parimatch.uk,3.0,3.2,2.25,3.0,3.2,2.25
 SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Paddy Power,3.0,3.0,2.2,2.63,3.0,2.5
 SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,7BetUK,3.0,3.0,2.2,2.6,3.0,2.5
-SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Unibetuk,3.1,3.1,2.25,2.6,3.1,2.6
-SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Skybet,2.88,2.88,2.15,2.5,2.88,2.45
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,Betfair,3.1,3.1,2.3,2.7,3.1,2.63
+SCO_20270102T1500_inverness_vs_dunfermline,bDOdLSxS,BetVictor,3.0,3.2,2.25,3.0,3.2,2.25

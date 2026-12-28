@@ -9,66 +9,6 @@ gw,date,time,home,away
 19,2026-12-28,16:00,Plateau United,Rangers Int'l
 19,2026-12-28,16:00,Ranchers Bees,Sporting Lagos
 19,2026-12-28,16:00,Warri Wolves,Barau
-21,2027-01-16,16:00,Inter Lagos,Shooting
-21,2027-01-17,16:00,Enyimba,Niger Tornadoes
-21,2027-01-17,16:00,Kano Pillars,Kwara
-21,2027-01-17,16:00,Katsina Utd,Rangers Int'l
-21,2027-01-17,16:00,Kun Khalifa,Abia Warriors
-21,2027-01-17,16:00,Nasarawa,Barau
-21,2027-01-17,16:00,Plateau United,Rivers United
-21,2027-01-17,16:00,Ranchers Bees,Ikorodu City
-21,2027-01-17,16:00,Sporting Lagos,Doma United
-21,2027-01-17,16:00,Warri Wolves,Bendel
-22,2027-01-20,16:00,Abia Warriors,Ranchers Bees
-22,2027-01-20,16:00,Barau,Kun Khalifa
-22,2027-01-20,16:00,Bendel,Nasarawa
-22,2027-01-20,16:00,Doma United,Inter Lagos
-22,2027-01-20,16:00,Ikorodu City,Sporting Lagos
-22,2027-01-20,16:00,Kwara,Plateau United
-22,2027-01-20,16:00,Niger Tornadoes,Kano Pillars
-22,2027-01-20,16:00,Rangers Int'l,Warri Wolves
-22,2027-01-20,16:00,Rivers United,Katsina Utd
-22,2027-01-20,16:00,Shooting,Enyimba
-23,2027-01-23,16:00,Ikorodu City,Abia Warriors
-23,2027-01-24,16:00,Enyimba,Doma United
-23,2027-01-24,16:00,Kano Pillars,Shooting
-23,2027-01-24,16:00,Katsina Utd,Kwara
-23,2027-01-24,16:00,Kun Khalifa,Bendel
-23,2027-01-24,16:00,Nasarawa,Rangers Int'l
-23,2027-01-24,16:00,Plateau United,Niger Tornadoes
-23,2027-01-24,16:00,Ranchers Bees,Barau
-23,2027-01-24,16:00,Sporting Lagos,Inter Lagos
-23,2027-01-24,16:00,Warri Wolves,Rivers United
-24,2027-01-30,16:00,Doma United,Kano Pillars
-24,2027-01-31,16:00,Abia Warriors,Sporting Lagos
-24,2027-01-31,16:00,Barau,Ikorodu City
-24,2027-01-31,16:00,Bendel,Ranchers Bees
-24,2027-01-31,16:00,Inter Lagos,Enyimba
-24,2027-01-31,16:00,Kwara,Warri Wolves
-24,2027-01-31,16:00,Niger Tornadoes,Katsina Utd
-24,2027-01-31,16:00,Rangers Int'l,Kun Khalifa
-24,2027-01-31,16:00,Rivers United,Nasarawa
-24,2027-01-31,16:00,Shooting,Plateau United
-25,2027-02-10,16:00,Abia Warriors,Barau
-25,2027-02-10,16:00,Ikorodu City,Bendel
-25,2027-02-10,16:00,Kano Pillars,Inter Lagos
-25,2027-02-10,16:00,Katsina Utd,Shooting
-25,2027-02-10,16:00,Kun Khalifa,Rivers United
-25,2027-02-10,16:00,Nasarawa,Kwara
-25,2027-02-10,16:00,Plateau United,Doma United
-25,2027-02-10,16:00,Ranchers Bees,Rangers Int'l
-25,2027-02-10,16:00,Warri Wolves,Niger Tornadoes
-25,2027-02-11,16:00,Sporting Lagos,Enyimba
-26,2027-02-13,16:00,Doma United,Katsina Utd
-26,2027-02-14,16:00,Barau,Sporting Lagos
-26,2027-02-14,16:00,Bendel,Abia Warriors
-26,2027-02-14,16:00,Enyimba,Kano Pillars
-26,2027-02-14,16:00,Inter Lagos,Plateau United
-26,2027-02-14,16:00,Kwara,Kun Khalifa
-26,2027-02-14,16:00,Niger Tornadoes,Nasarawa
-26,2027-02-14,16:00,Rangers Int'l,Ikorodu City
-26,2027-02-14,16:00,Rivers United,Ranchers Bees
-26,2027-02-14,16:00,Shooting,Warri Wolves
 27,2027-02-20,16:00,Sporting Lagos,Kano Pillars
 27,2027-02-21,16:00,Abia Warriors,Rangers Int'l
 27,2027-02-21,16:00,Barau,Bendel
@@ -109,3 +49,73 @@ gw,date,time,home,away
 30,2027-03-14,16:00,Rangers Int'l,Sporting Lagos
 30,2027-03-14,16:00,Rivers United,Bendel
 30,2027-03-14,16:00,Shooting,Ikorodu City
+31,2027-03-20,16:00,Ikorodu City,Doma United
+31,2027-03-21,16:00,Abia Warriors,Shooting
+31,2027-03-21,16:00,Barau,Niger Tornadoes
+31,2027-03-21,16:00,Bendel,Kwara
+31,2027-03-21,16:00,Kun Khalifa,Enyimba
+31,2027-03-21,16:00,Nasarawa,Kano Pillars
+31,2027-03-21,16:00,Ranchers Bees,Inter Lagos
+31,2027-03-21,16:00,Rangers Int'l,Rivers United
+31,2027-03-21,16:00,Sporting Lagos,Katsina Utd
+31,2027-03-21,16:00,Warri Wolves,Plateau United
+32,2027-03-27,16:00,Doma United,Abia Warriors
+32,2027-03-28,16:00,Enyimba,Ranchers Bees
+32,2027-03-28,16:00,Inter Lagos,Ikorodu City
+32,2027-03-28,16:00,Kano Pillars,Kun Khalifa
+32,2027-03-28,16:00,Katsina Utd,Warri Wolves
+32,2027-03-28,16:00,Kwara,Rangers Int'l
+32,2027-03-28,16:00,Niger Tornadoes,Bendel
+32,2027-03-28,16:00,Plateau United,Nasarawa
+32,2027-03-28,16:00,Rivers United,Sporting Lagos
+32,2027-03-28,16:00,Shooting,Barau
+33,2027-04-03,16:00,Sporting Lagos,Warri Wolves
+33,2027-04-04,16:00,Abia Warriors,Inter Lagos
+33,2027-04-04,16:00,Barau,Doma United
+33,2027-04-04,16:00,Bendel,Shooting
+33,2027-04-04,16:00,Ikorodu City,Enyimba
+33,2027-04-04,16:00,Kun Khalifa,Plateau United
+33,2027-04-04,16:00,Nasarawa,Katsina Utd
+33,2027-04-04,16:00,Ranchers Bees,Kano Pillars
+33,2027-04-04,16:00,Rangers Int'l,Niger Tornadoes
+33,2027-04-04,16:00,Rivers United,Kwara
+34,2027-04-10,16:00,Doma United,Bendel
+34,2027-04-11,16:00,Enyimba,Abia Warriors
+34,2027-04-11,16:00,Inter Lagos,Barau
+34,2027-04-11,16:00,Kano Pillars,Ikorodu City
+34,2027-04-11,16:00,Katsina Utd,Kun Khalifa
+34,2027-04-11,16:00,Kwara,Sporting Lagos
+34,2027-04-11,16:00,Niger Tornadoes,Rivers United
+34,2027-04-11,16:00,Plateau United,Ranchers Bees
+34,2027-04-11,16:00,Shooting,Rangers Int'l
+34,2027-04-11,16:00,Warri Wolves,Nasarawa
+35,2027-04-18,16:00,Abia Warriors,Kano Pillars
+35,2027-04-18,16:00,Barau,Enyimba
+35,2027-04-18,16:00,Bendel,Inter Lagos
+35,2027-04-18,16:00,Ikorodu City,Plateau United
+35,2027-04-18,16:00,Kun Khalifa,Warri Wolves
+35,2027-04-18,16:00,Kwara,Niger Tornadoes
+35,2027-04-18,16:00,Ranchers Bees,Katsina Utd
+35,2027-04-18,16:00,Rangers Int'l,Doma United
+35,2027-04-18,16:00,Rivers United,Shooting
+35,2027-04-18,16:00,Sporting Lagos,Nasarawa
+36,2027-05-09,16:00,Doma United,Rivers United
+36,2027-05-09,16:00,Enyimba,Bendel
+36,2027-05-09,16:00,Inter Lagos,Rangers Int'l
+36,2027-05-09,16:00,Kano Pillars,Barau
+36,2027-05-09,16:00,Katsina Utd,Ikorodu City
+36,2027-05-09,16:00,Nasarawa,Kun Khalifa
+36,2027-05-09,16:00,Niger Tornadoes,Sporting Lagos
+36,2027-05-09,16:00,Plateau United,Abia Warriors
+36,2027-05-09,16:00,Shooting,Kwara
+36,2027-05-09,16:00,Warri Wolves,Ranchers Bees
+37,2027-05-16,16:00,Abia Warriors,Katsina Utd
+37,2027-05-16,16:00,Barau,Plateau United
+37,2027-05-16,16:00,Bendel,Kano Pillars
+37,2027-05-16,16:00,Ikorodu City,Warri Wolves
+37,2027-05-16,16:00,Kwara,Doma United
+37,2027-05-16,16:00,Niger Tornadoes,Shooting
+37,2027-05-16,16:00,Ranchers Bees,Nasarawa
+37,2027-05-16,16:00,Rangers Int'l,Enyimba
+37,2027-05-16,16:00,Rivers United,Inter Lagos
+37,2027-05-16,16:00,Sporting Lagos,Kun Khalifa

@@ -1,14 +1,14 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-13,2027-01-03,17:00,Hatta,Shabab Al Ahli Dubai,UAE_20270103T1600_hatta_vs_shabab-al-ahli-dubai,CKSVLBx8,2027-01-03T16:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
-13,2027-01-03,17:00,Al Wahda,Al Jazira,UAE_20270103T1600_al-wahda_vs_al-jazira,Kp2FTNeE,2027-01-03T16:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
-13,2027-01-03,13:55,Khorfakkan,Ittihad Kalba,UAE_20270103T1255_khorfakkan_vs_ittihad-kalba,SA5NR1QQ,2027-01-03T12:55:00Z,0,,,,,,,2026-12-27T05:10:11Z
-13,2027-01-03,13:55,Bani Yas,Al Sharjah,UAE_20270103T1255_bani-yas_vs_al-sharjah,x4c9IcmD,2027-01-03T12:55:00Z,0,,,,,,,2026-12-27T05:10:11Z
-13,2027-01-02,17:00,Al Wasl,Al Nasr,UAE_20270102T1600_al-wasl_vs_al-nasr,Ucpet1uK,2027-01-02T16:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
-13,2027-01-02,17:00,Al Dhafra,Ajman,UAE_20270102T1600_al-dhafra_vs_ajman,OtigMull,2027-01-02T16:00:00Z,0,,,,,,,2026-12-27T05:10:11Z
-13,2027-01-02,13:55,United FC,Al Ain,UAE_20270102T1255_united-fc_vs_al-ain,W6f1KJI0,2027-01-02T12:55:00Z,0,,,,,,,2026-12-27T05:10:11Z
-7,2026-12-30,16:45,Al Jazira,Bani Yas,UAE_20261230T1545_al-jazira_vs_bani-yas,EikHQuNq,2026-12-30T15:45:00Z,8,1.45,4.5,6.5,1.91,1.67,Skybet,2026-12-27T05:10:11Z
-7,2026-12-30,13:55,Shabab Al Ahli Dubai,Ittihad Kalba,UAE_20261230T1255_shabab-al-ahli-dubai_vs_ittihad-kalba,2VdVZq0c,2026-12-30T12:55:00Z,5,1.54,4.3,5.6,1.73,1.57,10bet,2026-12-27T05:10:11Z
-7,2026-12-30,13:55,Al Wahda,Hatta,UAE_20261230T1255_al-wahda_vs_hatta,Ae0wYNU9,2026-12-30T12:55:00Z,5,1.4,5.0,6.5,1.8,1.54,Unibetuk,2026-12-27T05:10:11Z
-7,2026-12-29,16:45,Al Ain,Ajman,UAE_20261229T1545_al-ain_vs_ajman,YeG5JOFG,2026-12-29T15:45:00Z,9,1.32,5.33,7.5,1.73,1.42,10bet,2026-12-27T05:10:11Z
-7,2026-12-29,13:55,United FC,Khorfakkan,UAE_20261229T1255_united-fc_vs_khorfakkan,AyAqCt8j,2026-12-29T12:55:00Z,1,2.26,3.45,2.78,1.48,1.62,10bet,2026-12-27T05:10:11Z
-7,2026-12-29,13:55,Al Sharjah,Al Nasr,UAE_20261229T1255_al-sharjah_vs_al-nasr,IL3oW1aM,2026-12-29T12:55:00Z,5,2.12,3.4,3.1,1.62,1.75,Unibetuk,2026-12-27T05:10:11Z
+13,2027-01-03,17:00,Hatta,Shabab Al Ahli Dubai,UAE_20270103T1600_hatta_vs_shabab-al-ahli-dubai,CKSVLBx8,2027-01-03T16:00:00Z,0,,,,,,,2026-12-28T05:37:18Z
+13,2027-01-03,17:00,Al Wahda,Al Jazira,UAE_20270103T1600_al-wahda_vs_al-jazira,Kp2FTNeE,2027-01-03T16:00:00Z,0,,,,,,,2026-12-28T05:37:18Z
+13,2027-01-03,13:55,Khorfakkan,Ittihad Kalba,UAE_20270103T1255_khorfakkan_vs_ittihad-kalba,SA5NR1QQ,2027-01-03T12:55:00Z,0,,,,,,,2026-12-28T05:37:18Z
+13,2027-01-03,13:55,Bani Yas,Al Sharjah,UAE_20270103T1255_bani-yas_vs_al-sharjah,x4c9IcmD,2027-01-03T12:55:00Z,0,,,,,,,2026-12-28T05:37:18Z
+13,2027-01-02,17:00,Al Wasl,Al Nasr,UAE_20270102T1600_al-wasl_vs_al-nasr,Ucpet1uK,2027-01-02T16:00:00Z,0,,,,,,,2026-12-28T05:37:18Z
+13,2027-01-02,17:00,Al Dhafra,Ajman,UAE_20270102T1600_al-dhafra_vs_ajman,OtigMull,2027-01-02T16:00:00Z,0,,,,,,,2026-12-28T05:37:18Z
+13,2027-01-02,13:55,United FC,Al Ain,UAE_20270102T1255_united-fc_vs_al-ain,W6f1KJI0,2027-01-02T12:55:00Z,0,,,,,,,2026-12-28T05:37:18Z
+7,2026-12-30,16:45,Al Jazira,Bani Yas,UAE_20261230T1545_al-jazira_vs_bani-yas,EikHQuNq,2026-12-30T15:45:00Z,9,1.42,4.6,6.5,1.91,1.67,Skybet,2026-12-28T05:37:18Z
+7,2026-12-30,13:55,Shabab Al Ahli Dubai,Ittihad Kalba,UAE_20261230T1255_shabab-al-ahli-dubai_vs_ittihad-kalba,2VdVZq0c,2026-12-30T12:55:00Z,6,1.52,4.25,5.5,1.67,1.58,Unibetuk,2026-12-28T05:37:18Z
+7,2026-12-30,13:55,Al Wahda,Hatta,UAE_20261230T1255_al-wahda_vs_hatta,Ae0wYNU9,2026-12-30T12:55:00Z,6,1.4,5.0,6.5,1.8,1.54,Unibetuk,2026-12-28T05:37:18Z
+7,2026-12-29,16:45,Al Ain,Ajman,UAE_20261229T1545_al-ain_vs_ajman,YeG5JOFG,2026-12-29T15:45:00Z,10,1.32,5.25,7.5,1.75,1.44,Ladbrokes,2026-12-28T05:37:18Z
+7,2026-12-29,13:55,United FC,Khorfakkan,UAE_20261229T1255_united-fc_vs_khorfakkan,AyAqCt8j,2026-12-29T12:55:00Z,1,2.32,3.45,2.72,1.48,1.62,10bet,2026-12-28T05:37:18Z
+7,2026-12-29,13:55,Al Sharjah,Al Nasr,UAE_20261229T1255_al-sharjah_vs_al-nasr,IL3oW1aM,2026-12-29T12:55:00Z,9,2.12,3.5,3.1,1.62,1.75,Unibetuk,2026-12-28T05:37:18Z
