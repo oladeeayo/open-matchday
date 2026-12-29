@@ -1,16 +1,4 @@
 gw,date,time,home,away
-24,2026-12-28,16:00,AFC Totton,Farnborough
-24,2026-12-28,16:00,Billericay,Chelmsford
-24,2026-12-28,16:00,Braintree,Folkestone
-24,2026-12-28,16:00,Chesham,Slough
-24,2026-12-28,16:00,Dag & Red,Maidstone
-24,2026-12-28,16:00,Dover,Ebbsfleet
-24,2026-12-28,16:00,Farnham,Dorking
-24,2026-12-28,16:00,Hampton & Richmond,Hemel Hempstead
-24,2026-12-28,16:00,Horsham FC,Tonbridge
-24,2026-12-28,16:00,Maidenhead,Walton & Hersham
-24,2026-12-28,16:00,Torquay,Salisbury
-24,2026-12-28,16:00,Weston-super-Mare,Truro
 25,2027-01-02,16:00,AFC Totton,Truro
 25,2027-01-02,16:00,Billericay,Folkestone
 25,2027-01-02,16:00,Braintree,Ebbsfleet
@@ -38,7 +26,6 @@ gw,date,time,home,away
 20,2027-01-12,20:45,Chesham,Salisbury
 16,2027-01-12,20:45,Folkestone,Truro
 12,2027-01-12,20:45,Walton & Hersham,Dover
-27,2027-01-16,16:00,AFC Totton,Dover
 27,2027-01-16,16:00,Braintree,Dorking
 27,2027-01-16,16:00,Farnborough,Walton & Hersham
 27,2027-01-16,16:00,Folkestone,Salisbury
@@ -112,3 +99,15 @@ gw,date,time,home,away
 32,2027-02-13,16:00,Slough,Maidstone
 32,2027-02-13,16:00,Torquay,Walton & Hersham
 32,2027-02-13,16:00,Weston-super-Mare,Dorking
+33,2027-02-15,20:45,Chelmsford,Dover
+33,2027-02-16,20:45,Dag & Red,Braintree
+33,2027-02-16,20:45,Ebbsfleet,Maidstone
+33,2027-02-16,20:45,Farnham,Chesham
+33,2027-02-16,20:45,Folkestone,Tonbridge
+33,2027-02-16,20:45,Hampton & Richmond,Billericay
+33,2027-02-16,20:45,Hemel Hempstead,Dorking
+33,2027-02-16,20:45,Horsham FC,Maidenhead
+33,2027-02-16,20:45,Salisbury,Walton & Hersham
+33,2027-02-16,20:45,Slough,Truro
+33,2027-02-16,20:45,Torquay,AFC Totton
+33,2027-02-16,20:45,Weston-super-Mare,Farnborough
