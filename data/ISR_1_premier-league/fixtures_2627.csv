@@ -1,8 +1,4 @@
 gw,date,time,home,away
-16,2026-12-29,18:30,Ironi Tiberias,Maccabi Petah Tikva
-16,2026-12-29,18:30,Kiryat Shmona,Hapoel Jerusalem
-16,2026-12-29,18:45,Hapoel Petah Tikva,Maccabi Haifa
-16,2026-12-29,19:00,Beitar Jerusalem,Sakhnin
 16,2026-12-30,18:45,Hapoel Haifa,Netanya
 16,2026-12-30,19:00,Hap. Ramat Gan,Hapoel Tel Aviv
 16,2026-12-30,19:30,Maccabi Tel Aviv,H. Beer Sheva
@@ -13,27 +9,27 @@ gw,date,time,home,away
 17,2027-01-02,18:30,Maccabi Petah Tikva,Beitar Jerusalem
 17,2027-01-03,19:15,H. Beer Sheva,Hapoel Petah Tikva
 17,2027-01-04,19:30,Hapoel Tel Aviv,Maccabi Tel Aviv
-18,2027-01-09,19:00,Hap. Ramat Gan,Sakhnin
-18,2027-01-09,19:00,Hapoel Haifa,Beitar Jerusalem
-18,2027-01-09,19:00,Hapoel Jerusalem,Maccabi Petah Tikva
-18,2027-01-09,19:00,Hapoel Petah Tikva,Hapoel Tel Aviv
-18,2027-01-09,19:00,Ironi Tiberias,Maccabi Haifa
-18,2027-01-09,19:00,Kiryat Shmona,H. Beer Sheva
-18,2027-01-09,19:00,Maccabi Tel Aviv,Netanya
-19,2027-01-16,19:00,Beitar Jerusalem,Hap. Ramat Gan
-19,2027-01-16,19:00,H. Beer Sheva,Ironi Tiberias
-19,2027-01-16,19:00,Hapoel Tel Aviv,Kiryat Shmona
-19,2027-01-16,19:00,Maccabi Haifa,Hapoel Jerusalem
-19,2027-01-16,19:00,Maccabi Petah Tikva,Hapoel Haifa
-19,2027-01-16,19:00,Netanya,Hapoel Petah Tikva
-19,2027-01-16,19:00,Sakhnin,Maccabi Tel Aviv
-20,2027-01-23,19:00,Hap. Ramat Gan,Hapoel Haifa
-20,2027-01-23,19:00,Hapoel Jerusalem,H. Beer Sheva
-20,2027-01-23,19:00,Hapoel Petah Tikva,Sakhnin
-20,2027-01-23,19:00,Ironi Tiberias,Hapoel Tel Aviv
-20,2027-01-23,19:00,Kiryat Shmona,Netanya
-20,2027-01-23,19:00,Maccabi Haifa,Maccabi Petah Tikva
-20,2027-01-23,19:00,Maccabi Tel Aviv,Beitar Jerusalem
+18,2027-01-09,14:00,Ironi Tiberias,Maccabi Haifa
+18,2027-01-09,16:30,Hapoel Petah Tikva,Hapoel Tel Aviv
+18,2027-01-09,17:00,Hap. Ramat Gan,Sakhnin
+18,2027-01-09,17:00,Hapoel Jerusalem,Maccabi Petah Tikva
+18,2027-01-09,18:30,Kiryat Shmona,H. Beer Sheva
+18,2027-01-10,19:00,Hapoel Haifa,Beitar Jerusalem
+18,2027-01-10,19:30,Maccabi Tel Aviv,Netanya
+19,2027-01-16,14:00,Hapoel Tel Aviv,Kiryat Shmona
+19,2027-01-16,17:00,Maccabi Petah Tikva,Hapoel Haifa
+19,2027-01-16,17:45,H. Beer Sheva,Ironi Tiberias
+19,2027-01-16,18:30,Sakhnin,Maccabi Tel Aviv
+19,2027-01-17,19:15,Beitar Jerusalem,Hap. Ramat Gan
+19,2027-01-18,18:30,Netanya,Hapoel Petah Tikva
+19,2027-01-18,19:30,Maccabi Haifa,Hapoel Jerusalem
+20,2027-01-23,14:00,Kiryat Shmona,Netanya
+20,2027-01-23,16:30,Maccabi Haifa,Maccabi Petah Tikva
+20,2027-01-23,17:00,Hap. Ramat Gan,Hapoel Haifa
+20,2027-01-23,17:00,Hapoel Petah Tikva,Sakhnin
+20,2027-01-23,18:30,Ironi Tiberias,Hapoel Tel Aviv
+20,2027-01-24,19:15,Hapoel Jerusalem,H. Beer Sheva
+20,2027-01-25,19:30,Maccabi Tel Aviv,Beitar Jerusalem
 21,2027-01-30,19:00,Beitar Jerusalem,Hapoel Petah Tikva
 21,2027-01-30,19:00,H. Beer Sheva,Maccabi Haifa
 21,2027-01-30,19:00,Hapoel Haifa,Maccabi Tel Aviv

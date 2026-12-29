@@ -1,10 +1,10 @@
 gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assists,shots,sot,fouls_committed,fouls_suffered,yellow,red,own_goals,saves,goals_conceded,shots_faced
 1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,364917,Harrison Male,G,1,90,0,0,0,0,0,0,0,0,0,0,2,0
-1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,207170,Jordan Turnbull,CD-L,1,60,0,1,0,0,0,0,0,0,0,0,1,0
+1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,207170,Jordan Turnbull,CD-L,1,76,0,1,0,0,0,0,0,0,0,0,1,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,229545,Nathan Smith,CD-R,1,90,0,0,1,0,2,2,0,0,0,0,2,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,347265,Jacob Slater,LB,1,90,0,0,1,0,2,0,0,0,0,0,2,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,178537,Joel Senior,RB,1,90,0,0,0,0,2,0,1,0,0,0,2,0
-1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,194356,Tom Conlon,AM,1,4,0,1,1,0,1,3,0,0,0,0,1,0
+1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,194356,Tom Conlon,AM,1,61,0,1,1,0,1,3,0,0,0,0,1,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,283378,Lee O'Connor,LM,1,72,0,0,0,0,1,0,0,0,0,0,1,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,172001,Sam Finley,RM,1,61,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Tranmere Rovers,H,176951,Joe Ironside,F,1,72,0,0,0,0,3,0,0,0,0,0,1,0
@@ -26,7 +26,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,190883,Emmanuel Dieseruvwe,F,1,90,0,0,1,0,2,2,0,0,0,0,2,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,241332,Luke Hannant,AM-L,1,71,0,0,2,0,0,3,0,0,0,0,2,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,298963,Cian Hayes,AM-R,1,64,0,0,2,0,0,2,0,0,0,0,2,0
-1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,347288,Casey Pettit,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,347288,Casey Pettit,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,367000,Zain Silcott-Duberry,SUB,0,26,1,0,1,1,1,1,0,0,0,0,0,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,325960,Daniel Moss,SUB,0,26,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-01,Tranmere Rovers,Rochdale,Rochdale,A,251516,Devante Rodney,SUB,0,19,0,0,0,0,1,1,0,0,0,0,0,0
@@ -38,9 +38,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-03,York City,Crawley Town,York City,H,150837,Oliver Banks,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 2,2026-08-03,York City,Crawley Town,York City,H,277364,Alex Hunt,CM-R,1,90,0,0,1,0,0,2,0,0,0,0,2,0
 2,2026-08-03,York City,Crawley Town,York City,H,374666,Ollie Pearce,AM,1,90,0,0,2,0,0,1,0,0,0,0,2,0
-2,2026-08-03,York City,Crawley Town,York City,H,358433,Ben Brooks,LM,1,36,0,0,0,0,1,1,1,0,0,0,1,0
+2,2026-08-03,York City,Crawley Town,York City,H,358433,Ben Brooks,LM,1,57,0,0,0,0,1,1,1,0,0,0,1,0
 2,2026-08-03,York City,Crawley Town,York City,H,135619,Jack Hunt,RM,1,67,0,0,0,0,2,1,0,0,0,0,1,0
-2,2026-08-03,York City,Crawley Town,York City,H,218540,Dipo Akinyemi,CF-L,1,76,0,0,3,2,2,0,1,0,0,0,1,0
+2,2026-08-03,York City,Crawley Town,York City,H,218540,Dipo Akinyemi,CF-L,1,77,0,0,3,2,2,0,1,0,0,0,1,0
 2,2026-08-03,York City,Crawley Town,York City,H,299951,Joey Grey,CF-R,1,90,0,0,1,0,0,4,0,0,0,0,2,0
 2,2026-08-03,York City,Crawley Town,York City,H,235127,Joe Felix,SUB,0,23,0,0,0,0,1,0,0,0,0,0,1,0
 2,2026-08-03,York City,Crawley Town,York City,H,241080,Greg Olley,SUB,0,13,0,0,0,0,1,0,0,0,0,0,1,0
@@ -49,11 +49,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,306678,Charlie Barker,CD-L,1,90,0,0,1,0,2,1,1,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,285930,Priestley Farquharson,CD-R,1,82,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,310078,Ade Adeyemo,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-2,2026-08-03,York City,Crawley Town,Crawley Town,A,243413,Kellan Gordon,RB,1,24,0,1,0,0,1,0,0,0,0,0,0,0
+2,2026-08-03,York City,Crawley Town,Crawley Town,A,243413,Kellan Gordon,RB,1,53,0,1,0,0,1,0,0,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,243547,Louie Watson,AM,1,90,0,0,0,0,0,1,0,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,407009,Klaudio Krasniqi,LM,1,66,0,0,0,0,2,0,0,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,308409,Jude Arthurs,RM,1,90,0,0,1,0,2,1,1,0,0,0,0,0
-2,2026-08-03,York City,Crawley Town,Crawley Town,A,3103632,Gianmarco Di Biase,F,1,24,1,0,2,2,0,0,0,0,0,0,0,0
+2,2026-08-03,York City,Crawley Town,Crawley Town,A,3103632,Gianmarco Di Biase,F,1,54,1,0,2,2,0,0,0,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,268783,Stephen Duke-McKenna,AM-L,1,90,0,0,1,0,0,2,0,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,303742,Malcolm Ebiowei,AM-R,1,53,0,0,2,2,1,2,0,0,0,0,0,0
 2,2026-08-03,York City,Crawley Town,Crawley Town,A,387934,Pele Arganese-Mcdermott,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -84,8 +84,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-06,Bristol City,Walsall,Walsall,A,323780,Mason Hancock,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-06,Bristol City,Walsall,Walsall,A,346546,Elicha Ahui,RB,1,63,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-06,Bristol City,Walsall,Walsall,A,223023,Sven Sprangler,CM-L,1,90,0,0,0,0,2,0,1,0,0,0,0,0
-2,2026-08-06,Bristol City,Walsall,Walsall,A,403014,Isaac Moore,CM-R,1,56,0,0,1,1,4,0,1,0,0,0,0,0
-2,2026-08-06,Bristol City,Walsall,Walsall,A,302506,Reece Smith,LM,1,47,0,1,1,0,0,0,0,0,0,0,0,0
+2,2026-08-06,Bristol City,Walsall,Walsall,A,403014,Isaac Moore,CM-R,1,63,0,0,1,1,4,0,1,0,0,0,0,0
+2,2026-08-06,Bristol City,Walsall,Walsall,A,302506,Reece Smith,LM,1,67,0,1,1,0,0,0,0,0,0,0,0,0
 2,2026-08-06,Bristol City,Walsall,Walsall,A,357834,Courtney Clarke,RM,1,64,0,0,2,1,1,0,0,0,0,0,0,0
 2,2026-08-06,Bristol City,Walsall,Walsall,A,294316,Aaron Pressley,F,1,90,1,0,4,3,1,0,0,0,0,0,0,0
 2,2026-08-06,Bristol City,Walsall,Walsall,A,296874,Lewis Simper,SUB,0,26,0,0,0,0,0,1,0,0,0,0,0,0
@@ -94,13 +94,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-06,Bristol City,Walsall,Walsall,A,239318,Andrew Dallas,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-06,Bristol City,Walsall,Walsall,A,354206,Charlie Crew,SUB,0,27,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,143007,Daniel Bentley,G,1,90,0,0,0,0,0,0,0,0,0,3,0,0
-2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,301462,Yerson Mosquera,CD,1,34,0,1,3,1,3,0,0,0,0,0,0,0
+2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,301462,Yerson Mosquera,CD,1,84,0,1,3,1,3,0,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,320848,Toti Gomes,CD-L,1,71,0,0,0,0,0,2,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,143637,Kieran Trippier,CD-R,1,90,0,0,0,0,1,0,1,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,304216,André,CM-L,1,90,1,0,1,1,0,0,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,395625,Fernando López,CM-R,1,90,1,0,2,2,1,1,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,189777,Hugo Bueno,LM,1,90,0,0,0,0,1,1,0,0,0,0,0,0
-2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,308456,Rodrigo Gomes,RM,1,43,0,1,1,0,2,0,0,0,0,0,0,0
+2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,308456,Rodrigo Gomes,RM,1,84,0,1,1,0,2,0,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,194116,Adam Armstrong,F,1,90,1,0,3,1,0,1,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,380196,Mateus Mané,CF-L,1,71,0,0,4,0,0,1,0,0,0,0,0,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Wolverhampton Wanderers,H,266096,Marshall Munetsi,CF-R,1,66,0,0,1,1,0,0,0,0,0,0,0,0
@@ -113,11 +113,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,277220,Lewis Montsma,CD-L,1,90,0,0,1,0,0,3,0,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,183326,Cameron Humphreys,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,191340,Liam Gordon,LB,1,90,0,0,0,0,0,0,0,0,0,0,3,0
-2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,296396,Jordan Lawrence-Gabriel,RB,1,26,0,0,1,0,0,0,1,0,0,0,3,0
+2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,296396,Jordan Lawrence-Gabriel,RB,1,71,0,0,1,0,0,0,1,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,352823,Rhys Walters,AM,1,90,0,0,0,0,0,3,0,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,207593,George Byers,LM,1,78,0,0,1,0,0,0,0,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,198823,Kyle Dempsey,RM,1,90,0,0,0,0,1,0,0,0,0,0,3,0
-2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,307158,Mo Faal,F,1,56,0,0,2,1,2,2,0,0,0,0,3,0
+2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,307158,Mo Faal,F,1,71,0,0,2,1,2,2,0,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,213542,George Hall,AM-L,1,78,0,0,1,1,1,0,0,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,306288,Jaheim Headley,AM-R,1,60,0,0,1,0,0,2,0,0,0,0,3,0
 2,2026-08-07,Wolverhampton Wanderers,Port Vale,Port Vale,A,408330,Oliver Lynch,SUB,0,19,0,0,2,1,0,0,0,0,0,0,0,0
@@ -134,7 +134,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,261440,Ewan Henderson,LM,1,90,1,0,5,2,1,0,1,0,0,0,2,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,241089,Aaron Morley,RM,1,90,0,0,1,0,2,0,0,0,0,0,2,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,153570,Cauley Woodrow,F,1,64,0,0,2,0,1,0,0,0,0,0,1,0
-2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,325539,Silko Thomas,AM-L,1,39,0,1,0,0,0,4,0,0,0,0,1,0
+2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,325539,Silko Thomas,AM-L,1,78,0,1,0,0,0,4,0,0,0,0,1,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,190962,Fred Onyedinma,AM-R,1,90,0,0,0,0,1,1,1,0,0,0,2,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,333591,Emre Tezgel,SUB,0,26,0,0,1,0,0,0,0,0,0,0,1,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,291527,Caolan Boyd-Munce,SUB,0,13,0,0,0,0,0,0,0,0,0,0,1,0
@@ -148,7 +148,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,243433,Daniel Kemp,CM-L,1,90,1,0,6,2,1,4,1,0,0,0,1,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,307307,Daniel Phillips,CM-R,1,90,0,0,0,0,1,0,0,0,0,0,1,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,283194,Phoenix Patterson,LM,1,90,0,1,2,1,0,2,0,0,0,0,1,0
-2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,92155,Jordan Roberts,RM,1,22,0,0,0,0,2,0,1,0,0,0,1,0
+2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,92155,Jordan Roberts,RM,1,74,0,0,0,0,2,0,1,0,0,0,1,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,180459,Jamie Reid,F,1,75,0,0,1,1,1,0,0,0,0,0,1,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,112423,Josh Magennis,SUB,0,15,1,0,1,1,0,0,0,0,0,0,0,0
 2,2026-08-07,Wycombe Wanderers,Stevenage,Stevenage,A,346504,Saxon Earley,SUB,0,7,0,0,0,0,0,1,0,0,0,0,0,0
@@ -164,7 +164,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,295771,Sebastian Berhalter,CM-R,1,90,0,1,3,0,1,1,0,0,0,0,0,0
 2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,328013,Jeremy Sarmiento,LM,1,67,0,0,1,0,1,0,0,0,0,0,0,0
 2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,292002,Morgan Whittaker,RM,1,90,0,0,2,0,0,2,0,0,0,0,0,0
-2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,349181,Will Lankshear,F,1,61,1,0,5,2,1,1,1,0,0,0,0,0
+2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,349181,Will Lankshear,F,1,80,1,0,5,2,1,1,1,0,0,0,0,0
 2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,223919,Sam Edmundson,SUB,0,23,0,0,1,0,0,0,0,0,0,0,0,0
 2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,306812,Kyle Joseph,SUB,0,23,0,0,0,0,0,1,0,0,0,0,0,0
 2,2026-08-07,Middlesbrough,Wrexham,Middlesbrough,H,415129,Cruz Ibeh,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -179,7 +179,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,301285,George Thomason,LM,1,90,0,0,1,0,0,1,0,0,0,0,1,0
 2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,326250,Danny Imray,RM,1,65,0,0,1,0,1,1,0,0,0,0,1,0
 2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,243334,Nathan Broadhead,CF-L,1,76,0,0,2,0,0,1,0,0,0,0,1,0
-2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,243757,Sam Smith,CF-R,1,56,0,0,3,1,3,3,1,0,0,0,1,0
+2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,243757,Sam Smith,CF-R,1,72,0,0,3,1,3,3,1,0,0,0,1,0
 2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,223590,Benjamin Whiteman,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,352804,Bailey Cadamarteri,SUB,0,18,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-07,Middlesbrough,Wrexham,Wrexham,A,189605,Kieffer Moore,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
@@ -190,11 +190,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,324436,Mamadou Jobe,CD-R,1,90,0,0,0,0,2,3,0,0,0,0,1,0
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,367507,Callum Perry,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,249727,Liam Bennett,RB,1,90,0,0,0,0,1,2,0,0,0,0,1,0
-2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,330593,Glenn Mcconnell,AM,1,52,0,1,3,2,1,1,0,0,0,0,1,0
+2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,330593,Glenn Mcconnell,AM,1,62,0,1,3,2,1,1,0,0,0,0,1,0
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,233070,Shane McLoughlin,LM,1,62,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,202331,Dominic Ball,RM,1,90,0,0,1,0,2,1,0,0,0,0,1,0
-2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,241578,Louis Appere,F,1,57,0,1,2,1,1,2,0,0,0,0,1,0
-2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,351122,Isaac Heath,AM-L,1,57,1,0,2,1,0,0,0,0,0,0,1,0
+2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,241578,Louis Appere,F,1,74,0,1,2,1,1,2,0,0,0,0,1,0
+2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,351122,Isaac Heath,AM-L,1,90,1,0,2,1,0,0,0,0,0,0,1,0
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,281120,Ben Knight,AM-R,1,90,1,0,3,2,2,0,0,0,0,0,1,0
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,243641,Shayne Lavery,SUB,0,16,0,0,0,0,3,0,0,0,0,0,0,0
 2,2026-08-08,Cambridge United,Barnet,Cambridge United,H,210245,Sullay Kaikai,SUB,0,28,0,0,0,0,1,0,0,0,0,0,0,0
@@ -235,7 +235,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,308572,Caleb Taylor,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,328014,Zak Sturge,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,146223,Ryan Leonard,RB,1,77,0,0,0,0,2,0,0,0,0,0,0,0
-2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,281730,Luke Cundle,AM,1,53,1,0,1,1,1,0,0,0,0,0,0,0
+2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,281730,Luke Cundle,AM,1,76,1,0,1,1,1,0,0,0,0,0,0,0
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,328018,Jenson Metcalfe,LM,1,84,0,0,0,0,1,2,0,0,0,0,0,0
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,225522,Casper de Norre,RM,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,316109,Josh Coburn,F,1,76,0,0,0,0,3,1,0,0,0,0,0,0
@@ -247,7 +247,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,398124,Raees Bangura-Williams,SUB,0,6,0,0,1,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Queens Park Rangers,Millwall,Millwall,A,315189,Taïryk Arconte,SUB,0,14,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,AFC Wimbledon,Newport County,AFC Wimbledon,H,254194,Nathan Bishop,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
-2,2026-08-08,AFC Wimbledon,Newport County,AFC Wimbledon,H,22125,Dan Sweeney,CD,1,16,0,0,0,0,2,1,1,0,0,0,0,0
+2,2026-08-08,AFC Wimbledon,Newport County,AFC Wimbledon,H,22125,Dan Sweeney,CD,1,66,0,0,0,0,2,1,1,0,0,0,0,0
 2,2026-08-08,AFC Wimbledon,Newport County,AFC Wimbledon,H,75642,Ryan Johnson,CD-L,1,90,0,0,2,1,0,0,0,0,0,0,1,0
 2,2026-08-08,AFC Wimbledon,Newport County,AFC Wimbledon,H,324680,Isaac Ogundere,CD-R,1,90,0,1,1,0,2,0,0,0,0,0,1,0
 2,2026-08-08,AFC Wimbledon,Newport County,AFC Wimbledon,H,197233,Myles Hippolyte,CM-L,1,90,0,0,2,0,2,1,1,0,0,0,1,0
@@ -270,8 +270,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,290103,Ciaran Brennan,LM,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,279154,Cameron Evans,RM,1,86,0,0,1,1,1,1,0,0,0,0,0,0
 2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,181507,Christian Doidge,F,1,73,0,0,2,0,2,3,0,0,0,0,0,0
-2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,3098716,Shaquille Gwengwe,AM-L,1,68,0,1,2,1,0,0,0,0,0,0,0,0
-2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,408611,Yahya Bamba,AM-R,1,71,1,0,2,1,1,2,0,0,0,0,0,0
+2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,3098716,Shaquille Gwengwe,AM-L,1,73,0,1,2,1,0,0,0,0,0,0,0,0
+2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,408611,Yahya Bamba,AM-R,1,76,1,0,2,1,1,2,0,0,0,0,0,0
 2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,403187,Moses Alexander-Walker,SUB,0,17,0,0,0,0,0,0,1,0,0,0,1,0
 2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,103469,Matt Smith,SUB,0,4,0,0,1,0,0,0,0,0,0,0,1,0
 2,2026-08-08,AFC Wimbledon,Newport County,Newport County,A,419262,Alfie Merritt,SUB,0,4,0,0,0,0,0,0,0,0,0,0,1,0
@@ -299,14 +299,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,245266,Fraser Murray,LM,1,90,0,0,3,2,1,0,0,0,0,0,1,0
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,352890,Connor Barrett,RM,1,74,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,328231,Sonny Perkins,F,1,83,0,0,0,0,2,1,0,0,0,0,1,0
-2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,340214,Dara Costelloe,CF-L,1,40,1,0,1,1,1,1,0,0,0,0,0,0
+2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,340214,Dara Costelloe,CF-L,1,74,1,0,1,1,1,1,0,0,0,0,0,0
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,326189,Chris Sze,CF-R,1,64,0,0,4,2,0,2,0,0,0,0,0,0
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,398103,Archie Harris,SUB,0,7,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,393646,K'Marni Miller,SUB,0,16,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,408280,Tobias Brenan,SUB,0,26,0,0,0,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Barnsley,Wigan Athletic,Wigan Athletic,A,374931,Akeel Higgins,SUB,0,16,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,239250,Jon McCracken,G,1,90,0,0,0,0,0,0,0,0,0,2,0,0
-2,2026-08-08,Bradford City,Rochdale,Bradford City,H,212277,Aden Baldwin,CD,1,67,1,0,3,1,1,0,0,0,0,0,0,0
+2,2026-08-08,Bradford City,Rochdale,Bradford City,H,212277,Aden Baldwin,CD,1,90,1,0,3,1,1,0,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,227435,Macaulay Gillesphey,CD-L,1,90,0,0,1,0,2,1,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,192197,Matthew Pennington,CD-R,1,90,0,0,3,1,0,1,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,234695,Callum Connolly,CM-L,1,90,0,1,1,1,1,0,0,0,0,0,0,0
@@ -314,7 +314,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,290346,Tyreik Wright,LM,1,80,0,0,2,0,1,1,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,266424,Josh Neufville,RM,1,90,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,203649,Jake Beesley,F,1,72,0,0,3,2,0,1,0,0,0,0,0,0
-2,2026-08-08,Bradford City,Rochdale,Bradford City,H,310821,Will Swan,CF-L,1,46,1,0,1,1,2,1,0,0,0,0,0,0
+2,2026-08-08,Bradford City,Rochdale,Bradford City,H,310821,Will Swan,CF-L,1,72,1,0,1,1,2,1,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,191598,Kayden Jackson,CF-R,1,72,0,0,1,1,1,0,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,366331,Bobby Pointon,SUB,0,18,0,0,1,1,0,0,0,0,0,0,0,0
 2,2026-08-08,Bradford City,Rochdale,Bradford City,H,206250,Adam Phillips,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
@@ -326,7 +326,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Bradford City,Rochdale,Rochdale,A,154552,Ethan Ebanks-Landell,CD-R,1,90,0,0,1,0,1,0,0,0,0,0,2,0
 2,2026-08-08,Bradford City,Rochdale,Rochdale,A,347333,Bryant Bilongo,LB,1,78,0,0,0,0,0,1,0,0,0,0,2,0
 2,2026-08-08,Bradford City,Rochdale,Rochdale,A,218387,Tobi Adebayo-Rowling,RB,1,90,0,0,0,0,0,3,0,0,0,0,2,0
-2,2026-08-08,Bradford City,Rochdale,Rochdale,A,251516,Devante Rodney,AM,1,22,0,0,0,0,2,0,1,0,0,0,1,0
+2,2026-08-08,Bradford City,Rochdale,Rochdale,A,251516,Devante Rodney,AM,1,62,0,0,0,0,2,0,1,0,0,0,1,0
 2,2026-08-08,Bradford City,Rochdale,Rochdale,A,249855,Harvey Gilmour,LM,1,90,0,0,0,0,0,3,0,0,0,0,2,0
 2,2026-08-08,Bradford City,Rochdale,Rochdale,A,243398,Ryan East,RM,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 2,2026-08-08,Bradford City,Rochdale,Rochdale,A,190883,Emmanuel Dieseruvwe,F,1,63,0,0,4,0,0,2,0,0,0,0,1,0
@@ -357,12 +357,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,347286,David Okagbue,CD-R,1,90,0,0,0,0,0,2,0,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,296465,Carl Johnston,DM,1,78,0,0,0,0,0,3,0,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,369499,Harley Mills,LB,1,90,0,0,1,0,1,2,0,0,0,0,0,0
-2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,369491,James Dornelly,RB,1,13,0,0,0,0,1,1,1,0,0,0,0,0
-2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,381475,Harrison Jones,CM-L,1,29,0,0,1,0,3,0,1,0,0,0,0,0
+2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,369491,James Dornelly,RB,1,66,0,0,0,0,1,1,1,0,0,0,0,0
+2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,381475,Harrison Jones,CM-L,1,66,0,0,1,0,3,0,1,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,336358,Brandon Khela,CM-R,1,90,0,0,1,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,403191,Bolu Shofowoke,LM,1,90,0,0,2,1,1,0,0,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,306855,Owura Edwards,RM,1,90,0,0,0,0,1,3,0,0,0,0,0,0
-2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,345631,Harry Leonard,F,1,19,1,0,4,2,0,1,1,0,0,0,0,0
+2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,345631,Harry Leonard,F,1,87,1,0,4,2,0,1,1,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,378639,Evan Weir,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,309689,Chris Conn-Clarke,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Bristol Rovers,Peterborough United,Peterborough United,A,357243,Ben Woods,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
@@ -378,7 +378,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Bromley,Reading,Bromley,H,333000,Kamil Conteh,CM-R,1,90,0,0,0,0,5,0,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Bromley,H,229917,Mitchell Pinnock,LM,1,62,0,0,4,1,0,0,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Bromley,H,241159,Corey Whitely,RM,1,90,0,0,1,1,0,1,0,0,0,0,1,0
-2,2026-08-08,Bromley,Reading,Bromley,H,223853,Michael Cheek,F,1,33,1,0,4,1,0,3,0,0,0,0,1,0
+2,2026-08-08,Bromley,Reading,Bromley,H,223853,Michael Cheek,F,1,62,1,0,4,1,0,3,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Bromley,H,213187,Victor Adeboyejo,SUB,0,28,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Bromley,Reading,Bromley,H,386930,Ethon Archer,SUB,0,28,0,0,0,0,1,1,1,0,0,0,0,0
 2,2026-08-08,Bromley,Reading,Bromley,H,346821,Jj Mckiernan,SUB,0,24,0,0,0,0,0,1,0,0,0,0,0,0
@@ -389,7 +389,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Bromley,Reading,Reading,A,262514,Paudie O'Conner,CD-R,1,90,0,0,2,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Reading,A,301486,Jeriel Dorsett,LB,1,60,0,0,0,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Reading,A,268928,Udoka Godwin-Malife,RB,1,90,0,0,0,0,2,3,0,0,0,0,1,0
-2,2026-08-08,Bromley,Reading,Reading,A,330313,Joshua Stokes,AM,1,14,1,0,1,1,0,0,0,0,0,0,1,0
+2,2026-08-08,Bromley,Reading,Reading,A,330313,Joshua Stokes,AM,1,61,1,0,1,1,0,0,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Reading,A,243401,Andy Rinomhota,LM,1,90,0,0,0,0,1,2,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Reading,A,262513,Lewis Wing,RM,1,90,0,0,2,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Bromley,Reading,Reading,A,215716,Jacob Brown,F,1,75,0,0,0,0,1,0,0,0,0,0,1,0
@@ -410,7 +410,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Burnley,Notts County,Burnley,H,322642,Oliver Sonne,RM,1,67,0,0,1,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Burnley,H,261598,Zian Flemming,F,1,90,1,0,5,2,0,1,1,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Burnley,H,332046,Aaron Ramsey,CF-L,1,67,0,0,0,0,0,0,0,0,0,0,1,0
-2,2026-08-08,Burnley,Notts County,Burnley,H,225552,Marcus Edwards,CF-R,1,47,0,1,2,1,1,4,0,0,0,0,1,0
+2,2026-08-08,Burnley,Notts County,Burnley,H,225552,Marcus Edwards,CF-R,1,81,0,1,2,1,1,4,0,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Burnley,H,280895,Mike Trésor,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Burnley,Notts County,Burnley,H,320757,Zeki Amdouni,SUB,0,23,0,0,1,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Burnley,Notts County,Burnley,H,177110,Connor Roberts,SUB,0,23,0,0,0,0,0,1,0,0,0,0,0,0
@@ -421,11 +421,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Burnley,Notts County,Notts County,A,241450,Jacob Bedeau,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,241041,James Gibbons,CD-R,1,90,0,0,0,0,1,1,1,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,342949,Darius Lipsiuc,LB,1,90,0,0,0,0,1,2,1,0,0,0,1,0
-2,2026-08-08,Burnley,Notts County,Notts County,A,264269,Nicholas Tsaroulla,RB,1,42,0,1,1,0,1,2,0,0,0,0,1,0
+2,2026-08-08,Burnley,Notts County,Notts County,A,264269,Nicholas Tsaroulla,RB,1,80,0,1,1,0,1,2,0,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,190529,Dean Campbell,CM,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,158188,Jack Evans,CM-L,1,90,0,0,0,0,2,0,1,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,279144,Oliver Cooper,CM-R,1,66,0,0,0,0,4,1,0,0,0,0,1,0
-2,2026-08-08,Burnley,Notts County,Notts County,A,21074,Callum Roberts,CF-L,1,42,1,0,1,1,2,0,0,0,0,0,1,0
+2,2026-08-08,Burnley,Notts County,Notts County,A,21074,Callum Roberts,CF-L,1,80,1,0,1,1,2,0,0,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,233982,Lee Ndlovu,CF-R,1,66,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,287090,Emile Acauah,SUB,0,24,0,0,1,1,0,0,0,0,0,0,0,0
 2,2026-08-08,Burnley,Notts County,Notts County,A,389327,Luke Browne,SUB,0,10,0,0,0,0,0,1,0,0,0,0,0,0
@@ -440,7 +440,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,294286,Kgagelo Chauke,AM,1,90,0,0,1,0,1,1,0,0,0,0,2,0
 2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,290868,Jack Armer,LM,1,90,0,0,1,1,0,0,0,0,0,0,2,0
 2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,286355,Kyran Lofthouse,RM,1,90,0,0,2,1,2,2,0,0,0,0,2,0
-2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,414601,Zac Scutt,CF-L,1,14,1,0,4,2,3,1,0,0,0,0,2,0
+2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,414601,Zac Scutt,CF-L,1,90,1,0,4,2,3,1,0,0,0,0,2,0
 2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,307075,Matthew Dennis,CF-R,1,90,0,0,5,1,2,3,1,0,0,0,2,0
 2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,3111267,Miles Henry,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Burton Albion,Blackburn Rovers,Burton Albion,H,3111262,Jack Willow,SUB,0,22,0,0,0,0,0,0,0,0,0,0,2,0
@@ -495,7 +495,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,268425,Luke Offord,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,272606,Reece Hutchinson,LB,1,90,0,0,0,0,2,0,0,0,0,0,1,0
 2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,339182,Lewis Billington,RB,1,90,0,1,1,0,0,0,0,0,0,0,1,0
-2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,281534,Jack Lankester,AM,1,7,1,0,3,1,3,1,0,0,0,0,0,0
+2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,281534,Jack Lankester,AM,1,62,1,0,3,1,3,1,0,0,0,0,0,0
 2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,126027,Joe White,LM,1,72,0,0,1,0,1,2,0,0,0,0,1,0
 2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,345113,Matús Holícek,RM,1,90,0,0,0,0,3,1,0,0,0,0,1,0
 2,2026-08-08,Crewe Alexandra,Accrington Stanley,Crewe Alexandra,H,301286,Josh March,F,1,90,0,0,2,0,1,3,0,0,0,0,1,0
@@ -530,7 +530,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Derby County,Lincoln City,Derby County,H,320881,Oscar Fraulo,RM,1,63,0,0,0,0,1,1,0,0,0,0,2,0
 2,2026-08-08,Derby County,Lincoln City,Derby County,H,194823,Carlton Morris,F,1,90,0,0,3,1,0,2,0,0,0,0,2,0
 2,2026-08-08,Derby County,Lincoln City,Derby County,H,225430,Corey Taylor,AM-L,1,63,0,0,0,0,2,0,0,0,0,0,2,0
-2,2026-08-08,Derby County,Lincoln City,Derby County,H,223547,Sammie Szmodics,AM-R,1,46,1,0,2,2,0,2,0,0,0,0,2,0
+2,2026-08-08,Derby County,Lincoln City,Derby County,H,223547,Sammie Szmodics,AM-R,1,80,1,0,2,2,0,2,0,0,0,0,2,0
 2,2026-08-08,Derby County,Lincoln City,Derby County,H,209626,Lars Jorgen Salvesen,SUB,0,10,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Derby County,Lincoln City,Derby County,H,243581,Dion Sanderson,SUB,0,45,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Derby County,Lincoln City,Derby County,H,291513,Max Johnston,SUB,0,27,0,0,0,0,0,0,0,0,0,0,0,0
@@ -539,13 +539,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,279794,George Wickens,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,324580,Ayodeji Elerewe,CD-L,1,90,0,0,1,0,3,0,0,0,0,0,1,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,263103,Thomas Hamer,CD-R,1,90,0,0,1,0,0,0,0,0,0,0,1,0
-2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,157747,Adam Reach,LB,1,32,0,0,1,0,1,0,1,0,0,0,1,0
+2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,157747,Adam Reach,LB,1,88,0,0,1,0,1,0,1,0,0,0,1,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,223447,Tendayi Darikwa,RB,1,90,0,0,0,0,0,1,0,0,0,0,1,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,376823,Ivan Varfolomeev,CM-L,1,90,0,1,1,0,3,2,0,0,0,0,1,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,177166,Conor McGrandles,CM-R,1,90,0,0,0,0,0,4,0,0,0,0,1,0
-2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,263120,Ben House,LM,1,3,1,0,5,3,1,1,1,0,0,0,1,0
-2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,294382,Dom Jefferies,RM,1,23,1,0,2,1,0,0,0,0,0,0,1,0
-2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,312600,Freddie Draper,CF-L,1,23,0,1,1,0,2,0,0,0,0,0,1,0
+2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,263120,Ben House,LM,1,79,1,0,5,3,1,1,1,0,0,0,1,0
+2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,294382,Dom Jefferies,RM,1,67,1,0,2,1,0,0,0,0,0,0,1,0
+2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,312600,Freddie Draper,CF-L,1,79,0,1,1,0,2,0,0,0,0,0,1,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,312940,Robert Street,CF-R,1,79,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,306847,Ryley Towler,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Derby County,Lincoln City,Lincoln City,A,245522,Recco Hackett-Fairchild,SUB,0,11,0,0,2,0,0,0,0,0,0,0,0,0
@@ -560,7 +560,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,190423,Shaun Rooney,CD-R,1,90,0,0,0,0,1,2,0,0,0,0,0,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,333339,Harrison Neal,SW,1,90,0,0,1,0,4,1,0,0,0,0,0,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,296624,Mark Helm,CM-L,1,90,0,0,0,0,1,0,0,0,0,0,0,0
-2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,324926,Kane Thompson-Sommers,CM-R,1,61,0,0,0,0,2,0,1,0,0,0,0,0
+2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,324926,Kane Thompson-Sommers,CM-R,1,72,0,0,0,0,2,0,1,0,0,0,0,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,276105,Lewis McCann,LM,1,90,0,0,2,0,6,0,1,0,0,0,0,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,385117,Rafaele Cirino,RM,1,78,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Fleetwood Town,H,39135,Will Davies,CF-L,1,90,0,0,1,1,1,1,0,0,0,0,0,0
@@ -572,7 +572,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,291287,Remeao Hutton,RB,1,90,0,0,0,0,0,2,0,0,0,0,1,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,248765,George McEachran,CM-L,1,90,0,0,2,1,1,0,0,0,0,0,1,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,291531,Ryan Stirk,CM-R,1,90,0,0,0,0,1,2,0,0,0,0,1,0
-2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,235334,Josh Koroma,LM,1,65,0,0,2,0,1,0,1,0,0,0,1,0
+2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,235334,Josh Koroma,LM,1,76,0,0,2,0,1,0,1,0,0,0,1,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,283195,Dilan Kumar Markanday,RM,1,90,0,0,3,0,0,3,0,0,0,0,1,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,266944,Ruel Sotiriou,CF-L,1,70,0,0,0,0,1,3,0,0,0,0,1,0
 2,2026-08-08,Fleetwood Town,Chesterfield,Chesterfield,A,313072,Lee Bonis,CF-R,1,70,0,0,4,0,2,0,0,0,0,0,1,0
@@ -584,7 +584,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,140072,Omar Beckles,CD,1,90,0,0,0,0,0,0,0,0,0,0,3,0
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,409907,Logan Dobbs,CD-L,1,68,0,0,0,0,2,0,0,0,0,0,2,0
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,302703,Andy Smith,CD-R,1,90,0,0,0,0,2,0,0,0,0,0,3,0
-2,2026-08-08,Gillingham,Luton Town,Gillingham,H,355460,Zane Albarus,CM-L,1,49,0,0,0,0,4,2,1,0,0,0,2,0
+2,2026-08-08,Gillingham,Luton Town,Gillingham,H,355460,Zane Albarus,CM-L,1,67,0,0,0,0,4,2,1,0,0,0,2,0
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,262521,Robbie Mckenzie,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,3,0
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,142244,Kadeem Harris,LM,1,67,0,0,1,1,1,1,0,0,0,0,2,0
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,240661,Nick Freeman,RM,1,90,0,0,0,0,0,0,0,0,0,0,3,0
@@ -595,7 +595,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,324901,Will Goodwin,SUB,0,23,0,0,1,1,1,1,0,0,0,0,1,0
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,398768,Sheldon Kendall,SUB,0,23,0,0,0,0,0,1,0,0,0,0,1,0
 2,2026-08-08,Gillingham,Luton Town,Gillingham,H,389340,Harry Waldock,SUB,0,23,0,0,1,0,0,0,0,0,0,0,1,0
-2,2026-08-08,Gillingham,Luton Town,Gillingham,H,221694,Conor McManus,SUB,0,22,0,0,0,0,0,1,0,0,0,0,1,0
+2,2026-08-08,Gillingham,Luton Town,Gillingham,H,221694,Conor Mcmanus,SUB,0,22,0,0,0,0,0,1,0,0,0,0,1,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,342864,Joshua Keeley,G,1,90,0,0,0,0,0,0,0,0,0,2,0,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,277138,George Johnston,CD-L,1,90,0,0,0,0,0,3,0,0,0,0,0,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,227709,Hakeem Odofin,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,0,0
@@ -603,8 +603,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,152200,Kal Naismith,LB,1,90,0,0,0,0,0,1,0,0,0,0,0,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,294280,Isaiah Jones,RB,1,69,0,0,0,0,0,1,0,0,0,0,0,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,157473,Jordan Clark,CM-L,1,90,0,0,3,2,1,1,0,0,0,0,0,0
-2,2026-08-08,Gillingham,Luton Town,Luton Town,A,356971,Jayden Luker,CM-R,1,43,0,1,1,0,1,1,0,0,0,0,0,0
-2,2026-08-08,Gillingham,Luton Town,Luton Town,A,394750,Benedict Benagr,LM,1,59,1,0,3,2,0,0,0,0,0,0,0,0
+2,2026-08-08,Gillingham,Luton Town,Luton Town,A,356971,Jayden Luker,CM-R,1,48,0,1,1,0,1,1,0,0,0,0,0,0
+2,2026-08-08,Gillingham,Luton Town,Luton Town,A,394750,Benedict Benagr,LM,1,69,1,0,3,2,0,0,0,0,0,0,0,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,367452,Jake Richards,RM,1,68,0,0,1,1,2,3,0,0,0,0,0,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,155228,Nahki Wells,F,1,90,1,0,4,3,1,1,0,0,0,0,0,0
 2,2026-08-08,Gillingham,Luton Town,Luton Town,A,294344,Harrison Ashby,SUB,0,21,0,0,1,1,1,0,0,0,0,0,0,0
@@ -637,7 +637,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,300039,Oliver Casey,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,275713,Ilmari Niskanen,LB,1,33,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,251412,Jordan Williams,RB,1,90,0,0,0,0,2,0,1,0,0,0,1,0
-2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,227787,Niall Ennis,M,1,3,1,0,3,1,1,0,0,0,0,0,0,0
+2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,227787,Niall Ennis,M,1,82,1,0,3,1,1,0,0,0,0,0,0,0
 2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,304057,Jordan Brown,CM,1,82,0,0,1,0,1,2,0,0,0,0,0,0
 2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,349182,Karoy Anderson,AM,1,82,0,0,0,0,1,1,0,0,0,0,0,0
 2,2026-08-08,Grimsby Town,Blackpool,Blackpool,A,223455,Hayden Coulson,LM,1,71,0,0,1,1,1,0,0,0,0,0,0,0
@@ -653,7 +653,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,333417,Sammy Braybrooke,CM-R,1,90,0,0,1,0,2,0,1,0,0,0,0,0
 2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,225549,Stephy Mavididi,LM,1,61,0,0,0,0,0,3,0,0,0,0,0,0
 2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,273839,Will Alves,RM,1,61,0,0,0,0,1,1,0,0,0,0,0,0
-2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,142055,Bobby De Cordova-Reid,F,1,37,0,0,1,1,4,1,1,0,0,0,0,0
+2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,142055,Bobby De Cordova-Reid,F,1,79,0,0,1,1,4,1,1,0,0,0,0,0
 2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,403702,Tom Watson,SUB,0,29,0,0,1,0,1,1,1,0,0,0,0,0
 2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,391457,Louis Page,SUB,0,11,0,0,0,0,0,1,0,0,0,0,0,0
 2,2026-08-08,Leicester City,Northampton Town,Leicester City,H,371701,Olabade Aluko,SUB,0,4,0,0,1,0,0,1,0,0,0,0,0,0
@@ -712,12 +712,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,246922,Harry Darling,CD-R,1,90,0,0,3,0,0,1,0,0,0,0,1,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,292004,Benjamin Chrisene,LB,1,90,1,0,1,1,0,1,0,0,0,0,1,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,206219,Jack Stacey,RB,1,90,0,0,0,0,1,0,1,0,0,0,1,0
-2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,302944,Anis Slimane,AM,1,7,1,0,2,1,2,1,0,0,0,0,1,0
+2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,302944,Anis Slimane,AM,1,61,1,0,2,1,2,1,0,0,0,0,1,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,141870,Kenny McLean,LM,1,90,0,1,3,1,1,0,1,0,0,0,1,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,290037,Pelle Mattsson,RM,1,90,0,0,0,0,3,0,0,0,0,0,1,0
-2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,302688,Mohamed Toure,F,1,1,1,1,5,2,1,0,0,0,0,0,1,0
+2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,302688,Mohamed Toure,F,1,61,1,1,5,2,1,0,0,0,0,0,1,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,345568,Oscar Schwartau,AM-L,1,70,0,0,3,1,1,2,0,0,0,0,1,0
-2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,350353,Andre Brooks,AM-R,1,43,1,1,2,1,0,0,1,0,0,0,1,0
+2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,350353,Andre Brooks,AM-R,1,62,1,1,2,1,0,0,1,0,0,0,1,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,267458,Paris Maghoma,SUB,0,28,0,0,0,0,1,1,0,0,0,0,0,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,236119,Sam Field,SUB,0,13,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Norwich City,H,304073,Mathias Kvistgaarden,SUB,0,16,0,0,0,0,0,1,0,0,0,0,0,0
@@ -731,7 +731,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,260289,Ben Wiles,CM-L,1,77,0,0,0,0,0,3,0,0,0,0,4,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,223831,Ryan Wintle,CM-R,1,90,1,0,1,1,1,0,0,0,0,0,4,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,303686,Liam Kelly,AM,1,56,0,0,0,0,1,1,0,0,0,0,3,0
-2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,140008,Nathaniel Mendez-Laing,LM,1,55,0,0,1,1,0,1,0,0,0,0,3,0
+2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,140008,Nathaniel Mendez-Laing,LM,1,57,0,0,1,1,0,1,0,0,0,0,3,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,176834,Callum Paterson,RM,1,69,0,0,2,1,1,2,0,0,0,0,4,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,241329,Sam Nombe,F,1,90,0,0,1,0,4,1,0,0,0,0,4,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,291699,Samuel Silvera,SUB,0,33,0,0,0,0,1,1,0,0,0,0,1,0
@@ -740,12 +740,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,194129,Daniel Barlaser,SUB,0,34,0,0,1,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Norwich City,Milton Keynes Dons,Milton Keynes Dons,A,296464,Jay Matete,SUB,0,13,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,233301,Daniel Iversen,G,1,90,0,0,0,0,0,1,0,0,0,1,1,0
-2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,261431,Lewis Gibson,CD,1,90,0,0,0,0,1,2,0,1,0,0,0,0
+2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,261431,Lewis Gibson,CD,1,21,0,0,0,0,1,2,0,1,0,0,0,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,10176,Andrew Hughes,CD-L,1,90,0,0,0,0,0,1,0,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,308243,Odeluga Offiah,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,223046,Jordan Thompson,CM-L,1,90,0,0,0,0,0,3,0,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,240722,Alistair McCann,CM-R,1,90,0,0,0,0,2,2,1,0,0,0,1,0
-2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,221307,Andrija Vukcevic,LM,1,37,0,0,0,0,2,0,1,0,0,0,1,0
+2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,221307,Andrija Vukcevic,LM,1,45,0,0,0,0,2,0,1,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,261531,Pol Valentín,RM,1,83,0,0,1,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,306013,Alfie Devine,F,1,90,0,0,0,0,0,2,0,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Preston North End,H,240158,Callum Lang,CF-L,1,71,0,0,4,1,1,1,0,0,0,0,1,0
@@ -761,7 +761,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,278424,Radinio Balker,CD-R,1,90,1,0,2,1,0,0,0,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,236018,David Kasumu,CM-L,1,90,0,0,0,0,2,1,0,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,194119,Ryan Ledson,CM-R,1,90,0,0,1,0,1,0,1,0,0,0,1,0
-2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,217187,Lynden Gooch,LM,1,4,0,0,0,0,1,2,1,0,0,0,0,0
+2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,217187,Lynden Gooch,LM,1,45,0,0,0,0,1,2,1,0,0,0,0,0
 2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,250785,Lasse Sorenson,RM,1,90,0,1,0,0,2,1,1,0,0,0,1,0
 2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,232282,Ashley Fletcher,F,1,71,0,0,2,1,4,0,0,0,0,0,0,0
 2,2026-08-08,Preston North End,Huddersfield Town,Huddersfield Town,A,191026,Marcus Myers-Harness,CF-L,1,90,0,0,3,0,2,2,0,0,0,0,1,0
@@ -777,7 +777,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,147221,Oliver Turton,RB,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,323083,Kallum Cesay,AM,1,63,0,0,2,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,243430,Joe Powell,LM,1,90,0,0,2,0,0,4,0,0,0,0,1,0
-2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,225422,Matt Butcher,RM,1,13,0,0,0,0,1,0,1,0,0,0,1,0
+2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,225422,Matt Butcher,RM,1,62,0,0,0,0,1,0,1,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,252773,Macaulay Langstaff,F,1,90,0,0,6,0,0,2,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,324670,Kelly N'Mai,AM-L,1,71,0,0,2,1,1,3,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Salford City,H,243510,Luke Molyneux,AM-R,1,62,0,0,2,1,2,1,0,0,0,0,1,0
@@ -789,14 +789,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,346706,Will Brook,G,1,90,0,0,0,0,0,1,0,0,0,4,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,207609,William Boyle,CD,1,90,0,0,0,0,2,0,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,223851,Joshua Ruffels,CD-L,1,90,0,0,1,0,0,1,0,0,0,0,1,0
-2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,251072,Sam Stubbs,CD-R,1,90,0,0,0,0,3,0,0,1,0,0,0,0
+2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,251072,Sam Stubbs,CD-R,1,73,0,0,0,0,3,0,0,1,0,0,0,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,409045,Will Gray,CM-L,1,72,0,0,1,0,0,3,0,0,0,0,0,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,301246,Thomas Sang,CM-R,1,90,0,0,2,0,3,0,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,312554,Isaac Fletcher,AM,1,75,0,0,3,1,2,0,0,0,0,0,0,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,289339,Kevin Berkoe,LM,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,355401,Arkell Jude-Boyd,RM,1,90,0,0,0,0,2,2,1,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,261433,George Lloyd,CF-L,1,78,0,0,3,1,0,2,1,0,0,0,1,0
-2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,298243,Josh Davison,CF-R,1,47,1,0,1,1,1,1,0,0,0,0,0,0
+2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,298243,Josh Davison,CF-R,1,73,1,0,1,1,1,1,0,0,0,0,0,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,291244,Luca Hoole,SUB,0,15,0,0,0,0,2,0,0,0,0,0,1,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,326219,Jay Turner-Cook,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Salford City,Shrewsbury Town,Shrewsbury Town,A,163161,Jack Price,SUB,0,18,0,0,0,0,0,0,0,0,0,0,1,0
@@ -806,7 +806,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,387770,Gabriel Otegbayo,CD-R,1,90,0,0,1,0,3,0,0,0,0,0,0,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,194108,Max Lowe,LB,1,90,0,0,1,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,240588,Yan Valery,RB,1,85,0,0,1,0,0,0,0,0,0,0,0,0
-2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,130079,Barry Bannan,CM-L,1,70,0,1,0,0,0,0,0,0,0,0,0,0
+2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,130079,Barry Bannan,CM-L,1,79,0,1,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,308315,Jordi Liongola,CM-R,1,90,0,0,1,0,1,2,0,0,0,0,0,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,227781,Callum Slattery,LM,1,90,0,0,3,0,4,3,0,0,0,0,0,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Sheffield Wednesday,H,408682,Jarvis Thornton,RM,1,63,0,0,0,0,2,0,0,0,0,0,0,0
@@ -824,7 +824,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,326228,Luca Stephenson,RB,1,90,0,0,1,0,1,0,1,0,0,0,1,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,12669,Ruben Rodrigues,AM,1,72,0,0,4,1,0,5,0,0,0,0,1,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,187177,Josh Sheehan,LM,1,90,0,0,0,0,2,3,0,0,0,0,1,0
-2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,296411,Xavier Simons,RM,1,90,0,0,0,0,0,1,0,1,0,0,0,0
+2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,296411,Xavier Simons,RM,1,56,0,0,0,0,0,1,0,1,0,0,0,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,243385,Sam Dalby,F,1,90,0,0,2,0,1,3,0,0,0,0,1,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,272245,Thierry Gale,AM-L,1,72,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Sheffield Wednesday,Bolton Wanderers,Bolton Wanderers,A,248860,Gaizka Larrazabal,AM-R,1,62,0,0,0,0,1,0,0,0,0,0,0,0
@@ -850,7 +850,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Stockport County,Doncaster Rovers,Stockport County,H,391742,Jason Adigun,SUB,0,13,0,0,1,0,1,2,0,0,0,0,0,0
 2,2026-08-08,Stockport County,Doncaster Rovers,Stockport County,H,280499,Ryan Rydel,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Stockport County,Doncaster Rovers,Doncaster Rovers,A,366485,Tommy Simkin,G,1,90,0,0,0,0,0,0,0,0,0,7,1,0
-2,2026-08-08,Stockport County,Doncaster Rovers,Doncaster Rovers,A,306801,Jay Mcgrath,CD-L,1,50,0,1,1,0,1,0,0,0,0,0,1,0
+2,2026-08-08,Stockport County,Doncaster Rovers,Doncaster Rovers,A,306801,Jay Mcgrath,CD-L,1,73,0,1,1,0,1,0,0,0,0,0,1,0
 2,2026-08-08,Stockport County,Doncaster Rovers,Doncaster Rovers,A,164088,Neill Byrne,CD-R,1,90,0,0,1,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Stockport County,Doncaster Rovers,Doncaster Rovers,A,221992,Jack Senior,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Stockport County,Doncaster Rovers,Doncaster Rovers,A,218567,Jamie Sterry,RB,1,90,0,0,2,0,1,1,0,0,0,0,1,0
@@ -866,7 +866,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Stockport County,Doncaster Rovers,Doncaster Rovers,A,241085,Brandon Hanlan,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Stoke City,Oldham Athletic,Stoke City,H,258902,Viktor Johansson,G,1,90,0,0,0,0,0,0,0,0,0,4,0,0
 2,2026-08-08,Stoke City,Oldham Athletic,Stoke City,H,40299,Luke Graham,CD-L,1,90,0,0,1,0,0,1,0,0,0,0,0,0
-2,2026-08-08,Stoke City,Oldham Athletic,Stoke City,H,323201,Bosun Lawal,CD-R,1,19,0,0,1,0,1,1,1,0,0,0,0,0
+2,2026-08-08,Stoke City,Oldham Athletic,Stoke City,H,323201,Bosun Lawal,CD-R,1,85,0,0,1,0,1,1,1,0,0,0,0,0
 2,2026-08-08,Stoke City,Oldham Athletic,Stoke City,H,301853,Eric Bocat,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Stoke City,Oldham Athletic,Stoke City,H,246945,Ben Wilmot,RB,1,90,0,0,0,0,1,4,0,0,0,0,0,0
 2,2026-08-08,Stoke City,Oldham Athletic,Stoke City,H,305628,Million Manhoef,AM,1,66,0,0,0,0,2,0,0,0,0,0,0,0
@@ -885,7 +885,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,207465,Jamie Robson,LB,1,90,0,0,1,0,0,1,0,0,0,0,2,0
 2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,346355,Gus Scott-Morriss,RB,1,90,0,0,0,0,1,1,0,0,0,0,2,0
 2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,294387,Keenan Appiah-Forson,CM-L,1,90,0,0,0,0,2,1,0,0,0,0,2,0
-2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,167331,Oliver Norburn,CM-R,1,48,0,0,0,0,1,3,0,0,1,0,2,0
+2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,167331,Oliver Norburn,CM-R,1,85,0,0,0,0,1,3,0,0,1,0,2,0
 2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,386132,Kane Drummond,LM,1,90,0,0,3,1,1,2,0,0,0,0,2,0
 2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,224585,Thomas Pett,RM,1,62,0,0,0,0,0,2,0,0,0,0,1,0
 2,2026-08-08,Stoke City,Oldham Athletic,Oldham Athletic,A,334798,Calum Kavanagh,CF-L,1,74,0,0,1,1,1,1,0,0,0,0,1,0
@@ -902,7 +902,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,367446,Filip Lissah,RB,1,63,0,0,0,0,0,3,0,0,0,0,1,0
 2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,297798,Marko Stamenic,CM,1,82,0,0,1,0,0,1,0,0,0,0,1,0
 2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,266555,Elijah Just,LM,1,90,0,0,3,0,1,0,0,0,0,0,1,0
-2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,330240,Melker Widell,RM,1,21,0,0,0,0,1,3,1,0,0,0,1,0
+2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,330240,Melker Widell,RM,1,63,0,0,0,0,1,3,1,0,0,0,1,0
 2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,288958,Adam Idah,F,1,63,0,0,2,1,0,5,0,0,0,0,1,0
 2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,406203,Joseph Opoku,LF,1,90,0,0,1,0,5,0,0,0,0,0,1,0
 2,2026-08-08,Swansea City,Birmingham City,Swansea City,H,350646,Moussa Yeo,RF,1,63,0,0,1,0,1,0,0,0,0,0,1,0
@@ -916,11 +916,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,238884,Phil Neumann,CD-R,1,90,0,0,0,0,3,0,0,0,0,0,0,0
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,251627,Alex Cochrane,LB,1,45,0,0,0,0,0,3,0,0,0,0,0,0
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,217071,Bright Osayi-Samuel,RB,1,90,0,0,0,0,0,3,0,0,0,0,0,0
-2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,285048,Jhon Solis,CM-L,1,90,0,0,1,0,0,0,0,0,0,0,0,0
+2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,285048,Jhon Solís,CM-L,1,90,0,0,1,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,286056,Tomoki Iwata,CM-R,1,90,0,0,0,0,4,0,0,0,0,0,0,0
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,301248,Jay Stansfield,LM,1,72,0,0,2,0,4,0,0,0,0,0,0,0
-2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,172019,Carlos Vicente,RM,1,44,0,1,2,0,2,2,0,0,0,0,0,0
-2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,330460,August Priske,CF-L,1,44,1,0,1,1,2,2,0,0,0,0,0,0
+2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,172019,Carlos Vicente,RM,1,90,0,1,2,0,2,2,0,0,0,0,0,0
+2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,330460,August Priske,CF-L,1,72,1,0,1,1,2,2,0,0,0,0,0,0
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,256598,Paik Seung-Ho,CF-R,1,63,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,285108,Lee Buchanan,SUB,0,45,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Swansea City,Birmingham City,Birmingham City,A,205696,Scott Wright,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -932,9 +932,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Watford,Crawley Town,Watford,H,281721,Matthew Pollock,CD-R,1,90,0,0,2,1,2,1,0,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Watford,H,249112,Marc Bola,LB,1,90,1,0,3,1,0,0,0,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Watford,H,291914,Omar-Haktab Traoré,RB,1,90,0,0,2,0,1,2,0,0,0,0,0,0
-2,2026-08-08,Watford,Crawley Town,Watford,H,330242,Iker Bravo,AM,1,63,0,0,4,1,0,4,1,0,0,0,0,0
+2,2026-08-08,Watford,Crawley Town,Watford,H,330242,Iker Bravo,AM,1,69,0,0,4,1,0,4,1,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Watford,H,289365,Hector Kyprianou,LM,1,90,0,0,2,1,1,1,0,0,0,0,0,0
-2,2026-08-08,Watford,Crawley Town,Watford,H,308737,Edoardo Bove,RM,1,24,0,0,3,1,3,0,1,0,0,0,0,0
+2,2026-08-08,Watford,Crawley Town,Watford,H,308737,Edoardo Bove,RM,1,68,0,0,3,1,3,0,1,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Watford,H,345364,Luca Kjerrumgaard,F,1,68,0,0,7,1,0,0,0,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Watford,H,376535,Othmane Maamma,AM-L,1,77,0,0,3,2,0,0,0,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Watford,H,296530,Kwadwo Baah,AM-R,1,45,0,0,0,0,1,0,0,0,0,0,0,0
@@ -947,7 +947,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Watford,Crawley Town,Crawley Town,A,306678,Charlie Barker,CD-L,1,90,0,0,1,1,2,0,1,0,0,0,1,0
 2,2026-08-08,Watford,Crawley Town,Crawley Town,A,243733,Akinwale Odimayo,CD-R,1,76,0,0,1,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Crawley Town,A,310078,Ade Adeyemo,LB,1,76,0,0,1,0,0,1,0,0,0,0,0,0
-2,2026-08-08,Watford,Crawley Town,Crawley Town,A,243413,Kellan Gordon,RB,1,67,0,0,2,1,1,1,1,0,0,0,0,0
+2,2026-08-08,Watford,Crawley Town,Crawley Town,A,243413,Kellan Gordon,RB,1,76,0,0,2,1,1,1,1,0,0,0,0,0
 2,2026-08-08,Watford,Crawley Town,Crawley Town,A,243547,Louie Watson,AM,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Watford,Crawley Town,Crawley Town,A,407009,Klaudio Krasniqi,LM,1,90,0,0,0,0,0,1,0,0,0,0,1,0
 2,2026-08-08,Watford,Crawley Town,Crawley Town,A,308409,Jude Arthurs,RM,1,90,0,0,0,0,1,0,0,0,0,0,1,0
@@ -964,11 +964,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,242705,Konstantinos Mavropanos,CD-R,1,90,0,0,0,0,1,3,0,0,0,0,1,0
 2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,350502,Oliver Scarles,LB,1,90,0,0,0,0,0,2,0,0,0,0,1,0
 2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,235129,Kyle Walker-Peters,RB,1,90,0,0,1,1,1,3,0,0,0,0,1,0
-2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,241627,Edson Álvarez,CM-L,1,54,0,0,1,1,2,0,1,0,0,0,1,0
+2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,241627,Edson Álvarez,CM-L,1,75,0,0,1,1,2,0,1,0,0,0,1,0
 2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,351382,Lewis Orford,CM-R,1,90,0,0,1,1,1,0,0,0,0,0,1,0
-2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,368333,Mohamadou Kanté,LM,1,43,0,1,0,0,2,0,0,0,0,0,1,0
-2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,201089,Jarrod Bowen,RM,1,45,1,1,2,1,0,1,0,0,0,0,1,0
-2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,252933,Valentín Castellanos,CF-L,1,43,2,0,4,2,3,0,0,0,0,0,1,0
+2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,368333,Mohamadou Kanté,LM,1,75,0,1,0,0,2,0,0,0,0,0,1,0
+2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,201089,Jarrod Bowen,RM,1,90,1,1,2,1,0,1,0,0,0,0,1,0
+2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,252933,Valentín Castellanos,CF-L,1,88,2,0,4,2,3,0,0,0,0,0,1,0
 2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,313229,Pablo,CF-R,1,90,0,1,3,1,0,6,0,0,0,0,1,0
 2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,170597,Joël Veltman,SUB,0,2,0,0,0,0,1,0,0,0,0,0,0,0
 2,2026-08-08,West Ham United,Portsmouth,West Ham United,H,379137,Joshua Ajala,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1000,7 +1000,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,217066,Shaun McWilliams,CM-R,1,79,0,0,1,0,3,2,0,0,0,0,3,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,255909,Joseph Tomlinson,LM,1,90,0,1,2,1,1,0,1,0,0,0,3,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,241309,Jordan Shipley,RM,1,79,0,0,0,0,1,0,0,0,0,0,3,0
-2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,144599,George Miller,F,1,55,1,0,2,1,1,1,0,0,0,0,3,0
+2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,144599,George Miller,F,1,65,1,0,2,1,1,1,0,0,0,0,3,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,223629,Ryan Broom,SUB,0,25,0,0,0,0,0,1,0,0,0,0,0,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,295017,Jake Bickerstaff,SUB,0,11,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Cheltenham Town,H,379124,Kirsten Otchere,SUB,0,25,0,0,0,0,1,0,0,0,0,0,0,0
@@ -1012,9 +1012,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,192034,Amari'i Bell,LB,1,78,0,0,0,0,0,2,0,0,0,0,1,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,260748,Dan McNamara,RB,1,70,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,243713,Sonny Carey,AM,1,90,1,1,5,4,0,3,0,0,0,0,1,0
-2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,149755,Nathaniel Chalobah,LM,1,24,0,1,0,0,1,2,0,0,0,0,1,0
+2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,149755,Nathaniel Chalobah,LM,1,90,0,1,0,0,1,2,0,0,0,0,1,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,243543,Conor Coventry,RM,1,90,0,1,1,0,3,1,0,0,0,0,1,0
-2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,237985,Matthew Godden,F,1,22,1,0,3,2,1,0,0,0,0,0,1,0
+2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,237985,Matthew Godden,F,1,70,1,0,3,2,1,0,0,0,0,0,1,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,212520,Karlan Grant,AM-L,1,78,0,0,2,1,1,1,0,0,0,0,1,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,336361,Tyreece Campbell,AM-R,1,90,1,0,5,2,0,0,0,0,0,0,1,0
 2,2026-08-08,Cheltenham Town,Charlton Athletic,Charlton Athletic,A,346449,Miles Leaburn,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1072,13 +1072,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,195607,Max O'Leary,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,231066,George Campbell,CD-L,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,275109,Nathaniel Phillips,CD-R,1,90,0,0,0,0,0,2,0,0,0,0,1,0
-2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,236141,Callum Styles,LB,1,61,0,1,0,0,0,1,0,0,0,0,0,0
+2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,236141,Callum Styles,LB,1,73,0,1,0,0,0,1,0,0,0,0,0,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,330963,Nolan Galves,RB,1,90,0,0,1,1,1,0,0,0,0,0,1,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,191596,Alex Mowatt,CM-L,1,73,0,0,0,0,1,2,0,0,0,0,0,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,228558,Ousmane Diakite,CM-R,1,90,0,0,1,0,1,1,0,0,0,0,1,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,317857,Isaac Price,LM,1,90,0,0,3,2,0,0,0,0,0,0,1,0
-2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,375954,Harry Whitwell,RM,1,8,1,1,3,2,0,1,0,0,0,0,0,0
-2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,347415,Jimmy Morgan,CF-L,1,8,2,0,5,3,0,0,0,0,0,0,0,0
+2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,375954,Harry Whitwell,RM,1,45,1,1,3,2,0,1,0,0,0,0,0,0
+2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,347415,Jimmy Morgan,CF-L,1,65,2,0,5,3,0,0,0,0,0,0,0,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,272749,Aune Heggebo,CF-R,1,73,0,0,2,0,1,0,0,0,0,0,0,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,168309,Conor Townsend,SUB,0,17,0,0,0,0,0,0,0,0,0,0,1,0
 2,2026-08-08,Rotherham United,West Bromwich Albion,West Bromwich Albion,A,398165,Barney Stewart,SUB,0,17,0,0,0,0,1,0,0,0,0,0,1,0
@@ -1105,13 +1105,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,290105,Mark McGuinness,CD-L,1,90,1,0,1,1,2,0,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,256912,Japhet Tanganga,CD-R,1,90,0,0,0,0,0,2,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,269276,Rhys Norrington-Davies,LB,1,45,0,0,0,0,1,0,0,0,0,0,0,0
-2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,283798,Femi Seriki,RB,1,37,0,0,0,0,2,2,1,0,0,0,0,0
-2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,215790,Joe Rothwell,CM-L,1,4,0,1,4,0,1,1,0,0,0,0,0,0
+2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,283798,Femi Seriki,RB,1,84,0,0,0,0,2,2,1,0,0,0,0,0
+2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,215790,Joe Rothwell,CM-L,1,70,0,1,4,0,1,1,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,354729,Sydie Peck,CM-R,1,90,0,1,2,0,1,2,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,254023,Callum O'Hare,LM,1,90,1,0,2,1,1,5,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,276218,Tahith Chong,RM,1,29,0,0,0,0,0,0,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,328023,Thomas Cannon,CF-L,1,90,0,0,3,1,2,0,0,0,0,0,0,0
-2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,167114,Patrick Bamford,CF-R,1,4,1,0,5,1,0,0,0,0,0,0,0,0
+2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,167114,Patrick Bamford,CF-R,1,70,1,0,5,1,0,0,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,357477,Romelle Donovan,SUB,0,61,0,0,2,0,2,1,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,345197,Ryan One,SUB,0,20,0,1,1,0,1,0,0,0,0,0,0,0
 2,2026-08-09,Mansfield Town,Sheffield United,Sheffield United,A,43575,Matt Doherty,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1145,7 +1145,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 3,2026-08-10,Plymouth Argyle,Exeter City,Exeter City,A,392674,George Birch,SUB,0,18,0,0,0,0,0,0,0,0,0,0,2,0
 3,2026-08-10,Plymouth Argyle,Exeter City,Exeter City,A,263130,Harry Kite,SUB,0,45,0,0,0,0,2,0,0,0,0,0,2,0
 3,2026-08-10,Plymouth Argyle,Exeter City,Exeter City,A,233840,Josh Gordon,SUB,0,25,0,0,2,1,1,0,0,0,0,0,2,0
-3,2026-08-10,Plymouth Argyle,Exeter City,Exeter City,A,345845,Ethan Sutherland,SUB,0,25,0,0,0,0,2,0,0,1,0,0,0,0
+3,2026-08-10,Plymouth Argyle,Exeter City,Exeter City,A,345845,Ethan Sutherland,SUB,0,22,0,0,0,0,2,0,0,1,0,0,0,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,243429,Nathan Trott,G,1,90,0,0,0,0,0,0,0,0,0,1,2,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,302640,Joel Bagan,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,3118261,Noah Dafydd Anyadike,CD-R,1,53,0,0,0,0,1,1,0,0,0,0,1,0
@@ -1155,7 +1155,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,223360,David Turnbull,CM-L,1,67,0,0,3,1,0,0,0,0,0,0,1,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,347306,Joel Colwill,CM-R,1,90,0,0,0,0,2,6,0,0,0,0,2,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,222154,Chris Willock,LM,1,90,0,0,0,0,0,0,0,0,0,0,2,0
-4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,313087,Isaak Davies,RM,1,33,0,0,0,0,2,0,1,0,0,0,1,0
+4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,313087,Isaak Davies,RM,1,67,0,0,0,0,2,0,1,0,0,0,1,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,194272,Callum Robinson,F,1,68,0,0,1,1,0,1,0,0,0,0,1,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,411878,Rob Tankiewicz,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Cardiff City,Norwich City,Cardiff City,H,378638,Jack Moylan,SUB,0,23,0,0,2,0,0,0,0,0,0,0,1,0
@@ -1172,7 +1172,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,298939,Liam Gibbs,LM,1,90,0,0,3,1,1,1,0,0,0,0,1,0
 4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,286947,Anthony Musaba,RM,1,45,0,0,1,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,345568,Oscar Schwartau,CF-L,1,45,0,0,1,0,0,1,0,0,0,0,0,0
-4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,304073,Mathias Kvistgaarden,CF-R,1,25,1,0,2,1,2,4,0,0,0,0,0,0
+4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,304073,Mathias Kvistgaarden,CF-R,1,61,1,0,2,1,2,4,0,0,0,0,0,0
 4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,302944,Anis Slimane,SUB,0,45,0,0,1,0,0,1,0,0,0,0,1,0
 4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,350353,Andre Brooks,SUB,0,45,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-25,Cardiff City,Norwich City,Norwich City,A,246922,Harry Darling,SUB,0,20,0,0,0,0,0,1,0,0,0,0,1,0
@@ -1183,7 +1183,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,306801,Jay Mcgrath,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,3,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,218567,Jamie Sterry,CD-R,1,45,0,0,0,0,1,1,0,0,0,0,1,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,333838,Darren Robinson,CM-L,1,90,0,0,0,0,1,0,0,0,0,0,3,0
-4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,284070,Robbie Gotts,CM-R,1,26,0,0,0,0,1,6,1,0,0,0,1,0
+4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,284070,Robbie Gotts,CM-R,1,68,0,0,0,0,1,6,1,0,0,0,1,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,221992,Jack Senior,LM,1,90,0,1,0,0,0,0,0,0,0,0,3,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,354016,Bayley Mccann,RM,1,68,0,0,1,0,1,2,0,0,0,0,1,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Doncaster Rovers,H,251432,Alfie May,F,1,68,0,0,2,2,0,1,0,0,0,0,1,0
@@ -1203,7 +1203,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,295771,Sebastian Berhalter,LM,1,57,0,0,3,1,1,0,0,0,0,0,0,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,306541,Myles Peart-Harris,RM,1,90,0,0,1,0,1,4,1,0,0,0,1,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,347314,Leo Castledine,F,1,90,0,0,4,0,2,0,0,0,0,0,1,0
-4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,306812,Kyle Joseph,AM-L,1,34,1,0,7,2,3,1,0,0,0,0,0,0
+4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,306812,Kyle Joseph,AM-L,1,72,1,0,7,2,3,1,0,0,0,0,0,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,292002,Morgan Whittaker,AM-R,1,84,0,0,4,3,0,1,0,0,0,0,0,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,232311,Callum Brittain,SUB,0,33,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-25,Doncaster Rovers,Middlesbrough,Middlesbrough,A,273628,Ashley Phillips,SUB,0,18,0,1,0,0,0,0,0,0,0,0,1,0
@@ -1213,8 +1213,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,381545,Rogan Ravenhill,G,1,90,0,0,0,0,0,0,1,0,0,7,2,0
 4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,3124493,Arley Kay,CD-L,1,90,0,0,2,0,2,1,0,0,0,0,2,0
 4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,331062,Sam Gale,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,2,0
-4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,250881,Corey O'Keefe,LB,1,38,1,0,1,1,0,1,0,0,0,0,1,0
-4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,359132,Tyrese Noslin,RB,1,31,1,0,4,1,1,0,0,0,0,0,1,0
+4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,250881,Corey O'Keefe,LB,1,80,1,0,1,1,0,1,0,0,0,0,1,0
+4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,359132,Tyrese Noslin,RB,1,85,1,0,4,1,1,0,0,0,0,0,1,0
 4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,20016,Patrick Kelly,AM,1,90,0,0,6,1,1,0,0,0,0,0,2,0
 4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,199824,Cameron McGeehan,LM,1,80,0,0,3,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Barnsley,Crewe Alexandra,Barnsley,H,367457,Jonathan Bland,RM,1,90,0,0,4,1,2,1,1,0,0,0,2,0
@@ -1275,7 +1275,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Blackburn Rovers,Sheffield United,Sheffield United,A,223453,Kalvin Phillips,SUB,0,32,0,0,1,0,1,0,0,0,0,0,0,0
 4,2026-08-25,Blackburn Rovers,Sheffield United,Sheffield United,A,337083,Oliver Arblaster,SUB,0,45,0,0,0,0,0,1,0,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,231265,Bailey Peacock-Farrell,G,1,90,0,0,0,0,0,0,0,0,0,5,4,0
-4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,308562,Zachary Ashworth,CD-L,1,90,0,0,0,0,3,0,0,1,0,0,1,0
+4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,308562,Zachary Ashworth,CD-L,1,52,0,0,0,0,3,0,0,1,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,300039,Oliver Casey,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,4,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,365342,Finley Munroe,LB,1,90,0,0,1,0,0,0,0,0,0,0,4,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,279122,Andy Lyons,RB,1,90,0,0,0,0,3,2,0,0,0,0,4,0
@@ -1284,7 +1284,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,291642,Leighton Clarkson,RM,1,90,1,0,2,1,0,0,0,0,0,0,4,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,308012,Tom Bloxham,F,1,64,0,0,2,1,1,0,0,0,0,0,3,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,225831,Christopher Hamilton,AM-L,1,90,0,0,1,0,0,0,0,0,0,0,4,0
-4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,255915,Josh Bowler,AM-R,1,57,0,0,1,1,1,2,1,0,0,0,3,0
+4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,255915,Josh Bowler,AM-R,1,64,0,0,1,1,1,2,1,0,0,0,3,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,251412,Jordan Williams,SUB,0,26,0,0,0,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Blackpool,H,324597,Kylian Kouassi,SUB,0,26,0,0,0,0,1,1,0,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,241429,Joe Gauci,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
@@ -1292,12 +1292,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,306847,Ryley Towler,CD-L,1,90,0,0,1,1,0,0,0,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,342108,Andrei Coubis,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,366990,Yunus Konak,CM-L,1,85,0,0,1,1,1,1,0,0,0,0,1,0
-4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,260816,Tom Bayliss,CM-R,1,53,1,1,1,1,2,2,0,0,0,0,1,0
-4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,364001,Mason Melia,AM,1,35,0,0,2,1,1,1,1,0,0,0,1,0
+4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,260816,Tom Bayliss,CM-R,1,72,1,1,1,1,2,2,0,0,0,0,1,0
+4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,364001,Mason Melia,AM,1,71,0,0,2,1,1,1,1,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,191425,Callum Elder,LM,1,90,1,1,1,1,1,0,0,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,385406,Joshua Honohan,RM,1,90,0,1,0,0,2,2,0,0,0,0,1,0
-4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,312940,Robert Street,CF-L,1,55,1,0,4,1,1,2,0,0,0,0,1,0
-4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,303110,Isaac Olaofe,CF-R,1,36,1,0,2,1,1,3,0,0,0,0,1,0
+4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,312940,Robert Street,CF-L,1,71,1,0,4,1,1,2,0,0,0,0,1,0
+4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,303110,Isaac Olaofe,CF-R,1,85,1,0,2,1,1,3,0,0,0,0,1,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,245522,Recco Hackett-Fairchild,SUB,0,19,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,294382,Dom Jefferies,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,368547,Ethan Wheatley,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1305,7 +1305,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Blackpool,Lincoln City,Lincoln City,A,376823,Ivan Varfolomeev,SUB,0,18,0,0,2,2,0,0,0,0,0,0,0,0
 4,2026-08-25,Cambridge United,Millwall,Cambridge United,H,260876,Jake Eastwood,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
 4,2026-08-25,Cambridge United,Millwall,Cambridge United,H,276038,Kelland Watts,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
-4,2026-08-25,Cambridge United,Millwall,Cambridge United,H,163928,Patrick Bauer,CD-R,1,50,0,0,0,0,1,0,1,0,0,0,1,0
+4,2026-08-25,Cambridge United,Millwall,Cambridge United,H,163928,Patrick Bauer,CD-R,1,55,0,0,0,0,1,0,1,0,0,0,1,0
 4,2026-08-25,Cambridge United,Millwall,Cambridge United,H,346904,Zak Bradshaw,LB,1,90,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-25,Cambridge United,Millwall,Cambridge United,H,249727,Liam Bennett,RB,1,90,0,0,1,0,0,1,0,0,0,0,1,0
 4,2026-08-25,Cambridge United,Millwall,Cambridge United,H,330593,Glenn Mcconnell,AM,1,90,0,0,2,0,3,1,1,0,0,0,1,0
@@ -1334,17 +1334,17 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Cambridge United,Millwall,Millwall,A,227438,Daniel Kelly,LM,1,63,0,0,1,1,0,1,0,0,0,0,0,0
 4,2026-08-25,Cambridge United,Millwall,Millwall,A,267300,Jordi Osei-Tutu,RM,1,63,0,0,0,0,1,2,0,0,0,0,0,0
 4,2026-08-25,Cambridge United,Millwall,Millwall,A,207538,Lyndon Dykes,CF-L,1,90,0,0,2,0,1,0,0,0,0,0,0,0
-4,2026-08-25,Cambridge United,Millwall,Millwall,A,333022,Zak Lovelace,CF-R,1,9,0,1,0,0,1,0,0,0,0,0,0,0
+4,2026-08-25,Cambridge United,Millwall,Millwall,A,333022,Zak Lovelace,CF-R,1,64,0,1,0,0,1,0,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,169599,Jay Lynch,G,1,90,0,0,0,0,0,1,0,0,0,4,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,162889,Rhys Bennett,CD,1,90,0,0,0,0,1,1,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,359454,Finley Potter,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,190423,Shaun Rooney,CD-R,1,90,0,0,1,0,1,0,1,0,0,0,0,0
-4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,296624,Mark Helm,CM-L,1,28,0,2,0,0,0,0,0,0,0,0,0,0
+4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,296624,Mark Helm,CM-L,1,58,0,2,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,390974,Crispin Mclean,CM-R,1,71,0,0,1,0,1,2,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,333339,Harrison Neal,AM,1,90,0,0,0,0,0,3,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,127618,Danny Andrew,LM,1,71,0,0,0,0,1,3,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,276105,Lewis McCann,RM,1,90,0,0,0,0,0,1,0,0,0,0,0,0
-4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,111016,Ched Evans,CF-L,1,28,2,0,3,2,0,0,0,0,0,0,0,0
+4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,111016,Ched Evans,CF-L,1,45,2,0,3,2,0,0,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,365346,Aaron Loupalo-Bi,CF-R,1,71,0,0,2,0,2,0,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,385117,Rafaele Cirino,SUB,0,19,0,0,0,0,0,1,0,0,0,0,0,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Fleetwood Town,H,39135,Will Davies,SUB,0,45,1,0,1,1,2,0,0,0,0,0,0,0
@@ -1358,9 +1358,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,326219,Jay Turner-Cook,CM-L,1,90,0,0,1,0,1,2,0,0,0,0,4,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,403143,Isaac England,CM-R,1,90,0,0,2,1,0,0,0,0,0,0,4,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,312554,Isaac Fletcher,AM,1,45,0,0,1,1,1,0,0,0,0,0,3,0
-4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,289339,Kevin Berkoe,LM,1,74,0,0,0,0,2,0,1,0,0,0,3,0
-4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,355401,Arkell Jude-Boyd,RM,1,37,0,0,1,0,3,0,1,0,0,0,3,0
-4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,330976,Joseph Gbode,CF-L,1,54,0,0,3,2,2,0,1,0,0,0,3,0
+4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,289339,Kevin Berkoe,LM,1,78,0,0,0,0,2,0,1,0,0,0,3,0
+4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,355401,Arkell Jude-Boyd,RM,1,45,0,0,1,0,3,0,1,0,0,0,3,0
+4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,330976,Joseph Gbode,CF-L,1,61,0,0,3,2,2,0,1,0,0,0,3,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,298243,Josh Davison,CF-R,1,90,0,0,0,0,1,1,0,0,0,0,4,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,261433,George Lloyd,SUB,0,29,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-25,Fleetwood Town,Shrewsbury Town,Shrewsbury Town,A,398773,Byron Pendleton,SUB,0,12,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1371,19 +1371,19 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,243440,Dara O'Shea,CD-R,1,90,0,0,1,1,0,2,0,0,0,0,1,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,336794,Abdoul Ouattara,LB,1,63,0,0,0,0,0,1,0,0,0,0,0,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,215075,Darnell Furlong,RB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
-4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,301554,Marcelino Núñez,AM,1,71,2,0,2,2,1,0,0,0,0,0,1,0
+4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,301554,Marcelino Núñez,AM,1,90,2,0,2,2,1,0,0,0,0,0,1,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,330045,Sindre Walle Egeli,LM,1,90,1,0,3,1,1,0,0,0,0,0,1,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,183326,Cameron Humphreys,RM,1,90,0,1,0,0,1,2,1,0,0,0,1,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,181092,Chuba Akpom,F,1,90,0,1,4,2,1,3,0,0,0,0,1,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,307073,Kasey McAteer,AM-L,1,80,0,0,4,2,1,1,0,0,0,0,1,0
-4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,269343,Jack Clarke,AM-R,1,54,0,1,1,1,1,2,1,0,0,0,1,0
+4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,269343,Jack Clarke,AM-R,1,81,0,1,1,1,1,2,1,0,0,0,1,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,283086,Leif Davis,SUB,0,27,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,355078,Tudor Mendel-Idowu,SUB,0,10,0,0,0,0,1,1,0,0,0,0,0,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,3132863,Matthew Charles Compton,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Ipswich Town,Leicester City,Ipswich Town,H,286347,Daizen Maeda,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Ipswich Town,Leicester City,Leicester City,A,296398,Jakub Stolarczyk,G,1,90,0,0,0,0,0,2,0,0,0,6,3,0
 4,2026-08-25,Ipswich Town,Leicester City,Leicester City,A,227706,Luke Thomas,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,3,0
-4,2026-08-25,Ipswich Town,Leicester City,Leicester City,A,371701,Olabade Aluko,CD-R,1,40,1,0,1,1,2,0,1,0,0,0,2,0
+4,2026-08-25,Ipswich Town,Leicester City,Leicester City,A,371701,Olabade Aluko,CD-R,1,74,1,0,1,1,2,0,1,0,0,0,2,0
 4,2026-08-25,Ipswich Town,Leicester City,Leicester City,A,211756,Conor Chaplin,DM,1,61,0,0,2,1,2,2,0,0,0,0,0,0
 4,2026-08-25,Ipswich Town,Leicester City,Leicester City,A,328239,Christian McFarlane,LB,1,90,0,0,4,1,2,0,0,0,0,0,3,0
 4,2026-08-25,Ipswich Town,Leicester City,Leicester City,A,290581,Woyo Coulibaly,RB,1,74,0,0,0,0,1,1,0,0,0,0,2,0
@@ -1403,10 +1403,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,267335,Matthew Sorinola,LB,1,90,0,0,0,0,3,2,0,0,0,0,4,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,409032,Joe Mwaro,RB,1,90,0,0,1,0,3,0,0,0,0,0,4,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,334717,Bradley Ibrahim,AM,1,90,0,0,0,0,0,2,0,0,0,0,4,0
-4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,279789,Harvey White,LM,1,21,0,1,2,1,2,0,0,0,0,0,2,0
+4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,279789,Harvey White,LM,1,59,0,1,2,1,2,0,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,236124,Tyreeq Bakinson,RM,1,74,0,0,1,0,2,0,0,0,0,0,3,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,150835,Will Evans,F,1,59,0,0,2,1,3,1,0,0,0,0,2,0
-4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,387933,Oliver Irow,AM-L,1,21,1,0,2,1,0,1,0,0,0,0,2,0
+4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,387933,Oliver Irow,AM-L,1,59,1,0,2,1,0,1,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,290574,Caleb Watts,AM-R,1,45,0,0,0,0,1,1,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,393380,Tegan Finn,SUB,0,31,0,0,1,1,0,2,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Plymouth Argyle,H,135863,Joe Edwards,SUB,0,16,0,0,0,0,2,0,0,0,0,0,1,0
@@ -1418,10 +1418,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,303931,Bobby Thomas,CD-R,1,45,0,0,0,0,0,1,0,0,0,0,1,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,143533,Jake Bidwell,LB,1,90,0,0,1,0,1,1,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,260168,Joel Latibeaudiere,RB,1,90,0,0,1,1,1,0,1,0,0,0,2,0
-4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,286967,Jack Rudoni,AM,1,5,1,0,3,1,0,3,0,0,0,0,2,0
-4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,387659,Caleb Yirenkyi,LM,1,3,0,1,0,0,2,1,0,0,0,0,2,0
+4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,286967,Jack Rudoni,AM,1,62,1,0,3,1,0,3,0,0,0,0,2,0
+4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,387659,Caleb Yirenkyi,LM,1,70,0,1,0,0,2,1,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,256015,Victor Torp,RM,1,90,1,1,1,1,0,0,0,0,0,0,2,0
-4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,194686,Taiwo Awoniyi,F,1,3,1,1,2,1,1,1,0,0,0,0,2,0
+4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,194686,Taiwo Awoniyi,F,1,70,1,1,2,1,1,1,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,236912,Gustavo Hamer,AM-L,1,70,0,0,0,0,0,0,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,302002,Tatsuhiro Sakamoto,AM-R,1,90,0,0,1,0,2,3,0,0,0,0,2,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,319404,Aurèle Amenda,SUB,0,45,0,0,0,0,1,0,0,0,0,0,1,0
@@ -1430,7 +1430,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,246954,Ephron Mason-Clark,SUB,0,28,1,0,1,1,0,1,0,0,0,0,0,0
 4,2026-08-25,Plymouth Argyle,Coventry City,Coventry City,A,240495,Brandon Thomas-Asante,SUB,0,20,0,0,1,0,2,2,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,190931,Joe Lumley,G,1,90,0,0,0,0,0,0,0,0,0,2,2,0
-4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,310606,Sil Swinkels,CD-L,1,3,0,0,0,0,0,0,0,0,1,0,2,0
+4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,310606,Sil Swinkels,CD-L,1,70,0,0,0,0,0,0,0,0,1,0,2,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,223573,Ricardo Santos,CD-R,1,66,0,0,0,0,0,0,0,0,0,0,2,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,320720,Reece James,LB,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,143632,Liam Palmer,RB,1,90,0,0,0,0,1,2,0,0,0,0,2,0
@@ -1447,11 +1447,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,194108,Max Lowe,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Sheffield Wednesday,H,387770,Gabriel Otegbayo,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,181278,José Sá,G,1,90,0,0,0,0,0,0,0,0,0,3,0,0
-4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,379587,Saheed Olagunju,CD-L,1,46,1,0,1,1,0,1,0,0,0,0,0,0
+4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,379587,Saheed Olagunju,CD-L,1,85,1,0,1,1,0,1,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,319987,Nasser Djiga,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,313361,David Møller Wolfe,LB,1,72,0,0,1,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,376489,Pedro Lima,RB,1,90,0,0,0,0,2,0,0,0,0,0,0,0
-4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,284641,Tommy Doyle,AM,1,46,0,1,1,0,1,0,0,0,0,0,0,0
+4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,284641,Tommy Doyle,AM,1,88,0,1,1,0,1,0,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,97867,Jordan James,LM,1,62,0,0,2,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,228563,Boubacar Traoré,RM,1,90,0,0,1,0,4,0,1,0,0,0,0,0
 4,2026-08-25,Sheffield Wednesday,Wolverhampton Wanderers,Wolverhampton Wanderers,A,194116,Adam Armstrong,F,1,90,0,0,3,1,1,0,0,0,0,0,0,0
@@ -1468,8 +1468,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Southampton,West Ham United,Southampton,H,277005,Nathan Wood,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,4,0
 4,2026-08-25,Southampton,West Ham United,Southampton,H,300103,Welington,LB,1,90,0,0,1,0,0,0,0,0,0,0,4,0
 4,2026-08-25,Southampton,West Ham United,Southampton,H,204286,James Bree,RB,1,90,0,0,0,0,1,0,0,0,0,0,4,0
-4,2026-08-25,Southampton,West Ham United,Southampton,H,328052,Cameron Bragg,CM,1,26,0,0,1,0,1,1,1,0,0,0,2,0
-4,2026-08-25,Southampton,West Ham United,Southampton,H,343995,Léo Scienza,LM,1,10,1,0,3,2,1,1,1,0,0,0,2,0
+4,2026-08-25,Southampton,West Ham United,Southampton,H,328052,Cameron Bragg,CM,1,60,0,0,1,0,1,1,1,0,0,0,2,0
+4,2026-08-25,Southampton,West Ham United,Southampton,H,343995,Léo Scienza,LM,1,60,1,0,3,2,1,1,1,0,0,0,2,0
 4,2026-08-25,Southampton,West Ham United,Southampton,H,390477,Romeo Akachukwu,RM,1,66,0,0,1,0,1,1,0,0,0,0,2,0
 4,2026-08-25,Southampton,West Ham United,Southampton,H,346910,Divin Mubama,F,1,90,0,0,3,1,0,3,0,0,0,0,4,0
 4,2026-08-25,Southampton,West Ham United,Southampton,H,296615,Lewis Dobbin,LF,1,79,0,0,0,0,0,0,0,0,0,0,3,0
@@ -1486,7 +1486,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Southampton,West Ham United,West Ham United,A,170597,Joël Veltman,RB,1,90,0,1,1,0,0,1,0,0,0,0,1,0
 4,2026-08-25,Southampton,West Ham United,West Ham United,A,368333,Mohamadou Kanté,CM-L,1,59,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-25,Southampton,West Ham United,West Ham United,A,351382,Lewis Orford,CM-R,1,90,0,2,1,0,1,1,0,0,0,0,1,0
-4,2026-08-25,Southampton,West Ham United,West Ham United,A,379137,Joshua Ajala,LM,1,41,2,0,2,2,0,0,0,0,0,0,1,0
+4,2026-08-25,Southampton,West Ham United,West Ham United,A,379137,Joshua Ajala,LM,1,59,2,0,2,2,0,0,0,0,0,0,1,0
 4,2026-08-25,Southampton,West Ham United,West Ham United,A,336864,Keiber Lamadrid,RM,1,59,0,0,1,0,2,1,0,0,0,0,1,0
 4,2026-08-25,Southampton,West Ham United,West Ham United,A,245562,Joël Piroe,F,1,59,0,0,3,2,1,0,0,0,0,0,1,0
 4,2026-08-25,Southampton,West Ham United,West Ham United,A,358577,Divine Mukasa,RCF,1,87,0,0,2,0,1,1,0,0,0,0,1,0
@@ -1520,7 +1520,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Stevenage,Reading,Reading,A,325557,Charlie Savage,LM,1,90,0,0,1,1,0,1,0,0,0,0,0,0
 4,2026-08-25,Stevenage,Reading,Reading,A,252901,Liam Fraser,RM,1,90,0,0,0,0,2,0,0,0,0,0,0,0
 4,2026-08-25,Stevenage,Reading,Reading,A,215716,Jacob Brown,F,1,90,1,0,2,1,2,0,0,0,0,0,0,0
-4,2026-08-25,Stevenage,Reading,Reading,A,324691,Paddy Lane,AM-L,1,9,1,1,2,1,1,0,0,0,0,0,0,0
+4,2026-08-25,Stevenage,Reading,Reading,A,324691,Paddy Lane,AM-L,1,90,1,1,2,1,1,0,0,0,0,0,0,0
 4,2026-08-25,Stevenage,Reading,Reading,A,240870,Randell Williams,AM-R,1,90,1,0,1,1,0,1,0,0,0,0,0,0
 4,2026-08-25,Stevenage,Reading,Reading,A,401428,Kyreece Lisbie,SUB,0,9,0,1,1,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Stevenage,Reading,Reading,A,337893,Daniel Kyerewaa,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1532,7 +1532,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Stoke City,Hull City,Stoke City,H,310030,Tomás Rigo,AM,1,90,0,0,3,1,0,0,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Stoke City,H,163274,Ethan Galbraith,LM,1,45,0,0,1,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Stoke City,H,194822,Ben Pearson,RM,1,90,0,0,0,0,1,0,0,0,0,0,1,0
-4,2026-08-25,Stoke City,Hull City,Stoke City,H,277100,Róbert Bozeník,F,1,39,1,0,2,1,3,1,0,0,0,0,1,0
+4,2026-08-25,Stoke City,Hull City,Stoke City,H,277100,Róbert Bozeník,F,1,63,1,0,2,1,3,1,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Stoke City,H,250478,Sorba Thomas,AM-L,1,90,0,1,1,1,0,2,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Stoke City,H,305628,Million Manhoef,AM-R,1,64,0,0,0,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Stoke City,H,388660,Freddie Anderson,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1545,7 +1545,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Stoke City,Hull City,Hull City,A,392320,Lucas Herrington,CD-R,1,90,0,0,0,0,1,0,1,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Hull City,A,192929,Matt Targett,LB,1,77,0,0,0,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Hull City,A,279786,Cody Drameh,RB,1,90,0,0,1,0,0,1,0,0,0,0,1,0
-4,2026-08-25,Stoke City,Hull City,Hull City,A,194114,Kieran Dowell,AM,1,45,1,0,3,2,1,4,0,0,0,0,1,0
+4,2026-08-25,Stoke City,Hull City,Hull City,A,194114,Kieran Dowell,AM,1,81,1,0,3,2,1,4,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Hull City,A,354149,Jens Hjerto Dahl,LM,1,59,0,0,2,1,0,0,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Hull City,A,303338,Lucas Gourna-Douath,RM,1,90,0,0,0,0,1,2,0,0,0,0,1,0
 4,2026-08-25,Stoke City,Hull City,Hull City,A,222608,Babajide David,F,1,81,0,0,6,2,2,3,0,0,0,0,1,0
@@ -1590,7 +1590,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Walsall,Leyton Orient,Leyton Orient,A,286877,Idris El Mizouni,SUB,0,30,0,0,0,0,0,1,0,0,0,0,0,0
 4,2026-08-25,Watford,Peterborough United,Watford,H,197731,Daniel Bachmann,G,1,90,0,0,0,0,0,0,0,0,0,6,5,0
 4,2026-08-25,Watford,Peterborough United,Watford,H,3133273,Raphael London,CD-L,1,45,0,0,0,0,0,0,0,0,0,0,2,0
-4,2026-08-25,Watford,Peterborough United,Watford,H,366232,James Clarridge,CD-R,1,10,0,0,1,0,0,0,0,0,1,0,5,0
+4,2026-08-25,Watford,Peterborough United,Watford,H,366232,James Clarridge,CD-R,1,66,0,0,1,0,0,0,0,0,1,0,5,0
 4,2026-08-25,Watford,Peterborough United,Watford,H,3133272,Tomiwa Akinyimika,LB,1,90,0,0,0,0,0,0,0,0,0,0,5,0
 4,2026-08-25,Watford,Peterborough United,Watford,H,381629,Albert Eames,RB,1,90,0,0,0,0,0,2,0,0,0,0,5,0
 4,2026-08-25,Watford,Peterborough United,Watford,H,262565,Martín Payero,AM,1,66,0,0,4,0,2,0,0,0,0,0,5,0
@@ -1610,9 +1610,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Watford,Peterborough United,Peterborough United,A,369499,Harley Mills,LB,1,90,0,0,1,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Watford,Peterborough United,Peterborough United,A,369491,James Dornelly,RB,1,90,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-25,Watford,Peterborough United,Peterborough United,A,303686,Liam Kelly,CM,1,65,0,0,1,0,0,1,0,0,0,0,0,0
-4,2026-08-25,Watford,Peterborough United,Peterborough United,A,357243,Ben Woods,LM,1,51,0,2,1,1,1,0,0,0,0,0,0,0
+4,2026-08-25,Watford,Peterborough United,Peterborough United,A,357243,Ben Woods,LM,1,66,0,2,1,1,1,0,0,0,0,0,0,0
 4,2026-08-25,Watford,Peterborough United,Peterborough United,A,381475,Harrison Jones,RM,1,90,1,0,3,2,0,1,0,0,0,0,1,0
-4,2026-08-25,Watford,Peterborough United,Peterborough United,A,345631,Harry Leonard,F,1,23,2,0,7,4,1,0,0,0,0,0,0,0
+4,2026-08-25,Watford,Peterborough United,Peterborough United,A,345631,Harry Leonard,F,1,65,2,0,7,4,1,0,0,0,0,0,0,0
 4,2026-08-25,Watford,Peterborough United,Peterborough United,A,390067,Vernon Masara,LF,1,45,0,0,2,1,3,1,0,0,0,0,0,0
 4,2026-08-25,Watford,Peterborough United,Peterborough United,A,403191,Bolu Shofowoke,RF,1,90,1,0,1,1,0,0,0,0,0,0,1,0
 4,2026-08-25,Watford,Peterborough United,Peterborough United,A,360077,Ethan Williams,SUB,0,45,0,0,1,0,1,1,0,0,0,0,1,0
@@ -1626,10 +1626,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,310466,Kristoffer Lund,LB,1,61,0,0,0,0,0,0,0,0,0,0,3,0
 4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,217071,Bright Osayi-Samuel,RB,1,90,0,0,0,0,1,1,1,0,0,0,6,0
 4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,283859,Kanya Fujimoto,AM,1,61,0,0,0,0,0,1,0,0,0,0,3,0
-4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,256598,Paik Seung-Ho,LM,1,28,0,1,0,0,0,1,0,0,0,0,6,0
-4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,285048,Jhon Solis,RM,1,90,0,0,1,0,2,0,1,0,0,0,6,0
+4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,256598,Paik Seung-Ho,LM,1,83,0,1,0,0,0,1,0,0,0,0,6,0
+4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,285048,Jhon Solís,RM,1,90,0,0,1,0,2,0,1,0,0,0,6,0
 4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,285032,Luis Vázquez,F,1,61,0,0,1,0,1,2,0,0,0,0,3,0
-4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,194403,Demarai Gray,AM-L,1,28,1,0,4,2,0,1,0,0,0,0,5,0
+4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,194403,Demarai Gray,AM-L,1,75,1,0,4,2,0,1,0,0,0,0,5,0
 4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,172019,Carlos Vicente,AM-R,1,90,0,0,1,0,1,4,0,0,0,0,6,0
 4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,238884,Phil Neumann,SUB,0,15,0,0,0,0,0,0,0,0,0,0,1,0
 4,2026-08-25,Birmingham City,Brentford,Birmingham City,H,330460,August Priske,SUB,0,29,0,0,0,0,2,1,0,0,0,0,3,0
@@ -1643,8 +1643,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Birmingham City,Brentford,Brentford,A,283940,Aaron Hickey,RB,1,90,1,0,2,1,1,0,0,0,0,0,1,0
 4,2026-08-25,Birmingham City,Brentford,Brentford,A,308932,Mikkel Damsgaard,AM,1,90,1,0,3,1,2,0,0,0,0,0,1,0
 4,2026-08-25,Birmingham City,Brentford,Brentford,A,225564,Vitaly Janelt,LM,1,71,0,0,0,0,1,1,0,0,0,0,1,0
-4,2026-08-25,Birmingham City,Brentford,Brentford,A,342029,Yehor Yarmoliuk,RM,1,6,0,1,1,0,0,0,0,0,0,0,1,0
-4,2026-08-25,Birmingham City,Brentford,Brentford,A,138924,Callum Wilson,F,1,6,1,0,1,1,1,0,0,0,0,0,1,0
+4,2026-08-25,Birmingham City,Brentford,Brentford,A,342029,Yehor Yarmoliuk,RM,1,48,0,1,1,0,0,0,0,0,0,0,1,0
+4,2026-08-25,Birmingham City,Brentford,Brentford,A,138924,Callum Wilson,F,1,62,1,0,1,1,1,0,0,0,0,0,1,0
 4,2026-08-25,Birmingham City,Brentford,Brentford,A,307657,Jaidon Anthony,AM-L,1,90,0,3,2,0,1,1,0,0,0,0,1,0
 4,2026-08-25,Birmingham City,Brentford,Brentford,A,315530,Dango Ouattara,AM-R,1,45,0,0,1,1,0,0,0,0,0,0,1,0
 4,2026-08-25,Birmingham City,Brentford,Brentford,A,284490,Keane Lewis-Potter,SUB,0,19,0,0,0,0,1,0,0,0,0,0,0,0
@@ -1672,13 +1672,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,212237,Nico Elvedi,CD,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,318390,Tarik Muharemovic,CD-L,1,90,0,0,0,0,2,0,0,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,232325,Joe Rodon,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,0,0
-4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,253173,Ao Tanaka,CM-L,1,26,0,0,1,0,1,1,1,0,0,0,0,0
+4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,253173,Ao Tanaka,CM-L,1,68,0,0,1,0,1,1,1,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,241317,Ethan Ampadu,CM-R,1,90,0,0,2,0,1,3,1,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,231863,James Justin,LM,1,90,1,0,1,1,2,1,0,0,0,0,0,0
-4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,203072,Daniel James,RM,1,50,1,0,2,2,2,2,0,0,0,0,0,0
+4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,203072,Daniel James,RM,1,71,1,0,2,2,2,2,0,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,258956,Lukas Nmecha,F,1,83,0,0,3,0,0,3,0,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,270641,Noah Okafor,CF-L,1,67,0,0,1,0,0,2,0,0,0,0,0,0
-4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,251658,Sean Longstaff,CF-R,1,50,0,1,1,1,1,0,1,0,0,0,0,0
+4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,251658,Sean Longstaff,CF-R,1,67,0,1,1,1,1,0,1,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,243408,Jayden Bogle,SUB,0,19,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,197717,Dominic Calvert-Lewin,SUB,0,7,0,0,1,1,2,0,0,0,0,0,0,0
 4,2026-08-25,Nottingham Forest,Leeds United,Leeds United,A,194801,Harry Wilson,SUB,0,23,0,0,0,0,0,1,0,0,0,0,0,0
@@ -1688,7 +1688,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-26,Bradford City,Burnley,Bradford City,H,192197,Matthew Pennington,CD,1,90,0,0,1,0,0,1,0,0,0,0,0,0
 4,2026-08-26,Bradford City,Burnley,Bradford City,H,227435,Macaulay Gillesphey,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,0,0
 4,2026-08-26,Bradford City,Burnley,Bradford City,H,317858,Reece Welch,CD-R,1,90,0,0,1,0,1,0,0,0,0,0,0,0
-4,2026-08-26,Bradford City,Burnley,Bradford City,H,350629,Henry Cartwright,CM-L,1,44,0,0,1,0,1,1,1,0,0,0,0,0
+4,2026-08-26,Bradford City,Burnley,Bradford City,H,350629,Henry Cartwright,CM-L,1,62,0,0,1,0,1,1,1,0,0,0,0,0
 4,2026-08-26,Bradford City,Burnley,Bradford City,H,249814,George Lapslie,CM-R,1,62,0,0,0,0,1,1,0,0,0,0,0,0
 4,2026-08-26,Bradford City,Burnley,Bradford City,H,192360,Ibou Touray,LM,1,90,0,0,2,1,1,0,1,0,0,0,0,0
 4,2026-08-26,Bradford City,Burnley,Bradford City,H,191598,Kayden Jackson,RM,1,62,0,0,0,0,1,2,0,0,0,0,0,0
@@ -1723,9 +1723,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,308979,Amar Dedic,RB,1,90,0,2,1,0,2,1,0,0,0,0,2,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,259517,Joe Willock,AM,1,64,0,0,3,0,0,1,0,0,0,0,1,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,286090,Jacob Ramsey,LM,1,90,0,0,0,0,2,0,1,0,0,0,2,0
-4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,384372,Sean Steur,RM,1,18,0,0,0,0,1,0,1,0,0,0,1,0
+4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,384372,Sean Steur,RM,1,65,0,0,0,0,1,0,1,0,0,0,1,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,298349,Nick Woltemade,F,1,90,0,0,1,0,1,2,0,0,0,0,2,0
-4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,359108,Bazoumana Touré,AM-L,1,38,1,0,3,2,1,0,0,0,0,0,1,0
+4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,359108,Bazoumana Touré,AM-L,1,45,1,0,3,2,1,0,0,0,0,0,1,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,172836,Jacob Murphy,AM-R,1,64,0,0,0,0,0,2,0,0,0,0,1,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,296622,Anthony Elanga,SUB,0,26,0,0,0,0,1,0,0,0,0,0,1,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,Newcastle United,H,224077,Yoane Wissa,SUB,0,26,0,0,1,0,0,0,0,0,0,0,1,0
@@ -1736,9 +1736,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,251509,Chris Mepham,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,3,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,168309,Conor Townsend,LB,1,90,0,0,0,0,0,0,0,0,0,0,3,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,4599,Alex Williams,RB,1,90,0,0,0,0,0,0,0,0,0,0,3,0
-4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,228558,Ousmane Diakite,CM-L,1,55,0,0,0,0,3,0,1,0,0,0,2,0
-4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,365932,Rabby Nzingoula,CM-R,1,52,0,0,1,0,3,0,1,0,0,0,2,0
-4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,317857,Isaac Price,LM,1,19,2,0,5,2,0,1,0,0,0,0,2,0
+4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,228558,Ousmane Diakite,CM-L,1,71,0,0,0,0,3,0,1,0,0,0,2,0
+4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,365932,Rabby Nzingoula,CM-R,1,70,0,0,1,0,3,0,1,0,0,0,2,0
+4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,317857,Isaac Price,LM,1,80,2,0,5,2,0,1,0,0,0,0,2,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,375954,Harry Whitwell,RM,1,80,0,0,0,0,1,2,0,0,0,0,2,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,347415,Jimmy Morgan,CF-L,1,70,0,0,2,0,3,5,0,0,0,0,2,0
 4,2026-08-26,Newcastle United,West Bromwich Albion,West Bromwich Albion,A,398165,Barney Stewart,CF-R,1,90,0,0,2,0,2,0,1,0,0,0,3,0
@@ -1752,10 +1752,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,282583,Jan Paul van Hecke,CD-R,1,64,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,290076,Destiny Udogie,LB,1,65,0,0,0,0,0,3,0,0,0,0,0,0
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,328050,Archie Gray,RB,1,90,0,1,2,2,0,0,0,0,0,0,1,0
-4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,215772,Rodrigo Bentancur,CM,1,41,0,1,0,0,2,0,0,0,0,0,0,0
+4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,215772,Rodrigo Bentancur,CM,1,65,0,1,0,0,2,0,0,0,0,0,0,0
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,346820,Mateus Fernandes,LM,1,90,0,1,1,1,0,1,0,0,0,0,1,0
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,356379,Lucas Bergvall,RM,1,90,0,0,3,0,1,0,1,0,0,0,1,0
-4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,194115,Dominic Solanke,F,1,45,1,0,2,1,1,2,0,0,0,0,0,0
+4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,194115,Dominic Solanke,F,1,71,1,0,2,1,1,2,0,0,0,0,0,0
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,325042,Mathys Tel,LF,1,78,0,0,5,3,0,1,0,0,0,0,0,0
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,365332,Mikey Moore,RF,1,90,1,1,2,1,0,2,0,0,0,0,1,0
 4,2026-08-26,Tottenham Hotspur,Charlton Athletic,Tottenham Hotspur,H,268533,Pedro Porro,SUB,0,25,0,0,1,0,0,0,0,0,0,0,1,0
@@ -1803,7 +1803,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-26,Preston North End,Everton,Everton,A,276220,James Garner,CM,1,64,0,0,1,0,1,0,0,0,0,0,0,0
 4,2026-08-26,Preston North End,Everton,Everton,A,252389,Kiernan Dewsbury-Hall,LM,1,81,0,0,7,2,0,0,0,0,0,0,0,0
 4,2026-08-26,Preston North End,Everton,Everton,A,378458,Harrison Armstrong,RM,1,90,0,0,1,0,1,1,0,0,0,0,0,0
-4,2026-08-26,Preston North End,Everton,Everton,A,301166,Thierno Barry,F,1,25,3,1,8,5,0,0,0,0,0,0,0,0
+4,2026-08-26,Preston North End,Everton,Everton,A,301166,Thierno Barry,F,1,82,3,1,8,5,0,0,0,0,0,0,0,0
 4,2026-08-26,Preston North End,Everton,Everton,A,268641,Iliman Ndiaye,LF,1,81,0,0,3,0,2,1,0,0,0,0,0,0
 4,2026-08-26,Preston North End,Everton,Everton,A,340640,Tyler Dibling,RF,1,64,0,0,4,2,0,0,0,0,0,0,0,0
 4,2026-08-26,Preston North End,Everton,Everton,A,271191,Nathan Patterson,SUB,0,26,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1815,11 +1815,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,265918,Maxence Lacroix,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,368317,Josh Acheampong,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,300331,Pep Chavarría,LB,1,90,0,0,1,0,1,0,0,0,0,0,0,0
-4,2026-08-27,Chelsea,Luton Town,Chelsea,H,308947,Malo Gusto,RB,1,50,0,1,1,0,2,0,0,0,0,0,0,0
+4,2026-08-27,Chelsea,Luton Town,Chelsea,H,308947,Malo Gusto,RB,1,67,0,1,1,0,2,0,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,296395,Cole Palmer,AM,1,90,0,0,8,3,1,1,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,320760,Valentín Barco,LM,1,90,0,0,1,0,0,0,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,189007,Reece James,RM,1,67,0,0,2,1,2,0,0,0,0,0,0,0
-4,2026-08-27,Chelsea,Luton Town,Chelsea,H,115271,Danny Welbeck,F,1,50,1,0,4,2,0,0,0,0,0,0,0,0
+4,2026-08-27,Chelsea,Luton Town,Chelsea,H,115271,Danny Welbeck,F,1,73,1,0,4,2,0,0,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,265653,Morgan Rogers,AM-L,1,68,0,0,2,0,1,0,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,376481,Estêvão,AM-R,1,80,0,0,4,0,3,3,0,0,0,0,0,0
 4,2026-08-27,Chelsea,Luton Town,Chelsea,H,256115,Pedro Neto,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1851,7 +1851,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,266697,Emile Smith Rowe,AM,1,90,1,0,5,1,0,1,0,0,0,0,0,0
 4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,193246,Harrison Reed,LM,1,90,0,0,0,0,1,3,0,0,0,0,0,0
 4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,324164,Shea Charles,RM,1,90,0,0,0,0,0,1,0,0,0,0,0,0
-4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,301525,Rodrigo Muniz,F,1,42,1,0,5,2,1,2,0,0,0,0,0,0
+4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,301525,Rodrigo Muniz,F,1,73,1,0,5,2,1,2,0,0,0,0,0,0
 4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,330764,Kevin,AM-L,1,73,0,0,1,1,0,1,0,0,0,0,0,0
 4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,307111,Oscar Bobb,AM-R,1,45,0,0,0,0,1,0,0,0,0,0,0,0
 4,2026-08-27,Fulham,AFC Wimbledon,Fulham,H,392697,Macauley Zepa,SUB,0,45,0,1,4,2,0,0,0,0,0,0,0,0
@@ -1876,16 +1876,16 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-27,Fulham,AFC Wimbledon,AFC Wimbledon,A,141329,Jayden Stockley,SUB,0,23,0,0,1,1,1,0,0,0,0,0,1,0
 4,2026-08-27,Fulham,AFC Wimbledon,AFC Wimbledon,A,376394,Robert Junior Nkeng,SUB,0,10,0,0,0,0,0,0,0,0,0,0,1,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,240055,Michele Di Gregorio,G,1,90,0,0,0,0,0,0,0,0,0,1,0,0
-5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,346588,António Silva,CD-L,1,61,0,0,1,0,1,0,1,0,0,0,0,0
+5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,346588,António Silva,CD-L,1,82,0,0,1,0,1,0,1,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,282675,Bafodé Diakité,CD-R,1,90,0,1,1,1,0,0,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,339797,Julio Soler,LB,1,90,0,0,2,0,0,1,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,279155,James Hill,RB,1,90,0,0,4,0,1,1,0,0,0,0,0,0
-5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,245916,Justin Kluivert,AM,1,41,0,0,3,0,3,1,1,0,0,0,0,0
+5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,245916,Justin Kluivert,AM,1,62,0,0,3,0,3,1,1,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,93435,Ryan Christie,LM,1,90,3,0,7,4,2,2,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,223452,Lewis Cook,RM,1,90,0,0,2,0,0,0,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,353151,Álvaro Rodríguez,F,1,78,0,0,5,0,0,1,0,0,0,0,0,0
-5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,332948,Ben Gannon-Doak,AM-L,1,7,0,1,4,0,3,1,0,0,0,0,0,0
-5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,72487,David Brooks,AM-R,1,69,0,1,1,0,1,0,0,0,0,0,0,0
+5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,332948,Ben Gannon-Doak,AM-L,1,78,0,1,4,0,3,1,0,0,0,0,0,0
+5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,72487,David Brooks,AM-R,1,78,0,1,1,0,1,0,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,357719,Rayan,SUB,0,12,1,0,2,2,0,0,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,312182,Daniel Jebbison,SUB,0,12,0,1,1,0,0,0,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,243364,Marcus Tavernier,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1893,8 +1893,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,AFC Bournemouth,Lincoln City,AFC Bournemouth,H,360149,Alex Tóth,SUB,0,28,0,0,3,1,0,1,0,0,0,0,0,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,241429,Joe Gauci,G,1,90,0,0,0,0,0,0,0,0,0,4,4,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,306847,Ryley Towler,CD-L,1,90,0,0,1,0,1,0,0,0,0,0,4,0
-5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,296613,Daniel Oyegoke,CD-R,1,67,0,0,1,1,1,0,1,0,0,0,2,0
-5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,191425,Callum Elder,LB,1,27,0,0,0,0,1,1,1,0,0,0,2,0
+5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,296613,Daniel Oyegoke,CD-R,1,73,0,0,1,1,1,0,1,0,0,0,2,0
+5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,191425,Callum Elder,LB,1,73,0,0,0,0,1,1,1,0,0,0,2,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,294382,Dom Jefferies,RB,1,90,0,0,0,0,1,0,1,0,0,0,4,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,366990,Yunus Konak,CM-L,1,73,0,0,0,0,1,5,0,0,0,0,2,0
 5,2026-09-08,AFC Bournemouth,Lincoln City,Lincoln City,A,260816,Tom Bayliss,CM-R,1,90,0,0,0,0,1,1,0,0,0,0,4,0
@@ -1917,7 +1917,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,282230,Quinten Timber,CM-R,1,59,0,0,0,0,2,1,0,0,0,0,0,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,297370,Yéremy Pino,LM,1,73,0,0,2,2,0,0,0,0,0,0,0,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,315668,Darío Osorio,RM,1,59,0,0,1,0,3,0,0,0,0,0,0,0
-5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,252747,Jørgen Strand Larsen,F,1,37,2,1,3,2,0,2,0,0,0,0,0,0
+5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,252747,Jørgen Strand Larsen,F,1,73,2,1,3,2,0,2,0,0,0,0,0,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,197399,Jefferson Lerma,SUB,0,17,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,374519,Zavier Gozo,SUB,0,17,0,0,0,0,1,0,0,0,0,0,0,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Crystal Palace,H,273495,Dwight McNeil,SUB,0,17,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1929,7 +1929,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,223454,Sam Byram,LB,1,45,0,0,0,0,1,0,0,0,0,0,1,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,232311,Callum Brittain,RB,1,90,0,0,2,1,0,0,0,0,0,0,3,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,306541,Myles Peart-Harris,AM,1,90,0,0,1,0,2,1,1,0,0,0,3,0
-5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,312130,Adilson Malanda,LM,1,65,0,0,0,0,2,2,1,0,0,0,3,0
+5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,312130,Adilson Malanda,LM,1,77,0,0,0,0,2,2,1,0,0,0,3,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,293826,Aidan Morris,RM,1,84,0,0,2,1,0,3,0,0,0,0,3,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,289637,David Strelec,F,1,67,0,0,2,0,0,1,0,0,0,0,2,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,314791,Tommy Conway,AM-L,1,67,0,0,1,0,0,3,0,0,0,0,2,0
@@ -1940,7 +1940,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,347314,Leo Castledine,SUB,0,23,0,0,0,0,0,0,0,0,0,0,1,0
 5,2026-09-08,Crystal Palace,Middlesbrough,Middlesbrough,A,345748,Rokas Pukstas,SUB,0,6,0,0,2,0,0,0,0,0,0,0,0,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,323086,Jaedon Phillips,G,1,90,0,0,0,0,0,0,0,0,0,5,3,0
-5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,383914,Phillip Chinedu,CD-L,1,49,0,0,0,0,1,0,1,0,0,0,2,0
+5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,383914,Phillip Chinedu,CD-L,1,67,0,0,0,0,1,0,1,0,0,0,2,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,243503,William Forrester,CD-R,1,45,0,0,1,0,0,0,0,0,0,0,1,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,298684,James Morris,LB,1,90,0,0,1,1,1,1,0,0,0,0,3,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,192031,Isaac Hayden,RB,1,45,0,0,0,0,0,1,0,0,0,0,1,0
@@ -1949,7 +1949,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,234701,Sean Clare,RM,1,90,0,0,0,0,1,2,0,0,0,0,3,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,413601,Nicholas Oyekunle,F,1,90,0,0,2,1,0,1,0,0,0,0,3,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,290873,Armando Dobra,AM-L,1,66,0,0,3,1,0,1,0,0,0,0,2,0
-5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,241395,Theo Archibald,AM-R,1,23,0,0,2,0,2,1,1,0,0,0,2,0
+5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,241395,Theo Archibald,AM-R,1,66,0,0,2,0,2,1,1,0,0,0,2,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,306012,Dane Scarlett,SUB,0,24,0,0,2,0,1,0,0,0,0,0,1,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,350633,Yusuf Akhamrich,SUB,0,23,0,0,2,1,1,0,0,0,0,0,1,0
 5,2026-09-08,Leyton Orient,Bradford City,Leyton Orient,H,280559,Joseph Olowu,SUB,0,45,0,0,0,0,0,1,0,0,0,0,2,0
@@ -1963,8 +1963,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,392106,Kieran Morgan,CM-R,1,83,0,0,1,0,2,0,0,0,0,0,1,0
 5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,250881,Corey O'Keefe,LM,1,90,0,0,2,1,0,1,0,0,0,0,1,0
 5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,191598,Kayden Jackson,RM,1,90,0,1,0,0,0,1,0,0,0,0,1,0
-5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,251071,Stephen Humphrys,F,1,45,1,1,3,1,0,2,0,0,0,0,1,0
-5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,310821,Will Swan,CF-L,1,45,1,0,2,2,1,1,0,0,0,0,1,0
+5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,251071,Stephen Humphrys,F,1,62,1,1,3,1,0,2,0,0,0,0,1,0
+5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,310821,Will Swan,CF-L,1,90,1,0,2,2,1,1,0,0,0,0,1,0
 5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,249814,George Lapslie,CF-R,1,90,0,0,0,0,2,1,1,0,0,0,1,0
 5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,212277,Aden Baldwin,SUB,0,28,0,0,1,0,0,1,0,0,0,0,0,0
 5,2026-09-08,Leyton Orient,Bradford City,Bradford City,A,206250,Adam Phillips,SUB,0,7,0,0,1,1,0,0,0,0,0,0,0,0
@@ -1976,7 +1976,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Sunderland,Hull City,Sunderland,H,191574,Luke O'Nien,CD-R,1,90,0,0,0,0,1,0,1,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Sunderland,H,388070,Dayann Methalie,LB,1,65,0,0,0,0,1,1,0,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Sunderland,H,290207,Trai Hume,RB,1,90,0,0,0,0,1,1,0,0,0,0,0,0
-5,2026-09-08,Sunderland,Hull City,Sunderland,H,360062,Chemsdine Talbi,AM,1,71,1,0,2,2,0,0,0,0,0,0,0,0
+5,2026-09-08,Sunderland,Hull City,Sunderland,H,360062,Chemsdine Talbi,AM,1,86,1,0,2,2,0,0,0,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Sunderland,H,410687,Jules Ahoka,LM,1,90,0,0,3,1,1,1,0,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Sunderland,H,356295,Chris Rigg,RM,1,90,0,0,1,0,2,2,0,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Sunderland,H,265915,Wilson Isidor,F,1,79,0,0,3,0,1,0,0,0,0,0,0,0
@@ -1992,7 +1992,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Sunderland,Hull City,Hull City,A,192929,Matt Targett,LB,1,76,0,0,0,0,2,0,0,0,0,0,1,0
 5,2026-09-08,Sunderland,Hull City,Hull City,A,231826,Lewie Coyle,RB,1,90,0,0,0,0,2,0,0,0,0,0,1,0
 5,2026-09-08,Sunderland,Hull City,Hull City,A,354149,Jens Hjerto Dahl,AM,1,90,0,0,1,0,0,1,0,0,0,0,1,0
-5,2026-09-08,Sunderland,Hull City,Hull City,A,303338,Lucas Gourna-Douath,LM,1,54,0,0,0,0,2,0,1,0,0,0,0,0
+5,2026-09-08,Sunderland,Hull City,Hull City,A,303338,Lucas Gourna-Douath,LM,1,60,0,0,0,0,2,0,1,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Hull City,A,153613,Matt Crooks,RM,1,59,0,0,0,0,1,1,0,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Hull City,A,377894,Robinio Vaz,F,1,60,0,0,0,0,0,1,0,0,0,0,0,0
 5,2026-09-08,Sunderland,Hull City,Hull City,A,250478,Sorba Thomas,AM-L,1,90,0,0,1,1,1,1,0,0,0,0,1,0
@@ -2023,8 +2023,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,179233,Fabian Schär,CD-R,1,90,0,0,2,0,0,1,0,0,0,0,0,0
 5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,106139,Lewis Hall,LB,1,90,0,1,1,0,0,3,0,0,0,0,0,0
 5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,308979,Amar Dedic,RB,1,45,0,0,1,0,2,0,0,0,0,0,0,0
-5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,259517,Joe Willock,AM,1,81,1,0,5,3,1,2,0,0,0,0,0,0
-5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,286090,Jacob Ramsey,LM,1,69,0,0,2,0,4,4,1,0,0,0,0,0
+5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,259517,Joe Willock,AM,1,90,1,0,5,3,1,2,0,0,0,0,0,0
+5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,286090,Jacob Ramsey,LM,1,83,0,0,2,0,4,4,1,0,0,0,0,0
 5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,323986,Nico González,RM,1,90,0,0,1,0,3,1,0,0,0,0,0,0
 5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,224077,Yoane Wissa,F,1,66,0,0,2,0,0,2,0,0,0,0,0,0
 5,2026-09-08,Millwall,Newcastle United,Newcastle United,A,243386,Harvey Barnes,AM-L,1,90,0,0,4,1,0,0,0,0,0,0,0,0
@@ -2058,9 +2058,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-09,Chelsea,Leeds United,Leeds United,A,203072,Daniel James,RB,1,66,0,0,1,0,2,0,0,0,0,0,4,0
 5,2026-09-09,Chelsea,Leeds United,Leeds United,A,251658,Sean Longstaff,CM-L,1,67,0,0,1,0,1,1,0,0,0,0,4,0
 5,2026-09-09,Chelsea,Leeds United,Leeds United,A,241317,Ethan Ampadu,CM-R,1,90,0,0,0,0,2,1,0,0,0,0,6,0
-5,2026-09-09,Chelsea,Leeds United,Leeds United,A,259653,Brenden Aaronson,LM,1,48,1,0,3,2,0,1,0,0,0,0,4,0
+5,2026-09-09,Chelsea,Leeds United,Leeds United,A,259653,Brenden Aaronson,LM,1,67,1,0,3,2,0,1,0,0,0,0,4,0
 5,2026-09-09,Chelsea,Leeds United,Leeds United,A,194801,Harry Wilson,RM,1,90,0,1,0,0,0,0,0,0,0,0,6,0
-5,2026-09-09,Chelsea,Leeds United,Leeds United,A,258956,Lukas Nmecha,F,1,48,0,1,0,0,1,1,0,0,0,0,4,0
+5,2026-09-09,Chelsea,Leeds United,Leeds United,A,258956,Lukas Nmecha,F,1,66,0,1,0,0,1,1,0,0,0,0,4,0
 5,2026-09-09,Chelsea,Leeds United,Leeds United,A,250166,Gabriel Gudmundsson,SUB,0,12,0,0,1,0,1,0,0,0,0,0,2,0
 5,2026-09-09,Chelsea,Leeds United,Leeds United,A,304802,Anton Stach,SUB,0,24,0,0,2,0,0,0,0,0,0,0,2,0
 5,2026-09-09,Chelsea,Leeds United,Leeds United,A,197717,Dominic Calvert-Lewin,SUB,0,24,1,0,1,1,0,0,0,0,0,0,2,0
@@ -2086,26 +2086,26 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,324687,Connor O'Riordan,CD-R,1,90,0,0,0,0,1,0,1,0,0,0,3,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,3124493,Arley Kay,LB,1,90,0,1,2,1,2,3,0,0,0,0,3,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,359132,Tyrese Noslin,RB,1,90,0,0,0,0,1,1,0,0,0,0,3,0
-6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,199824,Cameron McGeehan,AM,1,1,1,0,5,4,2,0,1,0,0,0,2,0
+6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,199824,Cameron McGeehan,AM,1,84,1,0,5,4,2,0,1,0,0,0,2,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,284355,Luca Connell,LM,1,90,0,0,4,3,1,2,0,0,0,0,3,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,20016,Patrick Kelly,RM,1,90,0,0,2,1,1,1,0,0,0,0,3,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,362491,Ben Touré,F,1,60,0,0,3,0,1,1,0,0,0,0,2,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,332529,Reyes Cleary,AM-L,1,90,2,0,6,3,3,3,0,0,0,0,3,0
-6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,358244,Amani Richards,AM-R,1,51,0,0,6,3,1,0,1,0,0,0,2,0
+6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,358244,Amani Richards,AM-R,1,60,0,0,6,3,1,0,1,0,0,0,2,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,389683,Luke Alker,SUB,0,6,0,0,0,0,0,0,0,0,0,0,1,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,3124494,Noah Town,SUB,0,30,0,0,0,0,1,0,0,0,0,0,1,0
 6,2026-09-15,Peterborough United,Barnsley,Barnsley,A,336928,Clayton Taylor,SUB,0,30,0,1,0,0,0,1,0,0,0,0,1,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,361263,Finlay Herrick,G,1,90,0,0,0,0,0,0,0,0,0,3,3,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,229967,Max Kilman,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,3,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,242705,Konstantinos Mavropanos,CD-R,1,90,0,1,1,0,1,0,0,0,0,0,3,0
-6,2026-09-15,West Ham United,Fulham,West Ham United,H,201304,Morato,LB,1,16,1,0,1,1,1,0,0,0,0,0,3,0
+6,2026-09-15,West Ham United,Fulham,West Ham United,H,201304,Morato,LB,1,83,1,0,1,1,1,0,0,0,0,0,3,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,235129,Kyle Walker-Peters,RB,1,90,0,0,0,0,0,0,0,0,0,0,3,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,314177,Arne Engels,CM-L,1,90,0,0,1,0,0,0,0,0,0,0,3,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,351382,Lewis Orford,CM-R,1,83,0,0,0,0,0,0,0,0,0,0,3,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,368333,Mohamadou Kanté,LM,1,90,0,0,0,0,0,2,0,0,0,0,3,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,358577,Divine Mukasa,RM,1,51,0,0,1,0,0,0,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,379137,Joshua Ajala,CF-L,1,51,0,0,1,0,1,2,0,0,0,0,2,0
-6,2026-09-15,West Ham United,Fulham,West Ham United,H,313229,Pablo,CF-R,1,47,1,0,1,1,1,2,0,0,0,0,2,0
+6,2026-09-15,West Ham United,Fulham,West Ham United,H,313229,Pablo,CF-R,1,64,1,0,1,1,1,2,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,245562,Joël Piroe,SUB,0,7,0,0,0,0,1,0,0,0,0,0,0,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,252933,Valentín Castellanos,SUB,0,26,0,0,1,1,0,0,0,0,0,0,1,0
 6,2026-09-15,West Ham United,Fulham,West Ham United,H,350502,Oliver Scarles,SUB,0,7,0,0,0,0,1,0,0,0,0,0,0,0
@@ -2116,10 +2116,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-15,West Ham United,Fulham,Fulham,A,196081,Joachim Andersen,CD-R,1,90,0,1,0,0,2,0,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,Fulham,A,222396,Antonee Robinson,LB,1,90,0,0,1,1,0,0,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,Fulham,A,197163,Timothy Castagne,RB,1,90,0,0,0,0,0,0,0,0,0,0,2,0
-6,2026-09-15,West Ham United,Fulham,Fulham,A,266697,Emile Smith Rowe,AM,1,68,0,0,1,0,2,0,1,0,0,0,2,0
+6,2026-09-15,West Ham United,Fulham,Fulham,A,266697,Emile Smith Rowe,AM,1,69,0,0,1,0,2,0,1,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,Fulham,A,336460,Hugo Larsson,LM,1,63,0,0,0,0,0,0,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,Fulham,A,193246,Harrison Reed,RM,1,63,0,0,0,0,2,2,0,0,0,0,2,0
-6,2026-09-15,West Ham United,Fulham,Fulham,A,301525,Rodrigo Muniz,F,1,13,1,0,3,2,0,1,0,0,0,0,2,0
+6,2026-09-15,West Ham United,Fulham,Fulham,A,301525,Rodrigo Muniz,F,1,68,1,0,3,2,0,1,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,Fulham,A,12172,César Palacios,AM-L,1,90,1,1,4,2,0,0,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,Fulham,A,330764,Kevin,AM-R,1,69,0,0,0,0,1,1,0,0,0,0,2,0
 6,2026-09-15,West Ham United,Fulham,Fulham,A,364812,Manuel Ángel,SUB,0,27,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2137,7 +2137,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,256607,Florentino,RM,1,81,0,0,2,1,1,1,0,0,0,0,4,0
 6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,261598,Zian Flemming,F,1,61,0,0,1,0,1,2,0,0,0,0,4,0
 6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,295370,Jaden Philogene,AM-L,1,61,0,0,0,0,0,1,0,0,0,0,4,0
-6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,307073,Kasey McAteer,AM-R,1,34,0,0,0,0,4,3,1,0,0,0,4,0
+6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,307073,Kasey McAteer,AM-R,1,69,0,0,0,0,4,3,1,0,0,0,4,0
 6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,269343,Jack Clarke,SUB,0,29,0,1,0,0,0,0,0,0,0,0,0,0
 6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,222300,Sasa Lukic,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-15,Ipswich Town,Arsenal,Ipswich Town,H,330045,Sindre Walle Egeli,SUB,0,21,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2147,13 +2147,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,236322,Gabriel Magalhães,CD-L,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,400284,Marli Salmon,CD-R,1,90,0,0,0,0,2,2,0,0,0,0,2,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,352758,Myles Lewis-Skelly,LB,1,90,0,0,0,0,2,2,0,0,0,0,2,0
-6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,287266,Martín Zubimendi,RB,1,47,0,1,0,0,0,0,0,0,0,0,1,0
+6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,287266,Martín Zubimendi,RB,1,85,0,1,0,0,0,0,0,0,0,0,1,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,397263,Max Dowman,AM,1,90,2,0,3,2,0,2,0,0,0,0,2,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,209581,Mikel Merino,LM,1,90,1,0,1,1,4,1,0,0,0,0,2,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,218522,Bruno Guimarães,RM,1,64,0,0,1,0,1,0,0,0,0,0,1,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,258906,Viktor Gyökeres,F,1,90,0,0,1,1,0,0,0,0,0,0,2,0
-6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,251400,Eberechi Eze,AM-L,1,7,0,1,1,0,1,1,0,0,0,0,1,0
-6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,293236,Noni Madueke,AM-R,1,16,1,0,3,1,0,2,0,0,0,0,1,0
+6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,251400,Eberechi Eze,AM-L,1,76,0,1,1,0,1,1,0,0,0,0,1,0
+6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,293236,Noni Madueke,AM-R,1,76,1,0,3,1,0,2,0,0,0,0,1,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,399894,Ife Ibrahim,SUB,0,5,0,0,0,0,0,0,0,0,0,0,1,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,203669,Martin Ødegaard,SUB,0,14,0,0,0,0,1,0,0,0,0,0,1,0
 6,2026-09-15,Ipswich Town,Arsenal,Arsenal,A,303793,Christos Tzolis,SUB,0,14,0,0,2,1,0,0,0,0,0,0,1,0
@@ -2180,9 +2180,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,231198,Tosin Adarabioyo,CD-R,1,90,0,0,3,0,1,0,0,0,0,0,3,0
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,290076,Destiny Udogie,LB,1,57,0,0,0,0,1,1,0,0,0,0,2,0
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,328050,Archie Gray,RB,1,90,0,0,0,0,2,1,0,0,0,0,3,0
-6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,266696,Conor Gallagher,AM,1,69,1,0,2,1,0,1,0,0,0,0,2,0
+6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,266696,Conor Gallagher,AM,1,75,1,0,2,1,0,1,0,0,0,0,2,0
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,356379,Lucas Bergvall,LM,1,90,0,0,3,1,1,0,0,0,0,0,3,0
-6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,215772,Rodrigo Bentancur,RM,1,48,0,0,0,0,2,1,1,0,0,0,2,0
+6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,215772,Rodrigo Bentancur,RM,1,57,0,0,0,0,2,1,1,0,0,0,2,0
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,303745,Omar Marmoush,F,1,90,0,0,3,1,1,5,1,0,0,0,3,0
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,325042,Mathys Tel,AM-L,1,85,0,0,0,0,0,3,0,0,0,0,2,0
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,266599,Mohammed Kudus,AM-R,1,75,0,0,3,1,1,1,0,0,0,0,2,0
@@ -2193,7 +2193,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-15,Liverpool,Tottenham Hotspur,Tottenham Hotspur,A,104943,Andy Robertson,SUB,0,33,0,0,0,0,0,0,0,0,0,0,1,0
 6,2026-09-15,Reading,Brentford,Reading,H,228638,Joel Pereira,G,1,90,0,0,0,0,0,0,0,0,0,7,2,0
 6,2026-09-15,Reading,Brentford,Reading,H,232288,Conor Masterson,CD-L,1,90,0,0,1,0,0,3,0,0,0,0,2,0
-6,2026-09-15,Reading,Brentford,Reading,H,262514,Paudie O'Conner,CD-R,1,72,1,0,3,1,3,3,0,0,0,0,2,0
+6,2026-09-15,Reading,Brentford,Reading,H,262514,Paudie O'Conner,CD-R,1,79,1,0,3,1,3,3,0,0,0,0,2,0
 6,2026-09-15,Reading,Brentford,Reading,H,277176,Hayden Roberts,LB,1,63,0,0,0,0,1,0,0,0,0,0,2,0
 6,2026-09-15,Reading,Brentford,Reading,H,376755,Ashqar Ahmed,RB,1,90,0,0,0,0,0,1,0,0,0,0,2,0
 6,2026-09-15,Reading,Brentford,Reading,H,330313,Joshua Stokes,AM,1,88,0,0,4,1,0,2,0,0,0,0,2,0
@@ -2212,12 +2212,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-15,Reading,Brentford,Brentford,A,206173,Kristoffer Ajer,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 6,2026-09-15,Reading,Brentford,Brentford,A,359796,El Hadji Malick Diouf,LB,1,61,0,0,3,0,0,0,0,0,0,0,0,0
 6,2026-09-15,Reading,Brentford,Brentford,A,356640,Michael Kayode,RB,1,90,0,0,1,0,2,2,0,0,0,0,1,0
-6,2026-09-15,Reading,Brentford,Brentford,A,231049,Fábio Carvalho,AM,1,46,1,0,2,1,2,1,0,0,0,0,1,0
+6,2026-09-15,Reading,Brentford,Brentford,A,231049,Fábio Carvalho,AM,1,77,1,0,2,1,2,1,0,0,0,0,1,0
 6,2026-09-15,Reading,Brentford,Brentford,A,228547,Mamadou Sangare,LM,1,45,0,0,2,0,0,1,0,0,0,0,0,0
 6,2026-09-15,Reading,Brentford,Brentford,A,308932,Mikkel Damsgaard,RM,1,90,0,0,1,0,0,0,0,0,0,0,1,0
-6,2026-09-15,Reading,Brentford,Brentford,A,138924,Callum Wilson,F,1,3,1,0,3,2,2,2,0,0,0,0,1,0
+6,2026-09-15,Reading,Brentford,Brentford,A,138924,Callum Wilson,F,1,77,1,0,3,2,2,2,0,0,0,0,1,0
 6,2026-09-15,Reading,Brentford,Brentford,A,284490,Keane Lewis-Potter,AM-L,1,90,0,0,2,1,1,1,0,0,0,0,1,0
-6,2026-09-15,Reading,Brentford,Brentford,A,315530,Dango Ouattara,AM-R,1,3,0,2,4,1,0,0,0,0,0,0,1,0
+6,2026-09-15,Reading,Brentford,Brentford,A,315530,Dango Ouattara,AM-R,1,77,0,2,4,1,0,0,0,0,0,0,1,0
 6,2026-09-15,Reading,Brentford,Brentford,A,301894,Igor Thiago,SUB,0,13,0,0,2,2,0,0,0,0,0,0,0,0
 6,2026-09-15,Reading,Brentford,Brentford,A,376683,Jannik Schuster,SUB,0,29,0,0,1,1,1,0,0,0,0,0,1,0
 6,2026-09-15,Reading,Brentford,Brentford,A,307657,Jaidon Anthony,SUB,0,13,0,0,1,0,0,0,0,0,0,0,0,0
@@ -2232,7 +2232,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,276220,James Garner,LM,1,90,0,0,1,1,0,0,0,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,282978,Hayden Hackney,RM,1,77,0,0,2,0,3,0,0,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,301166,Thierno Barry,F,1,58,0,0,2,2,0,0,0,0,0,0,0,0
-6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,172850,Jack Grealish,AM-L,1,11,0,0,2,1,3,4,1,0,0,0,0,0
+6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,172850,Jack Grealish,AM-L,1,77,0,0,2,1,3,4,1,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,340640,Tyler Dibling,AM-R,1,90,0,1,1,0,1,3,0,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,302162,Charly Alcaraz,SUB,0,13,1,0,1,1,0,1,0,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Everton,H,368864,Tyrique George,SUB,0,13,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2241,7 +2241,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,151714,Ladislav Krejcí,CD-L,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,320848,Toti Gomes,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,250888,Ghislain Konan,LB,1,90,0,0,0,0,1,0,0,0,0,0,1,0
-6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,312186,Jackson Tchatchoua,RB,1,10,0,0,1,0,3,1,1,0,0,0,0,0
+6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,312186,Jackson Tchatchoua,RB,1,74,0,0,1,0,3,1,1,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,284641,Tommy Doyle,AM,1,90,0,0,1,1,1,1,1,0,0,0,1,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,97867,Jordan James,LM,1,63,0,0,0,0,1,2,0,0,0,0,0,0
 6,2026-09-16,Everton,Wolverhampton Wanderers,Wolverhampton Wanderers,A,228563,Boubacar Traoré,RM,1,90,0,0,0,0,2,1,0,0,0,0,1,0
@@ -2267,7 +2267,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-16,Fleetwood Town,Sheffield United,Fleetwood Town,H,127618,Danny Andrew,LM,1,90,0,0,2,0,5,1,0,0,0,0,0,0
 6,2026-09-16,Fleetwood Town,Sheffield United,Fleetwood Town,H,276105,Lewis McCann,RM,1,90,0,0,2,2,1,1,1,0,0,0,0,0
 6,2026-09-16,Fleetwood Town,Sheffield United,Fleetwood Town,H,365346,Aaron Loupalo-Bi,CF-L,1,71,0,0,1,0,0,0,0,0,0,0,0,0
-6,2026-09-16,Fleetwood Town,Sheffield United,Fleetwood Town,H,111016,Ched Evans,CF-R,1,53,0,0,1,1,1,1,1,0,0,0,0,0
+6,2026-09-16,Fleetwood Town,Sheffield United,Fleetwood Town,H,111016,Ched Evans,CF-R,1,71,0,0,1,1,1,1,1,0,0,0,0,0
 6,2026-09-16,Fleetwood Town,Sheffield United,Sheffield United,A,262792,Michael Cooper,G,1,90,0,0,0,0,0,0,0,0,0,6,1,0
 6,2026-09-16,Fleetwood Town,Sheffield United,Sheffield United,A,290105,Mark McGuinness,CD-L,1,90,0,0,1,0,1,1,0,0,0,0,1,0
 6,2026-09-16,Fleetwood Town,Sheffield United,Sheffield United,A,256912,Japhet Tanganga,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
@@ -2287,11 +2287,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,143007,Daniel Bentley,G,1,90,0,0,0,0,0,0,0,0,0,6,3,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,319404,Aurèle Amenda,CD-L,1,12,0,0,0,0,0,0,0,0,0,0,1,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,303931,Bobby Thomas,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,3,0
-6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,374220,Stephen Mfuni,LB,1,23,0,0,0,0,2,3,1,0,0,0,3,0
+6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,374220,Stephen Mfuni,LB,1,73,0,0,0,0,2,3,1,0,0,0,3,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,260168,Joel Latibeaudiere,RB,1,90,0,0,0,0,1,1,0,0,0,0,3,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,236912,Gustavo Hamer,AM,1,90,0,0,2,0,2,2,0,0,0,0,3,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,256015,Victor Torp,LM,1,90,1,0,5,2,2,0,0,0,0,0,3,0
-6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,387659,Caleb Yirenkyi,RM,1,46,0,0,1,0,6,1,1,0,0,0,3,0
+6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,387659,Caleb Yirenkyi,RM,1,73,0,0,1,0,6,1,1,0,0,0,3,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,366817,Sidiki Cherif,F,1,58,0,0,4,1,0,0,0,0,0,0,2,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,277383,Yann Gboho,AM-L,1,90,0,0,2,1,1,1,0,0,0,0,3,0
 6,2026-09-16,Coventry City,Aston Villa,Coventry City,H,302002,Tatsuhiro Sakamoto,AM-R,1,57,0,0,0,0,1,3,0,0,0,0,2,0
@@ -2308,9 +2308,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,162843,John McGinn,AM,1,64,0,0,3,1,1,4,0,0,0,0,1,0
 6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,152469,Ross Barkley,LM,1,90,1,1,3,2,2,0,1,0,0,0,1,0
 6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,310607,Lamare Bogarde,RM,1,90,0,0,0,0,2,3,0,0,0,0,1,0
-6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,236209,Tammy Abraham,F,1,7,2,0,3,2,0,1,0,0,0,0,1,0
-6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,366248,George Hemmings,AM-L,1,7,0,1,2,0,2,1,0,0,0,0,1,0
-6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,388522,Ibrahim Mbaye,AM-R,1,40,0,1,2,1,1,2,0,0,0,0,1,0
+6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,236209,Tammy Abraham,F,1,69,2,0,3,2,0,1,0,0,0,0,1,0
+6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,366248,George Hemmings,AM-L,1,79,0,1,2,0,2,1,0,0,0,0,1,0
+6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,388522,Ibrahim Mbaye,AM-R,1,64,0,1,2,1,1,2,0,0,0,0,1,0
 6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,382839,Alysson,SUB,0,11,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,386992,Johan Manzambi,SUB,0,26,0,0,1,1,1,1,0,0,0,0,0,0
 6,2026-09-16,Coventry City,Aston Villa,Aston Villa,A,265958,Zion Suzuki,SUB,0,45,0,0,0,0,0,0,0,0,0,2,0,0
@@ -2321,12 +2321,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,340206,Leny Yoro,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,3,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,239350,Noussair Mazraoui,LB,1,90,0,0,0,0,0,2,0,0,0,0,3,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,238902,Diogo Dalot,RB,1,90,0,0,0,0,0,0,0,0,0,0,3,0
-6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,231167,Mason Mount,AM,1,10,1,0,2,1,1,1,0,0,0,0,3,0
+6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,231167,Mason Mount,AM,1,73,1,0,2,1,1,1,0,0,0,0,3,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,314858,Andrey Santos,LM,1,66,0,0,0,0,0,2,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,193297,Youri Tielemans,RM,1,90,0,1,4,0,1,2,0,0,0,0,3,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,289155,Benjamin Sesko,F,1,66,0,0,0,0,0,1,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,230945,Marcus Rashford,AM-L,1,80,0,0,3,2,0,0,0,0,0,0,3,0
-6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,358180,Shea Lacey,AM-R,1,8,1,0,1,1,0,2,0,0,0,0,2,0
+6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,358180,Shea Lacey,AM-R,1,66,1,0,1,1,0,2,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,276327,Joshua Zirkzee,SUB,0,24,0,0,1,0,0,0,0,0,0,0,1,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,259902,Matheus Cunha,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Manchester United,H,271170,Bryan Mbeumo,SUB,0,24,0,0,0,0,0,0,0,0,0,0,1,0
@@ -2335,12 +2335,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,111114,Jason Steele,G,1,90,0,0,0,0,0,0,0,0,0,2,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,246771,Pascal Struijk,CD-L,1,90,0,0,0,0,1,0,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,364962,Luka Vuskovic,CD-R,1,90,0,1,2,0,1,1,0,0,0,0,2,0
-6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,306033,Jaouen Hadjam,LB,1,46,0,1,0,0,2,1,1,0,0,0,2,0
+6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,306033,Jaouen Hadjam,LB,1,74,0,1,0,0,2,1,1,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,274285,Costinha,RB,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,216017,Olivier Boscagli,CM,1,74,0,0,2,1,0,0,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,132659,Pascal Gross,LM,1,90,1,0,3,1,0,0,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,387489,Chema Andrés,RM,1,90,0,0,1,0,3,1,1,0,0,0,2,0
-6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,387655,Charalambos Kostoulas,F,1,46,1,0,4,1,2,1,0,0,0,0,2,0
+6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,387655,Charalambos Kostoulas,F,1,82,1,0,4,1,2,1,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,359097,Malick Yalcouyé,LF,1,66,0,0,1,0,1,1,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,261087,Matt O'Riley,RF,1,66,0,0,2,0,1,0,0,0,0,0,2,0
 6,2026-09-16,Manchester United,Brighton & Hove Albion,Brighton & Hove Albion,A,238318,Ferdi Kadioglu,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2353,12 +2353,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,362211,Abdukodir Khusanov,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,328464,Nico O'Reilly,LB,1,90,0,1,1,0,1,0,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,325564,Rico Lewis,RB,1,90,0,0,1,0,1,2,0,0,0,0,0,0
-6,2026-09-17,Manchester City,Norwich City,Manchester City,H,298008,Rayan Cherki,AM,1,32,1,0,1,1,0,0,0,0,0,0,0,0
+6,2026-09-17,Manchester City,Norwich City,Manchester City,H,298008,Rayan Cherki,AM,1,45,1,0,1,1,0,0,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,154595,Mateo Kovacic,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,373927,Ayyoub Bouaddi,RM,1,90,0,1,0,0,0,0,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,410320,Floyd Samba,F,1,90,2,0,4,2,0,0,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,272512,Rayan Aït-Nouri,AM-L,1,90,0,2,2,0,1,1,0,0,0,0,0,0
-6,2026-09-17,Manchester City,Norwich City,Manchester City,H,382966,Allan Elias,AM-R,1,29,1,1,1,1,1,2,0,0,0,0,0,0
+6,2026-09-17,Manchester City,Norwich City,Manchester City,H,382966,Allan Elias,AM-R,1,71,1,1,1,1,1,2,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,395463,Ryan McAidoo,SUB,0,45,1,0,3,2,0,0,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Manchester City,H,390094,Kaden Braithwaite,SUB,0,19,0,0,1,0,1,0,0,0,0,0,0,0
 6,2026-09-17,Manchester City,Norwich City,Norwich City,A,259837,Daniel Grimshaw,G,1,90,0,0,0,0,0,0,0,0,0,1,5,0
@@ -2380,13 +2380,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,239250,Jon McCracken,G,1,90,0,0,0,0,0,0,0,0,0,1,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,192197,Matthew Pennington,CD,1,90,0,0,0,0,0,1,0,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,227435,Macaulay Gillesphey,CD-L,1,90,1,0,2,1,1,1,1,0,0,0,0,0
-7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,317858,Reece Welch,CD-R,1,20,0,0,0,0,1,0,1,0,0,0,0,0
+7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,317858,Reece Welch,CD-R,1,53,0,0,0,0,1,0,1,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,234695,Callum Connolly,CM-L,1,90,0,1,0,0,1,0,1,0,0,0,0,0
-7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,249814,George Lapslie,CM-R,1,28,0,0,0,0,3,0,1,0,0,0,0,0
+7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,249814,George Lapslie,CM-R,1,60,0,0,0,0,3,0,1,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,192360,Ibou Touray,LM,1,90,0,0,2,2,0,2,0,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,250881,Corey O'Keefe,RM,1,53,0,0,0,0,1,1,0,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,203649,Jake Beesley,F,1,90,0,1,4,2,3,1,0,0,0,0,0,0
-7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,366331,Bobby Pointon,CF-L,1,31,0,0,2,1,2,2,1,0,0,0,0,0
+7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,366331,Bobby Pointon,CF-L,1,61,0,0,2,1,2,2,1,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,148519,Antoni Sarcevic,CF-R,1,69,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,191598,Kayden Jackson,SUB,0,37,0,0,0,0,0,1,0,0,0,0,0,0
 7,2026-10-27,Bradford City,Peterborough United,Bradford City,H,310821,Will Swan,SUB,0,29,0,0,1,0,0,0,0,0,0,0,0,0
@@ -2417,8 +2417,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,190423,Shaun Rooney,RB,1,90,0,0,0,0,4,1,0,0,0,0,1,0
 7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,296624,Mark Helm,CM-L,1,74,0,0,0,0,2,0,0,0,0,0,1,0
 7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,333339,Harrison Neal,CM-R,1,90,0,1,0,0,3,0,0,0,0,0,1,0
-7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,365346,Aaron Loupalo-Bi,LM,1,21,1,0,1,1,0,1,0,0,0,0,1,0
-7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,390974,Crispin Mclean,RM,1,54,0,0,0,0,1,0,1,0,0,0,1,0
+7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,365346,Aaron Loupalo-Bi,LM,1,82,1,0,1,1,0,1,0,0,0,0,1,0
+7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,390974,Crispin Mclean,RM,1,66,0,0,0,0,1,0,1,0,0,0,1,0
 7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,111016,Ched Evans,F,1,66,0,0,0,0,2,1,0,0,0,0,1,0
 7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,221993,Ronan Coughlan,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-10-27,Fleetwood Town,Arsenal,Fleetwood Town,H,342879,Adam Murphy,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2434,7 +2434,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,287266,Martín Zubimendi,RM,1,82,0,0,0,0,0,0,0,0,0,0,1,0
 7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,258906,Viktor Gyökeres,F,1,90,1,0,3,2,1,0,0,0,0,0,1,0
 7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,381341,Ceadach O’Neill,AM-L,1,66,0,0,1,0,0,4,0,0,0,0,1,0
-7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,397263,Max Dowman,AM-R,1,90,0,0,3,2,1,1,0,1,0,0,1,0
+7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,397263,Max Dowman,AM-R,1,85,0,0,3,2,1,1,0,1,0,0,1,0
 7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,241077,Ben White,SUB,0,45,0,0,1,1,0,0,0,0,0,0,0,0
 7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,251400,Eberechi Eze,SUB,0,24,0,0,2,0,0,1,0,0,0,0,0,0
 7,2026-10-27,Fleetwood Town,Arsenal,Arsenal,A,218522,Bruno Guimarães,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2447,7 +2447,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,325564,Rico Lewis,RB,1,76,0,0,1,0,0,2,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,298008,Rayan Cherki,AM,1,90,0,1,6,1,0,1,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,154595,Mateo Kovacic,LM,1,90,1,0,1,1,0,1,0,0,0,0,2,0
-7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,373927,Ayyoub Bouaddi,RM,1,32,0,0,0,0,1,1,1,0,0,0,1,0
+7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,373927,Ayyoub Bouaddi,RM,1,45,0,0,0,0,1,1,1,0,0,0,1,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,410320,Floyd Samba,F,1,45,0,0,0,0,0,0,0,0,0,0,1,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,382966,Allan Elias,AM-L,1,61,0,0,1,0,1,3,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,250787,Phil Foden,AM-R,1,90,0,1,1,0,0,4,0,0,0,0,2,0
@@ -2458,14 +2458,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Manchester City,H,362211,Abdukodir Khusanov,SUB,0,14,0,0,0,0,0,1,0,0,0,0,0,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,111114,Jason Steele,G,1,90,0,0,0,0,0,0,0,0,0,1,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,216017,Olivier Boscagli,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,2,0
-7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,289942,Michael Svoboda,CD-R,1,11,0,0,0,0,1,0,1,0,0,0,2,0
+7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,289942,Michael Svoboda,CD-R,1,85,0,0,0,0,1,0,1,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,306033,Jaouen Hadjam,LB,1,90,0,1,0,0,2,0,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,274285,Costinha,RB,1,90,0,0,0,0,3,0,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,328011,Jack Hinshelwood,AM,1,76,0,0,1,0,4,0,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,304242,Yasin Ayari,LM,1,90,0,0,4,0,1,0,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,132659,Pascal Gross,RM,1,90,0,0,2,0,0,0,0,0,0,0,2,0
-7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,278061,Georginio Rutter,F,1,30,1,1,5,4,2,2,0,0,0,0,2,0
-7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,359097,Malick Yalcouyé,AM-L,1,30,1,0,1,1,2,0,0,0,0,0,2,0
+7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,278061,Georginio Rutter,F,1,81,1,1,5,4,2,2,0,0,0,0,2,0
+7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,359097,Malick Yalcouyé,AM-L,1,81,1,0,1,1,2,0,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,192278,Diego Gómez,AM-R,1,76,0,0,1,1,2,0,0,0,0,0,2,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,282186,Mats Wieffer,SUB,0,9,0,0,1,0,1,0,1,0,0,0,0,0
 7,2026-10-28,Manchester City,Brighton & Hove Albion,Brighton & Hove Albion,A,147106,Lewis Dunk,SUB,0,5,0,0,0,0,1,0,1,0,0,0,0,0
@@ -2480,9 +2480,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,303804,Juanlu Sanchez,RB,1,90,0,0,1,1,0,3,1,0,0,0,0,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,93435,Ryan Christie,CM-L,1,63,0,0,0,0,2,0,0,0,0,0,0,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,243364,Marcus Tavernier,CM-R,1,45,0,0,3,0,0,1,0,0,0,0,0,0
-7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,291613,Amine Adli,LM,1,7,1,0,3,1,1,0,0,0,0,0,0,0
-7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,332948,Ben Gannon-Doak,RM,1,25,0,1,2,2,2,0,1,0,0,0,0,0
-7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,353151,Álvaro Rodríguez,F,1,69,1,0,2,1,2,1,0,0,0,0,0,0
+7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,291613,Amine Adli,LM,1,45,1,0,3,1,1,0,0,0,0,0,0,0
+7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,332948,Ben Gannon-Doak,RM,1,63,0,1,2,2,2,0,1,0,0,0,0,0
+7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,353151,Álvaro Rodríguez,F,1,80,1,0,2,1,2,1,0,0,0,0,0,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,361809,Junior Kroupi,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,72487,David Brooks,SUB,0,27,0,0,2,1,0,1,0,0,0,0,0,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,AFC Bournemouth,H,357719,Rayan,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2493,10 +2493,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,281121,Taylor Harwood-Bellis,CD-R,1,90,0,0,1,1,0,1,0,0,0,0,3,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,281125,Ian Maatsen,LB,1,90,0,0,0,0,1,2,0,0,0,0,3,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,310607,Lamare Bogarde,RB,1,90,0,0,0,0,0,2,0,0,0,0,3,0
-7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,214375,Emiliano Buendía,AM,1,12,0,0,4,0,2,1,1,0,0,0,3,0
+7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,214375,Emiliano Buendía,AM,1,70,0,0,4,0,2,1,1,0,0,0,3,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,174550,Leon Goretzka,LM,1,70,0,0,1,0,1,1,0,0,0,0,3,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,301524,João Gomes,RM,1,90,0,0,1,1,3,2,1,0,0,0,3,0
-7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,401451,Brian Madjo,F,1,33,0,0,2,2,1,0,1,0,0,0,3,0
+7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,401451,Brian Madjo,F,1,75,0,0,2,2,1,0,1,0,0,0,3,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,366248,George Hemmings,AM-L,1,58,0,0,3,0,2,0,0,0,0,0,2,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,388522,Ibrahim Mbaye,AM-R,1,58,0,0,1,0,1,1,0,0,0,0,2,0
 7,2026-10-28,AFC Bournemouth,Aston Villa,Aston Villa,A,162843,John McGinn,SUB,0,20,0,0,0,0,1,1,0,0,0,0,0,0
@@ -2528,8 +2528,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,168421,Will Hughes,CM-R,1,90,0,0,0,0,1,1,0,0,0,0,0,0
 7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,225426,Ben Chilwell,LM,1,61,0,0,0,0,0,2,0,0,0,0,0,0
 7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,276546,Óscar Mingueza,RM,1,90,0,1,0,0,1,2,0,0,0,0,0,0
-7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,259486,Eddie Nketiah,F,1,37,1,0,1,1,3,1,0,0,0,0,0,0
-7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,288924,Evann Guessand,CF-L,1,63,0,0,0,0,4,1,1,0,0,0,0,0
+7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,259486,Eddie Nketiah,F,1,71,1,0,1,1,3,1,0,0,0,0,0,0
+7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,288924,Evann Guessand,CF-L,1,77,0,0,0,0,4,1,1,0,0,0,0,0
 7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,315668,Darío Osorio,CF-R,1,77,0,0,0,0,2,2,0,0,0,0,0,0
 7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,219362,Daichi Kamada,SUB,0,13,0,0,1,0,0,0,0,0,0,0,0,0
 7,2026-10-28,Fulham,Crystal Palace,Crystal Palace,A,273495,Dwight McNeil,SUB,0,19,0,0,2,2,0,0,0,0,0,0,0,0
@@ -2544,9 +2544,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,Sunderland,Brentford,Sunderland,H,410687,Jules Ahoka,CM-L,1,90,0,0,1,0,0,3,0,0,0,0,2,0
 7,2026-10-28,Sunderland,Brentford,Sunderland,H,324991,Habib Diarra,CM-R,1,45,0,0,0,0,0,1,0,0,0,0,1,0
 7,2026-10-28,Sunderland,Brentford,Sunderland,H,340645,Malick Fofana,LM,1,90,1,0,1,1,1,2,0,0,0,0,2,0
-7,2026-10-28,Sunderland,Brentford,Sunderland,H,417825,Jocelin Ta Bi,RM,1,29,0,2,1,1,1,6,0,0,0,0,2,0
-7,2026-10-28,Sunderland,Brentford,Sunderland,H,360062,Chemsdine Talbi,CF-L,1,26,1,0,1,1,0,0,0,0,0,0,1,0
-7,2026-10-28,Sunderland,Brentford,Sunderland,H,387460,Tymur Tutierov,CF-R,1,29,1,0,1,1,1,1,0,0,0,0,1,0
+7,2026-10-28,Sunderland,Brentford,Sunderland,H,417825,Jocelin Ta Bi,RM,1,90,0,2,1,1,1,6,0,0,0,0,2,0
+7,2026-10-28,Sunderland,Brentford,Sunderland,H,360062,Chemsdine Talbi,CF-L,1,80,1,0,1,1,0,0,0,0,0,0,1,0
+7,2026-10-28,Sunderland,Brentford,Sunderland,H,387460,Tymur Tutierov,CF-R,1,60,1,0,1,1,1,1,0,0,0,0,1,0
 7,2026-10-28,Sunderland,Brentford,Sunderland,H,166473,Thomas Meunier,SUB,0,30,0,0,0,0,1,0,0,0,0,0,1,0
 7,2026-10-28,Sunderland,Brentford,Sunderland,H,356295,Chris Rigg,SUB,0,45,0,0,2,0,2,1,1,0,0,0,1,0
 7,2026-10-28,Sunderland,Brentford,Sunderland,H,191574,Luke O'Nien,SUB,0,30,0,0,0,0,0,1,0,0,0,0,1,0
@@ -2561,7 +2561,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,Sunderland,Brentford,Brentford,A,228547,Mamadou Sangare,CM-R,1,59,0,0,1,1,2,0,0,0,0,0,3,0
 7,2026-10-28,Sunderland,Brentford,Brentford,A,308932,Mikkel Damsgaard,LM,1,90,0,0,2,0,0,1,0,0,0,0,3,0
 7,2026-10-28,Sunderland,Brentford,Brentford,A,307657,Jaidon Anthony,RM,1,71,0,0,0,0,1,1,0,0,0,0,3,0
-7,2026-10-28,Sunderland,Brentford,Brentford,A,138924,Callum Wilson,CF-L,1,42,1,0,3,2,1,1,0,0,0,0,3,0
+7,2026-10-28,Sunderland,Brentford,Brentford,A,138924,Callum Wilson,CF-L,1,59,1,0,3,2,1,1,0,0,0,0,3,0
 7,2026-10-28,Sunderland,Brentford,Brentford,A,301894,Igor Thiago,CF-R,1,90,1,0,3,2,1,0,0,0,0,0,3,0
 7,2026-10-28,Sunderland,Brentford,Brentford,A,315530,Dango Ouattara,SUB,0,31,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-10-28,Sunderland,Brentford,Brentford,A,310958,Kevin Schade,SUB,0,19,0,0,0,0,1,1,1,0,0,0,0,0
@@ -2573,12 +2573,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,270821,Ronald Araujo,CD-R,1,90,0,0,3,1,0,0,0,0,0,0,1,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,226177,Kostas Tsimikas,LB,1,90,0,0,0,0,2,0,0,0,0,0,1,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,102053,Joe Gomez,RB,1,90,0,0,0,0,1,2,0,0,0,0,1,0
-7,2026-10-28,Liverpool,Chelsea,Liverpool,H,326230,James McConnell,AM,1,21,0,0,0,0,1,0,1,0,0,0,1,0
+7,2026-10-28,Liverpool,Chelsea,Liverpool,H,326230,James McConnell,AM,1,59,0,0,0,0,1,0,1,0,0,0,1,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,356075,Trey Nyoni,LM,1,81,0,0,1,0,0,1,0,0,0,0,1,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,274632,Ryan Gravenberch,RM,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,249524,Cody Gakpo,F,1,90,1,0,2,2,2,1,0,0,0,0,1,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,379588,Rio Ngumoha,AM-L,1,82,0,0,0,0,0,3,0,0,0,0,1,0
-7,2026-10-28,Liverpool,Chelsea,Liverpool,H,350661,Lewis Koumas,AM-R,1,11,0,0,0,0,2,0,1,0,0,0,1,0
+7,2026-10-28,Liverpool,Chelsea,Liverpool,H,350661,Lewis Koumas,AM-R,1,59,0,0,0,0,2,0,1,0,0,0,1,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,355980,Jérémy Jacquet,SUB,0,18,0,0,0,0,1,0,0,0,0,0,0,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,303748,Florian Wirtz,SUB,0,31,0,0,1,0,1,0,0,0,0,0,0,0
 7,2026-10-28,Liverpool,Chelsea,Liverpool,H,328238,Bradley Barcola,SUB,0,31,0,0,2,1,1,0,0,0,0,0,0,0
@@ -2602,11 +2602,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-10-29,Everton,Newcastle United,Everton,H,159443,Jordan Pickford,G,1,90,0,0,0,0,0,2,1,0,0,8,1,0
 7,2026-10-29,Everton,Newcastle United,Everton,H,283586,Jake O'Brien,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
 7,2026-10-29,Everton,Newcastle United,Everton,H,155226,James Tarkowski,CD-R,1,90,0,0,0,0,1,1,1,0,0,0,1,0
-7,2026-10-29,Everton,Newcastle United,Everton,H,262594,Vitaliy Mykolenko,LB,1,81,0,0,0,0,1,2,1,0,0,0,0,0
+7,2026-10-29,Everton,Newcastle United,Everton,H,262594,Vitaliy Mykolenko,LB,1,86,0,0,0,0,1,2,1,0,0,0,0,0
 7,2026-10-29,Everton,Newcastle United,Everton,H,311963,Merlin Röhl,RB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
-7,2026-10-29,Everton,Newcastle United,Everton,H,252389,Kiernan Dewsbury-Hall,AM,1,69,0,1,2,0,3,2,1,0,0,0,0,0
+7,2026-10-29,Everton,Newcastle United,Everton,H,252389,Kiernan Dewsbury-Hall,AM,1,86,0,1,2,0,3,2,1,0,0,0,0,0
 7,2026-10-29,Everton,Newcastle United,Everton,H,276220,James Garner,LM,1,90,1,0,2,1,2,0,0,0,0,0,1,0
-7,2026-10-29,Everton,Newcastle United,Everton,H,282978,Hayden Hackney,RM,1,34,1,1,2,2,6,3,1,0,0,0,0,0
+7,2026-10-29,Everton,Newcastle United,Everton,H,282978,Hayden Hackney,RM,1,65,1,1,2,2,6,3,1,0,0,0,0,0
 7,2026-10-29,Everton,Newcastle United,Everton,H,301166,Thierno Barry,F,1,90,1,1,2,2,2,1,0,0,0,0,1,0
 7,2026-10-29,Everton,Newcastle United,Everton,H,368864,Tyrique George,AM-L,1,76,0,0,2,0,1,0,0,0,0,0,0,0
 7,2026-10-29,Everton,Newcastle United,Everton,H,340640,Tyler Dibling,AM-R,1,76,0,0,1,0,1,3,0,0,0,0,0,0
@@ -2635,8 +2635,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-12-15,Manchester City,Bradford City,Manchester City,H,234878,Rúben Dias,CD-L,1,90,0,0,3,1,1,1,0,0,0,0,0,0
 8,2026-12-15,Manchester City,Bradford City,Manchester City,H,361434,Vitor Reis,CD-R,1,90,0,0,0,0,2,0,0,0,0,0,0,0
 8,2026-12-15,Manchester City,Bradford City,Manchester City,H,303785,Matheus Nunes,LB,1,90,0,0,1,0,1,0,0,0,0,0,0,0
-8,2026-12-15,Manchester City,Bradford City,Manchester City,H,325564,Rico Lewis,RB,1,33,1,1,2,2,0,2,0,0,0,0,0,0
-8,2026-12-15,Manchester City,Bradford City,Manchester City,H,298008,Rayan Cherki,AM,1,3,1,3,4,1,0,0,0,0,0,0,0,0
+8,2026-12-15,Manchester City,Bradford City,Manchester City,H,325564,Rico Lewis,RB,1,73,1,1,2,2,0,2,0,0,0,0,0,0
+8,2026-12-15,Manchester City,Bradford City,Manchester City,H,298008,Rayan Cherki,AM,1,80,1,3,4,1,0,0,0,0,0,0,0,0
 8,2026-12-15,Manchester City,Bradford City,Manchester City,H,328464,Nico O'Reilly,LM,1,90,1,0,1,1,0,0,0,0,0,0,0,0
 8,2026-12-15,Manchester City,Bradford City,Manchester City,H,373927,Ayyoub Bouaddi,RM,1,45,0,0,1,0,0,0,0,0,0,0,0,0
 8,2026-12-15,Manchester City,Bradford City,Manchester City,H,250787,Phil Foden,F,1,90,0,0,2,0,0,0,0,0,0,0,0,0
@@ -2649,7 +2649,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-12-15,Manchester City,Bradford City,Bradford City,A,239250,Jon McCracken,G,1,90,0,0,0,0,0,0,0,0,0,4,5,0
 8,2026-12-15,Manchester City,Bradford City,Bradford City,A,212277,Aden Baldwin,CD,1,54,0,0,0,0,1,0,0,0,0,0,5,0
 8,2026-12-15,Manchester City,Bradford City,Bradford City,A,227435,Macaulay Gillesphey,CD-L,1,90,0,0,0,0,0,0,0,0,1,0,5,0
-8,2026-12-15,Manchester City,Bradford City,Bradford City,A,192197,Matthew Pennington,CD-R,1,90,0,0,0,0,1,0,0,1,0,0,1,0
+8,2026-12-15,Manchester City,Bradford City,Bradford City,A,192197,Matthew Pennington,CD-R,1,7,0,0,0,0,1,0,0,1,0,0,1,0
 8,2026-12-15,Manchester City,Bradford City,Bradford City,A,234695,Callum Connolly,CM-L,1,72,0,0,0,0,1,1,0,0,0,0,5,0
 8,2026-12-15,Manchester City,Bradford City,Bradford City,A,206250,Adam Phillips,CM-R,1,53,0,0,2,0,0,0,0,0,0,0,5,0
 8,2026-12-15,Manchester City,Bradford City,Bradford City,A,192360,Ibou Touray,LM,1,90,0,0,0,0,0,2,0,0,0,0,5,0
@@ -2666,13 +2666,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,231718,Axel Disasi,CD,1,61,0,0,1,1,1,0,0,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,388605,Honest Ahanor,CD-L,1,90,0,0,0,0,1,3,0,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,197399,Jefferson Lerma,CD-R,1,90,0,0,0,0,2,1,1,0,0,0,0,0
-8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,282230,Quinten Timber,CM-L,1,42,1,0,1,1,1,2,1,0,0,0,0,0
+8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,282230,Quinten Timber,CM-L,1,85,1,0,1,1,1,2,1,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,168421,Will Hughes,CM-R,1,90,0,0,0,0,0,2,1,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,273495,Dwight McNeil,LM,1,90,0,0,1,0,1,0,0,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,332648,Anan Khalaili,RM,1,90,0,0,2,1,0,0,0,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,252747,Jørgen Strand Larsen,F,1,71,0,0,0,0,0,0,0,0,0,0,0,0
-8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,259486,Eddie Nketiah,CF-L,1,42,0,1,3,1,2,0,0,0,0,0,0,0
-8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,288924,Evann Guessand,CF-R,1,45,0,0,2,1,2,3,1,0,0,0,0,0
+8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,259486,Eddie Nketiah,CF-L,1,71,0,1,3,1,2,0,0,0,0,0,0,0
+8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,288924,Evann Guessand,CF-R,1,61,0,0,2,1,2,3,1,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,297370,Yéremy Pino,SUB,0,29,0,0,0,0,0,0,0,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,219362,Daichi Kamada,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
 8,2026-12-16,Crystal Palace,Sunderland,Crystal Palace,H,315668,Darío Osorio,SUB,0,19,0,0,0,0,3,1,0,0,0,0,0,0
@@ -2699,10 +2699,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,270821,Ronald Araujo,CD-R,1,90,0,0,0,0,2,0,1,0,0,0,2,0
 8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,226177,Kostas Tsimikas,LB,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,281119,Jeremie Frimpong,RB,1,90,0,0,0,0,1,2,0,0,0,0,2,0
-8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,356075,Trey Nyoni,CM,1,58,1,0,1,1,0,0,0,0,0,0,1,0
-8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,326230,James McConnell,LM,1,36,1,1,2,1,1,1,1,0,0,0,2,0
+8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,356075,Trey Nyoni,CM,1,66,1,0,1,1,0,0,0,0,0,0,1,0
+8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,326230,James McConnell,LM,1,76,1,1,2,1,1,1,1,0,0,0,2,0
 8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,249299,Alexis Mac Allister,RM,1,90,0,1,3,0,7,1,1,0,0,0,2,0
-8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,397545,Víctor Muñoz,F,1,36,2,1,4,2,1,0,0,0,0,0,2,0
+8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,397545,Víctor Muñoz,F,1,90,2,1,4,2,1,0,0,0,0,0,2,0
 8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,379588,Rio Ngumoha,LF,1,76,0,0,3,0,0,1,0,0,0,0,2,0
 8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,328238,Bradley Barcola,RF,1,66,0,0,3,0,1,1,0,0,0,0,1,0
 8,2026-12-16,Liverpool,AFC Bournemouth,Liverpool,H,249524,Cody Gakpo,SUB,0,14,0,0,0,0,1,0,0,0,0,0,0,0
@@ -2716,7 +2716,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,339797,Julio Soler,LB,1,90,0,0,1,0,2,1,1,0,0,0,4,0
 8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,122268,Adam Smith,RB,1,45,0,0,0,0,0,0,0,0,0,0,2,0
 8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,361809,Junior Kroupi,AM,1,70,0,0,2,1,0,0,0,0,0,0,4,0
-8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,93435,Ryan Christie,LM,1,16,0,0,1,1,2,2,1,0,0,0,4,0
+8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,93435,Ryan Christie,LM,1,62,0,0,1,1,2,2,1,0,0,0,4,0
 8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,222776,Tyler Adams,RM,1,90,0,0,1,1,0,0,0,0,0,0,4,0
 8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,102368,Evanilson,F,1,45,0,0,4,0,0,2,0,0,0,0,2,0
 8,2026-12-16,Liverpool,AFC Bournemouth,AFC Bournemouth,A,243364,Marcus Tavernier,AM-L,1,45,0,0,0,0,0,2,0,0,0,0,2,0
@@ -2747,10 +2747,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 8,2026-12-17,Fleetwood Town,Everton,Everton,A,155226,James Tarkowski,CD-R,1,90,1,0,2,1,0,2,0,0,0,0,0,0
 8,2026-12-17,Fleetwood Town,Everton,Everton,A,262594,Vitaliy Mykolenko,LB,1,79,0,0,0,0,1,2,0,0,0,0,0,0
 8,2026-12-17,Fleetwood Town,Everton,Everton,A,311963,Merlin Röhl,RB,1,90,0,0,0,0,1,0,0,0,0,0,0,0
-8,2026-12-17,Fleetwood Town,Everton,Everton,A,252389,Kiernan Dewsbury-Hall,AM,1,55,0,1,3,0,0,0,0,0,0,0,0,0
-8,2026-12-17,Fleetwood Town,Everton,Everton,A,276220,James Garner,LM,1,49,0,1,0,0,0,0,0,0,0,0,0,0
+8,2026-12-17,Fleetwood Town,Everton,Everton,A,252389,Kiernan Dewsbury-Hall,AM,1,68,0,1,3,0,0,0,0,0,0,0,0,0
+8,2026-12-17,Fleetwood Town,Everton,Everton,A,276220,James Garner,LM,1,67,0,1,0,0,0,0,0,0,0,0,0,0
 8,2026-12-17,Fleetwood Town,Everton,Everton,A,378458,Harrison Armstrong,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-8,2026-12-17,Fleetwood Town,Everton,Everton,A,301166,Thierno Barry,F,1,49,2,0,5,3,2,0,0,0,0,0,0,0
+8,2026-12-17,Fleetwood Town,Everton,Everton,A,301166,Thierno Barry,F,1,67,2,0,5,3,2,0,0,0,0,0,0,0
 8,2026-12-17,Fleetwood Town,Everton,Everton,A,368864,Tyrique George,AM-L,1,90,1,0,2,1,0,2,0,0,0,0,0,0
 8,2026-12-17,Fleetwood Town,Everton,Everton,A,340640,Tyler Dibling,AM-R,1,80,0,0,1,1,2,0,0,0,0,0,0,0
 8,2026-12-17,Fleetwood Town,Everton,Everton,A,172850,Jack Grealish,SUB,0,23,0,1,0,0,0,2,0,0,0,0,0,0

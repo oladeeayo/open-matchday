@@ -9,7 +9,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,409172,Louis Kolbe,RM,1,63,0,0,1,0,1,0,0,0,0,0,0,0
 1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,291838,Felix Higl,F,1,90,0,0,2,0,0,1,0,0,0,0,2,0
 1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,276324,Ryan Johansson,CF-L,1,85,0,0,0,0,2,1,0,0,0,0,2,0
-1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,379045,Montell Ndikom,CF-R,1,35,1,0,2,1,3,0,0,0,0,0,2,0
+1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,379045,Montell Ndikom,CF-R,1,85,1,0,2,1,3,0,0,0,0,0,2,0
 1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,395691,Leon Tasov,SUB,0,27,0,0,0,0,0,0,0,0,0,0,2,0
 1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,278142,Torge Paetow,SUB,0,11,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-08-21,Preußen Münster,Karlsruher SC,Preußen Münster,H,422188,Mikail Demirhan,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -48,14 +48,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,SC St. Tönis,H,3128152,Eghosa Aaron Ogbeide,SUB,0,21,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,338950,Kauã Santos,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,402890,Otávio,CD-L,1,90,0,0,1,0,0,1,0,0,0,0,0,0
-1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,208285,Robin Koch,CD-R,1,10,1,0,2,1,0,1,0,0,0,0,0,0
+1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,208285,Robin Koch,CD-R,1,69,1,0,2,1,0,1,0,0,0,0,0,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,320882,Raphael Onyedika,DM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,371596,Keita Kosugi,LB,1,90,0,3,1,0,2,1,0,0,0,0,0,0
-1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,372788,Elias Baum,RB,1,7,1,0,1,1,2,0,1,0,0,0,0,0
-1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,143020,Mario Götze,AM,1,50,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,372788,Elias Baum,RB,1,45,1,0,1,1,2,0,1,0,0,0,0,0
+1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,143020,Mario Götze,AM,1,69,1,0,1,1,0,0,0,0,0,0,0,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,355369,Can Uzun,LM,1,90,2,3,9,6,0,0,0,0,0,0,0,0
-1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,416636,Ayoube Amaimouni,RM,1,17,1,0,2,2,1,2,0,0,0,0,0,0
-1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,274887,Jonathan Burkardt,CF-L,1,4,3,2,3,3,0,1,0,0,0,0,0,0
+1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,416636,Ayoube Amaimouni,RM,1,84,1,0,2,2,1,2,0,0,0,0,0,0
+1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,274887,Jonathan Burkardt,CF-L,1,69,3,2,3,3,0,1,0,0,0,0,0,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,359793,Younes Ebnoutalib,CF-R,1,90,1,1,3,2,2,0,0,0,0,0,0,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,406374,Jeremiaha Maluze,SUB,0,21,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-08-21,SC St. Tönis,Eintracht Frankfurt,Eintracht Frankfurt,A,305555,Ansgar Knauff,SUB,0,45,0,0,1,1,1,0,0,0,0,0,0,0
@@ -71,20 +71,20 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,302502,Julian Rieckmann,CM-L,1,90,0,0,2,1,1,2,0,0,0,0,1,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,352818,Joey Muller,CM-R,1,90,0,0,0,0,2,0,1,0,0,0,1,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,3098295,Lovis Frederik Bierschenk,LM,1,68,0,0,0,0,1,2,0,0,0,0,0,0
-1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,3098306,Kushtrim Asallari,RM,1,55,0,0,4,2,4,3,1,0,0,0,0,0
-1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,3099037,Julian Ulbricht,F,1,51,0,0,1,0,2,0,1,0,0,0,0,0
+1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,3098306,Kushtrim Asallari,RM,1,77,0,0,4,2,4,3,1,0,0,0,0,0
+1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,3099037,Julian Ulbricht,F,1,68,0,0,1,0,2,0,1,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,167916,Terrence Boyd,SUB,0,1,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,365934,Gonçalo Gregório,SUB,0,22,0,0,1,0,0,3,1,0,0,0,1,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,231972,Diego Michel,SUB,0,22,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,291955,Leroy-Jacques Mickels,SUB,0,13,0,0,2,0,2,1,0,0,0,0,1,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,SV Waldhof Mannheim,H,235300,Vincent Thill,SUB,0,23,0,0,3,1,1,2,1,0,0,0,1,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,276969,Julian Krahl,G,1,90,0,0,0,0,0,1,0,0,0,4,0,0
-1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,290816,Maxwell Gyamfi,CD,1,46,0,0,0,0,1,1,1,0,0,0,0,0
+1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,290816,Maxwell Gyamfi,CD,1,77,0,0,0,0,1,1,1,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,33435,Jacob Rasmussen,CD-L,1,90,0,0,2,1,1,0,0,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,306067,Jan Elvedi,CD-R,1,90,0,0,1,0,2,4,0,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,278011,Fabian Kunze,CM-L,1,90,0,0,1,0,2,1,0,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,344743,Semih Sahin,CM-R,1,90,0,0,1,0,2,0,0,0,0,0,0,0
-1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,386425,Mika Haas,LM,1,38,0,0,0,0,3,0,1,0,0,0,0,0
+1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,386425,Mika Haas,LM,1,65,0,0,0,0,3,0,1,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,312354,Paul Joly,RM,1,90,0,0,3,0,0,2,0,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,251413,Mergim Berisha,F,1,65,0,0,1,0,1,0,0,0,0,0,0,0
 1,2026-08-21,SV Waldhof Mannheim,Kaiserslautern,Kaiserslautern,A,205810,Marlon Ritter,CF-L,1,90,0,0,4,2,0,5,1,0,0,0,0,0
@@ -99,7 +99,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,273298,Florian Carstens,CD-L,1,90,0,0,1,1,1,0,0,0,0,0,4,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,207859,Franz Pfanne,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,4,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,251489,Niklas Kölle,LB,1,90,0,0,0,0,0,0,0,0,0,0,4,0
-1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,218100,Florian Bohnert,RB,1,33,0,0,1,1,1,0,1,0,0,0,2,0
+1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,218100,Florian Bohnert,RB,1,68,0,0,1,1,1,0,1,0,0,0,2,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,344796,Benno Dietze,CM-L,1,75,0,0,0,0,1,0,0,0,0,0,3,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,275011,Kenan Fatkic,CM-R,1,90,0,0,0,0,0,2,0,0,0,0,4,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,Hansa Rostock,H,283609,Leon Dajaku,LM,1,75,0,0,2,1,1,0,0,0,0,0,3,0
@@ -116,11 +116,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,216225,Maximilian Mittelstädt,LB,1,90,0,0,1,1,1,0,0,0,0,0,0,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,259878,Nikolas Nartey,RB,1,9,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,273300,Deniz Undav,AM,1,90,0,2,2,0,0,0,0,0,0,0,0,0
-1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,290232,Angelo Stiller,LM,1,32,0,0,1,0,1,1,1,0,0,0,0,0
+1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,290232,Angelo Stiller,LM,1,86,0,0,1,0,1,1,1,0,0,0,0,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,218714,Grischa Prömel,RM,1,90,0,0,0,0,1,1,0,0,0,0,0,0
-1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,345905,Dzenan Pejcinovic,F,1,18,3,0,6,3,0,0,0,0,0,0,0,0
+1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,345905,Dzenan Pejcinovic,F,1,86,3,0,6,3,0,0,0,0,0,0,0,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,268951,Chris Führich,AM-L,1,68,0,0,1,0,0,0,0,0,0,0,0,0
-1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,304019,Tiago Tomás,AM-R,1,74,1,1,5,2,0,2,0,0,0,0,0,0
+1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,304019,Tiago Tomás,AM-R,1,86,1,1,5,2,0,2,0,0,0,0,0,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,269136,Ermedin Demirovic,SUB,0,4,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,387489,Chema Andrés,SUB,0,4,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-08-21,Hansa Rostock,VfB Stuttgart,VfB Stuttgart,A,266839,Josha Vagnoman,SUB,0,81,0,1,1,0,0,0,0,0,0,0,0,0
@@ -131,7 +131,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,373993,King Manu,CD-R,1,90,0,0,2,0,2,2,1,0,0,0,2,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,207105,Axel Borgmann,LB,1,90,0,0,1,0,1,0,0,0,0,0,2,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,399218,Luca Erlein,RB,1,90,0,0,1,0,0,0,0,0,0,0,2,0
-1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,387628,Moritz Hannemann,AM,1,41,0,0,3,2,1,0,1,0,0,0,1,0
+1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,387628,Moritz Hannemann,AM,1,56,0,0,3,2,1,0,1,0,0,0,1,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,269468,Dominik Pelivan,LM,1,70,0,0,1,0,1,0,0,0,0,0,1,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,398040,Lukas Michelbrink,RM,1,84,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,Energie Cottbus,H,323079,Lucas Copado,F,1,90,0,0,4,2,2,2,0,0,0,0,2,0
@@ -152,7 +152,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,207623,Marius Wolf,RM,1,90,0,0,4,3,1,0,0,0,0,0,0,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,146804,Michael Gregoritsch,F,1,77,0,1,2,0,2,0,0,0,0,0,0,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,308908,Fabian Rieder,CF-L,1,77,0,0,1,0,2,3,0,0,0,0,0,0
-1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,333837,Anton Kade,CF-R,1,49,1,0,7,2,1,0,0,0,0,0,0,0
+1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,333837,Anton Kade,CF-R,1,90,1,0,7,2,1,0,0,0,0,0,0,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,266657,Yannik Keitel,SUB,0,13,0,0,1,0,1,0,0,0,0,0,0,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,332689,Rodrigo Ribeiro,SUB,0,13,0,1,0,0,1,0,1,0,0,0,0,0
 1,2026-08-22,Energie Cottbus,FC Augsburg,FC Augsburg,A,359207,Mert Kömür,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -165,7 +165,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,378328,Ben Nink,RB,1,75,0,0,0,0,1,1,0,0,0,0,3,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,346011,Tarik Gözüsirin,CM-L,1,90,0,0,2,0,1,0,0,0,0,0,4,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,346118,Max Brandt,CM-R,1,66,0,0,0,0,0,2,0,0,0,0,2,0
-1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,306742,Fabian Greilinger,LM,1,22,0,0,0,0,2,2,1,0,0,0,4,0
+1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,306742,Fabian Greilinger,LM,1,84,0,0,0,0,2,2,1,0,0,0,4,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,296287,Lukas Schleimer,RM,1,66,0,0,2,0,1,1,0,0,0,0,2,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,374884,Moritz Flotho,F,1,90,0,0,1,0,0,0,0,0,0,0,4,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,SV Wehen Wiesbaden,H,341825,Jakob Lewald,SUB,0,15,0,0,0,0,0,0,0,0,0,0,1,0
@@ -177,11 +177,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,257287,Edmond Tapsoba,CD-L,1,90,0,0,1,0,1,0,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,300410,Loïc Badé,CD-R,1,74,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,290044,Miguel Gutiérrez,LB,1,90,0,0,0,0,0,2,0,0,0,0,0,0
-1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,174967,Lucas Vázquez,RB,1,47,1,0,1,1,2,2,0,0,0,0,0,0
+1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,174967,Lucas Vázquez,RB,1,65,1,0,1,1,2,2,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,301416,Malik Tillman,AM,1,90,0,0,0,0,1,4,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,219294,Aleix García,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,364080,Ezequiel Fernández,RM,1,65,0,0,1,0,1,3,0,0,0,0,0,0
-1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,212330,Patrik Schick,F,1,43,1,0,4,2,2,1,0,0,0,0,0,0
+1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,212330,Patrik Schick,F,1,67,1,0,4,2,2,1,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,361258,Afonso Moreira,AM-L,1,90,0,1,5,2,0,2,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,361212,Ibrahim Maza,AM-R,1,78,0,1,2,0,3,1,0,0,0,0,0,0
 1,2026-08-22,SV Wehen Wiesbaden,Bayer Leverkusen,Bayer Leverkusen,A,228393,Exequiel Palacios,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
@@ -193,7 +193,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,323940,Bastian Strietzel,CD-L,1,90,0,0,0,0,0,1,0,0,0,0,4,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,264356,Patrick Kapp,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,4,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,345937,Paul-Levi Wagner,LB,1,77,0,0,0,0,0,0,0,0,0,0,4,0
-1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,387450,Maxim Burghardt,RB,1,42,0,0,0,0,2,0,1,0,0,0,4,0
+1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,387450,Maxim Burghardt,RB,1,84,0,0,0,0,2,0,1,0,0,0,4,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,177420,Simon Skarlatidis,AM,1,68,0,0,1,0,0,1,0,0,0,0,4,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,3105350,Nils Lihsek,LM,1,90,0,0,0,0,0,0,0,0,0,0,4,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,FC Erzgebirge Aue,H,344767,Devin Angleberger,RM,1,68,0,0,1,0,0,1,0,0,0,0,4,0
@@ -214,7 +214,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,274860,Wouter Burger,LM,1,90,1,0,1,1,0,0,0,0,0,0,0,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,362590,Leon Avdullahu,RM,1,90,0,0,1,1,0,0,0,0,0,0,0,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,303792,Tim Lemperle,F,1,61,0,0,3,1,2,0,0,0,0,0,0,0
-1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,300095,Patrick Wimmer,AM-L,1,6,2,1,5,4,0,1,0,0,0,0,0,0
+1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,300095,Patrick Wimmer,AM-L,1,77,2,1,5,4,0,1,0,0,0,0,0,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,386884,Nathan De Cat,AM-R,1,61,0,1,2,0,1,0,0,0,0,0,0,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,372035,Max Moerstedt,SUB,0,29,1,0,4,3,0,1,0,0,0,0,0,0
 1,2026-08-22,FC Erzgebirge Aue,TSG Hoffenheim,TSG Hoffenheim,A,336355,Bambasé Conté,SUB,0,29,0,1,2,0,0,0,0,0,0,0,0,0
@@ -241,12 +241,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,260171,Boris Tomiak,CD,1,90,0,1,1,0,0,1,0,0,0,0,1,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,291983,Jean Hugonet,CD-L,1,90,0,0,1,1,0,0,0,0,0,0,1,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,358744,Ime Okon,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
-1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,301558,Stefán Teitur Thórdarson,CM-L,1,5,2,0,5,3,0,0,0,0,0,0,0,0
-1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,234125,Marcel Hartel,CM-R,1,16,1,1,5,2,0,0,0,0,0,0,1,0
+1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,301558,Stefán Teitur Thórdarson,CM-L,1,45,2,0,5,3,0,0,0,0,0,0,0,0
+1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,234125,Marcel Hartel,CM-R,1,64,1,1,5,2,0,0,0,0,0,0,1,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,367647,Kolja Oudenne,LM,1,90,0,1,4,2,1,0,0,0,0,0,1,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,306927,Maurice Neubauer,RM,1,45,0,1,1,0,0,0,0,0,0,0,0,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,289933,Benedikt Pichler,F,1,90,2,1,12,5,1,0,0,0,0,0,1,0
-1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,379046,Lars Gindorf,CF-L,1,11,3,0,7,6,0,1,0,0,0,0,1,0
+1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,379046,Lars Gindorf,CF-L,1,64,3,0,7,6,0,1,0,0,0,0,1,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,297773,Waniss Taibi,CF-R,1,45,0,1,1,0,0,0,0,0,0,0,0,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,323156,Franz Roggow,SUB,0,45,0,0,0,0,1,0,0,0,0,0,1,0
 1,2026-08-22,Hemelingen,Hannover 96,Hannover 96,A,3100702,Yunus Ünal,SUB,0,26,0,0,2,0,0,0,0,0,0,0,0,0
@@ -276,8 +276,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,399865,Mick Schmetgens,RB,1,90,0,0,0,0,0,1,0,0,0,0,0,0
 1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,270389,Senne Lynen,CM,1,45,0,0,1,0,2,1,0,0,0,0,0,0
 1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,261363,Ludovit Reis,LM,1,90,1,0,2,1,3,0,0,0,0,0,0,0
-1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,234757,Jens Stage,RM,1,11,1,0,2,2,0,1,0,0,0,0,0,0
-1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,170257,Niclas Füllkrug,F,1,44,1,0,3,1,1,0,1,0,0,0,0,0
+1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,234757,Jens Stage,RM,1,84,1,0,2,2,0,1,0,0,0,0,0,0
+1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,170257,Niclas Füllkrug,F,1,60,1,0,3,1,1,0,1,0,0,0,0,0
 1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,355997,Samuel Mbangula,LF,1,45,0,0,1,1,0,1,0,0,0,0,0,0
 1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,340639,Justin Njinmah,RF,1,73,0,0,2,2,0,0,0,0,0,0,0,0
 1,2026-08-22,Lüneburger SK Hansa,Werder Bremen,Werder Bremen,A,234153,Cedric Itten,SUB,0,30,0,0,4,0,0,0,0,0,0,0,0,0
@@ -295,7 +295,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,289930,Aljaz Casar,CM-R,1,90,0,0,1,0,1,1,0,0,0,0,3,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,255730,Patrick Sussek,LM,1,69,0,0,1,0,1,2,0,0,0,0,1,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,296738,Conor Noss,RM,1,69,0,0,1,0,1,1,0,0,0,0,1,0
-1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,317398,Lex-Tyger Lobinge,F,1,54,1,0,1,1,1,0,0,0,0,0,1,0
+1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,317398,Lex-Tyger Lobinge,F,1,69,1,0,1,1,1,0,0,0,0,0,1,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,3098296,Jan-Simon Symalla,SUB,0,21,0,0,1,0,0,0,0,0,0,0,2,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,277660,Florian Krüger,SUB,0,21,0,0,1,0,1,1,0,0,0,0,2,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,MSV Duisburg,H,346038,Ramien Safi,SUB,0,21,0,0,1,1,0,0,0,0,0,0,2,0
@@ -306,8 +306,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,188031,Jan Gyamerah,RB,1,82,0,0,0,0,1,1,0,0,0,0,1,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,372032,Noah Darvich,AM,1,69,0,0,0,0,1,1,0,0,0,0,1,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,326499,Lukasz Poreba,LM,1,90,0,0,0,0,1,2,0,0,0,0,1,0
-1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,340739,Felix Keidel,RM,1,71,0,2,2,0,3,0,1,0,0,0,1,0
-1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,207335,Luca Schnellbacher,F,1,38,1,0,2,2,1,1,0,0,0,0,1,0
+1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,340739,Felix Keidel,RM,1,90,0,2,2,0,3,0,1,0,0,0,1,0
+1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,207335,Luca Schnellbacher,F,1,69,1,0,2,2,1,1,0,0,0,0,1,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,379024,Cole Campbell,AM-L,1,90,0,0,3,2,0,0,0,0,0,0,1,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,310692,Lukas Petkov,AM-R,1,90,0,0,1,0,0,2,0,0,0,0,1,0
 1,2026-08-22,MSV Duisburg,SV Elversberg,SV Elversberg,A,222614,Amara Conde,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -338,7 +338,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,339898,Julian Eitscberger,RB,1,90,0,0,2,0,1,2,0,0,0,0,1,0
 1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,409944,Soufian Gouram,AM,1,73,0,0,2,0,0,0,0,0,0,0,0,0
 1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,271855,Kevin Sessa,LM,1,90,0,0,5,2,5,3,1,0,0,0,1,0
-1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,199922,Paul Seguin,RM,1,69,1,0,1,1,1,1,0,0,0,0,0,0
+1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,199922,Paul Seguin,RM,1,87,1,0,1,1,1,1,0,0,0,0,0,0
 1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,238871,Sebastian Gronning,F,1,73,0,0,6,1,2,0,0,0,0,0,0,0
 1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,228321,Josip Brekalo,AM-L,1,90,0,0,2,0,3,0,0,0,0,0,1,0
 1,2026-08-22,Saarbrücken,Hertha Berlin,Hertha Berlin,A,261506,Jon Dagur Thorsteinsson,AM-R,1,86,0,0,4,1,0,1,0,0,0,0,0,0
@@ -354,7 +354,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,364800,Meiko Sponsel,RB,1,90,1,0,3,1,1,4,0,0,0,0,1,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,397566,Niklas Swider,CM-L,1,90,0,0,2,1,1,2,0,0,0,0,1,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,238518,Taylan Duman,CM-R,1,74,0,0,1,1,0,1,0,0,0,0,1,0
-1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,338003,Lucas Mika Wolf,LM,1,58,0,0,0,0,2,0,1,0,0,0,1,0
+1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,338003,Lucas Mika Wolf,LM,1,74,0,0,0,0,2,0,1,0,0,0,1,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,406698,Yannick Tonye,RM,1,45,0,0,0,0,1,1,0,0,0,0,0,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,379461,Niklas Castelle,CF-L,1,57,0,0,3,1,0,1,0,0,0,0,1,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,Viktoria Köln,H,268789,David Otto,CF-R,1,87,0,0,3,0,0,0,0,0,0,0,1,0
@@ -371,7 +371,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,365787,Rafael Lubach,AM,1,78,0,0,0,0,1,1,0,0,0,0,0,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,371514,Javier Fernández,LM,1,90,0,0,0,0,3,2,1,0,0,0,1,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,326623,Adam Markhiev,RM,1,90,0,1,1,0,2,2,1,0,0,0,1,0
-1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,406475,Piet Scobel,F,1,56,1,0,5,2,2,0,0,0,0,0,0,0
+1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,406475,Piet Scobel,F,1,78,1,0,5,2,2,0,0,0,0,0,0,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,409567,Mohamed Alì Zoma,AM-L,1,67,0,0,0,0,1,1,0,0,0,0,0,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,303746,Julian Justvan,AM-R,1,90,0,0,3,2,0,3,0,0,0,0,1,0
 1,2026-08-22,Viktoria Köln,1. FC Nürnberg,1. FC Nürnberg,A,406680,Can Moustfa,SUB,0,23,0,0,1,1,3,1,0,0,0,0,1,0
@@ -385,7 +385,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,3121864,Elia Dittrich,LB,1,73,0,0,1,0,0,1,0,0,0,0,3,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,366900,Jannis Held,RB,1,90,0,0,0,0,0,0,0,0,0,0,6,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,3114526,Jonas Singer,AM,1,63,0,0,0,0,0,0,0,0,0,0,3,0
-1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,381470,Mateo Kritzer,LM,1,29,0,0,0,0,2,0,1,0,0,0,3,0
+1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,381470,Mateo Kritzer,LM,1,45,0,0,0,0,2,0,1,0,0,0,3,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,3098346,Frederik Rahn,RM,1,90,0,0,1,1,0,1,0,0,0,0,6,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,386408,Tim Sausen,F,1,82,0,0,2,0,1,1,0,0,0,0,4,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,Eintracht Trier,H,3098354,Christopher Wähling,AM-L,1,63,0,0,0,0,1,0,0,0,0,0,3,0
@@ -399,8 +399,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,319100,Castello Lukeba,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,162162,Willi Orbán,CD-R,1,90,1,1,2,1,0,0,0,0,0,0,0,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,249548,David Raum,LB,1,64,0,0,1,1,0,0,0,0,0,0,0,0
-1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,258963,Ridle Baku,RB,1,46,1,0,1,1,0,0,0,0,0,0,0,0
-1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,305956,Nicolas Seiwald,CM,1,52,0,0,0,0,1,0,1,0,0,0,0,0
+1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,258963,Ridle Baku,RB,1,64,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,305956,Nicolas Seiwald,CM,1,80,0,0,0,0,1,0,1,0,0,0,0,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,330233,Ezechiel Banzuzi,LM,1,90,1,1,4,1,0,2,0,0,0,0,0,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,310131,Johan Bakayoko,RM,1,64,0,0,3,1,3,0,0,0,0,0,0,0
 1,2026-08-22,Eintracht Trier,RB Leipzig,RB Leipzig,A,366911,Tidiam Gomis,F,1,64,0,1,3,1,0,1,0,0,0,0,0,0
@@ -415,13 +415,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409101,Arbnor Nuraj,CD-L,1,90,0,0,0,0,0,2,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,283057,Antonis Aidonis,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409104,Luca Molinari,LB,1,90,0,0,1,1,2,0,1,0,0,0,2,0
-1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409094,Jan Elias Rahn,RB,1,12,1,0,1,1,0,2,0,0,0,0,2,0
+1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409094,Jan Elias Rahn,RB,1,65,1,0,1,1,0,2,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409106,Marius Kunde,CM-L,1,90,0,0,3,0,1,1,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409102,Christian Mistl,CM-R,1,90,0,0,0,0,1,3,1,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,346131,Loris Maier,LM,1,90,0,0,1,0,2,0,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409109,Niklas Pollex,RM,1,83,0,0,0,0,0,1,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,332889,Tim Rossmann,CF-L,1,90,0,0,3,0,1,1,1,0,0,0,2,0
-1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,260145,Fabian Eisele,CF-R,1,7,1,0,6,3,2,0,1,0,0,0,2,0
+1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,260145,Fabian Eisele,CF-R,1,62,1,0,6,3,2,0,1,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,406468,Marlon Faß,SUB,0,7,0,0,4,1,1,2,0,0,0,0,0,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,409105,Lukas Stoppel,SUB,0,28,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,SG Sonnenhof Großaspch,H,188392,Leon Maier,SUB,0,25,0,0,1,1,4,0,1,0,0,0,0,0
@@ -429,7 +429,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,343848,Jonas Kersken,G,1,90,0,0,0,0,0,0,0,0,0,5,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,235127,Joe Felix,CD-L,1,90,0,0,0,0,4,0,0,1,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,184551,Maximilian Bauer,CD-R,1,90,0,1,1,0,0,3,0,0,0,0,2,0
-1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,235559,Arne Sicker,LB,1,11,0,0,0,0,1,0,1,0,0,0,2,0
+1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,235559,Arne Sicker,LB,1,75,0,0,0,0,1,0,1,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,343976,Henri Koudossou,RB,1,90,0,0,2,1,0,0,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,137717,Stefano Russo,CM,1,90,1,0,1,1,1,0,0,0,0,0,2,0
 1,2026-08-22,SG Sonnenhof Großaspch,Arminia Bielefeld,Arminia Bielefeld,A,323955,Jannik Rochelt,LM,1,90,0,0,1,1,0,1,0,0,0,0,2,0
@@ -462,9 +462,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,311534,David Zec,CD-L,1,90,0,0,1,0,1,3,0,0,0,0,0,0
 1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,399191,Ivan Nekic,CD-R,1,90,0,0,0,0,2,1,0,0,0,0,0,0
 1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,180819,Jonas Meffert,DM,1,90,0,0,0,0,1,2,0,0,0,0,0,0
-1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,279290,John Tolkin,LB,1,57,0,0,0,0,1,2,1,0,0,0,0,0
+1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,279290,John Tolkin,LB,1,82,0,0,0,0,1,2,1,0,0,0,0,0
 1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,365686,Hiroki Sekine,RB,1,90,0,0,1,0,1,1,1,0,0,0,0,0
-1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,343805,Jonas Therkelsen,CM-L,1,20,0,0,2,1,2,1,1,0,0,0,0,0
+1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,343805,Jonas Therkelsen,CM-L,1,55,0,0,2,1,2,1,1,0,0,0,0,0
 1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,318279,Guillermo Balzi,CM-R,1,90,1,0,2,1,1,2,0,0,0,0,0,0
 1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,325942,Faride Alidou,LM,1,55,0,0,3,0,3,0,0,0,0,0,0,0
 1,2026-08-22,TSV 1860 Munich,Holstein Kiel,Holstein Kiel,A,304966,Adrian Kapralik,RM,1,82,0,1,2,0,3,2,0,0,0,0,0,0
@@ -477,13 +477,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,190709,Gazi Siala,CD,1,90,0,0,1,0,1,2,0,0,0,0,2,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,3098371,Philip Gramberg,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,2,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,278095,Niklas Von Aschwege,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,2,0
-1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,324081,Tim Janssen,LB,1,72,1,0,2,1,0,1,0,0,0,0,1,0
+1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,324081,Tim Janssen,LB,1,76,1,0,2,1,0,1,0,0,0,0,1,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,340650,Tom-Julian Kanowski,RB,1,90,0,1,1,0,2,1,0,0,0,0,2,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,3098368,Keita Taguchi,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,3098361,Robin Krolikowski,CM-R,1,66,0,0,0,0,1,0,0,0,0,0,1,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,233521,Kamer Krasniqi,LM,1,90,1,1,2,2,2,1,0,0,0,0,2,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,304677,Pascal Steinwender,RM,1,84,0,1,0,0,0,1,0,0,0,0,1,0
-1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,218605,Haris Huseni,F,1,29,2,0,2,2,2,1,0,0,0,0,1,0
+1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,218605,Haris Huseni,F,1,76,2,0,2,2,2,1,0,0,0,0,1,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,3116245,Kingsley Helmut Marcinek,SUB,0,14,0,0,0,0,1,0,1,0,0,0,1,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,324084,Moritz Brinkmann,SUB,0,24,0,0,0,0,1,0,0,0,0,0,1,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,SSV Jeddeloh II,H,291891,Affamefuna-Michael Ifeadigo,SUB,0,14,0,0,0,0,0,0,0,0,0,0,1,0
@@ -495,7 +495,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,338849,Oualid Mhamdi,RB,1,60,0,0,1,0,0,2,0,0,0,0,3,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,322555,Julian Niehues,CM-L,1,90,0,0,0,0,0,1,0,0,0,0,5,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,291798,Jan Schöppner,CM-R,1,90,0,0,2,1,2,0,1,0,1,0,5,0
-1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,408999,Yannik Wagner,LM,1,12,1,0,2,1,0,0,1,0,0,0,3,0
+1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,408999,Yannik Wagner,LM,1,45,1,0,2,1,0,0,1,0,0,0,3,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,269510,Marcel Costly,RM,1,90,0,0,0,0,0,1,0,0,0,0,5,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,307892,Maximilian Breunig,CF-L,1,45,0,0,3,0,1,0,0,0,0,0,3,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,312389,Marvin Pieringer,CF-R,1,71,0,1,4,0,0,0,0,0,0,0,4,0
@@ -505,7 +505,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,277107,Mikkel Kaufmann,SUB,0,30,1,0,3,1,0,0,0,0,0,0,2,0
 1,2026-08-23,SSV Jeddeloh II,1. FC Heidenheim 1846,1. FC Heidenheim 1846,A,234457,Mathias Honsak,SUB,0,45,0,0,0,0,0,3,0,0,0,0,2,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,SpVgg Greuther Fürth,H,409213,Florian Hellstern,G,1,90,0,0,0,0,0,0,0,0,0,1,2,0
-1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,SpVgg Greuther Fürth,H,385839,Krisztián Keresztes,CD-L,1,57,0,0,0,0,1,0,1,0,0,0,2,0
+1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,SpVgg Greuther Fürth,H,385839,Krisztián Keresztes,CD-L,1,75,0,0,0,0,1,0,1,0,0,0,2,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,SpVgg Greuther Fürth,H,321274,Jannis Heuer,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,2,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,SpVgg Greuther Fürth,H,231183,Gian-Luca Itter,LB,1,90,0,1,0,0,1,2,0,0,0,0,2,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,SpVgg Greuther Fürth,H,214185,Jannick Dehm,RB,1,68,0,0,0,0,2,2,0,0,0,0,2,0
@@ -528,7 +528,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,346374,Mats Pannewig,LM,1,75,0,0,1,0,0,2,0,0,0,0,0,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,308088,Enis Cokaj,RM,1,90,0,0,0,0,3,2,1,0,0,0,1,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,169412,Philipp Hofmann,F,1,90,1,0,2,2,2,1,0,0,0,0,1,0
-1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,305588,Christian Rasmussen,AM-L,1,25,1,0,1,1,1,2,0,0,0,0,0,0
+1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,305588,Christian Rasmussen,AM-L,1,63,1,0,1,1,1,2,0,0,0,0,0,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,195105,Koji Miyoshi,AM-R,1,90,0,0,1,0,0,1,0,0,0,0,1,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,265924,Jean-Manuel Mbom,SUB,0,54,0,0,0,0,1,0,1,0,0,0,1,0
 1,2026-08-23,SpVgg Greuther Fürth,VfL Bochum,VfL Bochum,A,397746,Tom Meyer,SUB,0,15,0,0,0,0,0,0,0,0,0,0,1,0
@@ -559,7 +559,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,388352,Luka Hyryläinen,CM,1,90,0,1,1,0,2,2,0,0,0,0,0,0
 1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,324321,Falko Michel,LM,1,90,2,0,2,2,2,1,0,0,0,0,0,0
 1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,3098560,Tony Reitz,RM,1,61,0,0,2,1,1,0,0,0,0,0,0,0
-1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,290695,Mateusz Zukowski,F,1,5,2,0,8,5,0,1,0,0,0,0,0,0
+1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,290695,Mateusz Zukowski,F,1,82,2,0,8,5,0,1,0,0,0,0,0,0
 1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,235097,Baris Atik,LF,1,82,0,2,1,0,0,2,0,0,0,0,0,0
 1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,228273,Emmanuel Iyoha,RF,1,62,0,0,1,0,1,1,0,0,0,0,0,0
 1,2026-08-23,Bahlinger SC 1929,1. FC Magdeburg,1. FC Magdeburg,A,3098687,Kevin Simon Manthey,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -617,9 +617,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,238536,Moritz Nicolas,G,1,90,0,0,0,0,0,0,0,0,0,1,0,0
 1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,384410,Jan Leszczynski,CD-L,1,57,0,0,1,0,0,1,0,0,0,0,0,0
 1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,206863,Kevin Diks,CD-R,1,90,0,0,2,0,1,0,1,0,0,0,0,0
-1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,346617,Lukas Ullrich,LB,1,61,1,0,2,1,0,0,0,0,0,0,0,0
+1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,346617,Lukas Ullrich,LB,1,63,1,0,2,1,0,0,0,0,0,0,0,0
 1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,256966,Daiki Hashioka,RB,1,90,1,0,2,1,0,1,0,0,0,0,0,0
-1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,330239,Hugo Bolin,AM,1,22,2,1,9,7,1,0,0,0,0,0,0,0
+1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,330239,Hugo Bolin,AM,1,70,2,1,9,7,1,0,0,0,0,0,0,0
 1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,275805,Philipp Sander,LM,1,90,0,1,3,1,0,0,0,0,0,0,0,0
 1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,175006,Kevin Stöger,RM,1,70,0,1,1,0,3,1,0,0,0,0,0,0
 1,2026-08-23,Schott,Borussia Mönchengladbach,Borussia Mönchengladbach,A,221690,Isac Lidberg,F,1,90,0,0,7,2,2,0,0,0,0,0,0,0
@@ -691,8 +691,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,VFB Krieschow,Mainz,Mainz,A,134103,Lee Jae-Sung,CM-R,1,62,0,1,1,0,0,0,0,0,0,0,0,0
 1,2026-08-23,VFB Krieschow,Mainz,Mainz,A,239574,Phillipp Mwene,LM,1,90,0,2,0,0,1,1,0,0,0,0,0,0
 1,2026-08-23,VFB Krieschow,Mainz,Mainz,A,241297,Anthony Caci,RM,1,74,0,1,0,0,0,0,0,0,0,0,0,0
-1,2026-08-23,VFB Krieschow,Mainz,Mainz,A,234376,Phillip Tietz,CF-L,1,19,4,0,7,4,0,0,0,0,0,0,0,0
-1,2026-08-23,VFB Krieschow,Mainz,Mainz,A,195027,Sheraldo Becker,CF-R,1,24,1,0,3,2,3,0,1,0,0,0,0,0
+1,2026-08-23,VFB Krieschow,Mainz,Mainz,A,234376,Phillip Tietz,CF-L,1,74,4,0,7,4,0,0,0,0,0,0,0,0
+1,2026-08-23,VFB Krieschow,Mainz,Mainz,A,195027,Sheraldo Becker,CF-R,1,62,1,0,3,2,3,0,1,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,212919,Christopher Balkenhoff,G,1,90,0,0,0,0,0,0,0,0,0,2,6,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,3114707,Keanu Diskau,CD,1,90,0,0,0,0,0,0,0,0,0,0,6,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,3114704,Philipp Ratz,CD-L,1,90,0,0,0,0,0,1,0,0,0,0,6,0
@@ -701,7 +701,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,365117,Julius Woitaschek,CM-R,1,87,0,0,0,0,1,0,0,0,0,0,6,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,413841,Melih Sayin,LM,1,60,0,0,0,0,0,0,0,0,0,0,6,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,3114813,Elias Kourouma,RM,1,45,0,0,0,0,0,0,0,0,0,0,5,0
-1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,363018,Henrik Koch,F,1,8,0,0,0,0,0,0,0,0,1,0,6,0
+1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,363018,Henrik Koch,F,1,87,0,0,0,0,0,0,0,0,1,0,6,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,386453,Lennart Koerdt,CF-L,1,45,0,0,0,0,0,0,0,0,0,0,5,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,3114816,Jonah-Frederik Wagner,CF-R,1,90,0,0,1,0,2,0,0,0,0,0,6,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Westfalia Rhynern,H,3114705,Finn Schubert,SUB,0,30,0,0,0,0,0,0,0,0,0,0,0,0
@@ -716,10 +716,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,303921,Jonas Sterner,RB,1,79,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,216080,Nicolai Rapp,CM,1,79,0,0,2,1,0,0,0,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,336760,Robert Wagner,LM,1,90,1,0,2,1,0,0,0,0,0,0,0,0
-1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,238522,Niklas Hauptmann,RM,1,17,1,1,3,1,0,2,0,0,0,0,0,0
+1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,238522,Niklas Hauptmann,RM,1,65,1,1,3,1,0,2,0,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,188414,Vincent Vermeij,F,1,90,1,0,3,1,1,0,0,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,323830,Ben Bobzien,LF,1,90,1,2,3,1,0,2,0,0,0,0,0,0
-1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,406449,Kaan Inanoglu,RF,1,39,1,1,3,2,0,2,0,0,0,0,0,0
+1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,406449,Kaan Inanoglu,RF,1,65,1,1,3,2,0,2,0,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,212480,Lukas Boeder,SUB,0,11,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,250896,Ahmet Muhamedbegovic,SUB,0,25,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-23,Westfalia Rhynern,Dynamo Dresden,Dynamo Dresden,A,324612,Jakob Lemmer,SUB,0,25,0,0,0,0,0,0,0,0,0,0,0,0
@@ -732,7 +732,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,322848,Jannis Farr,RB,1,90,0,0,0,0,1,0,0,0,0,0,4,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,341832,Fabio Maiolo,CM,1,90,0,0,0,0,4,3,1,0,0,0,4,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,3098288,Omar Rahimić,LM,1,66,0,0,3,2,0,4,0,0,0,0,3,0
-1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,3108131,Moritz Kretzer,RM,1,43,1,0,1,1,0,0,0,0,0,0,4,0
+1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,3108131,Moritz Kretzer,RM,1,72,1,0,1,1,0,0,0,0,0,0,4,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,3106847,Kilian Skolik,F,1,45,0,0,1,0,3,1,0,0,0,0,2,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,388925,Jonathan Stöver,LF,1,73,0,0,0,0,1,1,0,0,0,0,4,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,1. FC Phönix Lübeck,H,388920,Anton Ihde,RF,1,66,0,0,3,2,1,0,0,0,0,0,3,0
@@ -747,10 +747,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,366370,Jano Ter Horst,CD-R,1,90,1,0,1,1,2,1,0,0,0,0,2,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,338837,Santiago Castaneda,CM-L,1,90,1,0,2,1,0,2,0,0,0,0,2,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,345394,Laurin Ulrich,CM-R,1,90,0,1,2,0,1,3,0,0,0,0,2,0
-1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,251639,Raphael Obermair,LM,1,36,0,0,3,1,1,0,1,0,0,0,1,0
+1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,251639,Raphael Obermair,LM,1,45,0,0,3,1,1,0,1,0,0,0,1,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,364593,Laurin Curda,RM,1,90,0,0,3,0,0,4,0,0,0,0,2,0
-1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,332543,Stefano Marino,F,1,61,1,0,3,2,1,0,0,0,0,0,1,0
-1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,323936,Gabriel Vidovic,CF-L,1,71,1,0,2,1,2,2,0,0,0,0,1,0
+1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,332543,Stefano Marino,F,1,72,1,0,3,2,1,0,0,0,0,0,1,0
+1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,323936,Gabriel Vidovic,CF-L,1,73,1,0,2,1,2,2,0,0,0,0,1,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,416412,Albert Millgramm,CF-R,1,45,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,231764,Steffen Tigges,SUB,0,18,0,0,3,0,1,0,0,0,0,0,1,0
 1,2026-08-23,1. FC Phönix Lübeck,SC Paderborn 07,SC Paderborn 07,A,386466,Deniz Zeitler,SUB,0,17,0,0,1,1,0,0,0,0,0,0,1,0
@@ -776,12 +776,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,338852,Mio Backhaus,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,219316,Philipp Lienhart,CD-L,1,90,0,0,1,0,0,1,0,0,0,0,1,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,170209,Matthias Ginter,CD-R,1,90,0,0,3,1,1,3,0,0,0,0,1,0
-1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,367558,Jordy Makengo,LB,1,80,1,0,1,1,0,1,0,0,0,0,1,0
+1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,367558,Jordy Makengo,LB,1,81,1,0,1,1,0,1,0,0,0,0,1,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,171701,Lukas Kübler,RB,1,90,1,0,1,1,0,1,0,0,0,0,1,0
-1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,303031,Yuito Suzuki,AM,1,23,0,0,1,1,1,0,1,0,0,0,0,0
+1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,303031,Yuito Suzuki,AM,1,69,0,0,1,1,1,0,1,0,0,0,0,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,214203,Maximilian Eggestein,LM,1,90,0,0,1,0,1,0,0,0,0,0,1,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,291203,Patrick Osterhage,RM,1,90,0,1,3,1,0,4,0,0,0,0,1,0
-1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,238525,Lucas Höler,F,1,18,1,0,2,2,0,0,0,0,0,0,1,0
+1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,238525,Lucas Höler,F,1,87,1,0,2,2,0,0,0,0,0,0,1,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,179571,Vincenzo Grifo,AM-L,1,69,0,0,2,1,0,0,0,0,0,0,0,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,231190,Niklas Beste,AM-R,1,81,0,0,0,0,0,2,0,0,0,0,1,0
 1,2026-08-23,Fortuna Düsseldorf,SC Freiburg,SC Freiburg,A,310883,Igor Matanovic,SUB,0,21,2,1,2,2,1,2,0,0,0,0,1,0
@@ -794,10 +794,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,408357,Ben Hüning,CD-R,1,90,0,0,0,0,2,1,0,0,0,0,0,0
 1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,355864,Franci Bouebari,LB,1,90,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,359689,Jannik Hofmann,RB,1,90,0,1,1,0,1,5,0,0,0,0,0,0
-1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,341845,Semir Telalovic,AM,1,53,1,0,3,2,3,1,1,0,0,0,0,0
-1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,386432,Tony Menzel,LM,1,44,0,0,0,0,2,1,1,0,0,0,0,0
+1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,341845,Semir Telalovic,AM,1,80,1,0,3,2,3,1,1,0,0,0,0,0
+1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,386432,Tony Menzel,LM,1,89,0,0,0,0,2,1,1,0,0,0,0,0
 1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,330205,Janne Sietan,RM,1,90,0,0,1,0,0,2,0,0,0,0,0,0
-1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,343598,Marek Janssen,F,1,36,1,0,4,2,2,4,0,0,0,0,0,0
+1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,343598,Marek Janssen,F,1,73,1,0,4,2,2,4,0,0,0,0,0,0
 1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,397565,Noah Pesch,AM-L,1,73,0,0,3,0,2,1,0,0,0,0,0,0
 1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,312337,Marvin Obuz,AM-R,1,81,0,1,1,0,0,0,0,0,0,0,0,0
 1,2026-08-23,Rot-Weiss Essen,St. Pauli,Rot-Weiss Essen,H,221663,Ruben Reisig,SUB,0,17,0,0,1,0,1,0,0,0,0,0,0,0
@@ -843,10 +843,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,284835,Nicolás Capaldo,CD-R,1,75,0,0,0,0,2,0,0,0,0,0,0,0
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,321226,Nicolai Remberg,CM-L,1,90,0,1,0,0,1,1,0,0,0,0,0,0
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,268239,Albert Sambi Lokonga,CM-R,1,60,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,410645,Louis Lemke,LM,1,50,1,1,1,1,2,1,0,0,0,0,0,0
+1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,410645,Louis Lemke,LM,1,75,1,1,1,1,2,1,0,0,0,0,0,0
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,238542,Bakery Jatta,RM,1,90,0,0,1,0,1,1,0,0,0,0,0,0
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,232662,Patson Daka,F,1,90,0,1,1,0,1,2,0,0,0,0,0,0
-1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,297750,Albert Grønbaek,CF-L,1,40,2,0,3,2,1,1,1,0,0,0,0,0
+1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,297750,Albert Grønbaek,CF-L,1,60,2,0,3,2,1,1,1,0,0,0,0,0
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,332878,Martin Adeline,CF-R,1,88,0,0,1,1,1,0,0,0,0,0,0,0
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,182245,Yussuf Poulsen,SUB,0,15,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-24,SC Verl 1924,Hamburg SV,Hamburg SV,A,376056,Otto Stange,SUB,0,30,0,0,2,2,0,1,0,0,0,0,0,0
@@ -858,11 +858,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,3098380,David Kébé,CD-R,1,90,0,0,1,0,0,0,0,0,0,0,3,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,276614,Lennart Czyborra,LB,1,90,0,1,2,1,0,0,0,0,0,0,2,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,291210,Ugur Tezel,RB,1,90,0,0,0,0,0,0,0,0,0,0,3,0
-1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,205811,Tim Rieder,CM,1,61,0,0,0,0,2,0,1,0,0,0,2,0
+1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,205811,Tim Rieder,CM,1,90,0,0,0,0,2,0,1,0,0,0,2,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,257284,Sydney Mohamed Sylla,LM,1,90,0,0,0,0,1,0,0,0,0,0,3,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,3098388,Jonas Hartl,RM,1,77,0,0,0,0,1,1,0,0,0,0,1,0
-1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,238612,Jonas Nietfeld,F,1,6,1,0,2,2,2,0,0,0,0,0,1,0
-1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,357223,Jonas Saliger,LF,1,71,1,0,2,1,1,0,0,0,0,0,2,0
+1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,238612,Jonas Nietfeld,F,1,57,1,0,2,2,2,0,0,0,0,0,1,0
+1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,357223,Jonas Saliger,LF,1,88,1,0,2,1,1,0,0,0,0,0,2,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,335337,Emeka Oduah,RF,1,90,0,0,0,0,3,5,1,0,0,0,3,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,313326,Nikos Zografakis,SUB,0,33,0,0,0,0,0,0,0,0,0,0,2,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VSG Altglienicke,H,208016,Philip Türpitz,SUB,0,1,0,0,0,0,0,0,0,0,0,0,1,0
@@ -876,7 +876,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,321247,Kilian Fischer,RB,1,90,0,0,1,0,2,1,1,0,0,0,3,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,346928,Muhammed Damar,AM,1,90,0,0,10,5,0,2,0,0,0,0,3,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,220120,Mattias Svanberg,LM,1,45,0,0,1,1,1,1,0,0,0,0,1,0
-1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,257039,Vinicius Souza,RM,1,40,0,0,0,0,1,0,1,0,0,0,1,0
+1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,257039,Vinicius Souza,RM,1,45,0,0,0,0,1,0,1,0,0,0,1,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,362959,Kento Shiogai,F,1,90,0,0,4,1,1,0,0,0,0,0,3,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,230950,Fabian Reese,AM-L,1,90,0,0,5,3,0,0,0,0,0,0,3,0
 1,2026-08-24,VSG Altglienicke,VfL Wolfsburg,VfL Wolfsburg,A,301370,Alexander Bernhardsson,AM-R,1,68,0,1,3,2,0,2,0,0,0,0,1,0
@@ -909,7 +909,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,275797,Marius Bulter,AM,1,90,0,0,2,0,0,2,0,0,0,0,1,0
 1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,286815,Ísak Jóhannesson,LM,1,90,2,0,2,2,0,0,0,0,0,0,1,0
 1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,283683,Tom Krauss,RM,1,90,0,0,0,0,0,3,0,0,0,0,1,0
-1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,255355,Ragnar Ache,F,1,58,0,1,2,2,1,1,1,0,0,0,1,0
+1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,255355,Ragnar Ache,F,1,75,0,1,2,2,1,1,1,0,0,0,1,0
 1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,380795,Said El Mala,AM-L,1,89,0,0,5,2,2,2,0,0,0,0,1,0
 1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,300444,Jan Thielmann,AM-R,1,75,0,0,2,0,0,1,0,0,0,0,1,0
 1,2026-08-24,Würzburger Kickers,FC Cologne,FC Cologne,A,231173,Linton Maina,SUB,0,15,0,1,0,0,0,0,0,0,0,0,0,0
@@ -920,14 +920,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,364795,Luca Bendel,G,1,90,0,0,0,0,0,0,0,0,0,6,5,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,409266,Vin Kastull,CD-L,1,90,1,0,1,1,2,0,0,0,0,0,5,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,255793,Burim Halili,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,5,0
-1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,214468,Niklas Landgraf,LB,1,54,0,0,0,0,1,0,1,0,0,0,2,0
+1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,214468,Niklas Landgraf,LB,1,85,0,0,0,0,1,0,1,0,0,0,2,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,275819,Marius Hauptmann,RB,1,90,0,0,0,0,2,1,0,0,0,0,5,0
-1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,3098252,Lennard Becker,CM-L,1,48,0,0,0,0,1,1,1,0,0,0,1,0
+1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,3098252,Lennard Becker,CM-L,1,76,0,0,0,0,1,1,1,0,0,0,1,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,273259,Niclas Stierlin,CM-R,1,90,1,0,3,2,2,0,0,0,0,0,5,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,389201,Julien Damelang,LM,1,90,0,0,1,0,0,2,0,0,0,0,5,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,276677,Fabrice Hartmann,RM,1,63,0,0,1,0,0,1,0,0,0,0,1,0
-1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,255653,Stanley Ratifo,CF-L,1,75,0,0,1,0,1,0,1,0,0,0,2,0
-1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,181176,Soufian Benyamina,CF-R,1,71,0,0,1,1,0,0,1,0,0,0,1,0
+1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,255653,Stanley Ratifo,CF-L,1,85,0,0,1,0,1,0,1,0,0,0,2,0
+1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,181176,Soufian Benyamina,CF-R,1,76,0,0,1,1,0,0,1,0,0,0,1,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,409270,Bocar Baró,SUB,0,14,0,0,1,0,0,1,0,0,0,0,4,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,409267,Emilio Stobbe,SUB,0,5,0,0,0,0,0,0,0,0,0,0,3,0
 1,2026-08-24,Hallescher FC,Schalke 04,Hallescher FC,H,388899,Pascal Schmedemann,SUB,0,27,0,0,0,0,0,2,0,0,0,0,4,0
@@ -943,7 +943,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,290166,Adil Aouchiche,LM,1,90,0,0,6,1,0,1,0,0,0,0,2,0
 1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,287645,Junior Dina Ebimbe,RM,1,45,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,40791,Moussa Sylla,CF-L,1,90,1,1,5,5,0,2,0,0,0,0,2,0
-1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,262862,Dejan Ljubicic,CF-R,1,62,1,0,4,2,0,1,0,0,0,0,1,0
+1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,262862,Dejan Ljubicic,CF-R,1,85,1,0,4,2,0,1,0,0,0,0,1,0
 1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,102337,Edin Dzeko,SUB,0,26,2,1,4,3,0,0,0,0,0,0,1,0
 1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,297565,Satoshi Tanaka,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-24,Hallescher FC,Schalke 04,Schalke 04,A,198087,Robin Gosens,SUB,0,26,0,0,0,0,2,0,0,0,0,0,1,0
@@ -968,14 +968,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,178380,Alexander Meyer,G,1,90,0,0,0,0,0,0,0,0,0,1,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,220714,Waldemar Anton,CD-L,1,67,0,0,2,0,1,0,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,387437,Filippo Mané,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,310709,Daniel Svensson,LB,1,36,1,0,1,1,1,2,0,0,0,0,0,0
+1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,310709,Daniel Svensson,LB,1,58,1,0,1,1,1,2,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,222991,Julian Ryerson,RB,1,45,0,2,0,0,0,0,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,281122,Felix Nmecha,CM,1,45,0,0,2,1,1,0,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,240912,Joey Veerman,LM,1,90,0,1,2,0,0,0,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,173907,Marcel Sabitzer,RM,1,90,0,1,3,0,0,0,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,291629,Fábio Silva,F,1,90,1,0,7,2,1,1,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,403781,Mathis Albert,LF,1,90,0,0,6,3,1,2,0,0,0,0,0,0
-1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,403833,Samuele Inácio,RF,1,41,2,0,6,2,1,2,0,0,0,0,0,0
+1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,403833,Samuele Inácio,RF,1,77,2,0,6,2,1,2,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,357801,Konstantinos Karetsas,SUB,0,13,0,0,3,2,0,0,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,294317,Carney Chukwuemeka,SUB,0,45,0,0,2,1,0,2,0,0,0,0,0,0
 1,2026-09-01,HEBC Hamburg,Borussia Dortmund,Borussia Dortmund,A,399455,Kauã Prates,SUB,0,32,0,0,0,0,0,1,0,0,0,0,0,0
@@ -989,7 +989,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,266232,Fridolin Wagner,CM-R,1,89,0,0,0,0,0,3,0,0,0,0,4,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,388179,Ismail Badjie,LM,1,62,0,0,1,0,1,0,0,0,0,0,2,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,241263,Patrick Kammerbauer,RM,1,90,0,0,0,0,0,0,0,0,0,0,4,0
-1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,313981,Robin Meißner,F,1,5,1,0,2,2,0,0,0,0,0,0,3,0
+1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,313981,Robin Meißner,F,1,74,1,0,2,2,0,0,0,0,0,0,3,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,277999,Adrian Beck,CF-L,1,90,0,0,1,0,1,1,0,0,0,0,4,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,323046,Leonhard Munst,CF-R,1,74,0,0,0,0,2,1,0,0,0,0,3,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,VfL Osnabruck,H,321205,Konrad Faber,SUB,0,28,0,0,0,0,0,0,0,0,0,0,2,0
@@ -1003,11 +1003,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,120829,Nathaniel Brown,LB,1,62,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,276329,Josip Stanisic,RB,1,90,0,0,1,0,0,0,0,0,0,0,1,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,304572,Ismael Saibari,AM,1,62,0,0,2,1,2,0,0,0,0,0,1,0
-1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,324660,Tom Bischof,LM,1,24,1,0,1,1,2,0,0,0,0,0,1,0
+1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,324660,Tom Bischof,LM,1,80,1,0,1,1,2,0,0,0,0,0,1,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,190161,Joshua Kimmich,RM,1,90,0,0,2,0,0,0,0,0,0,0,1,0
-1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,142200,Harry Kane,F,1,18,2,0,6,2,0,0,0,0,0,0,1,0
+1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,142200,Harry Kane,F,1,87,2,0,6,2,0,0,0,0,0,0,1,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,257390,Luis Díaz,AM-L,1,90,0,0,3,1,0,1,0,0,0,0,1,0
-1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,286831,Michael Olise,AM-R,1,73,1,0,5,3,2,3,0,0,0,0,1,0
+1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,286831,Michael Olise,AM-R,1,87,1,0,5,3,2,3,0,0,0,0,1,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,402841,Lennart Karl,SUB,0,28,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,169189,Konrad Laimer,SUB,0,3,0,0,1,1,0,0,0,0,0,0,0,0
 1,2026-09-02,VfL Osnabruck,Bayern Munich,Bayern Munich,A,409016,Bara Sapoko Ndiaye,SUB,0,3,0,0,1,0,0,0,0,0,0,0,0,0
@@ -1021,7 +1021,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,268239,Albert Sambi Lokonga,CM-R,1,73,0,0,0,0,0,1,0,0,0,0,2,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,313361,David Møller Wolfe,LM,1,90,0,0,0,0,1,3,0,0,0,0,3,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,325024,Zakaria El Ouahdi,RM,1,90,0,0,2,1,1,2,0,0,0,0,3,0
-1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,289769,Terem Moffi,F,1,79,1,0,2,1,1,0,0,0,0,0,3,0
+1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,289769,Terem Moffi,F,1,82,1,0,2,1,1,0,0,0,0,0,3,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,297750,Albert Grønbaek,CF-L,1,73,0,0,2,1,1,1,0,0,0,0,2,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,332878,Martin Adeline,CF-R,1,90,0,0,2,0,2,1,0,0,0,0,3,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Hamburg SV,H,232662,Patson Daka,SUB,0,16,0,0,3,2,0,2,0,0,0,0,1,0
@@ -1033,13 +1033,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,208285,Robin Koch,CD-L,1,90,1,0,1,1,2,1,0,0,0,0,1,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,406374,Jeremiaha Maluze,CD-R,1,90,0,0,1,0,3,0,1,0,0,0,1,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,372788,Elias Baum,LB,1,90,0,0,2,0,1,2,0,0,0,0,1,0
-1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,305556,Nnamdi Collins,RB,1,17,0,0,0,0,4,0,1,0,0,0,0,0
-1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,143020,Mario Götze,CM-L,1,33,0,1,0,0,2,0,1,0,0,0,0,0
+1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,305556,Nnamdi Collins,RB,1,50,0,0,0,0,4,0,1,0,0,0,0,0
+1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,143020,Mario Götze,CM-L,1,72,0,1,0,0,2,0,1,0,0,0,0,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,320882,Raphael Onyedika,CM-R,1,90,0,0,0,0,1,0,1,0,0,0,1,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,337306,Farès Chaïbi,LM,1,90,0,1,1,1,0,0,0,0,0,0,1,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,219627,Ritsu Doan,RM,1,90,0,0,2,0,0,2,0,0,0,0,1,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,355369,Can Uzun,CF-L,1,90,0,0,2,1,1,3,0,0,0,0,1,0
-1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,274887,Jonathan Burkardt,CF-R,1,71,1,1,2,1,0,0,0,0,0,0,0,0
+1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,274887,Jonathan Burkardt,CF-R,1,72,1,1,2,1,0,0,0,0,0,0,0,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,371596,Keita Kosugi,SUB,0,40,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,399423,Love Arrhov,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-27,Hamburg SV,Eintracht Frankfurt,Eintracht Frankfurt,A,359793,Younes Ebnoutalib,SUB,0,18,1,0,1,1,0,0,0,0,0,0,1,0
@@ -1052,8 +1052,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,397565,Noah Pesch,AM,1,80,0,0,2,0,2,0,0,0,0,0,1,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,330205,Janne Sietan,LM,1,90,0,0,0,0,1,2,0,0,0,0,2,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,221663,Ruben Reisig,RM,1,90,0,0,1,0,1,2,0,0,0,0,2,0
-1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,277626,Lucas Brumme,F,1,9,1,0,2,1,2,2,0,0,0,0,0,0
-1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,304801,Dickson Abiama,AM-L,1,23,0,0,0,0,1,1,1,0,0,0,1,0
+1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,277626,Lucas Brumme,F,1,65,1,0,2,1,2,2,0,0,0,0,0,0
+1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,304801,Dickson Abiama,AM-L,1,80,0,0,0,0,1,1,1,0,0,0,1,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,359689,Jannik Hofmann,AM-R,1,90,0,0,0,0,3,1,0,0,0,0,2,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,304766,Nick Batzner,SUB,0,16,0,0,0,0,1,0,1,0,0,0,2,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,Rot-Weiss Essen,H,324322,Luca Bazzoli,SUB,0,10,0,0,1,0,0,0,0,0,0,0,1,0
@@ -1066,7 +1066,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,258963,Ridle Baku,RB,1,62,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,372232,Andrija Maksimovic,AM,1,45,0,0,1,0,0,0,0,0,0,0,1,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,330233,Ezechiel Banzuzi,LM,1,62,0,0,0,0,1,1,0,0,0,0,1,0
-1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,305956,Nicolas Seiwald,RM,1,90,0,0,0,0,4,0,0,1,0,0,1,0
+1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,305956,Nicolas Seiwald,RM,1,44,0,0,0,0,4,0,0,1,0,0,1,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,324766,Rômulo,F,1,87,0,0,1,0,2,1,0,0,0,0,1,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,366911,Tidiam Gomis,AM-L,1,90,0,0,3,0,1,3,0,0,0,0,1,0
 1,2026-10-27,Rot-Weiss Essen,RB Leipzig,RB Leipzig,A,307364,Rocco Reitz,AM-R,1,45,0,0,0,0,0,1,0,0,0,0,1,0
@@ -1085,7 +1085,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,346131,Loris Maier,LM,1,85,0,0,0,0,0,2,0,0,0,0,4,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,332889,Tim Rossmann,RM,1,90,0,0,2,1,0,1,0,0,0,0,4,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,260145,Fabian Eisele,CF-L,1,68,0,0,0,0,2,0,0,0,0,0,2,0
-4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,409109,Niklas Pollex,CF-R,1,64,0,1,1,0,1,1,1,0,0,0,4,0
+4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,409109,Niklas Pollex,CF-R,1,80,0,1,1,0,1,1,1,0,0,0,4,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,313326,Nikos Zografakis,SUB,0,10,0,0,1,0,0,0,0,0,0,0,0,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,409102,Christian Mistl,SUB,0,22,0,0,0,0,0,0,0,0,0,0,2,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,SG Sonnenhof Großaspch,H,188392,Leon Maier,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1099,7 +1099,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,282885,Han-Noah Massengo,CM-R,1,90,0,0,1,0,1,3,0,0,0,0,2,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,399214,Hennes Behrens,LM,1,90,0,3,2,0,2,1,0,0,0,0,2,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,302793,Seol Young-Woo,RM,1,65,0,0,0,0,1,0,0,0,0,0,2,0
-4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,332689,Rodrigo Ribeiro,F,1,13,2,0,4,2,1,0,0,0,0,0,2,0
+4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,332689,Rodrigo Ribeiro,F,1,74,2,0,4,2,1,0,0,0,0,0,2,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,359207,Mert Kömür,CF-L,1,65,0,0,1,1,0,0,0,0,0,0,2,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,306928,Robin Fellhauer,CF-R,1,90,0,1,4,2,2,1,0,0,0,0,2,0
 4,2026-10-27,SG Sonnenhof Großaspch,FC Augsburg,FC Augsburg,A,140624,Jeffrey Gouweleeuw,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1115,7 +1115,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,261355,Berkan Taz,AM,1,63,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,397746,Tom Meyer,LM,1,90,0,0,0,0,2,1,1,0,0,0,0,0
 1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,346374,Mats Pannewig,RM,1,90,0,0,3,0,0,0,0,0,0,0,0,0
-1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,305588,Christian Rasmussen,F,1,46,1,0,2,2,0,0,0,0,0,0,0,0
+1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,305588,Christian Rasmussen,F,1,63,1,0,2,2,0,0,0,0,0,0,0,0
 1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,218779,Gerrit Holtmann,AM-L,1,71,0,1,1,0,1,1,0,0,0,0,0,0
 1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,312807,Jarne Steuckers,AM-R,1,81,0,1,0,0,1,0,0,0,0,0,0,0
 1,2026-10-27,VfL Bochum,Mainz,VfL Bochum,H,195105,Koji Miyoshi,SUB,0,27,0,0,0,0,1,1,0,0,0,0,0,0
@@ -1144,11 +1144,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,286828,Nico Schlotterbeck,CD-L,1,90,0,0,1,0,0,1,0,0,0,0,2,0
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,371500,Kouakou Gadou,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,2,0
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,281122,Felix Nmecha,CM-L,1,90,0,0,2,1,1,1,0,0,0,0,2,0
-1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,240912,Joey Veerman,CM-R,1,49,0,0,1,0,1,0,1,0,0,0,2,0
+1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,240912,Joey Veerman,CM-R,1,71,0,0,1,0,1,0,1,0,0,0,2,0
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,290639,Maximilian Beier,LM,1,90,0,0,1,0,0,1,0,0,0,0,2,0
-1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,222991,Julian Ryerson,RM,1,64,0,1,0,0,1,1,1,0,0,0,2,0
-1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,186381,Serhou Guirassy,F,1,6,1,0,2,1,2,2,0,0,0,0,2,0
-1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,294317,Carney Chukwuemeka,CF-L,1,17,1,0,1,1,2,0,0,0,0,0,2,0
+1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,222991,Julian Ryerson,RM,1,71,0,1,0,0,1,1,1,0,0,0,2,0
+1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,186381,Serhou Guirassy,F,1,84,1,0,2,1,2,2,0,0,0,0,2,0
+1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,294317,Carney Chukwuemeka,CF-L,1,71,1,0,1,1,2,0,0,0,0,0,2,0
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,324820,Jobe Bellingham,CF-R,1,90,0,1,1,0,2,0,0,0,0,0,2,0
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,310709,Daniel Svensson,SUB,0,19,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Borussia Dortmund,H,349733,Ethan Nwaneri,SUB,0,19,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1170,7 +1170,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Werder Bremen,A,159139,Mitchell Weiser,SUB,0,31,0,0,1,0,0,0,0,0,0,0,1,0
 1,2026-10-27,Borussia Dortmund,Werder Bremen,Werder Bremen,A,270389,Senne Lynen,SUB,0,31,0,0,0,0,1,1,0,0,0,0,1,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,149297,Daniel Batz,G,1,90,0,0,0,0,0,0,0,0,0,4,0,0
-1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,275805,Philipp Sander,CD,1,90,0,0,0,0,1,0,0,1,0,0,0,0
+1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,275805,Philipp Sander,CD,1,39,0,0,0,0,1,0,0,1,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,323061,Fabio Chiarodia,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,272135,Joe Scally,CD-R,1,90,0,1,0,0,0,1,0,0,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,341707,Zento Uno,CM-L,1,72,0,0,0,0,0,1,0,0,0,0,0,0
@@ -1178,7 +1178,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,345873,David Herold,LM,1,90,0,0,0,0,0,1,0,0,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,276082,Yukhym Konoplia,RM,1,90,0,0,0,0,4,1,0,0,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,271352,Shuto Machino,F,1,77,0,0,0,0,1,0,0,0,0,0,0,0
-1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,258876,Robin Hack,CF-L,1,7,1,1,2,1,0,2,0,0,0,0,0,0
+1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,258876,Robin Hack,CF-L,1,86,1,1,2,1,0,2,0,0,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,330239,Hugo Bolin,CF-R,1,45,0,0,0,0,1,1,0,0,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,238033,Kou Itakura,SUB,0,13,0,0,1,1,0,1,0,0,0,0,0,0
 1,2026-10-27,Borussia Mönchengladbach,Karlsruher SC,Borussia Mönchengladbach,H,408539,Wael Mohya,SUB,0,4,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1211,10 +1211,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,306378,Joel Schmied,CD-R,1,90,0,0,1,0,1,1,0,0,0,0,0,0
 1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,403528,Paul Okon-Engstler,SW,1,90,0,0,0,0,0,3,0,0,0,0,0,0
 1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,365332,Mikey Moore,CM-L,1,72,0,0,0,0,1,1,0,0,0,0,0,0
-1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,231173,Linton Maina,CM-R,1,51,1,1,2,2,2,3,0,0,0,0,0,0
+1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,231173,Linton Maina,CM-R,1,71,1,1,2,2,2,3,0,0,0,0,0,0
 1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,228319,Borna Sosa,LM,1,81,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,236136,Alessio Castro-Montes,RM,1,63,0,0,1,0,0,1,0,0,0,0,0,0
-1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,380795,Said El Mala,CF-L,1,32,2,1,4,2,1,0,0,0,0,0,0,0
+1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,380795,Said El Mala,CF-L,1,81,2,1,4,2,1,0,0,0,0,0,0,0
 1,2026-10-27,FC Cologne,1. FC Union Berlin,FC Cologne,H,275797,Marius Bulter,CF-R,1,90,0,2,2,1,1,1,0,0,0,0,0,0
 1,2026-10-27,FC Cologne,1. FC Union Berlin,1. FC Union Berlin,A,238706,Matheo Raab,G,1,90,0,0,0,0,0,0,0,0,0,3,5,0
 1,2026-10-27,FC Cologne,1. FC Union Berlin,1. FC Union Berlin,A,330455,Leopold Querfeld,CD-L,1,90,0,0,2,0,2,0,1,0,0,0,5,0
@@ -1262,7 +1262,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-27,SV Elversberg,SV Darmstadt 98,SV Darmstadt 98,A,322568,Florian Kleinhansl,LM,1,90,0,0,0,0,1,1,0,0,0,0,0,0
 1,2026-10-27,SV Elversberg,SV Darmstadt 98,SV Darmstadt 98,A,310464,Christopher Lannert,RM,1,72,0,0,0,0,0,3,0,0,0,0,0,0
 1,2026-10-27,SV Elversberg,SV Darmstadt 98,SV Darmstadt 98,A,316495,Lee Ho-Jae,CF-L,1,88,0,0,1,0,0,1,0,0,0,0,0,0
-1,2026-10-27,SV Elversberg,SV Darmstadt 98,SV Darmstadt 98,A,338861,Milan Smit,CF-R,1,53,1,0,2,1,1,1,1,0,0,0,0,0
+1,2026-10-27,SV Elversberg,SV Darmstadt 98,SV Darmstadt 98,A,338861,Milan Smit,CF-R,1,72,1,0,2,1,1,1,1,0,0,0,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,231180,Lennart Grill,G,1,90,0,0,0,0,0,0,0,0,0,4,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,414492,Friedrich Müller,CD-L,1,82,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,216080,Nicolai Rapp,CD-R,1,90,0,0,0,0,0,0,1,0,0,0,0,0
@@ -1273,7 +1273,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,336760,Robert Wagner,RM,1,90,0,0,1,0,4,0,0,0,0,0,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,188414,Vincent Vermeij,F,1,75,0,0,1,0,2,1,0,0,0,0,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,323830,Ben Bobzien,AM-L,1,90,0,0,2,0,2,4,0,0,0,0,0,0
-1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,398005,Patrice Covic,AM-R,1,53,1,0,2,1,2,0,1,0,0,0,0,0
+1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,398005,Patrice Covic,AM-R,1,68,1,0,2,1,2,0,1,0,0,0,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,287716,Christoph Daferner,SUB,0,15,1,0,1,1,0,1,0,0,0,0,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,268786,Alexander Rossipal,SUB,0,23,0,1,2,0,0,0,0,0,0,0,0,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Dynamo Dresden,H,324612,Jakob Lemmer,SUB,0,22,0,0,1,0,0,1,0,0,0,0,0,0
@@ -1289,7 +1289,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,290166,Adil Aouchiche,CM-L,1,90,0,0,1,1,0,3,1,0,0,0,2,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,414334,Luca Vozar,CM-R,1,61,0,0,0,0,1,1,0,0,0,0,1,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,102337,Edin Dzeko,CF-L,1,90,0,0,3,1,1,1,1,0,0,0,2,0
-1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,237224,Hwang Hee-Chan,CF-R,1,44,0,0,2,2,0,1,1,0,0,0,1,0
+1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,237224,Hwang Hee-Chan,CF-R,1,77,0,0,2,2,0,1,1,0,0,0,1,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,305957,Junior Adamu,SUB,0,13,0,0,0,0,1,0,0,0,0,0,1,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,169481,Timo Becker,SUB,0,20,0,0,1,0,0,0,0,0,0,0,1,0
 1,2026-10-28,Dynamo Dresden,Schalke 04,Schalke 04,A,262862,Dejan Ljubicic,SUB,0,20,0,0,0,0,0,0,0,0,0,0,1,0
@@ -1299,7 +1299,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,170209,Matthias Ginter,CD-R,1,90,0,0,2,0,0,2,0,0,0,0,2,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,174618,Christian Günter,LB,1,90,0,1,0,0,0,0,0,0,0,0,2,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,364596,Philipp Treu,RB,1,39,0,0,0,0,2,1,0,0,0,0,1,0
-1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,303031,Yuito Suzuki,AM,1,36,0,0,0,0,1,1,1,0,0,0,2,0
+1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,303031,Yuito Suzuki,AM,1,68,0,0,0,0,1,1,1,0,0,0,2,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,337079,Yannick Engelhardt,LM,1,90,0,0,1,0,3,1,0,0,0,0,2,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,214203,Maximilian Eggestein,RM,1,90,0,0,0,0,0,2,1,0,0,0,2,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,SC Freiburg,H,310883,Igor Matanovic,F,1,90,1,0,4,1,1,2,0,0,0,0,2,0
@@ -1316,8 +1316,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,331084,Saël Kumbedi,RB,1,90,0,0,0,0,0,0,1,0,0,0,3,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,257039,Vinicius Souza,CM-L,1,90,0,0,0,0,1,3,0,0,0,0,3,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,169037,Maximilian Arnold,CM-R,1,81,0,0,0,0,0,1,0,0,0,0,2,0
-1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,362959,Kento Shiogai,CF-L,1,8,2,0,2,2,3,1,1,0,0,0,1,0
-1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,301370,Alexander Bernhardsson,CF-R,1,57,0,0,0,0,2,0,1,0,0,0,1,0
+1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,362959,Kento Shiogai,CF-L,1,68,2,0,2,2,3,1,1,0,0,0,1,0
+1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,301370,Alexander Bernhardsson,CF-R,1,63,0,0,0,0,2,0,1,0,0,0,1,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,346928,Muhammed Damar,AM-L,1,90,0,1,2,0,1,1,0,0,0,0,3,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,259055,Elvis Rexhbecaj,AM-R,1,81,0,0,1,0,1,2,0,0,0,0,2,0
 1,2026-10-28,SC Freiburg,VfL Wolfsburg,VfL Wolfsburg,A,230950,Fabian Reese,SUB,0,27,0,0,0,0,0,0,0,0,0,0,2,0
@@ -1334,14 +1334,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,406466,Ruben Müller,RM,1,68,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,312389,Marvin Pieringer,F,1,68,0,0,2,0,3,3,0,0,0,0,0,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,386466,Deniz Zeitler,CF-L,1,58,0,0,6,4,1,0,0,0,0,0,0,0
-1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,364593,Laurin Curda,CF-R,1,90,0,0,0,0,2,0,0,1,0,0,0,0
+1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,364593,Laurin Curda,CF-R,1,37,0,0,0,0,2,0,0,1,0,0,0,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,332543,Stefano Marino,SUB,0,32,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,251639,Raphael Obermair,SUB,0,22,0,0,1,0,1,0,1,0,0,0,1,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,364892,Mattes Hansen,SUB,0,15,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,231764,Steffen Tigges,SUB,0,22,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,SC Paderborn 07,H,371806,Tjark Scheller,SUB,0,15,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,VfB Stuttgart,A,201123,Fabian Bredlow,G,1,90,0,0,0,0,0,0,0,0,0,5,0,0
-1,2026-10-28,SC Paderborn 07,VfB Stuttgart,VfB Stuttgart,A,258909,Jeff Chabot,CD-L,1,41,0,0,1,1,4,1,1,0,0,0,0,0
+1,2026-10-28,SC Paderborn 07,VfB Stuttgart,VfB Stuttgart,A,258909,Jeff Chabot,CD-L,1,62,0,0,1,1,4,1,1,0,0,0,0,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,VfB Stuttgart,A,289322,Ramon Hendriks,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,VfB Stuttgart,A,216225,Maximilian Mittelstädt,LB,1,90,0,0,2,0,0,0,0,0,0,0,0,0
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,VfB Stuttgart,A,308461,Lorenz Assignon,RB,1,62,0,0,1,0,0,0,0,0,0,0,0,0
@@ -1357,7 +1357,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,SC Paderborn 07,VfB Stuttgart,VfB Stuttgart,A,345905,Dzenan Pejcinovic,SUB,0,1,0,0,1,0,0,0,0,0,0,0,0,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,SSV Jeddeloh II,H,3098367,Moritz Ben Onken,G,1,90,0,0,0,0,0,1,0,0,0,2,2,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,SSV Jeddeloh II,H,190709,Gazi Siala,CD,1,90,0,0,0,0,0,0,0,0,0,0,2,0
-1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,SSV Jeddeloh II,H,324072,Fynn Luca Friedrichs,CD-L,1,68,0,0,1,0,1,0,1,0,0,0,2,0
+1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,SSV Jeddeloh II,H,324072,Fynn Luca Friedrichs,CD-L,1,82,0,0,1,0,1,0,1,0,0,0,2,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,SSV Jeddeloh II,H,278095,Niklas Von Aschwege,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,2,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,SSV Jeddeloh II,H,3098368,Keita Taguchi,CM-L,1,90,0,0,1,0,0,0,0,0,0,0,2,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,SSV Jeddeloh II,H,3098361,Robin Krolikowski,CM-R,1,90,0,0,0,0,0,2,0,0,0,0,2,0
@@ -1380,7 +1380,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,271855,Kevin Sessa,LM,1,71,0,0,0,0,1,1,0,0,0,0,0,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,199922,Paul Seguin,RM,1,90,0,0,4,0,0,2,0,0,0,0,0,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,238871,Sebastian Gronning,F,1,90,0,0,2,0,1,0,0,0,0,0,0,0
-1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,228321,Josip Brekalo,AM-L,1,57,1,0,2,1,1,0,0,0,0,0,0,0
+1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,228321,Josip Brekalo,AM-L,1,82,1,0,2,1,1,0,0,0,0,0,0,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,365357,Farid Alfa-Ruprecht,AM-R,1,62,0,1,4,0,0,0,0,0,0,0,0,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,388326,Selim Telib,SUB,0,19,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-28,SSV Jeddeloh II,Hertha Berlin,Hertha Berlin,A,359166,Pascal Klemens,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1397,7 +1397,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,180998,Robert Andrich,RM,1,45,0,0,2,0,0,0,0,0,0,0,2,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,263134,Nathan Tella,F,1,68,0,0,3,2,1,1,0,0,0,0,2,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,361258,Afonso Moreira,AM-L,1,45,0,0,1,0,1,0,0,0,0,0,2,0
-1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,174617,Jonas Hofmann,AM-R,1,78,1,0,5,1,0,1,0,0,0,0,2,0
+1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,174617,Jonas Hofmann,AM-R,1,87,1,0,5,1,0,1,0,0,0,0,2,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,287276,Victor Boniface,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,212330,Patrik Schick,SUB,0,45,1,0,3,3,1,1,0,0,0,0,0,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,Bayer Leverkusen,H,361212,Ibrahim Maza,SUB,0,45,0,0,1,0,0,0,0,0,0,0,0,0
@@ -1410,9 +1410,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,388020,Tim Janisch,RB,1,76,0,0,0,0,0,0,0,0,0,0,3,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,326623,Adam Markhiev,CM-L,1,90,0,0,1,1,1,2,0,0,0,0,5,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,371514,Javier Fernández,CM-R,1,87,0,0,1,0,0,0,0,0,0,0,4,0
-1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,235724,Sigurd Haugen,CF-L,1,30,1,0,1,1,1,0,0,0,0,0,2,0
+1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,235724,Sigurd Haugen,CF-L,1,60,1,0,1,1,1,0,0,0,0,0,2,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,303116,William Bøving,CF-R,1,90,0,2,0,0,2,4,0,0,0,0,5,0
-1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,365787,Rafael Lubach,AM-L,1,13,1,0,1,1,1,1,0,0,0,0,3,0
+1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,365787,Rafael Lubach,AM-L,1,76,1,0,1,1,1,1,0,0,0,0,3,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,303746,Julian Justvan,AM-R,1,90,0,0,1,0,0,2,0,0,0,0,5,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,243189,Giannis Masouras,SUB,0,14,0,0,0,0,1,0,1,0,0,0,2,0
 1,2026-10-28,Bayer Leverkusen,1. FC Nürnberg,1. FC Nürnberg,A,406475,Piet Scobel,SUB,0,30,0,0,0,0,0,0,0,0,0,0,3,0
@@ -1427,9 +1427,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,402841,Lennart Karl,AM,1,90,0,1,5,1,0,1,0,0,0,0,1,0
 1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,324660,Tom Bischof,LM,1,82,0,0,3,1,2,1,0,0,0,0,1,0
 1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,169189,Konrad Laimer,RM,1,68,0,0,0,0,1,0,0,0,0,0,1,0
-1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,304572,Ismael Saibari,F,1,21,1,1,4,1,1,1,0,0,0,0,1,0
+1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,304572,Ismael Saibari,F,1,75,1,1,4,1,1,1,0,0,0,0,1,0
 1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,178980,Serge Gnabry,AM-L,1,45,0,0,0,0,0,0,0,0,0,0,1,0
-1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,286831,Michael Olise,AM-R,1,10,2,1,3,2,0,1,0,0,0,0,1,0
+1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,286831,Michael Olise,AM-R,1,68,2,1,3,2,0,1,0,0,0,0,1,0
 1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,287225,Sacha Boey,SUB,0,22,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,236721,Alphonso Davies,SUB,0,45,1,1,2,1,0,1,0,0,0,0,0,0
 1,2026-10-28,Bayern Munich,1. FC Magdeburg,Bayern Munich,H,3104151,Tim Binder,SUB,0,15,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1455,8 +1455,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,260171,Boris Tomiak,CD,1,90,0,0,2,0,0,1,0,0,0,0,2,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,291983,Jean Hugonet,CD-L,1,90,0,0,2,0,0,0,1,0,0,0,2,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,259802,Virgil Ghita,CD-R,1,90,0,0,2,0,0,0,0,0,0,0,2,0
-1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,386470,Husseyn Chakroun,CM-L,1,49,0,0,2,1,1,1,1,0,0,0,1,0
-1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,323156,Franz Roggow,CM-R,1,36,0,0,2,0,2,0,1,0,0,0,1,0
+1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,386470,Husseyn Chakroun,CM-L,1,65,0,0,2,1,1,1,1,0,0,0,1,0
+1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,323156,Franz Roggow,CM-R,1,65,0,0,2,0,2,0,1,0,0,0,1,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,306927,Maurice Neubauer,LM,1,90,0,0,4,2,1,0,0,0,0,0,2,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,237432,Emir Sahiti,RM,1,81,0,0,1,0,0,1,0,0,0,0,1,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Hannover 96,H,278038,Benjamin Kallman,F,1,66,0,0,4,2,1,0,0,0,0,0,1,0
@@ -1471,11 +1471,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,290816,Maxwell Gyamfi,CD,1,90,0,0,1,1,1,2,0,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,346874,Alex Murphy,CD-L,1,90,0,0,0,0,0,1,0,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,271605,Simon Asta,CD-R,1,80,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,205810,Marlon Ritter,CM-L,1,15,0,0,0,0,2,0,1,0,0,0,0,0
+1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,205810,Marlon Ritter,CM-L,1,28,0,0,0,0,2,0,1,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,278011,Fabian Kunze,CM-R,1,90,0,1,0,0,1,2,1,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,386425,Mika Haas,LM,1,90,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,386471,Leon Robinson,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,370771,Milos Lukovic,F,1,14,1,0,1,1,0,0,0,0,0,0,0,0
+1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,370771,Milos Lukovic,F,1,64,1,0,1,1,0,0,0,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,372078,Ibrahim Kanate,CF-L,1,63,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,99607,Thierry Fidjeu-Tazemeta,CF-R,1,80,0,1,0,0,1,1,0,0,0,0,0,0
 1,2026-10-28,Hannover 96,Kaiserslautern,Kaiserslautern,A,275574,Naatan Skyttä,SUB,0,27,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1492,7 +1492,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,386357,Kasper Davidsen,CM-L,1,90,0,0,1,1,1,3,0,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,419914,Ikem Ugoh,CM-R,1,65,0,0,1,0,0,1,0,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,343805,Jonas Therkelsen,LM,1,90,0,0,0,0,2,1,0,0,0,0,1,0
-1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,304966,Adrian Kapralik,RM,1,23,1,0,2,1,2,1,1,0,0,0,1,0
+1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,304966,Adrian Kapralik,RM,1,90,1,0,2,1,2,1,1,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,321202,Phil Harres,F,1,90,0,0,7,3,2,3,0,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,325942,Faride Alidou,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,Holstein Kiel,H,318279,Guillermo Balzi,SUB,0,25,0,0,1,0,1,2,0,0,0,0,0,0
@@ -1504,7 +1504,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,322510,Robin Hranác,CD-R,1,90,0,0,2,0,1,3,0,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,218980,Bernardo,LB,1,90,0,0,1,0,1,1,0,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,277301,Valentin Gendrey,RB,1,33,0,0,0,0,0,1,0,0,0,0,1,0
-1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,292169,Adam Hlozek,AM,1,11,1,0,2,2,1,1,1,0,0,0,1,0
+1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,292169,Adam Hlozek,AM,1,64,1,0,2,2,1,1,1,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,274860,Wouter Burger,LM,1,45,0,0,0,0,2,1,1,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,362590,Leon Avdullahu,RM,1,90,0,0,0,0,1,1,1,0,0,0,1,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,303792,Tim Lemperle,F,1,45,0,0,0,0,1,1,0,0,0,0,1,0
@@ -1513,18 +1513,18 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,359744,Mats Rots,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,338854,Adam Daghim,SUB,0,45,0,0,2,0,0,1,0,0,0,0,0,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,331057,Fisnik Asllani,SUB,0,45,0,0,2,1,2,3,0,0,0,0,0,0
-1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,336355,Bambasé Conté,SUB,0,31,0,0,0,0,1,0,0,0,0,0,0,0
+1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,336355,Bambasé Conté,SUB,0,26,0,0,0,0,1,0,0,0,0,0,0,0
 1,2026-10-28,Holstein Kiel,TSG Hoffenheim,TSG Hoffenheim,A,191209,Vladimír Coufal,SUB,0,57,0,0,0,0,1,2,0,0,0,0,0,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,275807,Timon Weiner,G,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,379259,Noah Madsen,CD-L,1,90,0,0,0,0,2,0,1,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,365686,Hiroki Sekine,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,279290,John Tolkin,LB,1,88,0,0,0,0,1,0,0,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,344856,Lasse Rosenboom,RB,1,75,0,0,0,0,1,0,0,0,0,0,2,0
-1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,318279,Guillermo Balzi,CM-L,1,76,0,2,2,2,1,3,1,0,0,0,2,0
+1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,318279,Guillermo Balzi,CM-L,1,80,0,2,2,2,1,3,1,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,386357,Kasper Davidsen,CM-R,1,74,0,1,1,0,1,1,0,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,180819,Jonas Meffert,AM,1,90,0,0,0,0,0,2,0,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,343805,Jonas Therkelsen,LM,1,90,1,0,3,2,1,2,0,0,0,0,2,0
-1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,332656,Gyan De Regt,RM,1,7,3,0,3,3,0,0,1,0,0,0,2,0
+1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,332656,Gyan De Regt,RM,1,88,3,0,3,3,0,0,1,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,321202,Phil Harres,F,1,90,1,0,4,1,2,0,0,0,0,0,2,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,388786,Andu Kelati,SUB,0,2,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-12-01,Holstein Kiel,FC Cologne,Holstein Kiel,H,311534,David Zec,SUB,0,10,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1535,9 +1535,9 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,357337,Jahmai Simpson-Pusey,CD,1,90,0,0,0,0,0,1,0,0,0,0,5,0
 1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,228319,Borna Sosa,CD-L,1,90,0,1,1,0,1,0,0,0,0,0,5,0
 1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,306378,Joel Schmied,CD-R,1,90,0,0,0,0,1,1,0,0,0,0,5,0
-1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,283683,Tom Krauss,CM-L,1,56,0,0,0,0,1,1,1,0,0,0,4,0
+1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,283683,Tom Krauss,CM-L,1,74,0,0,0,0,1,1,1,0,0,0,4,0
 1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,403528,Paul Okon-Engstler,CM-R,1,66,0,0,2,0,1,0,0,0,0,0,3,0
-1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,231173,Linton Maina,AM,1,50,1,0,2,1,0,0,0,0,0,0,4,0
+1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,231173,Linton Maina,AM,1,74,1,0,2,1,0,0,0,0,0,0,4,0
 1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,365332,Mikey Moore,LM,1,90,0,0,1,0,1,1,0,0,0,0,5,0
 1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,302981,Sebastian Sebulonsen,RM,1,87,0,0,0,0,0,1,0,0,0,0,5,0
 1,2026-12-01,Holstein Kiel,FC Cologne,FC Cologne,A,380795,Said El Mala,CF-L,1,90,1,0,4,1,0,1,0,0,0,0,5,0
@@ -1564,7 +1564,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-01,VfB Stuttgart,Dynamo Dresden,VfB Stuttgart,H,273300,Deniz Undav,SUB,0,15,0,0,3,2,0,0,0,0,0,0,0,0
 1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,231180,Lennart Grill,G,1,90,0,0,0,0,0,0,0,0,0,6,2,0
 1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,414492,Friedrich Müller,CD-L,1,90,0,0,1,0,1,0,0,0,0,0,2,0
-1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,291737,Thomas Keller,CD-R,1,47,1,0,2,2,1,0,1,0,0,0,2,0
+1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,291737,Thomas Keller,CD-R,1,64,1,0,2,2,1,0,1,0,0,0,2,0
 1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,268786,Alexander Rossipal,LB,1,74,0,0,2,0,0,0,0,0,0,0,2,0
 1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,303921,Jonas Sterner,RB,1,90,0,0,2,1,1,0,1,0,0,0,2,0
 1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,238522,Niklas Hauptmann,AM,1,64,0,0,0,0,2,1,0,0,0,0,2,0
@@ -1580,13 +1580,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-01,VfB Stuttgart,Dynamo Dresden,Dynamo Dresden,A,287716,Christoph Daferner,SUB,0,10,0,0,0,0,0,1,0,0,0,0,0,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,323790,Jonas Urbig,G,1,60,0,0,0,0,0,1,0,0,0,3,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,188052,Jonathan Tah,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
-1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,222793,Dayot Upamecano,CD-R,1,67,1,0,2,2,1,0,0,0,0,0,1,0
+1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,222793,Dayot Upamecano,CD-R,1,85,1,0,2,2,1,0,0,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,97111,Hiroki Ito,LB,1,90,0,0,1,0,0,0,0,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,276329,Josip Stanisic,RB,1,79,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,120829,Nathaniel Brown,AM,1,90,0,1,2,1,0,1,0,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,359370,Aleksandar Pavlovic,LM,1,90,3,0,5,5,0,1,0,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,190161,Joshua Kimmich,RM,1,90,1,1,2,2,0,0,0,0,0,0,1,0
-1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,3104145,Noah Codjo-Evora,F,1,8,0,0,3,0,3,0,1,0,0,0,1,0
+1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,3104145,Noah Codjo-Evora,F,1,60,0,0,3,0,3,0,1,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,257390,Luis Díaz,AM-L,1,60,0,0,4,2,0,3,0,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,286831,Michael Olise,AM-R,1,90,1,1,6,5,0,4,0,0,0,0,1,0
 1,2026-12-01,Bayern Munich,Hertha Berlin,Bayern Munich,H,287225,Sacha Boey,SUB,0,11,0,0,0,0,1,1,0,0,0,0,0,0
@@ -1620,7 +1620,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,272135,Joe Scally,RM,1,90,0,1,1,0,1,0,0,0,0,0,2,0
 1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,271352,Shuto Machino,F,1,90,0,0,4,1,2,1,0,0,0,0,2,0
 1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,408539,Wael Mohya,CF-L,1,90,0,0,2,0,1,1,0,0,0,0,2,0
-1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,260262,Nicolas Kühn,CF-R,1,44,0,0,1,0,2,0,1,0,0,0,1,0
+1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,260262,Nicolas Kühn,CF-R,1,69,0,0,1,0,2,0,1,0,0,0,1,0
 1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,304793,Jens Castrop,SUB,0,45,0,0,2,0,1,1,0,0,0,0,2,0
 1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,196029,Franck Honorat,SUB,0,21,0,0,1,0,1,0,0,0,0,0,1,0
 1,2026-12-01,Borussia Mönchengladbach,SV Darmstadt 98,Borussia Mönchengladbach,H,330239,Hugo Bolin,SUB,0,4,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1644,13 +1644,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,249663,Facundo Medina,CD-L,1,90,0,0,0,0,2,1,1,1,0,0,5,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,257287,Edmond Tapsoba,CD-R,1,90,0,0,2,0,2,0,0,0,0,0,5,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,290044,Miguel Gutiérrez,LB,1,90,0,0,1,0,3,2,1,0,0,0,4,0
-1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,298524,Jarell Quansah,RB,1,53,1,0,1,1,1,1,1,0,0,0,2,0
+1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,298524,Jarell Quansah,RB,1,63,1,0,1,1,1,1,1,0,0,0,2,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,361212,Ibrahim Maza,AM,1,90,1,0,5,1,2,2,0,0,0,0,5,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,219294,Aleix García,LM,1,90,0,1,1,0,1,0,0,0,0,0,5,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,364080,Ezequiel Fernández,RM,1,90,0,1,2,0,1,1,0,0,0,0,4,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,212330,Patrik Schick,F,1,90,1,0,2,1,0,0,0,0,0,0,5,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,361258,Afonso Moreira,AM-L,1,90,0,0,3,0,0,3,0,0,0,0,3,0
-1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,270670,Moussa Diaby,AM-R,1,61,0,1,1,0,0,0,1,0,0,0,2,0
+1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,270670,Moussa Diaby,AM-R,1,73,0,1,1,0,0,0,1,0,0,0,2,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,174617,Jonas Hofmann,SUB,0,1,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,346636,Guela Doué,SUB,0,27,0,1,0,0,1,1,0,0,0,0,3,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,Bayer Leverkusen,H,263134,Nathan Tella,SUB,0,17,0,0,1,0,2,0,1,0,0,0,3,0
@@ -1661,11 +1661,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,162162,Willi Orbán,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,4,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,249548,David Raum,LB,1,90,0,2,0,0,0,2,0,0,0,0,4,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,258963,Ridle Baku,RB,1,90,0,0,1,0,1,0,0,0,0,0,4,0
-1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,274897,Christoph Baumgartner,AM,1,76,0,0,3,0,1,1,1,0,0,0,3,0
+1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,274897,Christoph Baumgartner,AM,1,87,0,0,3,0,1,1,1,0,0,0,3,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,323807,Neil El Aynaoui,LM,1,71,0,0,1,0,0,0,0,0,0,0,3,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,330233,Ezechiel Banzuzi,RM,1,90,1,0,1,1,3,0,0,0,0,0,4,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,366911,Tidiam Gomis,F,1,71,0,0,3,1,0,2,0,0,0,0,3,0
-1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,319368,Antonio Nusa,AM-L,1,36,1,1,2,1,0,2,0,0,0,0,3,0
+1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,319368,Antonio Nusa,AM-L,1,87,1,1,2,1,0,2,0,0,0,0,3,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,357683,Brajan Gruda,AM-R,1,90,0,1,3,0,3,3,0,1,0,0,4,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,318316,Maxime Estève,SUB,0,1,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-12-02,Bayer Leverkusen,RB Leipzig,RB Leipzig,A,222176,Christopher Nkunku,SUB,0,3,1,0,1,1,1,1,0,0,0,0,1,0
@@ -1677,7 +1677,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,346874,Alex Murphy,CD-L,1,79,0,0,0,0,0,0,0,0,0,0,2,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,306067,Jan Elvedi,CD-R,1,90,0,0,0,0,2,0,1,0,0,0,2,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,322205,Mario Sauer,CM-L,1,90,0,0,1,0,0,0,0,0,0,0,2,0
-1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,344743,Semih Sahin,CM-R,1,12,0,0,0,0,3,0,1,0,0,0,0,0
+1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,344743,Semih Sahin,CM-R,1,39,0,0,0,0,3,0,1,0,0,0,0,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,386425,Mika Haas,LM,1,90,0,0,0,0,2,2,0,0,0,0,2,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,271605,Simon Asta,RM,1,59,0,0,0,0,0,1,0,0,0,0,1,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,Kaiserslautern,H,370771,Milos Lukovic,F,1,59,0,0,0,0,1,1,0,0,0,0,1,0
@@ -1693,12 +1693,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,170209,Matthias Ginter,CD-R,1,90,0,0,2,1,0,1,0,0,0,0,1,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,367558,Jordy Makengo,LB,1,90,0,0,1,0,1,1,0,0,0,0,1,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,364596,Philipp Treu,RB,1,90,0,0,0,0,2,3,0,0,0,0,1,0
-1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,303031,Yuito Suzuki,AM,1,42,1,0,3,2,0,3,0,0,0,0,1,0
+1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,303031,Yuito Suzuki,AM,1,85,1,0,3,2,0,3,0,0,0,0,1,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,337079,Yannick Engelhardt,LM,1,90,0,0,2,0,0,0,0,0,0,0,1,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,214203,Maximilian Eggestein,RM,1,90,0,0,1,1,0,0,0,0,0,0,1,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,238525,Lucas Höler,F,1,64,0,0,1,0,0,1,0,0,0,0,1,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,179571,Vincenzo Grifo,AM-L,1,89,0,2,1,0,0,1,0,0,0,0,1,0
-1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,390031,Cyriaque Irié,AM-R,1,37,0,0,2,1,1,1,1,0,0,0,0,0
+1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,390031,Cyriaque Irié,AM-R,1,45,0,0,2,1,1,1,1,0,0,0,0,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,310883,Igor Matanovic,SUB,0,26,1,0,2,1,0,3,0,0,0,0,0,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,219316,Philipp Lienhart,SUB,0,26,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-12-02,Kaiserslautern,SC Freiburg,SC Freiburg,A,171701,Lukas Kübler,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1712,12 +1712,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,352179,Noël Aséko,CM-L,1,70,0,0,1,0,2,0,0,0,0,0,1,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,320882,Raphael Onyedika,CM-R,1,90,0,0,1,0,3,0,0,0,0,0,2,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,337306,Farès Chaïbi,LM,1,90,1,0,2,2,0,0,0,0,0,0,2,0
-1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,416636,Ayoube Amaimouni,RM,1,43,0,0,2,1,1,0,1,0,0,0,1,0
+1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,416636,Ayoube Amaimouni,RM,1,70,0,0,2,1,1,0,1,0,0,0,1,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,359793,Younes Ebnoutalib,CF-L,1,90,3,0,5,4,2,1,0,0,0,0,2,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,274887,Jonathan Burkardt,CF-R,1,90,1,1,2,1,5,2,1,0,0,0,2,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,355369,Can Uzun,SUB,0,20,0,2,2,1,0,0,0,0,0,0,1,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,143020,Mario Götze,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,365997,Oscar Højlund,SUB,0,23,0,0,0,0,0,0,0,0,0,0,1,0
+1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Eintracht Frankfurt,H,365997,Oscar Højlund,SUB,0,20,0,0,0,0,0,0,0,0,0,0,1,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,349733,Ethan Nwaneri,,0,10,0,0,0,0,0,0,0,0,0,0,3,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,290639,Maximilian Beier,,0,19,0,0,0,0,0,0,0,0,0,0,3,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,371500,Kouakou Gadou,,0,6,0,0,0,0,0,0,0,0,0,0,2,0
@@ -1732,7 +1732,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,294317,Carney Chukwuemeka,CM-R,1,71,0,0,2,0,0,1,0,0,0,0,2,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,310709,Daniel Svensson,LM,1,80,0,0,1,0,0,0,0,0,0,0,2,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,222991,Julian Ryerson,RM,1,71,0,1,0,0,0,3,0,0,0,0,2,0
-1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,291629,Fábio Silva,CF-L,1,52,1,0,5,3,1,0,0,0,0,0,2,0
+1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,291629,Fábio Silva,CF-L,1,79,1,0,5,3,1,0,0,0,0,0,2,0
 1,2026-12-02,Eintracht Frankfurt,Borussia Dortmund,Borussia Dortmund,A,186381,Serhou Guirassy,CF-R,1,90,0,1,4,2,2,2,0,0,0,0,5,0
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,160021,Timo Horn,G,1,90,0,0,0,0,0,0,0,0,0,2,2,0
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,274020,Michael Steinwender,CD-L,1,90,0,0,0,0,1,0,1,0,0,0,2,0
@@ -1740,7 +1740,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,207139,Maximilian Wittek,LB,1,90,0,0,1,0,2,0,0,0,0,0,2,0
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,189653,Sean Klaiber,RB,1,90,0,0,0,0,2,0,0,0,0,0,2,0
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,261355,Berkan Taz,AM,1,64,0,0,0,0,0,0,0,0,0,0,1,0
-1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,346374,Mats Pannewig,LM,1,27,0,0,1,0,2,0,1,0,0,0,1,0
+1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,346374,Mats Pannewig,LM,1,64,0,0,1,0,2,0,1,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,397746,Tom Meyer,RM,1,90,0,0,0,0,0,0,0,0,0,0,2,0
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,305588,Christian Rasmussen,F,1,75,0,0,0,0,0,2,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,218779,Gerrit Holtmann,AM-L,1,90,0,1,3,0,0,3,0,0,0,0,2,0
@@ -1752,13 +1752,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-12-02,VfL Bochum,FC Augsburg,VfL Bochum,H,327982,Philipp Strompf,SUB,0,26,0,0,1,0,0,1,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,228507,Finn Dahmen,G,1,90,0,0,0,0,0,0,1,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,266657,Yannik Keitel,CD,1,90,0,0,0,0,1,0,0,0,0,0,1,0
-1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,345106,Calvin Brackelmann,CD-L,1,16,0,0,0,0,2,0,1,0,0,0,1,0
+1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,345106,Calvin Brackelmann,CD-L,1,45,0,0,0,0,2,0,1,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,370703,Juma Bah,CD-R,1,90,0,0,0,0,2,0,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,308908,Fabian Rieder,CM-L,1,90,1,0,3,2,0,1,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,306928,Robin Fellhauer,CM-R,1,90,0,0,1,0,0,0,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,399214,Hennes Behrens,LM,1,90,0,1,0,0,0,2,1,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,302793,Seol Young-Woo,RM,1,90,0,0,0,0,3,1,0,0,0,0,1,0
-1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,146804,Michael Gregoritsch,F,1,54,1,0,2,1,0,1,0,0,0,0,1,0
+1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,146804,Michael Gregoritsch,F,1,67,1,0,2,1,0,1,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,333400,Arijon Ibrahimovic,CF-L,1,45,0,0,1,0,0,1,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,333837,Anton Kade,CF-R,1,90,0,0,3,1,0,2,0,0,0,0,1,0
 1,2026-12-02,VfL Bochum,FC Augsburg,FC Augsburg,A,416416,Tim Schnitzer,SUB,0,45,0,0,1,0,0,1,0,0,0,0,0,0

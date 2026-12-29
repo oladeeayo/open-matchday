@@ -1,73 +1,33 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Unibetuk,2.35,2.7,3.5,2.4,2.5,3.6
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Coral,2.2,2.7,3.4,2.3,2.7,3.2
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Ladbrokes,2.2,2.7,3.4,2.3,2.7,3.2
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,William Hill,2.3,2.62,3.6,2.5,2.6,3.25
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,BetMGM.uk,2.12,2.8,3.5,2.3,2.65,3.3
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,BetUK,2.15,2.8,3.55,2.35,2.65,3.4
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Betfair,2.3,2.63,3.9,2.45,2.55,3.6
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,SpreadEX,2.25,2.6,4.0,2.38,2.45,3.4
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,BetVictor,2.15,2.7,3.5,2.3,2.7,3.2
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Talksportbet,2.15,2.7,3.5,2.3,2.7,3.2
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Betano.co.uk,2.15,2.7,3.5,2.3,2.7,3.2
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Betway,2.25,2.63,3.8,2.38,2.5,3.4
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Betfred,2.2,2.63,3.5,2.3,2.6,3.3
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Paddy Power,2.25,2.63,3.8,2.4,2.5,3.5
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,7BetUK,2.2,2.55,3.67,2.36,2.43,3.5
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,10bet,2.25,2.65,3.75,2.38,2.58,3.55
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Skybet,2.2,2.5,3.6,2.3,2.4,3.3
-EGY_20261229T1800_zed-fc_vs_smouha,2VAh27AT,Parimatch.uk,2.15,2.7,3.5,2.3,2.7,3.2
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,BetMGM.uk,2.85,3.0,2.3,3.15,2.9,2.25
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,William Hill,3.1,2.8,2.3,3.25,2.8,2.38
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Unibetuk,3.25,3.0,2.35,3.4,2.9,2.2
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,BetUK,2.9,3.05,2.3,3.2,2.88,2.25
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Ladbrokes,3.1,2.9,2.25,3.1,2.87,2.25
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Coral,3.1,2.9,2.25,3.1,2.87,2.25
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Betano.co.uk,3.13,2.88,2.2,3.13,2.88,2.2
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,SpreadEX,3.4,2.75,2.3,3.25,2.7,2.3
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Talksportbet,3.13,2.88,2.2,3.13,2.88,2.2
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Betfred,3.2,2.8,2.2,3.25,2.75,2.2
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Betway,3.3,2.8,2.3,3.3,2.75,2.25
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Skybet,3.1,2.8,2.25,3.1,2.6,2.25
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,10bet,3.25,2.88,2.28,3.4,2.86,2.24
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Parimatch.uk,3.13,2.88,2.2,3.13,2.88,2.2
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Paddy Power,3.3,2.88,2.3,3.3,2.75,2.3
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,7BetUK,3.1,2.83,2.25,3.25,2.67,2.29
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,Betfair,3.3,2.9,2.3,3.4,2.8,2.4
-EGY_20261229T1800_modern-sport_vs_al-masry,Mi9x6kB4,BetVictor,3.13,2.88,2.2,3.13,2.88,2.2
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,William Hill,1.62,3.3,5.5,1.73,3.3,4.8
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,BetUK,1.55,3.6,5.4,1.66,3.3,5.0
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Ladbrokes,1.6,3.3,5.25,1.67,3.3,4.8
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Coral,1.6,3.3,5.25,1.67,3.3,4.8
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Unibetuk,1.65,3.5,5.5,1.67,3.4,5.25
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,BetMGM.uk,1.52,3.6,5.6,1.64,3.4,4.9
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Paddy Power,1.62,3.4,5.5,1.65,3.3,5.0
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,7BetUK,1.6,3.25,5.33,1.62,3.14,5.5
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Betfred,1.6,3.3,5.0,1.62,3.3,5.0
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Betway,1.6,3.5,6.0,1.7,3.3,4.75
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Betano.co.uk,1.57,3.3,5.25,1.55,3.4,5.5
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Talksportbet,1.57,3.3,5.25,1.55,3.4,5.5
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,SpreadEX,1.62,3.4,6.0,1.62,3.25,5.0
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Betfair,1.62,3.5,5.5,1.67,3.4,5.0
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,BetVictor,1.57,3.3,5.25,1.55,3.4,5.5
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Skybet,1.6,3.3,5.25,1.62,3.1,4.5
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,10bet,1.63,3.4,5.5,1.71,3.3,5.0
-EGY_20261229T1500_wadi-degla_vs_asyut-petroleum,6a5PG6PM,Parimatch.uk,1.57,3.3,5.25,1.55,3.4,5.5
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Skybet,3.25,2.7,2.2,3.2,2.75,2.1
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,10bet,3.45,2.86,2.22,3.45,2.9,2.2
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Coral,3.2,2.8,2.2,3.2,2.8,2.25
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Betway,3.6,2.8,2.25,3.25,2.9,2.15
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Parimatch.uk,3.25,2.8,2.2,3.3,2.88,2.15
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Betfred,3.3,2.8,2.15,3.3,2.88,2.15
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,BetMGM.uk,2.9,2.95,2.3,3.3,2.85,2.2
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,BetUK,3.0,2.95,2.3,3.3,2.85,2.25
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Talksportbet,3.25,2.8,2.2,3.3,2.88,2.15
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Ladbrokes,3.2,2.8,2.2,3.2,2.8,2.25
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,SpreadEX,3.5,2.8,2.3,3.25,2.75,2.25
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Unibetuk,3.25,2.9,2.3,3.4,2.9,2.2
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,William Hill,3.4,2.8,2.25,3.4,2.8,2.25
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Betano.co.uk,3.25,2.8,2.2,3.3,2.88,2.15
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Betfair,3.6,2.88,2.2,3.5,3.0,2.2
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,BetVictor,3.25,2.8,2.2,3.3,2.88,2.15
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,Paddy Power,3.4,2.8,2.25,3.4,2.9,2.15
-EGY_20261229T1500_el-gaish_vs_ceramica-cleopatra,Aef39OHd,7BetUK,3.4,2.67,2.22,3.5,2.75,2.13
+EGY_20270105T1800_petrojet_vs_enppi,MyPt6AS1,Unibetuk,2.85,3.0,2.5,2.85,3.0,2.5
+EGY_20270105T1800_petrojet_vs_enppi,MyPt6AS1,Skybet,2.7,2.8,2.38,2.7,2.8,2.38
+EGY_20270105T1800_petrojet_vs_enppi,MyPt6AS1,Betfred,2.75,2.88,2.4,2.75,2.88,2.4
+EGY_20270105T1800_petrojet_vs_enppi,MyPt6AS1,Betfair,2.88,3.0,2.5,2.88,3.0,2.5
+EGY_20270105T1800_petrojet_vs_enppi,MyPt6AS1,Paddy Power,2.8,2.9,2.45,2.8,2.9,2.45
+EGY_20270105T1800_ghazl-el-mahallah_vs_zed-fc,SYBSTDK8,Skybet,3.8,2.38,2.1,3.8,2.38,2.1
+EGY_20270105T1800_ghazl-el-mahallah_vs_zed-fc,SYBSTDK8,Paddy Power,4.2,2.45,2.15,4.2,2.45,2.15
+EGY_20270105T1800_ghazl-el-mahallah_vs_zed-fc,SYBSTDK8,Betfair,4.33,2.5,2.2,4.33,2.5,2.2
+EGY_20270105T1800_ghazl-el-mahallah_vs_zed-fc,SYBSTDK8,Unibetuk,4.25,2.45,2.2,4.25,2.45,2.2
+EGY_20270105T1800_ghazl-el-mahallah_vs_zed-fc,SYBSTDK8,Betfred,3.75,2.5,2.2,4.2,2.4,2.15
+EGY_20270105T1500_el-gouna_vs_al-ahly,lOQY7Wck,Paddy Power,9.5,4.75,1.25,8.5,4.75,1.29
+EGY_20270105T1500_el-gouna_vs_al-ahly,lOQY7Wck,Betfair,10.0,5.0,1.29,9.0,5.0,1.3
+EGY_20270105T1500_el-gouna_vs_al-ahly,lOQY7Wck,Betfred,8.5,4.5,1.29,8.5,4.33,1.3
+EGY_20270105T1500_el-gouna_vs_al-ahly,lOQY7Wck,Skybet,7.5,4.33,1.25,7.0,4.33,1.29
+EGY_20270105T1500_el-gouna_vs_al-ahly,lOQY7Wck,Unibetuk,9.5,4.75,1.29,9.0,4.5,1.33
+EGY_20270105T1500_el-gouna_vs_al-ahly,lOQY7Wck,William Hill,10.0,4.5,1.3,9.5,4.5,1.33
+EGY_20270104T1800_zamalek_vs_wadi-degla,AFWfFE5F,Skybet,1.91,2.8,3.6,1.95,2.75,3.5
+EGY_20270104T1800_zamalek_vs_wadi-degla,AFWfFE5F,Betfred,1.91,3.0,3.75,2.0,2.88,3.6
+EGY_20270104T1800_zamalek_vs_wadi-degla,AFWfFE5F,Unibetuk,1.9,3.1,4.0,2.05,2.9,3.9
+EGY_20270104T1800_zamalek_vs_wadi-degla,AFWfFE5F,Betfair,2.0,3.0,4.0,2.05,3.0,3.9
+EGY_20270104T1800_zamalek_vs_wadi-degla,AFWfFE5F,Paddy Power,1.95,2.9,3.8,2.0,2.88,3.8
+EGY_20270104T1800_zamalek_vs_wadi-degla,AFWfFE5F,William Hill,1.95,2.9,4.0,2.05,2.9,3.7
+EGY_20270104T1800_smouha_vs_modern-sport,Iuz3DhzS,Skybet,3.0,2.1,2.9,3.0,2.1,2.9
+EGY_20270104T1800_smouha_vs_modern-sport,Iuz3DhzS,Betfair,3.25,2.2,3.2,3.25,2.2,3.2
+EGY_20270104T1800_smouha_vs_modern-sport,Iuz3DhzS,Unibetuk,3.25,2.2,3.1,3.25,2.2,3.1
+EGY_20270104T1800_smouha_vs_modern-sport,Iuz3DhzS,Paddy Power,3.1,2.15,3.1,3.1,2.15,3.1
+EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,x2YnHzy3,Betfred,1.44,3.75,6.0,1.44,3.75,6.0
+EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,x2YnHzy3,William Hill,1.53,3.7,6.0,1.53,3.7,6.0
+EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,x2YnHzy3,Paddy Power,1.44,3.8,6.0,1.44,3.8,6.0
+EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,x2YnHzy3,Unibetuk,1.5,3.9,6.0,1.5,3.9,6.0
+EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,x2YnHzy3,Betfair,1.5,4.0,6.0,1.5,4.0,6.0
+EGY_20270104T1500_pyramids_vs_arab-contractors-al-mokawloon,x2YnHzy3,Skybet,1.44,3.6,5.25,1.44,3.6,5.25

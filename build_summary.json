@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2026-12-29T06:41:23Z",
+  "generated_utc": "2026-12-29T19:02:25Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -932,7 +932,7 @@
       "corners": 0,
       "flashscore_stats": 12,
       "results": 111,
-      "fixtures": 72,
+      "fixtures": 73,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-26"
@@ -966,7 +966,7 @@
       "corners": 0,
       "flashscore_stats": 8,
       "results": 108,
-      "fixtures": 99,
+      "fixtures": 100,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-27"
@@ -1322,11 +1322,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 2,
-      "results": 50,
-      "fixtures": 106,
+      "results": 51,
+      "fixtures": 105,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-28"
+      "latest": "2026-12-29"
     },
     {
       "league": "Chinese Super League",
@@ -1578,7 +1578,7 @@
       "corners": 0,
       "flashscore_stats": 8,
       "results": 106,
-      "fixtures": 115,
+      "fixtures": 114,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-27"
@@ -1610,12 +1610,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 18,
-      "results": 106,
-      "fixtures": 64,
+      "flashscore_stats": 20,
+      "results": 105,
+      "fixtures": 60,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-28"
+      "latest": "2026-12-29"
     },
     {
       "league": "Botola Pro",
@@ -1765,7 +1765,7 @@
       "corners": 0,
       "flashscore_stats": 4,
       "results": 105,
-      "fixtures": 77,
+      "fixtures": 73,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-21"
@@ -2307,12 +2307,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 4,
-      "results": 78,
-      "fixtures": 41,
+      "flashscore_stats": 6,
+      "results": 81,
+      "fixtures": 38,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-25"
+      "latest": "2026-12-29"
     },
     {
       "league": "Iraq Stars League",
@@ -2325,11 +2325,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 7,
-      "results": 108,
-      "fixtures": 120,
+      "results": 105,
+      "fixtures": 119,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-29"
     },
     {
       "league": "Jordan Premier League",
@@ -2341,12 +2341,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 1,
-      "results": 60,
-      "fixtures": 5,
+      "flashscore_stats": 2,
+      "results": 62,
+      "fixtures": 3,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-29"
     },
     {
       "league": "Kuwait Premier League",
@@ -2393,11 +2393,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 1,
-      "results": 104,
-      "fixtures": 113,
+      "results": 105,
+      "fixtures": 112,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-25"
+      "latest": "2026-12-29"
     },
     {
       "league": "WWin Liga BiH",
@@ -2445,7 +2445,7 @@
       "corners": 0,
       "flashscore_stats": 16,
       "results": 103,
-      "fixtures": 0,
+      "fixtures": 1,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-29"
@@ -2546,11 +2546,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 3,
-      "results": 100,
-      "fixtures": 116,
+      "results": 101,
+      "fixtures": 115,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-26"
+      "latest": "2026-12-29"
     }
   ]
 }

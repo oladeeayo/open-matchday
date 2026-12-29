@@ -2,7 +2,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,215161,Max Stryjek,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,261438,Robbie Deas,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,267784,George Stanger,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,175104,Aaron Tshibola,DM,1,32,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,175104,Aaron Tshibola,DM,1,69,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,326607,Michael Schjonning-Larsen,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,239256,Jamie Brandon,RB,1,39,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-14,Kilmarnock,Ayr United,Kilmarnock,H,198162,Greg Kiltie,AM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -33,10 +33,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,239322,Lewis Mayo,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,282970,Nesta Guinness-Walker,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,191442,Christopher Cadden,RB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,304205,Mitchy Ntelo,AM,1,57,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,304205,Mitchy Ntelo,AM,1,66,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,266493,Aremu Afeez,LM,1,87,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,222453,Connor Ronan,RM,1,66,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,223369,Kevin Nisbet,F,1,51,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,223369,Kevin Nisbet,F,1,77,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,387787,Tony Yogane,AM-L,1,77,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,236121,Toyosi Olusanya,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Aberdeen,Dundee,Aberdeen,H,408153,Ayoub Mouloua,SUB,0,13,0,0,0,0,0,0,0,0,0,0,0,0
@@ -75,7 +75,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-15,Dunfermline Athletic,Ross County,Dunfermline Athletic,H,225472,Callum Morrison,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Dunfermline Athletic,Ross County,Dunfermline Athletic,H,362262,Adams Alade,SUB,0,3,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Dunfermline Athletic,Ross County,Ross County,A,312710,Bradley Foster,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-15,Dunfermline Athletic,Ross County,Ross County,A,27945,Lewis Reid,CD-L,1,60,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-15,Dunfermline Athletic,Ross County,Ross County,A,27945,Lewis Reid,CD-L,1,81,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Dunfermline Athletic,Ross County,Ross County,A,217379,Akil Wright,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Dunfermline Athletic,Ross County,Ross County,A,223401,Ross Docherty,DM,1,79,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-15,Dunfermline Athletic,Ross County,Ross County,A,231961,Lewis Strapp,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
@@ -94,7 +94,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,342893,Bert Esselink,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,354403,Kevin Ciubotaru,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,289966,Joshua Rawlins,RB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-4,2026-08-15,Dundee United,Celtic,Dundee United,H,259165,Julius Eskesen,CM,1,16,0,0,0,0,0,0,0,0,0,0,0,0
+4,2026-08-15,Dundee United,Celtic,Dundee United,H,259165,Julius Eskesen,CM,1,63,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,377338,Emmanuel Agyei,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,387281,Vicko Sevelj,RM,1,82,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,312246,Lachlan Rose,F,1,63,0,0,0,0,0,0,0,0,0,0,0,0
@@ -106,15 +106,15 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,257735,Panutche Camara,SUB,0,8,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Dundee United,H,399694,Abdoulaye Yoro,SUB,0,27,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,307098,Viljami Sinisalo,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-4,2026-08-15,Dundee United,Celtic,Celtic,A,228619,Auston Trusty,CD-L,1,22,0,0,0,0,0,0,0,0,0,0,0,0
+4,2026-08-15,Dundee United,Celtic,Celtic,A,228619,Auston Trusty,CD-L,1,67,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,219273,Cameron Carter-Vickers,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,288959,Liam Scales,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,387200,Colby Donovan,RB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-4,2026-08-15,Dundee United,Celtic,Celtic,A,274522,Benjamin Nygren,AM,1,63,0,0,0,0,0,0,0,0,0,0,0,0
+4,2026-08-15,Dundee United,Celtic,Celtic,A,274522,Benjamin Nygren,AM,1,67,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,145392,Alex Oxlade-Chamberlain,LM,1,59,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,84049,Callum McGregor,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,272624,Kasper Høgh,F,1,67,0,0,0,0,0,0,0,0,0,0,0,0
-4,2026-08-15,Dundee United,Celtic,Celtic,A,303702,Sebastian Tounekti,AM-L,1,54,0,0,0,0,0,0,0,0,0,0,0,0
+4,2026-08-15,Dundee United,Celtic,Celtic,A,303702,Sebastian Tounekti,AM-L,1,71,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,367591,Camilo Durán,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,141303,James Forrest,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
 4,2026-08-15,Dundee United,Celtic,Celtic,A,291504,Dane Murray,SUB,0,23,0,0,0,0,0,0,0,0,0,0,0,0
@@ -145,8 +145,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,31873,Paul Allan,CM-R,1,86,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,138206,Graeme Shinnie,AM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,352915,Noa Boutin,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,43235,Ryan Duncan,RM,1,39,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,324735,Alfie Bavidge,CF-L,1,56,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,43235,Ryan Duncan,RM,1,78,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,324735,Alfie Bavidge,CF-L,1,86,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,26027,Alfie Stewart,CF-R,1,86,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,280952,Roddy Macgregor,SUB,0,4,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,291645,Luis Longstaff,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
@@ -155,14 +155,14 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-16,Heart of Midlothian,Inverness Caledonian Thistle,Inverness Caledonian Thistle,A,325418,Hamzad Kargbo,SUB,0,4,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,218661,Raphael Sallinger,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,212372,Jason Kerr,CD,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,260280,Jack Iredale,CD-L,1,57,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,260280,Jack Iredale,CD-L,1,61,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,277173,Warren O'Hora,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,157670,Joe Newell,CM-L,1,73,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,288580,Josh Mulligan,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,220683,Jamie McGrath,AM,1,61,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,348287,Adam Major,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,347065,K. Megwa,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,418350,Owen Elding,CF-L,1,12,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,418350,Owen Elding,CF-L,1,73,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,282449,Nathan Lowe,CF-R,1,60,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,225573,Felix Passlack,SUB,0,29,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Hibernian,Partick Thistle,Hibernian,H,418566,Ante Suto,SUB,0,29,0,0,0,0,0,0,0,0,0,0,0,0
@@ -188,7 +188,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,118995,Darren Jamieson,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,347001,Scott Bright,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,229901,Sam Youngs,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,322774,Kinlay Bilham,LB,1,45,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,322774,Kinlay Bilham,LB,1,65,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,162845,Ross Meechan,RB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,409059,Lewis Hodgkiss,AM,1,65,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Stenhousemuir,H,13199,Michael Anderson,LM,1,80,0,0,0,0,0,0,0,0,0,0,0,0
@@ -211,7 +211,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,290102,Joseph Hodge,LM,1,62,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,366706,Olly Whyte,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,307108,Tawanda Maswanhise,F,1,62,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,297816,Ibrahim Sa'Id,AM-L,1,24,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,297816,Ibrahim Sa'Id,AM-L,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,3103163,Willy Gabriel Vogt Veigantes,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,223826,Regan Charles-Cook,SUB,0,28,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Stenhousemuir,Motherwell,Motherwell,A,330297,Martin Moormann,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -224,12 +224,12 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-16,Rangers,St Mirren,Rangers,H,232289,James Penrice,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,322732,Emmanuel Fernandez,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,231170,Dujon Sterling,RB,1,83,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Rangers,St Mirren,Rangers,H,340208,Djeidi Gassama,AM,1,52,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Rangers,St Mirren,Rangers,H,340208,Djeidi Gassama,AM,1,63,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,351372,Olwethu Makhanya,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,293872,Tochi Phil Chukwuani,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,322494,Daisuke Yokota,F,1,45,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Rangers,St Mirren,Rangers,H,392280,Ryan Naderi,AM-L,1,9,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Rangers,St Mirren,Rangers,H,405692,Vanja Dragojevic,AM-R,1,18,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Rangers,St Mirren,Rangers,H,392280,Ryan Naderi,AM-L,1,63,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Rangers,St Mirren,Rangers,H,405692,Vanja Dragojevic,AM-R,1,63,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,173306,Lawrence Shankland,SUB,0,27,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,206581,Ross McCrorie,SUB,0,7,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,Rangers,H,368045,Findlay Curtis,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
@@ -244,17 +244,17 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,375676,Samuel Ramos,LM,1,59,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,84041,Ryan Carr,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,388850,Eseosa Sule,F,1,76,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Rangers,St Mirren,St Mirren,A,287931,Chris Mochrie,AM-L,1,30,0,0,0,0,0,0,0,0,0,0,0,0
-1,2026-08-16,Rangers,St Mirren,St Mirren,A,319132,Killian Phillips,AM-R,1,67,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Rangers,St Mirren,St Mirren,A,287931,Chris Mochrie,AM-L,1,84,0,0,0,0,0,0,0,0,0,0,0,0
+1,2026-08-16,Rangers,St Mirren,St Mirren,A,319132,Killian Phillips,AM-R,1,84,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,324844,Fraser Taylor,SUB,0,31,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,184850,Luke Douglas,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,343077,Luke Thomas,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,388604,Henry Fieldson,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
 1,2026-08-16,Rangers,St Mirren,St Mirren,A,304274,Jake Young,SUB,0,31,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,118995,Darren Jamieson,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,229901,Sam Youngs,CD,1,47,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,229901,Sam Youngs,CD,1,77,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,347001,Scott Bright,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,366795,Leyton Grant,CD-R,1,10,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,366795,Leyton Grant,CD-R,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,13199,Michael Anderson,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,311110,Finn Robson,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Stenhousemuir,H,322774,Kinlay Bilham,LM,1,62,0,0,0,0,0,0,0,0,0,0,0,0
@@ -275,8 +275,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,366334,Severin Sabri Guendouz,AM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,408614,Laurent Mendy,LM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,405748,Tómas Magnússon,RM,1,65,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,256238,Jerome Williams,F,1,35,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,333609,Rogers Mato,AM-L,1,39,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,256238,Jerome Williams,F,1,78,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,333609,Rogers Mato,AM-L,1,72,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,407780,Sabah Kerjota,AM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,204352,Yan Dhanda,SUB,0,25,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-11,Stenhousemuir,Heart of Midlothian,Heart of Midlothian,A,199731,Calvin Miller,SUB,0,18,0,0,0,0,0,0,0,0,0,0,0,0
@@ -304,10 +304,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-12,Ross County,Hibernian,Hibernian,A,260280,Jack Iredale,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Ross County,Hibernian,Hibernian,A,347065,K. Megwa,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Ross County,Hibernian,Hibernian,A,288580,Josh Mulligan,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-12,Ross County,Hibernian,Hibernian,A,157670,Joe Newell,CM-R,1,51,0,0,0,0,0,0,1,0,0,0,0,0
-5,2026-09-12,Ross County,Hibernian,Hibernian,A,348287,Adam Major,LM,1,14,1,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-12,Ross County,Hibernian,Hibernian,A,157670,Joe Newell,CM-R,1,58,0,0,0,0,0,0,1,0,0,0,0,0
+5,2026-09-12,Ross County,Hibernian,Hibernian,A,348287,Adam Major,LM,1,79,1,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Ross County,Hibernian,Hibernian,A,225573,Felix Passlack,RM,1,79,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-12,Ross County,Hibernian,Hibernian,A,272137,Thibault Klidje,F,1,7,1,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-12,Ross County,Hibernian,Hibernian,A,272137,Thibault Klidje,F,1,69,1,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Ross County,Hibernian,Hibernian,A,145819,Callum Wright,CF-L,1,69,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Ross County,Hibernian,Hibernian,A,418566,Ante Suto,CF-R,1,90,1,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Ross County,Hibernian,Hibernian,A,384068,Jacob Devaney,SUB,0,32,0,0,0,0,0,0,1,0,0,0,0,0
@@ -325,7 +325,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,406350,Cathal McCarthy,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,175104,Aaron Tshibola,SW,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,326607,Michael Schjonning-Larsen,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,239256,Jamie Brandon,RB,1,76,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,239256,Jamie Brandon,RB,1,80,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,246775,Tom Lowery,CM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,307503,Erik Ring,LM,1,70,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Kilmarnock,H,198162,Greg Kiltie,RM,1,85,0,0,0,0,0,0,0,0,0,0,0,0
@@ -334,13 +334,13 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,172005,Marius Müller,G,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,239322,Lewis Mayo,CD,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,284741,Mats Knoester,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,253749,Daniel Happe,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,253749,Daniel Happe,CD-R,1,57,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,282970,Nesta Guinness-Walker,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,191442,Christopher Cadden,RB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,266493,Aremu Afeez,CM,1,55,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,266493,Aremu Afeez,CM,1,64,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,153572,Stuart Armstrong,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,222453,Connor Ronan,CM-R,1,64,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,223369,Kevin Nisbet,CF-L,1,52,0,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,223369,Kevin Nisbet,CF-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,304205,Mitchy Ntelo,CF-R,1,45,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,236121,Toyosi Olusanya,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-12,Kilmarnock,Aberdeen,Aberdeen,A,385545,Gavin Molloy,SUB,0,26,0,0,0,0,0,0,0,0,0,0,0,0
@@ -354,10 +354,10 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-13,Rangers,Celtic,Rangers,H,232289,James Penrice,LB,1,90,0,0,0,0,0,0,1,0,0,0,0,0
 5,2026-09-13,Rangers,Celtic,Rangers,H,231170,Dujon Sterling,RB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-13,Rangers,Celtic,Rangers,H,260027,Nicolas Raskin,CM-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-13,Rangers,Celtic,Rangers,H,283179,Daniel Neil,CM-R,1,23,2,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-13,Rangers,Celtic,Rangers,H,283179,Daniel Neil,CM-R,1,86,2,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-13,Rangers,Celtic,Rangers,H,340208,Djeidi Gassama,LM,1,85,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-13,Rangers,Celtic,Rangers,H,388617,Kim Min-Su,RM,1,74,0,0,0,0,0,0,0,0,0,0,0,0
-5,2026-09-13,Rangers,Celtic,Rangers,H,354979,Kevin Kelsy,F,1,59,1,0,0,0,0,0,0,0,0,0,0,0
+5,2026-09-13,Rangers,Celtic,Rangers,H,354979,Kevin Kelsy,F,1,87,1,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-13,Rangers,Celtic,Rangers,H,392280,Ryan Naderi,RCF,1,74,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-13,Rangers,Celtic,Rangers,H,345115,Badredine Bouanani,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
 5,2026-09-13,Rangers,Celtic,Rangers,H,405692,Vanja Dragojevic,SUB,0,4,0,0,0,0,0,0,0,0,0,0,0,0
@@ -371,7 +371,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 5,2026-09-13,Rangers,Celtic,Celtic,A,387200,Colby Donovan,RB,1,90,0,0,0,0,0,0,1,0,0,0,3,0
 5,2026-09-13,Rangers,Celtic,Celtic,A,84049,Callum McGregor,CM,1,90,0,0,0,0,0,0,0,0,0,0,3,0
 5,2026-09-13,Rangers,Celtic,Celtic,A,367926,Mika Baur,LM,1,90,0,0,0,0,0,0,0,0,0,0,3,0
-5,2026-09-13,Rangers,Celtic,Celtic,A,274522,Benjamin Nygren,RM,1,19,0,0,0,0,0,0,1,0,0,0,2,0
+5,2026-09-13,Rangers,Celtic,Celtic,A,274522,Benjamin Nygren,RM,1,64,0,0,0,0,0,0,1,0,0,0,2,0
 5,2026-09-13,Rangers,Celtic,Celtic,A,272624,Kasper Høgh,F,1,64,0,0,0,0,0,0,0,0,0,0,2,0
 5,2026-09-13,Rangers,Celtic,Celtic,A,303702,Sebastian Tounekti,LF,1,45,0,0,0,0,0,0,0,0,0,0,1,0
 5,2026-09-13,Rangers,Celtic,Celtic,A,367591,Camilo Durán,RF,1,77,0,0,0,0,0,0,0,0,0,0,3,0
@@ -400,8 +400,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,385545,Gavin Molloy,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,322761,Jack Milne,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,282970,Nesta Guinness-Walker,LB,1,90,0,0,0,0,0,0,0,0,0,0,0,0
-6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,147108,Nicky Devlin,RB,1,86,0,0,0,0,0,0,0,0,0,0,0,0
-6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,266493,Aremu Afeez,CM-L,1,36,0,0,0,0,0,0,0,0,0,0,0,0
+6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,147108,Nicky Devlin,RB,1,88,0,0,0,0,0,0,0,0,0,0,0,0
+6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,266493,Aremu Afeez,CM-L,1,88,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,217499,Brad Lyons,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,221950,Emmanuel Gyamfi,LM,1,14,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-10-31,Rangers,Aberdeen,Aberdeen,A,222453,Connor Ronan,RM,1,88,0,0,0,0,0,0,0,0,0,0,0,0
@@ -436,8 +436,8 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,157670,Joe Newell,LM,1,74,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,330824,Miguel Chaiwa,RM,1,90,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,418350,Owen Elding,F,1,74,0,0,0,0,0,0,0,0,0,0,0,0
-6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,220683,Jamie McGrath,AM-L,1,42,0,0,0,0,0,0,0,0,0,0,0,0
-6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,139748,Martin Boyle,AM-R,1,19,0,0,0,0,0,0,0,0,0,0,0,0
+6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,220683,Jamie McGrath,AM-L,1,85,0,0,0,0,0,0,0,0,0,0,0,0
+6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,139748,Martin Boyle,AM-R,1,85,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,145819,Callum Wright,SUB,0,16,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,194180,Nicky Cadden,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
 6,2026-11-01,Heart of Midlothian,Hibernian,Hibernian,A,146577,Grant Hanley,SUB,0,5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -449,7 +449,7 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-12-13,Hibernian,Rangers,Hibernian,H,288580,Josh Mulligan,RB,1,90,0,0,0,0,3,0,0,0,0,0,3,0
 7,2026-12-13,Hibernian,Rangers,Hibernian,H,220683,Jamie McGrath,AM,1,90,0,1,1,0,1,3,0,0,0,0,3,0
 7,2026-12-13,Hibernian,Rangers,Hibernian,H,157670,Joe Newell,LM,1,78,0,0,0,0,0,1,0,0,0,0,2,0
-7,2026-12-13,Hibernian,Rangers,Hibernian,H,330824,Miguel Chaiwa,RM,1,90,0,0,1,0,3,3,0,1,0,0,2,0
+7,2026-12-13,Hibernian,Rangers,Hibernian,H,330824,Miguel Chaiwa,RM,1,78,0,0,1,0,3,3,0,1,0,0,2,0
 7,2026-12-13,Hibernian,Rangers,Hibernian,H,418350,Owen Elding,F,1,90,0,0,0,0,1,1,0,0,0,0,3,0
 7,2026-12-13,Hibernian,Rangers,Hibernian,H,139748,Martin Boyle,AM-L,1,86,0,0,0,0,1,3,0,0,0,0,3,0
 7,2026-12-13,Hibernian,Rangers,Hibernian,H,145819,Callum Wright,AM-R,1,90,1,0,1,1,1,2,0,0,0,0,3,0
@@ -462,11 +462,11 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 7,2026-12-13,Hibernian,Rangers,Rangers,A,322732,Emmanuel Fernandez,CD-R,1,90,0,0,2,0,2,0,0,0,0,0,1,0
 7,2026-12-13,Hibernian,Rangers,Rangers,A,232289,James Penrice,LB,1,90,0,0,2,1,5,2,0,0,0,0,1,0
 7,2026-12-13,Hibernian,Rangers,Rangers,A,351372,Olwethu Makhanya,RB,1,90,0,0,0,0,2,0,0,0,0,0,1,0
-7,2026-12-13,Hibernian,Rangers,Rangers,A,388617,Kim Min-Su,AM,1,72,1,1,4,3,0,1,0,0,0,0,1,0
+7,2026-12-13,Hibernian,Rangers,Rangers,A,388617,Kim Min-Su,AM,1,90,1,1,4,3,0,1,0,0,0,0,1,0
 7,2026-12-13,Hibernian,Rangers,Rangers,A,260027,Nicolas Raskin,LM,1,90,0,0,0,0,1,1,0,0,0,0,1,0
 7,2026-12-13,Hibernian,Rangers,Rangers,A,283179,Daniel Neil,RM,1,22,0,0,0,0,1,0,0,0,0,0,0,0
-7,2026-12-13,Hibernian,Rangers,Rangers,A,392280,Ryan Naderi,F,1,86,1,0,3,1,1,2,0,0,0,0,1,0
-7,2026-12-13,Hibernian,Rangers,Rangers,A,340208,Djeidi Gassama,AM-L,1,9,1,0,1,1,0,4,0,0,0,0,1,0
+7,2026-12-13,Hibernian,Rangers,Rangers,A,392280,Ryan Naderi,F,1,90,1,0,3,1,1,2,0,0,0,0,1,0
+7,2026-12-13,Hibernian,Rangers,Rangers,A,340208,Djeidi Gassama,AM-L,1,83,1,0,1,1,0,4,0,0,0,0,1,0
 7,2026-12-13,Hibernian,Rangers,Rangers,A,345115,Badredine Bouanani,AM-R,1,90,0,0,6,2,1,3,0,0,0,0,1,0
 7,2026-12-13,Hibernian,Rangers,Rangers,A,354979,Kevin Kelsy,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 7,2026-12-13,Hibernian,Rangers,Rangers,A,212953,Ben Godfrey,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0

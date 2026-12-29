@@ -1,9 +1,9 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-20,2027-01-02,15:30,Aberystwyth,Carmarthen Town,WAL_20270102T1430_aberystwyth_vs_carmarthen-town,0.3201,,,,no
-20,2027-01-02,15:00,Ynyshir Albions,Caerau Ely,WAL_20270102T1400_ynyshir-albions_vs_caerau-ely,0.6934,,,,yes
-20,2027-01-02,15:00,Trethomas Bluebirds,Newport City,WAL_20270102T1400_trethomas-bluebirds_vs_newport-city,0.6975,,,,yes
+20,2027-01-02,15:30,Aberystwyth,Carmarthen Town,WAL_20270102T1430_aberystwyth_vs_carmarthen-town,0.3201,1.29,7BetUK,-0.5870,no
+20,2027-01-02,15:00,Ynyshir Albions,Caerau Ely,WAL_20270102T1400_ynyshir-albions_vs_caerau-ely,0.6934,1.42,7BetUK,-0.0154,yes
+20,2027-01-02,15:00,Trethomas Bluebirds,Newport City,WAL_20270102T1400_trethomas-bluebirds_vs_newport-city,0.6975,1.38,7BetUK,-0.0374,yes
 20,2027-01-02,15:00,Pure Swansea,Afan Lido,WAL_20270102T1400_pure-swansea_vs_afan-lido,0.6800,,,,yes
-20,2027-01-02,15:00,Pontypridd,Treowen,WAL_20270102T1400_pontypridd-united_vs_treowen,0.7499,,,,yes
-20,2027-01-02,15:00,Pontardawe,Llanelli,WAL_20270102T1400_pontardawe_vs_llanelli,0.7423,,,,yes
-20,2027-01-02,15:00,Cardiff Draconians,Caerphilly,WAL_20270102T1400_cardiff-draconians_vs_caerphilly,0.7635,,,,yes
-20,2027-01-02,15:00,Baglan Dragons,Llantwit Major,WAL_20270102T1400_baglan-dragons_vs_llantwit-major,0.5262,,,,no
+20,2027-01-02,15:00,Pontypridd,Treowen,WAL_20270102T1400_pontypridd-united_vs_treowen,0.7499,1.33,7BetUK,-0.0026,yes
+20,2027-01-02,15:00,Pontardawe,Llanelli,WAL_20270102T1400_pontardawe_vs_llanelli,0.7423,1.42,7BetUK,+0.0540,yes
+20,2027-01-02,15:00,Cardiff Draconians,Caerphilly,WAL_20270102T1400_cardiff-draconians_vs_caerphilly,0.7635,1.42,7BetUK,+0.0842,yes
+20,2027-01-02,15:00,Baglan Dragons,Llantwit Major,WAL_20270102T1400_baglan-dragons_vs_llantwit-major,0.5262,1.57,7BetUK,-0.1738,no

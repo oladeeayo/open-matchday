@@ -1,11 +1,11 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-20,2027-01-03,17:30,Treviso,Trento,ITA_20270103T1630_treviso_vs_trento,0.3643,,,,no
-20,2027-01-03,17:30,Renate,Alcione Milano,ITA_20270103T1630_renate_vs_alcione-milano,0.5744,,,,no
-20,2027-01-03,17:30,Pergolettese,Cittadella,ITA_20270103T1630_pergolettese_vs_cittadella,0.4379,,,,no
-20,2027-01-03,17:30,Desenzano,Pro Vercelli,ITA_20270103T1630_desenzano-calvina_vs_pro-vercelli,0.3331,,,,no
-20,2027-01-03,17:30,Carpi,Brescia,ITA_20270103T1630_carpi_vs_union-brescia,0.5143,,,,no
-20,2027-01-03,14:30,Dolomiti Bellunesi,Folgore Caratese,ITA_20270103T1330_dolomiti-bellunesi_vs_folgore-caratese,0.4407,,,,no
-20,2027-01-03,14:30,Arzignano,Lecco,ITA_20270103T1330_arzignano_vs_lecco,0.4863,,,,no
-20,2027-01-03,14:30,AlbinoLeffe,Giana Erminio,ITA_20270103T1330_albinoleffe_vs_giana-erminio,0.6228,,,,yes
-20,2027-01-03,12:30,Lumezzane,Ospitaletto,ITA_20270103T1130_lumezzane_vs_ospitaletto,0.4215,,,,no
-20,2027-01-02,14:30,Novara,Juventus U23,ITA_20270102T1330_novara_vs_juventus,0.4262,,,,no
+20,2027-01-03,17:30,Treviso,Trento,ITA_20270103T1630_treviso_vs_trento,0.3643,2.10,Paddy Power,-0.2350,no
+20,2027-01-03,17:30,Renate,Alcione Milano,ITA_20270103T1630_renate_vs_alcione-milano,0.5744,2.00,Paddy Power,+0.1489,no
+20,2027-01-03,17:30,Pergolettese,Cittadella,ITA_20270103T1630_pergolettese_vs_cittadella,0.4379,2.10,Paddy Power,-0.0804,no
+20,2027-01-03,17:30,Desenzano,Pro Vercelli,ITA_20270103T1630_desenzano-calvina_vs_pro-vercelli,0.3331,2.10,Skybet,-0.3005,no
+20,2027-01-03,17:30,Carpi,Brescia,ITA_20270103T1630_carpi_vs_union-brescia,0.5143,2.00,Skybet,+0.0287,no
+20,2027-01-03,14:30,Dolomiti Bellunesi,Folgore Caratese,ITA_20270103T1330_dolomiti-bellunesi_vs_folgore-caratese,0.4407,2.20,7BetUK,-0.0305,no
+20,2027-01-03,14:30,Arzignano,Lecco,ITA_20270103T1330_arzignano_vs_lecco,0.4863,2.10,Paddy Power,+0.0213,no
+20,2027-01-03,14:30,AlbinoLeffe,Giana Erminio,ITA_20270103T1330_albinoleffe_vs_giana-erminio,0.6228,2.10,Paddy Power,+0.3078,yes
+20,2027-01-03,12:30,Lumezzane,Ospitaletto,ITA_20270103T1130_lumezzane_vs_ospitaletto,0.4215,2.10,Paddy Power,-0.1149,no
+20,2027-01-02,14:30,Novara,Juventus U23,ITA_20270102T1330_novara_vs_juventus,0.4262,2.20,Paddy Power,-0.0623,no
