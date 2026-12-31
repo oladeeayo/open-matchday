@@ -1,15 +1,53 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,7BetUK,2.0,3.6,2.86,1.83,3.67,3.2
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Betfair,1.95,3.7,2.88,1.8,3.8,3.6
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,SpreadEX,2.0,3.8,2.8,2.05,3.6,2.8
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Ladbrokes,1.95,3.7,3.0,2.0,3.6,3.0
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Skybet,1.95,3.5,2.8,1.75,3.5,3.3
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Paddy Power,2.0,3.75,2.88,1.8,3.8,3.6
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,10bet,2.0,3.7,2.85,1.95,3.6,3.0
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Betway,2.05,3.8,2.9,1.85,3.8,3.25
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Coral,1.95,3.7,3.0,2.0,3.6,3.0
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,BetMGM.uk,1.95,3.75,2.9,1.83,3.75,3.4
 ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Betfred,2.0,3.6,2.88,1.8,3.6,3.5
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,BetMGM.uk,1.95,3.75,2.9,1.83,3.75,3.4
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Betfair,1.95,3.7,2.88,1.8,3.8,3.6
 ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,BetUK,1.98,3.7,3.0,1.83,3.75,3.4
-ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Unibetuk,1.98,3.75,3.0,1.88,3.75,3.25
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,SpreadEX,2.0,3.8,2.8,2.05,3.6,2.8
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Betway,2.05,3.8,2.9,1.85,3.8,3.25
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Ladbrokes,1.95,3.7,3.0,2.0,3.6,3.0
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Coral,1.95,3.7,3.0,2.0,3.6,3.0
 ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Midnite,2.0,3.75,2.88,2.0,3.6,2.9
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Skybet,1.95,3.5,2.8,1.75,3.5,3.3
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,10bet,2.0,3.7,2.85,1.95,3.6,3.0
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Unibetuk,1.98,3.75,3.0,1.88,3.75,3.25
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,7BetUK,2.0,3.6,2.86,1.83,3.67,3.2
+ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,Paddy Power,2.0,3.75,2.88,1.8,3.8,3.6
+ENG_20270102T1500_whyteleafe_vs_ramsgate,YehgDmId,William Hill,2.75,3.75,2.05,2.75,3.75,2.05
+ENG_20270102T1500_whyteleafe_vs_ramsgate,YehgDmId,7BetUK,2.75,3.75,2.0,2.75,3.75,2.0
+ENG_20270102T1500_whyteleafe_vs_ramsgate,YehgDmId,Unibetuk,2.8,3.75,2.1,2.8,3.75,2.1
+ENG_20270102T1500_whyteleafe_vs_ramsgate,YehgDmId,Betfred,2.75,3.75,2.05,2.75,3.75,2.05
+ENG_20270102T1500_welling_vs_cray-wanderers,jw2P1dVI,Betfred,2.0,3.5,3.0,1.95,3.6,3.0
+ENG_20270102T1500_welling_vs_cray-wanderers,jw2P1dVI,Unibetuk,1.98,3.6,3.1,1.98,3.6,3.1
+ENG_20270102T1500_welling_vs_cray-wanderers,jw2P1dVI,7BetUK,1.95,3.5,3.0,1.93,3.6,3.0
+ENG_20270102T1500_st-albans_vs_cheshunt,IP3H3I06,Unibetuk,1.4,4.5,5.75,1.4,4.5,5.75
+ENG_20270102T1500_st-albans_vs_cheshunt,IP3H3I06,Betfred,1.4,4.33,5.5,1.4,4.33,6.0
+ENG_20270102T1500_st-albans_vs_cheshunt,IP3H3I06,William Hill,1.44,4.33,5.0,1.44,4.33,5.0
+ENG_20270102T1500_st-albans_vs_cheshunt,IP3H3I06,7BetUK,1.38,4.33,5.67,1.38,4.33,5.67
+ENG_20270102T1500_maldon-tiptree_vs_brentwood,Aa095vWg,7BetUK,2.71,3.67,2.05,2.71,3.67,2.05
+ENG_20270102T1500_maldon-tiptree_vs_brentwood,Aa095vWg,Betfred,2.63,3.6,2.15,2.63,3.75,2.1
+ENG_20270102T1500_maldon-tiptree_vs_brentwood,Aa095vWg,Unibetuk,2.7,3.6,2.15,2.7,3.6,2.15
+ENG_20270102T1500_enfield-town_vs_wingate-finchley,t21WCMwK,William Hill,1.57,4.2,4.2,1.57,4.2,4.2
+ENG_20270102T1500_enfield-town_vs_wingate-finchley,t21WCMwK,Unibetuk,1.48,4.35,5.0,1.48,4.35,5.0
+ENG_20270102T1500_enfield-town_vs_wingate-finchley,t21WCMwK,7BetUK,1.44,4.2,5.0,1.44,4.2,5.0
+ENG_20270102T1500_enfield-town_vs_wingate-finchley,t21WCMwK,Betfred,1.44,4.2,5.0,1.44,4.2,5.0
+ENG_20270102T1500_eastbourne-borough_vs_lewes,Ee9pkJoD,Betfred,1.62,4.0,4.0,1.62,4.0,4.0
+ENG_20270102T1500_eastbourne-borough_vs_lewes,Ee9pkJoD,Unibetuk,1.62,4.0,4.0,1.62,4.0,4.0
+ENG_20270102T1500_eastbourne-borough_vs_lewes,Ee9pkJoD,7BetUK,1.65,3.8,3.8,1.65,3.8,3.8
+ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,6V5xiuH0,Betfred,2.63,3.75,2.1,2.63,3.75,2.1
+ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,6V5xiuH0,William Hill,2.7,3.7,2.1,2.7,3.7,2.1
+ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,6V5xiuH0,7BetUK,2.71,3.67,2.05,2.71,3.67,2.05
+ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,6V5xiuH0,Unibetuk,2.7,3.6,2.15,2.7,3.6,2.15
+ENG_20270102T1500_chatham_vs_dartford,xYn2701s,William Hill,2.9,3.7,2.0,2.9,3.7,2.0
+ENG_20270102T1500_chatham_vs_dartford,xYn2701s,7BetUK,2.86,3.6,2.0,2.86,3.6,2.0
+ENG_20270102T1500_chatham_vs_dartford,xYn2701s,Betfred,2.88,3.75,1.95,2.88,3.6,2.0
+ENG_20270102T1500_chatham_vs_dartford,xYn2701s,Unibetuk,2.9,3.6,2.05,2.9,3.6,2.05
+ENG_20270102T1500_carshalton_vs_three-bridges,YH7Uh1nl,7BetUK,1.96,3.75,2.83,1.96,3.75,2.83
+ENG_20270102T1500_carshalton_vs_three-bridges,YH7Uh1nl,Betfred,1.95,3.75,2.88,1.95,3.75,2.88
+ENG_20270102T1500_carshalton_vs_three-bridges,YH7Uh1nl,Unibetuk,1.98,3.75,3.0,1.98,3.75,3.0
+ENG_20270102T1500_burgess-hill_vs_whitehawk,UotcB92F,Betfred,1.33,4.5,6.5,1.33,4.6,6.5
+ENG_20270102T1500_burgess-hill_vs_whitehawk,UotcB92F,7BetUK,1.38,4.5,5.5,1.38,4.5,5.5
+ENG_20270102T1500_burgess-hill_vs_whitehawk,UotcB92F,Unibetuk,1.37,4.5,6.5,1.37,4.5,6.5
+ENG_20270102T1500_aveley_vs_stanway-rovers,MLxkDVX2,7BetUK,1.35,4.5,6.0,1.35,4.5,6.0
+ENG_20270102T1500_aveley_vs_stanway-rovers,MLxkDVX2,Unibetuk,1.33,4.75,7.0,1.33,4.75,7.0
+ENG_20270102T1500_aveley_vs_stanway-rovers,MLxkDVX2,Betfred,1.3,4.6,7.0,1.3,4.6,7.0

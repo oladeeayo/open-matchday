@@ -7422,3 +7422,378 @@ gw,date,home,away,team,side,player_id,name,position,starter,minutes,goals,assist
 21,2026-12-26,Stevenage,Reading,Reading,A,243401,Andy Rinomhota,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
 21,2026-12-26,Stevenage,Reading,Reading,A,180459,Jamie Reid,SUB,0,4,0,0,0,0,0,1,0,0,0,0,0,0
 21,2026-12-26,Stevenage,Reading,Reading,A,137433,Josh Knight,SUB,0,15,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,255621,Josef Bursik,G,1,90,0,0,0,0,0,0,0,0,0,6,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,22125,Dan Sweeney,CD,1,65,0,0,0,0,0,0,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,270304,Steve Seddon,CD-L,1,90,0,0,0,0,1,1,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,324680,Isaac Ogundere,CD-R,1,85,0,0,0,0,1,1,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,218824,James Tilley,LB,1,45,0,0,1,0,0,0,0,0,0,0,2,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,330236,Aron Sasu,RB,1,90,0,0,1,0,1,1,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,374222,Ollie Harrison,CM,1,90,0,0,0,0,2,0,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,241311,Callum Maycock,CM-L,1,73,0,0,0,0,2,0,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,347289,Zack Nelson,CM-R,1,90,0,0,0,0,1,1,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,393668,Harry Hedges,CF-L,1,64,0,0,0,0,0,0,0,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,141329,Jayden Stockley,CF-R,1,90,0,0,3,1,4,2,1,0,0,0,3,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,75642,Ryan Johnson,SUB,0,45,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,197233,Myles Hippolyte,SUB,0,17,0,0,1,0,1,0,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,191562,Harry Cornick,SUB,0,26,1,0,1,1,0,0,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,151123,Andy Yiadom,SUB,0,5,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,AFC Wimbledon,H,372020,Freddie Simmonds,SUB,0,25,0,0,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,141147,James Shea,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,277138,George Johnston,CD-L,1,90,0,0,0,0,0,2,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,236457,Mads Andersen,CD-R,1,69,0,0,0,0,1,2,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,16040,Liam Walsh,DM,1,24,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,200911,Joseph Johnson,LB,1,90,0,0,1,0,0,2,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,294280,Isaiah Jones,RB,1,90,0,1,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,157473,Jordan Clark,CM-L,1,90,0,0,0,0,0,2,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,347049,Daniel Gore,CM-R,1,90,0,0,0,0,2,1,1,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,346915,Callum Marshall,LM,1,69,0,0,2,2,0,0,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,367452,Jake Richards,RM,1,69,0,0,3,2,1,1,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,155228,Nahki Wells,F,1,75,3,0,5,3,1,0,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,347313,Jamie Donley,SUB,0,66,0,0,1,1,1,1,0,0,0,0,1,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,227709,Hakeem Odofin,SUB,0,21,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,179476,Devante Cole,SUB,0,15,0,0,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,296466,Shayden Morris,SUB,0,21,0,0,1,1,0,1,0,0,0,0,0,0
+22,2026-12-29,AFC Wimbledon,Luton Town,Luton Town,A,235695,Kasey Palmer,SUB,0,21,0,0,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,298520,Cieran Slicker,G,1,90,0,0,0,0,0,0,0,0,0,1,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,324687,Connor O'Riordan,CD-L,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,328491,Isaac Smith,CD-R,1,90,0,0,0,0,2,2,1,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,284030,Jubril Adesope Okedina,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,331062,Sam Gale,RB,1,90,0,0,0,0,4,0,1,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,20016,Patrick Kelly,AM,1,65,0,0,0,0,1,2,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,367458,Vimal Yoganathan,LM,1,80,0,0,2,1,1,1,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,367457,Jonathan Bland,RM,1,90,0,1,2,0,2,0,1,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,325134,Mackenzie Kirk,F,1,80,2,0,3,3,1,0,1,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,362491,Ben Touré,AM-L,1,27,0,0,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,389683,Luke Alker,AM-R,1,65,0,0,2,0,2,0,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,332529,Reyes Cleary,SUB,0,25,0,0,2,1,2,0,0,0,0,0,0,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,284355,Luca Connell,SUB,0,25,0,1,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,307164,Ziyad Larkeche,SUB,0,10,1,0,2,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,199824,Cameron McGeehan,SUB,0,63,1,0,1,1,0,0,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Barnsley,H,336928,Clayton Taylor,SUB,0,10,0,0,1,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,388198,Kamil Dudek,G,1,90,0,0,0,0,0,0,0,0,0,3,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,241131,Curtis Tilt,CD,1,90,0,0,1,1,1,1,1,0,0,0,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,365333,Harvey Araujo,CD-L,1,90,0,0,0,0,0,3,0,0,0,0,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,251918,Toby Sibbick,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,409548,Sulyman Krubally,CM-L,1,90,0,0,0,0,2,2,0,0,0,0,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,159449,George Evans,CM-R,1,90,0,0,0,0,0,0,0,0,0,0,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,358580,Emeka Adeile,LM,1,90,0,0,0,0,1,3,0,0,0,0,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,286355,Kyran Lofthouse,RM,1,90,1,0,2,1,1,0,1,0,0,0,4,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,3098400,Gbemi Kingslyn Arubi,F,1,45,0,0,1,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,295544,Raphael Borges Rodrigues,CF-L,1,88,0,1,0,0,2,1,0,0,0,0,3,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,367142,Caylon Vickers,CF-R,1,59,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,414601,Zac Scutt,SUB,0,2,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,307075,Matthew Dennis,SUB,0,45,0,0,1,0,1,1,0,0,0,0,3,0
+22,2026-12-29,Barnsley,Burton Albion,Burton Albion,A,358407,Mark O’Mahony,SUB,0,31,0,0,0,0,0,3,0,0,0,0,2,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,3124486,Ollie Hunter,,0,10,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,304057,Jordan Brown,,0,65,0,0,3,1,1,1,1,0,0,0,2,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,255915,Josh Bowler,,0,24,0,0,1,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,365342,Finley Munroe,,0,24,0,0,0,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,308012,Tom Bloxham,,0,25,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,231265,Bailey Peacock-Farrell,G,1,90,0,0,0,0,0,0,0,0,0,5,3,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,395886,Oluchukwu Nwankwo,CD-L,1,80,0,0,0,0,0,2,0,0,0,0,3,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,279122,Andy Lyons,CD-R,1,90,0,0,0,0,1,4,0,0,0,0,3,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,277029,Albie Morgan,SW,1,14,0,0,0,0,1,0,0,1,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,308562,Zachary Ashworth,LB,1,90,0,0,0,0,1,0,0,0,0,0,3,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,251412,Jordan Williams,RB,1,90,0,0,0,0,0,1,0,0,0,0,3,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,349182,Karoy Anderson,CM,1,90,0,0,0,0,2,0,1,0,0,0,3,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,223455,Hayden Coulson,LM,1,66,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,275713,Ilmari Niskanen,RM,1,25,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,214801,Jerry Yates,CF-L,1,65,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Blackpool,Bradford City,Blackpool,H,192029,Dion Charles,CF-R,1,66,0,0,0,0,0,1,0,0,0,0,2,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,239250,Jon McCracken,G,1,90,0,0,0,0,0,0,0,0,0,1,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,227435,Macaulay Gillesphey,CD,1,90,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,398707,George Pratt,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,192197,Matthew Pennington,CD-R,1,90,0,0,3,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,234695,Callum Connolly,CM-L,1,27,1,0,3,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,206250,Adam Phillips,CM-R,1,90,0,0,3,1,1,0,1,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,192360,Ibou Touray,LM,1,90,0,0,1,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,266424,Josh Neufville,RM,1,75,0,1,1,1,0,1,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,203649,Jake Beesley,F,1,62,0,0,2,1,3,0,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,251071,Stephen Humphrys,CF-L,1,62,1,0,3,2,2,0,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,249814,George Lapslie,CF-R,1,90,1,0,1,1,1,2,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,150469,Nick Powell,SUB,0,28,0,0,2,0,2,1,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,250881,Corey O'Keefe,SUB,0,15,0,0,0,0,1,1,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,310821,Will Swan,SUB,0,28,0,0,2,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Blackpool,Bradford City,Bradford City,A,191598,Kayden Jackson,SUB,0,63,0,0,1,0,1,1,0,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,239343,Shamal George,G,1,90,0,0,0,0,0,0,0,0,0,4,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,380195,Deon Woodman,CD-L,1,66,0,0,0,0,2,0,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,213128,Omar Sowunmi,CD-R,1,90,0,0,1,0,2,2,1,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,175323,George Saville,DM,1,75,0,0,0,0,2,1,1,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,388466,Chanse Headman,LB,1,90,0,0,4,0,2,1,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,292408,Markus Ifill,RB,1,90,0,0,1,0,2,4,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,229917,Mitchell Pinnock,CM-L,1,90,0,1,2,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,346821,Jj Mckiernan,CM-R,1,58,0,0,2,0,1,0,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,386930,Ethon Archer,LM,1,75,0,0,2,1,2,5,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,270569,Mickel Miller,RM,1,90,0,0,2,1,1,3,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,213187,Victor Adeboyejo,F,1,58,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,251855,Nicke Kabamba,SUB,0,15,1,1,1,1,3,0,1,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,223853,Michael Cheek,SUB,0,32,1,0,1,1,0,1,0,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,369477,Nathan Paul-Lavely,SUB,0,15,0,0,1,1,1,0,0,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,333000,Kamil Conteh,SUB,0,32,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Bromley,H,350356,Kamarl Grant,SUB,0,24,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,246933,Jamie Cumming,G,1,90,0,0,0,0,0,0,0,0,0,3,2,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,269461,Ciaron Brown,CD-L,1,90,0,0,0,0,0,1,0,0,0,0,2,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,18973,Sam Long,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,2,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,179557,Jack Currie,LB,1,83,0,0,0,0,2,2,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,341407,Brodie Spencer,RB,1,90,0,0,0,0,1,1,0,0,0,0,2,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,293339,Tyler Goodrham,AM,1,83,1,0,3,2,4,0,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,367694,Kai Andrews,LM,1,90,0,0,0,0,1,1,0,0,0,0,2,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,196686,Cameron Brannagan,RM,1,90,0,0,2,1,0,0,0,0,0,0,2,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,311183,Gatlin O'Donkor,F,1,66,0,0,2,0,1,3,0,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,418444,Mo Missanga,AM-L,1,84,0,0,3,0,3,1,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,380307,Luka Lynch,AM-R,1,49,0,0,0,0,2,3,0,0,0,0,0,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,320328,Aidomo Emakhu,SUB,0,41,0,0,0,0,0,3,0,0,0,0,2,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,276899,Louie Sibley,SUB,0,7,0,0,1,1,0,0,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,179466,Greg Leigh,SUB,0,7,0,0,0,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,270477,Se-Jin Jeon,SUB,0,6,0,0,1,1,0,1,0,0,0,0,1,0
+22,2026-12-29,Bromley,Oxford United,Oxford United,A,68601,Mark Harris,SUB,0,12,0,0,0,0,1,0,0,1,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,260876,Jake Eastwood,G,1,90,0,0,0,0,0,0,0,0,0,5,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,276038,Kelland Watts,CD,1,90,0,0,1,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,367507,Callum Perry,CD-L,1,90,0,0,3,2,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,368863,Cathal Heffernan,CD-R,1,90,0,0,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,233070,Shane McLoughlin,CM-L,1,41,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,202331,Dominic Ball,CM-R,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,346904,Zak Bradshaw,LM,1,90,0,0,1,0,2,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,249727,Liam Bennett,RM,1,90,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,295808,Gassan Ahadme,F,1,90,0,0,1,0,4,8,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,398124,Raees Bangura-Williams,CF-L,1,66,0,0,0,0,1,1,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,281120,Ben Knight,CF-R,1,90,1,0,3,3,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,365006,Callum Stead,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,207537,Owen Moxon,SUB,0,49,0,0,3,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,169338,Pelly Ruddock Mpanzu,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Cambridge United,H,243641,Shayne Lavery,SUB,0,24,0,1,0,0,2,1,1,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,366485,Tommy Simkin,G,1,90,0,0,0,0,0,1,0,0,0,5,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,169615,Matty Pearson,CD,1,90,0,0,2,1,0,2,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,153078,James Husband,CD-L,1,77,0,0,1,1,0,1,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,321899,Sean Grehan,CD-R,1,90,0,0,1,1,4,0,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,284070,Robbie Gotts,CM-L,1,90,0,0,0,0,1,2,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,263123,Owen Bailey,CM-R,1,90,0,0,0,0,3,2,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,221992,Jack Senior,LM,1,77,0,0,2,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,218567,Jamie Sterry,RM,1,90,0,0,0,0,1,2,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,241085,Brandon Hanlan,F,1,69,0,0,3,1,1,1,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,251432,Alfie May,CF-L,1,69,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,167865,Jordan Thomas,CF-R,1,69,0,0,2,1,0,1,0,0,0,0,1,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,367504,Leon Ayinde,SUB,0,21,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,326244,Tommi O'Reilly,SUB,0,21,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,354016,Bayley Mccann,SUB,0,13,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,263140,Isaac Hutchinson,SUB,0,13,0,0,1,0,1,0,1,0,0,0,0,0
+22,2026-12-29,Cambridge United,Doncaster Rovers,Doncaster Rovers,A,5527,James Collins,SUB,0,21,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,240587,Nathan Baxter,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,276660,Rarmani Edmonds-Green,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,243503,William Forrester,CD-R,1,90,0,0,1,0,0,2,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,369482,Somtochukwu Boniface,LB,1,90,0,0,1,0,0,5,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,325536,Alfie Gilchrist,RB,1,90,0,0,0,0,1,0,1,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,127104,Aaron Connolly,AM,1,59,0,0,2,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,350633,Yusuf Akhamrich,LM,1,87,0,1,4,2,2,2,1,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,312247,Alex Gilbert,RM,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,306012,Dane Scarlett,F,1,58,1,0,2,1,1,0,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,286877,Idris El Mizouni,AM-L,1,90,0,0,3,2,1,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,308226,Charlie Wellens,AM-R,1,59,0,0,1,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,194113,Demetri Mitchell,SUB,0,31,0,0,1,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,280559,Joseph Olowu,SUB,0,3,0,0,1,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,290873,Armando Dobra,SUB,0,31,0,0,0,0,1,2,1,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leyton Orient,H,312533,Jaze Kabia,SUB,0,32,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,131897,David Cornell,G,1,90,0,0,0,0,0,0,0,0,0,4,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,207461,Harry Souttar,CD,1,90,0,0,0,0,1,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,277173,Warren O'Hora,CD-L,1,23,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,3099164,Ilari Akseli Kangasniemi,CD-R,1,90,0,0,0,0,1,0,1,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,378530,Harry Howell,LB,1,90,0,1,2,1,0,4,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,371701,Olabade Aluko,RB,1,51,0,0,0,0,4,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,159450,John Lundstram,CM-L,1,90,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,333417,Sammy Braybrooke,CM-R,1,90,0,0,0,0,1,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,328039,Kamari Doyle,LM,1,45,0,0,1,1,1,0,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,211756,Conor Chaplin,RM,1,69,0,0,1,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,250786,Liam Cullen,F,1,90,0,0,2,1,2,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,391457,Louis Page,SUB,0,21,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,356073,Jayden Joseph,SUB,0,21,1,0,1,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,284081,Caleb Okoli,SUB,0,46,0,0,0,0,3,1,1,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,243406,Emil Riis Jakobsen,SUB,0,45,0,0,1,1,0,0,0,0,0,0,1,0
+22,2026-12-29,Leyton Orient,Leicester City,Leicester City,A,273839,Will Alves,SUB,0,39,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,335402,Murphy Cooper,G,1,90,0,0,0,0,0,0,0,0,0,4,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,257736,Alex Hartridge,CD,1,90,0,0,1,0,1,1,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,261459,Jack Mackenzie,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,372859,Mathias Ross,CD-R,1,90,1,0,2,2,0,0,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,279789,Harvey White,CM-L,1,60,0,0,2,0,0,2,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,324706,Malachi Boateng,CM-R,1,76,0,0,1,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,236124,Tyreeq Bakinson,AM,1,90,0,0,0,0,1,1,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,3142467,Jared Robert Christopher Rendle,LM,1,60,0,0,0,0,1,0,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,267335,Matthew Sorinola,RM,1,67,0,0,0,0,0,2,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,150835,Will Evans,CF-L,1,60,0,0,3,1,0,0,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,346807,Aribim Pepple,CF-R,1,90,0,0,2,0,2,2,0,0,0,0,2,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,387933,Oliver Irow,SUB,0,30,0,0,1,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,334717,Bradley Ibrahim,SUB,0,14,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,290807,Xavier Amaechi,SUB,0,30,0,1,2,1,0,1,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,260874,Wes Harding,SUB,0,23,0,0,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Plymouth Argyle,H,290574,Caleb Watts,SUB,0,30,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,296464,Jay Matete,,0,18,0,0,0,0,1,0,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,328017,Elijah Campbell,,0,2,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,214546,Gethin Jones,,0,14,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,291269,William Dennis,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,147130,Curtis Nelson,CD,1,90,0,0,2,1,0,0,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,223588,Charlie Goode,CD-L,1,90,0,0,1,0,2,3,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,270591,Marvin Ekpiteta,CD-R,1,90,0,0,1,1,2,0,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,223831,Ryan Wintle,SW,1,90,0,0,1,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,194129,Daniel Barlaser,CM-L,1,90,0,0,2,1,0,0,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,403300,Ibrahim Fullah,CM-R,1,72,0,0,2,1,3,0,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,259479,Cohen Bramall,LM,1,90,0,0,0,0,2,0,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,291699,Samuel Silvera,RM,1,76,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,212351,Aaron Collins,CF-L,1,88,2,0,5,3,0,0,0,0,0,0,1,0
+22,2026-12-29,Plymouth Argyle,MK Dons,Milton Keynes Dons,A,176834,Callum Paterson,CF-R,1,90,0,1,2,0,0,2,0,0,0,0,1,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,190931,Joe Lumley,G,1,90,0,1,0,0,0,0,0,0,0,7,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,310606,Sil Swinkels,CD-L,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,223573,Ricardo Santos,CD-R,1,90,1,0,1,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,320720,Reece James,LB,1,70,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,354137,Jaden Heskey,RB,1,90,0,0,0,0,1,0,1,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,227781,Callum Slattery,AM,1,90,0,0,3,1,0,2,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,130079,Barry Bannan,LM,1,70,0,0,2,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,287894,Billy Mitchell,RM,1,90,1,0,3,3,0,1,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,326201,Mason Burstow,F,1,77,0,0,1,0,2,1,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,308315,Jordi Liongola,AM-L,1,64,1,0,3,1,1,1,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,357162,Kieran Morrison,AM-R,1,77,0,2,3,0,1,1,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,240588,Yan Valery,SUB,0,20,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,281729,Louie Barry,SUB,0,26,2,0,3,2,0,1,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,178089,Jamal Lowe,SUB,0,13,0,0,1,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,374129,Harry Gray,SUB,0,13,0,0,1,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Sheffield Wednesday,H,240688,Davis Kellior-Dunn,SUB,0,20,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,199732,Regan Hendry,,0,28,0,0,0,0,0,0,0,0,0,0,3,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,312539,Liam Thompson,,0,28,0,0,0,0,1,1,1,0,0,0,3,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,376395,Ollie Taylor,,0,16,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,190939,Baily Cargill,,0,15,0,0,2,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,98512,Lucas Akins,,0,31,0,0,0,0,1,1,0,0,0,0,3,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,223596,Liam Roberts,G,1,90,0,0,0,0,0,1,0,0,0,4,5,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,290875,Frazer Blake-Tracy,CD,1,90,0,0,0,0,1,3,0,0,0,0,5,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,214017,Ryan Sweeney,CD-L,1,62,0,0,0,0,1,0,0,0,0,0,2,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,164778,Deji Oshilaja,CD-R,1,90,0,0,0,0,1,0,0,0,0,0,5,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,200960,Louis Reed,SW,1,90,0,0,0,0,1,0,1,0,0,0,5,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,219391,Tyler Roberts,CM-L,1,62,0,0,5,4,0,0,0,0,0,0,2,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,291432,Jonathan Russell,CM-R,1,90,0,0,2,0,1,0,0,0,0,0,5,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,124266,Jordan Bow,LM,1,59,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,316545,Nathan Moriah-Welsh,RM,1,90,0,0,0,0,1,0,0,0,0,0,5,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,180496,Michael Smith,CF-L,1,59,0,0,1,1,1,0,1,0,0,0,2,0
+22,2026-12-29,Sheffield Wednesday,Mansfield Town,Mansfield Town,A,41384,David McGoldrick,CF-R,1,90,0,0,5,2,0,1,0,0,0,0,5,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,374218,Oliver Whatmuff,G,1,90,0,0,0,0,0,0,0,0,0,3,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,197321,Eoghan O'Connell,CD,1,90,0,1,1,0,2,1,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,324206,Ethan Pye,CD-L,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,306713,Kyron Gordon,CD-R,1,54,0,0,1,0,1,0,0,1,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,293213,Harry Wood,CM-L,1,90,0,0,1,0,2,0,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,304196,Lewis Bate,CM-R,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,259150,Joshua Dacres-Cogley,LM,1,90,0,0,0,0,1,3,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,133588,Ben Osborn,RM,1,59,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,207796,Kyle Wootton,F,1,90,0,0,1,1,3,1,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,243507,Jack Diamond,CF-L,1,74,1,0,2,1,1,2,0,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,329641,Ethan Ennis,CF-R,1,58,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,324168,Ryan Glover,SUB,0,32,0,0,0,0,2,0,0,1,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,391742,Jason Adigun,SUB,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,321911,Benoný Andrésson,SUB,0,16,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Stockport County,H,324436,Mamadou Jobe,SUB,0,31,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,42369,Matt Young,G,1,45,0,0,0,0,0,1,0,0,0,2,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,325200,Joe Low,CD,1,90,0,0,2,0,0,2,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,306818,Sean Roughan,CD-L,1,90,0,0,0,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,203336,Jack Whatmough,CD-R,1,76,0,0,2,0,2,0,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,183326,Cameron Humphreys,CM-L,1,90,0,0,2,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,194119,Ryan Ledson,CM-R,1,62,0,0,1,0,2,0,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,272855,Bali Mumba,LM,1,90,0,0,0,0,0,2,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,328865,Max Murray,RM,1,86,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,280813,Bojan Radulović,F,1,62,0,0,0,0,0,2,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,207774,Joseph Taylor,CF-L,1,90,1,0,4,3,1,1,0,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,304484,Sanches Fernandes,CF-R,1,90,0,0,0,0,2,3,1,0,0,0,1,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,296620,Ethan Brierley,SUB,0,28,0,0,0,0,1,0,1,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,191026,Marcus Myers-Harness,SUB,0,14,0,1,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,232282,Ashley Fletcher,SUB,0,28,0,0,2,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,217187,Lynden Gooch,SUB,0,4,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Stockport County,Huddersfield Town,Huddersfield Town,A,163197,Jak Alnwick,SUB,0,45,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,326249,Joseph Whitworth,G,1,90,0,0,0,0,0,0,0,0,0,2,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,324607,James Carragher,CD,1,90,0,0,0,0,1,0,1,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,307133,Jeremiah Mullen,CD-L,1,60,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,298519,Finley Burns,CD-R,1,90,0,0,1,0,3,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,137623,Charlie Gray,CM-L,1,90,0,1,2,0,0,2,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,267880,Jensen Weir,CM-R,1,90,0,0,3,0,4,4,1,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,242722,Jon Mellish,LM,1,60,0,0,0,0,2,0,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,245266,Fraser Murray,RM,1,78,0,0,0,0,0,2,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,299915,Christian Saydee,F,1,78,0,0,2,0,0,3,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,409936,Reece Greenhalgh,CF-L,1,78,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,393425,Bradley Burrowes,CF-R,1,90,0,0,1,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,393646,K'Marni Miller,SUB,0,12,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,400749,Reggie Walsh,SUB,0,30,0,0,1,1,3,1,1,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,374931,Akeel Higgins,SUB,0,12,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,178052,Morgan Fox,SUB,0,30,1,0,2,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Wigan Athletic,H,28761,Luke Harris,SUB,0,12,0,0,1,0,1,0,1,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,131819,James Belshaw,G,1,90,0,0,0,0,0,1,0,0,0,2,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,330601,Lucas Ness,CD,1,90,0,0,1,0,2,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,241450,Jacob Bedeau,CD-L,1,90,0,0,0,0,2,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,241041,James Gibbons,CD-R,1,90,0,0,2,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,271178,Scott Robertson,CM-L,1,90,0,0,1,0,5,0,1,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,251626,Max Sanders,CM-R,1,45,0,0,0,0,2,0,1,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,349102,Ishé Samuels-Smith,LM,1,45,0,1,0,0,2,0,1,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,264269,Nicholas Tsaroulla,RM,1,60,0,0,2,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,346474,Luka Smyth,F,1,90,0,0,2,0,1,3,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,116200,Conor Grant,CF-L,1,73,0,0,2,1,1,1,0,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,377956,Rory Finneran,CF-R,1,73,1,0,1,1,0,3,0,0,0,0,0,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,190529,Dean Campbell,SUB,0,17,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,389327,Luke Browne,SUB,0,30,0,0,0,0,0,0,1,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,371700,Hindolo Mustapha,SUB,0,17,0,0,1,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,158188,Jack Evans,SUB,0,45,0,0,0,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Wigan Athletic,Notts County,Notts County,A,279144,Oliver Cooper,SUB,0,45,0,0,0,0,1,2,0,0,0,0,1,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,196596,Joe Wildsmith,G,1,90,0,0,0,0,0,1,0,0,0,1,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,43187,Steve Cook,CD,1,90,0,0,1,0,2,0,1,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,289520,Anders Hagelskjaer,CD-L,1,81,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,172014,Connor Taylor,CD-R,1,90,0,0,1,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,261440,Ewan Henderson,CM-L,1,84,0,0,2,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,241089,Aaron Morley,CM-R,1,90,0,0,0,0,2,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,157232,Josh Scowen,AM,1,81,0,0,0,0,2,1,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,219160,Daniel Harvie,LM,1,90,1,1,2,1,2,2,1,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,190962,Fred Onyedinma,RM,1,81,0,0,2,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,301058,Jayden Wareham,CF-L,1,90,1,0,3,1,1,1,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,333591,Emre Tezgel,CF-R,1,74,1,0,4,3,1,1,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,332021,Malik Mothersille,SUB,0,9,0,0,0,0,1,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,321902,Jamie Mullins,SUB,0,16,1,0,2,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,176449,Luke Leahy,SUB,0,9,0,0,1,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,325539,Silko Thomas,SUB,0,6,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Wycombe Wanderers,H,127035,Dan Casey,SUB,0,9,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,343573,Tommy Setford,G,1,90,0,0,0,0,0,0,0,0,0,2,4,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,146631,Carl Piergianni,CD-L,1,90,0,0,0,0,1,0,0,0,0,0,4,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,328232,Kaelan Casey,CD-R,1,90,0,0,0,0,0,1,0,0,0,0,4,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,346504,Saxon Earley,LB,1,90,0,0,0,0,2,2,0,0,0,0,4,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,345112,Jasper Pattenden,RB,1,90,0,0,0,0,0,3,0,0,0,0,4,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,290187,Terry Taylor,CM-L,1,44,0,0,0,0,2,0,0,1,0,0,0,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,374056,Joe Knight,CM-R,1,58,0,0,1,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,326255,Wanya Marcal-Madivadua,LM,1,66,0,0,1,1,0,1,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,352892,Oliver Sanderson,RM,1,66,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,397221,Tugra Turhan,F,1,59,0,0,0,0,1,1,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,369870,Ben Broggio,RCF,1,45,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,92155,Jordan Roberts,SUB,0,24,0,0,0,0,1,0,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,112423,Josh Magennis,SUB,0,31,0,0,0,0,0,1,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,283194,Phoenix Patterson,SUB,0,24,0,0,0,0,0,1,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,126276,Matthew Smith,SUB,0,32,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Wycombe Wanderers,Stevenage,Stevenage,A,168711,Louis Thompson,SUB,0,45,0,0,0,0,0,2,0,0,0,0,3,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,228638,Joel Pereira,G,1,90,0,0,0,0,0,0,0,0,0,5,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,301486,Jeriel Dorsett,CD-L,1,90,0,0,3,0,1,1,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,262514,Paudie O'Conner,CD-R,1,90,0,0,2,1,1,0,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,324691,Paddy Lane,LB,1,80,0,0,2,0,1,2,1,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,268928,Udoka Godwin-Malife,RB,1,90,0,0,0,0,0,1,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,262513,Lewis Wing,CM-L,1,90,1,0,2,2,1,1,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,252901,Liam Fraser,CM-R,1,90,0,0,2,1,3,0,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,325557,Charlie Savage,LM,1,90,0,1,3,0,2,1,1,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,401428,Kyreece Lisbie,RM,1,77,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,215716,Jacob Brown,CF-L,1,76,0,0,6,2,0,1,0,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,348777,George Earthy,CF-R,1,77,0,0,3,1,0,0,0,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,337893,Daniel Kyerewaa,SUB,0,13,0,0,1,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,137433,Josh Knight,SUB,0,10,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,180459,Jamie Reid,SUB,0,14,0,0,0,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,240870,Randell Williams,SUB,0,1,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Reading,H,330313,Joshua Stokes,SUB,0,13,0,0,1,0,0,0,0,0,0,0,2,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,207804,Alex Bass,G,1,90,0,0,0,0,0,1,0,0,0,5,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,395774,Lucca Mendonça,CD-L,1,90,0,0,1,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,318358,Josh Feeney,CD-R,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,369499,Harley Mills,LB,1,90,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,369491,James Dornelly,RB,1,79,0,0,0,0,0,0,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,374147,Harry Ashfield,AM,1,90,0,1,4,3,2,1,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,357243,Ben Woods,LM,1,59,0,0,1,0,1,1,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,381475,Harrison Jones,RM,1,79,0,0,0,0,0,1,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,345631,Harry Leonard,F,1,90,2,0,4,3,0,0,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,306855,Owura Edwards,AM-L,1,90,0,0,1,0,3,0,0,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,403191,Bolu Shofowoke,AM-R,1,22,0,0,0,0,0,1,0,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,360077,Ethan Williams,SUB,0,68,0,0,2,1,1,0,1,0,0,0,1,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,336358,Brandon Khela,SUB,0,31,0,0,1,0,1,2,1,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,303686,Liam Kelly,SUB,0,11,0,0,0,0,0,0,0,0,0,0,0,0
+22,2026-12-29,Reading,Peterborough United,Peterborough United,A,296465,Carl Johnston,SUB,0,11,0,0,0,0,0,1,0,0,0,0,0,0

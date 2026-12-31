@@ -1,14 +1,13 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-25,2027-01-02,16:00,Spennymoor,Worksop,ENG_20270102T1500_spennymoor_vs_worksop,v1LUYO8t,2027-01-02T15:00:00Z,6,3.3,3.6,1.95,1.57,1.57,Paddy Power,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Spalding United,Hereford,ENG_20270102T1500_spalding-united_vs_hereford,EL4JR71D,2027-01-02T15:00:00Z,6,2.75,3.5,2.2,1.67,1.75,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,South Shields,Radcliffe,ENG_20270102T1500_south-shields_vs_radcliffe,Ys33Vk2l,2027-01-02T15:00:00Z,6,1.35,5.0,6.5,1.62,1.36,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Southport,Chorley,ENG_20270102T1500_southport_vs_chorley,6e1BTTW0,2027-01-02T15:00:00Z,6,3.25,3.4,2.05,1.73,1.85,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Scarborough,Chester,ENG_20270102T1500_scarborough-athletic_vs_chester,4SCXzCvR,2027-01-02T15:00:00Z,6,3.8,3.6,1.83,1.8,1.9,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Oxford City,King’s Lynn,ENG_20270102T1500_oxford-city_vs_king-s-lynn,d29PxY9E,2027-01-02T15:00:00Z,10,1.75,3.7,3.9,1.73,1.75,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Morecambe,Hebburn Town,ENG_20270102T1500_morecambe_vs_hebburn-town,48MwFUH7,2027-01-02T15:00:00Z,6,1.53,4.2,5.0,1.67,1.57,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Merthyr Town,Harborough,ENG_20270102T1500_merthyr-town_vs_harborough,r3LZB8aL,2027-01-02T15:00:00Z,6,2.1,3.7,2.75,1.45,1.5,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Hednesford,Macclesfield,ENG_20270102T1500_hednesford_vs_macclesfield,drJVGjme,2027-01-02T15:00:00Z,6,1.91,3.5,3.6,1.8,1.85,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Buxton,Darlington,ENG_20270102T1500_buxton_vs_darlington-fc,ARKNICIr,2027-01-02T15:00:00Z,6,1.9,3.8,3.4,1.55,1.57,Paddy Power,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,Bedford,Brackley Town,ENG_20270102T1500_bedford_vs_brackley,EeZiOYfL,2027-01-02T15:00:00Z,5,2.4,3.5,2.5,1.62,1.7,bet365,2026-12-29T19:02:43Z
-25,2027-01-02,16:00,AFC Telford,Marine,ENG_20270102T1500_telford_vs_marine,6VVqQfQ8,2027-01-02T15:00:00Z,6,1.91,3.6,3.3,1.67,1.7,bet365,2026-12-29T19:02:43Z
-24,2026-12-29,20:45,South Shields,Darlington,ENG_20261229T1945_south-shields_vs_darlington-fc,rLWCBeBF,2026-12-29T19:45:00Z,20,1.33,5.25,7.0,1.67,1.4,bet365,2026-12-29T19:02:43Z
+25,2027-01-02,16:00,Spennymoor,Worksop,ENG_20270102T1500_spennymoor_vs_worksop,v1LUYO8t,2027-01-02T15:00:00Z,12,3.5,3.75,1.85,1.57,1.58,Unibetuk,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Spalding United,Hereford,ENG_20270102T1500_spalding-united_vs_hereford,EL4JR71D,2027-01-02T15:00:00Z,8,2.7,3.3,2.4,1.73,1.73,bet365,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,South Shields,Radcliffe,ENG_20270102T1500_south-shields_vs_radcliffe,Ys33Vk2l,2027-01-02T15:00:00Z,8,1.3,5.5,7.5,1.73,1.4,bet365,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Southport,Chorley,ENG_20270102T1500_southport_vs_chorley,6e1BTTW0,2027-01-02T15:00:00Z,12,3.4,3.4,2.0,1.73,1.87,Betfair,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Scarborough,Chester,ENG_20270102T1500_scarborough-athletic_vs_chester,4SCXzCvR,2027-01-02T15:00:00Z,12,3.5,3.4,2.0,1.73,1.87,Betfair,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Oxford City,King’s Lynn,ENG_20270102T1500_oxford-city_vs_king-s-lynn,d29PxY9E,2027-01-02T15:00:00Z,12,1.95,3.6,3.4,1.67,1.73,Skybet,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Morecambe,Hebburn Town,ENG_20270102T1500_morecambe_vs_hebburn-town,48MwFUH7,2027-01-02T15:00:00Z,12,1.57,4.2,5.0,1.67,1.57,bet365,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Merthyr Town,Harborough,ENG_20270102T1500_merthyr-town_vs_harborough,r3LZB8aL,2027-01-02T15:00:00Z,8,2.15,3.75,2.8,1.45,1.47,Betfair,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Hednesford,Macclesfield,ENG_20270102T1500_hednesford_vs_macclesfield,drJVGjme,2027-01-02T15:00:00Z,12,2.05,3.4,3.3,1.73,1.87,Betfair,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Buxton,Darlington,ENG_20270102T1500_buxton_vs_darlington-fc,ARKNICIr,2027-01-02T15:00:00Z,12,1.85,3.8,3.6,1.53,1.58,Unibetuk,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,Bedford,Brackley Town,ENG_20270102T1500_bedford_vs_brackley,EeZiOYfL,2027-01-02T15:00:00Z,8,2.5,3.4,2.62,1.62,1.73,William Hill,2026-12-31T12:01:50Z
+25,2027-01-02,16:00,AFC Telford,Marine,ENG_20270102T1500_telford_vs_marine,6VVqQfQ8,2027-01-02T15:00:00Z,12,1.95,3.6,3.4,1.67,1.7,bet365,2026-12-31T12:01:50Z

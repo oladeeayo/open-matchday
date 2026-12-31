@@ -1,13 +1,9 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-13,2027-01-03,21:00,FUS Rabat,FAR Rabat,MAR_20270103T2000_fus-rabat_vs_far-rabat,4z9BHlH7,2027-01-03T20:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-13,2027-01-03,19:00,Raja Casablanca,Kawkab Marrakech,MAR_20270103T1800_raja-casablanca_vs_kawkab-marrakech,dA53JAne,2027-01-03T18:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-13,2027-01-03,17:00,Maghreb Fez,Union Touarga,MAR_20270103T1600_maghreb-fez_vs_union-touarga,Od7eLWHr,2027-01-03T16:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-13,2027-01-03,17:00,Berkane,Wydad AC,MAR_20270103T1600_berkane_vs_wydad-athletic,hEGPQhfL,2027-01-03T16:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-13,2027-01-02,21:00,IR Tanger,COD Meknes,MAR_20270102T2000_ir-tanger_vs_cod-meknes,6cIHSEP8,2027-01-02T20:00:00Z,6,2.45,2.85,3.0,2.2,2.7,bet365,2026-12-29T19:02:43Z
-13,2027-01-02,19:00,Widad Temara,Difaa El Jadidi,MAR_20270102T1800_widad-temara_vs_difaa-el-jadidi,E3VV4BX1,2027-01-02T18:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-13,2027-01-02,19:00,Renaissance Zemamra,Moghreb Tetouan,MAR_20270102T1800_renaissance-zemamra_vs_moghreb-tetouan,6wSN6X2k,2027-01-02T18:00:00Z,9,1.75,3.1,5.0,2.4,2.63,Skybet,2026-12-29T19:02:43Z
-13,2027-01-02,17:00,Hassania Agadir,Amal Tiznit,MAR_20270102T1600_hassania-agadir_vs_amal-tiznit,0v0jPuJG,2027-01-02T16:00:00Z,6,1.75,3.25,4.75,2.0,2.1,bet365,2026-12-29T19:02:43Z
-8,2026-12-30,21:00,Difaa El Jadidi,Maghreb Fez,MAR_20261230T2000_difaa-el-jadidi_vs_maghreb-fez,lnBM6gQk,2026-12-30T20:00:00Z,15,3.7,2.9,2.2,2.4,2.88,Betfair,2026-12-29T19:02:43Z
-8,2026-12-30,21:00,Berkane,FUS Rabat,MAR_20261230T2000_berkane_vs_fus-rabat,OI6GSzm9,2026-12-30T20:00:00Z,15,1.73,3.5,4.8,2.15,2.38,Skybet,2026-12-29T19:02:43Z
-8,2026-12-30,19:00,Wydad AC,FAR Rabat,MAR_20261230T1800_wydad-athletic_vs_far-rabat,dW4OQEHL,2026-12-30T18:00:00Z,16,2.88,3.1,2.5,1.8,2.1,10bet,2026-12-29T19:02:43Z
-8,2026-12-30,17:00,Widad Temara,Raja Casablanca,MAR_20261230T1600_widad-temara_vs_raja-casablanca,dCEU4Xf2,2026-12-30T16:00:00Z,16,3.5,3.2,2.15,2.0,2.35,bet365,2026-12-29T19:02:43Z
+13,2027-01-03,21:00,FUS Rabat,FAR Rabat,MAR_20270103T2000_fus-rabat_vs_far-rabat,4z9BHlH7,2027-01-03T20:00:00Z,0,,,,,,,2026-12-31T12:01:50Z
+13,2027-01-03,19:00,Raja Casablanca,Kawkab Marrakech,MAR_20270103T1800_raja-casablanca_vs_kawkab-marrakech,dA53JAne,2027-01-03T18:00:00Z,0,,,,,,,2026-12-31T12:01:50Z
+13,2027-01-03,17:00,Maghreb Fez,Union Touarga,MAR_20270103T1600_maghreb-fez_vs_union-touarga,Od7eLWHr,2027-01-03T16:00:00Z,0,,,,,,,2026-12-31T12:01:50Z
+13,2027-01-03,17:00,Berkane,Wydad AC,MAR_20270103T1600_berkane_vs_wydad-athletic,hEGPQhfL,2027-01-03T16:00:00Z,0,,,,,,,2026-12-31T12:01:50Z
+13,2027-01-02,21:00,IR Tanger,COD Meknes,MAR_20270102T2000_ir-tanger_vs_cod-meknes,6cIHSEP8,2027-01-02T20:00:00Z,12,2.62,2.8,3.0,2.3,3.0,Skybet,2026-12-31T12:01:50Z
+13,2027-01-02,19:00,Widad Temara,Difaa El Jadidi,MAR_20270102T1800_widad-temara_vs_difaa-el-jadidi,E3VV4BX1,2027-01-02T18:00:00Z,0,,,,,,,2026-12-31T12:01:50Z
+13,2027-01-02,19:00,Renaissance Zemamra,Moghreb Tetouan,MAR_20270102T1800_renaissance-zemamra_vs_moghreb-tetouan,6wSN6X2k,2027-01-02T18:00:00Z,12,1.73,3.25,5.3,2.5,2.75,Paddy Power,2026-12-31T12:01:50Z
+13,2027-01-02,17:00,Hassania Agadir,Amal Tiznit,MAR_20270102T1600_hassania-agadir_vs_amal-tiznit,0v0jPuJG,2027-01-02T16:00:00Z,12,1.78,3.3,4.5,2.15,2.38,Skybet,2026-12-31T12:01:50Z

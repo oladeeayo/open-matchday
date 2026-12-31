@@ -1,35 +1,9 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ALG_20270102T1300_rouisset_vs_oran,G4uEqMxP,7BetUK,2.17,2.75,3.4,2.17,2.75,3.4
-ALG_20270102T1300_rouisset_vs_oran,G4uEqMxP,Unibetuk,2.25,2.8,3.4,2.25,2.8,3.4
-ALG_20270102T1300_rouisset_vs_oran,G4uEqMxP,Betfred,2.15,2.8,3.3,2.15,2.8,3.3
-ALG_20270102T1300_biskra_vs_olympique-akbou,I9k10BYo,Betfred,2.8,2.75,2.5,2.8,2.75,2.5
-ALG_20270102T1300_biskra_vs_olympique-akbou,I9k10BYo,Unibetuk,2.85,2.8,2.55,2.85,2.8,2.55
-ALG_20270102T1300_biskra_vs_olympique-akbou,I9k10BYo,7BetUK,2.75,2.71,2.57,2.75,2.71,2.57
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,Ladbrokes,1.44,3.75,6.5,1.44,3.7,7.0
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,SpreadEX,1.4,3.7,7.5,1.44,3.6,6.5
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,Betfred,1.44,3.6,7.0,1.4,3.6,7.5
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,Betway,1.43,3.8,7.5,1.45,3.8,6.5
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,Coral,1.44,3.75,6.5,1.44,3.7,7.0
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,Unibetuk,1.45,3.75,7.5,1.45,3.75,7.0
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,10bet,1.45,3.6,7.25,1.45,3.7,7.0
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,William Hill,1.44,3.6,7.5,1.44,3.5,7.0
-ALG_20261230T1900_cr-belouizdad_vs_constantine,hUjYRdBM,7BetUK,1.46,3.5,6.67,1.4,3.6,8.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,William Hill,1.5,3.3,7.0,1.4,3.5,8.5
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Midnite,1.5,3.5,6.5,1.44,3.5,7.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Ladbrokes,1.48,3.5,6.5,1.36,3.9,8.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Coral,1.48,3.6,6.5,1.36,3.9,8.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Unibetuk,1.5,3.6,7.0,1.35,4.0,9.5
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,7BetUK,1.48,3.5,6.33,1.35,3.75,9.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,10bet,1.45,3.45,7.75,1.35,3.8,10.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Betway,1.5,3.5,7.0,1.36,4.0,9.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Parimatch.uk,1.4,3.1,6.0,1.33,3.25,7.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,BetUK,1.47,3.55,6.8,1.38,3.75,8.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,BetMGM.uk,1.45,3.55,6.5,1.38,3.75,8.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Betfred,1.44,3.4,7.0,1.4,3.5,8.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Talksportbet,1.4,3.1,6.0,1.33,3.25,7.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,SpreadEX,1.5,3.4,7.5,1.4,3.75,8.5
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Betano.co.uk,1.4,3.1,6.0,1.33,3.25,7.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Betfair,1.5,3.7,7.5,1.36,4.33,9.5
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,BetVictor,1.4,3.1,6.0,1.33,3.25,7.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Paddy Power,1.5,3.5,6.5,1.33,4.2,9.0
-ALG_20261229T1900_mc-alger_vs_saoura,UTz6tdQF,Skybet,1.5,3.4,6.25,1.33,4.0,8.0
+ALG_20270102T1300_rouisset_vs_oran,G4uEqMxP,Unibetuk,2.4,2.6,3.4,2.25,2.8,3.4
+ALG_20270102T1300_rouisset_vs_oran,G4uEqMxP,Betway,2.63,2.5,3.0,2.2,2.9,3.25
+ALG_20270102T1300_rouisset_vs_oran,G4uEqMxP,Betfred,2.3,2.6,3.3,2.15,2.8,3.3
+ALG_20270102T1300_rouisset_vs_oran,G4uEqMxP,7BetUK,2.43,2.45,3.33,2.17,2.75,3.4
+ALG_20270102T1300_biskra_vs_olympique-akbou,I9k10BYo,Betfred,2.63,2.5,2.88,2.8,2.75,2.5
+ALG_20270102T1300_biskra_vs_olympique-akbou,I9k10BYo,Unibetuk,2.75,2.5,3.1,2.85,2.8,2.55
+ALG_20270102T1300_biskra_vs_olympique-akbou,I9k10BYo,7BetUK,2.43,2.38,3.5,2.75,2.71,2.57
+ALG_20270102T1300_biskra_vs_olympique-akbou,I9k10BYo,Betway,2.6,2.5,3.1,2.8,2.88,2.5

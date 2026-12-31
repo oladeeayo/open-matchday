@@ -1,12 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-26,2027-01-02,16:00,Wimborne,Uxbridge,ENG_20270102T1500_wimborne_vs_uxbridge,jeLboGqR,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Taunton,Yate Town,ENG_20270102T1500_taunton-town_vs_yate,rVHjmxFE,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Poole,Plymouth Parkway,ENG_20270102T1500_poole-town_vs_plymouth-parkway,jyV4PYM7,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Havant & W,Chichester,ENG_20270102T1500_havant-waterlooville_vs_chichester-city,EDSJYx0L,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Hanwell Town,Berkhamsted,ENG_20270102T1500_hanwell-town_vs_berkhamsted-town,6mPBzaV8,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Gosport,Sholing,ENG_20270102T1500_gosport-borough_vs_sholing,vsXPCew2,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Evesham,Gloucester,ENG_20270102T1500_evesham_vs_gloucester-city,6TYHEH8k,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Chippenham,Malvern Town,ENG_20270102T1500_chippenham-town_vs_malvern-town,rBRdRfhe,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Chertsey,Hanworth,ENG_20270102T1500_chertsey-town_vs_hanworth-villa,AqEkTGNr,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Bracknell,Basingstoke,ENG_20270102T1500_bracknell-town_vs_basingstoke,2c7pXPOG,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
-26,2027-01-02,16:00,Bath,Frome,ENG_20270102T1500_bath-city_vs_frome-town,fX3xZof4,2027-01-02T15:00:00Z,0,,,,,,,2026-12-29T19:02:43Z
+26,2027-01-02,16:00,Wimborne,Uxbridge,ENG_20270102T1500_wimborne_vs_uxbridge,jeLboGqR,2027-01-02T15:00:00Z,7,2.4,3.4,2.6,1.67,1.84,Unibetuk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Taunton,Yate Town,ENG_20270102T1500_taunton-town_vs_yate,rVHjmxFE,2027-01-02T15:00:00Z,7,1.42,4.5,6.0,1.62,1.4,Betano.co.uk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Poole,Plymouth Parkway,ENG_20270102T1500_poole-town_vs_plymouth-parkway,jyV4PYM7,2027-01-02T15:00:00Z,7,2.15,3.5,2.88,1.58,1.67,Unibetuk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Havant & W,Chichester,ENG_20270102T1500_havant-waterlooville_vs_chichester-city,EDSJYx0L,2027-01-02T15:00:00Z,8,2.6,3.7,2.3,1.45,1.47,Parimatch.uk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Hanwell Town,Berkhamsted,ENG_20270102T1500_hanwell-town_vs_berkhamsted-town,6mPBzaV8,2027-01-02T15:00:00Z,8,2.5,3.4,2.5,1.7,1.91,William Hill,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Gosport,Sholing,ENG_20270102T1500_gosport-borough_vs_sholing,vsXPCew2,2027-01-02T15:00:00Z,8,2.3,3.6,2.6,1.52,1.62,Unibetuk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Evesham,Gloucester,ENG_20270102T1500_evesham_vs_gloucester-city,6TYHEH8k,2027-01-02T15:00:00Z,8,3.2,3.75,1.93,1.52,1.58,Unibetuk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Chippenham,Malvern Town,ENG_20270102T1500_chippenham-town_vs_malvern-town,rBRdRfhe,2027-01-02T15:00:00Z,7,1.95,3.67,3.1,1.5,1.54,Unibetuk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Chertsey,Hanworth,ENG_20270102T1500_chertsey-town_vs_hanworth-villa,AqEkTGNr,2027-01-02T15:00:00Z,8,2.8,3.75,2.1,1.48,1.53,BetVictor,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Bracknell,Basingstoke,ENG_20270102T1500_bracknell-town_vs_basingstoke,2c7pXPOG,2027-01-02T15:00:00Z,7,2.2,3.6,2.7,1.48,1.54,Unibetuk,2026-12-31T12:01:50Z
+26,2027-01-02,16:00,Bath,Frome,ENG_20270102T1500_bath-city_vs_frome-town,fX3xZof4,2027-01-02T15:00:00Z,7,1.67,3.9,4.25,1.65,1.65,Unibetuk,2026-12-31T12:01:50Z

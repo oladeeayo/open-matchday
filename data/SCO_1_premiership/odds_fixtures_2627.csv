@@ -1,13 +1,7 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-22,2027-01-03,15:30,St. Mirren,Aberdeen,SCO_20270103T1430_st-mirren_vs_aberdeen,0CiVKfXO,2027-01-03T14:30:00Z,16,2.4,3.65,2.8,1.62,1.73,bet365,2026-12-29T19:02:43Z
-22,2027-01-03,13:00,Rangers,Celtic,SCO_20270103T1200_rangers_vs_celtic,84ZNMG2C,2027-01-03T12:00:00Z,20,1.95,4.0,3.65,1.5,1.5,Unibetuk,2026-12-29T19:02:43Z
-22,2027-01-02,16:00,Motherwell,St. Johnstone,SCO_20270102T1500_motherwell_vs_st-johnstone,0vWFOxYa,2027-01-02T15:00:00Z,20,1.85,3.9,3.9,1.62,1.67,bet365,2026-12-29T19:02:43Z
-22,2027-01-02,16:00,Heart of Midlothian,Kilmarnock,SCO_20270102T1500_hearts_vs_kilmarnock,SQX7Qb3m,2027-01-02T15:00:00Z,20,1.4,5.25,7.0,1.62,1.44,bet365,2026-12-29T19:02:43Z
-22,2027-01-02,16:00,Falkirk,Hibernian,SCO_20270102T1500_falkirk_vs_hibernian,drsxWKuQ,2027-01-02T15:00:00Z,20,2.9,3.6,2.4,1.67,1.8,BetUK,2026-12-29T19:02:43Z
-22,2027-01-02,13:30,Dundee,Dundee United,SCO_20270102T1230_dundee-fc_vs_dundee-utd,jofj8HmJ,2027-01-02T12:30:00Z,16,2.8,3.75,2.3,1.57,1.67,bet365,2026-12-29T19:02:43Z
-21,2026-12-30,20:45,St. Johnstone,Heart of Midlothian,SCO_20261230T1945_st-johnstone_vs_hearts,IXerAwJ6,2026-12-30T19:45:00Z,20,5.2,4.5,1.6,1.6,1.52,Unibetuk,2026-12-29T19:02:43Z
-21,2026-12-30,20:45,Rangers,Dundee,SCO_20261230T1945_rangers_vs_dundee-fc,A7hzCalf,2026-12-30T19:45:00Z,20,1.17,10.0,17.0,2.15,1.33,Unibetuk,2026-12-29T19:02:43Z
-21,2026-12-30,20:45,Kilmarnock,Falkirk,SCO_20261230T1945_kilmarnock_vs_falkirk,2skSDLJs,2026-12-30T19:45:00Z,20,2.15,3.75,3.15,1.57,1.67,bet365,2026-12-29T19:02:43Z
-21,2026-12-30,20:45,Hibernian,St. Mirren,SCO_20261230T1945_hibernian_vs_st-mirren,6B3dJsdK,2026-12-30T19:45:00Z,20,1.7,4.0,4.7,1.7,1.73,bet365,2026-12-29T19:02:43Z
-21,2026-12-30,20:45,Dundee United,Celtic,SCO_20261230T1945_dundee-utd_vs_celtic,tYBAev4D,2026-12-30T19:45:00Z,20,5.6,5.0,1.53,1.48,1.37,Unibetuk,2026-12-29T19:02:43Z
-21,2026-12-30,20:45,Aberdeen,Motherwell,SCO_20261230T1945_aberdeen_vs_motherwell,Y782c0Z0,2026-12-30T19:45:00Z,20,2.22,3.7,3.0,1.62,1.73,bet365,2026-12-29T19:02:43Z
+22,2027-01-03,15:30,St. Mirren,Aberdeen,SCO_20270103T1430_st-mirren_vs_aberdeen,0CiVKfXO,2027-01-03T14:30:00Z,20,2.45,3.5,2.8,1.62,1.73,bet365,2026-12-31T12:01:50Z
+22,2027-01-03,13:00,Rangers,Celtic,SCO_20270103T1200_rangers_vs_celtic,84ZNMG2C,2027-01-03T12:00:00Z,20,1.8,4.2,4.2,1.57,1.58,Unibetuk,2026-12-31T12:01:50Z
+22,2027-01-02,16:00,Motherwell,St. Johnstone,SCO_20270102T1500_motherwell_vs_st-johnstone,0vWFOxYa,2027-01-02T15:00:00Z,20,2.0,3.6,3.7,1.75,1.8,10bet,2026-12-31T12:01:50Z
+22,2027-01-02,16:00,Heart of Midlothian,Kilmarnock,SCO_20270102T1500_hearts_vs_kilmarnock,SQX7Qb3m,2027-01-02T15:00:00Z,20,1.36,5.75,8.0,1.65,1.4,bet365,2026-12-31T12:01:50Z
+22,2027-01-02,16:00,Falkirk,Hibernian,SCO_20270102T1500_falkirk_vs_hibernian,drsxWKuQ,2027-01-02T15:00:00Z,20,3.2,3.5,2.25,1.65,1.8,bet365,2026-12-31T12:01:50Z
+22,2027-01-02,13:30,Dundee,Dundee United,SCO_20270102T1230_dundee-fc_vs_dundee-utd,jofj8HmJ,2027-01-02T12:30:00Z,16,3.0,3.7,2.3,1.57,1.67,bet365,2026-12-31T12:01:50Z
