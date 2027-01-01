@@ -1,10 +1,11 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-18,2027-01-04,21:00,Real Betis,Deportivo Alavés,ESP_20270104T2000_betis_vs_alaves,pMlqqatB,2027-01-04T20:00:00Z,20,1.71,4.2,5.0,1.65,1.62,Unibetuk,2026-12-31T12:01:50Z
-18,2027-01-03,21:00,Celta,RC Deportivo,ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,2027-01-03T20:00:00Z,20,1.95,3.55,4.2,1.91,2.0,Unibetuk,2026-12-31T12:01:50Z
-18,2027-01-03,18:30,Málaga CF,Elche CF,ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,2027-01-03T17:30:00Z,20,2.58,3.6,2.75,1.57,1.73,bet365,2026-12-31T12:01:50Z
-18,2027-01-03,16:15,Real Madrid,Getafe CF,ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,2027-01-03T15:15:00Z,20,1.1,13.5,29.0,2.63,1.33,bet365,2026-12-31T12:01:50Z
-18,2027-01-03,14:00,Villarreal CF,Sevilla FC,ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,2027-01-03T13:00:00Z,20,1.95,3.9,3.75,1.56,1.62,bet365,2026-12-31T12:01:50Z
-18,2027-01-02,21:00,RCD Espanyol de Barcelona,FC Barcelona,ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,2027-01-02T20:00:00Z,20,15.0,9.0,1.2,1.78,1.29,bet365,2026-12-31T12:01:50Z
-18,2027-01-02,18:30,Real Sociedad,CA Osasuna,ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,2027-01-02T17:30:00Z,20,1.67,4.33,5.0,1.67,1.62,Unibetuk,2026-12-31T12:01:50Z
-18,2027-01-02,16:15,Levante UD,Valencia CF,ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,2027-01-02T15:15:00Z,20,2.65,3.4,2.75,1.78,2.0,Skybet,2026-12-31T12:01:50Z
-18,2027-01-02,14:00,Rayo Vallecano,Atlético de Madrid,ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,2027-01-02T13:00:00Z,20,5.0,4.0,1.7,1.73,1.73,bet365,2026-12-31T12:01:50Z
+19,2027-01-08,21:00,Elche CF,Getafe CF,ESP_20270108T2000_elche_vs_getafe,OnAyNEOF,2027-01-08T20:00:00Z,12,2.38,3.2,3.2,2.0,2.38,Skybet,2027-01-01T06:10:48Z
+18,2027-01-04,21:00,Real Betis,Deportivo Alavés,ESP_20270104T2000_betis_vs_alaves,pMlqqatB,2027-01-04T20:00:00Z,20,1.71,4.2,5.0,1.65,1.62,Unibetuk,2027-01-01T06:10:48Z
+18,2027-01-03,21:00,Celta,RC Deportivo,ESP_20270103T2000_celta-vigo_vs_dep-a-coruna,hnhiswBN,2027-01-03T20:00:00Z,20,1.95,3.55,4.2,1.91,2.1,bet365,2027-01-01T06:10:48Z
+18,2027-01-03,18:30,Málaga CF,Elche CF,ESP_20270103T1730_malaga_vs_elche,ljqGcbe4,2027-01-03T17:30:00Z,20,2.56,3.6,2.75,1.57,1.73,bet365,2027-01-01T06:10:48Z
+18,2027-01-03,16:15,Real Madrid,Getafe CF,ESP_20270103T1515_real-madrid_vs_getafe,0Cy2lfIj,2027-01-03T15:15:00Z,20,1.1,13.0,26.0,2.5,1.34,Unibetuk,2027-01-01T06:10:48Z
+18,2027-01-03,14:00,Villarreal CF,Sevilla FC,ESP_20270103T1300_villarreal_vs_sevilla,b3ReAyuA,2027-01-03T13:00:00Z,20,1.95,3.95,3.8,1.55,1.62,bet365,2027-01-01T06:10:48Z
+18,2027-01-02,21:00,RCD Espanyol de Barcelona,FC Barcelona,ESP_20270102T2000_espanyol_vs_barcelona,OUrNyHYp,2027-01-02T20:00:00Z,20,15.0,9.0,1.19,1.8,1.29,Unibetuk,2027-01-01T06:10:48Z
+18,2027-01-02,18:30,Real Sociedad,CA Osasuna,ESP_20270102T1730_real-sociedad_vs_osasuna,QkTmCcAc,2027-01-02T17:30:00Z,20,1.64,4.4,5.4,1.67,1.6,Unibetuk,2027-01-01T06:10:48Z
+18,2027-01-02,16:15,Levante UD,Valencia CF,ESP_20270102T1515_levante_vs_valencia,GOV8aKQi,2027-01-02T15:15:00Z,20,2.63,3.4,2.76,1.85,2.1,bet365,2027-01-01T06:10:48Z
+18,2027-01-02,14:00,Rayo Vallecano,Atlético de Madrid,ESP_20270102T1300_rayo-vallecano_vs_atl-madrid,UTpWgGfT,2027-01-02T13:00:00Z,20,5.0,4.0,1.7,1.73,1.73,Unibetuk,2027-01-01T06:10:48Z

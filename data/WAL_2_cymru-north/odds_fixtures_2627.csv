@@ -1,9 +1,10 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-20,2027-01-02,15:00,Ruthin,Buckley,WAL_20270102T1400_ruthin-town_vs_buckley,ddOLoVGF,2027-01-02T14:00:00Z,1,2.71,3.8,2.05,,,,2026-12-31T12:01:50Z
-20,2027-01-02,15:00,Mold Alexandra,Brickfield,WAL_20270102T1400_mold-alexandra_vs_brickfield-rangers,lWKDmin3,2027-01-02T14:00:00Z,1,1.95,3.8,2.9,,1.53,7BetUK,2026-12-31T12:01:50Z
-20,2027-01-02,15:00,Holyhead,Rhyl,WAL_20270102T1400_holyhead_vs_rhyl,dxYRPmfd,2027-01-02T14:00:00Z,1,1.89,3.75,3.1,,,,2026-12-31T12:01:50Z
-20,2027-01-02,15:00,Gresford,Llanuwchllyn,WAL_20270102T1400_gresford_vs_llanuwchllyn,YoPlXV1M,2027-01-02T14:00:00Z,1,3.1,4.0,1.83,,,,2026-12-31T12:01:50Z
-20,2027-01-02,15:00,Caersws FC,Penrhyncoch,WAL_20270102T1400_caersws-fc_vs_penrhyncoch,0YQtZiX9,2027-01-02T14:00:00Z,1,1.02,8.5,46.0,,,,2026-12-31T12:01:50Z
-20,2027-01-02,15:00,Bangor 1876,Denbigh,WAL_20270102T1400_bangor-1876_vs_denbigh,h8NYzE2c,2027-01-02T14:00:00Z,1,1.6,4.33,3.8,,,,2026-12-31T12:01:50Z
-20,2027-01-02,15:00,Bala,Porthmadog,WAL_20270102T1400_bala_vs_porthmadog,nBzmDAAj,2027-01-02T14:00:00Z,1,1.4,4.5,5.5,,,,2026-12-31T12:01:50Z
-20,2027-01-02,13:00,Guilsfield,Newtown,WAL_20270102T1200_guilsfield_vs_newtown,4UFKR9Pq,2027-01-02T12:00:00Z,1,2.9,3.5,2.05,,1.67,7BetUK,2026-12-31T12:01:50Z
+16,2027-01-08,20:45,Porthmadog,Penrhyncoch,WAL_20270108T1945_porthmadog_vs_penrhyncoch,fwk3eQRj,2027-01-08T19:45:00Z,0,,,,,,,2027-01-01T06:10:48Z
+20,2027-01-02,15:00,Ruthin,Buckley,WAL_20270102T1400_ruthin-town_vs_buckley,ddOLoVGF,2027-01-02T14:00:00Z,2,2.71,3.8,2.1,1.5,1.5,Betway,2027-01-01T06:10:48Z
+20,2027-01-02,15:00,Mold Alexandra,Brickfield,WAL_20270102T1400_mold-alexandra_vs_brickfield-rangers,lWKDmin3,2027-01-02T14:00:00Z,2,1.96,3.8,3.0,1.5,1.55,7BetUK,2027-01-01T06:10:48Z
+20,2027-01-02,15:00,Holyhead,Rhyl,WAL_20270102T1400_holyhead_vs_rhyl,dxYRPmfd,2027-01-02T14:00:00Z,2,1.92,3.8,3.1,1.55,1.5,Betway,2027-01-01T06:10:48Z
+20,2027-01-02,15:00,Gresford,Llanuwchllyn,WAL_20270102T1400_gresford_vs_llanuwchllyn,YoPlXV1M,2027-01-02T14:00:00Z,2,3.3,3.8,1.86,1.5,1.48,Betway,2027-01-01T06:10:48Z
+20,2027-01-02,15:00,Caersws FC,Penrhyncoch,WAL_20270102T1400_caersws-fc_vs_penrhyncoch,0YQtZiX9,2027-01-02T14:00:00Z,2,1.02,26.0,51.0,3.6,1.18,Betway,2027-01-01T06:10:48Z
+20,2027-01-02,15:00,Bangor 1876,Denbigh,WAL_20270102T1400_bangor-1876_vs_denbigh,h8NYzE2c,2027-01-02T14:00:00Z,2,1.62,4.33,4.0,1.4,1.3,Betway,2027-01-01T06:10:48Z
+20,2027-01-02,15:00,Bala,Porthmadog,WAL_20270102T1400_bala_vs_porthmadog,nBzmDAAj,2027-01-02T14:00:00Z,2,1.38,4.75,6.0,1.62,1.4,Betway,2027-01-01T06:10:48Z
+20,2027-01-02,13:00,Guilsfield,Newtown,WAL_20270102T1200_guilsfield_vs_newtown,4UFKR9Pq,2027-01-02T12:00:00Z,2,3.0,3.5,2.05,1.62,1.67,7BetUK,2027-01-01T06:10:48Z

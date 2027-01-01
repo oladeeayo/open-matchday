@@ -1,46 +1,72 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,10bet,1.22,5.25,11.0,1.18,6.0,12.0
-CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Betfred,1.2,5.5,9.0,1.17,6.0,11.0
-CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Unibetuk,1.23,5.75,10.0,1.19,6.0,12.0
-CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Skybet,1.2,5.25,7.5,1.2,5.25,8.0
-CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Betfair,1.18,6.0,9.5,1.18,6.0,10.5
 CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Paddy Power,1.18,6.0,9.5,1.18,6.0,10.0
-CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,10bet,3.45,3.3,1.95,3.75,3.4,1.85
-CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Unibetuk,3.4,3.4,2.0,3.6,3.5,1.9
-CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Betfair,3.4,3.3,1.95,3.6,3.5,1.85
-CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Betfred,3.3,3.25,1.95,3.5,3.4,1.83
-CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Paddy Power,3.4,3.3,1.95,3.6,3.5,1.85
-CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Skybet,3.2,3.1,1.91,3.4,3.25,1.8
-CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,10bet,3.8,3.5,1.8,3.7,3.4,1.85
-CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Betfred,3.75,3.5,1.73,3.6,3.3,1.83
-CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Unibetuk,3.75,3.6,1.8,3.75,3.5,1.84
-CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Skybet,3.5,3.4,1.73,3.5,3.25,1.75
-CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Paddy Power,3.8,3.6,1.75,3.8,3.5,1.8
-CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Betfair,3.8,3.6,1.75,3.8,3.5,1.8
+CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,SpreadEX,1.2,5.75,9.0,1.2,5.75,9.0
+CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,William Hill,1.22,5.5,11.0,1.22,5.5,11.0
+CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,10bet,1.22,5.25,12.0,1.18,6.0,12.0
+CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Skybet,1.2,5.25,7.5,1.2,5.25,8.0
+CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Unibetuk,1.23,5.75,10.0,1.19,6.0,12.0
+CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Betfred,1.2,5.5,9.0,1.17,6.0,11.0
+CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,Betfair,1.18,6.0,9.5,1.18,6.0,10.5
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Skybet,3.5,3.4,1.83,3.4,3.25,1.8
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,William Hill,3.8,3.3,1.8,3.25,3.3,2.0
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Betway,3.6,3.6,1.78,3.3,3.4,1.95
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Betfair,3.7,3.5,1.83,3.6,3.5,1.85
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Betfred,3.6,3.4,1.83,3.5,3.4,1.83
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Paddy Power,3.7,3.5,1.83,3.6,3.5,1.85
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,SpreadEX,3.7,3.5,1.8,3.7,3.5,1.8
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,Unibetuk,3.75,3.6,1.88,3.6,3.5,1.9
+CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,10bet,3.8,3.45,1.83,3.75,3.4,1.85
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Unibetuk,3.6,3.6,1.9,3.75,3.5,1.84
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,10bet,3.75,3.5,1.83,3.7,3.4,1.85
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,William Hill,3.7,3.3,1.85,3.7,3.3,1.85
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Betway,3.6,3.6,1.8,3.6,3.6,1.8
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Betfred,3.6,3.5,1.8,3.6,3.3,1.83
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Betfair,3.75,3.6,1.8,3.8,3.5,1.8
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Paddy Power,3.75,3.6,1.8,3.8,3.5,1.8
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,SpreadEX,3.6,3.5,1.8,3.6,3.5,1.8
+CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,Skybet,3.6,3.4,1.8,3.5,3.25,1.75
 CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Unibetuk,1.84,3.5,3.9,1.78,3.5,4.0
-CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,10bet,1.8,3.45,3.9,1.77,3.5,3.95
-CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Paddy Power,1.85,3.4,3.8,1.75,3.6,4.0
+CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,William Hill,1.85,3.25,3.8,1.85,3.25,3.8
+CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,10bet,1.83,3.4,3.9,1.77,3.5,3.95
+CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Skybet,1.8,3.3,3.75,1.73,3.3,3.6
+CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Paddy Power,1.8,3.4,3.8,1.75,3.6,4.0
+CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,SpreadEX,1.8,3.4,3.8,1.8,3.4,3.8
 CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Betfred,1.8,3.3,3.75,1.73,3.5,4.0
-CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Skybet,1.8,3.2,3.5,1.73,3.3,3.6
-CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Betfair,1.85,3.4,3.8,1.75,3.6,4.0
-CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,10bet,2.9,3.2,2.25,3.0,3.35,2.15
-CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Unibetuk,2.9,3.25,2.3,3.1,3.4,2.15
+CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Betfair,1.8,3.4,3.8,1.75,3.6,4.0
+CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,Betway,1.8,3.5,3.8,1.8,3.5,3.8
 CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Betfred,2.8,3.2,2.2,3.0,3.25,2.1
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,7BetUK,2.86,3.14,2.22,2.86,3.14,2.22
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Betfair,2.9,3.3,2.25,3.0,3.3,2.1
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,SpreadEX,3.0,3.2,2.2,3.0,3.2,2.2
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Coral,2.8,3.25,2.2,2.8,3.25,2.2
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Betway,2.9,3.3,2.2,2.9,3.4,2.1
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,William Hill,2.9,3.0,2.2,2.9,3.0,2.2
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,10bet,2.95,3.25,2.2,3.0,3.35,2.15
 CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Skybet,2.8,3.2,2.2,2.88,3.1,2.05
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Unibetuk,3.0,3.25,2.25,3.1,3.4,2.15
 CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Paddy Power,2.88,3.25,2.2,3.0,3.3,2.1
-CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Betway,2.88,3.3,2.2,2.9,3.4,2.1
-CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Betfair,2.88,3.25,2.2,3.0,3.3,2.1
-CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,10bet,2.6,3.2,2.5,2.25,3.2,2.9
-CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Skybet,2.6,3.0,2.5,2.2,3.0,2.7
-CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Betway,2.5,3.2,2.5,2.25,3.3,2.8
+CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,Ladbrokes,2.8,3.25,2.2,2.8,3.25,2.2
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Betfred,2.6,3.1,2.4,2.25,3.1,2.8
 CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Paddy Power,2.6,3.1,2.5,2.25,3.2,2.8
-CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Betfair,2.6,3.1,2.5,2.25,3.2,2.8
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Ladbrokes,2.5,3.2,2.5,2.5,3.1,2.45
 CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Unibetuk,2.65,3.1,2.6,2.3,3.25,2.9
-CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Betfred,2.6,3.0,2.5,2.25,3.1,2.8
-CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,10bet,1.36,4.33,7.0,1.4,4.1,7.0
-CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Betfred,1.36,4.2,6.5,1.4,4.0,6.5
-CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Unibetuk,1.4,4.5,7.0,1.4,4.35,7.0
-CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Skybet,1.36,4.33,6.25,1.36,3.9,6.0
-CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Paddy Power,1.36,4.5,6.5,1.36,4.33,7.0
-CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Betfair,1.36,4.5,6.0,1.36,4.33,7.0
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,7BetUK,2.55,3.0,2.55,2.6,3.1,2.43
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,10bet,2.55,3.2,2.55,2.25,3.2,2.9
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Skybet,2.6,3.0,2.5,2.2,3.0,2.7
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,William Hill,2.62,2.9,2.5,2.62,2.9,2.5
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,SpreadEX,2.55,3.1,2.55,2.63,3.1,2.5
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Betway,2.5,3.2,2.5,2.25,3.3,2.8
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Coral,2.5,3.2,2.5,2.5,3.1,2.45
+CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,Betfair,2.63,3.1,2.55,2.25,3.2,2.8
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Unibetuk,1.4,4.5,6.5,1.4,4.35,7.0
 CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Betway,1.38,4.5,6.0,1.36,4.33,7.5
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Coral,1.4,4.4,6.0,1.4,4.33,6.0
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,SpreadEX,1.36,4.5,6.0,1.36,4.5,6.0
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Betfred,1.36,4.33,6.5,1.4,4.0,6.5
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Betfair,1.36,4.6,6.5,1.36,4.33,7.0
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Paddy Power,1.33,4.5,6.5,1.36,4.33,7.0
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Ladbrokes,1.4,4.4,6.0,1.4,4.33,6.0
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,7BetUK,1.38,4.2,6.5,1.38,4.2,6.5
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,William Hill,1.36,4.2,7.0,1.36,4.2,7.0
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,10bet,1.4,4.33,6.8,1.4,4.1,7.0
+CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,Skybet,1.36,4.33,6.25,1.36,3.9,6.0

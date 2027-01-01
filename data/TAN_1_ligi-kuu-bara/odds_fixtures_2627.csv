@@ -1,7 +1,5 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-9,2027-01-04,16:00,Simba,Mbeya City,TAN_20270104T1500_simba_vs_mbeya-city,KQuWbB5D,2027-01-04T15:00:00Z,10,1.14,7.5,23.0,3.2,1.58,Unibetuk,2026-12-31T12:01:50Z
-16,2027-01-02,17:00,Dodoma Jiji,TRA United,TAN_20270102T1600_dodoma-jiji_vs_tra-united,ppJZZwjR,2027-01-02T16:00:00Z,0,,,,,,,2026-12-31T12:01:50Z
-16,2027-01-02,14:00,Namungo,Singida Black Stars,TAN_20270102T1300_namungo_vs_singida-black-stars,WMSuEdT7,2027-01-02T13:00:00Z,2,3.1,2.9,2.38,1.88,2.25,Unibetuk,2026-12-31T12:01:50Z
-16,2027-01-01,14:00,Coastal Union,Mbeya City,TAN_20270101T1300_coastal-union_vs_mbeya-city,4Q3xqHSs,2027-01-01T13:00:00Z,3,2.3,2.85,3.25,2.05,,,2026-12-31T12:01:50Z
-16,2026-12-31,18:15,JKT Tanzania,Mashujaa,TAN_20261231T1715_jkt-tanzania_vs_mashujaa,YsD6lw5K,2026-12-31T17:15:00Z,0,,,,,,,2026-12-31T12:01:50Z
-16,2026-12-31,14:00,Polisi Tanzania,Simba,TAN_20261231T1300_polisi-tanzania_vs_simba,tlQKQZCD,2026-12-31T13:00:00Z,15,19.0,5.5,1.22,4.0,2.0,Ladbrokes,2026-12-31T12:01:50Z
+9,2027-01-04,16:00,Simba,Mbeya City,TAN_20270104T1500_simba_vs_mbeya-city,KQuWbB5D,2027-01-04T15:00:00Z,10,1.14,7.5,23.0,3.2,1.58,Unibetuk,2027-01-01T06:10:48Z
+16,2027-01-02,17:00,Dodoma Jiji,TRA United,TAN_20270102T1600_dodoma-jiji_vs_tra-united,ppJZZwjR,2027-01-02T16:00:00Z,0,,,,,,,2027-01-01T06:10:48Z
+16,2027-01-02,14:00,Namungo,Singida Black Stars,TAN_20270102T1300_namungo_vs_singida-black-stars,WMSuEdT7,2027-01-02T13:00:00Z,2,3.1,2.9,2.38,1.88,2.25,Unibetuk,2027-01-01T06:10:48Z
+16,2027-01-01,14:00,Coastal Union,Mbeya City,TAN_20270101T1300_coastal-union_vs_mbeya-city,4Q3xqHSs,2027-01-01T13:00:00Z,11,2.3,2.85,3.35,2.1,2.63,Skybet,2027-01-01T06:10:48Z

@@ -1,38 +1,49 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,1.83,3.5,3.4,1.83,3.5,3.4
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,1.85,3.6,3.4,1.85,3.6,3.4
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,1.88,3.6,3.3,1.88,3.6,3.3
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,1.83,3.5,3.4,1.83,3.5,3.4
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,1.82,3.5,3.4,1.82,3.5,3.4
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Unibetuk,1.84,3.6,3.5,1.84,3.6,3.5
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,5.5,4.5,1.4,5.5,4.33,1.4
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,5.5,4.5,1.4,5.5,4.5,1.4
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,5.0,4.33,1.43,5.0,4.33,1.43
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Unibetuk,5.75,4.5,1.4,5.75,4.5,1.4
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,2.57,3.5,2.2,2.57,3.5,2.2
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,2.7,3.5,2.2,2.7,3.5,2.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,2.63,3.4,2.2,2.57,3.5,2.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,2.63,3.6,2.2,2.63,3.6,2.2
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,2.63,3.5,2.2,2.63,3.5,2.2
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,2.4,3.5,2.45,2.4,3.5,2.45
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,2.7,3.5,2.2,2.7,3.5,2.2
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,William Hill,2.3,3.6,2.45,2.3,3.6,2.45
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,2.3,3.5,2.5,2.4,3.5,2.4
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,2.3,3.6,2.4,2.3,3.6,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,2.38,3.5,2.4,2.4,3.5,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,2.33,3.5,2.4,2.3,3.6,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,2.4,3.6,2.38,2.4,3.6,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,2.4,3.5,2.45,2.4,3.5,2.45
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,4.2,4.0,1.57,4.33,4.0,1.57
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,4.0,4.2,1.56,4.0,4.2,1.56
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,4.35,4.25,1.58,4.35,4.25,1.58
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,2.25,3.6,2.6,2.25,3.6,2.6
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,2.3,3.5,2.5,2.25,3.6,2.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,4.0,4.2,1.56,4.0,4.2,1.56
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,4.2,4.2,1.57,4.2,4.2,1.57
 ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,2.35,3.5,2.5,2.35,3.5,2.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,2.22,3.5,2.55,2.22,3.5,2.55
-ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,2.0,3.4,3.0,2.0,3.4,3.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,2.25,3.5,2.5,2.22,3.5,2.55
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,2.3,3.6,2.5,2.3,3.6,2.4
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,2.3,3.5,2.5,2.25,3.6,2.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,2.25,3.6,2.6,2.25,3.6,2.6
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,2.0,3.25,3.1,2.0,3.4,3.0
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,2.05,3.5,3.0,2.05,3.5,3.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Unibetuk,2.0,3.4,3.1,2.0,3.4,3.1
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,2.05,3.4,3.0,2.0,3.4,3.1
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,1.8,3.6,3.5,1.8,3.6,3.5
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,1.82,3.5,3.4,1.82,3.5,3.4
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,1.83,3.75,3.4,1.83,3.75,3.4
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,1.8,3.6,3.5,1.8,3.6,3.5
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,1.84,3.6,3.5,1.84,3.6,3.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,1.57,4.0,4.4,1.57,4.0,4.4
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,1.53,4.0,4.6,1.53,4.0,4.6
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,1.56,4.0,4.25,1.56,4.0,4.25
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,1.57,3.8,4.33,1.56,4.0,4.25
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Unibetuk,1.54,4.0,4.5,1.54,4.0,4.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,1.57,4.0,4.5,1.57,4.0,4.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,1.53,4.0,4.6,1.53,4.0,4.6
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,1.57,4.0,4.4,1.57,4.0,4.4
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,4.0,3.5,1.7,4.0,3.4,1.73
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,3.8,3.6,1.7,3.8,3.6,1.7
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,3.9,3.6,1.73,3.9,3.6,1.73
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,2.05,3.5,2.8,2.05,3.5,2.8
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,2.1,3.4,2.88,2.1,3.4,2.88
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,3.8,3.6,1.7,3.8,3.6,1.7
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,3.8,3.6,1.73,3.8,3.6,1.73
 ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,2.1,3.5,2.85,2.1,3.5,2.85
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,2.08,3.5,2.75,2.05,3.5,2.8
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,2.1,3.6,2.8,2.1,3.6,2.8
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,2.1,3.4,2.88,2.1,3.4,2.88

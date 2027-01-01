@@ -1,36 +1,4 @@
 match_id,event_id,bookmaker,market,scope,line,selection,selection_index,odds,odds_open
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,first_half,,home,0,2.5,2.6
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,first_half,,away,1,3.5,3.5
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,first_half,,draw,2,2.3,2.2
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,full_time,,home,0,1.83,1.83
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,full_time,,away,1,3.4,3.4
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,full_time,,draw,2,3.5,3.5
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,2.5,over,1,1.57,1.53
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,3.5,over,2,2.5,2.38
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,4.5,over,3,4.0,4.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,1.5,under,4,4.0,4.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,2.5,under,5,2.2,2.25
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,3.5,under,6,1.44,1.5
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,4.5,under,7,1.17,1.17
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,double_chance,full_time,,12,0,1.25,1.25
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,double_chance,full_time,,1X,1,1.29,1.29
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,double_chance,full_time,,X2,2,1.83,1.83
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,1/1,0,3.0,3.1
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,x/1,1,4.6,4.33
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,2/1,2,17.0,15.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,1/x,3,13.0,13.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,1/2,6,29.0,29.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,x/2,7,8.5,8.5
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,2/2,8,5.0,5.5
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,first_half,,yes,0,3.6,3.75
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,first_half,,no,1,1.22,1.2
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,full_time,,yes,0,1.53,1.53
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,full_time,,no,1,2.25,2.25
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,second_half,,yes,0,2.63,2.5
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,second_half,,no,1,1.4,1.44
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,home_draw_away,first_half,,home,0,2.3,2.3
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,home_draw_away,first_half,,away,1,3.6,3.6
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,home_draw_away,first_half,,draw,2,2.38,2.38
@@ -104,9 +72,71 @@ ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,correct
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,correct_score,full_time,,,46,15.0,15.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,both_teams_to_score,full_time,,yes,0,1.53,1.53
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,William Hill,both_teams_to_score,full_time,,no,1,2.38,2.38
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,first_half,,home,0,2.3,2.3
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,first_half,,away,1,3.6,3.6
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,first_half,,draw,2,2.29,2.29
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,home_draw_away,first_half,,home,0,2.38,2.38
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,home_draw_away,first_half,,away,1,3.8,3.8
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,home_draw_away,first_half,,draw,2,2.25,2.25
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,home_draw_away,full_time,,home,0,1.88,1.88
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,home_draw_away,full_time,,away,1,3.3,3.3
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,draw_no_bet,full_time,,home,0,1.44,1.44
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,draw_no_bet,full_time,,away,1,2.5,2.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,0.5,over,0,1.25,1.25
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,1.5,over,1,2.15,2.15
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,2.5,over,2,4.5,4.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,3.5,over,3,10.0,10.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,0.5,under,4,3.3,3.3
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,1.5,under,5,1.55,1.55
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,2.5,under,6,1.14,1.14
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,first_half,3.5,under,7,1.02,1.02
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,1.5,over,0,1.15,1.15
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,2.5,over,1,1.57,1.57
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,3.5,over,2,2.38,2.38
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,4.5,over,3,4.2,4.2
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,5.5,over,4,7.0,7.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,1.5,under,5,4.75,4.75
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,2.5,under,6,2.15,2.15
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,3.5,under,7,1.5,1.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,4.5,under,8,1.18,1.18
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,over_under,full_time,5.5,under,9,1.06,1.06
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,both_teams_to_score,full_time,,yes,0,1.6,1.6
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betway,both_teams_to_score,full_time,,no,1,2.15,2.15
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,first_half,,home,0,2.5,2.6
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,first_half,,away,1,3.5,3.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,first_half,,draw,2,2.3,2.2
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,full_time,,home,0,1.83,1.83
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,full_time,,away,1,3.4,3.4
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,draw_no_bet,full_time,,home,0,1.4,1.4
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,draw_no_bet,full_time,,away,1,2.63,2.63
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,2.5,over,1,1.57,1.53
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,3.5,over,2,2.5,2.38
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,4.5,over,3,4.0,4.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,1.5,under,4,4.0,4.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,2.5,under,5,2.2,2.25
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,3.5,under,6,1.44,1.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,over_under,full_time,4.5,under,7,1.17,1.17
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,double_chance,full_time,,12,0,1.25,1.25
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,double_chance,full_time,,1X,1,1.29,1.29
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,double_chance,full_time,,X2,2,1.83,1.83
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,1/1,0,3.0,3.1
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,x/1,1,4.6,4.33
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,2/1,2,17.0,15.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,1/2,6,29.0,29.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,x/2,7,8.5,8.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,half_full_time,full_time,,2/2,8,5.0,5.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,first_half,,yes,0,3.6,3.75
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,first_half,,no,1,1.22,1.2
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,full_time,,yes,0,1.53,1.53
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,full_time,,no,1,2.25,2.25
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,second_half,,yes,0,2.63,2.5
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,Betfred,both_teams_to_score,second_half,,no,1,1.4,1.44
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,first_half,,home,0,2.29,2.3
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,first_half,,away,1,3.75,3.6
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,first_half,,draw,2,2.25,2.29
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,full_time,,home,0,1.82,1.82
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,full_time,,away,1,3.4,3.4
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
@@ -114,11 +144,16 @@ ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,draw_no_bet,f
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,draw_no_bet,full_time,,away,1,2.45,2.45
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,over_under,first_half,1.5,over,0,2.17,2.17
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,over_under,first_half,1.5,under,1,1.52,1.52
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,over_under,full_time,2.5,over,0,1.6,1.6
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,over_under,full_time,2.5,under,1,2.1,2.1
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,double_chance,full_time,,12,0,1.23,1.23
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,double_chance,full_time,,1X,1,1.25,1.25
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,double_chance,full_time,,X2,2,1.7,1.7
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,1/1,0,2.63,2.63
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,x/1,1,5.0,5.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,1/x,3,15.0,15.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,x/x,4,6.0,6.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,x/x,4,5.75,6.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,2/x,5,15.0,15.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,1/2,6,41.0,41.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,half_full_time,full_time,,x/2,7,8.0,8.0
@@ -142,7 +177,7 @@ ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,16,8.0,8.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,17,6.0,6.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,18,11.0,11.0
-ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,19,9.0,9.0
+ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,19,8.5,9.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,20,7.0,7.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,21,11.0,11.0
 ENG_20270102T1500_stratford_vs_racing-club-warwick,OUEV92t4,7BetUK,correct_score,full_time,,,22,10.0,10.0
@@ -207,6 +242,8 @@ ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,home_draw_away,first_ha
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,home_draw_away,full_time,,home,0,5.5,5.5
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,home_draw_away,full_time,,away,1,1.4,1.4
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,home_draw_away,full_time,,draw,2,4.5,4.33
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,draw_no_bet,full_time,,home,0,4.33,4.33
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,draw_no_bet,full_time,,away,1,1.14,1.14
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,over_under,full_time,2.5,over,0,1.5,1.44
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,over_under,full_time,3.5,over,1,2.25,2.2
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,over_under,full_time,4.5,over,2,3.75,3.75
@@ -231,31 +268,64 @@ ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,both_teams_to_score,ful
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,both_teams_to_score,full_time,,no,1,2.1,2.1
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,both_teams_to_score,second_half,,yes,0,2.88,2.88
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betfred,both_teams_to_score,second_half,,no,1,1.33,1.33
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,first_half,,home,0,4.75,4.75
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,first_half,,away,1,1.88,1.88
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,home_draw_away,first_half,,home,0,5.25,5.25
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,home_draw_away,first_half,,away,1,1.85,1.85
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,home_draw_away,first_half,,draw,2,2.5,2.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,home_draw_away,full_time,,home,0,5.5,5.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,home_draw_away,full_time,,away,1,1.4,1.4
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,home_draw_away,full_time,,draw,2,4.5,4.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,draw_no_bet,full_time,,home,0,4.5,4.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,draw_no_bet,full_time,,away,1,1.15,1.15
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,0.5,over,0,1.2,1.2
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,1.5,over,1,2.05,2.05
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,2.5,over,2,4.0,4.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,3.5,over,3,9.0,9.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,0.5,under,4,3.5,3.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,1.5,under,5,1.62,1.62
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,2.5,under,6,1.17,1.17
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,first_half,3.5,under,7,1.03,1.03
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,1.5,over,0,1.14,1.14
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,2.5,over,1,1.48,1.48
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,3.5,over,2,2.2,2.2
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,4.5,over,3,3.6,3.6
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,5.5,over,4,6.0,6.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,1.5,under,5,4.75,4.75
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,2.5,under,6,2.4,2.4
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,3.5,under,7,1.57,1.57
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,4.5,under,8,1.22,1.22
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,over_under,full_time,5.5,under,9,1.08,1.09
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,both_teams_to_score,full_time,,yes,0,1.67,1.67
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Betway,both_teams_to_score,full_time,,no,1,2.05,2.05
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,first_half,,home,0,5.0,4.75
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,first_half,,away,1,1.85,1.88
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,first_half,,draw,2,2.45,2.45
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,full_time,,home,0,5.0,5.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,full_time,,away,1,1.43,1.43
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,home_draw_away,full_time,,draw,2,4.33,4.33
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,draw_no_bet,full_time,,home,0,3.67,3.67
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,draw_no_bet,full_time,,away,1,1.18,1.18
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,draw_no_bet,full_time,,home,0,3.8,3.67
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,draw_no_bet,full_time,,away,1,1.17,1.18
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,over_under,first_half,1.5,over,0,2.08,2.08
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,over_under,first_half,1.5,under,1,1.56,1.56
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,1/1,0,8.5,8.5
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,x/1,1,12.0,12.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,over_under,full_time,3.5,over,0,2.22,2.22
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,over_under,full_time,3.5,under,1,1.54,1.54
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,double_chance,full_time,,12,0,1.15,1.15
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,double_chance,full_time,,1X,1,2.25,2.25
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,double_chance,full_time,,X2,2,1.13,1.13
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,1/1,0,9.0,8.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,x/1,1,13.0,12.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,2/1,2,51.0,51.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,1/x,3,17.0,17.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,1/x,3,18.0,17.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,x/x,4,7.0,7.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,2/x,5,17.0,17.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,2/x,5,18.0,17.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,1/2,6,21.0,21.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,x/2,7,4.2,4.2
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,2/2,8,2.0,2.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,half_full_time,full_time,,2/2,8,1.96,2.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,0,31.0,31.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,1,31.0,31.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,2,31.0,31.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,3,18.0,18.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,4,9.5,9.5
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,5,9.5,9.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,4,9.0,9.5
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,5,9.0,9.5
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,6,31.0,31.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,7,31.0,31.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,8,31.0,31.0
@@ -263,20 +333,20 @@ ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,10,31.0,31.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,11,31.0,31.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,12,31.0,31.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,13,17.0,17.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,14,17.0,17.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,15,17.0,17.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,13,16.0,17.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,14,16.0,17.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,15,16.0,17.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,16,16.0,16.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,17,8.0,8.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,17,7.5,8.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,18,7.5,7.5
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,19,31.0,31.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,20,14.0,14.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,20,15.0,14.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,21,14.0,14.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,22,6.67,6.67
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,23,7.0,7.0
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,22,7.0,6.67
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,23,6.67,7.0
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,correct_score,full_time,,,24,31.0,31.0
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,odd_or_even,full_time,,odd,0,1.83,1.83
-ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,odd_or_even,full_time,,even,1,1.87,1.87
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,odd_or_even,full_time,,odd,0,1.86,1.83
+ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,7BetUK,odd_or_even,full_time,,even,1,1.85,1.87
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Unibetuk,home_draw_away,full_time,,home,0,5.75,5.75
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Unibetuk,home_draw_away,full_time,,away,1,1.4,1.4
 ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Unibetuk,home_draw_away,full_time,,draw,2,4.5,4.5
@@ -331,21 +401,26 @@ ENG_20270102T1500_stamford_vs_kettering,jHGNBOBi,Unibetuk,both_teams_to_score,fu
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,first_half,,home,0,3.1,3.1
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,first_half,,away,1,2.63,2.63
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,first_half,,draw,2,2.25,2.25
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,full_time,,home,0,2.57,2.57
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,full_time,,home,0,2.63,2.57
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,full_time,,away,1,2.2,2.2
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,home_draw_away,full_time,,draw,2,3.4,3.5
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,draw_no_bet,full_time,,home,0,1.95,1.95
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,draw_no_bet,full_time,,away,1,1.65,1.65
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,over_under,first_half,1.5,over,0,2.2,2.2
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,over_under,first_half,1.5,under,1,1.5,1.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,over_under,first_half,1.5,over,0,2.25,2.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,over_under,first_half,1.5,under,1,1.48,1.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,over_under,full_time,2.5,over,0,1.62,1.62
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,over_under,full_time,2.5,under,1,2.08,2.08
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,double_chance,full_time,,12,0,1.25,1.25
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,double_chance,full_time,,1X,1,1.5,1.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,double_chance,full_time,,X2,2,1.36,1.36
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,1/1,0,4.0,4.0
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,x/1,1,6.67,6.67
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,2/1,2,31.0,31.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,1/x,3,14.0,14.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,x/x,4,5.75,5.75
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,2/x,5,14.0,14.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,1/2,6,26.0,26.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,x/2,7,5.75,5.75
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,1/x,3,15.0,14.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,x/x,4,5.67,5.75
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,2/x,5,15.0,14.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,1/2,6,31.0,26.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,x/2,7,5.67,5.75
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,half_full_time,full_time,,2/2,8,3.25,3.25
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,0,18.0,18.0
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,1,21.0,21.0
@@ -368,12 +443,72 @@ ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,18,8.5,8.5
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,19,13.0,13.0
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,20,8.5,8.5
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,21,11.0,11.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,21,10.0,11.0
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,22,7.5,7.5
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,23,11.0,11.0
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,correct_score,full_time,,,24,26.0,26.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,odd_or_even,full_time,,odd,0,1.86,1.86
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,odd_or_even,full_time,,even,1,1.85,1.85
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,odd_or_even,full_time,,odd,0,1.87,1.86
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,7BetUK,odd_or_even,full_time,,even,1,1.83,1.85
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,home_draw_away,first_half,,home,0,3.0,3.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,home_draw_away,first_half,,away,1,2.75,2.75
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,home_draw_away,first_half,,draw,2,2.3,2.3
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,home_draw_away,full_time,,home,0,2.63,2.63
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,home_draw_away,full_time,,away,1,2.2,2.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,draw_no_bet,full_time,,home,0,2.0,2.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,draw_no_bet,full_time,,away,1,1.7,1.7
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,0.5,over,0,1.25,1.25
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,1.5,over,1,2.15,2.15
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,2.5,over,2,4.75,4.75
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,3.5,over,3,11.0,11.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,0.5,under,4,3.2,3.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,1.5,under,5,1.55,1.55
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,2.5,under,6,1.13,1.13
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,first_half,3.5,under,7,1.02,1.02
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,1.5,over,0,1.15,1.15
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,2.5,over,1,1.6,1.6
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,3.5,over,2,2.4,2.4
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,4.5,over,3,4.33,4.33
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,5.5,over,4,7.0,7.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,1.5,under,5,4.5,4.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,2.5,under,6,2.15,2.15
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,3.5,under,7,1.5,1.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,4.5,under,8,1.17,1.17
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,over_under,full_time,5.5,under,9,1.06,1.06
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,both_teams_to_score,full_time,,yes,0,1.57,1.57
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betway,both_teams_to_score,full_time,,no,1,2.2,2.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,first_half,,home,0,3.0,3.1
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,first_half,,away,1,2.8,2.63
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,first_half,,draw,2,2.3,2.38
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,full_time,,home,0,2.63,2.63
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,full_time,,away,1,2.2,2.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,draw_no_bet,full_time,,home,0,2.0,2.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,draw_no_bet,full_time,,away,1,1.67,1.67
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,2.5,over,1,1.62,1.62
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,3.5,over,2,2.63,2.63
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,1.5,under,3,4.0,4.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,2.5,under,4,2.1,2.1
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,3.5,under,5,1.4,1.4
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,double_chance,full_time,,12,0,1.25,1.25
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,double_chance,full_time,,1X,1,1.57,1.6
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,double_chance,full_time,,X2,2,1.44,1.4
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,1/1,0,4.2,4.2
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,x/1,1,6.5,7.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,2/1,2,23.0,23.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,1/x,3,12.0,12.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,1/2,6,19.0,19.0
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,x/2,7,5.5,5.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,2/2,8,3.6,3.4
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,first_half,,yes,0,3.75,3.5
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,first_half,,no,1,1.2,1.25
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,full_time,,yes,0,1.53,1.53
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,full_time,,no,1,2.25,2.25
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,second_half,,yes,0,2.63,2.75
+ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,second_half,,no,1,1.4,1.36
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,home_draw_away,full_time,,home,0,2.7,2.7
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,home_draw_away,full_time,,away,1,2.2,2.2
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,home_draw_away,full_time,,draw,2,3.5,3.5
@@ -425,87 +560,6 @@ ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,odd_or
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,both_teams_to_score,full_time,,yes,0,1.54,1.54
 ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Unibetuk,both_teams_to_score,full_time,,no,1,2.25,2.25
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,first_half,,home,0,3.0,3.1
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,first_half,,away,1,2.8,2.63
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,first_half,,draw,2,2.3,2.38
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,full_time,,home,0,2.63,2.63
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,full_time,,away,1,2.2,2.2
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,home_draw_away,full_time,,draw,2,3.5,3.5
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,2.5,over,1,1.62,1.62
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,3.5,over,2,2.63,2.63
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,1.5,under,3,4.0,4.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,2.5,under,4,2.1,2.1
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,over_under,full_time,3.5,under,5,1.4,1.4
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,double_chance,full_time,,12,0,1.25,1.25
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,double_chance,full_time,,1X,1,1.57,1.6
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,double_chance,full_time,,X2,2,1.44,1.4
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,1/1,0,4.2,4.2
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,x/1,1,6.5,7.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,2/1,2,23.0,23.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,1/x,3,12.0,12.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,1/2,6,19.0,19.0
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,x/2,7,5.5,5.5
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,half_full_time,full_time,,2/2,8,3.6,3.4
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,first_half,,yes,0,3.75,3.5
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,first_half,,no,1,1.2,1.25
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,full_time,,yes,0,1.53,1.53
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,full_time,,no,1,2.25,2.25
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,second_half,,yes,0,2.63,2.75
-ENG_20270102T1500_peterborough-sports_vs_needham-market,rcCSBtdo,Betfred,both_teams_to_score,second_half,,no,1,1.4,1.36
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,home_draw_away,full_time,,home,0,2.4,2.4
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,home_draw_away,full_time,,away,1,2.45,2.45
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,home_draw_away,full_time,,draw,2,3.5,3.5
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,draw_no_bet,full_time,,home,0,1.84,1.84
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,draw_no_bet,full_time,,away,1,1.84,1.84
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,over_under,full_time,2.5,over,0,1.54,1.54
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,over_under,full_time,2.5,under,1,2.3,2.3
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,asian_handicap,full_time,0.5,away,0,1.5,1.5
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,asian_handicap,full_time,-0.5,home,1,2.38,2.38
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,double_chance,full_time,,12,0,1.23,1.23
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,double_chance,full_time,,1X,1,1.45,1.45
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,double_chance,full_time,,X2,2,1.45,1.45
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,0,18.0,18.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,1,19.0,19.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,2,31.0,31.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,3,19.0,19.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,4,18.0,18.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,5,29.0,29.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,6,101.0,101.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,7,61.0,61.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,8,41.0,41.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,9,41.0,41.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,10,61.0,61.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,11,61.0,61.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,12,41.0,41.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,13,41.0,41.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,14,67.0,67.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,15,15.0,15.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,16,141.0,141.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,17,91.0,91.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,18,141.0,141.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,19,91.0,91.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,20,91.0,91.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,21,121.0,121.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,22,181.0,181.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,23,91.0,91.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,24,121.0,121.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,25,181.0,181.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,26,11.0,11.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,27,7.5,7.5
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,28,11.0,11.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,29,15.0,15.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,30,9.5,9.5
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,31,11.0,11.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,32,9.5,9.5
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,33,15.0,15.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,34,29.0,29.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,odd_or_even,full_time,,odd,0,1.9,1.9
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,both_teams_to_score,full_time,,yes,0,1.48,1.48
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,both_teams_to_score,full_time,,no,1,2.4,2.4
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,William Hill,home_draw_away,first_half,,home,0,2.75,2.75
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,William Hill,home_draw_away,first_half,,away,1,2.9,2.9
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,William Hill,home_draw_away,first_half,,draw,2,2.38,2.38
@@ -582,25 +636,27 @@ ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,William Hill,both_teams_to_score
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,first_half,,home,0,2.88,2.88
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,first_half,,away,1,3.0,3.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,first_half,,draw,2,2.3,2.3
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,full_time,,home,0,2.3,2.4
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,full_time,,away,1,2.5,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,full_time,,home,0,2.38,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,full_time,,away,1,2.4,2.4
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,home_draw_away,full_time,,draw,2,3.5,3.5
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,2.5,over,0,1.5,1.53
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,draw_no_bet,full_time,,home,0,1.8,1.8
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,draw_no_bet,full_time,,away,1,1.83,1.83
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,2.5,over,0,1.53,1.53
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,3.5,over,1,2.38,2.38
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,4.5,over,2,4.0,4.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,2.5,under,3,2.38,2.25
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,2.5,under,3,2.25,2.25
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,3.5,under,4,1.5,1.5
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,over_under,full_time,4.5,under,5,1.17,1.17
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,double_chance,full_time,,12,0,1.25,1.25
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,double_chance,full_time,,1X,1,1.5,1.5
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,double_chance,full_time,,X2,2,1.53,1.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,double_chance,full_time,,X2,2,1.5,1.5
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,1/1,0,3.75,4.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,x/1,1,6.0,6.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,2/1,2,19.0,19.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,2/1,2,21.0,19.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,1/x,3,12.0,12.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,1/2,6,21.0,19.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,1/2,6,19.0,19.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,x/2,7,6.0,6.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,half_full_time,full_time,,2/2,8,4.0,4.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,both_teams_to_score,first_half,,yes,0,3.5,3.6
@@ -612,13 +668,18 @@ ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betfred,both_teams_to_score,seco
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,first_half,,home,0,2.75,2.75
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,first_half,,away,1,2.86,2.86
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,first_half,,draw,2,2.29,2.29
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,full_time,,home,0,2.3,2.3
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,full_time,,home,0,2.33,2.3
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,full_time,,away,1,2.4,2.4
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.6
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,draw_no_bet,full_time,,home,0,1.75,1.75
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,draw_no_bet,full_time,,away,1,1.82,1.82
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,over_under,first_half,1.5,over,0,2.1,2.1
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,over_under,first_half,1.5,under,1,1.56,1.56
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,over_under,first_half,1.5,over,0,2.14,2.1
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,over_under,first_half,1.5,under,1,1.53,1.56
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,over_under,full_time,2.5,over,0,1.55,1.55
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,over_under,full_time,2.5,under,1,2.2,2.2
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,double_chance,full_time,,12,0,1.23,1.25
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,double_chance,full_time,,1X,1,1.43,1.42
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,double_chance,full_time,,X2,2,1.45,1.44
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,half_full_time,full_time,,1/1,0,3.5,3.5
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,half_full_time,full_time,,x/1,1,6.0,6.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
@@ -643,9 +704,9 @@ ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,12,31.0,31.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,13,31.0,31.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,14,31.0,31.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,15,15.0,15.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,16,10.0,10.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,17,6.33,6.33
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,15,14.0,15.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,16,9.5,10.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,17,6.0,6.33
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,18,10.0,10.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,19,12.0,12.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,20,8.0,8.0
@@ -653,14 +714,95 @@ ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,22,8.5,8.5
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,23,13.0,13.0
 ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,correct_score,full_time,,,24,21.0,21.0
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,odd_or_even,full_time,,odd,0,1.88,1.88
-ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,odd_or_even,full_time,,even,1,1.83,1.83
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.88
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,7BetUK,odd_or_even,full_time,,even,1,1.82,1.83
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,home_draw_away,first_half,,home,0,2.8,2.8
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,home_draw_away,first_half,,away,1,2.9,2.9
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,home_draw_away,first_half,,draw,2,2.3,2.3
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,home_draw_away,full_time,,home,0,2.4,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,home_draw_away,full_time,,away,1,2.38,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,draw_no_bet,full_time,,home,0,1.85,1.85
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,draw_no_bet,full_time,,away,1,1.83,1.83
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,0.5,over,0,1.22,1.22
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,1.5,over,1,2.05,2.05
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,2.5,over,2,4.0,4.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,3.5,over,3,9.0,9.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,0.5,under,4,3.5,3.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,1.5,under,5,1.62,1.62
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,2.5,under,6,1.17,1.17
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,first_half,3.5,under,7,1.03,1.03
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,1.5,over,0,1.14,1.14
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,2.5,over,1,1.53,1.53
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,3.5,over,2,2.3,2.25
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,4.5,over,3,3.8,3.8
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,5.5,over,4,7.0,7.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,1.5,under,5,4.75,4.75
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,2.5,under,6,2.3,2.3
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,3.5,under,7,1.5,1.55
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,4.5,under,8,1.2,1.2
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,over_under,full_time,5.5,under,9,1.07,1.07
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,both_teams_to_score,full_time,,yes,0,1.45,1.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Betway,both_teams_to_score,full_time,,no,1,2.5,2.38
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,home_draw_away,full_time,,home,0,2.4,2.4
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,home_draw_away,full_time,,away,1,2.45,2.45
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,draw_no_bet,full_time,,home,0,1.84,1.84
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,draw_no_bet,full_time,,away,1,1.84,1.84
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,over_under,full_time,2.5,over,0,1.54,1.54
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,over_under,full_time,2.5,under,1,2.3,2.3
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,asian_handicap,full_time,0.5,away,0,1.5,1.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,asian_handicap,full_time,-0.5,home,1,2.38,2.38
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,double_chance,full_time,,12,0,1.23,1.23
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,double_chance,full_time,,1X,1,1.45,1.45
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,double_chance,full_time,,X2,2,1.45,1.45
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,0,18.0,18.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,1,19.0,19.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,2,31.0,31.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,3,19.0,19.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,4,18.0,18.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,5,29.0,29.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,6,101.0,101.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,7,61.0,61.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,8,41.0,41.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,9,41.0,41.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,10,61.0,61.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,11,61.0,61.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,12,41.0,41.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,13,41.0,41.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,14,67.0,67.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,15,15.0,15.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,16,141.0,141.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,17,91.0,91.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,18,141.0,141.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,19,91.0,91.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,20,91.0,91.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,21,121.0,121.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,22,181.0,181.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,23,91.0,91.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,24,121.0,121.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,25,181.0,181.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,26,11.0,11.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,27,7.5,7.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,28,11.0,11.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,29,15.0,15.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,30,9.5,9.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,31,11.0,11.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,32,9.5,9.5
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,33,15.0,15.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,correct_score,full_time,,,34,29.0,29.0
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,odd_or_even,full_time,,odd,0,1.9,1.9
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,both_teams_to_score,full_time,,yes,0,1.48,1.48
+ENG_20270102T1500_leiston_vs_bury-town,CELdH2YN,Unibetuk,both_teams_to_score,full_time,,no,1,2.4,2.4
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,home_draw_away,first_half,,home,0,4.0,4.0
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,home_draw_away,first_half,,away,1,2.15,2.05
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,home_draw_away,first_half,,draw,2,2.5,2.6
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,home_draw_away,full_time,,home,0,4.2,4.33
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,home_draw_away,full_time,,away,1,1.57,1.57
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,draw_no_bet,full_time,,home,0,3.5,3.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,draw_no_bet,full_time,,away,1,1.25,1.25
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,over_under,full_time,2.5,over,0,1.4,1.4
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,over_under,full_time,3.5,over,1,2.0,2.1
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,over_under,full_time,4.5,over,2,3.5,3.5
@@ -685,52 +827,6 @@ ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,both_teams_to_s
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,both_teams_to_score,full_time,,no,1,2.5,2.38
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,both_teams_to_score,second_half,,yes,0,2.5,2.63
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betfred,both_teams_to_score,second_half,,no,1,1.44,1.4
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,first_half,,home,0,4.0,4.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,first_half,,away,1,2.0,2.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,first_half,,draw,2,2.5,2.5
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,full_time,,home,0,4.0,4.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,full_time,,away,1,1.56,1.56
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,full_time,,draw,2,4.2,4.2
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,draw_no_bet,full_time,,home,0,3.14,3.14
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,draw_no_bet,full_time,,away,1,1.25,1.25
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,over_under,first_half,1.5,over,0,1.95,1.95
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,over_under,first_half,1.5,under,1,1.65,1.65
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,1/1,0,6.67,6.67
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,x/1,1,10.0,10.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,2/1,2,46.0,46.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,1/x,3,16.0,16.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,x/x,4,7.0,7.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,2/x,5,16.0,16.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,1/2,6,21.0,21.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,x/2,7,4.5,4.5
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,2/2,8,2.17,2.17
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,0,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,1,26.0,26.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,2,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,3,16.0,16.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,4,9.5,9.5
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,5,12.0,12.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,6,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,7,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,8,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,9,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,10,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,11,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,12,26.0,26.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,13,17.0,17.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,14,21.0,21.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,15,19.0,19.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,16,16.0,16.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,17,7.5,7.5
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,18,9.0,9.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,19,26.0,26.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,20,12.0,12.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,21,11.0,11.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,22,7.0,7.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,23,8.5,8.5
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,24,31.0,31.0
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,odd_or_even,full_time,,odd,0,1.86,1.86
-ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,odd_or_even,full_time,,even,1,1.85,1.85
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,home_draw_away,full_time,,home,0,4.35,4.35
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,home_draw_away,full_time,,away,1,1.58,1.58
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,home_draw_away,full_time,,draw,2,4.25,4.25
@@ -782,6 +878,247 @@ ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,odd_or_even,fu
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,both_teams_to_score,full_time,,yes,0,1.5,1.5
 ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Unibetuk,both_teams_to_score,full_time,,no,1,2.35,2.35
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,first_half,,home,0,4.0,4.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,first_half,,away,1,2.0,2.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,first_half,,draw,2,2.5,2.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,full_time,,home,0,4.0,4.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,full_time,,away,1,1.56,1.56
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,draw_no_bet,full_time,,home,0,3.1,3.14
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,draw_no_bet,full_time,,away,1,1.25,1.25
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,over_under,first_half,1.5,over,0,1.95,1.95
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,over_under,first_half,1.5,under,1,1.65,1.65
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,over_under,full_time,3.5,over,0,2.05,2.05
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,over_under,full_time,3.5,under,1,1.64,1.64
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,double_chance,full_time,,12,0,1.18,1.18
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,double_chance,full_time,,1X,1,2.0,2.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,double_chance,full_time,,X2,2,1.18,1.18
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,1/1,0,6.5,6.67
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,x/1,1,10.0,10.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,2/1,2,46.0,46.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,1/x,3,16.0,16.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,x/x,4,7.0,7.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,2/x,5,16.0,16.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,1/2,6,21.0,21.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,x/2,7,4.5,4.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,half_full_time,full_time,,2/2,8,2.2,2.17
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,0,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,1,26.0,26.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,2,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,3,16.0,16.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,4,9.5,9.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,5,12.0,12.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,6,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,7,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,8,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,9,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,10,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,11,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,12,26.0,26.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,13,17.0,17.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,14,21.0,21.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,15,19.0,19.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,16,16.0,16.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,17,7.5,7.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,18,9.0,9.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,19,26.0,26.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,20,12.0,12.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,21,11.0,11.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,22,7.0,7.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,23,8.5,8.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,correct_score,full_time,,,24,31.0,31.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,odd_or_even,full_time,,odd,0,1.86,1.86
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,7BetUK,odd_or_even,full_time,,even,1,1.85,1.85
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,home_draw_away,first_half,,home,0,4.2,4.2
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,home_draw_away,first_half,,away,1,2.05,2.05
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,home_draw_away,first_half,,draw,2,2.5,2.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,home_draw_away,full_time,,home,0,4.2,4.2
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,home_draw_away,full_time,,away,1,1.57,1.57
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,home_draw_away,full_time,,draw,2,4.2,4.2
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,draw_no_bet,full_time,,home,0,3.4,3.4
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,draw_no_bet,full_time,,away,1,1.25,1.25
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,0.5,over,0,1.22,1.2
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,1.5,over,1,1.95,1.91
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,2.5,over,2,4.0,4.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,3.5,over,3,9.0,8.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,0.5,under,4,3.6,3.6
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,1.5,under,5,1.7,1.7
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,2.5,under,6,1.17,1.17
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,first_half,3.5,under,7,1.04,1.04
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,1.5,over,0,1.11,1.11
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,2.5,over,1,1.44,1.43
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,3.5,over,2,2.05,2.05
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,4.5,over,3,3.4,3.4
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,5.5,over,4,6.0,6.0
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,1.5,under,5,5.5,5.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,2.5,under,6,2.6,2.6
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,3.5,under,7,1.67,1.67
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,4.5,under,8,1.25,1.25
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,over_under,full_time,5.5,under,9,1.1,1.1
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,both_teams_to_score,full_time,,yes,0,1.5,1.5
+ENG_20270102T1500_leighton-town_vs_real-bedford,v1NlJO3B,Betway,both_teams_to_score,full_time,,no,1,2.3,2.3
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,home_draw_away,full_time,,home,0,2.35,2.35
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,home_draw_away,full_time,,away,1,2.5,2.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,draw_no_bet,full_time,,home,0,1.78,1.78
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,draw_no_bet,full_time,,away,1,1.9,1.9
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,over_under,full_time,2.5,over,0,1.58,1.58
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,over_under,full_time,2.5,under,1,2.25,2.25
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,asian_handicap,full_time,0.5,away,0,1.52,1.52
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,asian_handicap,full_time,-0.5,home,1,2.3,2.3
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,double_chance,full_time,,12,0,1.23,1.23
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,double_chance,full_time,,1X,1,1.42,1.42
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,double_chance,full_time,,X2,2,1.48,1.48
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,0,17.0,17.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,1,19.0,19.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,2,34.0,34.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,3,21.0,21.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,4,19.0,19.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,5,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,6,101.0,101.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,7,61.0,61.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,8,36.0,36.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,9,41.0,41.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,10,61.0,61.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,11,61.0,61.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,12,46.0,46.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,13,41.0,41.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,14,67.0,67.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,15,15.0,15.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,16,131.0,131.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,17,91.0,91.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,18,151.0,151.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,19,101.0,101.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,20,91.0,91.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,21,121.0,121.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,22,181.0,181.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,23,101.0,101.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,24,131.0,131.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,25,201.0,201.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,26,10.5,10.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,27,7.5,7.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,28,11.0,11.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,29,14.0,14.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,30,9.5,9.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,31,12.0,12.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,32,10.0,10.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,33,16.0,16.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,34,26.0,26.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,odd_or_even,full_time,,odd,0,1.9,1.9
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,both_teams_to_score,full_time,,yes,0,1.5,1.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,both_teams_to_score,full_time,,no,1,2.38,2.38
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,first_half,,home,0,2.71,2.71
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,first_half,,away,1,2.9,2.9
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,first_half,,draw,2,2.29,2.29
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,full_time,,home,0,2.25,2.22
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,full_time,,away,1,2.5,2.55
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,draw_no_bet,full_time,,home,0,1.71,1.69
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,draw_no_bet,full_time,,away,1,1.87,1.89
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,over_under,first_half,1.5,over,0,2.14,2.14
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,over_under,first_half,1.5,under,1,1.53,1.53
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,over_under,full_time,2.5,over,0,1.57,1.57
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,over_under,full_time,2.5,under,1,2.17,2.17
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,double_chance,full_time,,12,0,1.25,1.25
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,double_chance,full_time,,1X,1,1.4,1.4
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,double_chance,full_time,,X2,2,1.46,1.46
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,1/1,0,3.4,3.33
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,x/1,1,6.0,6.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,1/x,3,14.0,14.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,x/x,4,5.75,6.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,2/x,5,14.0,14.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,1/2,6,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,x/2,7,6.5,6.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,2/2,8,3.8,3.8
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,0,15.0,14.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,1,20.0,19.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,2,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,3,21.0,21.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,4,17.0,17.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,5,26.0,26.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,6,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,7,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,8,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,9,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,10,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,11,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,12,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,13,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,14,31.0,31.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,15,14.0,14.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,16,9.5,9.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,17,6.0,6.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,18,10.0,10.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,19,12.0,11.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,20,8.0,8.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,21,10.0,10.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,22,8.5,8.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,23,13.0,13.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,24,21.0,21.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.87
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,odd_or_even,full_time,,even,1,1.82,1.83
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,home_draw_away,first_half,,home,0,2.9,2.88
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,home_draw_away,first_half,,away,1,2.9,2.9
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,home_draw_away,first_half,,draw,2,2.3,2.3
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,home_draw_away,full_time,,home,0,2.3,2.3
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,home_draw_away,full_time,,away,1,2.5,2.4
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,draw_no_bet,full_time,,home,0,1.8,1.8
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,draw_no_bet,full_time,,away,1,1.91,1.91
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,0.5,over,0,1.22,1.22
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,1.5,over,1,2.1,2.1
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,2.5,over,2,4.33,4.33
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,3.5,over,3,10.0,10.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,0.5,under,4,3.4,3.4
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,1.5,under,5,1.57,1.57
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,2.5,under,6,1.15,1.15
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,first_half,3.5,under,7,1.03,1.03
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,1.5,over,0,1.15,1.15
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,2.5,over,1,1.57,1.57
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,3.5,over,2,2.3,2.3
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,4.5,over,3,4.0,4.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,5.5,over,4,7.0,7.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,1.5,under,5,4.75,4.75
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,2.5,under,6,2.25,2.25
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,3.5,under,7,1.5,1.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,4.5,under,8,1.18,1.18
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,over_under,full_time,5.5,under,9,1.07,1.07
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,both_teams_to_score,full_time,,yes,0,1.53,1.53
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betway,both_teams_to_score,full_time,,no,1,2.3,2.3
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,first_half,,home,0,2.88,2.75
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,first_half,,away,1,3.0,3.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,first_half,,draw,2,2.3,2.4
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,full_time,,home,0,2.3,2.25
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,full_time,,away,1,2.5,2.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,full_time,,draw,2,3.5,3.6
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,draw_no_bet,full_time,,home,0,1.73,1.73
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,draw_no_bet,full_time,,away,1,1.91,1.91
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,2.5,over,0,1.53,1.53
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,3.5,over,1,2.38,2.38
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,4.5,over,2,4.0,4.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,2.5,under,3,2.25,2.25
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,3.5,under,4,1.5,1.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,4.5,under,5,1.17,1.17
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,double_chance,full_time,,12,0,1.29,1.25
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,double_chance,full_time,,1X,1,1.44,1.44
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,double_chance,full_time,,X2,2,1.53,1.57
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,1/1,0,3.75,3.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,x/1,1,5.5,6.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,2/1,2,19.0,19.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,1/x,3,12.0,12.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,x/x,4,6.0,6.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,1/2,6,21.0,21.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,x/2,7,6.5,6.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,2/2,8,4.0,4.0
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,first_half,,yes,0,3.5,3.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,first_half,,no,1,1.25,1.25
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,full_time,,yes,0,1.44,1.44
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,full_time,,no,1,2.5,2.5
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,second_half,,yes,0,2.5,2.63
+ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,second_half,,no,1,1.44,1.4
 ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,home_draw_away,first_half,,home,0,2.7,2.7
 ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,home_draw_away,first_half,,away,1,3.0,3.0
 ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,home_draw_away,first_half,,draw,2,2.3,2.3
@@ -855,148 +1192,26 @@ ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,correct_score,
 ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,correct_score,full_time,,,46,21.0,21.0
 ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,both_teams_to_score,full_time,,yes,0,1.44,1.44
 ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,William Hill,both_teams_to_score,full_time,,no,1,2.62,2.62
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,first_half,,home,0,2.88,2.75
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,first_half,,away,1,3.0,3.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,first_half,,draw,2,2.3,2.4
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,full_time,,home,0,2.3,2.25
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,full_time,,away,1,2.5,2.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,home_draw_away,full_time,,draw,2,3.5,3.6
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,2.5,over,0,1.53,1.53
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,3.5,over,1,2.38,2.38
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,4.5,over,2,4.0,4.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,2.5,under,3,2.25,2.25
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,3.5,under,4,1.5,1.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,over_under,full_time,4.5,under,5,1.17,1.17
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,double_chance,full_time,,12,0,1.29,1.25
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,double_chance,full_time,,1X,1,1.44,1.44
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,double_chance,full_time,,X2,2,1.53,1.57
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,1/1,0,3.75,3.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,x/1,1,5.5,6.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,2/1,2,19.0,19.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,1/x,3,12.0,12.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,x/x,4,6.0,6.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,1/2,6,21.0,21.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,x/2,7,6.5,6.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,half_full_time,full_time,,2/2,8,4.0,4.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,first_half,,yes,0,3.5,3.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,first_half,,no,1,1.25,1.25
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,full_time,,yes,0,1.44,1.44
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,full_time,,no,1,2.5,2.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,second_half,,yes,0,2.5,2.63
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Betfred,both_teams_to_score,second_half,,no,1,1.44,1.4
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,home_draw_away,full_time,,home,0,2.35,2.35
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,home_draw_away,full_time,,away,1,2.5,2.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,home_draw_away,full_time,,draw,2,3.5,3.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,draw_no_bet,full_time,,home,0,1.78,1.78
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,draw_no_bet,full_time,,away,1,1.9,1.9
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,over_under,full_time,2.5,over,0,1.58,1.58
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,over_under,full_time,2.5,under,1,2.25,2.25
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,asian_handicap,full_time,0.5,away,0,1.52,1.52
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,asian_handicap,full_time,-0.5,home,1,2.3,2.3
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,double_chance,full_time,,12,0,1.23,1.23
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,double_chance,full_time,,1X,1,1.42,1.42
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,double_chance,full_time,,X2,2,1.48,1.48
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,0,17.0,17.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,1,19.0,19.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,2,34.0,34.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,3,21.0,21.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,4,19.0,19.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,5,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,6,101.0,101.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,7,61.0,61.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,8,36.0,36.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,9,41.0,41.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,10,61.0,61.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,11,61.0,61.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,12,46.0,46.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,13,41.0,41.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,14,67.0,67.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,15,15.0,15.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,16,131.0,131.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,17,91.0,91.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,18,151.0,151.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,19,101.0,101.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,20,91.0,91.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,21,121.0,121.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,22,181.0,181.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,23,101.0,101.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,24,131.0,131.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,25,201.0,201.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,26,10.5,10.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,27,7.5,7.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,28,11.0,11.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,29,14.0,14.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,30,9.5,9.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,31,12.0,12.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,32,10.0,10.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,33,16.0,16.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,correct_score,full_time,,,34,26.0,26.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,odd_or_even,full_time,,odd,0,1.9,1.9
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,both_teams_to_score,full_time,,yes,0,1.5,1.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,Unibetuk,both_teams_to_score,full_time,,no,1,2.38,2.38
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,first_half,,home,0,2.71,2.71
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,first_half,,away,1,2.9,2.9
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,first_half,,draw,2,2.29,2.29
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,full_time,,home,0,2.22,2.22
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,full_time,,away,1,2.55,2.55
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,draw_no_bet,full_time,,home,0,1.69,1.69
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,draw_no_bet,full_time,,away,1,1.89,1.89
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,over_under,first_half,1.5,over,0,2.14,2.14
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,over_under,first_half,1.5,under,1,1.53,1.53
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,1/1,0,3.33,3.33
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,x/1,1,6.0,6.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,1/x,3,14.0,14.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,x/x,4,6.0,6.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,2/x,5,14.0,14.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,1/2,6,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,x/2,7,6.5,6.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,half_full_time,full_time,,2/2,8,3.8,3.8
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,0,14.0,14.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,1,19.0,19.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,2,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,3,21.0,21.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,4,17.0,17.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,5,26.0,26.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,6,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,7,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,8,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,9,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,10,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,11,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,12,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,13,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,14,31.0,31.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,15,14.0,14.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,16,9.0,9.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,17,6.0,6.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,18,10.0,10.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,19,11.0,11.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,20,8.0,8.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,21,10.0,10.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,22,8.5,8.5
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,23,13.0,13.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,correct_score,full_time,,,24,21.0,21.0
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,odd_or_even,full_time,,odd,0,1.87,1.87
-ENG_20270102T1500_leamington_vs_stourbridge,WzKtLpZb,7BetUK,odd_or_even,full_time,,even,1,1.83,1.83
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,first_half,,home,0,2.5,2.5
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,first_half,,away,1,3.4,3.4
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,first_half,,draw,2,2.2,2.2
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,full_time,,home,0,2.0,2.0
-ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,full_time,,away,1,3.0,3.0
-ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,full_time,,draw,2,3.4,3.4
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,full_time,,away,1,3.1,3.0
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,home_draw_away,full_time,,draw,2,3.25,3.4
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,draw_no_bet,full_time,,home,0,1.48,1.48
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,draw_no_bet,full_time,,away,1,2.25,2.25
-ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,over_under,first_half,1.5,over,0,2.3,2.3
-ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,over_under,first_half,1.5,under,1,1.46,1.46
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,over_under,first_half,1.5,over,0,2.33,2.3
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,over_under,first_half,1.5,under,1,1.44,1.46
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,over_under,full_time,2.5,over,0,1.69,1.69
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,over_under,full_time,2.5,under,1,1.96,1.96
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,double_chance,full_time,,12,0,1.27,1.27
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,double_chance,full_time,,1X,1,1.27,1.27
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,double_chance,full_time,,X2,2,1.6,1.6
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,1/1,0,2.9,2.9
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,x/1,1,5.0,5.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,1/x,3,15.0,15.0
-ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,x/x,4,5.5,5.5
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,x/x,4,5.33,5.5
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,2/x,5,15.0,15.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,1/2,6,41.0,41.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,half_full_time,full_time,,x/2,7,7.5,7.5
@@ -1018,7 +1233,7 @@ ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,14,31.0,31.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,15,11.0,11.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,16,7.5,7.5
-ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,17,5.67,5.67
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,17,5.5,5.67
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,18,10.0,10.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,19,9.5,9.5
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,20,7.5,7.5
@@ -1028,6 +1243,34 @@ ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,correct_score,full_time,,,24,16.0,16.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.89
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,7BetUK,odd_or_even,full_time,,even,1,1.82,1.82
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,home_draw_away,first_half,,home,0,2.5,2.5
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,home_draw_away,first_half,,away,1,3.5,3.5
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,home_draw_away,first_half,,draw,2,2.2,2.2
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,home_draw_away,full_time,,home,0,2.05,2.05
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,home_draw_away,full_time,,away,1,3.0,3.0
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,draw_no_bet,full_time,,home,0,1.55,1.55
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,draw_no_bet,full_time,,away,1,2.25,2.25
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,0.5,over,0,1.25,1.25
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,1.5,over,1,2.3,2.3
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,2.5,over,2,4.75,4.75
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,3.5,over,3,11.0,11.0
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,0.5,under,4,3.1,3.1
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,1.5,under,5,1.5,1.5
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,2.5,under,6,1.13,1.13
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,first_half,3.5,under,7,1.02,1.02
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,1.5,over,0,1.18,1.17
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,2.5,over,1,1.67,1.67
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,3.5,over,2,2.63,2.5
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,4.5,over,3,4.5,4.5
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,5.5,over,4,8.0,8.0
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,1.5,under,5,4.0,4.33
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,2.5,under,6,2.05,2.05
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,3.5,under,7,1.4,1.44
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,4.5,under,8,1.15,1.15
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,over_under,full_time,5.5,under,9,1.05,1.05
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,both_teams_to_score,full_time,,yes,0,1.62,1.62
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betway,both_teams_to_score,full_time,,no,1,2.1,2.1
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Unibetuk,home_draw_away,full_time,,home,0,2.0,2.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Unibetuk,home_draw_away,full_time,,away,1,3.1,3.1
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Unibetuk,home_draw_away,full_time,,draw,2,3.4,3.4
@@ -1085,6 +1328,8 @@ ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,home_draw_away,first_hal
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,home_draw_away,full_time,,home,0,2.05,2.0
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,home_draw_away,full_time,,away,1,3.0,3.1
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,home_draw_away,full_time,,draw,2,3.4,3.4
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,draw_no_bet,full_time,,home,0,1.53,1.53
+ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,draw_no_bet,full_time,,away,1,2.25,2.25
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,over_under,full_time,1.5,over,0,1.2,1.2
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,over_under,full_time,2.5,over,1,1.67,1.67
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,over_under,full_time,3.5,over,2,2.75,2.75
@@ -1109,36 +1354,6 @@ ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,both_teams_to_score,full
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,both_teams_to_score,full_time,,no,1,2.2,2.2
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,both_teams_to_score,second_half,,yes,0,2.75,2.75
 ENG_20270102T1500_hitchin_vs_stortford,pKLYM64n,Betfred,both_teams_to_score,second_half,,no,1,1.36,1.36
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,first_half,,home,0,2.5,2.5
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,first_half,,away,1,3.6,3.6
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,first_half,,draw,2,2.25,2.25
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,full_time,,home,0,1.8,1.8
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,full_time,,away,1,3.5,3.5
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,full_time,,draw,2,3.6,3.6
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,2.5,over,1,1.62,1.62
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,3.5,over,2,2.5,2.5
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,1.5,under,3,4.0,4.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,2.5,under,4,2.1,2.1
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,3.5,under,5,1.44,1.44
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,double_chance,full_time,,12,0,1.25,1.25
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,double_chance,full_time,,1X,1,1.25,1.25
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,double_chance,full_time,,X2,2,1.9,1.9
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,1/1,0,2.88,2.88
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,x/1,1,4.5,4.5
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,2/1,2,17.0,17.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,1/x,3,13.0,13.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,1/2,6,29.0,29.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,x/2,7,9.0,9.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,2/2,8,5.5,5.5
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,first_half,,yes,0,3.75,3.75
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,first_half,,no,1,1.2,1.2
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,full_time,,yes,0,1.57,1.57
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,full_time,,no,1,2.2,2.2
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,second_half,,yes,0,2.63,2.63
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,second_half,,no,1,1.4,1.4
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,home_draw_away,first_half,,home,0,2.29,2.29
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,home_draw_away,first_half,,away,1,3.75,3.75
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,home_draw_away,first_half,,draw,2,2.25,2.25
@@ -1149,6 +1364,11 @@ ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,draw_no_bet,full_time,,h
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,draw_no_bet,full_time,,away,1,2.45,2.45
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,over_under,first_half,1.5,over,0,2.2,2.2
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,over_under,first_half,1.5,under,1,1.5,1.5
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,over_under,full_time,2.5,over,0,1.62,1.62
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,over_under,full_time,2.5,under,1,2.08,2.08
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,double_chance,full_time,,12,0,1.23,1.23
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,double_chance,full_time,,1X,1,1.25,1.25
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,double_chance,full_time,,X2,2,1.7,1.7
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,half_full_time,full_time,,1/1,0,2.67,2.67
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,half_full_time,full_time,,x/1,1,5.0,5.0
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
@@ -1177,7 +1397,7 @@ ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,16,8.0,8.0
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,17,6.0,6.0
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,18,11.0,11.0
-ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,19,9.0,9.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,19,8.5,9.0
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,20,7.0,7.0
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,21,11.0,11.0
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,22,10.0,10.0
@@ -1185,6 +1405,66 @@ ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,correct_score,full_time,,,24,14.0,14.0
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.89
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,7BetUK,odd_or_even,full_time,,even,1,1.82,1.82
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,home_draw_away,first_half,,home,0,2.3,2.3
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,home_draw_away,first_half,,away,1,3.75,3.75
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,home_draw_away,first_half,,draw,2,2.3,2.3
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,home_draw_away,full_time,,home,0,1.83,1.83
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,home_draw_away,full_time,,away,1,3.4,3.4
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,home_draw_away,full_time,,draw,2,3.75,3.75
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,draw_no_bet,full_time,,home,0,1.4,1.4
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,draw_no_bet,full_time,,away,1,2.63,2.63
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,0.5,over,0,1.25,1.25
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,1.5,over,1,2.2,2.2
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,2.5,over,2,4.5,4.5
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,3.5,over,3,11.0,11.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,0.5,under,4,3.3,3.3
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,1.5,under,5,1.53,1.53
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,2.5,under,6,1.14,1.14
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,first_half,3.5,under,7,1.02,1.02
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,1.5,over,0,1.17,1.17
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,2.5,over,1,1.57,1.57
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,3.5,over,2,2.4,2.4
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,4.5,over,3,4.2,4.2
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,5.5,over,4,7.0,7.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,1.5,under,5,4.33,4.33
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,2.5,under,6,2.2,2.2
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,3.5,under,7,1.48,1.48
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,4.5,under,8,1.18,1.18
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,over_under,full_time,5.5,under,9,1.06,1.06
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,both_teams_to_score,full_time,,yes,0,1.57,1.57
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betway,both_teams_to_score,full_time,,no,1,2.2,2.2
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,first_half,,home,0,2.5,2.5
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,first_half,,away,1,3.6,3.6
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,first_half,,draw,2,2.25,2.25
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,full_time,,home,0,1.8,1.8
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,full_time,,away,1,3.5,3.5
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,draw_no_bet,full_time,,home,0,1.4,1.4
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,draw_no_bet,full_time,,away,1,2.63,2.63
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,2.5,over,1,1.62,1.62
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,3.5,over,2,2.5,2.5
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,1.5,under,3,4.0,4.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,2.5,under,4,2.1,2.1
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,over_under,full_time,3.5,under,5,1.44,1.44
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,double_chance,full_time,,12,0,1.25,1.25
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,double_chance,full_time,,1X,1,1.25,1.25
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,double_chance,full_time,,X2,2,1.9,1.9
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,1/1,0,2.88,2.88
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,x/1,1,4.5,4.5
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,2/1,2,17.0,17.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,1/x,3,13.0,13.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,1/2,6,29.0,29.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,x/2,7,9.0,9.0
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,half_full_time,full_time,,2/2,8,5.5,5.5
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,first_half,,yes,0,3.75,3.75
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,first_half,,no,1,1.2,1.2
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,full_time,,yes,0,1.57,1.57
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,full_time,,no,1,2.2,2.2
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,second_half,,yes,0,2.63,2.63
+ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Betfred,both_teams_to_score,second_half,,no,1,1.4,1.4
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,home_draw_away,full_time,,home,0,1.84,1.84
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,home_draw_away,full_time,,away,1,3.5,3.5
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,home_draw_away,full_time,,draw,2,3.6,3.6
@@ -1236,118 +1516,21 @@ ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,odd_or_even,full_time,
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,both_teams_to_score,full_time,,yes,0,1.58,1.58
 ENG_20270102T1500_halesowen_vs_redditch,fiANFkcJ,Unibetuk,both_teams_to_score,full_time,,no,1,2.2,2.2
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,first_half,,home,0,2.0,2.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,first_half,,away,1,4.4,4.4
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,first_half,,draw,2,2.45,2.45
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,full_time,,home,0,1.57,1.57
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,full_time,,away,1,4.4,4.4
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,full_time,,draw,2,4.0,4.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,second_half,,home,0,1.91,1.91
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,second_half,,away,1,4.4,4.4
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,second_half,,draw,2,2.62,2.62
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,0.5,over,0,1.02,1.02
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,1.5,over,1,1.15,1.15
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,2.5,over,2,1.53,1.53
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,3.5,over,3,2.3,2.3
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,4.5,over,4,4.0,4.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,5.5,over,5,7.0,7.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,0.5,under,6,13.0,13.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,1.5,under,7,4.75,4.75
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,2.5,under,8,2.38,2.38
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,3.5,under,9,1.57,1.57
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,4.5,under,10,1.22,1.22
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,5.5,under,11,1.08,1.08
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,double_chance,full_time,,12,0,1.2,1.2
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,double_chance,full_time,,1X,1,1.17,1.17
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,double_chance,full_time,,X2,2,2.25,2.25
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,0,10.0,10.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,1,17.0,17.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,2,41.0,41.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,3,34.0,34.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,4,34.0,34.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,5,56.0,56.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,6,126.0,126.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,7,19.0,19.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,8,19.0,19.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,9,29.0,29.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,10,67.0,67.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,11,101.0,101.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,12,81.0,81.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,13,81.0,81.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,14,101.0,101.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,15,13.0,13.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,16,41.0,41.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,17,36.0,36.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,18,81.0,81.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,19,81.0,81.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,20,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,21,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,22,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,23,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,24,61.0,61.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,25,101.0,101.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,26,126.0,126.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,27,126.0,126.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,28,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,29,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,30,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,31,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,32,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,33,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,34,8.5,8.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,35,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,36,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,37,151.0,151.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,38,7.5,7.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,39,15.0,15.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,40,8.0,8.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,41,7.5,7.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,42,13.0,13.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,43,13.0,13.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,44,26.0,26.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,45,11.0,11.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,both_teams_to_score,full_time,,yes,0,1.6,1.6
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,both_teams_to_score,full_time,,no,1,2.25,2.25
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,first_half,,home,0,2.15,2.05
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,first_half,,away,1,4.2,4.33
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,first_half,,draw,2,2.4,2.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,full_time,,home,0,1.53,1.53
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,full_time,,away,1,4.6,4.6
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,full_time,,draw,2,4.0,4.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,2.5,over,0,1.53,1.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,3.5,over,1,2.38,2.25
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,4.5,over,2,4.0,4.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,2.5,under,3,2.25,2.38
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,3.5,under,4,1.5,1.53
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,4.5,under,5,1.17,1.17
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,double_chance,full_time,,12,0,1.2,1.2
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,double_chance,full_time,,1X,1,1.17,1.17
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,double_chance,full_time,,X2,2,2.25,2.3
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,1/1,0,2.4,2.3
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,x/1,1,4.2,4.33
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,2/1,2,15.0,15.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,1/x,3,15.0,15.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,x/x,4,6.5,6.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,2/x,5,13.0,13.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,1/2,6,34.0,34.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,x/2,7,11.0,12.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,2/2,8,7.0,7.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,first_half,,yes,0,3.75,3.5
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,first_half,,no,1,1.2,1.25
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,full_time,,yes,0,1.57,1.57
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,full_time,,no,1,2.2,2.2
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,second_half,,yes,0,2.75,2.88
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,second_half,,no,1,1.36,1.33
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,first_half,,home,0,2.0,2.0
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,first_half,,away,1,4.5,4.5
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,first_half,,draw,2,2.33,2.33
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,full_time,,home,0,1.56,1.56
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,full_time,,away,1,4.25,4.25
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,full_time,,home,0,1.57,1.56
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,full_time,,away,1,4.33,4.25
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,home_draw_away,full_time,,draw,2,3.8,4.0
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,draw_no_bet,full_time,,home,0,1.25,1.25
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,draw_no_bet,full_time,,away,1,3.14,3.14
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,over_under,first_half,1.5,over,0,2.1,2.1
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,over_under,first_half,1.5,under,1,1.56,1.56
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,over_under,first_half,1.5,over,0,2.14,2.1
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,over_under,first_half,1.5,under,1,1.53,1.56
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,over_under,full_time,2.5,over,0,1.54,1.54
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,over_under,full_time,2.5,under,1,2.22,2.22
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,double_chance,full_time,,12,0,1.2,1.2
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,double_chance,full_time,,1X,1,1.17,1.17
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,double_chance,full_time,,X2,2,1.96,1.96
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,1/1,0,2.2,2.2
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,x/1,1,4.5,4.5
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,2/1,2,21.0,21.0
@@ -1355,7 +1538,7 @@ ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_ti
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,x/x,4,6.5,6.5
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,2/x,5,16.0,16.0
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,1/2,6,51.0,51.0
-ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,x/2,7,11.0,11.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,x/2,7,10.0,11.0
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,half_full_time,full_time,,2/2,8,7.0,7.0
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,correct_score,full_time,,,0,10.0,10.0
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,7BetUK,correct_score,full_time,,,1,18.0,18.0
@@ -1435,12 +1618,146 @@ ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Unibetuk,odd_or_even,full_tim
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Unibetuk,both_teams_to_score,full_time,,yes,0,1.62,1.62
 ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Unibetuk,both_teams_to_score,full_time,,no,1,2.1,2.1
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,home_draw_away,first_half,,home,0,2.05,2.05
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,home_draw_away,first_half,,away,1,4.5,4.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,home_draw_away,first_half,,draw,2,2.3,2.3
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,home_draw_away,full_time,,home,0,1.57,1.57
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,home_draw_away,full_time,,away,1,4.5,4.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,draw_no_bet,full_time,,home,0,1.22,1.22
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,draw_no_bet,full_time,,away,1,3.6,3.6
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,0.5,over,0,1.22,1.22
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,1.5,over,1,2.1,2.1
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,2.5,over,2,4.33,4.33
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,3.5,over,3,10.0,10.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,0.5,under,4,3.4,3.4
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,1.5,under,5,1.57,1.57
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,2.5,under,6,1.15,1.15
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,first_half,3.5,under,7,1.03,1.03
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,1.5,over,0,1.14,1.14
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,2.5,over,1,1.53,1.53
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,3.5,over,2,2.25,2.25
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,4.5,over,3,3.8,3.8
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,5.5,over,4,7.0,7.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,1.5,under,5,4.75,4.75
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,2.5,under,6,2.3,2.3
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,3.5,under,7,1.55,1.55
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,4.5,under,8,1.2,1.2
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,over_under,full_time,5.5,under,9,1.07,1.07
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,both_teams_to_score,full_time,,yes,0,1.62,1.62
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betway,both_teams_to_score,full_time,,no,1,2.15,2.15
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,first_half,,home,0,2.15,2.05
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,first_half,,away,1,4.2,4.33
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,first_half,,draw,2,2.4,2.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,full_time,,home,0,1.53,1.53
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,full_time,,away,1,4.6,4.6
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,draw_no_bet,full_time,,home,0,1.22,1.22
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,draw_no_bet,full_time,,away,1,3.6,3.6
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,2.5,over,0,1.53,1.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,3.5,over,1,2.38,2.25
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,4.5,over,2,4.0,4.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,2.5,under,3,2.25,2.38
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,3.5,under,4,1.5,1.53
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,over_under,full_time,4.5,under,5,1.17,1.17
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,double_chance,full_time,,12,0,1.2,1.2
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,double_chance,full_time,,1X,1,1.17,1.17
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,double_chance,full_time,,X2,2,2.25,2.3
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,1/1,0,2.4,2.3
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,x/1,1,4.2,4.33
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,2/1,2,15.0,15.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,1/x,3,15.0,15.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,x/x,4,6.5,6.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,2/x,5,13.0,13.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,1/2,6,34.0,34.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,x/2,7,11.0,12.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,half_full_time,full_time,,2/2,8,7.0,7.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,first_half,,yes,0,3.75,3.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,first_half,,no,1,1.2,1.25
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,full_time,,yes,0,1.57,1.57
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,full_time,,no,1,2.2,2.2
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,second_half,,yes,0,2.75,2.88
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,Betfred,both_teams_to_score,second_half,,no,1,1.36,1.33
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,first_half,,home,0,2.0,2.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,first_half,,away,1,4.4,4.4
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,first_half,,draw,2,2.45,2.45
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,full_time,,home,0,1.57,1.57
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,full_time,,away,1,4.4,4.4
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,full_time,,draw,2,4.0,4.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,second_half,,home,0,1.91,1.91
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,second_half,,away,1,4.4,4.4
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,home_draw_away,second_half,,draw,2,2.62,2.62
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,0.5,over,0,1.02,1.02
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,1.5,over,1,1.15,1.15
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,2.5,over,2,1.53,1.53
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,3.5,over,3,2.3,2.3
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,4.5,over,4,4.0,4.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,5.5,over,5,7.0,7.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,0.5,under,6,13.0,13.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,1.5,under,7,4.75,4.75
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,2.5,under,8,2.38,2.38
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,3.5,under,9,1.57,1.57
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,4.5,under,10,1.22,1.22
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,over_under,full_time,5.5,under,11,1.08,1.08
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,double_chance,full_time,,12,0,1.2,1.2
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,double_chance,full_time,,1X,1,1.17,1.17
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,double_chance,full_time,,X2,2,2.25,2.25
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,0,10.0,10.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,1,17.0,17.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,2,41.0,41.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,3,34.0,34.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,4,34.0,34.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,5,56.0,56.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,6,126.0,126.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,7,19.0,19.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,8,19.0,19.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,9,29.0,29.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,10,67.0,67.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,11,101.0,101.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,12,81.0,81.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,13,81.0,81.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,14,101.0,101.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,15,13.0,13.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,16,41.0,41.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,17,36.0,36.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,18,81.0,81.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,19,81.0,81.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,20,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,21,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,22,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,23,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,24,61.0,61.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,25,101.0,101.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,26,126.0,126.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,27,126.0,126.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,28,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,29,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,30,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,31,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,32,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,33,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,34,8.5,8.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,35,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,36,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,37,151.0,151.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,38,7.5,7.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,39,15.0,15.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,40,8.0,8.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,41,7.5,7.5
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,42,13.0,13.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,43,13.0,13.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,44,26.0,26.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,correct_score,full_time,,,45,11.0,11.0
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,both_teams_to_score,full_time,,yes,0,1.6,1.6
+ENG_20270102T1500_bromsgrove_vs_worcester,nR6FHBS6,William Hill,both_teams_to_score,full_time,,no,1,2.25,2.25
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,home_draw_away,first_half,,home,0,4.0,4.0
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,home_draw_away,first_half,,away,1,2.3,2.38
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,home_draw_away,first_half,,draw,2,2.3,2.25
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,home_draw_away,full_time,,home,0,4.0,4.0
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,home_draw_away,full_time,,away,1,1.7,1.73
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,home_draw_away,full_time,,draw,2,3.5,3.4
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,draw_no_bet,full_time,,home,0,3.0,3.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,draw_no_bet,full_time,,away,1,1.3,1.3
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,over_under,full_time,1.5,over,0,1.22,1.22
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,over_under,full_time,2.5,over,1,1.73,1.73
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,over_under,full_time,3.5,over,2,2.88,2.88
@@ -1465,52 +1782,6 @@ ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,both_teams_to_score,
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,both_teams_to_score,full_time,,no,1,2.0,1.91
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,both_teams_to_score,second_half,,yes,0,3.25,3.25
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betfred,both_teams_to_score,second_half,,no,1,1.29,1.29
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,first_half,,home,0,4.2,4.2
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,first_half,,away,1,2.22,2.22
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,first_half,,draw,2,2.17,2.17
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,full_time,,home,0,3.8,3.8
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,full_time,,away,1,1.7,1.7
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,full_time,,draw,2,3.6,3.6
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,draw_no_bet,full_time,,home,0,2.75,2.75
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,draw_no_bet,full_time,,away,1,1.32,1.32
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,over_under,first_half,1.5,over,0,2.38,2.38
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,over_under,first_half,1.5,under,1,1.43,1.43
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,1/1,0,6.33,6.33
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,x/1,1,9.0,9.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,2/1,2,51.0,51.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,1/x,3,16.0,16.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,x/x,4,5.5,5.5
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,2/x,5,16.0,16.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,1/2,6,26.0,26.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,x/2,7,4.5,4.5
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,2/2,8,2.5,2.5
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,0,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,1,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,2,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,3,21.0,21.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,4,12.0,12.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,5,12.0,12.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,6,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,7,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,8,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,9,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,10,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,11,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,12,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,13,26.0,26.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,14,26.0,26.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,15,11.0,11.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,16,11.0,11.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,17,6.0,6.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,18,6.5,6.5
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,19,20.0,20.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,20,11.0,11.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,21,13.0,13.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,22,7.0,7.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,23,7.5,7.5
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,24,31.0,31.0
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,odd_or_even,full_time,,odd,0,1.87,1.87
-ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,odd_or_even,full_time,,even,1,1.83,1.83
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,home_draw_away,full_time,,home,0,3.9,3.9
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,home_draw_away,full_time,,away,1,1.73,1.73
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,home_draw_away,full_time,,draw,2,3.6,3.6
@@ -1562,82 +1833,85 @@ ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,odd_or_even,full_ti
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,both_teams_to_score,full_time,,yes,0,1.73,1.73
 ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Unibetuk,both_teams_to_score,full_time,,no,1,1.98,1.98
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,first_half,,home,0,2.55,2.55
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,first_half,,away,1,3.2,3.2
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,first_half,,draw,2,2.25,2.25
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,full_time,,home,0,2.05,2.05
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,full_time,,away,1,2.8,2.8
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,draw_no_bet,full_time,,home,0,1.58,1.58
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,draw_no_bet,full_time,,away,1,2.05,2.05
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,over_under,first_half,1.5,over,0,2.2,2.2
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,over_under,first_half,1.5,under,1,1.5,1.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,1/1,0,3.1,3.1
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,x/1,1,5.5,5.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,1/x,3,15.0,15.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,x/x,4,5.75,5.75
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,2/x,5,15.0,15.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,1/2,6,36.0,36.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,x/2,7,7.0,7.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,2/2,8,4.25,4.25
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,0,13.0,13.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,1,20.0,20.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,2,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,3,21.0,21.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,4,19.0,19.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,5,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,6,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,7,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,8,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,9,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,10,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,11,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,12,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,13,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,14,31.0,31.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,15,13.0,13.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,16,8.5,8.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,17,6.0,6.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,18,10.0,10.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,19,10.0,10.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,20,7.5,7.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,21,11.0,11.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,22,9.0,9.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,23,14.0,14.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,24,18.0,18.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,odd_or_even,full_time,,odd,0,1.86,1.86
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,odd_or_even,full_time,,even,1,1.85,1.85
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,first_half,,home,0,2.63,2.63
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,first_half,,away,1,3.2,3.2
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,first_half,,draw,2,2.38,2.38
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,full_time,,home,0,2.1,2.1
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,full_time,,away,1,2.88,2.88
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,full_time,,draw,2,3.4,3.4
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,2.5,over,1,1.62,1.62
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,3.5,over,2,2.5,2.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,1.5,under,3,4.0,4.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,2.5,under,4,2.1,2.1
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,3.5,under,5,1.44,1.44
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,double_chance,full_time,,12,0,1.25,1.25
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,double_chance,full_time,,1X,1,1.36,1.36
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,double_chance,full_time,,X2,2,1.67,1.67
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,1/1,0,3.25,3.25
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,x/1,1,5.5,5.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,2/1,2,19.0,19.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,1/x,3,12.0,12.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,1/2,6,26.0,26.0
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,x/2,7,7.5,7.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,2/2,8,4.33,4.33
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,first_half,,yes,0,3.5,3.5
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,first_half,,no,1,1.25,1.25
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,full_time,,yes,0,1.53,1.53
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,full_time,,no,1,2.25,2.25
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,second_half,,yes,0,2.75,2.75
-ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,second_half,,no,1,1.36,1.36
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,first_half,,home,0,4.2,4.2
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,first_half,,away,1,2.22,2.22
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,first_half,,draw,2,2.17,2.17
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,full_time,,home,0,3.8,3.8
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,full_time,,away,1,1.7,1.7
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,draw_no_bet,full_time,,home,0,2.75,2.75
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,draw_no_bet,full_time,,away,1,1.32,1.32
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,over_under,first_half,1.5,over,0,2.38,2.38
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,over_under,first_half,1.5,under,1,1.43,1.43
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,over_under,full_time,2.5,over,0,1.73,1.73
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,over_under,full_time,2.5,under,1,1.91,1.91
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,double_chance,full_time,,12,0,1.22,1.22
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,double_chance,full_time,,1X,1,1.82,1.82
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,double_chance,full_time,,X2,2,1.2,1.2
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,1/1,0,6.0,6.33
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,x/1,1,9.0,9.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,2/1,2,51.0,51.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,1/x,3,16.0,16.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,x/x,4,5.5,5.5
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,2/x,5,16.0,16.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,1/2,6,26.0,26.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,x/2,7,4.5,4.5
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,half_full_time,full_time,,2/2,8,2.5,2.5
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,0,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,1,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,2,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,3,21.0,21.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,4,12.0,12.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,5,12.0,12.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,6,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,7,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,8,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,9,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,10,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,11,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,12,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,13,26.0,26.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,14,26.0,26.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,15,10.0,11.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,16,10.0,11.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,17,6.0,6.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,18,6.33,6.5
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,19,20.0,20.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,20,11.0,11.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,21,13.0,13.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,22,7.0,7.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,23,7.5,7.5
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,correct_score,full_time,,,24,31.0,31.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,odd_or_even,full_time,,odd,0,1.87,1.87
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,7BetUK,odd_or_even,full_time,,even,1,1.83,1.83
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,home_draw_away,first_half,,home,0,4.2,4.2
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,home_draw_away,first_half,,away,1,2.25,2.25
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,home_draw_away,first_half,,draw,2,2.2,2.2
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,home_draw_away,full_time,,home,0,3.8,3.8
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,home_draw_away,full_time,,away,1,1.73,1.73
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,draw_no_bet,full_time,,home,0,3.0,3.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,draw_no_bet,full_time,,away,1,1.3,1.3
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,0.5,over,0,1.3,1.3
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,1.5,over,1,2.3,2.3
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,2.5,over,2,5.5,5.5
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,3.5,over,3,13.0,13.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,0.5,under,4,2.9,2.9
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,1.5,under,5,1.48,1.48
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,2.5,under,6,1.1,1.1
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,first_half,3.5,under,7,1.01,1.01
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,0.5,over,0,1.02,1.02
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,1.5,over,1,1.2,1.2
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,2.5,over,2,1.73,1.73
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,3.5,over,3,2.75,2.75
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,4.5,over,4,5.0,5.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,0.5,under,5,11.0,11.0
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,1.5,under,6,3.8,3.8
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,2.5,under,7,1.95,1.95
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,3.5,under,8,1.38,1.38
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,over_under,full_time,4.5,under,9,1.13,1.13
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,both_teams_to_score,full_time,,yes,0,1.7,1.7
+ENG_20270102T1500_banbury_vs_anstey-nomads,v137JXcf,Betway,both_teams_to_score,full_time,,no,1,2.0,2.0
 ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,home_draw_away,full_time,,home,0,2.1,2.1
 ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,home_draw_away,full_time,,away,1,2.85,2.85
 ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,home_draw_away,full_time,,draw,2,3.5,3.5
@@ -1689,3 +1963,114 @@ ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,odd_or_even,full_time,
 ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
 ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,both_teams_to_score,full_time,,yes,0,1.54,1.54
 ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Unibetuk,both_teams_to_score,full_time,,no,1,2.25,2.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,first_half,,home,0,2.55,2.55
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,first_half,,away,1,3.2,3.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,first_half,,draw,2,2.25,2.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,full_time,,home,0,2.08,2.05
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,full_time,,away,1,2.75,2.8
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,home_draw_away,full_time,,draw,2,3.5,3.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,draw_no_bet,full_time,,home,0,1.58,1.58
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,draw_no_bet,full_time,,away,1,2.05,2.05
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,over_under,first_half,1.5,over,0,2.2,2.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,over_under,first_half,1.5,under,1,1.5,1.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,over_under,full_time,2.5,over,0,1.62,1.62
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,over_under,full_time,2.5,under,1,2.08,2.08
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,double_chance,full_time,,12,0,1.23,1.23
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,double_chance,full_time,,1X,1,1.35,1.35
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,double_chance,full_time,,X2,2,1.55,1.55
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,1/1,0,3.1,3.1
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,x/1,1,5.5,5.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,2/1,2,26.0,26.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,1/x,3,15.0,15.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,x/x,4,5.75,5.75
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,2/x,5,15.0,15.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,1/2,6,36.0,36.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,x/2,7,7.0,7.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,half_full_time,full_time,,2/2,8,4.25,4.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,0,14.0,13.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,1,20.0,20.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,2,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,3,26.0,21.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,4,19.0,19.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,5,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,6,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,7,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,8,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,9,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,10,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,11,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,12,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,13,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,14,31.0,31.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,15,13.0,13.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,16,8.5,8.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,17,6.0,6.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,18,10.0,10.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,19,10.0,10.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,20,7.5,7.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,21,10.0,11.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,22,9.0,9.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,23,14.0,14.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,correct_score,full_time,,,24,18.0,18.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,odd_or_even,full_time,,odd,0,1.89,1.86
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,7BetUK,odd_or_even,full_time,,even,1,1.82,1.85
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,home_draw_away,first_half,,home,0,2.63,2.63
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,home_draw_away,first_half,,away,1,3.3,3.3
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,home_draw_away,first_half,,draw,2,2.25,2.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,home_draw_away,full_time,,home,0,2.1,2.1
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,home_draw_away,full_time,,away,1,2.8,2.8
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,home_draw_away,full_time,,draw,2,3.6,3.6
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,draw_no_bet,full_time,,home,0,1.6,1.6
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,draw_no_bet,full_time,,away,1,2.15,2.15
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,0.5,over,0,1.25,1.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,1.5,over,1,2.2,2.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,2.5,over,2,4.75,4.75
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,3.5,over,3,11.0,11.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,0.5,under,4,3.2,3.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,1.5,under,5,1.53,1.53
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,2.5,under,6,1.13,1.13
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,first_half,3.5,under,7,1.02,1.02
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,1.5,over,0,1.18,1.18
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,2.5,over,1,1.57,1.57
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,3.5,over,2,2.5,2.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,4.5,over,3,4.2,4.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,5.5,over,4,8.0,8.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,1.5,under,5,4.0,4.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,2.5,under,6,2.2,2.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,3.5,under,7,1.45,1.45
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,4.5,under,8,1.18,1.18
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,over_under,full_time,5.5,under,9,1.06,1.06
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,both_teams_to_score,full_time,,yes,0,1.5,1.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betway,both_teams_to_score,full_time,,no,1,2.3,2.3
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,first_half,,home,0,2.63,2.63
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,first_half,,away,1,3.2,3.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,first_half,,draw,2,2.38,2.38
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,full_time,,home,0,2.1,2.1
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,full_time,,away,1,2.88,2.88
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,home_draw_away,full_time,,draw,2,3.4,3.4
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,draw_no_bet,full_time,,home,0,1.57,1.57
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,draw_no_bet,full_time,,away,1,2.2,2.2
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,1.5,over,0,1.17,1.17
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,2.5,over,1,1.62,1.62
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,3.5,over,2,2.5,2.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,1.5,under,3,4.0,4.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,2.5,under,4,2.1,2.1
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,over_under,full_time,3.5,under,5,1.44,1.44
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,double_chance,full_time,,12,0,1.25,1.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,double_chance,full_time,,1X,1,1.36,1.36
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,double_chance,full_time,,X2,2,1.67,1.67
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,1/1,0,3.25,3.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,x/1,1,5.5,5.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,2/1,2,19.0,19.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,1/x,3,12.0,12.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,x/x,4,6.0,6.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,2/x,5,12.0,12.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,1/2,6,26.0,26.0
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,x/2,7,7.5,7.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,half_full_time,full_time,,2/2,8,4.33,4.33
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,first_half,,yes,0,3.5,3.5
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,first_half,,no,1,1.25,1.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,full_time,,yes,0,1.53,1.53
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,full_time,,no,1,2.25,2.25
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,second_half,,yes,0,2.75,2.75
+ENG_20270102T1500_alvechurch_vs_rushall,6m5aLgTs,Betfred,both_teams_to_score,second_half,,no,1,1.36,1.36

@@ -1,10 +1,6 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-21,2027-01-04,20:45,Caernarfon,Airbus,WAL_20270104T1945_caernarfon_vs_airbus-uk-broughton-fc,IkNp5yPG,2027-01-04T19:45:00Z,19,1.62,4.33,5.5,1.55,1.45,7BetUK,2026-12-31T12:01:50Z
-22,2027-01-01,18:15,Colwyn Bay,Caernarfon,WAL_20270101T1715_colwyn-bay_vs_caernarfon,rTUxCqx1,2027-01-01T17:15:00Z,12,2.3,3.4,2.9,1.65,1.77,10bet,2026-12-31T12:01:50Z
-22,2027-01-01,15:30,Penybont,Cambrian United,WAL_20270101T1430_penybont_vs_cambrian-united,rmLWXQbK,2027-01-01T14:30:00Z,12,1.3,5.25,8.5,1.91,1.53,Ladbrokes,2026-12-31T12:01:50Z
-22,2027-01-01,15:30,Flint,Llandudno,WAL_20270101T1430_flint-town_vs_llandudno-fc,GtTpAN6D,2027-01-01T14:30:00Z,12,2.05,3.5,3.5,1.62,1.73,Betfair,2026-12-31T12:01:50Z
-22,2027-01-01,15:30,Briton Ferry,Haverfordwest,WAL_20270101T1430_briton-ferry_vs_haverfordwest,jLCVD57l,2027-01-01T14:30:00Z,12,2.4,3.25,2.9,1.75,1.91,Skybet,2026-12-31T12:01:50Z
-22,2026-12-31,15:30,Ammanford,Trefelin,WAL_20261231T1430_ammanford-town_vs_trefelin,nPNiLmFE,2026-12-31T14:30:00Z,19,2.7,3.33,2.5,1.7,1.83,SpreadEX,2026-12-31T12:01:50Z
-22,2026-12-31,13:30,TNS,Holywell,WAL_20261231T1230_tns_vs_holywell-town-fc,EVB2S4Ms,2026-12-31T12:30:00Z,19,1.02,67.0,81.0,4.8,1.06,7BetUK,2026-12-31T12:01:50Z
-22,2026-12-31,13:30,Cardiff Metropolitan,Barry,WAL_20261231T1230_cardiff-metropolitan-university_vs_barry-town,KIV5cpN7,2026-12-31T12:30:00Z,19,1.83,3.8,3.9,1.67,1.73,SpreadEX,2026-12-31T12:01:50Z
-22,2026-12-31,13:30,Airbus,Connahs Q.,WAL_20261231T1230_airbus-uk-broughton-fc_vs_connahs-q,KxMaJRqR,2026-12-31T12:30:00Z,19,4.6,3.9,1.75,1.67,1.7,10bet,2026-12-31T12:01:50Z
+21,2027-01-04,20:45,Caernarfon,Airbus,WAL_20270104T1945_caernarfon_vs_airbus-uk-broughton-fc,IkNp5yPG,2027-01-04T19:45:00Z,19,1.6,4.33,5.5,1.55,1.44,Ladbrokes,2027-01-01T06:10:48Z
+22,2027-01-01,18:15,Colwyn Bay,Caernarfon,WAL_20270101T1715_colwyn-bay_vs_caernarfon,rTUxCqx1,2027-01-01T17:15:00Z,19,2.5,3.5,2.63,1.62,1.78,Unibetuk,2027-01-01T06:10:48Z
+22,2027-01-01,15:30,Penybont,Cambrian United,WAL_20270101T1430_penybont_vs_cambrian-united,rmLWXQbK,2027-01-01T14:30:00Z,19,1.25,6.0,11.0,1.95,1.48,10bet,2027-01-01T06:10:48Z
+22,2027-01-01,15:30,Flint,Llandudno,WAL_20270101T1430_flint-town_vs_llandudno-fc,GtTpAN6D,2027-01-01T14:30:00Z,19,2.0,3.6,3.6,1.62,1.73,SpreadEX,2027-01-01T06:10:48Z
+22,2027-01-01,15:30,Briton Ferry,Haverfordwest,WAL_20270101T1430_briton-ferry_vs_haverfordwest,jLCVD57l,2027-01-01T14:30:00Z,19,2.5,3.25,2.8,1.75,1.91,William Hill,2027-01-01T06:10:48Z

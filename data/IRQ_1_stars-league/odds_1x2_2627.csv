@@ -1,32 +1,13 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,William Hill,1.85,3.1,4.0,1.85,3.1,4.0
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Talksportbet,1.85,3.1,4.33,1.83,3.13,4.33
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,7BetUK,1.86,3.0,4.0,1.83,3.1,4.0
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,10bet,1.85,3.1,4.0,1.85,3.1,4.0
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Parimatch.uk,1.85,3.1,4.33,1.83,3.13,4.33
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Betano.co.uk,1.85,3.1,4.33,1.83,3.13,4.33
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Betway,1.85,3.2,4.0,1.85,3.2,4.0
-IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,BetVictor,1.85,3.1,4.33,1.83,3.13,4.33
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,William Hill,1.75,3.25,4.0,1.8,3.1,4.2
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,Betano.co.uk,1.75,3.4,4.33,1.65,3.4,5.25
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,Coral,1.75,3.2,4.33,1.73,3.1,4.6
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,10bet,1.73,2.88,5.2,1.65,3.3,4.75
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,Parimatch.uk,1.75,3.4,4.33,1.65,3.4,5.25
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,7BetUK,1.73,2.9,5.0,1.79,3.1,4.2
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,Talksportbet,1.75,3.4,4.33,1.65,3.4,5.25
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,Ladbrokes,1.75,3.2,4.33,1.73,3.1,4.6
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,BetVictor,1.75,3.4,4.33,1.65,3.4,5.25
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,SpreadEX,1.75,3.2,4.33,1.8,3.1,4.2
-IRQ_20261231T1600_naft-missan_vs_karbala,f9JWn9mT,Betway,1.75,2.75,5.5,1.65,3.3,4.75
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,Unibetuk,4.75,3.1,1.73,4.5,3.25,1.73
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,William Hill,4.5,3.0,1.75,4.5,3.2,1.73
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,10bet,4.75,3.1,1.7,4.6,3.1,1.7
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,Betway,4.5,3.2,1.73,4.5,3.25,1.73
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,Ladbrokes,4.5,3.1,1.75,4.33,3.2,1.75
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,Coral,4.6,3.0,1.75,4.33,3.2,1.75
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,BetVictor,4.75,3.3,1.73,4.5,3.4,1.73
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,SpreadEX,5.0,3.2,1.75,4.5,3.2,1.73
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,7BetUK,4.5,3.2,1.71,4.5,3.2,1.71
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,Talksportbet,4.75,3.3,1.73,4.5,3.4,1.73
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,Betano.co.uk,4.75,3.3,1.73,4.5,3.4,1.73
-IRQ_20261231T1330_al-gharraf_vs_al-karma,xtHm5j3c,Parimatch.uk,4.75,3.3,1.73,4.5,3.4,1.73
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Coral,2.15,2.62,3.75,1.85,3.1,3.9
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Ladbrokes,2.15,2.62,3.75,1.85,3.1,3.9
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Unibetuk,2.15,2.5,4.0,1.84,3.1,4.0
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,William Hill,2.15,2.62,3.5,1.85,3.1,4.0
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Parimatch.uk,2.15,2.88,3.6,1.83,3.13,4.33
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,10bet,2.1,2.63,3.75,1.85,3.1,4.0
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Betano.co.uk,2.15,2.88,3.6,1.83,3.13,4.33
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,7BetUK,2.14,2.63,3.67,1.83,3.1,4.0
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Talksportbet,2.15,2.88,3.6,1.83,3.13,4.33
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,SpreadEX,2.15,2.4,4.33,2.15,2.4,4.2
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,BetVictor,2.15,2.88,3.6,1.83,3.13,4.33
+IRQ_20270101T1330_ghaz-al-shamal_vs_diyala,EVHGjil4,Betway,2.1,2.5,4.0,1.85,3.2,4.0

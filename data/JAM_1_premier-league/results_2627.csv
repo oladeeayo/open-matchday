@@ -1,8 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-1,2026-09-13,21:30,Dunbeholden,Cavalier,1,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-13,21:30,Montego Bay,Chapelton,2,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-13,21:30,Tivoli,Humble Lions,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-1,2026-09-13,21:30,Tru-Juice,Mount Pleasant,4,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-09-14,23:05,Molynes,Treasure Beach,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 1,2026-09-15,02:00,Racing United,Arnett Gardens,3,2,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 2,2026-09-20,21:30,Chapelton,Molynes,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -105,3 +101,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 17,2026-12-30,21:00,Dunbeholden,Montego Bay,2,2,D,,,,3,11,3,4,,,3,6,1,4,2,2,1,2,,,50.0,50.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-30,21:00,Humble Lions,Treasure Beach,1,1,D,,,,0,0,0,0,,,0,0,0,0,,,,,,,50.0,50.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 17,2026-12-31,01:00,Waterhouse,Chapelton,6,1,H,,,,15,7,6,3,,,2,3,1,0,1,3,2,4,,,59.0,41.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-31,21:00,Cavalier,Mount Pleasant,0,0,D,,,,6,16,2,5,,,6,7,1,0,5,7,2,2,,,39.0,61.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-31,21:00,Portmore,Arnett Gardens,1,0,H,,,,9,6,5,4,,,13,4,5,2,8,2,4,1,,,51.0,49.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-31,21:00,Racing United,Molynes,3,2,H,,,,14,7,8,6,,,4,5,3,3,1,2,2,1,,,50.0,50.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+17,2026-12-31,21:00,Tivoli,Tru-Juice,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
