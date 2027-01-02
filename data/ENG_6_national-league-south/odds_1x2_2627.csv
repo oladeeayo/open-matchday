@@ -1,133 +1,229 @@
 match_id,event_id,bookmaker,home,draw,away,home_open,draw_open,away_open
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betfred,1.73,3.6,3.75,1.73,3.6,3.75
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betfair,1.75,3.75,3.9,1.7,3.8,4.0
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betway,1.75,3.8,3.75,1.75,3.8,3.6
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,BetVictor,1.73,3.7,4.1,1.73,3.7,4.1
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Skybet,1.73,3.6,3.75,1.67,3.5,3.75
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,10bet,1.8,3.7,3.6,1.8,3.75,3.55
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Unibetuk,1.7,3.6,4.0,1.7,3.6,4.0
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Parimatch.uk,1.7,3.7,4.2,1.73,3.7,4.1
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Paddy Power,1.73,3.7,3.8,1.7,3.8,4.0
 ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Talksportbet,1.7,3.7,4.2,1.73,3.7,4.1
-ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betano.co.uk,1.73,3.7,4.1,1.73,3.7,4.1
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Unibetuk,1.42,4.35,5.5,1.42,4.35,5.5
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,10bet,1.4,4.4,6.2,1.4,4.4,6.2
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Skybet,1.4,4.33,5.5,1.4,4.2,5.0
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Parimatch.uk,1.44,4.5,5.5,1.44,4.5,5.5
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betway,1.43,4.75,5.5,1.44,4.5,5.25
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betfair,1.4,4.6,5.5,1.4,4.6,5.5
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,BetVictor,1.44,4.5,5.5,1.44,4.5,5.5
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betfred,1.4,4.33,5.5,1.4,4.5,5.5
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,SpreadEX,1.73,3.8,4.0,1.65,3.8,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Ladbrokes,1.7,3.6,4.0,1.7,3.6,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Unibetuk,1.73,3.6,3.9,1.7,3.6,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,William Hill,1.75,3.5,4.0,1.75,3.5,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betano.co.uk,1.7,3.7,4.2,1.73,3.7,4.1
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Coral,1.7,3.6,4.0,1.7,3.6,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betway,1.7,3.8,4.0,1.75,3.8,3.6
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betfred,1.7,3.6,4.0,1.73,3.6,3.75
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,BetUK,1.72,3.55,3.9,1.7,3.7,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,BetMGM.uk,1.7,3.6,3.85,1.68,3.7,3.95
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Paddy Power,1.7,3.75,4.0,1.7,3.8,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,7BetUK,1.69,3.75,3.8,1.76,3.5,3.75
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Skybet,1.7,3.6,3.9,1.67,3.5,3.75
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,10bet,1.7,3.7,4.1,1.8,3.75,3.55
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Parimatch.uk,1.7,3.7,4.2,1.73,3.7,4.1
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,BetVictor,1.7,3.7,4.2,1.73,3.7,4.1
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Betfair,1.7,3.75,4.0,1.7,3.8,4.0
+ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,Midnite,1.7,3.75,4.0,1.67,3.75,4.0
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Unibetuk,1.45,4.35,5.25,1.42,4.35,5.5
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betano.co.uk,1.4,4.6,6.0,1.44,4.5,5.5
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,William Hill,1.4,4.5,5.8,1.44,4.2,5.5
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,SpreadEX,1.4,4.75,5.8,1.4,4.33,5.6
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Talksportbet,1.4,4.6,6.0,1.44,4.5,5.5
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Ladbrokes,1.44,4.4,5.5,1.4,4.5,5.25
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,BetMGM.uk,1.42,4.4,5.2,1.44,4.4,5.2
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betfred,1.36,4.5,6.0,1.4,4.5,5.5
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,BetUK,1.44,4.35,5.4,1.45,4.33,5.25
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betway,1.4,4.75,5.5,1.44,4.5,5.25
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Coral,1.44,4.4,5.5,1.4,4.5,5.25
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Skybet,1.4,4.5,5.25,1.4,4.2,5.0
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,10bet,1.4,4.6,5.8,1.4,4.4,6.2
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Parimatch.uk,1.4,4.6,6.0,1.44,4.5,5.5
 ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Paddy Power,1.4,4.5,5.5,1.4,4.5,5.5
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Talksportbet,1.44,4.5,5.5,1.44,4.5,5.5
-ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betano.co.uk,1.44,4.5,5.5,1.44,4.5,5.5
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Paddy Power,2.9,3.5,2.05,2.9,3.5,2.05
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betfair,3.0,3.6,2.1,2.9,3.5,2.05
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betfred,2.88,3.5,2.05,2.88,3.5,2.05
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,BetVictor,3.0,3.5,2.1,3.0,3.5,2.1
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betway,2.9,3.6,2.05,2.8,3.6,2.1
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betano.co.uk,3.0,3.5,2.1,3.0,3.5,2.1
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Unibetuk,3.1,3.6,1.98,3.0,3.4,2.1
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Skybet,2.9,3.4,2.05,2.8,3.3,2.0
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Parimatch.uk,3.0,3.5,2.1,3.0,3.5,2.1
-ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,10bet,2.95,3.5,2.1,2.95,3.5,2.1
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,7BetUK,1.42,4.33,5.5,1.43,4.33,5.33
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Midnite,1.4,4.5,6.0,1.4,4.5,6.0
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,Betfair,1.4,4.6,5.5,1.4,4.6,5.5
+ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,BetVictor,1.4,4.6,6.0,1.44,4.5,5.5
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,10bet,2.95,3.4,2.15,2.95,3.5,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,William Hill,3.1,3.25,2.1,3.2,3.3,2.05
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Unibetuk,3.1,3.5,1.98,3.0,3.4,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Midnite,2.9,3.4,2.1,3.0,3.5,2.05
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Ladbrokes,2.9,3.3,2.1,2.87,3.4,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Coral,2.9,3.3,2.1,2.87,3.4,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betway,3.0,3.5,2.05,2.8,3.6,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betfred,2.88,3.4,2.1,2.88,3.5,2.05
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,SpreadEX,3.1,3.4,2.1,3.1,3.6,1.91
 ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Talksportbet,3.0,3.5,2.1,3.0,3.5,2.1
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Unibetuk,1.7,3.6,4.25,1.7,3.6,4.0
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,10bet,1.67,3.6,4.5,1.67,3.6,4.5
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Talksportbet,1.67,3.7,4.5,1.67,3.7,4.5
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Paddy Power,1.67,3.7,4.2,1.7,3.6,4.0
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,BetVictor,1.67,3.7,4.5,1.67,3.7,4.5
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Skybet,1.67,3.6,4.2,1.67,3.4,3.8
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Parimatch.uk,1.67,3.7,4.5,1.67,3.7,4.5
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betway,1.67,3.6,4.0,1.7,3.6,4.0
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betano.co.uk,1.67,3.7,4.5,1.67,3.7,4.5
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betfred,1.67,3.5,4.2,1.67,3.5,4.2
-ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betfair,1.67,3.75,4.33,1.7,3.6,4.1
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betfred,3.0,3.4,2.05,3.0,3.4,2.05
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Paddy Power,3.0,3.4,2.05,3.0,3.4,2.05
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Talksportbet,3.1,3.5,2.05,3.1,3.5,2.05
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Unibetuk,3.0,3.4,2.1,2.9,3.4,2.15
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betano.co.uk,3.1,3.5,2.05,3.1,3.5,2.05
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Skybet,3.0,3.4,2.05,2.9,3.25,2.0
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,10bet,3.1,3.5,2.05,3.1,3.5,2.05
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Parimatch.uk,3.1,3.5,2.05,3.1,3.5,2.05
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betway,2.9,3.5,2.05,2.9,3.4,2.1
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betfair,3.1,3.5,2.05,3.0,3.4,2.05
-ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,BetVictor,3.1,3.5,2.05,3.1,3.5,2.05
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Unibetuk,1.54,4.25,4.5,1.45,4.35,5.25
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betway,1.5,4.33,4.75,1.48,4.33,5.0
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Parimatch.uk,1.44,4.4,5.75,1.44,4.4,5.75
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betano.co.uk,1.44,4.4,5.75,1.44,4.4,5.75
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betfred,1.44,4.2,5.5,1.4,4.33,5.5
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betfair,1.44,4.5,5.5,1.4,4.5,5.5
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,BetVictor,1.44,4.4,5.75,1.44,4.4,5.75
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Talksportbet,1.44,4.4,5.75,1.44,4.4,5.75
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Paddy Power,1.4,4.5,5.5,1.4,4.5,5.5
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,10bet,1.45,4.4,5.5,1.44,4.4,5.6
-ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Skybet,1.44,4.33,5.25,1.4,4.0,4.8
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Parimatch.uk,3.6,3.7,1.83,3.6,3.7,1.83
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,10bet,3.45,3.65,1.85,3.45,3.65,1.85
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betway,3.3,3.75,1.88,3.4,3.75,1.85
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betfair,3.6,3.75,1.83,3.5,3.7,1.8
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,BetVictor,3.6,3.7,1.83,3.6,3.7,1.83
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betfred,3.4,3.6,1.83,3.5,3.6,1.8
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Paddy Power,3.5,3.7,1.8,3.5,3.7,1.8
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Talksportbet,3.6,3.7,1.83,3.6,3.7,1.83
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betano.co.uk,3.6,3.7,1.83,3.6,3.7,1.83
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Unibetuk,3.5,3.6,1.84,3.5,3.6,1.84
-ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Skybet,3.4,3.6,1.8,3.3,3.4,1.8
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,10bet,2.15,3.45,2.95,2.15,3.45,2.95
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Unibetuk,2.1,3.4,3.0,2.1,3.4,3.0
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Talksportbet,2.15,3.4,3.0,2.1,3.4,3.1
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betfair,2.15,3.4,3.0,2.05,3.5,3.0
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,BetVictor,2.15,3.4,3.0,2.1,3.4,3.1
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betfred,2.1,3.4,2.88,2.1,3.4,2.88
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betway,2.1,3.4,2.9,2.1,3.6,2.8
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betano.co.uk,2.15,3.4,3.0,2.1,3.4,3.1
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Skybet,2.1,3.3,2.88,2.0,3.25,2.88
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Parimatch.uk,2.15,3.4,3.0,2.1,3.4,3.1
-ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Paddy Power,2.1,3.4,2.9,2.05,3.5,3.0
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Unibetuk,2.85,3.6,2.1,2.85,3.6,2.1
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,10bet,2.95,3.65,2.05,2.95,3.65,2.05
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Parimatch.uk,2.8,3.8,2.1,2.8,3.8,2.1
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betway,2.75,3.75,2.1,2.8,3.75,2.05
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betfair,2.88,3.75,2.1,2.88,3.7,2.05
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,BetVictor,2.88,3.7,2.1,2.8,3.8,2.1
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betfred,2.88,3.5,2.05,2.8,3.6,2.05
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Paddy Power,2.88,3.7,2.05,2.88,3.7,2.05
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Talksportbet,2.8,3.8,2.1,2.8,3.8,2.1
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betano.co.uk,2.88,3.7,2.1,2.8,3.8,2.1
-ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Skybet,2.8,3.6,2.05,2.7,3.4,2.0
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Skybet,5.75,4.2,1.4,5.25,4.0,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,10bet,6.8,4.33,1.4,6.8,4.33,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Parimatch.uk,6.5,4.5,1.4,6.5,4.4,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betway,5.75,4.5,1.4,5.5,4.2,1.45
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betfair,6.0,4.5,1.4,6.0,4.4,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,BetVictor,6.5,4.4,1.4,6.5,4.4,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betfred,5.5,4.33,1.4,6.0,4.33,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Talksportbet,6.5,4.5,1.4,6.5,4.4,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Paddy Power,6.0,4.4,1.4,6.0,4.4,1.4
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Unibetuk,5.25,4.35,1.45,5.75,4.35,1.42
-ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betano.co.uk,6.5,4.5,1.4,6.5,4.4,1.4
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Unibetuk,1.75,3.75,3.75,1.8,3.75,3.6
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,10bet,1.73,3.8,3.85,1.73,3.85,3.85
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betfred,1.7,3.75,3.75,1.73,3.75,3.6
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Paddy Power,1.73,3.8,3.75,1.73,3.8,3.75
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Talksportbet,1.67,4.0,4.1,1.73,3.9,3.9
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betano.co.uk,1.73,3.9,3.9,1.73,3.9,3.9
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Skybet,1.73,3.75,3.6,1.7,3.6,3.5
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Parimatch.uk,1.73,3.9,3.9,1.73,3.9,3.9
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betway,1.78,3.8,3.6,1.78,3.8,3.5
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betfair,1.75,3.9,3.8,1.73,3.8,3.75
-ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,BetVictor,1.73,3.9,3.9,1.73,3.9,3.9
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Unibetuk,4.75,3.75,1.6,4.75,3.75,1.6
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,10bet,5.25,3.8,1.53,5.4,3.8,1.53
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Parimatch.uk,5.0,4.0,1.55,5.0,4.0,1.55
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betway,4.5,3.8,1.57,4.5,3.8,1.57
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betfair,4.75,4.0,1.6,4.6,3.9,1.57
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,BetVictor,5.0,4.0,1.55,5.0,4.0,1.55
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betfred,5.0,3.75,1.53,5.0,3.75,1.53
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Paddy Power,4.75,3.8,1.57,4.75,3.8,1.57
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Talksportbet,5.0,4.0,1.55,5.0,4.0,1.55
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betano.co.uk,5.0,4.0,1.55,5.0,4.0,1.55
-ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Skybet,4.5,3.75,1.57,4.2,3.6,1.55
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betano.co.uk,3.0,3.5,2.1,3.0,3.5,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Betfair,3.0,3.4,2.1,2.9,3.5,2.05
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,BetVictor,3.0,3.5,2.1,3.0,3.5,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Paddy Power,3.0,3.4,2.1,2.9,3.5,2.05
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Parimatch.uk,3.0,3.5,2.1,3.0,3.5,2.1
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,Skybet,2.9,3.3,2.1,2.8,3.3,2.0
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,BetMGM.uk,2.95,3.45,2.05,3.15,3.5,1.95
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,BetUK,3.0,3.4,2.08,3.2,3.4,1.98
+ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,7BetUK,2.83,3.33,2.14,3.1,3.6,1.93
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,BetMGM.uk,1.64,3.75,4.1,1.68,3.65,3.9
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betfred,1.62,3.75,4.33,1.67,3.5,4.2
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,BetUK,1.65,3.7,4.2,1.72,3.6,4.0
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betway,1.62,3.8,4.33,1.7,3.6,4.0
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Coral,1.65,3.7,4.2,1.61,3.75,4.2
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,William Hill,1.67,3.6,4.33,1.73,3.4,4.4
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Unibetuk,1.65,3.75,4.25,1.7,3.6,4.0
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betano.co.uk,1.65,3.75,4.5,1.67,3.7,4.5
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,SpreadEX,1.67,3.8,4.5,1.65,3.6,4.2
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Talksportbet,1.65,3.75,4.5,1.67,3.7,4.5
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Ladbrokes,1.65,3.7,4.2,1.61,3.75,4.2
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Midnite,1.62,3.75,4.33,1.62,3.6,4.33
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Betfair,1.65,3.75,4.33,1.7,3.6,4.1
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,BetVictor,1.65,3.75,4.5,1.67,3.7,4.5
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,10bet,1.64,3.75,4.5,1.67,3.6,4.5
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Skybet,1.62,3.6,4.2,1.67,3.4,3.8
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Parimatch.uk,1.65,3.75,4.5,1.67,3.7,4.5
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,Paddy Power,1.65,3.75,4.33,1.7,3.6,4.0
+ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,7BetUK,1.63,3.67,4.33,1.63,3.75,4.2
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Skybet,2.5,3.4,2.38,2.9,3.25,2.0
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Parimatch.uk,2.6,3.4,2.4,3.1,3.5,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betway,2.4,3.6,2.4,2.9,3.4,2.1
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Coral,2.5,3.3,2.37,2.62,3.3,2.25
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,BetMGM.uk,2.55,3.35,2.35,2.95,3.4,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betfred,2.6,3.3,2.3,3.0,3.4,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,BetUK,2.6,3.3,2.4,3.0,3.4,2.08
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,SpreadEX,2.5,3.6,2.45,2.9,3.5,2.1
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Talksportbet,2.6,3.4,2.4,3.1,3.5,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Unibetuk,2.6,3.25,2.38,2.9,3.4,2.15
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betano.co.uk,2.6,3.4,2.4,3.1,3.5,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Ladbrokes,2.5,3.3,2.37,2.62,3.3,2.25
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,William Hill,2.5,3.4,2.45,3.0,3.3,2.15
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Midnite,2.6,3.3,2.3,2.9,3.4,2.1
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Betfair,2.5,3.4,2.4,3.0,3.4,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,BetVictor,2.6,3.4,2.4,3.1,3.5,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,Paddy Power,2.5,3.4,2.4,3.0,3.4,2.05
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,7BetUK,2.5,3.33,2.38,3.0,3.25,2.08
+ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,10bet,2.55,3.4,2.45,3.1,3.5,2.05
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,BetMGM.uk,1.5,4.33,4.5,1.52,4.3,4.4
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,BetUK,1.53,4.25,4.55,1.53,4.2,4.5
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Paddy Power,1.53,4.33,4.5,1.4,4.5,5.5
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,7BetUK,1.52,4.2,4.5,1.52,4.2,4.5
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Parimatch.uk,1.53,4.33,4.75,1.44,4.4,5.75
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Skybet,1.53,4.2,4.33,1.4,4.0,4.8
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,10bet,1.5,4.2,5.0,1.44,4.4,5.6
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betfair,1.53,4.33,4.5,1.4,4.5,5.5
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,BetVictor,1.53,4.33,4.75,1.44,4.4,5.75
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Midnite,1.5,4.2,4.8,1.5,4.2,4.75
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Talksportbet,1.53,4.33,4.75,1.44,4.4,5.75
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,SpreadEX,1.57,4.4,4.6,1.55,4.0,4.5
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Ladbrokes,1.53,4.2,4.5,1.53,4.2,4.4
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betano.co.uk,1.53,4.33,4.75,1.44,4.4,5.75
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,William Hill,1.57,4.0,4.5,1.55,3.9,5.0
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Unibetuk,1.52,4.35,4.5,1.45,4.35,5.25
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Coral,1.53,4.2,4.5,1.53,4.2,4.4
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betway,1.55,4.33,4.33,1.48,4.33,5.0
+ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,Betfred,1.5,4.2,4.6,1.4,4.33,5.5
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Unibetuk,2.85,3.4,2.15,3.5,3.6,1.84
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Midnite,2.9,3.5,2.1,3.3,3.6,1.85
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Ladbrokes,2.8,3.4,2.15,3.0,3.4,2.05
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Coral,2.8,3.4,2.15,3.0,3.4,2.05
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,William Hill,2.8,3.4,2.15,3.2,3.5,1.95
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,10bet,2.9,3.5,2.1,3.45,3.65,1.85
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betfred,2.88,3.4,2.1,3.5,3.6,1.8
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betway,2.75,3.75,2.15,3.4,3.75,1.85
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betano.co.uk,2.9,3.5,2.15,3.6,3.7,1.83
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Talksportbet,2.9,3.5,2.15,3.6,3.7,1.83
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,SpreadEX,2.8,3.7,2.2,3.25,3.5,1.91
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Betfair,2.8,3.6,2.1,3.5,3.7,1.8
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,BetVictor,2.9,3.5,2.15,3.6,3.7,1.83
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Parimatch.uk,2.9,3.5,2.15,3.6,3.7,1.83
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Skybet,2.8,3.5,2.1,3.3,3.4,1.8
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,Paddy Power,2.8,3.6,2.1,3.5,3.7,1.8
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,7BetUK,2.75,3.5,2.13,3.33,3.5,1.88
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,BetUK,2.85,3.4,2.15,3.25,3.5,1.95
+ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,BetMGM.uk,2.8,3.45,2.12,3.2,3.5,1.92
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,William Hill,2.05,3.2,3.3,2.15,3.1,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Unibetuk,2.0,3.25,3.25,2.1,3.4,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betano.co.uk,2.1,3.3,3.2,2.1,3.4,3.1
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,SpreadEX,2.05,3.4,3.3,2.1,3.3,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Talksportbet,2.1,3.3,3.2,2.1,3.4,3.1
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Ladbrokes,2.05,3.25,3.1,2.05,3.25,3.1
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,BetMGM.uk,2.0,3.3,3.15,2.08,3.3,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betfred,2.05,3.2,3.1,2.1,3.4,2.88
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,BetUK,2.02,3.25,3.2,2.1,3.25,3.1
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betway,2.0,3.4,3.25,2.1,3.6,2.8
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Coral,2.05,3.25,3.1,2.05,3.25,3.1
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Skybet,2.05,3.25,3.1,2.0,3.25,2.88
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Parimatch.uk,2.1,3.3,3.2,2.1,3.4,3.1
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,10bet,2.1,3.3,3.1,2.15,3.45,2.95
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Paddy Power,2.05,3.3,3.2,2.05,3.5,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,7BetUK,2.08,3.25,3.0,2.08,3.25,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Midnite,2.1,3.25,3.1,2.1,3.3,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,Betfair,2.05,3.3,3.2,2.05,3.5,3.0
+ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,BetVictor,2.1,3.3,3.2,2.1,3.4,3.1
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Talksportbet,2.75,3.8,2.15,2.8,3.8,2.1
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,SpreadEX,2.7,3.9,2.15,2.9,3.6,2.0
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Ladbrokes,2.75,3.6,2.1,2.87,3.6,2.05
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Unibetuk,2.85,3.6,2.05,2.85,3.6,2.1
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,William Hill,2.75,3.7,2.1,3.0,3.4,2.1
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betano.co.uk,2.75,3.8,2.15,2.8,3.8,2.1
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Coral,2.75,3.6,2.1,2.87,3.6,2.05
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betway,2.63,3.8,2.1,2.8,3.75,2.05
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betfred,2.63,3.75,2.1,2.8,3.6,2.05
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,BetUK,2.85,3.7,2.08,3.0,3.6,2.0
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,BetMGM.uk,2.8,3.7,2.05,3.0,3.6,1.98
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Paddy Power,2.7,3.8,2.1,2.88,3.7,2.05
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,7BetUK,2.71,3.67,2.08,2.67,3.6,2.14
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Skybet,2.63,3.75,2.1,2.7,3.4,2.0
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Parimatch.uk,2.75,3.8,2.15,2.8,3.8,2.1
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,10bet,2.8,3.8,2.1,2.95,3.65,2.05
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,BetVictor,2.75,3.8,2.15,2.8,3.8,2.1
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Betfair,2.7,3.8,2.1,2.88,3.7,2.05
+ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,Midnite,2.7,3.75,2.1,2.88,3.6,2.05
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,William Hill,4.8,3.9,1.55,5.8,3.9,1.44
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Unibetuk,5.0,4.0,1.5,5.75,4.35,1.42
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betano.co.uk,5.25,4.1,1.5,6.5,4.4,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,SpreadEX,4.75,4.2,1.55,5.0,4.2,1.47
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Talksportbet,5.25,4.1,1.5,6.5,4.4,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Ladbrokes,4.8,4.0,1.53,4.8,4.0,1.5
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,BetMGM.uk,4.9,4.1,1.48,5.2,4.4,1.44
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betfred,5.0,4.0,1.5,6.0,4.33,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,BetUK,5.0,4.05,1.5,5.25,4.33,1.45
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betway,4.5,4.33,1.55,5.5,4.2,1.45
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Coral,4.8,4.0,1.53,4.8,4.0,1.5
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Skybet,4.6,4.0,1.5,5.25,4.0,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,10bet,4.8,4.2,1.53,6.8,4.33,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Parimatch.uk,5.25,4.1,1.5,6.5,4.4,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Paddy Power,4.75,4.2,1.5,6.0,4.4,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,7BetUK,4.75,4.0,1.52,5.0,4.2,1.47
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Midnite,5.0,4.0,1.5,5.5,4.2,1.44
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,Betfair,4.75,4.2,1.5,6.0,4.4,1.4
+ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,BetVictor,5.25,4.1,1.5,6.5,4.4,1.4
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,10bet,1.55,3.95,5.0,1.73,3.85,3.85
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,William Hill,1.57,3.9,4.8,1.7,3.6,4.2
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Unibetuk,1.58,3.9,4.5,1.8,3.75,3.6
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Midnite,1.57,4.0,4.5,1.62,3.9,4.2
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Ladbrokes,1.55,3.9,4.5,1.57,3.9,4.4
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Coral,1.55,3.9,4.5,1.57,3.9,4.4
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betfair,1.53,4.1,4.75,1.73,3.8,3.75
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,BetVictor,1.55,4.1,4.8,1.73,3.9,3.9
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Parimatch.uk,1.55,4.1,4.8,1.73,3.9,3.9
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Skybet,1.53,3.9,4.6,1.7,3.6,3.5
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Paddy Power,1.53,4.0,4.75,1.73,3.8,3.75
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betfred,1.57,4.0,4.33,1.73,3.75,3.6
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betway,1.55,4.2,4.75,1.78,3.8,3.5
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Betano.co.uk,1.55,4.1,4.8,1.73,3.9,3.9
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,Talksportbet,1.55,4.1,4.8,1.73,3.9,3.9
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,SpreadEX,1.57,4.0,5.0,1.6,3.9,4.2
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,7BetUK,1.55,3.8,4.75,1.63,3.75,4.2
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,BetMGM.uk,1.57,3.95,4.4,1.62,3.9,4.1
+ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,BetUK,1.57,3.9,4.45,1.65,3.9,4.1
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Parimatch.uk,5.5,4.1,1.5,5.0,4.0,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Skybet,4.8,3.9,1.5,4.2,3.6,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betway,5.0,4.2,1.5,4.5,3.8,1.57
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Coral,4.8,3.9,1.53,4.8,3.9,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,BetMGM.uk,4.9,4.0,1.5,4.33,3.85,1.6
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betfred,5.0,4.0,1.5,5.0,3.75,1.53
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,BetUK,5.1,4.0,1.53,4.5,3.8,1.62
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,SpreadEX,5.25,4.0,1.53,4.75,3.8,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Talksportbet,5.5,4.1,1.5,5.0,4.0,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Unibetuk,5.0,4.0,1.52,4.75,3.75,1.6
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betano.co.uk,5.5,4.1,1.5,5.0,4.0,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Ladbrokes,4.8,3.9,1.53,4.8,3.9,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,William Hill,5.0,3.9,1.53,4.5,3.9,1.6
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Midnite,5.0,4.0,1.5,4.8,3.9,1.53
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Betfair,5.0,4.0,1.5,4.6,3.9,1.57
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,BetVictor,5.5,4.1,1.5,5.0,4.0,1.55
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,Paddy Power,5.0,4.0,1.5,4.75,3.8,1.57
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,7BetUK,5.0,3.8,1.52,5.0,3.8,1.52
+ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,10bet,5.2,4.0,1.53,5.4,3.8,1.53

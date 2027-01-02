@@ -1,13 +1,25 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-25,2027-01-02,16:00,Spennymoor,Worksop,ENG_20270102T1500_spennymoor_vs_worksop,v1LUYO8t,2027-01-02T15:00:00Z,14,3.25,3.5,2.05,1.57,1.62,bet365,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Spalding United,Hereford,ENG_20270102T1500_spalding-united_vs_hereford,EL4JR71D,2027-01-02T15:00:00Z,10,2.7,3.3,2.45,1.73,1.73,Betfair,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,South Shields,Radcliffe,ENG_20270102T1500_south-shields_vs_radcliffe,Ys33Vk2l,2027-01-02T15:00:00Z,14,1.3,5.5,7.0,1.73,1.36,10bet,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Southport,Chorley,ENG_20270102T1500_southport_vs_chorley,6e1BTTW0,2027-01-02T15:00:00Z,14,3.1,3.4,2.15,1.67,1.87,Betfair,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Scarborough,Chester,ENG_20270102T1500_scarborough-athletic_vs_chester,4SCXzCvR,2027-01-02T15:00:00Z,14,3.75,3.5,1.91,1.8,1.91,William Hill,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Oxford City,King’s Lynn,ENG_20270102T1500_oxford-city_vs_king-s-lynn,d29PxY9E,2027-01-02T15:00:00Z,14,1.95,3.6,3.6,1.67,1.7,10bet,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Morecambe,Hebburn Town,ENG_20270102T1500_morecambe_vs_hebburn-town,48MwFUH7,2027-01-02T15:00:00Z,14,1.57,4.1,5.25,1.67,1.57,10bet,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Merthyr Town,Harborough,ENG_20270102T1500_merthyr-town_vs_harborough,r3LZB8aL,2027-01-02T15:00:00Z,14,2.1,3.75,2.9,1.43,1.44,William Hill,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Hednesford,Macclesfield,ENG_20270102T1500_hednesford_vs_macclesfield,drJVGjme,2027-01-02T15:00:00Z,14,2.05,3.4,3.45,1.73,1.8,bet365,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Buxton,Darlington,ENG_20270102T1500_buxton_vs_darlington-fc,ARKNICIr,2027-01-02T15:00:00Z,14,1.85,3.8,3.6,1.55,1.54,Unibetuk,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Bedford,Brackley Town,ENG_20270102T1500_bedford_vs_brackley,EeZiOYfL,2027-01-02T15:00:00Z,14,2.5,3.4,2.62,1.62,1.73,William Hill,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,AFC Telford,Marine,ENG_20270102T1500_telford_vs_marine,6VVqQfQ8,2027-01-02T15:00:00Z,14,1.95,3.6,3.35,1.67,1.67,10bet,2027-01-01T06:10:48Z
+26,2027-01-09,16:00,Worksop,Buxton,ENG_20270109T1500_worksop_vs_buxton,CCfcdJ64,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Radcliffe,Southport,ENG_20270109T1500_radcliffe_vs_southport,Qedkbuxh,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Marine,Scarborough,ENG_20270109T1500_marine_vs_scarborough-athletic,Y193zxpo,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Macclesfield,Oxford City,ENG_20270109T1500_macclesfield_vs_oxford-city,2JIXubMN,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,King’s Lynn,Merthyr Town,ENG_20270109T1500_king-s-lynn_vs_merthyr-town,EoC56nNr,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Hereford,Morecambe,ENG_20270109T1500_hereford_vs_morecambe,fgFPsKiB,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Hebburn Town,Spalding United,ENG_20270109T1500_hebburn-town_vs_spalding-united,MuHHqtNb,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Harborough,South Shields,ENG_20270109T1500_harborough_vs_south-shields,GrE9o2hn,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Darlington,AFC Telford,ENG_20270109T1500_darlington-fc_vs_telford,QJYaRb7U,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Chorley,Bedford,ENG_20270109T1500_chorley_vs_bedford,h6zhTKxI,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Chester,Spennymoor,ENG_20270109T1500_chester_vs_spennymoor,ptXqVt85,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Brackley Town,Hednesford,ENG_20270109T1500_brackley_vs_hednesford,CEJxX2wg,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Spennymoor,Worksop,ENG_20270102T1500_spennymoor_vs_worksop,v1LUYO8t,2027-01-02T15:00:00Z,20,3.3,3.6,2.05,1.57,1.62,bet365,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Spalding United,Hereford,ENG_20270102T1500_spalding-united_vs_hereford,EL4JR71D,2027-01-02T15:00:00Z,20,3.0,3.5,2.2,1.62,1.7,10bet,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,South Shields,Radcliffe,ENG_20270102T1500_south-shields_vs_radcliffe,Ys33Vk2l,2027-01-02T15:00:00Z,20,1.31,5.75,7.5,1.67,1.36,10bet,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Southport,Chorley,ENG_20270102T1500_southport_vs_chorley,6e1BTTW0,2027-01-02T15:00:00Z,20,3.1,3.4,2.15,1.73,1.85,bet365,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Scarborough,Chester,ENG_20270102T1500_scarborough-athletic_vs_chester,4SCXzCvR,2027-01-02T15:00:00Z,20,3.7,3.5,1.91,1.73,1.85,bet365,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Oxford City,King’s Lynn,ENG_20270102T1500_oxford-city_vs_king-s-lynn,d29PxY9E,2027-01-02T15:00:00Z,20,1.98,3.55,3.4,1.62,1.7,10bet,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Morecambe,Hebburn Town,ENG_20270102T1500_morecambe_vs_hebburn-town,48MwFUH7,2027-01-02T15:00:00Z,20,1.55,4.2,5.1,1.67,1.57,bet365,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Merthyr Town,Harborough,ENG_20270102T1500_merthyr-town_vs_harborough,r3LZB8aL,2027-01-02T15:00:00Z,20,2.1,3.75,2.9,1.45,1.5,bet365,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Hednesford,Macclesfield,ENG_20270102T1500_hednesford_vs_macclesfield,drJVGjme,2027-01-02T15:00:00Z,20,2.05,3.5,3.4,1.67,1.8,bet365,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Buxton,Darlington,ENG_20270102T1500_buxton_vs_darlington-fc,ARKNICIr,2027-01-02T15:00:00Z,20,1.85,3.8,3.75,1.57,1.58,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Bedford,Brackley Town,ENG_20270102T1500_bedford_vs_brackley,EeZiOYfL,2027-01-02T15:00:00Z,20,2.75,3.4,2.45,1.62,1.73,William Hill,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,AFC Telford,Marine,ENG_20270102T1500_telford_vs_marine,6VVqQfQ8,2027-01-02T15:00:00Z,20,1.98,3.6,3.4,1.62,1.67,bet365,2027-01-02T05:37:54Z

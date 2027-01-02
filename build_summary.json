@@ -1,6 +1,6 @@
 {
   "season": "2627",
-  "generated_utc": "2027-01-01T06:10:33Z",
+  "generated_utc": "2027-01-02T05:37:39Z",
   "leagues": [
     {
       "league": "Premier League",
@@ -12,12 +12,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 16,
-      "results": 180,
-      "fixtures": 200,
+      "flashscore_stats": 17,
+      "results": 181,
+      "fixtures": 199,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-30"
+      "latest": "2027-01-01"
     },
     {
       "league": "La Liga",
@@ -252,7 +252,7 @@
       "corners": 0,
       "flashscore_stats": 3,
       "results": 135,
-      "fixtures": 3,
+      "fixtures": 4,
       "errors": [],
       "warnings": [],
       "latest": "2026-12-31"
@@ -403,12 +403,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 26,
-      "results": 288,
-      "fixtures": 264,
+      "flashscore_stats": 35,
+      "results": 300,
+      "fixtures": 252,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-29"
+      "latest": "2027-01-01"
     },
     {
       "league": "EFL League One",
@@ -420,12 +420,12 @@
       "dropped_cross_source_dupes": 3,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 28,
-      "results": 256,
-      "fixtures": 296,
+      "flashscore_stats": 35,
+      "results": 265,
+      "fixtures": 287,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-29"
+      "latest": "2027-01-01"
     },
     {
       "league": "EFL League Two",
@@ -437,12 +437,12 @@
       "dropped_cross_source_dupes": 1,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 31,
-      "results": 262,
-      "fixtures": 290,
+      "flashscore_stats": 38,
+      "results": 270,
+      "fixtures": 282,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-29"
+      "latest": "2027-01-01"
     },
     {
       "league": "National League",
@@ -930,12 +930,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 15,
-      "results": 115,
-      "fixtures": 69,
+      "flashscore_stats": 19,
+      "results": 111,
+      "fixtures": 65,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-31"
+      "latest": "2027-01-01"
     },
     {
       "league": "Cymru North",
@@ -1149,7 +1149,7 @@
       "dropped_reversed_dupes": 0,
       "dropped_stale_postponed": 0,
       "dropped_cross_source_dupes": 0,
-      "dropped_overshoot": 0,
+      "dropped_overshoot": 1,
       "corners": 0,
       "flashscore_stats": 0,
       "results": 135,
@@ -1321,9 +1321,9 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 2,
-      "results": 54,
-      "fixtures": 102,
+      "flashscore_stats": 3,
+      "results": 55,
+      "fixtures": 101,
       "errors": [],
       "warnings": [],
       "latest": "2027-01-01"
@@ -1355,12 +1355,12 @@
       "dropped_cross_source_dupes": 0,
       "dropped_overshoot": 0,
       "corners": 0,
-      "flashscore_stats": 8,
-      "results": 147,
-      "fixtures": 159,
+      "flashscore_stats": 10,
+      "results": 150,
+      "fixtures": 156,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-31"
+      "latest": "2027-01-01"
     },
     {
       "league": "USL Championship",
@@ -1781,11 +1781,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 1,
-      "results": 53,
-      "fixtures": 57,
+      "results": 54,
+      "fixtures": 56,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-20"
+      "latest": "2027-01-01"
     },
     {
       "league": "Ligue 3 (National 1)",
@@ -2325,11 +2325,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 13,
-      "results": 105,
-      "fixtures": 111,
+      "results": 106,
+      "fixtures": 120,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-31"
+      "latest": "2027-01-01"
     },
     {
       "league": "Jordan Premier League",
@@ -2393,11 +2393,11 @@
       "dropped_overshoot": 0,
       "corners": 0,
       "flashscore_stats": 3,
-      "results": 106,
-      "fixtures": 116,
+      "results": 104,
+      "fixtures": 115,
       "errors": [],
       "warnings": [],
-      "latest": "2026-12-31"
+      "latest": "2027-01-01"
     },
     {
       "league": "WWin Liga BiH",

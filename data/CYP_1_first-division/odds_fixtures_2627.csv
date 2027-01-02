@@ -1,10 +1,13 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-17,2027-01-08,18:00,Anorthosis,Nea Salamis,CYP_20270108T1700_anorthosis_vs_nea-salamis,baLbsKvm,2027-01-08T17:00:00Z,0,,,,,,,2027-01-01T06:10:48Z
-17,2027-01-08,18:00,AEL Limassol,Pafos,CYP_20270108T1700_ael-limassol_vs_pafos,4dO6ub9a,2027-01-08T17:00:00Z,0,,,,,,,2027-01-01T06:10:48Z
-16,2027-01-04,18:00,Aris,Krasava,CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,2027-01-04T17:00:00Z,8,1.23,6.0,12.0,2.0,1.48,10bet,2027-01-01T06:10:48Z
-16,2027-01-03,18:00,Apollon,Omonia,CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,2027-01-03T17:00:00Z,9,3.8,3.6,1.88,1.67,1.77,10bet,2027-01-01T06:10:48Z
-16,2027-01-03,16:00,Omonia 29th May,Ol. Nicosia,CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,2027-01-03T15:00:00Z,9,3.75,3.6,1.9,1.62,1.73,Betfair,2027-01-01T06:10:48Z
-16,2027-01-03,14:00,Omonia Aradippou,Karmiotissa,CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,2027-01-03T13:00:00Z,9,1.85,3.5,3.9,1.78,1.93,10bet,2027-01-01T06:10:48Z
-16,2027-01-02,18:00,Nea Salamis,AEL Limassol,CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,2027-01-02T17:00:00Z,12,3.0,3.3,2.25,1.7,1.91,William Hill,2027-01-01T06:10:48Z
-16,2027-01-02,17:00,Pafos,AEK Larnaca,CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,2027-01-02T16:00:00Z,12,2.65,3.2,2.6,1.73,2.0,Paddy Power,2027-01-01T06:10:48Z
-16,2027-01-02,16:00,APOEL,Anorthosis,CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,2027-01-02T15:00:00Z,12,1.4,4.6,7.0,1.91,1.65,Unibetuk,2027-01-01T06:10:48Z
+17,2027-01-09,18:00,APOEL,Apollon,CYP_20270109T1700_apoel_vs_apollon-limassol,za5WeJgt,2027-01-09T17:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+17,2027-01-09,17:00,Karmiotissa,Aris,CYP_20270109T1600_karmiotissa_vs_aris-limassol,YgequUcJ,2027-01-09T16:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+17,2027-01-09,16:00,AEK Larnaca,Omonia 29th May,CYP_20270109T1500_aek-larnaca_vs_omonia-29th-may,xAMEwxvC,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+17,2027-01-08,18:00,Anorthosis,Nea Salamis,CYP_20270108T1700_anorthosis_vs_nea-salamis,baLbsKvm,2027-01-08T17:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+17,2027-01-08,18:00,AEL Limassol,Pafos,CYP_20270108T1700_ael-limassol_vs_pafos,4dO6ub9a,2027-01-08T17:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+16,2027-01-04,18:00,Aris,Krasava,CYP_20270104T1700_aris-limassol_vs_krasava,EVNfsaNk,2027-01-04T17:00:00Z,9,1.23,6.0,12.0,2.0,1.5,Unibetuk,2027-01-02T05:37:54Z
+16,2027-01-03,18:00,Apollon,Omonia,CYP_20270103T1700_apollon-limassol_vs_omonia,pGXOnLaS,2027-01-03T17:00:00Z,12,3.8,3.6,1.88,1.7,1.77,10bet,2027-01-02T05:37:54Z
+16,2027-01-03,16:00,Omonia 29th May,Ol. Nicosia,CYP_20270103T1500_omonia-29th-may_vs_ol-nicosia,EkEl3tp9,2027-01-03T15:00:00Z,12,3.8,3.6,1.93,1.65,1.73,Betfair,2027-01-02T05:37:54Z
+16,2027-01-03,14:00,Omonia Aradippou,Karmiotissa,CYP_20270103T1300_omonia-aradippou_vs_karmiotissa,nqM2uwh2,2027-01-03T13:00:00Z,12,1.88,3.5,4.5,1.8,1.91,William Hill,2027-01-02T05:37:54Z
+16,2027-01-02,18:00,Nea Salamis,AEL Limassol,CYP_20270102T1700_nea-salamis_vs_ael-limassol,h2vUrCbf,2027-01-02T17:00:00Z,19,3.0,3.3,2.3,1.73,2.0,SpreadEX,2027-01-02T05:37:54Z
+16,2027-01-02,17:00,Pafos,AEK Larnaca,CYP_20270102T1600_pafos_vs_aek-larnaca,KltMpYTs,2027-01-02T16:00:00Z,19,2.45,3.25,2.88,1.7,1.95,William Hill,2027-01-02T05:37:54Z
+16,2027-01-02,16:00,APOEL,Anorthosis,CYP_20270102T1500_apoel_vs_anorthosis,QTiysjT6,2027-01-02T15:00:00Z,19,1.42,4.6,7.0,1.85,1.65,Unibetuk,2027-01-02T05:37:54Z

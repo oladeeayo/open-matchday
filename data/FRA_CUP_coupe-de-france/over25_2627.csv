@@ -1,3 +1,12 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
+1,2027-01-09,21:00,Concarneau,PSG,FRA_20270109T2000_concarneau_vs_psg,0.7088,1.25,bet365,-0.1140,yes
+1,2027-01-09,18:00,Reims,Versailles,FRA_20270109T1700_reims_vs_versailles,0.6113,1.67,bet365,+0.0208,yes
+1,2027-01-09,18:00,Lille,Troyes,FRA_20270109T1700_lille_vs_troyes,0.7274,1.80,bet365,+0.3093,yes
+1,2027-01-09,18:00,Lens,Auxerre,FRA_20270109T1700_lens_vs_auxerre,0.4509,1.70,bet365,-0.2334,no
+1,2027-01-09,18:00,Brest,Rennes,FRA_20270109T1700_brest_vs_rennes,0.7088,1.70,bet365,+0.2049,yes
+1,2027-01-09,18:00,Besancon,St Etienne,FRA_20270109T1700_besancon-rc_vs_st-etienne,0.6730,1.29,bet365,-0.1318,yes
+1,2027-01-09,15:00,Strasbourg,Le Havre,FRA_20270109T1400_strasbourg_vs_le-havre,0.6405,1.80,bet365,+0.1528,yes
+1,2027-01-09,15:00,Genets,Annecy,FRA_20270109T1400_genets_vs_annecy,0.6230,1.29,bet365,-0.1964,yes
+1,2027-01-09,15:00,Clermont,Le Mans,FRA_20270109T1400_clermont_vs_le-mans,0.6913,1.85,bet365,+0.2790,yes
 1,2027-01-08,21:00,Marseille Endoume,Lyon,FRA_20270108T2000_marseille-endoume_vs_lyon,0.5605,,,,no
-1,2027-01-08,20:45,Nimes,Montpellier,FRA_20270108T1945_nimes_vs_montpellier,0.5748,,,,no
+1,2027-01-08,20:45,Nimes,Montpellier,FRA_20270108T1945_nimes_vs_montpellier,0.5748,1.62,bet365,-0.0689,no

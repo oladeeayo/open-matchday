@@ -1,5 +1,23 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-1,2027-01-08,20:45,Bradford City,Arsenal,ENG_20270108T1945_bradford-city_vs_arsenal,S84jEX7t,2027-01-08T19:45:00Z,13,19.0,8.0,1.18,2.38,1.5,10bet,2027-01-01T06:10:48Z
-1,2027-01-08,20:30,Wolverhampton Wanderers,Everton,ENG_20270108T1930_wolves_vs_everton,vBAJaYhm,2027-01-08T19:30:00Z,13,3.0,3.5,2.3,1.75,1.91,bet365,2027-01-01T06:10:48Z
-1,2027-01-08,20:30,Southampton,Millwall,ENG_20270108T1930_southampton_vs_millwall,UHYgqD86,2027-01-08T19:30:00Z,13,1.83,4.0,4.1,1.57,1.62,10bet,2027-01-01T06:10:48Z
-1,2027-01-08,20:30,Leicester City,Wigan Athletic,ENG_20270108T1930_leicester_vs_wigan,xM6DQ1c3,2027-01-08T19:30:00Z,13,1.57,4.5,5.5,1.62,1.53,bet365,2027-01-01T06:10:48Z
+1,2027-01-09,21:00,Exeter City,Manchester City,ENG_20270109T2000_exeter_vs_manchester-city,8nQmAtDM,2027-01-09T20:00:00Z,13,26.0,11.0,1.11,3.0,1.44,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,18:45,Leeds United,Crystal Palace,ENG_20270109T1745_leeds_vs_crystal-palace,E3ahwus9,2027-01-09T17:45:00Z,13,1.57,4.2,6.0,1.91,1.8,10bet,2027-01-02T05:37:54Z
+1,2027-01-09,18:45,Aston Villa,Bristol City,ENG_20270109T1745_aston-villa_vs_bristol-city,phoEWZO0,2027-01-09T17:45:00Z,13,1.2,7.5,16.0,2.2,1.5,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,18:15,Wrexham,Watford,ENG_20270109T1715_wrexham_vs_watford,MT20yJBL,2027-01-09T17:15:00Z,13,1.8,3.75,4.6,1.87,1.91,bet365,2027-01-02T05:37:54Z
+8,2027-01-09,18:15,Nottingham Forest,Liverpool,ENG_20270109T1715_nottingham_vs_liverpool,M9C6Fyk2,2027-01-09T17:15:00Z,13,3.2,3.7,2.15,1.62,1.67,Ladbrokes,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Sheffield United,Lincoln City,ENG_20270109T1500_sheffield-utd_vs_lincoln-city,CdUtfUMO,2027-01-09T15:00:00Z,13,1.83,3.75,4.4,1.87,1.91,Skybet,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Luton Town,Portsmouth,ENG_20270109T1500_luton_vs_portsmouth,AFER2b5d,2027-01-09T15:00:00Z,10,2.62,3.5,2.63,1.7,1.91,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Leyton Orient,Chesterfield,ENG_20270109T1500_leyton-orient_vs_chesterfield,2VW1siwJ,2027-01-09T15:00:00Z,10,2.2,3.7,3.1,1.57,1.67,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Ipswich Town,AFC Bournemouth,ENG_20270109T1500_ipswich_vs_bournemouth,OdivUz4e,2027-01-09T15:00:00Z,13,4.2,4.0,1.8,1.55,1.57,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Fulham,Brighton & Hove Albion,ENG_20270109T1500_fulham_vs_brighton,x2GJ4Kzp,2027-01-09T15:00:00Z,13,4.33,3.9,1.85,1.75,1.8,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Crewe Alexandra,Notts County,ENG_20270109T1500_crewe_vs_notts-county,MwnUFlw8,2027-01-09T15:00:00Z,10,3.6,3.8,2.0,1.62,1.67,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Charlton Athletic,Rotherham United,ENG_20270109T1500_charlton_vs_rotherham,zZ7bCBxg,2027-01-09T15:00:00Z,13,1.4,5.0,8.0,1.95,1.67,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Blackpool,Queens Park Rangers,ENG_20270109T1500_blackpool_vs_qpr,0MMuC2rA,2027-01-09T15:00:00Z,13,4.75,4.2,1.67,1.67,1.62,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,16:00,Barnet,York City,ENG_20270109T1500_barnet_vs_york-city,KlCZejhC,2027-01-09T15:00:00Z,10,2.05,3.75,3.3,1.62,1.67,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,13:15,Sunderland,Middlesbrough,ENG_20270109T1215_sunderland_vs_middlesbrough,jqgWVdZr,2027-01-09T12:15:00Z,13,2.2,3.5,3.25,1.73,1.91,Skybet,2027-01-02T05:37:54Z
+1,2027-01-09,13:15,Shrewsbury Town,Birmingham City,ENG_20270109T1215_shrewsbury_vs_birmingham,ERRwme9s,2027-01-09T12:15:00Z,13,7.25,4.8,1.44,1.95,1.67,10bet,2027-01-02T05:37:54Z
+1,2027-01-09,13:15,Newport County,Swansea City,ENG_20270109T1215_newport_vs_swansea,8SJm5fVP,2027-01-09T12:15:00Z,13,6.5,4.6,1.53,1.91,1.73,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,13:15,Bolton Wanderers,Burnley,ENG_20270109T1215_bolton_vs_burnley,Iet8hHoK,2027-01-09T12:15:00Z,13,2.56,3.6,2.75,1.57,1.67,bet365,2027-01-02T05:37:54Z
+1,2027-01-08,20:45,Bradford City,Arsenal,ENG_20270108T1945_bradford-city_vs_arsenal,S84jEX7t,2027-01-08T19:45:00Z,20,18.0,8.0,1.18,2.38,1.5,BetVictor,2027-01-02T05:37:54Z
+1,2027-01-08,20:30,Wolverhampton Wanderers,Everton,ENG_20270108T1930_wolves_vs_everton,vBAJaYhm,2027-01-08T19:30:00Z,20,3.0,3.55,2.32,1.75,1.91,bet365,2027-01-02T05:37:54Z
+1,2027-01-08,20:30,Southampton,Millwall,ENG_20270108T1930_southampton_vs_millwall,UHYgqD86,2027-01-08T19:30:00Z,20,1.85,4.0,4.1,1.57,1.62,bet365,2027-01-02T05:37:54Z
+1,2027-01-08,20:30,Leicester City,Wigan Athletic,ENG_20270108T1930_leicester_vs_wigan,xM6DQ1c3,2027-01-08T19:30:00Z,20,1.57,4.5,5.5,1.62,1.53,bet365,2027-01-02T05:37:54Z

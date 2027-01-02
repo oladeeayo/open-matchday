@@ -1,3 +1,12 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-1,2027-01-08,21:00,Marseille Endoume,Lyon,FRA_20270108T2000_marseille-endoume_vs_lyon,QTLwtqi3,2027-01-08T20:00:00Z,0,,,,,,,2027-01-01T06:10:48Z
-1,2027-01-08,20:45,Nimes,Montpellier,FRA_20270108T1945_nimes_vs_montpellier,6mcdthon,2027-01-08T19:45:00Z,0,,,,,,,2027-01-01T06:10:48Z
+1,2027-01-09,21:00,Concarneau,PSG,FRA_20270109T2000_concarneau_vs_psg,jyNnMl0U,2027-01-09T20:00:00Z,1,21.0,11.0,1.05,2.38,1.25,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,18:00,Reims,Versailles,FRA_20270109T1700_reims_vs_versailles,Aq6XPW05,2027-01-09T17:00:00Z,4,1.44,4.33,6.0,1.83,1.67,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,18:00,Lille,Troyes,FRA_20270109T1700_lille_vs_troyes,bNTiIuad,2027-01-09T17:00:00Z,4,1.62,3.75,5.0,1.83,1.8,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,18:00,Lens,Auxerre,FRA_20270109T1700_lens_vs_auxerre,Ug2WrzqH,2027-01-09T17:00:00Z,4,1.5,4.0,6.0,1.83,1.7,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,18:00,Brest,Rennes,FRA_20270109T1700_brest_vs_rennes,6TQaBXoC,2027-01-09T17:00:00Z,4,2.25,3.4,2.88,1.57,1.7,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,18:00,Besancon,St Etienne,FRA_20270109T1700_besancon-rc_vs_st-etienne,rBJvOAVH,2027-01-09T17:00:00Z,1,17.0,9.0,1.08,2.25,1.29,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,15:00,Strasbourg,Le Havre,FRA_20270109T1400_strasbourg_vs_le-havre,0WNiDgHa,2027-01-09T14:00:00Z,3,1.75,3.4,4.0,1.73,1.8,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,15:00,Genets,Annecy,FRA_20270109T1400_genets_vs_annecy,jcQqK1Uq,2027-01-09T14:00:00Z,3,17.0,9.5,1.08,2.25,1.29,bet365,2027-01-02T05:37:54Z
+1,2027-01-09,15:00,Clermont,Le Mans,FRA_20270109T1400_clermont_vs_le-mans,U54HTE1t,2027-01-09T14:00:00Z,1,6.0,3.6,1.5,1.91,1.85,bet365,2027-01-02T05:37:54Z
+1,2027-01-08,21:00,Marseille Endoume,Lyon,FRA_20270108T2000_marseille-endoume_vs_lyon,QTLwtqi3,2027-01-08T20:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+1,2027-01-08,20:45,Nimes,Montpellier,FRA_20270108T1945_nimes_vs_montpellier,6mcdthon,2027-01-08T19:45:00Z,3,9.0,5.0,1.29,2.0,1.62,bet365,2027-01-02T05:37:54Z

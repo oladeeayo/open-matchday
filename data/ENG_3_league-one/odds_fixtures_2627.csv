@@ -1,13 +1,8 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-23,2027-01-02,16:00,Stockport County,Burton Albion,ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,2027-01-02T15:00:00Z,20,1.28,6.5,11.0,1.91,1.48,10bet,2027-01-01T06:10:48Z
-23,2027-01-02,16:00,Plymouth Argyle,Luton Town,ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,2027-01-02T15:00:00Z,20,3.7,4.0,1.95,1.55,1.6,Betfair,2027-01-01T06:10:48Z
-23,2027-01-02,16:00,Cambridge United,Mansfield Town,ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,2027-01-02T15:00:00Z,20,2.25,3.5,3.25,1.7,1.9,Betfair,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Wycombe Wanderers,Leicester City,ENG_20270101T1500_wycombe_vs_leicester,rglmGleA,2027-01-01T15:00:00Z,20,3.0,3.85,2.3,1.5,1.58,Unibetuk,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Wigan Athletic,Bradford City,ENG_20270101T1500_wigan_vs_bradford-city,zTpuIAQc,2027-01-01T15:00:00Z,20,3.4,3.3,2.3,1.95,2.25,Unibetuk,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Sheffield Wednesday,Huddersfield Town,ENG_20270101T1500_sheffield-wed_vs_huddersfield,Cj7NaTAT,2027-01-01T15:00:00Z,20,3.3,3.75,2.15,1.62,1.7,BetVictor,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Reading,MK Dons,ENG_20270101T1500_reading_vs_milton-keynes-dons,QZ8F1ktH,2027-01-01T15:00:00Z,20,1.88,3.9,4.2,1.62,1.67,bet365,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Leyton Orient,Oxford United,ENG_20270101T1500_leyton-orient_vs_oxford-utd,pd7a5Xth,2027-01-01T15:00:00Z,20,2.7,3.65,2.63,1.57,1.67,bet365,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Bromley,Stevenage,ENG_20270101T1500_bromley_vs_stevenage,MJTsmjRN,2027-01-01T15:00:00Z,20,3.25,3.4,2.33,1.95,2.2,bet365,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Blackpool,Doncaster Rovers,ENG_20270101T1500_blackpool_vs_doncaster,GMQZlCdB,2027-01-01T15:00:00Z,20,3.0,3.7,2.3,1.6,1.7,BetUK,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,Barnsley,Notts County,ENG_20270101T1500_barnsley_vs_notts-county,8dNRjYRb,2027-01-01T15:00:00Z,20,2.7,3.65,2.6,1.57,1.7,bet365,2027-01-01T06:10:48Z
-23,2027-01-01,16:00,AFC Wimbledon,Peterborough United,ENG_20270101T1500_afc-wimbledon_vs_peterborough,zqPJhfcn,2027-01-01T15:00:00Z,20,3.0,3.75,2.3,1.57,1.7,10bet,2027-01-01T06:10:48Z
+24,2027-01-09,16:00,Huddersfield Town,Barnsley,ENG_20270109T1500_huddersfield_vs_barnsley,2ZpU6SX2,2027-01-09T15:00:00Z,8,1.4,5.0,7.4,1.62,1.45,10bet,2027-01-02T05:37:54Z
+24,2027-01-09,16:00,Doncaster Rovers,Wycombe Wanderers,ENG_20270109T1500_doncaster_vs_wycombe,vceY6pId,2027-01-09T15:00:00Z,11,2.6,3.5,2.56,1.62,1.73,bet365,2027-01-02T05:37:54Z
+24,2027-01-09,13:30,Stevenage,Cambridge United,ENG_20270109T1230_stevenage_vs_cambridge-utd,xGiccF06,2027-01-09T12:30:00Z,11,2.54,3.1,2.88,2.0,2.38,Parimatch.uk,2027-01-02T05:37:54Z
+24,2027-01-09,13:30,Oxford United,AFC Wimbledon,ENG_20270109T1230_oxford-utd_vs_afc-wimbledon,dxjs1c1s,2027-01-09T12:30:00Z,11,1.44,4.65,6.5,1.87,1.65,bet365,2027-01-02T05:37:54Z
+23,2027-01-02,16:00,Stockport County,Burton Albion,ENG_20270102T1500_stockport-county_vs_burton,rZcgf7Yj,2027-01-02T15:00:00Z,20,1.29,6.25,13.0,2.0,1.57,SpreadEX,2027-01-02T05:37:54Z
+23,2027-01-02,16:00,Plymouth Argyle,Luton Town,ENG_20270102T1500_plymouth_vs_luton,hMA73BB4,2027-01-02T15:00:00Z,20,3.7,4.0,1.95,1.6,1.6,bet365,2027-01-02T05:37:54Z
+23,2027-01-02,16:00,Cambridge United,Mansfield Town,ENG_20270102T1500_cambridge-utd_vs_mansfield,IkFDsUlo,2027-01-02T15:00:00Z,20,2.25,3.5,3.25,1.78,1.95,bet365,2027-01-02T05:37:54Z

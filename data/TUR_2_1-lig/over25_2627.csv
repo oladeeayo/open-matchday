@@ -1,2 +1,6 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-20,2027-01-08,18:00,Bursaspor,Bodrumspor,TUR_20270108T1700_bursaspor_vs_bodrumspor,0.5836,,,,no
+20,2027-01-09,17:00,Erokspor,Sivasspor,TUR_20270109T1600_erokspor_vs_sivasspor,0.7186,,,,yes
+20,2027-01-09,14:00,Keciorengucu,Antalyaspor,TUR_20270109T1300_keciorengucu_vs_antalyaspor,0.3787,,,,no
+20,2027-01-09,14:00,Istanbulspor AS,Bandirmaspor,TUR_20270109T1300_istanbulspor-as_vs_bandirmaspor,0.4557,,,,no
+20,2027-01-09,11:30,Mardin 1969,Umraniyespor,TUR_20270109T1030_mardin-1969_vs_umraniyespor,0.3584,,,,no
+20,2027-01-08,18:00,Bursaspor,Bodrumspor,TUR_20270108T1700_bursaspor_vs_bodrumspor,0.5836,1.73,Unibetuk,+0.0097,no

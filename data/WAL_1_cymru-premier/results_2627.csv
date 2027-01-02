@@ -1,12 +1,4 @@
 gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_shots,away_shots,home_target,away_target,home_fouls,away_fouls,home_corners,away_corners,home_corners_1h,away_corners_1h,home_corners_2h,away_corners_2h,home_yellow,away_yellow,home_red,away_red,home_possession,away_possession,home_blocked_shots,away_blocked_shots,home_offsides,away_offsides,home_saves,away_saves,home_passes,away_passes,home_passes_acc,away_passes_acc,home_crosses,away_crosses,home_crosses_acc,away_crosses_acc,home_xg,away_xg,home_xgot,away_xgot,home_xa,away_xa,home_big_chances,away_big_chances,home_box_shots,away_box_shots,home_box_touches,away_box_touches,goal_minutes,source
-8,2026-09-11,19:45,Airbus,TNS,0,2,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-11,19:45,Ammanford,Caernarfon,0,5,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-11,19:45,Barry,Llandudno,4,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-11,19:45,Cambrian United,Holywell,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-11,19:45,Flint,Cardiff Metropolitan,1,1,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-11,19:45,Haverfordwest,Briton Ferry,3,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-11,19:45,Trefelin,Penybont,0,1,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
-8,2026-09-12,17:30,Colwyn Bay,Connahs Q.,2,1,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 9,2026-09-15,19:45,Barry,Ammanford,2,2,D,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 9,2026-09-15,19:45,Connahs Q.,Airbus,3,0,H,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 9,2026-09-15,19:45,Holywell,Colwyn Bay,0,5,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
@@ -114,3 +106,7 @@ gw,date,time,home,away,ft_home,ft_away,ft_result,ht_home,ht_away,ht_result,home_
 22,2026-12-31,13:30,Cardiff Metropolitan,Barry,4,0,H,,,,14,4,9,1,,,5,1,3,1,2,0,2,3,,,48.0,52.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 22,2026-12-31,13:30,TNS,Holywell,4,1,H,,,,33,2,12,1,,,14,1,6,0,8,1,0,2,,,77.0,23.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
 22,2026-12-31,15:30,Ammanford,Trefelin,1,3,A,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2027-01-01,15:30,Briton Ferry,Haverfordwest,2,1,H,,,,7,7,5,5,,,1,7,0,6,1,1,2,0,,,40.0,60.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2027-01-01,15:30,Flint,Llandudno,3,2,H,,,,17,7,10,4,,,6,4,1,2,5,2,2,1,,,44.0,56.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2027-01-01,15:30,Penybont,Cambrian United,4,0,H,,,,10,16,6,3,,,3,9,1,5,2,4,1,2,,,48.0,52.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway
+22,2027-01-01,18:15,Colwyn Bay,Caernarfon,3,0,H,,,,14,5,5,2,,,8,2,3,0,5,2,3,1,,,49.0,51.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,soccerway

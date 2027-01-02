@@ -1,9 +1,11 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-20,2027-01-02,15:30,Aberystwyth,Carmarthen Town,WAL_20270102T1430_aberystwyth_vs_carmarthen-town,4pUpiVPr,2027-01-02T14:30:00Z,2,1.35,5.5,7.0,1.53,1.29,7BetUK,2027-01-01T06:10:48Z
-20,2027-01-02,15:00,Ynyshir Albions,Caerau Ely,WAL_20270102T1400_ynyshir-albions_vs_caerau-ely,Yc7D9wtA,2027-01-02T14:00:00Z,2,3.0,3.8,1.94,1.48,1.45,Betway,2027-01-01T06:10:48Z
-20,2027-01-02,15:00,Trethomas Bluebirds,Newport City,WAL_20270102T1400_trethomas-bluebirds_vs_newport-city,tjk6BaBc,2027-01-02T14:00:00Z,2,2.2,3.8,2.55,1.38,1.38,7BetUK,2027-01-01T06:10:48Z
-20,2027-01-02,15:00,Pure Swansea,Afan Lido,WAL_20270102T1400_pure-swansea_vs_afan-lido,EqcKmdJj,2027-01-02T14:00:00Z,2,1.33,5.5,7.0,1.55,1.29,Betway,2027-01-01T06:10:48Z
-20,2027-01-02,15:00,Pontypridd,Treowen,WAL_20270102T1400_pontypridd-united_vs_treowen,IDBlgIeT,2027-01-02T14:00:00Z,2,1.65,4.2,3.8,1.4,1.33,7BetUK,2027-01-01T06:10:48Z
-20,2027-01-02,15:00,Pontardawe,Llanelli,WAL_20270102T1400_pontardawe_vs_llanelli,Am8tevRG,2027-01-02T14:00:00Z,2,1.36,5.0,6.5,1.65,1.42,7BetUK,2027-01-01T06:10:48Z
-20,2027-01-02,15:00,Cardiff Draconians,Caerphilly,WAL_20270102T1400_cardiff-draconians_vs_caerphilly,OW9Yd0d4,2027-01-02T14:00:00Z,2,1.91,3.8,3.0,1.45,1.43,Betway,2027-01-01T06:10:48Z
-20,2027-01-02,15:00,Baglan Dragons,Llantwit Major,WAL_20270102T1400_baglan-dragons_vs_llantwit-major,jJBQbMRi,2027-01-02T14:00:00Z,2,1.71,3.8,3.8,1.62,1.58,7BetUK,2027-01-01T06:10:48Z
+12,2027-01-09,15:30,Pontardawe,Ynyshir Albions,WAL_20270109T1430_pontardawe_vs_ynyshir-albions,SAZrVyk4,2027-01-09T14:30:00Z,8,2.4,3.8,2.55,1.48,1.5,Betfred,2027-01-02T05:37:54Z
+12,2027-01-09,15:00,Baglan Dragons,Aberystwyth,WAL_20270109T1400_baglan-dragons_vs_aberystwyth,fcyyXcKi,2027-01-09T14:00:00Z,8,4.2,3.8,1.75,1.73,1.75,Unibetuk,2027-01-02T05:37:54Z
+20,2027-01-02,15:30,Aberystwyth,Carmarthen Town,WAL_20270102T1430_aberystwyth_vs_carmarthen-town,4pUpiVPr,2027-01-02T14:30:00Z,7,1.33,5.5,6.5,1.65,1.36,Betfair,2027-01-02T05:37:54Z
+20,2027-01-02,15:00,Ynyshir Albions,Caerau Ely,WAL_20270102T1400_ynyshir-albions_vs_caerau-ely,Yc7D9wtA,2027-01-02T14:00:00Z,8,3.3,4.0,2.25,1.48,1.43,Betway,2027-01-02T05:37:54Z
+20,2027-01-02,15:00,Trethomas Bluebirds,Newport City,WAL_20270102T1400_trethomas-bluebirds_vs_newport-city,tjk6BaBc,2027-01-02T14:00:00Z,8,2.45,3.9,2.6,1.43,1.4,Paddy Power,2027-01-02T05:37:54Z
+20,2027-01-02,15:00,Pure Swansea,Afan Lido,WAL_20270102T1400_pure-swansea_vs_afan-lido,EqcKmdJj,2027-01-02T14:00:00Z,5,1.48,5.0,6.0,1.5,1.31,7BetUK,2027-01-02T05:37:54Z
+20,2027-01-02,15:00,Pontypridd,Treowen,WAL_20270102T1400_pontypridd-united_vs_treowen,IDBlgIeT,2027-01-02T14:00:00Z,5,1.67,4.33,3.8,1.4,1.35,7BetUK,2027-01-02T05:37:54Z
+20,2027-01-02,15:00,Pontardawe,Llanelli,WAL_20270102T1400_pontardawe_vs_llanelli,Am8tevRG,2027-01-02T14:00:00Z,5,1.38,5.75,6.0,1.6,1.36,William Hill,2027-01-02T05:37:54Z
+20,2027-01-02,15:00,Cardiff Draconians,Caerphilly,WAL_20270102T1400_cardiff-draconians_vs_caerphilly,OW9Yd0d4,2027-01-02T14:00:00Z,8,1.95,3.9,3.0,1.43,1.43,7BetUK,2027-01-02T05:37:54Z
+20,2027-01-02,15:00,Baglan Dragons,Llantwit Major,WAL_20270102T1400_baglan-dragons_vs_llantwit-major,jJBQbMRi,2027-01-02T14:00:00Z,8,2.08,3.9,3.7,1.57,1.62,Betfred,2027-01-02T05:37:54Z

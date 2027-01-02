@@ -1,15 +1,26 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-14,2027-01-05,20:45,St. Albans,Enfield Town,ENG_20270105T1945_st-albans_vs_enfield-town,ENT8pU7C,2027-01-05T19:45:00Z,0,,,,,,,2027-01-01T06:10:48Z
-20,2027-01-05,20:45,Leatherhead,Lewes,ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,2027-01-05T19:45:00Z,14,2.05,3.8,3.0,1.5,1.58,Unibetuk,2027-01-01T06:10:48Z
-18,2027-01-05,20:45,Burgess Hill,Cray Wanderers,ENG_20270105T1945_burgess-hill_vs_cray-wanderers,UBcYEizI,2027-01-05T19:45:00Z,0,,,,,,,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Whyteleafe,Ramsgate,ENG_20270102T1500_whyteleafe_vs_ramsgate,YehgDmId,2027-01-02T15:00:00Z,5,2.8,3.8,2.1,1.43,1.43,Betway,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Welling,Cray Wanderers,ENG_20270102T1500_welling_vs_cray-wanderers,jw2P1dVI,2027-01-02T15:00:00Z,4,2.0,3.75,3.1,1.55,1.65,Unibetuk,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,St. Albans,Cheshunt,ENG_20270102T1500_st-albans_vs_cheshunt,IP3H3I06,2027-01-02T15:00:00Z,5,1.44,4.5,5.75,1.7,1.5,Betway,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Maldon & Tiptree,Brentwood,ENG_20270102T1500_maldon-tiptree_vs_brentwood,Aa095vWg,2027-01-02T15:00:00Z,4,2.7,3.8,2.15,1.5,1.58,Unibetuk,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Enfield Town,Wingate & Finchley,ENG_20270102T1500_enfield-town_vs_wingate-finchley,t21WCMwK,2027-01-02T15:00:00Z,5,1.57,4.35,5.0,1.5,1.38,Betway,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Eastbourne Boro,Lewes,ENG_20270102T1500_eastbourne-borough_vs_lewes,Ee9pkJoD,2027-01-02T15:00:00Z,4,1.63,4.0,4.0,1.58,1.54,7BetUK,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Dulwich Hamlet,Leatherhead,ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,6V5xiuH0,2027-01-02T15:00:00Z,5,2.75,3.8,2.15,1.5,1.58,Unibetuk,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Chatham,Dartford,ENG_20270102T1500_chatham_vs_dartford,xYn2701s,2027-01-02T15:00:00Z,5,2.9,3.75,2.05,1.58,1.65,Unibetuk,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Carshalton,Three Bridges,ENG_20270102T1500_carshalton_vs_three-bridges,YH7Uh1nl,2027-01-02T15:00:00Z,4,2.0,3.8,3.0,1.42,1.43,Betway,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Burgess Hill,Whitehawk,ENG_20270102T1500_burgess-hill_vs_whitehawk,UotcB92F,2027-01-02T15:00:00Z,4,1.37,4.75,6.5,1.67,1.45,Betway,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Aveley,Stanway,ENG_20270102T1500_aveley_vs_stanway-rovers,MLxkDVX2,2027-01-02T15:00:00Z,4,1.33,5.0,7.0,1.73,1.45,Betway,2027-01-01T06:10:48Z
+26,2027-01-09,16:00,Wingate & Finchley,Lewes,ENG_20270109T1500_wingate-finchley_vs_lewes,0tNgoGqn,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Three Bridges,Maldon & Tiptree,ENG_20270109T1500_three-bridges_vs_maldon-tiptree,QZSpRCbU,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Stanway,Leatherhead,ENG_20270109T1500_stanway-rovers_vs_leatherhead,I9PxTYTH,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,St. Albans,Whitehawk,ENG_20270109T1500_st-albans_vs_whitehawk,pdRUUfa5,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Ramsgate,Eastbourne Boro,ENG_20270109T1500_ramsgate_vs_eastbourne-borough,xWNMWGUh,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Enfield Town,Burgess Hill,ENG_20270109T1500_enfield-town_vs_burgess-hill,z3k5EZEO,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Dulwich Hamlet,Whyteleafe,ENG_20270109T1500_dulwich-hamlet_vs_whyteleafe,SxncGepC,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Dartford,Aveley,ENG_20270109T1500_dartford_vs_aveley,KCrkIHFa,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Cray Wanderers,Brentwood,ENG_20270109T1500_cray-wanderers_vs_brentwood,napsKwom,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Chatham,Cheshunt,ENG_20270109T1500_chatham_vs_cheshunt,jFPEYx0t,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Carshalton,Welling,ENG_20270109T1500_carshalton_vs_welling,IqfBPaNP,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+14,2027-01-05,20:45,St. Albans,Enfield Town,ENG_20270105T1945_st-albans_vs_enfield-town,ENT8pU7C,2027-01-05T19:45:00Z,0,,,,,,,2027-01-02T05:37:54Z
+20,2027-01-05,20:45,Leatherhead,Lewes,ENG_20270105T1945_leatherhead_vs_lewes,WYlt0qsm,2027-01-05T19:45:00Z,14,2.05,3.8,3.0,1.5,1.58,Unibetuk,2027-01-02T05:37:54Z
+18,2027-01-05,20:45,Burgess Hill,Cray Wanderers,ENG_20270105T1945_burgess-hill_vs_cray-wanderers,UBcYEizI,2027-01-05T19:45:00Z,0,,,,,,,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Whyteleafe,Ramsgate,ENG_20270102T1500_whyteleafe_vs_ramsgate,YehgDmId,2027-01-02T15:00:00Z,13,3.0,4.0,2.0,1.34,1.35,Ladbrokes,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Welling,Cray Wanderers,ENG_20270102T1500_welling_vs_cray-wanderers,jw2P1dVI,2027-01-02T15:00:00Z,13,1.75,4.0,3.9,1.73,1.7,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,St. Albans,Cheshunt,ENG_20270102T1500_st-albans_vs_cheshunt,IP3H3I06,2027-01-02T15:00:00Z,13,1.44,5.5,5.5,1.58,1.4,Ladbrokes,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Maldon & Tiptree,Brentwood,ENG_20270102T1500_maldon-tiptree_vs_brentwood,Aa095vWg,2027-01-02T15:00:00Z,13,2.88,4.0,2.1,1.48,1.58,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Enfield Town,Wingate & Finchley,ENG_20270102T1500_enfield-town_vs_wingate-finchley,t21WCMwK,2027-01-02T15:00:00Z,13,1.44,5.25,5.5,1.55,1.36,William Hill,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Eastbourne Boro,Lewes,ENG_20270102T1500_eastbourne-borough_vs_lewes,Ee9pkJoD,2027-01-02T15:00:00Z,13,1.54,4.5,4.75,1.6,1.54,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Dulwich Hamlet,Leatherhead,ENG_20270102T1500_dulwich-hamlet_vs_leatherhead,6V5xiuH0,2027-01-02T15:00:00Z,13,2.45,3.67,2.45,1.53,1.58,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Chatham,Dartford,ENG_20270102T1500_chatham_vs_dartford,xYn2701s,2027-01-02T15:00:00Z,13,2.63,3.6,2.3,1.55,1.67,William Hill,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Carshalton,Three Bridges,ENG_20270102T1500_carshalton_vs_three-bridges,YH7Uh1nl,2027-01-02T15:00:00Z,12,2.15,4.0,2.7,1.36,1.33,Ladbrokes,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Burgess Hill,Whitehawk,ENG_20270102T1500_burgess-hill_vs_whitehawk,UotcB92F,2027-01-02T15:00:00Z,12,1.42,4.75,6.1,1.67,1.48,Ladbrokes,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Aveley,Stanway,ENG_20270102T1500_aveley_vs_stanway-rovers,MLxkDVX2,2027-01-02T15:00:00Z,12,1.38,5.5,6.1,1.62,1.4,Ladbrokes,2027-01-02T05:37:54Z

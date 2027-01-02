@@ -1,4 +1,6 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-17,2027-01-08,21:15,Academica,SC Farense,POR_20270108T2015_academica_vs_sc-farense,p2hcPAdJ,2027-01-08T20:15:00Z,0,,,,,,,2027-01-01T06:10:48Z
-16,2027-01-04,19:00,Vizela,Leixoes,POR_20270104T1800_vizela_vs_leixoes,xxkkRWR6,2027-01-04T18:00:00Z,16,2.92,3.2,2.38,1.88,2.1,Paddy Power,2027-01-01T06:10:48Z
-11,2027-01-03,16:30,FC Porto B,Torreense,POR_20270103T1530_fc-porto_vs_torreense,KdEwUJPc,2027-01-03T15:30:00Z,17,3.5,3.75,2.05,1.67,1.8,bet365,2027-01-01T06:10:48Z
+17,2027-01-09,12:00,Torreense,AFS,POR_20270109T1100_torreense_vs_afs,hnEaxIi5,2027-01-09T11:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+17,2027-01-09,12:00,FC Porto B,Benfica B,POR_20270109T1100_fc-porto_vs_benfica,8CiUwABC,2027-01-09T11:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+17,2027-01-08,21:15,Academica,SC Farense,POR_20270108T2015_academica_vs_sc-farense,p2hcPAdJ,2027-01-08T20:15:00Z,10,2.65,3.2,2.85,1.73,2.0,Paddy Power,2027-01-02T05:37:54Z
+16,2027-01-04,19:00,Vizela,Leixoes,POR_20270104T1800_vizela_vs_leixoes,xxkkRWR6,2027-01-04T18:00:00Z,17,3.0,3.2,2.4,1.91,2.15,Betfair,2027-01-02T05:37:54Z
+11,2027-01-03,16:30,FC Porto B,Torreense,POR_20270103T1530_fc-porto_vs_torreense,KdEwUJPc,2027-01-03T15:30:00Z,17,3.6,3.5,2.0,1.73,1.87,Betfair,2027-01-02T05:37:54Z

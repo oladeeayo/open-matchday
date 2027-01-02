@@ -1,11 +1,10 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-19,2027-01-03,17:30,Man City,Spurs,ENG_20270103T1630_manchester-city_vs_tottenham,0.4683,1.60,Unibetuk,-0.2507,no
-19,2027-01-03,15:00,Chelsea,Newcastle,ENG_20270103T1400_chelsea_vs_newcastle-utd,0.6776,1.58,Unibetuk,+0.0706,yes
-19,2027-01-02,18:30,Bournemouth,Aston Villa,ENG_20270102T1730_bournemouth_vs_aston-villa,0.4863,1.62,10bet,-0.2122,no
-19,2027-01-02,16:00,Sunderland,Hull,ENG_20270102T1500_sunderland_vs_hull-city,0.3552,2.25,Unibetuk,-0.2009,no
-19,2027-01-02,16:00,Nott'm Forest,Fulham,ENG_20270102T1500_nottingham_vs_fulham,0.2557,2.00,bet365,-0.4886,no
-19,2027-01-02,16:00,Liverpool,Coventry,ENG_20270102T1500_liverpool_vs_coventry,0.4380,1.36,bet365,-0.4043,no
-19,2027-01-02,16:00,Brentford,Crystal Palace,ENG_20270102T1500_brentford_vs_crystal-palace,0.6428,1.58,Unibetuk,+0.0156,yes
-19,2027-01-02,16:00,Arsenal,Ipswich,ENG_20270102T1500_arsenal_vs_ipswich,0.7081,1.45,7BetUK,+0.0267,yes
-19,2027-01-02,13:30,Brighton,Man Utd,ENG_20270102T1230_brighton_vs_manchester-united,0.6212,1.58,Unibetuk,-0.0185,yes
-19,2027-01-01,21:00,Leeds,Everton,ENG_20270101T2000_leeds_vs_everton,0.4394,2.20,bet365,-0.0333,no
+19,2027-01-03,17:30,Man City,Spurs,ENG_20270103T1630_manchester-city_vs_tottenham,0.4676,1.62,SpreadEX,-0.2425,no
+19,2027-01-03,15:00,Chelsea,Newcastle,ENG_20270103T1400_chelsea_vs_newcastle-utd,0.6776,1.58,Unibetuk,+0.0705,yes
+19,2027-01-02,18:30,Bournemouth,Aston Villa,ENG_20270102T1730_bournemouth_vs_aston-villa,0.4860,1.58,Unibetuk,-0.2321,no
+19,2027-01-02,16:00,Sunderland,Hull,ENG_20270102T1500_sunderland_vs_hull-city,0.3551,2.63,bet365,-0.0660,no
+19,2027-01-02,16:00,Nott'm Forest,Fulham,ENG_20270102T1500_nottingham_vs_fulham,0.2554,2.05,SpreadEX,-0.4763,no
+19,2027-01-02,16:00,Liverpool,Coventry,ENG_20270102T1500_liverpool_vs_coventry,0.4370,1.36,bet365,-0.4056,no
+19,2027-01-02,16:00,Brentford,Crystal Palace,ENG_20270102T1500_brentford_vs_crystal-palace,0.6423,1.67,bet365,+0.0726,yes
+19,2027-01-02,16:00,Arsenal,Ipswich,ENG_20270102T1500_arsenal_vs_ipswich,0.7074,1.45,Unibetuk,+0.0257,yes
+19,2027-01-02,13:30,Brighton,Man Utd,ENG_20270102T1230_brighton_vs_manchester-united,0.6205,1.54,Unibetuk,-0.0445,yes

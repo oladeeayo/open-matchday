@@ -1,13 +1,4 @@
 gw,date,time,home,away,match_id,p_over25,price_over25,bookmaker,ev,clears_bar
-23,2027-01-02,16:00,Stockport County,Burton Albion,ENG_20270102T1500_stockport-county_vs_burton,0.6417,1.48,10bet,-0.0502,yes
-23,2027-01-02,16:00,Plymouth Argyle,Luton Town,ENG_20270102T1500_plymouth_vs_luton,0.6113,1.60,Betfair,-0.0220,yes
-23,2027-01-02,16:00,Cambridge United,Mansfield Town,ENG_20270102T1500_cambridge-utd_vs_mansfield,0.5738,1.90,Betfair,+0.0902,no
-23,2027-01-01,16:00,Wycombe Wanderers,Leicester City,ENG_20270101T1500_wycombe_vs_leicester,0.5719,1.58,Unibetuk,-0.0964,no
-23,2027-01-01,16:00,Wigan Athletic,Bradford City,ENG_20270101T1500_wigan_vs_bradford-city,0.2445,2.25,Unibetuk,-0.4498,no
-23,2027-01-01,16:00,Sheffield Wednesday,Huddersfield Town,ENG_20270101T1500_sheffield-wed_vs_huddersfield,0.5801,1.70,BetVictor,-0.0139,no
-23,2027-01-01,16:00,Reading,MK Dons,ENG_20270101T1500_reading_vs_milton-keynes-dons,0.5370,1.67,bet365,-0.1031,no
-23,2027-01-01,16:00,Leyton Orient,Oxford United,ENG_20270101T1500_leyton-orient_vs_oxford-utd,0.5072,1.67,bet365,-0.1530,no
-23,2027-01-01,16:00,Bromley,Stevenage,ENG_20270101T1500_bromley_vs_stevenage,0.3928,2.20,bet365,-0.1358,no
-23,2027-01-01,16:00,Blackpool,Doncaster Rovers,ENG_20270101T1500_blackpool_vs_doncaster,0.5902,1.70,BetUK,+0.0034,no
-23,2027-01-01,16:00,Barnsley,Notts County,ENG_20270101T1500_barnsley_vs_notts-county,0.5383,1.70,bet365,-0.0848,no
-23,2027-01-01,16:00,AFC Wimbledon,Peterborough United,ENG_20270101T1500_afc-wimbledon_vs_peterborough,0.2771,1.70,10bet,-0.5289,no
+23,2027-01-02,16:00,Stockport County,Burton Albion,ENG_20270102T1500_stockport-county_vs_burton,0.6436,1.57,SpreadEX,+0.0105,yes
+23,2027-01-02,16:00,Plymouth Argyle,Luton Town,ENG_20270102T1500_plymouth_vs_luton,0.6110,1.60,bet365,-0.0225,yes
+23,2027-01-02,16:00,Cambridge United,Mansfield Town,ENG_20270102T1500_cambridge-utd_vs_mansfield,0.5749,1.95,bet365,+0.1210,no

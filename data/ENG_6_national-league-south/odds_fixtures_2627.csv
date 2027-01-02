@@ -1,13 +1,25 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-25,2027-01-02,16:00,Weston-super-Mare,Slough,ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,2027-01-02T15:00:00Z,11,1.8,3.8,4.2,1.62,1.67,Betfair,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Torquay,Farnborough,ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,2027-01-02T15:00:00Z,11,1.44,4.75,6.2,1.54,1.4,10bet,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Maidenhead,Salisbury,ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,2027-01-02T15:00:00Z,11,3.1,3.6,2.1,1.57,1.65,Betfair,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Horsham FC,Hemel Hempstead,ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,2027-01-02T15:00:00Z,11,1.7,3.75,4.5,1.75,1.8,Betfair,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Hampton & Richmond,Tonbridge,ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,2027-01-02T15:00:00Z,11,3.1,3.5,2.1,1.6,1.73,Betfair,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Farnham,Walton & Hersham,ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,2027-01-02T15:00:00Z,11,1.54,4.5,5.75,1.55,1.44,Parimatch.uk,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Dover,Maidstone,ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,2027-01-02T15:00:00Z,11,3.6,3.75,1.88,1.55,1.58,Unibetuk,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Dag & Red,Chelmsford,ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,2027-01-02T15:00:00Z,11,2.15,3.45,3.0,1.67,1.8,Betfair,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Chesham,Dorking,ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,2027-01-02T15:00:00Z,11,2.95,3.8,2.1,1.4,1.45,10bet,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Braintree,Ebbsfleet,ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,2027-01-02T15:00:00Z,11,6.8,4.5,1.45,1.73,1.53,Skybet,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,Billericay,Folkestone,ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,2027-01-02T15:00:00Z,11,1.78,4.0,4.1,1.5,1.5,10bet,2027-01-01T06:10:48Z
-25,2027-01-02,16:00,AFC Totton,Truro,ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,2027-01-02T15:00:00Z,11,5.25,4.0,1.6,1.7,1.65,Unibetuk,2027-01-01T06:10:48Z
+26,2027-01-09,16:00,Walton & Hersham,AFC Totton,ENG_20270109T1500_walton-hersham_vs_afc-totton,I7bOD4Ur,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Truro,Braintree,ENG_20270109T1500_truro_vs_braintree,nP7hJQ6L,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Tonbridge,Maidenhead,ENG_20270109T1500_tonbridge_vs_maidenhead,EB9pLnx9,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Slough,Torquay,ENG_20270109T1500_slough-town_vs_torquay,lYHbcqp2,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Salisbury,Farnham,ENG_20270109T1500_salisbury_vs_farnham,t8Eja5Fk,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Maidstone,Horsham FC,ENG_20270109T1500_maidstone_vs_horsham-fc,pxTK4RiS,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Hemel Hempstead,Dag & Red,ENG_20270109T1500_hemel-hempstead_vs_dagenham-red,xCPC6mNF,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Folkestone,Weston-super-Mare,ENG_20270109T1500_folkestone_vs_weston-super-mare,4pC589h3,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Farnborough,Billericay,ENG_20270109T1500_farnborough_vs_billericay,CjPJp60d,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Ebbsfleet,Hampton & Richmond,ENG_20270109T1500_ebbsfleet_vs_hampton-richmond,4QLBnSVq,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Dorking,Dover,ENG_20270109T1500_dorking-wanderers_vs_dover-ath,bRgv5znB,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+26,2027-01-09,16:00,Chelmsford,Chesham,ENG_20270109T1500_chelmsford_vs_chesham,QDeW6dHb,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Weston-super-Mare,Slough,ENG_20270102T1500_weston-super-mare_vs_slough-town,KGhO8Inn,2027-01-02T15:00:00Z,19,1.75,3.8,4.2,1.67,1.67,Talksportbet,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Torquay,Farnborough,ENG_20270102T1500_torquay_vs_farnborough,UiDElF1U,2027-01-02T15:00:00Z,19,1.45,4.75,6.0,1.57,1.44,SpreadEX,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Maidenhead,Salisbury,ENG_20270102T1500_maidenhead_vs_salisbury,dvF6jyXH,2027-01-02T15:00:00Z,19,3.1,3.5,2.15,1.57,1.65,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Horsham FC,Hemel Hempstead,ENG_20270102T1500_horsham-fc_vs_hemel-hempstead,lEBbhc25,2027-01-02T15:00:00Z,19,1.67,3.8,4.5,1.7,1.7,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Hampton & Richmond,Tonbridge,ENG_20270102T1500_hampton-richmond_vs_tonbridge,2cDjfJXh,2027-01-02T15:00:00Z,19,2.6,3.6,2.45,1.62,1.67,Skybet,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Farnham,Walton & Hersham,ENG_20270102T1500_farnham_vs_walton-hersham,UqFrdu3t,2027-01-02T15:00:00Z,19,1.57,4.4,5.0,1.48,1.4,7BetUK,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Dover,Maidstone,ENG_20270102T1500_dover-ath_vs_maidstone,vLZYyxIO,2027-01-02T15:00:00Z,19,2.9,3.75,2.2,1.5,1.6,William Hill,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Dag & Red,Chelmsford,ENG_20270102T1500_dagenham-red_vs_chelmsford,WfWQwbmC,2027-01-02T15:00:00Z,19,2.1,3.4,3.3,1.73,1.88,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Chesham,Dorking,ENG_20270102T1500_chesham_vs_dorking-wanderers,bsYIuKIa,2027-01-02T15:00:00Z,19,2.85,3.9,2.15,1.37,1.38,10bet,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Braintree,Ebbsfleet,ENG_20270102T1500_braintree_vs_ebbsfleet,6ZFBstlm,2027-01-02T15:00:00Z,19,5.25,4.33,1.55,1.67,1.58,Unibetuk,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,Billericay,Folkestone,ENG_20270102T1500_billericay_vs_folkestone,ziPum2QP,2027-01-02T15:00:00Z,19,1.58,4.2,5.0,1.57,1.48,10bet,2027-01-02T05:37:54Z
+25,2027-01-02,16:00,AFC Totton,Truro,ENG_20270102T1500_afc-totton_vs_truro,rcxfPbYI,2027-01-02T15:00:00Z,19,5.5,4.2,1.53,1.7,1.62,10bet,2027-01-02T05:37:54Z

@@ -1,1 +1,298 @@
 match_id,event_id,bookmaker,market,scope,line,selection,selection_index,odds,odds_open
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,home_draw_away,first_half,,home,0,1.83,1.83
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,home_draw_away,first_half,,away,1,5.5,5.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,home_draw_away,first_half,,draw,2,2.5,2.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,home_draw_away,full_time,,home,0,1.33,1.36
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,home_draw_away,full_time,,away,1,6.5,6.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,home_draw_away,full_time,,draw,2,4.5,4.33
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,over_under,full_time,1.5,over,0,1.2,1.17
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,over_under,full_time,2.5,over,1,1.62,1.62
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,over_under,full_time,3.5,over,2,2.63,2.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,over_under,full_time,1.5,under,3,3.75,4.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,over_under,full_time,2.5,under,4,2.1,2.1
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,over_under,full_time,3.5,under,5,1.4,1.44
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,double_chance,full_time,,12,0,1.17,1.18
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,double_chance,full_time,,1X,1,1.09,1.09
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,double_chance,full_time,,X2,2,2.8,2.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,1/1,0,1.95,1.95
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,x/1,1,4.0,4.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,2/1,2,17.0,15.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,1/x,3,17.0,17.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,x/x,4,7.0,7.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,2/x,5,15.0,15.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,1/2,6,51.0,51.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,x/2,7,15.0,15.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,half_full_time,full_time,,2/2,8,10.0,10.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,both_teams_to_score,first_half,,yes,0,4.0,4.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,both_teams_to_score,first_half,,no,1,1.17,1.17
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,both_teams_to_score,full_time,,yes,0,1.91,1.83
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,both_teams_to_score,full_time,,no,1,1.73,1.8
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,both_teams_to_score,second_half,,yes,0,3.6,3.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Betfred,both_teams_to_score,second_half,,no,1,1.22,1.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,first_half,,home,0,1.88,1.8
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,first_half,,away,1,7.0,7.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,first_half,,draw,2,2.35,2.45
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,full_time,,home,0,1.37,1.35
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,full_time,,away,1,7.0,7.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,full_time,,draw,2,4.5,4.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,second_half,,home,0,1.67,1.65
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,second_half,,away,1,6.5,6.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,home_draw_away,second_half,,draw,2,2.8,3.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,draw_no_bet,first_half,,home,0,1.19,1.19
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,draw_no_bet,first_half,,away,1,4.0,4.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,draw_no_bet,full_time,,home,0,1.13,1.12
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,draw_no_bet,full_time,,away,1,5.0,5.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,draw_no_bet,second_half,,home,0,1.19,1.19
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,draw_no_bet,second_half,,away,1,4.0,4.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,first_half,0.5,over,0,1.33,1.27
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,first_half,1.5,over,1,2.4,2.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,first_half,2.5,over,2,5.25,4.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,first_half,0.5,under,3,3.0,3.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,first_half,1.5,under,4,1.48,1.58
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,first_half,2.5,under,5,1.1,1.14
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,full_time,1.5,over,0,1.22,1.17
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,full_time,2.5,over,1,1.73,1.58
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,full_time,3.5,over,2,2.8,2.4
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,full_time,1.5,under,3,3.75,4.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,full_time,2.5,under,4,2.0,2.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,full_time,3.5,under,5,1.4,1.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,second_half,1.5,over,0,1.98,1.8
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,over_under,second_half,1.5,under,1,1.73,1.84
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,first_half,0.5,away,0,1.8,1.88
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,first_half,-0.5,home,1,1.84,1.8
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,first_half,1.5,away,2,1.17,1.19
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,first_half,-1.5,home,3,4.35,4.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,0.5,away,0,2.8,2.9
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-0.5,home,1,1.37,1.35
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,0.75,away,2,2.5,2.6
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-0.75,home,3,1.48,1.45
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,1.0,away,4,2.2,2.3
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-1.0,home,5,1.6,1.54
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,1.25,away,6,1.84,1.93
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-1.25,home,7,1.84,1.78
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,1.5,away,8,1.67,1.73
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-1.5,home,9,2.1,2.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,1.75,away,10,1.5,1.58
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-1.75,home,11,2.4,2.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,2.0,away,12,1.34,1.4
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-2.0,home,13,3.0,2.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,2.25,away,14,1.27,1.33
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-2.25,home,15,3.4,3.1
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,0.25,away,16,3.6,3.6
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,full_time,-0.25,home,17,1.25,1.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,second_half,0.5,away,0,2.0,2.05
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,asian_handicap,second_half,-0.5,home,1,1.7,1.65
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,first_half,,12,0,1.48,1.42
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,first_half,,1X,1,1.06,1.06
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,first_half,,X2,2,1.73,1.78
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,full_time,,12,0,1.15,1.14
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,full_time,,1X,1,1.07,1.07
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,full_time,,X2,2,2.65,2.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,second_half,,12,0,1.33,1.3
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,second_half,,1X,1,1.07,1.08
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,double_chance,second_half,,X2,2,1.93,1.98
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,1/1,0,2.0,1.95
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,x/1,1,4.0,4.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,2/1,2,23.0,23.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,1/x,3,19.0,19.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,x/x,4,7.0,7.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,2/x,5,21.0,19.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,1/2,6,56.0,51.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,x/2,7,14.0,15.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,half_full_time,full_time,,2/2,8,13.0,12.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,0,3.0,3.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,1,3.25,3.4
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,2,8.5,8.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,3,8.5,9.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,4,6.5,6.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,5,15.0,14.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,6,51.0,41.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,7,31.0,29.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,first_half,,,8,34.0,31.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,0,11.0,10.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,1,26.0,23.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,2,71.0,61.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,3,56.0,51.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,4,61.0,56.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,5,91.0,91.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,6,251.0,201.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,7,16.0,15.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,8,21.0,18.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,9,41.0,36.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,10,111.0,91.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,11,181.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,12,161.0,131.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,13,161.0,141.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,14,226.0,226.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,15,13.0,16.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,16,31.0,29.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,17,41.0,34.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,18,251.0,251.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,19,251.0,251.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,20,76.0,61.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,21,181.0,141.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,22,251.0,251.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,23,251.0,251.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,24,251.0,251.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,25,251.0,251.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,26,6.5,7.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,27,8.5,9.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,28,17.0,19.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,29,6.5,7.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,30,8.0,8.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,31,19.0,18.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,32,21.0,21.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,33,36.0,41.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,full_time,,,34,9.0,9.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,0,4.0,4.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,1,3.5,3.6
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,2,8.0,7.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,3,8.5,9.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,4,5.75,5.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,5,13.0,11.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,6,41.0,34.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,7,26.0,23.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,correct_score,second_half,,,8,29.0,26.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,odd_or_even,first_half,,odd,0,2.05,2.05
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,odd_or_even,first_half,,even,1,1.73,1.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,odd_or_even,full_time,,odd,0,1.9,1.88
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,odd_or_even,full_time,,even,1,1.88,1.88
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,odd_or_even,second_half,,odd,0,1.95,1.93
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,odd_or_even,second_half,,even,1,1.84,1.84
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,both_teams_to_score,first_half,,yes,0,4.35,3.9
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,both_teams_to_score,first_half,,no,1,1.17,1.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,both_teams_to_score,full_time,,yes,0,1.98,1.8
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,both_teams_to_score,full_time,,no,1,1.73,1.84
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,both_teams_to_score,second_half,,yes,0,3.6,3.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,Unibetuk,both_teams_to_score,second_half,,no,1,1.23,1.27
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,first_half,,home,0,1.85,1.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,first_half,,away,1,7.0,6.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,first_half,,draw,2,2.4,2.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,full_time,,home,0,1.4,1.4
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,full_time,,away,1,7.0,7.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,full_time,,draw,2,4.5,4.4
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,second_half,,home,0,1.8,1.73
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,second_half,,away,1,6.0,6.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,home_draw_away,second_half,,draw,2,2.6,2.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,draw_no_bet,full_time,,home,0,1.12,1.12
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,draw_no_bet,full_time,,away,1,5.5,5.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,first_half,0.5,over,0,1.29,1.29
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,first_half,1.5,over,1,2.3,2.3
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,first_half,2.5,over,2,5.0,5.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,first_half,0.5,under,3,3.5,3.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,first_half,1.5,under,4,1.57,1.57
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,first_half,2.5,under,5,1.14,1.14
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,0.5,over,0,1.03,1.03
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,1.5,over,1,1.17,1.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,2.5,over,2,1.62,1.62
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,3.5,over,3,2.5,2.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,4.5,over,4,4.33,4.33
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,5.5,over,5,7.5,7.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,0.5,under,6,11.0,11.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,1.5,under,7,4.5,4.33
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,2.5,under,8,2.2,2.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,3.5,under,9,1.5,1.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,4.5,under,10,1.2,1.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,full_time,5.5,under,11,1.07,1.07
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,0.5,over,0,1.2,1.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,1.5,over,1,1.91,1.95
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,2.5,over,2,3.75,3.75
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,3.5,over,3,7.5,7.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,0.5,under,4,4.33,4.33
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,1.5,under,5,1.91,1.8
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,2.5,under,6,1.25,1.25
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,over_under,second_half,3.5,under,7,1.07,1.07
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,asian_handicap,full_time,1.5,away,0,1.62,1.67
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,asian_handicap,full_time,-1.5,home,1,2.15,2.1
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,1.0,home,0,1.1,1.1
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,1.0,away,1,2.8,2.9
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-1.0,home,2,2.15,2.1
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-1.0,away,3,21.0,21.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,2.0,home,4,1.02,1.02
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,2.0,away,5,1.62,1.67
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-2.0,home,6,3.8,3.6
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-2.0,away,7,66.0,66.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,3.0,home,8,1.0,1.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,3.0,away,9,1.22,1.22
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-3.0,home,10,8.0,8.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-3.0,away,11,126.0,126.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,4.0,home,12,1.0,1.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,4.0,away,13,1.08,1.07
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-4.0,home,14,17.0,19.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-4.0,away,15,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,5.0,home,16,1.0,1.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,5.0,away,17,1.02,1.02
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-5.0,home,18,41.0,46.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-5.0,away,19,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,1.0,,20,9.0,9.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-1.0,,21,3.4,3.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,2.0,,22,26.0,26.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-2.0,,23,4.2,4.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,3.0,,24,71.0,71.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-3.0,,25,6.5,6.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,4.0,,26,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-4.0,,27,11.0,12.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,5.0,,28,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,european_handicap,full_time,-5.0,,29,23.0,26.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,double_chance,full_time,,12,0,1.2,1.18
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,double_chance,full_time,,1X,1,1.1,1.1
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,double_chance,full_time,,X2,2,2.75,2.9
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,0,11.0,11.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,1,21.0,21.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,2,56.0,56.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,3,51.0,46.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,4,56.0,61.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,5,91.0,91.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,6,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,7,17.0,15.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,8,19.0,17.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,9,41.0,36.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,10,81.0,81.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,11,126.0,126.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,12,126.0,126.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,13,126.0,126.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,14,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,15,11.0,12.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,16,34.0,29.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,17,36.0,36.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,18,71.0,66.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,19,81.0,71.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,20,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,21,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,22,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,23,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,24,71.0,67.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,25,101.0,101.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,26,126.0,101.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,27,126.0,126.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,28,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,29,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,30,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,31,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,32,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,33,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,34,7.5,7.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,35,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,36,151.0,151.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,37,8.0,8.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,38,19.0,19.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,39,7.0,7.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,40,7.0,7.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,41,15.0,17.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,42,19.0,19.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,43,41.0,41.0
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,correct_score,full_time,,,44,9.5,9.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,both_teams_to_score,first_half,,yes,0,4.33,4.33
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,both_teams_to_score,first_half,,no,1,1.2,1.2
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,both_teams_to_score,full_time,,yes,0,1.73,1.8
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,both_teams_to_score,full_time,,no,1,2.0,1.95
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,both_teams_to_score,second_half,,yes,0,3.4,3.4
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,William Hill,both_teams_to_score,second_half,,no,1,1.3,1.3
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,home_draw_away,full_time,,home,0,1.36,1.33
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,home_draw_away,full_time,,away,1,6.67,6.67
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,home_draw_away,full_time,,draw,2,4.25,4.5
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,double_chance,full_time,,12,0,1.13,1.13
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,double_chance,full_time,,1X,1,1.08,1.08
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,double_chance,full_time,,X2,2,2.67,2.67
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,odd_or_even,full_time,,odd,0,1.87,1.85
+TUR_20270108T1700_bursaspor_vs_bodrumspor,zXKCCScC,7BetUK,odd_or_even,full_time,,even,1,1.83,1.85

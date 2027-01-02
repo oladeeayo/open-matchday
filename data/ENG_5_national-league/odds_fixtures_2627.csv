@@ -1,16 +1,24 @@
 gw,date,time,home,away,match_id,event_id,kickoff_utc,n_books,home_odds,draw_odds,away_odds,btts_yes,over25,over25_book,update_utc
-21,2027-01-08,20:45,Aldershot Town,Sutton United,ENG_20270108T1945_aldershot_vs_sutton,p4BOptFc,2027-01-08T19:45:00Z,0,,,,,,,2027-01-01T06:10:48Z
-21,2027-01-05,20:45,Scunthorpe United,Forest Green Rovers,ENG_20270105T1945_scunthorpe_vs_forest-green,p87BLnhM,2027-01-05T19:45:00Z,12,2.63,3.75,2.5,1.5,1.55,William Hill,2027-01-01T06:10:48Z
-21,2027-01-05,20:45,FC Halifax Town,Carlisle United,ENG_20270105T1945_halifax_vs_carlisle,zqDL4Rnm,2027-01-05T19:45:00Z,0,,,,,,,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Worthing,Kidderminster Harriers,ENG_20270102T1500_worthing-fc_vs_kidderminster,hd9wNxNj,2027-01-02T15:00:00Z,20,1.91,3.8,3.7,1.62,1.65,bet365,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Woking,Scunthorpe United,ENG_20270102T1500_woking_vs_scunthorpe,M9n6uowI,2027-01-02T15:00:00Z,20,1.95,3.9,3.45,1.48,1.5,Unibetuk,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Tamworth,Gateshead,ENG_20270102T1500_tamworth_vs_gateshead,6JujqTwg,2027-01-02T15:00:00Z,20,1.7,4.33,4.75,1.57,1.54,Unibetuk,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Sutton United,Harrogate Town,ENG_20270102T1500_sutton_vs_harrogate,Y5srok9t,2027-01-02T15:00:00Z,20,3.4,3.5,2.1,1.75,1.87,Betfair,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,AFC Hornchurch,Hartlepool United,ENG_20270102T1500_hornchurch_vs_hartlepool,pA2YQoOO,2027-01-02T15:00:00Z,20,2.63,3.4,2.5,1.7,1.87,10bet,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Forest Green Rovers,Barrow,ENG_20270102T1500_forest-green_vs_barrow,xpaQS7gC,2027-01-02T15:00:00Z,20,2.1,3.7,3.2,1.55,1.62,10bet,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,FC Halifax Town,Southend United,ENG_20270102T1500_halifax_vs_southend,4W0IUTOa,2027-01-02T15:00:00Z,20,2.55,4.0,2.45,1.44,1.52,Unibetuk,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Carlisle United,Solihull Moors,ENG_20270102T1500_carlisle_vs_solihull-moors,d6cAWkfm,2027-01-02T15:00:00Z,20,1.5,4.75,6.2,1.57,1.45,Unibetuk,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Boston United,Eastleigh,ENG_20270102T1500_boston-united_vs_eastleigh,nXBvxCWP,2027-01-02T15:00:00Z,20,2.25,4.0,2.8,1.57,1.62,10bet,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,Altrincham,Yeovil Town,ENG_20270102T1500_altrincham_vs_yeovil,fwPhE8vJ,2027-01-02T15:00:00Z,20,2.1,3.75,3.1,1.62,1.67,Skybet,2027-01-01T06:10:48Z
-20,2027-01-02,16:00,AFC Fylde,Boreham Wood,ENG_20270102T1500_afc-fylde_vs_boreham-wood,nDLpGU96,2027-01-02T15:00:00Z,20,4.2,4.5,1.67,1.4,1.37,Unibetuk,2027-01-01T06:10:48Z
-20,2027-01-02,14:00,Wealdstone,Aldershot Town,ENG_20270102T1300_wealdstone_vs_aldershot,Eqqbs785,2027-01-02T13:00:00Z,20,1.7,4.0,4.5,1.67,1.62,Betano.co.uk,2027-01-01T06:10:48Z
+21,2027-01-09,16:00,Yeovil Town,AFC Hornchurch,ENG_20270109T1500_yeovil_vs_hornchurch,hEzh8zDL,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,16:00,Southend United,Worthing,ENG_20270109T1500_southend_vs_worthing-fc,K0xpAdr9,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,16:00,Solihull Moors,Wealdstone,ENG_20270109T1500_solihull-moors_vs_wealdstone,hfpbngj2,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,16:00,Scunthorpe United,Tamworth,ENG_20270109T1500_scunthorpe_vs_tamworth,6wnjlFLk,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,16:00,Kidderminster Harriers,Altrincham,ENG_20270109T1500_kidderminster_vs_altrincham,A70KgybS,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,16:00,Harrogate Town,Carlisle United,ENG_20270109T1500_harrogate_vs_carlisle,fHg4cJb3,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,16:00,Gateshead,Boston United,ENG_20270109T1500_gateshead_vs_boston-united,2N6IZF6d,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,16:00,Eastleigh,Forest Green Rovers,ENG_20270109T1500_eastleigh_vs_forest-green,dQ3Ayxxp,2027-01-09T15:00:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,13:30,Hartlepool United,AFC Fylde,ENG_20270109T1230_hartlepool_vs_afc-fylde,2scCecTF,2027-01-09T12:30:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-09,13:30,Boreham Wood,Woking,ENG_20270109T1230_boreham-wood_vs_woking,QsDvsbEM,2027-01-09T12:30:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-08,20:45,Aldershot Town,Sutton United,ENG_20270108T1945_aldershot_vs_sutton,p4BOptFc,2027-01-08T19:45:00Z,0,,,,,,,2027-01-02T05:37:54Z
+21,2027-01-05,20:45,Scunthorpe United,Forest Green Rovers,ENG_20270105T1945_scunthorpe_vs_forest-green,p87BLnhM,2027-01-05T19:45:00Z,12,2.63,3.75,2.5,1.5,1.55,William Hill,2027-01-02T05:37:54Z
+21,2027-01-05,20:45,FC Halifax Town,Carlisle United,ENG_20270105T1945_halifax_vs_carlisle,zqDL4Rnm,2027-01-05T19:45:00Z,0,,,,,,,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,Worthing,Kidderminster Harriers,ENG_20270102T1500_worthing-fc_vs_kidderminster,hd9wNxNj,2027-01-02T15:00:00Z,20,1.9,3.8,3.75,1.62,1.65,bet365,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,Woking,Scunthorpe United,ENG_20270102T1500_woking_vs_scunthorpe,M9n6uowI,2027-01-02T15:00:00Z,20,1.85,3.9,3.9,1.5,1.52,Unibetuk,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,Tamworth,Gateshead,ENG_20270102T1500_tamworth_vs_gateshead,6JujqTwg,2027-01-02T15:00:00Z,20,1.85,4.33,3.6,1.53,1.53,bet365,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,Sutton United,Harrogate Town,ENG_20270102T1500_sutton_vs_harrogate,Y5srok9t,2027-01-02T15:00:00Z,20,3.6,3.5,2.0,1.75,1.85,bet365,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,FC Halifax Town,Southend United,ENG_20270102T1500_halifax_vs_southend,4W0IUTOa,2027-01-02T15:00:00Z,20,2.6,4.0,2.38,1.44,1.52,Unibetuk,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,Carlisle United,Solihull Moors,ENG_20270102T1500_carlisle_vs_solihull-moors,d6cAWkfm,2027-01-02T15:00:00Z,20,1.48,4.6,5.8,1.57,1.44,bet365,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,Boston United,Eastleigh,ENG_20270102T1500_boston-united_vs_eastleigh,nXBvxCWP,2027-01-02T15:00:00Z,20,2.3,4.0,2.8,1.53,1.6,7BetUK,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,Altrincham,Yeovil Town,ENG_20270102T1500_altrincham_vs_yeovil,fwPhE8vJ,2027-01-02T15:00:00Z,20,2.15,3.8,3.0,1.57,1.62,bet365,2027-01-02T05:37:54Z
+20,2027-01-02,16:00,AFC Fylde,Boreham Wood,ENG_20270102T1500_afc-fylde_vs_boreham-wood,nDLpGU96,2027-01-02T15:00:00Z,20,4.2,4.33,1.67,1.4,1.37,Unibetuk,2027-01-02T05:37:54Z
+20,2027-01-02,14:00,Wealdstone,Aldershot Town,ENG_20270102T1300_wealdstone_vs_aldershot,Eqqbs785,2027-01-02T13:00:00Z,20,1.7,4.0,4.4,1.62,1.62,bet365,2027-01-02T05:37:54Z
